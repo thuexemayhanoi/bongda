@@ -1,4 +1,5 @@
 """Everything the three.js stage needs, as plain files:  python3 engine/export.py 2014 out/2014 [from to]
+Only some pictures, for approval (web/render.mjs all):    python3 engine/export.py 2014 out/look --at 12.5 80 1300
 
   world.json      kits, ground, stands, boards, words: one per match
   crowd.bin       the spectators, float32 rows: x y z row side r1 r2 r3
@@ -161,6 +162,9 @@ if __name__ == "__main__":
     y, out = int(sys.argv[1]), sys.argv[2]
     r = reel.Reel(y)
     assets(r, out)
+    if sys.argv[3:4] == ["--at"]:
+        json.dump([pack(r.frame(float(v))) for v in sys.argv[4:]], open(f"{out}/f_00000.json", "w"), separators=(",", ":"))
+        sys.exit()
     a, b = (int(v) for v in sys.argv[3:5]) if len(sys.argv) > 4 else (0, math.ceil(r.n / CHUNK))
     for i in range(a, b):
         p = f"{out}/f_{i:05d}.json"

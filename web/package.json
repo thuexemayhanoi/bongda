@@ -3,6 +3,14 @@
  "private": true,
  "type": "module",
  "description": "three.js stage for the matches of Stickman Goals",
- "scripts": { "render": "node render.mjs" },
- "dependencies": { "playwright-core": "^1.56.0", "three": "0.188.0" }
+ "scripts": {
+  "render": "node render.mjs"
+ },
+ "dependencies": {
+  "playwright-core": "^1.56.0",
+  "three": "0.188.0"
+ },
+ "devDependencies": {
+  "esbuild": "^0.28.2"
+ }
 }

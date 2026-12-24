@@ -1,6 +1,7 @@
 // Pictures and video from the three.js stage.
 //   node web/render.mjs still <dir> <out.jpg folder> 1302.5 1303 ...      pictures at these seconds
 //   node web/render.mjs chunk <dir> <i> [...]                             10 second pieces: <dir>/v_00012.mp4, skips what is there
+//   node web/render.mjs all   <dir> <out.jpg folder>                    every picture of f_00000.json, see export.py --at
 //   node web/render.mjs time  <dir> 1302.5 ...                            how long one picture takes
 import { chromium } from 'playwright-core';
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { spawn } from 'node:child_process'; import { fileURLToPath } from 'node:url';
@@ -27,12 +28,15 @@ try {
     const out = cmd === 'still' ? rest.shift() : null, T = rest.map(v => { const n = Math.min(world.frames - 1, Math.round(+v * 30)); return [v, Math.floor(n / C), n % C]; }), p = await open(need(new Set(T.map(t => t[1]))));
     if (out) fs.mkdirSync(out, { recursive: true });
     for (const [v, i, n] of T) if (out) fs.writeFileSync(path.join(out, `s_${(+v).toFixed(2).padStart(7, '0')}.jpg`), Buffer.from((await p.evaluate(([i, n]) => still(i, n), [i, n])).split(',')[1], 'base64')); else console.log(v, Math.round(await p.evaluate(([i, n]) => time(i, n), [i, n])), 'ms');
+  } else if (cmd === 'all') {
+    const out = rest[0], n = JSON.parse(fs.readFileSync(path.join(dir, 'f_00000.json'))).length, p = await open(need([0])); fs.mkdirSync(out, { recursive: true });
+    for (let i = 0; i < n; i++) fs.writeFileSync(path.join(out, `p_${String(i).padStart(3, '0')}.jpg`), Buffer.from((await p.evaluate(([i, n]) => still(i, n), [0, i])).split(',')[1], 'base64'));
   } else if (cmd === 'chunk') {
     const L = rest.map(Number).filter(i => !fs.existsSync(path.join(dir, `v_${String(i).padStart(5, '0')}.mp4`))); if (L.length) {
       const p = await open(need(L));
       for (const i of L) {
         const o = path.join(dir, `v_${String(i).padStart(5, '0')}`), t0 = Date.now();
-        const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', '30', '-i', '-', '-vf', 'scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-c:v', 'libx264', '-preset', process.env.PRESET || 'veryfast', '-crf', process.env.CRF || '18', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-video_track_timescale', '30000', '-f', 'mp4', o + '.tmp'], { stdio: ['pipe', 'inherit', 'inherit'] });
+        const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', '30', '-i', '-', '-vf', 'scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-c:v', 'libx264', '-preset', process.env.PRESET || 'veryfast', '-crf', process.env.CRF || '21', '-maxrate', '16M', '-bufsize', '32M', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-video_track_timescale', '30000', '-f', 'mp4', o + '.tmp'], { stdio: ['pipe', 'inherit', 'inherit'] });
         sink = ff.stdin; const done = new Promise((ok, no) => ff.on('close', c => (c ? no(new Error('ffmpeg ' + c)) : ok()))); await p.evaluate(([i, C, u]) => run(i, 0, C, u), [i, C, base + '/frame']); ff.stdin.end(); await done; fs.renameSync(o + '.tmp', o + '.mp4'); console.log(`chunk ${i} ${((Date.now() - t0) / 1000).toFixed(1)} s`);
       }
     }

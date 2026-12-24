@@ -148,6 +148,8 @@ class Match:
         b = None
         for a in s.acts[k]:
             if a.t0 - 0.3 < t < a.t1 + 0.3 and a.m.bi is not None and a.name not in KEEP:
+                if any(a.t1 - 0.01 <= c <= t or t < c <= a.t0 for c in s.cuts):
+                    continue  # the picture has cut in between: nothing to join
                 if a.t0 <= t <= a.t1:
                     return a.ball(t)
                 b = s.feet(k, t) if b is None else b
@@ -1407,6 +1409,8 @@ class Match:
                 tg = {"goal": (GX + 1.6, y, hgt), "over": (GX + 6, y * 0.5, 5.4), "wide": (GX + 4, side * 6.2, 0.8), "post": (GX, side * 1.2, GH) if "bar" in a["d"] else (GX, side * GY, 1.2), "save": (GX - 0.4, side * 2.3, 0.8)}[a["out"]]
                 h = math.atan2(tg[1], 11.0) - MOVES["penalty"].out[3]
                 s.chop(t)
+                for k in range(22):  # everybody else waits on the halfway line, those who have shot as well
+                    s.pos[k] = spots[k]
                 g, o = a["gk"], 11 - a["gk"]
                 s.pos[g], s.pos[o] = np.array([GX - 0.1, 0.0]), gkw[o // 11]
                 p0 = s.for_ball("penalty", (GX - 11, 0), h, "R")

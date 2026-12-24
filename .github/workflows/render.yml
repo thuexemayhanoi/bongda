@@ -1,0 +1,78 @@
+# Draws one match on many machines at once. Started by hand only: Actions > Render a match > Run workflow.
+name: Render a match
+on:
+  workflow_dispatch:
+    inputs:
+      year:
+        description: Year of the match, for example 2014
+        required: true
+      parts:
+        description: How many machines (1 to 20)
+        default: "16"
+permissions:
+  contents: read
+concurrency: render-${{ inputs.year }}
+env:
+  YEAR: ${{ inputs.year }}
+  PARTS: ${{ inputs.parts }}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      parts: ${{ steps.p.outputs.parts }}
+    steps:
+      - id: p
+        run: |
+          [[ "$YEAR" =~ ^(19|20)[0-9]{2}$ && "$PARTS" =~ ^([1-9]|1[0-9]|20)$ ]] || { echo "year or parts not valid"; exit 1; }
+          echo "parts=[$(seq -s, 0 $((PARTS - 1)))]" >> "$GITHUB_OUTPUT"
+  sound:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/cache@v4
+        with: { path: "~/.cache/kokoro\n~/.cache/huggingface", key: voice-models-1 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig libcairo2
+      - run: pip install -q -r requirements.txt
+      - run: python3 make.py setup
+      - run: python3 qa/match_check.py "$YEAR"
+      - run: python3 make.py voice "$YEAR" && python3 make.py sound "$YEAR" && python3 make.py srt "$YEAR" && python3 make.py thumb "$YEAR"
+      - uses: actions/upload-artifact@v4
+        with: { name: "sound-${{ inputs.year }}", path: "out/${{ inputs.year }}/sound.wav\nout/${{ inputs.year }}/captions.srt\nout/${{ inputs.year }}/thumb_*.jpg\nout/${{ inputs.year }}/voice", retention-days: 7 }
+  draw:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.plan.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig libcairo2 && mkdir -p ~/.fonts && cp assets/fonts/*.ttf ~/.fonts/ && fc-cache -f
+      - run: pip install -q numpy scipy cairocffi opencv-python-headless
+      - run: python3 make.py draw "$YEAR" ${{ matrix.part }} "$PARTS"
+      - uses: actions/upload-artifact@v4
+        with: { name: "piece-${{ inputs.year }}-${{ matrix.part }}", path: "out/${{ inputs.year }}/v_*.mp4", retention-days: 7, compression-level: 0 }
+  film:
+    needs: [sound, draw]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: "sound-${{ inputs.year }}", path: "out/${{ inputs.year }}" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "piece-${{ inputs.year }}-*", path: "out/${{ inputs.year }}", merge-multiple: true }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy soundfile
+      - run: python3 make.py join "$YEAR"
+      - uses: actions/upload-artifact@v4
+        with: { name: "film-${{ inputs.year }}", path: "out/${{ inputs.year }}/video.mp4\nout/${{ inputs.year }}/captions.srt\nout/${{ inputs.year }}/thumb_*.jpg", retention-days: 14, compression-level: 0 }

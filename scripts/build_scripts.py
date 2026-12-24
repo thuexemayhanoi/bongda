@@ -430,12 +430,12 @@ class Match:
 
 def markdown(d):
     mm = lambda t: f"{int(t // 60):02}:{int(t % 60):02}"; o = [f"# {d['title']}", "", f"Video {mm(d['length_s'])} · {d['info']['venue']}, {d['info']['city']}, {d['info']['country']} · {d['info']['date']} · kick-off {d['info']['kick_off']} · referee {d['info']['referee']}",
-        "", f"Thumbnail text: **{d['thumbnail_text']}**", "", "Voice 1 = main commentary, voice 2 = second voice. (~) = simulated linking play, everything else follows the record or is opinion.", ""]
+        "", f"Thumbnail text: **{d['thumbnail_text']}**", "", "Only the time and the words. Who reads a line, and whether the play in it is simulated, stands in script.json. For any reading voice use read.txt: nothing in it but the spoken words.", ""]
     ps = {p["start"]: p["name"] for p in d["periods"]}; o.append("## Before the match\n")
     for l in d["lines"]:
         for k in sorted(ps):
             if l["start"] >= k - .01: o.append(f"\n## {ps.pop(k).capitalize()}\n")
-        o.append(f"`{mm(l['start'])}` **{1 if l['voice'] == 'main' else 2}**{' (~)' if l['basis'] == 'simulated' else ''} {l['text']}  ")
+        o.append(f"`{mm(l['start'])}` {l['text']}  ")
     return "\n".join(o) + "\n"
 
 
@@ -445,11 +445,11 @@ if __name__ == "__main__":
         mt = Match(y); d = mt.build()
         if y not in ys: continue
         os.makedirs(f"{ROOT}/matches/{y}", exist_ok=True)
-        json.dump(d, open(f"{ROOT}/matches/{y}/script.json", "w", encoding="utf8"), ensure_ascii=False, indent=1); open(f"{ROOT}/matches/{y}/script.md", "w", encoding="utf8").write(markdown(d))
+        json.dump(d, open(f"{ROOT}/matches/{y}/script.json", "w", encoding="utf8"), ensure_ascii=False, indent=1); open(f"{ROOT}/matches/{y}/script.md", "w", encoding="utf8").write(markdown(d)); open(f"{ROOT}/matches/{y}/read.txt", "w", encoding="utf8").write("\n".join(l["text"] for l in d["lines"]) + "\n")
         L = d["lines"]; talk = sum(l["end"] - l["start"] for l in L); w = sum(len(l["text"].split()) for l in L); sim = sum(l["basis"] == "simulated" for l in L)
         idx.append((y, d))
         print(y, f"{d['length_s'] / 60:.1f} min, {len(L)} lines, {w} words, talk {talk / d['length_s']:.0%}, simulated {sim / len(L):.0%}, longest gap {max(b['start'] - a['end'] for a, b in zip(L, L[1:])):.0f}s, late {mt.late}")
     if len(ys) == len(FIN):
         o = ["# 23 scripts", "", "Titles, thumbnails and everything said before kick-off keep the result, the score and the cards secret.", "", "| Year | Title | Thumbnail | Length | Script |", "|---|---|---|---|---|"]
-        o += [f"| {y} | {d['title'].replace('|', '·')} | {d['thumbnail_text']} | {int(d['length_s'] // 60)}:{int(d['length_s'] % 60):02} | [read]({y}/script.md) · [json]({y}/script.json) |" for y, d in idx]
+        o += [f"| {y} | {d['title'].replace('|', '·')} | {d['thumbnail_text']} | {int(d['length_s'] // 60)}:{int(d['length_s'] % 60):02} | [read]({y}/script.md) · [words only]({y}/read.txt) · [json]({y}/script.json) |" for y, d in idx]
         open(f"{ROOT}/matches/README.md", "w", encoding="utf8").write("\n".join(o) + "\n")

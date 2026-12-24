@@ -20,10 +20,10 @@ function rng(seed) { let s = seed >>> 0 || 1; return () => ((s = Math.imul(s ^ (
 const FLAT_V = `attribute vec4 col; attribute float bias; varying vec4 c; varying vec2 w;
 void main(){ c=col; w=position.xy; gl_Position=projectionMatrix*viewMatrix*vec4(position,1.0); gl_Position.z-=bias*gl_Position.w; }`;
 const flat = (o = {}) => new THREE.ShaderMaterial({ vertexShader: FLAT_V, fragmentShader: 'varying vec4 c; void main(){ gl_FragColor=c; }', side: THREE.DoubleSide, ...o });
-const GRASS_F = `varying vec4 c; varying vec2 w; uniform sampler2D n; uniform vec3 eye;
-void main(){ float t=distance(vec3(w,0.0),eye); float f=clamp(1.4-t/70.0,0.0,1.0);
-  float a=texture2D(n,w*22.0/512.0).r*2.0-1.0, b=texture2D(n,w*9.0/512.0).g*2.0-1.0;
-  gl_FragColor=vec4(c.rgb*(1.0+a*3.0*0.05*f+b*3.0*0.045),c.a); }`;
+// fine blades (fading with the distance) and broad patches lie in one tile of 1024 x 1024: one look into the texture
+const GRASS_F = `varying vec4 c; varying vec2 w; uniform sampler2D n;
+void main(){ vec2 g=texture2D(n,w*(24.0/1024.0)).rg*2.0-1.0; float f=clamp(1.4-1.0/(gl_FragCoord.w*70.0),0.0,1.0);
+  gl_FragColor=vec4(c.rgb*(1.0+g.r*0.15*f+g.g*0.135),c.a); }`;
 const CROWD_V = `attribute vec3 at; attribute vec4 r; attribute vec2 h; uniform float T,energy; uniform vec3 R,U; uniform float F; uniform vec2 PX; uniform vec3 pal[8]; uniform float dim;
 varying vec2 q; varying vec4 rr; varying vec3 shirt, sleeve, capc; varying float px; varying float hascap;
 void main(){ vec2 p=position.xy; q=p; rr=r; float hop=0.32*energy*max(0.0,sin(r.y*6.28+T*(7.0+2.0*r.x)));
@@ -124,11 +124,11 @@ export class Stage {
     for (const [a, b, z, R] of w.lamps) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: gt, transparent: true, depthWrite: false, depthTest: true })); s.position.set(a, b, z); s.scale.setScalar(R * 2); s.renderOrder = 2.5e4; S.add(s); }
     // the pitch: drawn last, over the foot of the stands
     this.front = new THREE.Scene();
-    const N = 512, r = rng(3), A = new Float32Array(N * N); for (let i = 0; i < N * N; i++) A[i] = r();
-    const blur = (src, s) => { const k = Math.ceil(s * 3), G = []; let t = 0; for (let i = -k; i <= k; i++) { const v = Math.exp(-i * i / (2 * s * s)); G.push(v); t += v; } let a = src; for (const d of [1, N]) { const o = new Float32Array(N * N); for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) { let v = 0; for (let i = -k; i <= k; i++) v += G[i + k] * (d === 1 ? a[y * N + ((x + i) & 511)] : a[((y + i) & 511) * N + x]); o[y * N + x] = v / t; } a = o; } let m = 0, q = 0; for (const v of a) m += v; m /= N * N; for (const v of a) q += (v - m) ** 2; q = Math.sqrt(q / N / N); return a.map(v => (v - m) / q); };
-    const f1 = blur(A, 1.1), f2 = blur(A, 9), D = new Uint8Array(N * N * 4); for (let i = 0; i < N * N; i++) { D[i * 4] = clamp(128 + f1[i] * 42.5, 0, 255); D[i * 4 + 1] = clamp(128 + f2[i] * 42.5, 0, 255); D[i * 4 + 3] = 255; }
-    const nt = new THREE.DataTexture(D, N, N); nt.wrapS = nt.wrapT = THREE.RepeatWrapping; nt.magFilter = THREE.LinearFilter; nt.minFilter = THREE.LinearMipmapLinearFilter; nt.generateMipmaps = true; nt.needsUpdate = true;
-    this.gu = { n: { value: nt }, eye: { value: new THREE.Vector3() } };
+    const N = 1024, r = rng(3), A = new Float32Array(N * N); for (let i = 0; i < N * N; i++) A[i] = r();
+    const blur = (src, s) => { const k = Math.ceil(s * 3), G = []; let t = 0; for (let i = -k; i <= k; i++) { const v = Math.exp(-i * i / (2 * s * s)); G.push(v); t += v; } let a = src; for (const d of [1, N]) { const o = new Float32Array(N * N); for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) { let v = 0; for (let i = -k; i <= k; i++) v += G[i + k] * (d === 1 ? a[y * N + ((x + i) & 1023)] : a[((y + i) & 1023) * N + x]); o[y * N + x] = v / t; } a = o; } let m = 0, q = 0; for (const v of a) m += v; m /= N * N; for (const v of a) q += (v - m) ** 2; q = Math.sqrt(q / N / N); return a.map(v => (v - m) / q); };
+    const f1 = blur(A, 1.0), f2 = blur(A, 22), D = new Uint8Array(N * N * 4); for (let i = 0; i < N * N; i++) { D[i * 4] = clamp(128 + f1[i] * 42.5, 0, 255); D[i * 4 + 1] = clamp(128 + f2[i] * 42.5, 0, 255); D[i * 4 + 3] = 255; }
+    const nt = new THREE.DataTexture(D, N, N); nt.wrapS = nt.wrapT = THREE.RepeatWrapping; nt.magFilter = THREE.LinearFilter; nt.minFilter = THREE.LinearMipmapNearestFilter; nt.generateMipmaps = true; nt.needsUpdate = true;
+    this.gu = { n: { value: nt } };
     const isLine = c => c[0] > 0.85 && c[1] > 0.85 && c[2] > 0.85; this.chalk = w.pitch.filter(p => isLine(p[1])); // the white lines are drawn on the canvas: smooth edges for free
     const pm = this.mesh(w.pitch.filter(p => !isLine(p[1])), new THREE.ShaderMaterial({ vertexShader: FLAT_V, fragmentShader: GRASS_F, uniforms: this.gu, side: THREE.DoubleSide, ...mix, depthTest: false, depthWrite: false })); pm.renderOrder = -1; pm.frustumCulled = false; this.front.add(pm);
     // things that are not always there: the dugout, the stage of the winners
@@ -136,7 +136,7 @@ export class Stage {
     const dug = []; for (const x of [-6.5, 6.5]) dug.push(...bx(x - 3.4, x + 1.6, 38.0, 38.15, 0, 2.5, [0.55, 0.6, 0.68]), ...bx(x - 3.4, x + 1.6, 37.1, 38.0, 0, 0.5, [0.2, 0.22, 0.3]), ...bx(x - 3.5, x + 1.7, 36.6, 38.15, 2.5, 2.62, [0.85, 0.88, 0.92]));
     this.dugout = this.mesh(dug, solid, 1e-6); this.dugout.renderOrder = 4e4; this.dugout.frustumCulled = false;
     const wc = document.createElement('canvas'); wc.width = 1600; wc.height = 400; this.wall = wc; this.wallTex = new THREE.CanvasTexture(wc); this.wallTex.colorSpace = THREE.NoColorSpace;
-    this.stageWall = new THREE.Mesh(new THREE.PlaneGeometry(16, 4), new THREE.MeshBasicMaterial({ map: this.wallTex })); this.stageWall.rotation.x = PI / 2; this.stageWall.position.set(0, 4.2, 2.0); this.stageWall.renderOrder = 4e4; this.stageWall.frustumCulled = false;
+    this.stageWall = new THREE.Mesh(new THREE.PlaneGeometry(17, 4.6), new THREE.MeshBasicMaterial({ map: this.wallTex })); this.stageWall.rotation.x = PI / 2; this.stageWall.position.set(0, 4.2, 2.3); this.stageWall.renderOrder = 4e4; this.stageWall.frustumCulled = false;
     // blur for a soft background
     const o = { type: THREE.UnsignedByteType, depthBuffer: true, colorSpace: THREE.NoColorSpace }; const hw = this.out.width >> 1, hh = this.out.height >> 1;
     this.rt = [new THREE.WebGLRenderTarget(hw, hh, o), new THREE.WebGLRenderTarget(hw, hh, { ...o, depthBuffer: false })];
@@ -155,7 +155,7 @@ export class Stage {
     let r = [d[1], -d[0], 0]; n = Math.hypot(...r); r = r.map(v => v / n); const u = [r[1] * d[2] - r[2] * d[1], r[2] * d[0] - r[0] * d[2], r[0] * d[1] - r[1] * d[0]];
     Object.assign(this, { p, d, r, u, f });
     this.cam3.fov = 2 * Math.atan(H / 2 / f) * 180 / PI; this.cam3.position.set(...p); this.cam3.lookAt(...g); this.cam3.updateProjectionMatrix(); this.cam3.updateMatrixWorld();
-    this.cu.R.value.set(...r); this.cu.U.value.set(...u); this.gu.eye.value.set(...p);
+    this.cu.R.value.set(...r); this.cu.U.value.set(...u);
   }
 
   P(x, y, z) { const a = x - this.p[0], b = y - this.p[1], c = z - this.p[2], D = a * this.d[0] + b * this.d[1] + c * this.d[2], k = this.f / Math.max(D, 0.05); return [W / 2 + (a * this.r[0] + b * this.r[1] + c * this.r[2]) * k, H / 2 - (a * this.u[0] + b * this.u[1] + c * this.u[2]) * k, D]; }
@@ -191,7 +191,7 @@ export class Stage {
   paintWall(q) {
     const k = this.kits[(q.o.confetti || [0])[0]], id = 'w' + (q.o.confetti || [0])[0]; if (this.wallId === id) return; this.wallId = id;
     const x = this.wall.getContext('2d'); x.fillStyle = INK; x.fillRect(0, 0, 1600, 400); x.fillStyle = k.sh_; x.fillRect(0, 0, 1600, 26); x.fillRect(0, 374, 1600, 26); if (k.pat !== 'solid') { x.fillStyle = k.sh2_; for (let i = 0; i < 40; i += 2) { x.fillRect(i * 40, 0, 40, 26); x.fillRect(i * 40, 374, 40, 26); } }
-    x.fillStyle = YELLOW; x.font = '190px Anton'; x.textAlign = 'center'; x.fillText('CHAMPIONS', 800, 268); this.wallTex.needsUpdate = true;
+    x.fillStyle = WHITE; x.font = '150px Anton'; x.textAlign = 'center'; x.letterSpacing = '14px'; x.fillText('CHAMPIONS', 800, 180); this.wallTex.needsUpdate = true;
   }
 
   // ---------- ink
@@ -370,6 +370,16 @@ export class Stage {
     if (o.end) this.end(...o.end);
     if (o.big) { const [t, k] = o.big, s = 250, pop = Math.max(0.05, Math.min(1, k / 0.12)) * (1 + 0.6 * Math.exp(-9 * k) * Math.cos(16 * k)); c.save(); c.translate(1470, 270); c.rotate(-0.06 + 0.02 * Math.sin(k * 8)); c.scale(pop, pop); c.font = `italic ${s}px Anton`; c.textAlign = 'center'; c.lineJoin = 'round'; c.lineWidth = s * 0.13; c.strokeStyle = INK; c.strokeText(t, 0, s * 0.36); c.fillStyle = '#ffdb26'; c.fillText(t, 0, s * 0.36); c.restore(); }
     if (o.cap) this.caption(o.cap);
+    if (o.thumb) this.thumb(...o.thumb);
+  }
+
+  thumb(text, year) { // big words, the two countries, the year; nothing about how it ends
+    const c = this.c, K = this.kits, w = text.toUpperCase().split(' '); let L = [w.join(' ')]; c.font = '230px Anton';
+    if (c.measureText(L[0]).width > 1500) { let b = null; for (let i = 1; i < w.length; i++) { const p = [w.slice(0, i).join(' '), w.slice(i).join(' ')], m = Math.max(...p.map(q => c.measureText(q).width)); if (!b || m < b[0]) b = [m, p]; } if (b) L = b[1]; }
+    const s = Math.min(L.length > 1 ? 180 : 270, 230 * 1760 / Math.max(...L.map(q => c.measureText(q).width))); c.font = `${s}px Anton`; c.lineJoin = 'round'; c.textAlign = 'center';
+    L.forEach((q, i) => { const y = H - 58 - (L.length - 1 - i) * s * 1.12; c.lineWidth = s * 0.17; c.strokeStyle = INK; c.strokeText(q, W / 2, y); c.fillStyle = i % 2 || L.length === 1 ? YELLOW : WHITE; c.fillText(q, W / 2, y); });
+    c.font = '700 74px "Barlow Condensed"'; const n = this.w.names, m = n.map(t => c.measureText(t).width + 64), Y = 210, x0 = (W - m[0] - m[1] - Y) / 2; c.fillStyle = INK; c.fillRect(x0 - 9, 0, m[0] + m[1] + Y + 18, 117);
+    [0, 1].forEach(i => { const x = i ? x0 + m[0] + Y : x0; c.fillStyle = K[i].sh_; c.fillRect(x, 0, m[i], 108); this.swatch(K[i], x, 94, m[i], 14); this.text(n[i], x + m[i] / 2, 80, 74, inkOn(K[i].sh), { al: 0.5 }); }); this.text(String(year), x0 + m[0] + Y / 2, 88, 88, YELLOW, { al: 0.5, font: 'Anton' });
   }
 
   swatch(k, x, y, w, h) { if (k.pat === 'stripes' || k.pat === 'checks') { this.c.fillStyle = k.sh2_; for (let i = 0; i < 5; i += 2) this.c.fillRect(x + i * w / 5, y, w / 5, h); } }
@@ -378,12 +388,12 @@ export class Stage {
     const cw = clock.length > 5 ? 150 : 130; box(cw, INK); this.text(clock, x + cw / 2, y + 46, 44, YELLOW, { al: 0.5 }); x += cw;
     [0, 1].forEach(i => { const k = this.kits[i]; if (i) { box(136, INK); this.text(`${a} - ${b}`, x + 68, y + 47, 48, WHITE, { al: 0.5 }); x += 136; } c.font = '700 42px "Barlow Condensed"'; const w = Math.max(120, c.measureText(this.w.names[i]).width + 44); box(w, k.sh_); this.swatch(k, x, y + h - 9, w, 9); this.text(this.w.names[i], x + w / 2, y + 44, 42, inkOn(k.sh), { al: 0.5 }); x += w; });
   }
-  caption(t) {
+  caption(t, up = 0) {
     const c = this.c, s = 50; c.font = `700 ${s}px "Barlow Condensed"`; let L = [t]; if (c.measureText(t).width > 1250) { const w = t.split(' '); let best = null; for (let i = 1; i < w.length; i++) { const a = w.slice(0, i).join(' '), b = w.slice(i).join(' '), m = Math.max(c.measureText(a).width, c.measureText(b).width) + (/[.!?,]$/.test(a) ? -60 : 0); if (!best || m < best[0]) best = [m, [a, b]]; } L = best[1]; }
-    const w = Math.max(...L.map(q => c.measureText(q).width)), x = (W - w) / 2, y = H - 78 - (L.length - 1) * 58; c.fillStyle = 'rgba(13,13,23,.86)'; c.fillRect(x - 30, y - 54, w + 60, 76 + (L.length - 1) * 58); c.fillStyle = YELLOW; c.fillRect(x - 30, y - 54, 9, 76 + (L.length - 1) * 58); c.fillStyle = WHITE; c.textAlign = 'center'; L.forEach((q, i) => c.fillText(q, W / 2, y + i * 58));
+    const w = Math.max(...L.map(q => c.measureText(q).width)), x = (W - w) / 2, y = H - 78 - up - (L.length - 1) * 58; c.fillStyle = 'rgba(13,13,23,.86)'; c.fillRect(x - 30, y - 54, w + 60, 76 + (L.length - 1) * 58); c.fillStyle = YELLOW; c.fillRect(x - 30, y - 54, 9, 76 + (L.length - 1) * 58); c.fillStyle = WHITE; c.textAlign = 'center'; L.forEach((q, i) => c.fillText(q, W / 2, y + i * 58));
   }
   strap(name, note, t, n) { // who is that?
-    const c = this.c, k = this.kits[t > 1 ? 4 : t], y = H - 300, x = 64; c.font = '50px Anton'; const w = Math.max(c.measureText(name.toUpperCase()).width, 150) + 60, nw = n ? 96 : 14; c.fillStyle = k.sh_; c.fillRect(x, y, nw, 104); if (n) { this.swatch(k, x, y + 92, nw, 12); this.text(String(n), x + nw / 2, y + 70, 56, inkOn(k.sh), { al: 0.5, font: 'Anton' }); } c.fillStyle = 'rgba(13,13,23,.9)'; c.fillRect(x + nw, y, w, 104); this.text(name.toUpperCase(), x + nw + 26, y + 56, 50, WHITE, { font: 'Anton' }); this.text(note, x + nw + 26, y + 90, 30, note === 'SENT OFF' ? '#ff5347' : YELLOW); if (/CARD|SENT OFF/.test(note)) { c.fillStyle = note === 'SENT OFF' ? '#e01a1f' : YELLOW; c.fillRect(x + nw + w - 44, y + 20, 26, 38); }
+    const c = this.c, k = this.kits[t > 1 ? 4 : t], y = H - 300, x = 64; const card = /CARD|SENT OFF/.test(note); c.font = '50px Anton'; const w = Math.max(c.measureText(name.toUpperCase()).width, 150) + (card ? 104 : 60), nw = n ? 96 : 14; c.fillStyle = k.sh_; c.fillRect(x, y, nw, 104); if (n) { this.swatch(k, x, y + 92, nw, 12); this.text(String(n), x + nw / 2, y + 70, 56, inkOn(k.sh), { al: 0.5, font: 'Anton' }); } c.fillStyle = 'rgba(13,13,23,.9)'; c.fillRect(x + nw, y, w, 104); this.text(name.toUpperCase(), x + nw + 26, y + 56, 50, WHITE, { font: 'Anton' }); this.text(note, x + nw + 26, y + 90, 30, note === 'SENT OFF' ? '#ff5347' : YELLOW); if (card) { c.fillStyle = note === 'SENT OFF' ? '#e01a1f' : YELLOW; c.fillRect(x + nw + w - 44, y + 20, 26, 38); }
   }
   sub(on, a, off, b, t) {
     const c = this.c, y = H - 330, x = 64, k = this.kits[t], w = 460; c.fillStyle = k.sh_; c.fillRect(x, y, 14, 132); this.c.fillStyle = 'rgba(13,13,23,.9)'; c.fillRect(x + 14, y, w, 132);
@@ -408,7 +418,7 @@ export class Stage {
   draw(q) {
     this.cur = q; const c = this.c, o = q.o, T = q.t, F = this.scale; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1;
     const card = o.png && this.cards[o.png];
-    if (card) { const z = o.zoom || 1, w = this.out.width * z, h = this.out.height * z; c.imageSmoothingQuality = 'high'; c.drawImage(card, (this.out.width - w) / 2, (this.out.height - h) / 2, w, h); c.setTransform(F, 0, 0, F, 0, 0); this.words({ cap: o.cap }, T); return this.out; }
+    if (card) { const z = o.zoom || 1, w = this.out.width * z, h = this.out.height * z; c.imageSmoothingQuality = 'high'; c.drawImage(card, (this.out.width - w) / 2, (this.out.height - h) / 2, w, h); c.setTransform(F, 0, 0, F, 0, 0); if (o.cap && o.png !== 'teams') this.caption(o.cap, o.png === 'ground' ? 190 : 0); return this.out; }
     this.look(q.c); this.world(q); c.drawImage(this.gl.domElement, 0, 0); c.setTransform(F, 0, 0, F, 0, 0); c.lineCap = c.lineJoin = 'round';
     this.lines(); const M = this.men(q), b = q.b && q.b.map(v => v / 1000), hit = q.h && q.h.map(v => v / 1000);
     if (!q.g) { this.goal(1, false, hit, q.n || 0); this.goal(-1, false, hit, q.n || 0); }

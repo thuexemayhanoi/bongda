@@ -188,6 +188,16 @@ class Reel:
         return L
 
     # ---------- the list of cuts
+    def with_ball(s, k, t, r=8.0):
+        "from when to when the ball is near slot k around t, at most 0.9 s before and 2.3 s after"
+        near = lambda x: (b := s.m.ball(x)) is not None and math.hypot(b[0] - (p := s.m.where(k, x))[0], b[1] - p[1]) < r
+        a = b = t
+        while a > t - 0.9 and near(a - 0.1):
+            a -= 0.1
+        while b < t + 2.3 and near(b + 0.1):
+            b += 0.1
+        return a, b
+
     def plan(s):
         m = s.m
         s.shots = []
@@ -204,8 +214,10 @@ class Reel:
         for q in sorted(m.mark, key=lambda q: q["t"]):
             t, k, kind = q["t"], q["k"], q["kind"]
             if kind == "skill" and t - last_close > 7.5:
-                want(2, t - 0.9, t + 2.3, cam="track", k=k)
-                last_close = t
+                a, b = s.with_ball(k, t)  # close to him only as long as the ball is there too
+                if b - a > 1.5:
+                    want(2, a, b, cam="track", k=k)
+                    last_close = t
             elif kind == "shot":
                 a, sh = q["from_"], q["shot"]
                 w = 1 if m.ball(t)[0] > 0 else -1
@@ -214,7 +226,7 @@ class Reel:
                 goal = q["out"] == "goal"
                 want(5, max(a - 0.2, sh - 1.15), t + (1.5 if goal else 1.35), cam="box", w=w)
                 if not goal:
-                    want(5, t + 1.35, t + 3.4, cam="track", k=k)
+                    want(5, t + 1.35, t + 3.4, cam="track", k=k, react=1)
                 if q["out"] == "post" or q["type"] == "disallowed":
                     want(4, t + 3.6, t + 6.4, cam="net", w=w, src=(max(a, sh - 0.55), 0.42), label="REPLAY")
                 last_close = t + 3
@@ -273,7 +285,7 @@ class Reel:
                     want(6, q["tc"] - 2.6, t + 1.0, cam="behind", k=q["k"])
                 else:
                     want(6, a, t + 1.0, cam="behind", k=q["k"])
-                want(6, t + 1.0, t + 3.05, cam="track", k=q["k"])
+                want(6, t + 1.0, t + 3.05, cam="track", k=q["k"], react=1)
         for i, (imp, a, b, k) in enumerate(sorted(P, key=lambda q: q[0])):
             a, b = max(0, fr(a)), min(s.n, fr(b))
             if b - a >= 20:
@@ -283,7 +295,7 @@ class Reel:
         hard = {fr(c + 0.049) for c in m.cuts}
         runs, a = [], 0
         for i in range(1, s.n + 1):
-            if i == s.n or T[i] != T[i - 1] or (i in hard and not s.shots[T[i]].get("src")):
+            if i == s.n or T[i] != T[i - 1] or (i in hard and not s.shots[T[i]].get("src") and s.shots[T[i]]["cam"] in LIVE):
                 runs.append([a, i, T[a]])
                 a = i
         # slivers join a neighbour, on the side where the play itself does not cut
@@ -304,6 +316,14 @@ class Reel:
                     R.pop(i)
                     continue
             i += 1
+        i = 0
+        while i < len(R):  # nothing shorter than a blink, whatever the play does
+            if R[i][1] - R[i][0] < 12 and len(R) > 1:
+                j = i + 1 if i + 1 < len(R) and (i == 0 or s.shots[R[i - 1][2]]["cam"] in LIVE) else i - 1
+                R[j] = [min(R[i][0], R[j][0]), max(R[i][1], R[j][1]), R[j][2]]
+                R.pop(i)
+            else:
+                i += 1
         keep = []
         for a, b, k in R:  # a long wide shot is broken by a closer one
             n = b - a
@@ -406,14 +426,16 @@ class Reel:
             y = max(-37.6, p[1] - gap)
             f = (1330 if c == "track" else 1500) * max(0.45, (p[1] - y) / gap)
             sx = 0.4 + 1.2 * u
-            return (p[0] + sx, y, 1.75), (p[0] + 0.5, p[1] + 2, 1.35 if c == "track" else 1.75), f, 2.2
+            lead = 0.0 if c == "face" or q.get("react") else float(np.clip(0.42 * (s.eye(t)[0] - p[0]), -2.6, 2.6))  # room on the side of the ball
+            return (p[0] + sx + 0.6 * lead, y, 1.75), (p[0] + 0.5 + lead, p[1] + 2, 1.35 if c == "track" else 1.75), f, 2.2
         if c == "box":
             w = q["w"]
             k = ease((t - (b - 2.6)) / 1.6)
             y0 = s.eye(a + 0.1 if not q.get("src") else t)[1]
             far = 1.0 if abs(y0) > 13 else 0.0
             p = lerp((40.6 - 3 * far, -12.4 - 7 * far, 1.5 + 2.2 * far), (42.0, -11.4 - 4 * far, 1.5 + 1.4 * far), e)
-            g = lerp((45.4, 0.1 - 1.5 * far, 1.9), (49.0, 0.8, 1.6), k)
+            x0 = float(np.clip(s.eye(t)[0] * w + 2.5, 36.5, 45.4)) if not far else 45.4  # with the ball first, then on to the goal
+            g = lerp((x0, 0.1 - 1.5 * far, 1.9), (49.0, 0.8, 1.6), k)
             return (p[0] * w, p[1], p[2]), (g[0] * w, g[1], g[2]), 1120, 1.8
         if c == "crowdbox":
             w = 1 if m.where(q["k"], t)[0] > 0 else -1
@@ -479,7 +501,7 @@ class Reel:
         if c == "losers":
             return (24.5 - 1.6 * u, -9.5, 1.5), (22, 1.5, 1.1), 1180, 1.8
         if c in ("cup", "end"):
-            return (3.5 - 5 * u, -13.0 + 1.5 * u, 2.3), (0, 1.0, 2.5), 1230, 1.5
+            return (3.5 - 5 * u, -13.0 + 1.5 * u, 2.3), (0, 1.0, 2.5 if c == "cup" else 3.9), 1230, 1.5
         return (0, -62, 17), (0, 0, 0), 2300, 0
 
     # ---------- who stands in front of the camera
@@ -710,6 +732,7 @@ class Reel:
         return None if q is None else s.m.ball(q["t"])
 
 
+LIVE = {"wide", "high", "follow", "track", "face", "box", "duel", "ref", "behind", "flag", "crowdbox", "party", "ready"}  # shots of the play itself
 CLOSE = {"track", "face", "duel", "ref", "box", "party", "replay_side", "behind", "flag", "bench", "coach", "follow"}
 
 
