@@ -25,6 +25,14 @@ Kênh YouTube **tiếng Anh**, tái hiện **toàn bộ các trận tranh chức
 - Chạy `python3 scripts/check_script.py <script.json>` trước khi thu. `scripts/voice.py` tự từ chối kịch bản vi phạm.
 - Giọng hiện tại là **giọng tạm**, khai báo ở `data/voices.json`. Khi chủ kênh chọn giọng chính thức, chỉ sửa file đó.
 
+## Kỹ năng cầu thủ và luật bóng đá
+
+- 55 động tác ở `engine/skills.py`, danh mục và kỹ năng theo 7 vị trí ở `data/skills.json`. Không chấm điểm kỹ năng của cầu thủ thật.
+- Kỹ thuật biểu tượng (`signature`: elastico, xoay người kiểu Cruyff, rabona...) **không gán cho cầu thủ thật trong trận thật** nếu không có nguồn. Penalty bấm bóng năm 2006 là có thật.
+- Trong `script.json`, câu mô phỏng có `skill`, `player`, `team` (máy tự gán ở `scripts/cues.py`, câu không rõ ai làm thì để trống). Bàn thắng có `skill` theo thứ tự và `foot`. `foot` là `L` chỉ khi dữ liệu ghi chân trái, còn lại là `R` theo mặc định, chưa phải dữ kiện.
+- 44 luật ở `data/laws.json`, mỗi luật có năm áp dụng và nguồn. **Luật phải đúng với năm của trận**: trước 1970 không có thẻ và không thay người, trước 1938 không có vòng cung ở vòng cấm, đến 1990 đứng ngang hàng vẫn là việt vị. Muốn thêm câu luật thì sửa file này.
+- `engine/laws.py` có 22 tín hiệu trọng tài, vị trí đứng đúng luật khi giao bóng, đá phạt, penalty, và hàm `offside()`, `faults()` để kiểm. Dựng tình huống nào thì chạy kiểm tình huống đó.
+
 ## Trạng thái
 
 - **Đã có kịch bản đủ 23 trận** ở `matches/`, dài 17 đến 29 phút. Mục lục: `matches/README.md`.
@@ -40,6 +48,8 @@ Kênh YouTube **tiếng Anh**, tái hiện **toàn bộ các trận tranh chức
 3. Thu giọng, rồi lấy độ dài thật của từng câu để căn lại. Giờ trong kịch bản là ước lượng theo tốc độ giọng tạm, lệch khoảng 3%.
    `events` trong `script.json` cho biết lúc nào có bàn, thẻ, thay người. `t` là lúc hiện trong video, `clock_t` là đúng theo đồng hồ trận.
 4. Dựng chuyển động, theo mẫu `demo/film.py`: điểm mốc (giây, x, y) cho từng cầu thủ, đường bóng, các góc máy.
+   Dùng `skills.Actor(đội, số, đường chạy, [(giây, động tác)])` để nối chạy với kỹ năng. Gọi `faults()`: tốc độ trên 10 m/s là đường chạy đòi quá nhanh, phải sửa điểm mốc.
+   `signal` trong `events` cho biết trọng tài ra dấu gì, vẽ bằng `laws.official()`. Câu có trường `law` thì chèn thẻ `cards.law(năm, tên luật)`.
 5. Xuất ảnh tĩnh các khoảnh khắc chính, xem kỹ, gửi chủ kênh duyệt. Sau đó mới render video.
 6. Chạy `python3 qa/check.py`. Phải ra `RESULT PASS`.
 
@@ -66,12 +76,16 @@ Kênh YouTube **tiếng Anh**, tái hiện **toàn bộ các trận tranh chức
 |---|---|
 | `engine/stickball.py` | Sân, bốn khán đài, khung thành, cầu thủ, áo, bóng, bảng tỷ số |
 | `engine/stadium.py` | 23 sân: hình dáng, tầng khán đài, mái, đường chạy, tháp, núi, phố xung quanh. `inside()` nhìn từ trong sân, `wide()` nhìn từ trên cao |
-| `engine/cards.py` | Thẻ sân (tên, thành phố, năm mở cửa, sức chứa) và thẻ đội hình (tên nước, áo, 11 cầu thủ, huấn luyện viên) |
+| `engine/cards.py` | Thẻ luật, thẻ sân (tên, thành phố, năm mở cửa, sức chứa) và thẻ đội hình (tên nước, áo, 11 cầu thủ, huấn luyện viên) |
+| `engine/skills.py` | 55 động tác: chuyền, sút, qua người, phòng ngự, thủ môn. `Actor` nối chạy với kỹ năng |
+| `engine/laws.py` | Tín hiệu trọng tài, thẻ, cờ, vị trí đúng luật, kiểm việt vị theo năm |
 | `engine/poses.py` | 13 tư thế dùng chung (động tác chạy tính trong `run()` của `stickball.py`) |
 | `engine/sound.py` | Tiếng khán giả, sút, lưới, còi, trống |
 | `data/finals.json` | 23 trận: tỷ số, bàn thắng, sân, màu áo, trạng thái xác minh |
 | `data/lineups.json` | Đội hình, số áo, đội trưởng, huấn luyện viên, thay người |
 | `data/stadiums.json` | Dữ kiện 23 sân, nguồn, hai câu bình luận cho mỗi sân. Sửa trực tiếp file này |
+| `data/skills.json` | Danh mục kỹ năng và kỹ năng chính của 7 vị trí |
+| `data/laws.json` | 44 luật: năm áp dụng, thẻ hiển thị, câu bình luận, nguồn |
 | `data/road.json` | Đường vào chung kết và các lần gặp trước ở World Cup. Tạo bằng `scripts/build_road.py` |
 | `data/world_cup_finals.xlsx` | Bảng tổng hợp: 23 trận, bàn thắng, thẻ, đội hình, luân lưu, áo, sân, 1.068 trận World Cup, nguồn. Tạo bằng `scripts/build_workbook.py` |
 | `matches/<năm>/` | Kịch bản từng trận: `script.md` để đọc, `script.json` để thu giọng và dựng hình |

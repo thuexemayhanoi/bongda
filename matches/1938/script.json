@@ -66,6 +66,10 @@
    "clock_t": 154.48,
    "type": "goal",
    "minute": "6",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "ITA",
    "player": "Colaussi",
    "number": null,
@@ -74,6 +78,7 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Amedeo Biavati",
+   "signal": "goal",
    "score": {
     "HUN": 0,
     "ITA": 1
@@ -84,6 +89,10 @@
    "clock_t": 174.48,
    "type": "goal",
    "minute": "8",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "HUN",
    "player": "Titkos",
    "number": null,
@@ -92,6 +101,7 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "HUN": 1,
     "ITA": 1
@@ -104,10 +114,20 @@
    "minute": "10"
   },
   {
+   "t": 234.48,
+   "clock_t": 234.48,
+   "type": "background",
+   "minute": "14"
+  },
+  {
    "t": 254.48,
    "clock_t": 254.48,
    "type": "goal",
    "minute": "16",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "ITA",
    "player": "Piola",
    "number": null,
@@ -116,16 +136,18 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Giuseppe Meazza",
+   "signal": "goal",
    "score": {
     "HUN": 1,
     "ITA": 2
    }
   },
   {
-   "t": 274.48,
-   "clock_t": 274.48,
-   "type": "background",
-   "minute": "18"
+   "t": 294.48,
+   "clock_t": 294.48,
+   "type": "law",
+   "law": "penalty_arc",
+   "minute": "20"
   },
   {
    "t": 334.48,
@@ -134,10 +156,10 @@
    "minute": "24"
   },
   {
-   "t": 354.48,
-   "clock_t": 354.48,
+   "t": 364.48,
+   "clock_t": 364.48,
    "type": "background",
-   "minute": "26"
+   "minute": "27"
   },
   {
    "t": 424.48,
@@ -150,6 +172,10 @@
    "clock_t": 444.48,
    "type": "goal",
    "minute": "35",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "ITA",
    "player": "Colaussi",
    "number": null,
@@ -158,16 +184,24 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "HUN": 1,
     "ITA": 3
    }
   },
   {
-   "t": 504.48,
-   "clock_t": 504.48,
+   "t": 484.48,
+   "clock_t": 484.48,
    "type": "background",
-   "minute": "41"
+   "minute": "39"
+  },
+  {
+   "t": 524.48,
+   "clock_t": 524.48,
+   "type": "law",
+   "law": "offside_own_half",
+   "minute": "43"
   },
   {
    "t": 566.29,
@@ -176,10 +210,10 @@
    "minute": "46"
   },
   {
-   "t": 596.29,
-   "clock_t": 596.29,
+   "t": 616.29,
+   "clock_t": 616.29,
    "type": "background",
-   "minute": "49"
+   "minute": "51"
   },
   {
    "t": 666.29,
@@ -194,16 +228,26 @@
    "minute": "58"
   },
   {
-   "t": 756.29,
-   "clock_t": 756.29,
+   "t": 736.29,
+   "clock_t": 736.29,
    "type": "background",
-   "minute": "65"
+   "minute": "63"
+  },
+  {
+   "t": 786.29,
+   "clock_t": 786.29,
+   "type": "background",
+   "minute": "68"
   },
   {
    "t": 806.29,
    "clock_t": 806.29,
    "type": "goal",
    "minute": "70",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "HUN",
    "player": "Sarosi",
    "number": null,
@@ -212,16 +256,18 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "HUN": 2,
     "ITA": 3
    }
   },
   {
-   "t": 836.29,
-   "clock_t": 836.29,
-   "type": "background",
-   "minute": "73"
+   "t": 866.29,
+   "clock_t": 866.29,
+   "type": "law",
+   "law": "corner_goal",
+   "minute": "76"
   },
   {
    "t": 906.29,
@@ -234,6 +280,10 @@
    "clock_t": 926.29,
    "type": "goal",
    "minute": "82",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "ITA",
    "player": "Piola",
    "number": null,
@@ -242,6 +292,7 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Amedeo Biavati",
+   "signal": "goal",
    "score": {
     "HUN": 2,
     "ITA": 4
@@ -477,122 +528,140 @@
   {
    "id": "l026",
    "voice": "main",
-   "start": 95.85,
-   "end": 99.33,
-   "text": "Italy from the throw-in. Serantoni has come over to help.",
-   "caption": "Italy from the throw-in. Serantoni has come over to help.",
-   "basis": "simulated"
+   "start": 96.02,
+   "end": 97.96,
+   "text": "Rava to Foni, no hurry at all.",
+   "caption": "Rava to Foni, no hurry at all.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Rava",
+   "team": "ITA"
   },
   {
    "id": "l027",
    "voice": "main",
-   "start": 99.63,
-   "end": 102.77,
-   "text": "Biavati takes three men with him, and still has it.",
-   "caption": "Biavati takes three men with him, and still has it.",
+   "start": 98.26,
+   "end": 101.12,
+   "text": "Italy want it too quickly, and it comes apart.",
+   "caption": "Italy want it too quickly, and it comes apart.",
    "basis": "simulated"
   },
   {
    "id": "l028",
-   "voice": "main",
-   "start": 103.07,
-   "end": 106.03,
-   "text": "It bounces up off his shin, and Szalay is on it.",
-   "caption": "It bounces up off his shin, and Szalay is on it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 101.42,
+   "end": 104.33,
+   "text": "The full back is dying to go forward. Let him go.",
+   "caption": "The full back is dying to go forward. Let him go.",
+   "basis": "opinion"
   },
   {
    "id": "l029",
-   "voice": "second",
-   "start": 106.33,
-   "end": 110.56,
-   "text": "Hungary are happy to sit and wait. It takes patience to break that down.",
-   "caption": "Hungary are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 105.82,
+   "end": 108.16,
+   "text": "Biro is allowed to come, so he comes.",
+   "caption": "Biro is allowed to come, so he comes.",
+   "basis": "simulated"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 112.54,
-   "end": 116.18,
-   "text": "Hungary win it in midfield, Lazar with a good strong tackle.",
-   "caption": "Hungary win it in midfield, Lazar with a good strong tackle.",
+   "start": 108.46,
+   "end": 111.6,
+   "text": "Now the pace goes up. Szalay, Sarosi, Szalay again.",
+   "caption": "Now the pace goes up. Szalay, Sarosi, Szalay again.",
    "basis": "simulated"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 116.48,
-   "end": 119.22,
-   "text": "Vincze is on his toes, waiting for this one.",
-   "caption": "Vincze is on his toes, waiting for this one.",
-   "basis": "simulated"
+   "start": 111.9,
+   "end": 116.34,
+   "text": "Rava keeps showing him the outside, and in the end there is no pitch left.",
+   "caption": "Rava keeps showing him the outside, and in the end there is no pitch left.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Rava",
+   "team": "ITA"
   },
   {
    "id": "l032",
    "voice": "main",
-   "start": 119.52,
-   "end": 122.49,
-   "text": "Andreolo throws a leg at it, and that is enough.",
-   "caption": "Andreolo throws a leg at it, and that is enough.",
-   "basis": "simulated"
+   "start": 117.75,
+   "end": 121.17,
+   "text": "Andreolo takes one touch to stop it, and one to move it.",
+   "caption": "Andreolo takes one touch to stop it, and one to move it.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Andreolo",
+   "team": "ITA"
   },
   {
    "id": "l033",
-   "voice": "second",
-   "start": 124.79,
-   "end": 128.33,
-   "text": "Watch Piola when he does not have it. He never stops moving.",
-   "caption": "Watch Piola when he does not have it. He never stops moving.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 121.47,
+   "end": 123.52,
+   "text": "Italy have five men forward now.",
+   "caption": "Italy have five men forward now.",
+   "basis": "simulated"
   },
   {
    "id": "l034",
    "voice": "main",
-   "start": 128.63,
-   "end": 130.97,
-   "text": "It breaks to Andreolo, and he is off.",
-   "caption": "It breaks to Andreolo, and he is off.",
+   "start": 123.82,
+   "end": 128.32,
+   "text": "Colaussi slips just as he goes to cross it, and Hungary are out of trouble.",
+   "caption": "Colaussi slips just as he goes to cross it, and Hungary are out of trouble.",
    "basis": "simulated"
   },
   {
    "id": "l035",
-   "voice": "main",
-   "start": 131.27,
-   "end": 134.52,
-   "text": "He looks for Biavati. Biavati has gone the other way.",
-   "caption": "He looks for Biavati. Biavati has gone the other way.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l036",
-   "voice": "main",
-   "start": 136.59,
-   "end": 139.78,
-   "text": "Hungary have numbers back, and Biro starts them off.",
-   "caption": "Hungary have numbers back, and Biro starts them off.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l037",
-   "voice": "main",
-   "start": 140.08,
-   "end": 144.24,
-   "text": "He cannot find a way through, and Hungary turn round and start again.",
-   "caption": "He cannot find a way through, and Hungary turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l038",
    "voice": "second",
-   "start": 144.54,
-   "end": 148.25,
-   "text": "Szucs saw it. Good players see it. The very good ones play it.",
-   "caption": "Szucs saw it. Good players see it. The very good ones play it.",
+   "start": 128.62,
+   "end": 132.05,
+   "text": "That is a leather ball. Heading it is a brave thing to do.",
+   "caption": "That is a leather ball. Heading it is a brave thing to do.",
    "basis": "opinion"
   },
   {
+   "id": "l036",
+   "voice": "second",
+   "start": 133.56,
+   "end": 136.99,
+   "text": "Hungary play as if they have all afternoon to find the gap.",
+   "caption": "Hungary play as if they have all afternoon to find the gap.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l037",
+   "voice": "second",
+   "start": 139.24,
+   "end": 142.84,
+   "text": "Szucs is pointing where he wants it. He is the boss in there.",
+   "caption": "Szucs is pointing where he wants it. He is the boss in there.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l038",
+   "voice": "main",
+   "start": 143.14,
+   "end": 145.02,
+   "text": "Hungary again. Szalay has it.",
+   "caption": "Hungary again. Szalay has it.",
+   "basis": "simulated"
+  },
+  {
    "id": "l039",
+   "voice": "main",
+   "start": 145.32,
+   "end": 147.61,
+   "text": "Nothing there for Hungary this time.",
+   "caption": "Nothing there for Hungary this time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l040",
    "voice": "main",
    "start": 150.41,
    "end": 153.83,
@@ -601,7 +670,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l040",
+   "id": "l041",
    "voice": "main",
    "start": 154.58,
    "end": 157.32,
@@ -610,7 +679,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l041",
+   "id": "l042",
    "voice": "second",
    "start": 157.67,
    "end": 161.09,
@@ -619,7 +688,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l042",
+   "id": "l043",
    "voice": "main",
    "start": 161.44,
    "end": 164.75,
@@ -628,7 +697,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l043",
+   "id": "l044",
    "voice": "second",
    "start": 165.1,
    "end": 168.53,
@@ -637,7 +706,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l044",
+   "id": "l045",
    "voice": "main",
    "start": 170.92,
    "end": 173.83,
@@ -646,7 +715,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l045",
+   "id": "l046",
    "voice": "main",
    "start": 174.58,
    "end": 177.21,
@@ -655,7 +724,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l046",
+   "id": "l047",
    "voice": "second",
    "start": 177.56,
    "end": 180.18,
@@ -664,7 +733,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l047",
+   "id": "l048",
    "voice": "main",
    "start": 180.53,
    "end": 183.33,
@@ -673,7 +742,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l048",
+   "id": "l049",
    "voice": "second",
    "start": 183.68,
    "end": 187.85,
@@ -682,115 +751,125 @@
    "basis": "opinion"
   },
   {
-   "id": "l049",
+   "id": "l050",
    "voice": "second",
    "start": 194.18,
-   "end": 197.15,
-   "text": "First meeting at a World Cup for Hungary and Italy.",
-   "caption": "First meeting at a World Cup for Hungary and Italy.",
+   "end": 197.84,
+   "text": "Hungary and Italy have waited until now to meet at a World Cup.",
+   "caption": "Hungary and Italy have waited until now to meet at a World Cup.",
    "basis": "sourced"
   },
   {
-   "id": "l050",
-   "voice": "second",
-   "start": 200.01,
-   "end": 204.41,
-   "text": "You can see it in how they pass. One goal, and everything feels different.",
-   "caption": "You can see it in how they pass. One goal, and everything feels different.",
-   "basis": "opinion"
-  },
-  {
    "id": "l051",
-   "voice": "main",
-   "start": 204.71,
-   "end": 207.79,
-   "text": "Nicely stepped in by Rava, and Italy have it back.",
-   "caption": "Nicely stepped in by Rava, and Italy have it back.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 201.56,
+   "end": 204.58,
+   "text": "Polgar against Biavati. I could watch that all day.",
+   "caption": "Polgar against Biavati. I could watch that all day.",
+   "basis": "opinion"
   },
   {
    "id": "l052",
    "voice": "main",
-   "start": 208.09,
-   "end": 211.23,
-   "text": "Biro stays on his feet, and that is why he wins it.",
-   "caption": "Biro stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
+   "start": 204.88,
+   "end": 206.83,
+   "text": "Olivieri rolls it out to Rava.",
+   "caption": "Olivieri rolls it out to Rava.",
+   "basis": "simulated",
+   "skill": "gk_roll",
+   "player": "Olivieri",
+   "team": "ITA"
   },
   {
    "id": "l053",
    "voice": "main",
-   "start": 213.76,
-   "end": 217.35,
-   "text": "Back it goes to Szabo, and he starts the whole thing again.",
-   "caption": "Back it goes to Szabo, and he starts the whole thing again.",
-   "basis": "simulated"
+   "start": 207.13,
+   "end": 209.24,
+   "text": "But Polgar reads it and steps in.",
+   "caption": "But Polgar reads it and steps in.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Polgar",
+   "team": "HUN"
   },
   {
    "id": "l054",
    "voice": "main",
-   "start": 217.65,
-   "end": 221.92,
-   "text": "Sarosi slips just as he goes to cross it, and Italy are out of trouble.",
-   "caption": "Sarosi slips just as he goes to cross it, and Italy are out of trouble.",
-   "basis": "simulated"
+   "start": 212.06,
+   "end": 214.97,
+   "text": "Polgar goes past Biavati as if he is not there.",
+   "caption": "Polgar goes past Biavati as if he is not there.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Polgar",
+   "team": "HUN"
   },
   {
    "id": "l055",
-   "voice": "second",
-   "start": 222.22,
-   "end": 225.13,
-   "text": "Clever. He used his body before he used his foot.",
-   "caption": "Clever. He used his body before he used his foot.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 215.27,
+   "end": 218.07,
+   "text": "Vincze knocks it past Rava, and it is a race.",
+   "caption": "Vincze knocks it past Rava, and it is a race.",
+   "basis": "simulated"
   },
   {
    "id": "l056",
-   "voice": "second",
-   "start": 228.14,
-   "end": 231.68,
-   "text": "You can tell a lot from the first tackles. Nobody is hiding.",
-   "caption": "You can tell a lot from the first tackles. Nobody is hiding.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 218.37,
+   "end": 221.5,
+   "text": "He looks for Vincze. Vincze has gone the other way.",
+   "caption": "He looks for Vincze. Vincze has gone the other way.",
+   "basis": "simulated",
+   "skill": "scan"
   },
   {
    "id": "l057",
    "voice": "main",
-   "start": 233.22,
-   "end": 236.01,
-   "text": "Rava hooks it over his shoulder to Locatelli.",
-   "caption": "Rava hooks it over his shoulder to Locatelli.",
+   "start": 223.04,
+   "end": 224.81,
+   "text": "Locatelli speeds it all up.",
+   "caption": "Locatelli speeds it all up.",
    "basis": "simulated"
   },
   {
    "id": "l058",
    "voice": "main",
-   "start": 236.31,
-   "end": 238.88,
-   "text": "Hungary win it, and now it is their turn.",
-   "caption": "Hungary win it, and now it is their turn.",
+   "start": 225.11,
+   "end": 228.36,
+   "text": "The defenders squeeze up, and there is nowhere to go.",
+   "caption": "The defenders squeeze up, and there is nowhere to go.",
    "basis": "simulated"
   },
   {
    "id": "l059",
    "voice": "second",
-   "start": 239.18,
-   "end": 240.84,
+   "start": 228.66,
+   "end": 230.32,
    "text": "It is still finely balanced.",
    "caption": "It is still finely balanced.",
    "basis": "opinion"
   },
   {
    "id": "l060",
-   "voice": "second",
-   "start": 242.54,
-   "end": 246.49,
-   "text": "I would love to hear what Alfred Schaffer says to them at the break.",
-   "caption": "I would love to hear what Alfred Schaffer says to them at the break.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 234.18,
+   "end": 240.61,
+   "text": "The ground is out in Colombes, just outside Paris. The city gets the headline, and the suburb gets the match.",
+   "caption": "The ground is out in Colombes, just outside Paris. The city gets the headline, and the suburb gets the match.",
+   "basis": "sourced"
   },
   {
    "id": "l061",
+   "voice": "second",
+   "start": 243.95,
+   "end": 248.06,
+   "text": "Vincze is pulling them all over the place, and somebody should use it.",
+   "caption": "Vincze is pulling them all over the place, and somebody should use it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l062",
    "voice": "main",
    "start": 250.86,
    "end": 253.83,
@@ -799,7 +878,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l062",
+   "id": "l063",
    "voice": "main",
    "start": 254.58,
    "end": 257.38,
@@ -808,7 +887,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l063",
+   "id": "l064",
    "voice": "second",
    "start": 257.73,
    "end": 261.55,
@@ -817,7 +896,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l064",
+   "id": "l065",
    "voice": "main",
    "start": 261.9,
    "end": 265.26,
@@ -826,7 +905,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l065",
+   "id": "l066",
    "voice": "second",
    "start": 265.61,
    "end": 269.61,
@@ -835,106 +914,125 @@
    "basis": "opinion"
   },
   {
-   "id": "l066",
-   "voice": "main",
-   "start": 274.18,
-   "end": 280.61,
-   "text": "The ground is out in Colombes, just outside Paris. The city gets the headline, and the suburb gets the match.",
-   "caption": "The ground is out in Colombes, just outside Paris. The city gets the headline, and the suburb gets the match.",
-   "basis": "sourced"
-  },
-  {
    "id": "l067",
-   "voice": "main",
-   "start": 284.34,
-   "end": 287.2,
-   "text": "Szabo goes long this time, looking for Titkos.",
-   "caption": "Szabo goes long this time, looking for Titkos.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 272.6,
+   "end": 276.25,
+   "text": "The best pass is often the simple one, played a second sooner.",
+   "caption": "The best pass is often the simple one, played a second sooner.",
+   "basis": "opinion"
   },
   {
    "id": "l068",
    "voice": "main",
-   "start": 287.5,
-   "end": 291.71,
-   "text": "There were three to choose from, and he picked the one who was marked.",
-   "caption": "There were three to choose from, and he picked the one who was marked.",
-   "basis": "simulated"
+   "start": 278.76,
+   "end": 280.7,
+   "text": "Biro plays it short to Szalay.",
+   "caption": "Biro plays it short to Szalay.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Biro",
+   "team": "HUN"
   },
   {
    "id": "l069",
-   "voice": "second",
-   "start": 292.01,
-   "end": 294.7,
-   "text": "Hungary are still in this, all the way in it.",
-   "caption": "Hungary are still in this, all the way in it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 281.0,
+   "end": 284.08,
+   "text": "Vincze takes it on his chest with Foni behind him.",
+   "caption": "Vincze takes it on his chest with Foni behind him.",
+   "basis": "simulated",
+   "skill": "chest_control",
+   "player": "Vincze",
+   "team": "HUN"
   },
   {
    "id": "l070",
-   "voice": "second",
-   "start": 296.85,
-   "end": 298.8,
-   "text": "It is a game of small spaces now.",
-   "caption": "It is a game of small spaces now.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 284.38,
+   "end": 287.18,
+   "text": "The ball skids away from him and out of play.",
+   "caption": "The ball skids away from him and out of play.",
+   "basis": "simulated"
   },
   {
    "id": "l071",
    "voice": "second",
-   "start": 300.27,
-   "end": 304.22,
-   "text": "A match like this one, Capdeville needs good legs and a thick skin.",
-   "caption": "A match like this one, Capdeville needs good legs and a thick skin.",
-   "basis": "opinion"
+   "start": 294.18,
+   "end": 302.46,
+   "text": "See the curved line on the edge of the penalty area? That is new. It came in only last year, and it keeps everybody ten yards from a penalty.",
+   "caption": "See the curved line on the edge of the penalty area? That is new. It came in only last year, and it keeps everybody ten yards from a penalty.",
+   "basis": "sourced",
+   "law": "penalty_arc"
   },
   {
    "id": "l072",
    "voice": "main",
-   "start": 305.87,
-   "end": 309.74,
-   "text": "Foni to Locatelli. Locatelli to Rava. Italy are happy with that.",
-   "caption": "Foni to Locatelli. Locatelli to Rava. Italy are happy with that.",
+   "start": 306.14,
+   "end": 308.93,
+   "text": "Piola drifts inside and nobody goes with him.",
+   "caption": "Piola drifts inside and nobody goes with him.",
    "basis": "simulated"
   },
   {
    "id": "l073",
    "voice": "main",
-   "start": 310.04,
-   "end": 312.67,
-   "text": "Wide now, to Ferrari, and he has got room.",
-   "caption": "Wide now, to Ferrari, and he has got room.",
-   "basis": "simulated"
+   "start": 309.23,
+   "end": 312.26,
+   "text": "Szucs arrives like a train, and he gets the ball.",
+   "caption": "Szucs arrives like a train, and he gets the ball.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Szucs",
+   "team": "HUN"
   },
   {
    "id": "l074",
-   "voice": "main",
-   "start": 312.97,
-   "end": 316.22,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 312.56,
+   "end": 316.21,
+   "text": "How do Hungary react? The next ten minutes will tell us a lot.",
+   "caption": "How do Hungary react? The next ten minutes will tell us a lot.",
+   "basis": "opinion"
   },
   {
    "id": "l075",
-   "voice": "second",
-   "start": 318.45,
-   "end": 322.51,
-   "text": "Give Titkos half a yard, and you know what happens. We have seen it.",
-   "caption": "Give Titkos half a yard, and you know what happens. We have seen it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 318.16,
+   "end": 320.62,
+   "text": "Biro drives it along the ground to Sas.",
+   "caption": "Biro drives it along the ground to Sas.",
+   "basis": "simulated"
   },
   {
    "id": "l076",
-   "voice": "second",
-   "start": 325.11,
-   "end": 328.82,
-   "text": "Sas has tried the outside. I think he will try the inside next.",
-   "caption": "Sas has tried the outside. I think he will try the inside next.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 320.92,
+   "end": 323.71,
+   "text": "Titkos lets it run too far, and Foni mops up.",
+   "caption": "Titkos lets it run too far, and Foni mops up.",
+   "basis": "simulated"
   },
   {
    "id": "l077",
+   "voice": "second",
+   "start": 324.01,
+   "end": 326.64,
+   "text": "Hungary do not need to panic. There is time.",
+   "caption": "Hungary do not need to panic. There is time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l078",
+   "voice": "second",
+   "start": 328.46,
+   "end": 333.49,
+   "text": "You learn a lot about a player when he does not have the ball. Look at Szalay working.",
+   "caption": "You learn a lot about a player when he does not have the ball. Look at Szalay working.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l079",
    "voice": "main",
    "start": 334.18,
    "end": 339.47,
@@ -943,196 +1041,224 @@
    "basis": "sourced"
   },
   {
-   "id": "l078",
-   "voice": "main",
-   "start": 342.37,
-   "end": 346.7,
-   "text": "Hungary break up the play, and it is Szalay who comes out with the ball.",
-   "caption": "Hungary break up the play, and it is Szalay who comes out with the ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l079",
-   "voice": "main",
-   "start": 347.0,
-   "end": 349.57,
-   "text": "Vincze cushions it, first time, to Szucs.",
-   "caption": "Vincze cushions it, first time, to Szucs.",
-   "basis": "simulated"
-  },
-  {
    "id": "l080",
-   "voice": "main",
-   "start": 349.87,
-   "end": 352.78,
-   "text": "And that is the end of that. Rava, up and away.",
-   "caption": "And that is the end of that. Rava, up and away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l081",
    "voice": "second",
-   "start": 354.18,
-   "end": 358.87,
-   "text": "In the quarter-final it was Switzerland, and Hungary won it by two goals to nil.",
-   "caption": "In the quarter-final it was Switzerland, and Hungary won it by two goals to nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l082",
-   "voice": "main",
-   "start": 362.78,
-   "end": 366.2,
-   "text": "Olivieri looks long, thinks again, and gives it to Foni.",
-   "caption": "Olivieri looks long, thinks again, and gives it to Foni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l083",
-   "voice": "main",
-   "start": 366.5,
-   "end": 368.96,
-   "text": "Colaussi backs into Biro, and keeps it.",
-   "caption": "Colaussi backs into Biro, and keeps it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l084",
-   "voice": "main",
-   "start": 369.26,
-   "end": 372.22,
-   "text": "Hungary have everybody back. There is no way in.",
-   "caption": "Hungary have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l085",
-   "voice": "second",
-   "start": 375.0,
-   "end": 378.54,
-   "text": "Look at the shape of Italy. Two lines, very close together.",
-   "caption": "Look at the shape of Italy. Two lines, very close together.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l086",
-   "voice": "main",
-   "start": 381.59,
-   "end": 383.48,
-   "text": "Biro plays it short to Szucs.",
-   "caption": "Biro plays it short to Szucs.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l087",
-   "voice": "main",
-   "start": 383.78,
-   "end": 387.03,
-   "text": "A dummy from Szucs, and Locatelli goes the wrong way.",
-   "caption": "A dummy from Szucs, and Locatelli goes the wrong way.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l088",
-   "voice": "main",
-   "start": 387.33,
-   "end": 390.29,
-   "text": "Smothered. Locatelli and Foni, one on each side.",
-   "caption": "Smothered. Locatelli and Foni, one on each side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l089",
-   "voice": "second",
-   "start": 390.59,
-   "end": 395.45,
-   "text": "It is a dangerous lead, one goal. You do not know whether to attack or to hold on.",
-   "caption": "It is a dangerous lead, one goal. You do not know whether to attack or to hold on.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l090",
-   "voice": "second",
-   "start": 397.08,
-   "end": 400.33,
+   "start": 342.15,
+   "end": 345.41,
    "text": "Hungary have not lost their heads. That is a good sign.",
    "caption": "Hungary have not lost their heads. That is a good sign.",
    "basis": "opinion"
   },
   {
-   "id": "l091",
+   "id": "l081",
+   "voice": "second",
+   "start": 346.85,
+   "end": 350.62,
+   "text": "Capdeville has the best view in the ground, and the hardest job.",
+   "caption": "Capdeville has the best view in the ground, and the hardest job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l082",
    "voice": "main",
-   "start": 402.29,
-   "end": 404.46,
-   "text": "Rava looks up, and he has options.",
-   "caption": "Rava looks up, and he has options.",
+   "start": 350.92,
+   "end": 353.44,
+   "text": "Rava brings it out of defence for Italy.",
+   "caption": "Rava brings it out of defence for Italy.",
    "basis": "simulated"
+  },
+  {
+   "id": "l083",
+   "voice": "main",
+   "start": 353.74,
+   "end": 356.47,
+   "text": "Smothered. Lazar and Biro, one on each side.",
+   "caption": "Smothered. Lazar and Biro, one on each side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l084",
+   "voice": "second",
+   "start": 364.18,
+   "end": 368.87,
+   "text": "In the quarter-final it was Switzerland, and Hungary won it by two goals to nil.",
+   "caption": "In the quarter-final it was Switzerland, and Hungary won it by two goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l085",
+   "voice": "main",
+   "start": 372.78,
+   "end": 375.63,
+   "text": "Up in the air, and Szucs gets above Locatelli.",
+   "caption": "Up in the air, and Szucs gets above Locatelli.",
+   "basis": "simulated",
+   "skill": "header"
+  },
+  {
+   "id": "l086",
+   "voice": "main",
+   "start": 375.93,
+   "end": 377.37,
+   "text": "Titkos takes on Foni.",
+   "caption": "Titkos takes on Foni.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Titkos",
+   "team": "HUN"
+  },
+  {
+   "id": "l087",
+   "voice": "main",
+   "start": 377.67,
+   "end": 381.26,
+   "text": "Foni takes no chances, and it goes back where it came from.",
+   "caption": "Foni takes no chances, and it goes back where it came from.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Foni",
+   "team": "ITA"
+  },
+  {
+   "id": "l088",
+   "voice": "main",
+   "start": 383.51,
+   "end": 386.31,
+   "text": "Collected by Rava, just outside his own area.",
+   "caption": "Collected by Rava, just outside his own area.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Rava",
+   "team": "ITA"
+  },
+  {
+   "id": "l089",
+   "voice": "main",
+   "start": 386.61,
+   "end": 389.52,
+   "text": "Piola turns Polgar one way, and goes the other.",
+   "caption": "Piola turns Polgar one way, and goes the other.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Piola",
+   "team": "ITA"
+  },
+  {
+   "id": "l090",
+   "voice": "main",
+   "start": 389.82,
+   "end": 392.56,
+   "text": "Polgar wins the header, and he wins it well.",
+   "caption": "Polgar wins the header, and he wins it well.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Polgar",
+   "team": "HUN"
+  },
+  {
+   "id": "l091",
+   "voice": "second",
+   "start": 392.86,
+   "end": 395.77,
+   "text": "Locatelli does not run much. He does not have to.",
+   "caption": "Locatelli does not run much. He does not have to.",
+   "basis": "opinion"
   },
   {
    "id": "l092",
    "voice": "main",
-   "start": 404.76,
-   "end": 408.07,
-   "text": "Piola pulls out to the left, and Polgar has to follow.",
-   "caption": "Piola pulls out to the left, and Polgar has to follow.",
+   "start": 397.7,
+   "end": 401.18,
+   "text": "Lazar takes the throw himself, and gets it straight back.",
+   "caption": "Lazar takes the throw himself, and gets it straight back.",
    "basis": "simulated"
   },
   {
    "id": "l093",
    "voice": "main",
-   "start": 408.37,
-   "end": 411.11,
-   "text": "Polgar leaves a leg there, just long enough.",
-   "caption": "Polgar leaves a leg there, just long enough.",
+   "start": 401.48,
+   "end": 403.59,
+   "text": "One-two between Szucs and Vincze.",
+   "caption": "One-two between Szucs and Vincze.",
    "basis": "simulated"
   },
   {
    "id": "l094",
-   "voice": "second",
-   "start": 411.41,
-   "end": 415.69,
-   "text": "Hungary are narrow, very narrow. Ferrari should have chalk on his boots.",
-   "caption": "Hungary are narrow, very narrow. Ferrari should have chalk on his boots.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 403.89,
+   "end": 406.63,
+   "text": "Foni was favourite for that, and he gets it.",
+   "caption": "Foni was favourite for that, and he gets it.",
+   "basis": "simulated"
   },
   {
    "id": "l095",
-   "voice": "second",
-   "start": 418.57,
-   "end": 422.85,
-   "text": "That is a run for the team. Nobody passes to him, and he does it anyway.",
-   "caption": "That is a run for the team. Nobody passes to him, and he does it anyway.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 408.57,
+   "end": 411.43,
+   "text": "Locatelli takes it from Foni, and off they go.",
+   "caption": "Locatelli takes it from Foni, and off they go.",
+   "basis": "simulated"
   },
   {
    "id": "l096",
    "voice": "main",
-   "start": 424.18,
-   "end": 427.66,
-   "text": "Italy beat Brazil in the semi-final, by two goals to one.",
-   "caption": "Italy beat Brazil in the semi-final, by two goals to one.",
-   "basis": "sourced"
+   "start": 411.73,
+   "end": 414.75,
+   "text": "Locatelli lifts it over one man, down to Ferrari.",
+   "caption": "Locatelli lifts it over one man, down to Ferrari.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Locatelli",
+   "team": "ITA"
   },
   {
    "id": "l097",
-   "voice": "second",
-   "start": 431.14,
-   "end": 433.76,
-   "text": "That is good covering. One goes, one stays.",
-   "caption": "That is good covering. One goes, one stays.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 415.05,
+   "end": 419.04,
+   "text": "He tries to walk it through Biro. You do not walk it through Biro.",
+   "caption": "He tries to walk it through Biro. You do not walk it through Biro.",
+   "basis": "simulated"
   },
   {
    "id": "l098",
    "voice": "second",
-   "start": 436.47,
-   "end": 440.64,
-   "text": "Biro is more of a midfielder than a defender when Hungary have the ball.",
-   "caption": "Biro is more of a midfielder than a defender when Hungary have the ball.",
+   "start": 419.34,
+   "end": 423.45,
+   "text": "Simple football is the hardest football. Serantoni makes it look easy.",
+   "caption": "Simple football is the hardest football. Serantoni makes it look easy.",
    "basis": "opinion"
   },
   {
    "id": "l099",
+   "voice": "main",
+   "start": 424.18,
+   "end": 427.71,
+   "text": "Italy have scored seven on the way here, and let in three.",
+   "caption": "Italy have scored seven on the way here, and let in three.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l100",
+   "voice": "second",
+   "start": 431.47,
+   "end": 434.16,
+   "text": "Hungary are still in this, all the way in it.",
+   "caption": "Hungary are still in this, all the way in it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l101",
+   "voice": "second",
+   "start": 436.32,
+   "end": 441.17,
+   "text": "It is a dangerous lead, one goal. You do not know whether to attack or to hold on.",
+   "caption": "It is a dangerous lead, one goal. You do not know whether to attack or to hold on.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l102",
    "voice": "main",
    "start": 441.89,
    "end": 443.83,
@@ -1141,7 +1267,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l100",
+   "id": "l103",
    "voice": "main",
    "start": 444.58,
    "end": 447.15,
@@ -1150,7 +1276,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l101",
+   "id": "l104",
    "voice": "second",
    "start": 447.5,
    "end": 452.24,
@@ -1159,7 +1285,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l102",
+   "id": "l105",
    "voice": "main",
    "start": 452.59,
    "end": 456.41,
@@ -1168,7 +1294,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l103",
+   "id": "l106",
    "voice": "second",
    "start": 456.76,
    "end": 460.81,
@@ -1177,169 +1303,161 @@
    "basis": "opinion"
   },
   {
-   "id": "l104",
-   "voice": "second",
-   "start": 463.48,
-   "end": 468.28,
-   "text": "They are going to have to go round Italy, because they are not going through them.",
-   "caption": "They are going to have to go round Italy, because they are not going through them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l105",
-   "voice": "second",
-   "start": 469.86,
-   "end": 473.57,
-   "text": "A good defender makes you do what he wants. Rava is doing that.",
-   "caption": "A good defender makes you do what he wants. Rava is doing that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l106",
-   "voice": "main",
-   "start": 473.87,
-   "end": 476.72,
-   "text": "A header from Polgar, and it drops for Szalay.",
-   "caption": "A header from Polgar, and it drops for Szalay.",
-   "basis": "simulated"
-  },
-  {
    "id": "l107",
-   "voice": "main",
-   "start": 477.02,
-   "end": 479.31,
-   "text": "Nothing there for Hungary this time.",
-   "caption": "Nothing there for Hungary this time.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 463.75,
+   "end": 468.15,
+   "text": "There, see that? Locatelli lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Locatelli lets him have the ball and takes away the pass.",
+   "basis": "opinion"
   },
   {
    "id": "l108",
-   "voice": "second",
-   "start": 480.66,
-   "end": 484.32,
-   "text": "How do Hungary react? The next ten minutes will tell us a lot.",
-   "caption": "How do Hungary react? The next ten minutes will tell us a lot.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 470.86,
+   "end": 473.21,
+   "text": "Zsengeller takes it on the half turn.",
+   "caption": "Zsengeller takes it on the half turn.",
+   "basis": "simulated",
+   "skill": "half_turn",
+   "player": "Zsengeller",
+   "team": "HUN"
   },
   {
    "id": "l109",
-   "voice": "second",
-   "start": 486.08,
-   "end": 489.06,
-   "text": "Italy look a different team with a goal in the bag.",
-   "caption": "Italy look a different team with a goal in the bag.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l110",
-   "voice": "second",
-   "start": 491.65,
-   "end": 496.06,
-   "text": "I like how Locatelli always knows where he is going before the ball arrives.",
-   "caption": "I like how Locatelli always knows where he is going before the ball arrives.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l111",
    "voice": "main",
-   "start": 496.36,
-   "end": 499.21,
-   "text": "Won back by Locatelli, and Italy can go again.",
-   "caption": "Won back by Locatelli, and Italy can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l112",
-   "voice": "main",
-   "start": 499.51,
-   "end": 502.02,
-   "text": "Szucs was there again. He is everywhere.",
-   "caption": "Szucs was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l113",
-   "voice": "second",
-   "start": 504.18,
-   "end": 507.78,
-   "text": "Two teams, and not one defeat between them at this World Cup.",
-   "caption": "Two teams, and not one defeat between them at this World Cup.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l114",
-   "voice": "main",
-   "start": 510.8,
-   "end": 513.2,
-   "text": "Szucs picks up the pieces for Hungary.",
-   "caption": "Szucs picks up the pieces for Hungary.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l115",
-   "voice": "main",
-   "start": 513.5,
-   "end": 516.36,
-   "text": "Szucs picks out Zsengeller, forty metres away.",
-   "caption": "Szucs picks out Zsengeller, forty metres away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l116",
-   "voice": "main",
-   "start": 516.66,
-   "end": 519.62,
+   "start": 473.51,
+   "end": 476.47,
    "text": "Good idea. The pass was not as good as the idea.",
    "caption": "Good idea. The pass was not as good as the idea.",
    "basis": "simulated"
   },
   {
-   "id": "l117",
+   "id": "l110",
+   "voice": "second",
+   "start": 476.77,
+   "end": 479.74,
+   "text": "Italy look a different team with a goal in the bag.",
+   "caption": "Italy look a different team with a goal in the bag.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l111",
+   "voice": "second",
+   "start": 484.18,
+   "end": 489.72,
+   "text": "First match of this World Cup for Hungary, they beat the Dutch East Indies by six goals to nil.",
+   "caption": "First match of this World Cup for Hungary, they beat the Dutch East Indies by six goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l112",
+   "voice": "second",
+   "start": 492.97,
+   "end": 495.6,
+   "text": "That is good covering. One goes, one stays.",
+   "caption": "That is good covering. One goes, one stays.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l113",
+   "voice": "second",
+   "start": 497.18,
+   "end": 500.55,
+   "text": "Watch the goalkeeper's position. He is almost a defender.",
+   "caption": "Watch the goalkeeper's position. He is almost a defender.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l114",
    "voice": "main",
-   "start": 522.27,
-   "end": 525.18,
-   "text": "Up in the air, and Serantoni gets above Szalay.",
-   "caption": "Up in the air, and Serantoni gets above Szalay.",
+   "start": 500.85,
+   "end": 503.7,
+   "text": "Rava reads the long ball and gets there first.",
+   "caption": "Rava reads the long ball and gets there first.",
    "basis": "simulated"
+  },
+  {
+   "id": "l115",
+   "voice": "main",
+   "start": 504.0,
+   "end": 507.08,
+   "text": "Almost. Szalay got the very end of his boot to it.",
+   "caption": "Almost. Szalay got the very end of his boot to it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l116",
+   "voice": "second",
+   "start": 508.43,
+   "end": 512.2,
+   "text": "Italy have the goal, and now they can wait and hit on the break.",
+   "caption": "Italy have the goal, and now they can wait and hit on the break.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l117",
+   "voice": "second",
+   "start": 513.97,
+   "end": 517.0,
+   "text": "Polgar has a lovely left foot, or a very lucky one.",
+   "caption": "Polgar has a lovely left foot, or a very lucky one.",
+   "basis": "opinion"
   },
   {
    "id": "l118",
-   "voice": "main",
-   "start": 525.48,
-   "end": 527.71,
-   "text": "Italy keep coming. Serantoni again.",
-   "caption": "Italy keep coming. Serantoni again.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 518.8,
+   "end": 522.97,
+   "text": "I like how Szucs always knows where he is going before the ball arrives.",
+   "caption": "I like how Szucs always knows where he is going before the ball arrives.",
+   "basis": "opinion"
   },
   {
    "id": "l119",
-   "voice": "main",
-   "start": 528.01,
-   "end": 532.0,
-   "text": "He tries to walk it through Biro. You do not walk it through Biro.",
-   "caption": "He tries to walk it through Biro. You do not walk it through Biro.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 524.18,
+   "end": 530.01,
+   "text": "You can never be offside in your own half. That is why some forwards wait right on the halfway line.",
+   "caption": "You can never be offside in your own half. That is why some forwards wait right on the halfway line.",
+   "basis": "sourced",
+   "law": "offside_own_half"
   },
   {
    "id": "l120",
-   "voice": "second",
-   "start": 533.57,
-   "end": 537.57,
-   "text": "Hungary are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "Hungary are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 532.4,
+   "end": 534.46,
+   "text": "Polgar, on the ball for Hungary.",
+   "caption": "Polgar, on the ball for Hungary.",
+   "basis": "simulated"
   },
   {
    "id": "l121",
-   "voice": "second",
-   "start": 538.92,
-   "end": 541.89,
-   "text": "It is all very neat. Now somebody has to be brave.",
-   "caption": "It is all very neat. Now somebody has to be brave.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 534.76,
+   "end": 536.93,
+   "text": "Sas backs into Rava, and keeps it.",
+   "caption": "Sas backs into Rava, and keeps it.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Sas",
+   "team": "HUN"
   },
   {
    "id": "l122",
+   "voice": "main",
+   "start": 537.23,
+   "end": 540.48,
+   "text": "Too close to Rava, and he does not need asking twice.",
+   "caption": "Too close to Rava, and he does not need asking twice.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Rava",
+   "team": "ITA"
+  },
+  {
+   "id": "l123",
    "voice": "main",
    "start": 544.48,
    "end": 547.96,
@@ -1348,7 +1466,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l123",
+   "id": "l124",
    "voice": "second",
    "start": 548.31,
    "end": 551.91,
@@ -1357,7 +1475,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l124",
+   "id": "l125",
    "voice": "main",
    "start": 553.46,
    "end": 555.34,
@@ -1366,16 +1484,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l125",
+   "id": "l126",
    "voice": "second",
-   "start": 558.22,
-   "end": 561.54,
-   "text": "I think Zsengeller is one good touch away from something.",
-   "caption": "I think Zsengeller is one good touch away from something.",
+   "start": 557.98,
+   "end": 562.84,
+   "text": "Look how early Serantoni turns his head. He has the picture before he has the ball.",
+   "caption": "Look how early Serantoni turns his head. He has the picture before he has the ball.",
    "basis": "opinion"
   },
   {
-   "id": "l126",
+   "id": "l127",
    "voice": "second",
    "start": 565.99,
    "end": 571.25,
@@ -1384,223 +1502,228 @@
    "basis": "sourced"
   },
   {
-   "id": "l127",
-   "voice": "second",
-   "start": 575.77,
-   "end": 580.17,
-   "text": "When Lazar has it, everybody else starts to run. That tells you something.",
-   "caption": "When Lazar has it, everybody else starts to run. That tells you something.",
-   "basis": "opinion"
-  },
-  {
    "id": "l128",
-   "voice": "main",
-   "start": 581.54,
-   "end": 583.66,
-   "text": "Ball over the top for Zsengeller.",
-   "caption": "Ball over the top for Zsengeller.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 574.63,
+   "end": 578.8,
+   "text": "They are doubling up on Ferrari every time he gets it. That is respect.",
+   "caption": "They are doubling up on Ferrari every time he gets it. That is respect.",
+   "basis": "opinion"
   },
   {
    "id": "l129",
    "voice": "main",
-   "start": 583.96,
-   "end": 586.92,
-   "text": "Hungary want it too quickly, and it comes apart.",
-   "caption": "Hungary want it too quickly, and it comes apart.",
-   "basis": "simulated"
+   "start": 580.7,
+   "end": 583.61,
+   "text": "Back to Serantoni, and he tries the other side.",
+   "caption": "Back to Serantoni, and he tries the other side.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l130",
-   "voice": "second",
-   "start": 587.22,
-   "end": 591.51,
-   "text": "Zsengeller and Titkos are too close together. One man can mark them both.",
-   "caption": "Zsengeller and Titkos are too close together. One man can mark them both.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 583.91,
+   "end": 586.87,
+   "text": "It is a yard behind Ferrari, and he has to stop.",
+   "caption": "It is a yard behind Ferrari, and he has to stop.",
+   "basis": "simulated"
   },
   {
    "id": "l131",
-   "voice": "main",
-   "start": 595.99,
-   "end": 599.64,
-   "text": "It began well for Italy. Norway, beaten by two goals to one.",
-   "caption": "It began well for Italy. Norway, beaten by two goals to one.",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 587.17,
+   "end": 592.14,
+   "text": "You see how Ferrari looks over his shoulder? He knows where Polgar is, all the time.",
+   "caption": "You see how Ferrari looks over his shoulder? He knows where Polgar is, all the time.",
+   "basis": "opinion"
   },
   {
    "id": "l132",
-   "voice": "main",
-   "start": 603.41,
-   "end": 606.03,
-   "text": "Italy go from right to left, Rava to Foni.",
-   "caption": "Italy go from right to left, Rava to Foni.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 593.74,
+   "end": 597.34,
+   "text": "Italy can choose when to run now. That is a nice place to be.",
+   "caption": "Italy can choose when to run now. That is a nice place to be.",
+   "basis": "opinion"
   },
   {
    "id": "l133",
-   "voice": "main",
-   "start": 606.33,
-   "end": 609.36,
-   "text": "And Polgar says no thanks, and thumps it upfield.",
-   "caption": "And Polgar says no thanks, and thumps it upfield.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 598.75,
+   "end": 603.66,
+   "text": "Look at Lazar before he gets it. Two looks over his shoulder. That is half the job.",
+   "caption": "Look at Lazar before he gets it. Two looks over his shoulder. That is half the job.",
+   "basis": "opinion"
   },
   {
    "id": "l134",
    "voice": "second",
-   "start": 609.66,
-   "end": 614.69,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Szalay working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Szalay working.",
+   "start": 606.44,
+   "end": 610.55,
+   "text": "Andreolo and Szalay have run past each other about a hundred times now.",
+   "caption": "Andreolo and Szalay have run past each other about a hundred times now.",
    "basis": "opinion"
   },
   {
    "id": "l135",
    "voice": "main",
-   "start": 616.03,
-   "end": 619.0,
-   "text": "Polgar reads the long ball and gets there first.",
-   "caption": "Polgar reads the long ball and gets there first.",
-   "basis": "simulated"
+   "start": 615.99,
+   "end": 619.47,
+   "text": "Italy beat Brazil in the semi-final, by two goals to one.",
+   "caption": "Italy beat Brazil in the semi-final, by two goals to one.",
+   "basis": "sourced"
   },
   {
    "id": "l136",
-   "voice": "main",
-   "start": 619.3,
-   "end": 622.72,
-   "text": "Vincze and Zsengeller, side by side, both asking for it.",
-   "caption": "Vincze and Zsengeller, side by side, both asking for it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 622.85,
+   "end": 624.73,
+   "text": "Szalay has hardly wasted a ball.",
+   "caption": "Szalay has hardly wasted a ball.",
+   "basis": "opinion"
   },
   {
    "id": "l137",
    "voice": "main",
-   "start": 623.02,
-   "end": 625.48,
-   "text": "Italy mop it up, and Foni walks it out.",
-   "caption": "Italy mop it up, and Foni walks it out.",
+   "start": 626.22,
+   "end": 628.9,
+   "text": "Polgar swaps it with Biro, and looks again.",
+   "caption": "Polgar swaps it with Biro, and looks again.",
    "basis": "simulated"
   },
   {
    "id": "l138",
    "voice": "main",
-   "start": 627.91,
-   "end": 630.6,
-   "text": "Serantoni picks it up in the centre circle.",
-   "caption": "Serantoni picks it up in the centre circle.",
+   "start": 629.2,
+   "end": 632.06,
+   "text": "Italy have everybody back. There is no way in.",
+   "caption": "Italy have everybody back. There is no way in.",
    "basis": "simulated"
   },
   {
    "id": "l139",
-   "voice": "main",
-   "start": 630.9,
-   "end": 634.6,
-   "text": "Nice idea. Colaussi lets it run through his legs for Biavati.",
-   "caption": "Nice idea. Colaussi lets it run through his legs for Biavati.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 632.36,
+   "end": 635.9,
+   "text": "You can teach that turn, but you cannot teach when to do it.",
+   "caption": "You can teach that turn, but you cannot teach when to do it.",
+   "basis": "opinion"
   },
   {
    "id": "l140",
    "voice": "main",
-   "start": 634.9,
-   "end": 638.15,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
+   "start": 638.58,
+   "end": 640.75,
+   "text": "Foni looks up, and he has options.",
+   "caption": "Foni looks up, and he has options.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Foni",
+   "team": "ITA"
   },
   {
    "id": "l141",
    "voice": "main",
-   "start": 640.78,
-   "end": 643.3,
-   "text": "Lazar clips it up to the head of Titkos.",
-   "caption": "Lazar clips it up to the head of Titkos.",
+   "start": 641.05,
+   "end": 643.17,
+   "text": "Serantoni drives forward with it.",
+   "caption": "Serantoni drives forward with it.",
    "basis": "simulated"
   },
   {
    "id": "l142",
    "voice": "main",
-   "start": 643.6,
-   "end": 646.85,
-   "text": "That one is for nobody. It rolls all the way through.",
-   "caption": "That one is for nobody. It rolls all the way through.",
+   "start": 643.47,
+   "end": 645.24,
+   "text": "Szucs, toe first, and away.",
+   "caption": "Szucs, toe first, and away.",
    "basis": "simulated"
   },
   {
    "id": "l143",
    "voice": "second",
-   "start": 647.15,
-   "end": 651.37,
-   "text": "In the seat of Alfred Schaffer, I would want one more man in the middle.",
-   "caption": "In the seat of Alfred Schaffer, I would want one more man in the middle.",
+   "start": 645.54,
+   "end": 649.08,
+   "text": "They keep going down that side. Somebody has seen something.",
+   "caption": "They keep going down that side. Somebody has seen something.",
    "basis": "opinion"
   },
   {
    "id": "l144",
-   "voice": "main",
-   "start": 654.41,
-   "end": 657.54,
-   "text": "Three passes, four passes, and Italy are moving up.",
-   "caption": "Three passes, four passes, and Italy are moving up.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 650.99,
+   "end": 652.76,
+   "text": "Italy do not mind this at all.",
+   "caption": "Italy do not mind this at all.",
+   "basis": "opinion"
   },
   {
    "id": "l145",
    "voice": "main",
-   "start": 657.84,
-   "end": 661.09,
-   "text": "Taken off him by Szucs, and Italy are caught upfield.",
-   "caption": "Taken off him by Szucs, and Italy are caught upfield.",
+   "start": 654.35,
+   "end": 657.37,
+   "text": "Titkos hugs the line, and the ball sticks to him.",
+   "caption": "Titkos hugs the line, and the ball sticks to him.",
    "basis": "simulated"
   },
   {
    "id": "l146",
-   "voice": "second",
-   "start": 661.39,
-   "end": 663.45,
-   "text": "Locatelli has hardly wasted a ball.",
-   "caption": "Locatelli has hardly wasted a ball.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 657.67,
+   "end": 660.47,
+   "text": "Locatelli reads the pass before it is played.",
+   "caption": "Locatelli reads the pass before it is played.",
+   "basis": "simulated"
   },
   {
    "id": "l147",
    "voice": "second",
-   "start": 665.99,
-   "end": 670.56,
-   "text": "It began well for Hungary. The Dutch East Indies, beaten by six goals to nil.",
-   "caption": "It began well for Hungary. The Dutch East Indies, beaten by six goals to nil.",
-   "basis": "sourced"
+   "start": 660.77,
+   "end": 665.11,
+   "text": "You want Zsengeller running at people, not standing with his back to goal.",
+   "caption": "You want Zsengeller running at people, not standing with his back to goal.",
+   "basis": "opinion"
   },
   {
    "id": "l148",
-   "voice": "main",
-   "start": 674.3,
-   "end": 675.85,
-   "text": "Lazar speeds it all up.",
-   "caption": "Lazar speeds it all up.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 665.99,
+   "end": 669.31,
+   "text": "Thirteen goals in three matches for Hungary before today.",
+   "caption": "Thirteen goals in three matches for Hungary before today.",
+   "basis": "sourced"
   },
   {
    "id": "l149",
    "voice": "main",
-   "start": 676.15,
-   "end": 679.86,
-   "text": "That is gone. Titkos throws his arms up, he wanted it sooner.",
-   "caption": "That is gone. Titkos throws his arms up, he wanted it sooner.",
-   "basis": "simulated"
+   "start": 672.59,
+   "end": 676.01,
+   "text": "Italy from the throw-in. Andreolo has come over to help.",
+   "caption": "Italy from the throw-in. Andreolo has come over to help.",
+   "basis": "simulated",
+   "skill": "throw_in"
   },
   {
    "id": "l150",
-   "voice": "second",
-   "start": 680.16,
-   "end": 683.81,
-   "text": "Szalay is pointing where he wants it. He is the boss in there.",
-   "caption": "Szalay is pointing where he wants it. He is the boss in there.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 676.31,
+   "end": 679.67,
+   "text": "Good covering by Lazar. That could have been a problem.",
+   "caption": "Good covering by Lazar. That could have been a problem.",
+   "basis": "simulated"
   },
   {
    "id": "l151",
+   "voice": "second",
+   "start": 679.97,
+   "end": 683.4,
+   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
+   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l152",
    "voice": "main",
    "start": 685.99,
    "end": 692.48,
@@ -1609,241 +1732,204 @@
    "basis": "sourced"
   },
   {
-   "id": "l152",
-   "voice": "main",
-   "start": 696.42,
-   "end": 698.99,
-   "text": "Rava takes a touch and has a look around.",
-   "caption": "Rava takes a touch and has a look around.",
-   "basis": "simulated"
-  },
-  {
    "id": "l153",
    "voice": "main",
-   "start": 699.29,
-   "end": 702.26,
-   "text": "Locatelli is going to try to do this on his own.",
-   "caption": "Locatelli is going to try to do this on his own.",
-   "basis": "simulated"
+   "start": 695.47,
+   "end": 697.76,
+   "text": "Polgar finds Szucs, between two men.",
+   "caption": "Polgar finds Szucs, between two men.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Szucs",
+   "team": "HUN"
   },
   {
    "id": "l154",
    "voice": "main",
-   "start": 702.56,
-   "end": 705.81,
-   "text": "Colaussi looks up, and there is nobody in the middle.",
-   "caption": "Colaussi looks up, and there is nobody in the middle.",
-   "basis": "simulated"
+   "start": 698.06,
+   "end": 700.34,
+   "text": "A heavy touch, but Sas gets it back.",
+   "caption": "A heavy touch, but Sas gets it back.",
+   "basis": "simulated",
+   "skill": "first_touch"
   },
   {
    "id": "l155",
+   "voice": "main",
+   "start": 700.64,
+   "end": 704.8,
+   "text": "He cannot find a way through, and Hungary turn round and start again.",
+   "caption": "He cannot find a way through, and Hungary turn round and start again.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l156",
    "voice": "second",
-   "start": 706.11,
-   "end": 711.25,
+   "start": 707.81,
+   "end": 712.95,
    "text": "Szucs is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
    "caption": "Szucs is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
    "basis": "opinion"
   },
   {
-   "id": "l156",
-   "voice": "second",
-   "start": 714.1,
-   "end": 717.47,
-   "text": "Watch the goalkeeper's position. He is almost a defender.",
-   "caption": "Watch the goalkeeper's position. He is almost a defender.",
-   "basis": "opinion"
-  },
-  {
    "id": "l157",
    "voice": "main",
-   "start": 717.77,
-   "end": 720.11,
-   "text": "A simple ball from Polgar into Lazar.",
-   "caption": "A simple ball from Polgar into Lazar.",
-   "basis": "simulated"
+   "start": 715.02,
+   "end": 718.16,
+   "text": "Foni steps in front of Titkos and takes it off him.",
+   "caption": "Foni steps in front of Titkos and takes it off him.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Foni",
+   "team": "ITA"
   },
   {
    "id": "l158",
    "voice": "main",
-   "start": 720.41,
-   "end": 722.87,
-   "text": "He runs into a crowd of Italian shirts.",
-   "caption": "He runs into a crowd of Italian shirts.",
-   "basis": "simulated"
+   "start": 718.46,
+   "end": 720.4,
+   "text": "Biro has seen that one before.",
+   "caption": "Biro has seen that one before.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Biro",
+   "team": "HUN"
   },
   {
    "id": "l159",
-   "voice": "main",
-   "start": 724.51,
-   "end": 726.91,
-   "text": "Piola against Polgar, one against one.",
-   "caption": "Piola against Polgar, one against one.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 720.7,
+   "end": 723.16,
+   "text": "Hungary need the ball, and Italy know it.",
+   "caption": "Hungary need the ball, and Italy know it.",
+   "basis": "opinion"
   },
   {
    "id": "l160",
-   "voice": "main",
-   "start": 727.21,
-   "end": 729.94,
-   "text": "Polgar wins the header, and he wins it well.",
-   "caption": "Polgar wins the header, and he wins it well.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 725.06,
+   "end": 728.55,
+   "text": "Watch the space behind Foni. That is where I would play it.",
+   "caption": "Watch the space behind Foni. That is where I would play it.",
+   "basis": "opinion"
   },
   {
    "id": "l161",
-   "voice": "second",
-   "start": 730.24,
-   "end": 733.9,
-   "text": "The space is on the far side. Italy have not looked there yet.",
-   "caption": "The space is on the far side. Italy have not looked there yet.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 735.99,
+   "end": 740.49,
+   "text": "In the quarter-final it was France, and Italy won it by three goals to one.",
+   "caption": "In the quarter-final it was France, and Italy won it by three goals to one.",
+   "basis": "sourced"
   },
   {
    "id": "l162",
    "voice": "main",
-   "start": 736.16,
-   "end": 738.96,
-   "text": "It comes to Titkos, and he has a man to beat.",
-   "caption": "It comes to Titkos, and he has a man to beat.",
-   "basis": "simulated"
+   "start": 742.94,
+   "end": 745.79,
+   "text": "Hungary go from right to left, Polgar to Biro.",
+   "caption": "Hungary go from right to left, Polgar to Biro.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Polgar",
+   "team": "HUN"
   },
   {
    "id": "l163",
    "voice": "main",
-   "start": 739.26,
-   "end": 741.89,
-   "text": "A touch from Foni, and the danger is over.",
-   "caption": "A touch from Foni, and the danger is over.",
+   "start": 746.09,
+   "end": 749.0,
+   "text": "And that is the end of that. Foni, up and away.",
+   "caption": "And that is the end of that. Foni, up and away.",
    "basis": "simulated"
   },
   {
    "id": "l164",
    "voice": "second",
-   "start": 742.19,
-   "end": 745.73,
-   "text": "You can teach that turn, but you cannot teach when to do it.",
-   "caption": "You can teach that turn, but you cannot teach when to do it.",
+   "start": 749.3,
+   "end": 753.3,
+   "text": "Hungary are leaving a lot of room when they lose it. That is a risk.",
+   "caption": "Hungary are leaving a lot of room when they lose it. That is a risk.",
    "basis": "opinion"
   },
   {
    "id": "l165",
-   "voice": "second",
-   "start": 747.69,
-   "end": 751.69,
-   "text": "When Italy lose it, count how many run back. That is the real test.",
-   "caption": "When Italy lose it, count how many run back. That is the real test.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 756.29,
+   "end": 759.42,
+   "text": "Italy work it out from the left, Rava to Serantoni.",
+   "caption": "Italy work it out from the left, Rava to Serantoni.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Rava",
+   "team": "ITA"
   },
   {
    "id": "l166",
    "voice": "main",
-   "start": 755.99,
-   "end": 759.19,
-   "text": "Seven goals in three matches for Italy before today.",
-   "caption": "Seven goals in three matches for Italy before today.",
-   "basis": "sourced"
+   "start": 759.72,
+   "end": 762.57,
+   "text": "Meazza shows for it, and spins away from Biro.",
+   "caption": "Meazza shows for it, and spins away from Biro.",
+   "basis": "simulated"
   },
   {
    "id": "l167",
    "voice": "main",
-   "start": 762.64,
-   "end": 764.7,
-   "text": "Rava heads it down to Locatelli.",
-   "caption": "Rava heads it down to Locatelli.",
+   "start": 762.87,
+   "end": 766.58,
+   "text": "That is gone. Meazza throws his arms up, he wanted it sooner.",
+   "caption": "That is gone. Meazza throws his arms up, he wanted it sooner.",
    "basis": "simulated"
   },
   {
    "id": "l168",
-   "voice": "main",
-   "start": 765.0,
-   "end": 767.12,
-   "text": "Serantoni drives forward with it.",
-   "caption": "Serantoni drives forward with it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 766.88,
+   "end": 769.91,
+   "text": "A long ball is only a bad ball if nobody gets to it.",
+   "caption": "A long ball is only a bad ball if nobody gets to it.",
+   "basis": "opinion"
   },
   {
    "id": "l169",
-   "voice": "main",
-   "start": 767.42,
-   "end": 770.21,
-   "text": "Turned away by Biro, and Hungary can breathe.",
-   "caption": "Turned away by Biro, and Hungary can breathe.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 772.56,
+   "end": 776.96,
+   "text": "When Lazar has it, everybody else starts to run. That tells you something.",
+   "caption": "When Lazar has it, everybody else starts to run. That tells you something.",
+   "basis": "opinion"
   },
   {
    "id": "l170",
    "voice": "second",
-   "start": 770.51,
-   "end": 774.74,
-   "text": "Colaussi is pulling them all over the place, and somebody should use it.",
-   "caption": "Colaussi is pulling them all over the place, and somebody should use it.",
+   "start": 779.16,
+   "end": 781.1,
+   "text": "It is a game of small spaces now.",
+   "caption": "It is a game of small spaces now.",
    "basis": "opinion"
   },
   {
    "id": "l171",
-   "voice": "main",
-   "start": 777.31,
-   "end": 779.71,
-   "text": "Give and go. Lazar gives, Titkos goes.",
-   "caption": "Give and go. Lazar gives, Titkos goes.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 785.99,
+   "end": 791.88,
+   "text": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
+   "caption": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
+   "basis": "sourced"
   },
   {
    "id": "l172",
-   "voice": "main",
-   "start": 780.01,
-   "end": 782.01,
-   "text": "But Rava reads it and steps in.",
-   "caption": "But Rava reads it and steps in.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 795.92,
+   "end": 799.46,
+   "text": "Sas is asking questions. Foni does not have all the answers.",
+   "caption": "Sas is asking questions. Foni does not have all the answers.",
+   "basis": "opinion"
   },
   {
    "id": "l173",
-   "voice": "second",
-   "start": 782.31,
-   "end": 786.94,
-   "text": "Look how early Lazar turns his head. He has the picture before he has the ball.",
-   "caption": "Look how early Lazar turns his head. He has the picture before he has the ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l174",
-   "voice": "second",
-   "start": 788.5,
-   "end": 792.04,
-   "text": "They keep going down that side. Somebody has seen something.",
-   "caption": "They keep going down that side. Somebody has seen something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l175",
-   "voice": "main",
-   "start": 794.29,
-   "end": 797.31,
-   "text": "A clever little pass inside, and Piola is moving.",
-   "caption": "A clever little pass inside, and Piola is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 797.61,
-   "end": 800.98,
-   "text": "Too close to Polgar, and he does not need asking twice.",
-   "caption": "Too close to Polgar, and he does not need asking twice.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l177",
-   "voice": "second",
-   "start": 801.28,
-   "end": 803.73,
-   "text": "Sometimes the best pass is the boring one.",
-   "caption": "Sometimes the best pass is the boring one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l178",
    "voice": "main",
    "start": 804.44,
    "end": 805.64,
@@ -1852,7 +1938,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l179",
+   "id": "l174",
    "voice": "main",
    "start": 806.39,
    "end": 809.47,
@@ -1861,7 +1947,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l180",
+   "id": "l175",
    "voice": "second",
    "start": 809.82,
    "end": 812.68,
@@ -1870,7 +1956,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l181",
+   "id": "l176",
    "voice": "main",
    "start": 813.03,
    "end": 816.62,
@@ -1879,7 +1965,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l182",
+   "id": "l177",
    "voice": "second",
    "start": 816.97,
    "end": 821.48,
@@ -1888,196 +1974,186 @@
    "basis": "opinion"
   },
   {
+   "id": "l178",
+   "voice": "main",
+   "start": 825.43,
+   "end": 828.85,
+   "text": "Polgar brings it down on his thigh, and looks for Szucs.",
+   "caption": "Polgar brings it down on his thigh, and looks for Szucs.",
+   "basis": "simulated",
+   "skill": "thigh_control",
+   "player": "Polgar",
+   "team": "HUN"
+  },
+  {
+   "id": "l179",
+   "voice": "main",
+   "start": 829.15,
+   "end": 832.97,
+   "text": "Szalay is running beyond Titkos, and nobody has told Locatelli.",
+   "caption": "Szalay is running beyond Titkos, and nobody has told Locatelli.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l180",
+   "voice": "main",
+   "start": 833.27,
+   "end": 835.95,
+   "text": "Not this time. Locatelli gets back in time.",
+   "caption": "Not this time. Locatelli gets back in time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l181",
+   "voice": "main",
+   "start": 838.47,
+   "end": 842.63,
+   "text": "Locatelli with his back to play. He turns, and he is away from Szucs.",
+   "caption": "Locatelli with his back to play. He turns, and he is away from Szucs.",
+   "basis": "simulated",
+   "skill": "half_turn",
+   "player": "Szucs",
+   "team": "HUN"
+  },
+  {
+   "id": "l182",
+   "voice": "main",
+   "start": 842.93,
+   "end": 845.9,
+   "text": "Ferrari has Polgar backing off, and backing off.",
+   "caption": "Ferrari has Polgar backing off, and backing off.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Polgar",
+   "team": "HUN"
+  },
+  {
    "id": "l183",
    "voice": "main",
-   "start": 824.26,
-   "end": 826.43,
-   "text": "Biro finds Lazar, between two men.",
-   "caption": "Biro finds Lazar, between two men.",
-   "basis": "simulated"
+   "start": 846.2,
+   "end": 850.19,
+   "text": "Polgar stays on his feet, waits for it, and then puts his foot in.",
+   "caption": "Polgar stays on his feet, waits for it, and then puts his foot in.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Polgar",
+   "team": "HUN"
   },
   {
    "id": "l184",
    "voice": "main",
-   "start": 826.73,
-   "end": 828.56,
-   "text": "Vincze against two. Two win.",
-   "caption": "Vincze against two. Two win.",
-   "basis": "simulated"
+   "start": 852.48,
+   "end": 855.44,
+   "text": "Lazar switches it, all the way across the pitch.",
+   "caption": "Lazar switches it, all the way across the pitch.",
+   "basis": "simulated",
+   "skill": "pass_long",
+   "player": "Lazar",
+   "team": "HUN"
   },
   {
    "id": "l185",
-   "voice": "second",
-   "start": 828.86,
-   "end": 833.38,
-   "text": "Hungary have width. What they do not have is somebody arriving in the middle.",
-   "caption": "Hungary have width. What they do not have is somebody arriving in the middle.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l186",
-   "voice": "second",
-   "start": 835.99,
-   "end": 839.31,
-   "text": "Thirteen goals in three matches for Hungary before today.",
-   "caption": "Thirteen goals in three matches for Hungary before today.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l187",
    "voice": "main",
-   "start": 842.61,
-   "end": 846.03,
-   "text": "Italy, patient. Foni to Olivieri, and out again to Rava.",
-   "caption": "Italy, patient. Foni to Olivieri, and out again to Rava.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l188",
-   "voice": "main",
-   "start": 846.33,
-   "end": 849.46,
-   "text": "Ferrari drops off the front, and Andreolo sees him.",
-   "caption": "Ferrari drops off the front, and Andreolo sees him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 849.76,
-   "end": 852.28,
-   "text": "Not this time. Szalay gets back in time.",
-   "caption": "Not this time. Szalay gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l190",
-   "voice": "second",
-   "start": 852.58,
-   "end": 855.09,
-   "text": "Foni is a good size for this kind of match.",
-   "caption": "Foni is a good size for this kind of match.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l191",
-   "voice": "main",
-   "start": 857.93,
-   "end": 861.69,
-   "text": "Szucs is running beyond Vincze, and nobody has told Locatelli.",
-   "caption": "Szucs is running beyond Vincze, and nobody has told Locatelli.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l192",
-   "voice": "main",
-   "start": 861.99,
-   "end": 865.59,
+   "start": 855.74,
+   "end": 859.33,
    "text": "Hungary lose it, and look how fast Italy get men around it.",
    "caption": "Hungary lose it, and look how fast Italy get men around it.",
    "basis": "simulated"
   },
   {
-   "id": "l193",
+   "id": "l186",
    "voice": "second",
-   "start": 865.89,
-   "end": 868.86,
-   "text": "Hungary are running out of time, and they know it.",
-   "caption": "Hungary are running out of time, and they know it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l194",
-   "voice": "main",
-   "start": 870.91,
-   "end": 874.84,
-   "text": "Locatelli lets it run across him. Now he can see the whole pitch.",
-   "caption": "Locatelli lets it run across him. Now he can see the whole pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l195",
-   "voice": "main",
-   "start": 875.14,
-   "end": 877.65,
-   "text": "Here is Biavati, coming in off the wing.",
-   "caption": "Here is Biavati, coming in off the wing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l196",
-   "voice": "main",
-   "start": 877.95,
-   "end": 880.75,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l197",
-   "voice": "second",
-   "start": 881.05,
-   "end": 883.51,
+   "start": 859.63,
+   "end": 862.09,
    "text": "The noise has not stopped since that goal.",
    "caption": "The noise has not stopped since that goal.",
    "basis": "opinion"
   },
   {
-   "id": "l198",
+   "id": "l187",
+   "voice": "main",
+   "start": 865.99,
+   "end": 872.2,
+   "text": "A corner may go straight into the net, by the way, and it counts. It has done since nineteen twenty-four.",
+   "caption": "A corner may go straight into the net, by the way, and it counts. It has done since nineteen twenty-four.",
+   "basis": "sourced",
+   "law": "corner_goal"
+  },
+  {
+   "id": "l188",
+   "voice": "main",
+   "start": 875.18,
+   "end": 879.23,
+   "text": "Meazza leaves it for Biavati. They did not even look at each other.",
+   "caption": "Meazza leaves it for Biavati. They did not even look at each other.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l189",
+   "voice": "main",
+   "start": 879.53,
+   "end": 882.55,
+   "text": "Straight to Lazar. He could not believe his luck.",
+   "caption": "Straight to Lazar. He could not believe his luck.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l190",
    "voice": "second",
-   "start": 886.55,
-   "end": 889.74,
-   "text": "Hungary need something special, and they need it soon.",
-   "caption": "Hungary need something special, and they need it soon.",
+   "start": 882.85,
+   "end": 885.76,
+   "text": "No substitutes. If you are tired, you are tired.",
+   "caption": "No substitutes. If you are tired, you are tired.",
    "basis": "opinion"
   },
   {
-   "id": "l199",
-   "voice": "main",
-   "start": 892.06,
-   "end": 894.86,
-   "text": "Lazar, still Lazar, he will not let go of it.",
-   "caption": "Lazar, still Lazar, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l200",
-   "voice": "main",
-   "start": 895.16,
-   "end": 899.6,
-   "text": "Rava keeps showing him the outside, and in the end there is no pitch left.",
-   "caption": "Rava keeps showing him the outside, and in the end there is no pitch left.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l201",
+   "id": "l191",
    "voice": "second",
-   "start": 899.9,
-   "end": 902.59,
+   "start": 887.39,
+   "end": 891.68,
+   "text": "Zsengeller and Sarosi are too close together. One man can mark them both.",
+   "caption": "Zsengeller and Sarosi are too close together. One man can mark them both.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l192",
+   "voice": "second",
+   "start": 894.72,
+   "end": 898.55,
+   "text": "Hungary have to throw bodies forward. What have they got to lose?",
+   "caption": "Hungary have to throw bodies forward. What have they got to lose?",
+   "basis": "opinion"
+  },
+  {
+   "id": "l193",
+   "voice": "second",
+   "start": 900.86,
+   "end": 903.55,
    "text": "The clock is the best defender Italy have got.",
    "caption": "The clock is the best defender Italy have got.",
    "basis": "opinion"
   },
   {
-   "id": "l202",
+   "id": "l194",
    "voice": "main",
    "start": 905.99,
-   "end": 910.49,
-   "text": "In the quarter-final it was France, and Italy won it by three goals to one.",
-   "caption": "In the quarter-final it was France, and Italy won it by three goals to one.",
+   "end": 909.64,
+   "text": "It began well for Italy. Norway, beaten by two goals to one.",
+   "caption": "It began well for Italy. Norway, beaten by two goals to one.",
    "basis": "sourced"
   },
   {
-   "id": "l203",
+   "id": "l195",
    "voice": "second",
-   "start": 913.22,
-   "end": 916.82,
-   "text": "Hungary have left one side open, and I am not sure they know.",
-   "caption": "Hungary have left one side open, and I am not sure they know.",
+   "start": 913.99,
+   "end": 917.82,
+   "text": "The Italian fans are looking at their watches more than the pitch.",
+   "caption": "The Italian fans are looking at their watches more than the pitch.",
    "basis": "opinion"
   },
   {
-   "id": "l204",
+   "id": "l196",
    "voice": "main",
    "start": 922.34,
    "end": 925.64,
@@ -2086,7 +2162,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l205",
+   "id": "l197",
    "voice": "main",
    "start": 926.39,
    "end": 929.02,
@@ -2095,7 +2171,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l206",
+   "id": "l198",
    "voice": "second",
    "start": 929.37,
    "end": 934.91,
@@ -2104,7 +2180,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l207",
+   "id": "l199",
    "voice": "main",
    "start": 935.26,
    "end": 937.32,
@@ -2113,7 +2189,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l208",
+   "id": "l200",
    "voice": "main",
    "start": 937.67,
    "end": 941.32,
@@ -2122,7 +2198,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l209",
+   "id": "l201",
    "voice": "second",
    "start": 941.67,
    "end": 947.21,
@@ -2131,115 +2207,160 @@
    "basis": "opinion"
   },
   {
+   "id": "l202",
+   "voice": "second",
+   "start": 949.32,
+   "end": 952.75,
+   "text": "I like the look of Hungary when they play it forward early.",
+   "caption": "I like the look of Hungary when they play it forward early.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l203",
+   "voice": "main",
+   "start": 953.05,
+   "end": 955.85,
+   "text": "A throw-in to Hungary, taken quickly by Biro.",
+   "caption": "A throw-in to Hungary, taken quickly by Biro.",
+   "basis": "simulated",
+   "skill": "throw_in",
+   "player": "Biro",
+   "team": "HUN"
+  },
+  {
+   "id": "l204",
+   "voice": "main",
+   "start": 956.15,
+   "end": 958.61,
+   "text": "Foni slows him down until help arrives.",
+   "caption": "Foni slows him down until help arrives.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Foni",
+   "team": "ITA"
+  },
+  {
+   "id": "l205",
+   "voice": "second",
+   "start": 960.39,
+   "end": 963.59,
+   "text": "Hungary need something special, and they need it soon.",
+   "caption": "Hungary need something special, and they need it soon.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l206",
+   "voice": "main",
+   "start": 963.89,
+   "end": 966.68,
+   "text": "Foni hooks it over his shoulder to Serantoni.",
+   "caption": "Foni hooks it over his shoulder to Serantoni.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l207",
+   "voice": "main",
+   "start": 966.98,
+   "end": 970.23,
+   "text": "That one is for nobody. It rolls all the way through.",
+   "caption": "That one is for nobody. It rolls all the way through.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l208",
+   "voice": "main",
+   "start": 972.25,
+   "end": 974.36,
+   "text": "Szalay, wants it, and he gets it.",
+   "caption": "Szalay, wants it, and he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l209",
+   "voice": "main",
+   "start": 974.66,
+   "end": 978.77,
+   "text": "Sarosi and Titkos go for the same ball, and neither of them gets it.",
+   "caption": "Sarosi and Titkos go for the same ball, and neither of them gets it.",
+   "basis": "simulated"
+  },
+  {
    "id": "l210",
    "voice": "second",
-   "start": 950.86,
-   "end": 953.54,
-   "text": "I love that. Head up, no panic, right pass.",
-   "caption": "I love that. Head up, no panic, right pass.",
+   "start": 979.07,
+   "end": 982.04,
+   "text": "Hungary are running out of time, and they know it.",
+   "caption": "Hungary are running out of time, and they know it.",
    "basis": "opinion"
   },
   {
    "id": "l211",
    "voice": "main",
-   "start": 956.24,
-   "end": 958.92,
-   "text": "It is with Andreolo, over on the left side.",
-   "caption": "It is with Andreolo, over on the left side.",
-   "basis": "simulated"
+   "start": 983.43,
+   "end": 987.3,
+   "text": "Foni to Locatelli. Locatelli to Rava. Italy are happy with that.",
+   "caption": "Foni to Locatelli. Locatelli to Rava. Italy are happy with that.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Foni",
+   "team": "ITA"
   },
   {
    "id": "l212",
    "voice": "main",
-   "start": 959.22,
-   "end": 962.81,
-   "text": "Colaussi and Polgar have been doing this dance for a while.",
-   "caption": "Colaussi and Polgar have been doing this dance for a while.",
-   "basis": "simulated"
+   "start": 987.6,
+   "end": 991.31,
+   "text": "Colaussi, a drop of the shoulder, and he is by the first man.",
+   "caption": "Colaussi, a drop of the shoulder, and he is by the first man.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Colaussi",
+   "team": "ITA"
   },
   {
    "id": "l213",
    "voice": "main",
-   "start": 963.11,
-   "end": 967.78,
-   "text": "Colaussi is on his own in there, and three Hungarian shirts come away with it.",
-   "caption": "Colaussi is on his own in there, and three Hungarian shirts come away with it.",
+   "start": 991.61,
+   "end": 994.12,
+   "text": "Biro is strong, and he shepherds it out.",
+   "caption": "Biro is strong, and he shepherds it out.",
    "basis": "simulated"
   },
   {
    "id": "l214",
    "voice": "main",
-   "start": 969.8,
-   "end": 972.76,
-   "text": "Colaussi loses it, and Biro is there to tidy up.",
-   "caption": "Colaussi loses it, and Biro is there to tidy up.",
-   "basis": "simulated"
+   "start": 995.69,
+   "end": 998.54,
+   "text": "Lazar drags it back with his studs, and turns.",
+   "caption": "Lazar drags it back with his studs, and turns.",
+   "basis": "simulated",
+   "skill": "drag_back",
+   "player": "Lazar",
+   "team": "HUN"
   },
   {
    "id": "l215",
    "voice": "main",
-   "start": 973.06,
-   "end": 976.71,
-   "text": "Lovely football from Hungary, with nothing at the end of it.",
-   "caption": "Lovely football from Hungary, with nothing at the end of it.",
-   "basis": "simulated"
+   "start": 998.84,
+   "end": 1000.16,
+   "text": "Foni heads it away.",
+   "caption": "Foni heads it away.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Foni",
+   "team": "ITA"
   },
   {
    "id": "l216",
    "voice": "second",
-   "start": 977.01,
-   "end": 980.84,
-   "text": "Hungary have to throw bodies forward. What have they got to lose?",
-   "caption": "Hungary have to throw bodies forward. What have they got to lose?",
+   "start": 1000.46,
+   "end": 1003.09,
+   "text": "Every clearance is worth a goal to Italy now.",
+   "caption": "Every clearance is worth a goal to Italy now.",
    "basis": "opinion"
   },
   {
    "id": "l217",
-   "voice": "second",
-   "start": 982.26,
-   "end": 985.97,
-   "text": "Meazza is asking questions. Biro does not have all the answers.",
-   "caption": "Meazza is asking questions. Biro does not have all the answers.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l218",
-   "voice": "main",
-   "start": 986.27,
-   "end": 990.03,
-   "text": "Andreolo and Lazar, shoulder to shoulder, and Andreolo has it.",
-   "caption": "Andreolo and Lazar, shoulder to shoulder, and Andreolo has it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l219",
-   "voice": "main",
-   "start": 990.33,
-   "end": 991.48,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l220",
-   "voice": "second",
-   "start": 994.12,
-   "end": 998.06,
-   "text": "Vincze is playing on the shoulder of Foni. Any slip, and he is in.",
-   "caption": "Vincze is playing on the shoulder of Foni. Any slip, and he is in.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l221",
-   "voice": "second",
-   "start": 999.97,
-   "end": 1004.19,
-   "text": "In the seat of Vittorio Pozzo, I would be quite pleased with that shape.",
-   "caption": "In the seat of Vittorio Pozzo, I would be quite pleased with that shape.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l222",
    "voice": "main",
    "start": 1006.29,
    "end": 1008.24,
@@ -2248,7 +2369,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l223",
+   "id": "l218",
    "voice": "main",
    "start": 1008.59,
    "end": 1012.18,
@@ -2257,7 +2378,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l224",
+   "id": "l219",
    "voice": "second",
    "start": 1012.53,
    "end": 1015.5,
@@ -2266,7 +2387,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l225",
+   "id": "l220",
    "voice": "main",
    "start": 1015.85,
    "end": 1021.71,
@@ -2275,7 +2396,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l226",
+   "id": "l221",
    "voice": "main",
    "start": 1022.86,
    "end": 1026.05,
@@ -2284,7 +2405,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l227",
+   "id": "l222",
    "voice": "main",
    "start": 1026.4,
    "end": 1031.81,
@@ -2293,7 +2414,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l228",
+   "id": "l223",
    "voice": "main",
    "start": 1032.16,
    "end": 1036.61,
@@ -2302,7 +2423,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l229",
+   "id": "l224",
    "voice": "second",
    "start": 1036.96,
    "end": 1042.49,
@@ -2311,7 +2432,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l230",
+   "id": "l225",
    "voice": "main",
    "start": 1042.84,
    "end": 1047.11,

@@ -66,6 +66,10 @@
    "clock_t": 160.51,
    "type": "goal",
    "minute": "6",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "HUN",
    "player": "Puskas",
    "number": 10,
@@ -74,6 +78,7 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "HUN": 1,
     "FRG": 0
@@ -84,6 +89,11 @@
    "clock_t": 180.51,
    "type": "goal",
    "minute": "8",
+   "skill": [
+    "interception",
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "HUN",
    "player": "Czibor",
    "number": 11,
@@ -92,6 +102,7 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "HUN": 2,
     "FRG": 0
@@ -102,6 +113,10 @@
    "clock_t": 200.51,
    "type": "goal",
    "minute": "10",
+   "skill": [
+    "slide_finish"
+   ],
+   "foot": "R",
    "team": "FRG",
    "player": "Morlock",
    "number": 13,
@@ -110,28 +125,33 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "HUN": 2,
     "FRG": 1
    }
   },
   {
-   "t": 230.79,
+   "t": 230.43,
    "clock_t": 220.51,
    "type": "background",
    "minute": "12"
   },
   {
-   "t": 260.51,
-   "clock_t": 260.51,
+   "t": 250.51,
+   "clock_t": 250.51,
    "type": "background",
-   "minute": "16"
+   "minute": "15"
   },
   {
    "t": 280.51,
    "clock_t": 280.51,
    "type": "goal",
    "minute": "18",
+   "skill": [
+    "volley"
+   ],
+   "foot": "R",
    "team": "FRG",
    "player": "Rahn",
    "number": 12,
@@ -140,10 +160,18 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Fritz Walter",
+   "signal": "goal",
    "score": {
     "HUN": 2,
     "FRG": 2
    }
+  },
+  {
+   "t": 300.6,
+   "clock_t": 300.51,
+   "type": "law",
+   "law": "penalty_keeper_still",
+   "minute": "20"
   },
   {
    "t": 330.51,
@@ -176,10 +204,10 @@
    "minute": "35"
   },
   {
-   "t": 500.51,
-   "clock_t": 500.51,
+   "t": 490.51,
+   "clock_t": 490.51,
    "type": "background",
-   "minute": "40"
+   "minute": "39"
   },
   {
    "t": 520.51,
@@ -196,8 +224,15 @@
   {
    "t": 602.54,
    "clock_t": 602.54,
-   "type": "background",
+   "type": "law",
+   "law": "penalty_setup",
    "minute": "49"
+  },
+  {
+   "t": 632.54,
+   "clock_t": 632.54,
+   "type": "background",
+   "minute": "52"
   },
   {
    "t": 652.54,
@@ -224,10 +259,10 @@
    "minute": "61"
   },
   {
-   "t": 762.54,
-   "clock_t": 762.54,
+   "t": 742.54,
+   "clock_t": 742.54,
    "type": "background",
-   "minute": "65"
+   "minute": "63"
   },
   {
    "t": 782.54,
@@ -236,16 +271,23 @@
    "minute": "67"
   },
   {
+   "t": 812.54,
+   "clock_t": 812.54,
+   "type": "background",
+   "minute": "70"
+  },
+  {
    "t": 832.54,
    "clock_t": 832.54,
    "type": "save",
    "minute": "72"
   },
   {
-   "t": 852.54,
-   "clock_t": 852.54,
-   "type": "background",
-   "minute": "74"
+   "t": 872.54,
+   "clock_t": 872.54,
+   "type": "law",
+   "law": "ten_yards",
+   "minute": "76"
   },
   {
    "t": 892.54,
@@ -254,16 +296,21 @@
    "minute": "78"
   },
   {
-   "t": 922.54,
-   "clock_t": 922.54,
+   "t": 932.54,
+   "clock_t": 932.54,
    "type": "background",
-   "minute": "81"
+   "minute": "82"
   },
   {
    "t": 952.54,
    "clock_t": 952.54,
    "type": "goal",
    "minute": "84",
+   "skill": [
+    "body_feint",
+    "shot_power"
+   ],
+   "foot": "L",
    "team": "FRG",
    "player": "Rahn",
    "number": 12,
@@ -272,6 +319,7 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "HUN": 2,
     "FRG": 3
@@ -281,10 +329,11 @@
    "t": 992.54,
    "clock_t": 992.54,
    "type": "disallowed",
-   "minute": "88"
+   "minute": "88",
+   "signal": "flag_offside"
   },
   {
-   "t": 1003.64,
+   "t": 1003.71,
    "clock_t": 1002.54,
    "type": "save",
    "minute": "89"
@@ -501,119 +550,132 @@
   {
    "id": "l024",
    "voice": "main",
-   "start": 102.57,
-   "end": 105.43,
-   "text": "He finds Ottmar Walter, with his back to goal.",
-   "caption": "He finds Ottmar Walter, with his back to goal.",
+   "start": 102.72,
+   "end": 106.59,
+   "text": "Liebrich carries it over the halfway line, and nobody stops him.",
+   "caption": "Liebrich carries it over the halfway line, and nobody stops him.",
    "basis": "simulated"
   },
   {
    "id": "l025",
    "voice": "main",
-   "start": 105.73,
-   "end": 107.78,
-   "text": "Lantos has seen that one before.",
-   "caption": "Lantos has seen that one before.",
+   "start": 106.89,
+   "end": 110.26,
+   "text": "Mai takes it on the run, and does not break his stride.",
+   "caption": "Mai takes it on the run, and does not break his stride.",
    "basis": "simulated"
   },
   {
    "id": "l026",
-   "voice": "second",
-   "start": 108.08,
-   "end": 111.68,
-   "text": "One good run, that is all it needs. Somebody has to make it.",
-   "caption": "One good run, that is all it needs. Somebody has to make it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 110.56,
+   "end": 112.39,
+   "text": "Bozsik nicks it off his toe.",
+   "caption": "Bozsik nicks it off his toe.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Bozsik",
+   "team": "HUN"
   },
   {
    "id": "l027",
-   "voice": "main",
-   "start": 114.56,
-   "end": 117.02,
-   "text": "Here is Czibor, coming in off the wing.",
-   "caption": "Here is Czibor, coming in off the wing.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 115.2,
+   "end": 117.48,
+   "text": "Everybody is soaked, and nobody cares.",
+   "caption": "Everybody is soaked, and nobody cares.",
+   "basis": "opinion"
   },
   {
    "id": "l028",
    "voice": "main",
-   "start": 117.32,
-   "end": 119.43,
-   "text": "Mai slides across and pinches it.",
-   "caption": "Mai slides across and pinches it.",
+   "start": 119.81,
+   "end": 122.89,
+   "text": "On the ball now, Lantos, number four, in no hurry.",
+   "caption": "On the ball now, Lantos, number four, in no hurry.",
    "basis": "simulated"
   },
   {
    "id": "l029",
-   "voice": "second",
-   "start": 119.73,
-   "end": 123.38,
-   "text": "Those longer studs. You can see who can turn, and who cannot.",
-   "caption": "Those longer studs. You can see who can turn, and who cannot.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 123.19,
+   "end": 125.48,
+   "text": "One-two between Zakarias and Kocsis.",
+   "caption": "One-two between Zakarias and Kocsis.",
+   "basis": "simulated"
   },
   {
    "id": "l030",
+   "voice": "main",
+   "start": 125.78,
+   "end": 129.25,
+   "text": "He looks for Hidegkuti. Hidegkuti has gone the other way.",
+   "caption": "He looks for Hidegkuti. Hidegkuti has gone the other way.",
+   "basis": "simulated",
+   "skill": "scan"
+  },
+  {
+   "id": "l031",
    "voice": "second",
-   "start": 125.85,
-   "end": 129.28,
+   "start": 131.72,
+   "end": 135.15,
    "text": "Both sides are still finding out how fast the other one is.",
    "caption": "Both sides are still finding out how fast the other one is.",
    "basis": "opinion"
   },
   {
-   "id": "l031",
-   "voice": "second",
-   "start": 130.93,
-   "end": 133.96,
-   "text": "A long ball is only a bad ball if nobody gets to it.",
-   "caption": "A long ball is only a bad ball if nobody gets to it.",
-   "basis": "opinion"
-  },
-  {
    "id": "l032",
    "voice": "main",
-   "start": 134.26,
-   "end": 138.31,
-   "text": "West Germany squeeze up, and Posipal wins it near the halfway line.",
-   "caption": "West Germany squeeze up, and Posipal wins it near the halfway line.",
+   "start": 135.45,
+   "end": 138.36,
+   "text": "A poor pass by Hungary, and Mai says thank you.",
+   "caption": "A poor pass by Hungary, and Mai says thank you.",
    "basis": "simulated"
   },
   {
    "id": "l033",
    "voice": "main",
-   "start": 138.61,
-   "end": 141.58,
-   "text": "It bounces up off his shin, and Bozsik is on it.",
-   "caption": "It bounces up off his shin, and Bozsik is on it.",
+   "start": 138.66,
+   "end": 142.25,
+   "text": "Lantos makes himself big, and West Germany have to go back.",
+   "caption": "Lantos makes himself big, and West Germany have to go back.",
    "basis": "simulated"
   },
   {
    "id": "l034",
    "voice": "main",
-   "start": 142.99,
-   "end": 146.13,
-   "text": "Zakarias switches it, all the way across the pitch.",
-   "caption": "Zakarias switches it, all the way across the pitch.",
-   "basis": "simulated"
+   "start": 145.33,
+   "end": 147.96,
+   "text": "Lantos chests it down and plays it simple.",
+   "caption": "Lantos chests it down and plays it simple.",
+   "basis": "simulated",
+   "skill": "chest_control",
+   "player": "Lantos",
+   "team": "HUN"
   },
   {
    "id": "l035",
    "voice": "main",
-   "start": 146.43,
-   "end": 149.23,
-   "text": "A touch from Posipal, and the danger is over.",
-   "caption": "A touch from Posipal, and the danger is over.",
-   "basis": "simulated"
+   "start": 148.26,
+   "end": 151.56,
+   "text": "Zakarias hits it long, right across to the other side.",
+   "caption": "Zakarias hits it long, right across to the other side.",
+   "basis": "simulated",
+   "skill": "pass_long",
+   "player": "Zakarias",
+   "team": "HUN"
   },
   {
    "id": "l036",
-   "voice": "second",
-   "start": 149.53,
-   "end": 152.44,
-   "text": "It takes a while before a final starts to breathe.",
-   "caption": "It takes a while before a final starts to breathe.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 151.86,
+   "end": 154.89,
+   "text": "Eckel arrives like a train, and he gets the ball.",
+   "caption": "Eckel arrives like a train, and he gets the ball.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Eckel",
+   "team": "FRG"
   },
   {
    "id": "l037",
@@ -663,8 +725,8 @@
   {
    "id": "l042",
    "voice": "main",
-   "start": 176.39,
-   "end": 180.03,
+   "start": 176.54,
+   "end": 180.19,
    "text": "Kohlmeyer and Turek both go for it, nobody takes it! Czibor!",
    "caption": "Kohlmeyer and Turek both go for it, nobody takes it! Czibor!",
    "basis": "sourced"
@@ -744,8 +806,8 @@
   {
    "id": "l051",
    "voice": "second",
-   "start": 220.72,
-   "end": 229.12,
+   "start": 220.63,
+   "end": 229.03,
    "text": "Can we go back to the goal from Czibor for a second? He smells it. While two men are waiting for each other, he simply runs through the middle.",
    "caption": "Can we go back to the goal from Czibor for a second? He smells it. While two men are waiting for each other, he simply runs through the middle.",
    "basis": "opinion"
@@ -753,68 +815,62 @@
   {
    "id": "l052",
    "voice": "second",
-   "start": 230.99,
-   "end": 236.25,
+   "start": 230.63,
+   "end": 235.89,
    "text": "Hungary have been this close before, in nineteen thirty-eight, and it got away from them.",
    "caption": "Hungary have been this close before, in nineteen thirty-eight, and it got away from them.",
    "basis": "sourced"
   },
   {
    "id": "l053",
-   "voice": "main",
-   "start": 239.74,
-   "end": 242.02,
-   "text": "Now West Germany build, through Mai.",
-   "caption": "Now West Germany build, through Mai.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 239.04,
+   "end": 242.92,
+   "text": "Hungary have the goal, and now they can wait and hit on the break.",
+   "caption": "Hungary have the goal, and now they can wait and hit on the break.",
+   "basis": "opinion"
   },
   {
    "id": "l054",
    "voice": "main",
-   "start": 242.32,
-   "end": 245.74,
-   "text": "And there is Ottmar Walter, number fifteen, on the move.",
-   "caption": "And there is Ottmar Walter, number fifteen, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l055",
-   "voice": "main",
-   "start": 246.04,
-   "end": 248.61,
-   "text": "Hungary win it, and now it is their turn.",
-   "caption": "Hungary win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l056",
-   "voice": "second",
-   "start": 251.69,
-   "end": 255.34,
-   "text": "They are not leaving Czibor alone again. Two men, every time.",
-   "caption": "They are not leaving Czibor alone again. Two men, every time.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l057",
-   "voice": "main",
-   "start": 260.21,
-   "end": 266.41,
+   "start": 250.21,
+   "end": 256.41,
    "text": "Eight thousand seats here, and fifty-six thousand places to stand. Today that means standing in the rain.",
    "caption": "Eight thousand seats here, and fifty-six thousand places to stand. Today that means standing in the rain.",
    "basis": "sourced"
   },
   {
-   "id": "l058",
+   "id": "l055",
+   "voice": "main",
+   "start": 260.4,
+   "end": 263.59,
+   "text": "Still West Germany. Eckel to Fritz Walter, and back.",
+   "caption": "Still West Germany. Eckel to Fritz Walter, and back.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Eckel",
+   "team": "FRG"
+  },
+  {
+   "id": "l056",
+   "voice": "main",
+   "start": 263.89,
+   "end": 266.57,
+   "text": "Hungary mop it up, and Lorant walks it out.",
+   "caption": "Hungary mop it up, and Lorant walks it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l057",
    "voice": "second",
-   "start": 270.43,
-   "end": 273.18,
-   "text": "Look at Hungary now. Everybody wants the ball.",
-   "caption": "Look at Hungary now. Everybody wants the ball.",
+   "start": 266.87,
+   "end": 270.82,
+   "text": "Sepp Herberger has one pair of eyes, and eleven men to worry about.",
+   "caption": "Sepp Herberger has one pair of eyes, and eleven men to worry about.",
    "basis": "opinion"
   },
   {
-   "id": "l059",
+   "id": "l058",
    "voice": "main",
    "start": 276.21,
    "end": 279.86,
@@ -823,7 +879,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l060",
+   "id": "l059",
    "voice": "main",
    "start": 280.61,
    "end": 282.89,
@@ -832,7 +888,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l061",
+   "id": "l060",
    "voice": "second",
    "start": 283.24,
    "end": 289.13,
@@ -841,7 +897,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l062",
+   "id": "l061",
    "voice": "main",
    "start": 289.48,
    "end": 293.24,
@@ -850,7 +906,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l063",
+   "id": "l062",
    "voice": "second",
    "start": 293.59,
    "end": 299.19,
@@ -859,52 +915,59 @@
    "basis": "opinion"
   },
   {
+   "id": "l063",
+   "voice": "main",
+   "start": 300.8,
+   "end": 307.24,
+   "text": "At a penalty, the goalkeeper has to stand on his line, and he may not move his feet until the ball is kicked.",
+   "caption": "At a penalty, the goalkeeper has to stand on his line, and he may not move his feet until the ball is kicked.",
+   "basis": "sourced",
+   "law": "penalty_keeper_still"
+  },
+  {
    "id": "l064",
-   "voice": "second",
-   "start": 303.44,
-   "end": 308.64,
-   "text": "They are going to have to go round West Germany, because they are not going through them.",
-   "caption": "They are going to have to go round West Germany, because they are not going through them.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 311.0,
+   "end": 313.96,
+   "text": "Hungary keep it. Lorant, Bozsik, back to Lorant.",
+   "caption": "Hungary keep it. Lorant, Bozsik, back to Lorant.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Bozsik",
+   "team": "HUN"
   },
   {
    "id": "l065",
    "voice": "main",
-   "start": 311.17,
-   "end": 313.35,
-   "text": "Grosics rolls it out to Buzanszky.",
-   "caption": "Grosics rolls it out to Buzanszky.",
-   "basis": "simulated"
+   "start": 314.26,
+   "end": 317.0,
+   "text": "Kocsis cushions it, first time, to Zakarias.",
+   "caption": "Kocsis cushions it, first time, to Zakarias.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Kocsis",
+   "team": "HUN"
   },
   {
    "id": "l066",
    "voice": "main",
-   "start": 313.65,
-   "end": 315.59,
-   "text": "Jozsef Toth takes on Liebrich.",
-   "caption": "Jozsef Toth takes on Liebrich.",
+   "start": 317.3,
+   "end": 320.21,
+   "text": "It bounces up off his shin, and Eckel is on it.",
+   "caption": "It bounces up off his shin, and Eckel is on it.",
    "basis": "simulated"
   },
   {
    "id": "l067",
-   "voice": "main",
-   "start": 315.89,
-   "end": 318.86,
-   "text": "Hungary want it too quickly, and it comes apart.",
-   "caption": "Hungary want it too quickly, and it comes apart.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l068",
    "voice": "second",
-   "start": 319.16,
-   "end": 323.67,
-   "text": "West Germany are happy to sit and wait. It takes patience to break that down.",
-   "caption": "West Germany are happy to sit and wait. It takes patience to break that down.",
+   "start": 320.51,
+   "end": 324.68,
+   "text": "Eckel covers for everybody. When one man steps out, he fills the hole.",
+   "caption": "Eckel covers for everybody. When one man steps out, he fills the hole.",
    "basis": "opinion"
   },
   {
-   "id": "l069",
+   "id": "l068",
    "voice": "main",
    "start": 326.32,
    "end": 329.86,
@@ -913,7 +976,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l070",
+   "id": "l069",
    "voice": "main",
    "start": 330.21,
    "end": 331.98,
@@ -922,7 +985,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l071",
+   "id": "l070",
    "voice": "second",
    "start": 332.33,
    "end": 335.93,
@@ -931,52 +994,52 @@
    "basis": "opinion"
   },
   {
+   "id": "l071",
+   "voice": "second",
+   "start": 339.91,
+   "end": 344.36,
+   "text": "The ball is holding up in the wet. You have to hit every pass twice as hard.",
+   "caption": "The ball is holding up in the wet. You have to hit every pass twice as hard.",
+   "basis": "opinion"
+  },
+  {
    "id": "l072",
-   "voice": "main",
-   "start": 338.04,
-   "end": 340.38,
-   "text": "Eckel threads it between two of them.",
-   "caption": "Eckel threads it between two of them.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 350.21,
+   "end": 353.92,
+   "text": "Hungary have won every match they have played at this World Cup.",
+   "caption": "Hungary have won every match they have played at this World Cup.",
+   "basis": "sourced"
   },
   {
    "id": "l073",
    "voice": "main",
-   "start": 340.68,
-   "end": 343.82,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
+   "start": 357.05,
+   "end": 360.47,
+   "text": "A clever little pass inside, and Fritz Walter is moving.",
+   "caption": "A clever little pass inside, and Fritz Walter is moving.",
    "basis": "simulated"
   },
   {
    "id": "l074",
-   "voice": "second",
-   "start": 344.12,
-   "end": 348.4,
-   "text": "When Mai has it, everybody else starts to run. That tells you something.",
-   "caption": "When Mai has it, everybody else starts to run. That tells you something.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 360.77,
+   "end": 363.45,
+   "text": "He is crowded out. Three of them round him.",
+   "caption": "He is crowded out. Three of them round him.",
+   "basis": "simulated"
   },
   {
    "id": "l075",
    "voice": "second",
-   "start": 350.21,
-   "end": 354.66,
-   "text": "In the quarter-final it was Brazil, and Hungary won it by four goals to two.",
-   "caption": "In the quarter-final it was Brazil, and Hungary won it by four goals to two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l076",
-   "voice": "second",
-   "start": 357.28,
-   "end": 360.88,
-   "text": "Jozsef Toth likes it to his feet. Give it to him to his feet.",
-   "caption": "Jozsef Toth likes it to his feet. Give it to him to his feet.",
+   "start": 363.75,
+   "end": 366.38,
+   "text": "That is good covering. One goes, one stays.",
+   "caption": "That is good covering. One goes, one stays.",
    "basis": "opinion"
   },
   {
-   "id": "l077",
+   "id": "l076",
    "voice": "main",
    "start": 367.23,
    "end": 369.86,
@@ -985,7 +1048,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l078",
+   "id": "l077",
    "voice": "main",
    "start": 370.21,
    "end": 371.41,
@@ -994,142 +1057,173 @@
    "basis": "sourced"
   },
   {
+   "id": "l078",
+   "voice": "second",
+   "start": 374.39,
+   "end": 378.16,
+   "text": "The space is on the far side. Hungary have not looked there yet.",
+   "caption": "The space is on the far side. Hungary have not looked there yet.",
+   "basis": "opinion"
+  },
+  {
    "id": "l079",
    "voice": "main",
-   "start": 374.77,
-   "end": 377.51,
-   "text": "Loose ball, and it is Bozsik who gets there.",
-   "caption": "Loose ball, and it is Bozsik who gets there.",
-   "basis": "simulated"
+   "start": 378.46,
+   "end": 380.97,
+   "text": "Buzanszky kills it with his first touch.",
+   "caption": "Buzanszky kills it with his first touch.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Buzanszky",
+   "team": "HUN"
   },
   {
    "id": "l080",
    "voice": "main",
-   "start": 377.81,
-   "end": 381.79,
-   "text": "Jozsef Toth wants it in behind. Zakarias gives it to him in front.",
-   "caption": "Jozsef Toth wants it in behind. Zakarias gives it to him in front.",
-   "basis": "simulated"
+   "start": 381.27,
+   "end": 383.61,
+   "text": "Posipal slides in and takes it clean.",
+   "caption": "Posipal slides in and takes it clean.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Posipal",
+   "team": "FRG"
   },
   {
    "id": "l081",
    "voice": "main",
-   "start": 382.09,
-   "end": 385.91,
-   "text": "Posipal sticks to him like chewing gum, and wins it in the end.",
-   "caption": "Posipal sticks to him like chewing gum, and wins it in the end.",
+   "start": 385.87,
+   "end": 388.78,
+   "text": "Kohlmeyer, a few steps forward, and a few more.",
+   "caption": "Kohlmeyer, a few steps forward, and a few more.",
    "basis": "simulated"
   },
   {
    "id": "l082",
-   "voice": "second",
-   "start": 388.71,
-   "end": 392.31,
-   "text": "A match like this one, Ling needs good legs and a thick skin.",
-   "caption": "A match like this one, Ling needs good legs and a thick skin.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 389.08,
+   "end": 391.88,
+   "text": "He slides it into Morlock, between the lines.",
+   "caption": "He slides it into Morlock, between the lines.",
+   "basis": "simulated",
+   "skill": "pass_through"
   },
   {
    "id": "l083",
-   "voice": "second",
-   "start": 395.36,
-   "end": 399.99,
-   "text": "Look how early Eckel turns his head. He has the picture before he has the ball.",
-   "caption": "Look how early Eckel turns his head. He has the picture before he has the ball.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 392.18,
+   "end": 395.26,
+   "text": "Lantos gets his body in the way, and that is that.",
+   "caption": "Lantos gets his body in the way, and that is that.",
+   "basis": "simulated"
   },
   {
    "id": "l084",
-   "voice": "second",
-   "start": 401.59,
-   "end": 404.21,
-   "text": "Ottmar Walter just needs one to drop for him.",
-   "caption": "Ottmar Walter just needs one to drop for him.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 398.04,
+   "end": 401.41,
+   "text": "A lovely touch from Jozsef Toth, and he is facing goal.",
+   "caption": "A lovely touch from Jozsef Toth, and he is facing goal.",
+   "basis": "simulated"
   },
   {
    "id": "l085",
    "voice": "main",
-   "start": 406.34,
-   "end": 408.74,
-   "text": "Eckel looks for the gap. Is there one?",
-   "caption": "Eckel looks for the gap. Is there one?",
-   "basis": "simulated"
+   "start": 401.71,
+   "end": 404.79,
+   "text": "Posipal goes up in the air for it, and gets there.",
+   "caption": "Posipal goes up in the air for it, and gets there.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Posipal",
+   "team": "FRG"
   },
   {
    "id": "l086",
-   "voice": "main",
-   "start": 409.04,
-   "end": 411.32,
-   "text": "One pass too many from West Germany.",
-   "caption": "One pass too many from West Germany.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 405.09,
+   "end": 409.54,
+   "text": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
+   "caption": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
+   "basis": "opinion"
   },
   {
    "id": "l087",
-   "voice": "second",
-   "start": 411.62,
-   "end": 416.08,
-   "text": "The ball is holding up in the wet. You have to hit every pass twice as hard.",
-   "caption": "The ball is holding up in the wet. You have to hit every pass twice as hard.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 411.05,
+   "end": 414.13,
+   "text": "Bozsik and Mai both go, and Mai comes out with it.",
+   "caption": "Bozsik and Mai both go, and Mai comes out with it.",
+   "basis": "simulated"
   },
   {
    "id": "l088",
-   "voice": "second",
-   "start": 418.4,
-   "end": 420.69,
-   "text": "Everybody is soaked, and nobody cares.",
-   "caption": "Everybody is soaked, and nobody cares.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 414.43,
+   "end": 416.89,
+   "text": "Ottmar Walter flicks it on for Morlock.",
+   "caption": "Ottmar Walter flicks it on for Morlock.",
+   "basis": "simulated"
   },
   {
    "id": "l089",
+   "voice": "main",
+   "start": 417.19,
+   "end": 420.44,
+   "text": "The defenders squeeze up, and there is nowhere to go.",
+   "caption": "The defenders squeeze up, and there is nowhere to go.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l090",
    "voice": "second",
-   "start": 422.96,
-   "end": 425.76,
+   "start": 422.06,
+   "end": 426.23,
+   "text": "That is why you play with two up there. One goes short, one goes long.",
+   "caption": "That is why you play with two up there. One goes short, one goes long.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l091",
+   "voice": "main",
+   "start": 430.21,
+   "end": 435.22,
+   "text": "In the quarter-final it was Yugoslavia, and West Germany won it by two goals to nil.",
+   "caption": "In the quarter-final it was Yugoslavia, and West Germany won it by two goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l092",
+   "voice": "main",
+   "start": 437.44,
+   "end": 439.96,
+   "text": "Jozsef Toth holds it up, waits for help.",
+   "caption": "Jozsef Toth holds it up, waits for help.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Jozsef Toth",
+   "team": "HUN"
+  },
+  {
+   "id": "l093",
+   "voice": "main",
+   "start": 440.26,
+   "end": 443.62,
+   "text": "Good covering by Eckel. That could have been a problem.",
+   "caption": "Good covering by Eckel. That could have been a problem.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l094",
+   "voice": "second",
+   "start": 443.92,
+   "end": 446.72,
    "text": "On a pitch like this, a short pass is a gamble.",
    "caption": "On a pitch like this, a short pass is a gamble.",
    "basis": "opinion"
   },
   {
-   "id": "l090",
-   "voice": "main",
-   "start": 430.21,
-   "end": 435.05,
-   "text": "West Germany opened this tournament with a win over Turkey, by four goals to one.",
-   "caption": "West Germany opened this tournament with a win over Turkey, by four goals to one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l091",
-   "voice": "main",
-   "start": 438.8,
-   "end": 441.71,
-   "text": "Collected by Lantos, just outside his own area.",
-   "caption": "Collected by Lantos, just outside his own area.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l092",
-   "voice": "main",
-   "start": 442.01,
-   "end": 444.47,
-   "text": "A heavy touch, but Kocsis gets it back.",
-   "caption": "A heavy touch, but Kocsis gets it back.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l093",
-   "voice": "main",
-   "start": 444.77,
-   "end": 446.43,
-   "text": "Mai nicks it off his toe.",
-   "caption": "Mai nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l094",
+   "id": "l095",
    "voice": "second",
    "start": 450.21,
    "end": 455.18,
@@ -1138,115 +1232,127 @@
    "basis": "sourced"
   },
   {
-   "id": "l095",
-   "voice": "second",
-   "start": 458.07,
-   "end": 460.3,
-   "text": "West Germany have found a rhythm here.",
-   "caption": "West Germany have found a rhythm here.",
-   "basis": "opinion"
-  },
-  {
    "id": "l096",
-   "voice": "second",
-   "start": 462.82,
-   "end": 465.39,
-   "text": "Mai does not run much. He does not have to.",
-   "caption": "Mai does not run much. He does not have to.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 458.99,
+   "end": 462.7,
+   "text": "West Germany have got Hungary running towards their own goal.",
+   "caption": "West Germany have got Hungary running towards their own goal.",
+   "basis": "simulated"
   },
   {
    "id": "l097",
    "voice": "main",
-   "start": 465.69,
-   "end": 469.05,
-   "text": "Kocsis chases it back to Turek, who plays it round him.",
-   "caption": "Kocsis chases it back to Turek, who plays it round him.",
+   "start": 463.0,
+   "end": 466.02,
+   "text": "The pass is behind him, and the move breaks down.",
+   "caption": "The pass is behind him, and the move breaks down.",
    "basis": "simulated"
   },
   {
    "id": "l098",
-   "voice": "main",
-   "start": 469.35,
-   "end": 472.72,
-   "text": "It drops to Buzanszky, and he puts his foot through it.",
-   "caption": "It drops to Buzanszky, and he puts his foot through it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 466.32,
+   "end": 470.78,
+   "text": "You want Fritz Walter running at people, not standing with his back to goal.",
+   "caption": "You want Fritz Walter running at people, not standing with his back to goal.",
+   "basis": "opinion"
   },
   {
    "id": "l099",
    "voice": "main",
-   "start": 474.89,
-   "end": 477.4,
-   "text": "Bozsik comes all the way back to get it.",
-   "caption": "Bozsik comes all the way back to get it.",
-   "basis": "simulated"
+   "start": 473.63,
+   "end": 476.31,
+   "text": "Lorant heads it on, Zakarias runs after it.",
+   "caption": "Lorant heads it on, Zakarias runs after it.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Lorant",
+   "team": "HUN"
   },
   {
    "id": "l100",
    "voice": "main",
-   "start": 477.7,
-   "end": 480.5,
-   "text": "Posipal wins the header, and he wins it well.",
-   "caption": "Posipal wins the header, and he wins it well.",
-   "basis": "simulated"
+   "start": 476.61,
+   "end": 478.84,
+   "text": "Eckel slides across and pinches it.",
+   "caption": "Eckel slides across and pinches it.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Eckel",
+   "team": "FRG"
   },
   {
    "id": "l101",
    "voice": "second",
-   "start": 480.8,
-   "end": 483.08,
-   "text": "The next goal is going to be a big one.",
-   "caption": "The next goal is going to be a big one.",
+   "start": 479.14,
+   "end": 481.08,
+   "text": "It is a game of small spaces now.",
+   "caption": "It is a game of small spaces now.",
    "basis": "opinion"
   },
   {
    "id": "l102",
-   "voice": "main",
-   "start": 485.03,
-   "end": 487.94,
-   "text": "A poor pass by Hungary, and Mai says thank you.",
-   "caption": "A poor pass by Hungary, and Mai says thank you.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 483.64,
+   "end": 488.1,
+   "text": "Bozsik wins it, gives it, and goes to win it again. That is his whole job.",
+   "caption": "Bozsik wins it, gives it, and goes to win it again. That is his whole job.",
+   "basis": "opinion"
   },
   {
    "id": "l103",
-   "voice": "main",
-   "start": 488.24,
-   "end": 490.81,
-   "text": "He runs into a crowd of Hungarian shirts.",
-   "caption": "He runs into a crowd of Hungarian shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l104",
    "voice": "second",
-   "start": 491.11,
-   "end": 494.19,
-   "text": "I cannot separate these two, and I have been trying.",
-   "caption": "I cannot separate these two, and I have been trying.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l105",
-   "voice": "second",
-   "start": 500.21,
-   "end": 505.24,
-   "text": "First match of this World Cup for Hungary, they beat South Korea by nine goals to nil.",
-   "caption": "First match of this World Cup for Hungary, they beat South Korea by nine goals to nil.",
+   "start": 490.21,
+   "end": 494.26,
+   "text": "It began well for Hungary. South Korea, beaten by nine goals to nil.",
+   "caption": "It began well for Hungary. South Korea, beaten by nine goals to nil.",
    "basis": "sourced"
   },
   {
+   "id": "l104",
+   "voice": "main",
+   "start": 496.67,
+   "end": 500.37,
+   "text": "West Germany on the ball. Mai is the one who makes them tick.",
+   "caption": "West Germany on the ball. Mai is the one who makes them tick.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l105",
+   "voice": "main",
+   "start": 500.67,
+   "end": 503.75,
+   "text": "Eckel disguises it, and slides it to Fritz Walter.",
+   "caption": "Eckel disguises it, and slides it to Fritz Walter.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Eckel",
+   "team": "FRG"
+  },
+  {
    "id": "l106",
-   "voice": "second",
-   "start": 508.84,
-   "end": 513.13,
-   "text": "They are doubling up on Hidegkuti every time he gets it. That is respect.",
-   "caption": "They are doubling up on Hidegkuti every time he gets it. That is respect.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 504.05,
+   "end": 506.28,
+   "text": "And Zakarias tracks back to win it.",
+   "caption": "And Zakarias tracks back to win it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Zakarias",
+   "team": "HUN"
   },
   {
    "id": "l107",
+   "voice": "second",
+   "start": 508.71,
+   "end": 511.51,
+   "text": "Buzanszky is a good size for this kind of match.",
+   "caption": "Buzanszky is a good size for this kind of match.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l108",
    "voice": "main",
    "start": 515.81,
    "end": 519.86,
@@ -1255,7 +1361,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l108",
+   "id": "l109",
    "voice": "main",
    "start": 520.21,
    "end": 523.34,
@@ -1264,48 +1370,42 @@
    "basis": "sourced"
   },
   {
-   "id": "l109",
-   "voice": "second",
-   "start": 526.33,
-   "end": 529.25,
-   "text": "The full back is dying to go forward. Let him go.",
-   "caption": "The full back is dying to go forward. Let him go.",
-   "basis": "opinion"
-  },
-  {
    "id": "l110",
-   "voice": "second",
-   "start": 531.55,
-   "end": 534.98,
-   "text": "I like the look of Hungary when they play it forward early.",
-   "caption": "I like the look of Hungary when they play it forward early.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 525.98,
+   "end": 528.49,
+   "text": "Mai gives it away, straight to Zakarias.",
+   "caption": "Mai gives it away, straight to Zakarias.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Mai",
+   "team": "FRG"
   },
   {
    "id": "l111",
    "voice": "main",
-   "start": 537.94,
-   "end": 539.95,
-   "text": "Kocsis spins away from Posipal.",
-   "caption": "Kocsis spins away from Posipal.",
+   "start": 528.79,
+   "end": 532.04,
+   "text": "It fizzles out, and Hungary have to come back for it.",
+   "caption": "It fizzles out, and Hungary have to come back for it.",
    "basis": "simulated"
   },
   {
    "id": "l112",
-   "voice": "main",
-   "start": 540.25,
-   "end": 543.15,
-   "text": "It is a yard behind Kocsis, and he has to stop.",
-   "caption": "It is a yard behind Kocsis, and he has to stop.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 532.34,
+   "end": 537.71,
+   "text": "Posipal does not dive in. He stands up and makes Jozsef Toth think. That is good defending.",
+   "caption": "Posipal does not dive in. He stands up and makes Jozsef Toth think. That is good defending.",
+   "basis": "opinion"
   },
   {
    "id": "l113",
    "voice": "second",
-   "start": 543.45,
-   "end": 545.45,
-   "text": "Neither of them is giving an inch.",
-   "caption": "Neither of them is giving an inch.",
+   "start": 540.57,
+   "end": 544.23,
+   "text": "Those longer studs. You can see who can turn, and who cannot.",
+   "caption": "Those longer studs. You can see who can turn, and who cannot.",
    "basis": "opinion"
   },
   {
@@ -1338,19 +1438,19 @@
   {
    "id": "l117",
    "voice": "second",
-   "start": 564.17,
-   "end": 567.6,
-   "text": "Nothing between them so far, on the pitch or on the board.",
-   "caption": "Nothing between them so far, on the pitch or on the board.",
+   "start": 563.87,
+   "end": 566.84,
+   "text": "West Germany need more people in front of the ball.",
+   "caption": "West Germany need more people in front of the ball.",
    "basis": "opinion"
   },
   {
    "id": "l118",
    "voice": "second",
-   "start": 569.43,
-   "end": 571.83,
-   "text": "Neither side has really taken hold of it.",
-   "caption": "Neither side has really taken hold of it.",
+   "start": 569.11,
+   "end": 572.49,
+   "text": "You have to move the ball quicker than that at this level.",
+   "caption": "You have to move the ball quicker than that at this level.",
    "basis": "opinion"
   },
   {
@@ -1382,101 +1482,109 @@
   },
   {
    "id": "l122",
-   "voice": "second",
-   "start": 591.03,
-   "end": 595.37,
-   "text": "Fritz Walter is not getting much service. He may have to come and find it.",
-   "caption": "Fritz Walter is not getting much service. He may have to come and find it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 590.01,
+   "end": 593.71,
+   "text": "Nicely stepped in by Liebrich, and West Germany have it back.",
+   "caption": "Nicely stepped in by Liebrich, and West Germany have it back.",
+   "basis": "simulated"
   },
   {
    "id": "l123",
-   "voice": "second",
-   "start": 596.91,
-   "end": 599.94,
-   "text": "West Germany are getting closer together. It helps.",
-   "caption": "West Germany are getting closer together. It helps.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 594.01,
+   "end": 596.81,
+   "text": "Rahn knocks it past Lorant, and it is a race.",
+   "caption": "Rahn knocks it past Lorant, and it is a race.",
+   "basis": "simulated"
   },
   {
    "id": "l124",
    "voice": "main",
-   "start": 602.24,
-   "end": 607.25,
-   "text": "In the quarter-final it was Yugoslavia, and West Germany won it by two goals to nil.",
-   "caption": "In the quarter-final it was Yugoslavia, and West Germany won it by two goals to nil.",
-   "basis": "sourced"
+   "start": 597.11,
+   "end": 599.85,
+   "text": "Lorant wins the header, and he wins it well.",
+   "caption": "Lorant wins the header, and he wins it well.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Lorant",
+   "team": "HUN"
   },
   {
    "id": "l125",
    "voice": "second",
-   "start": 611.68,
-   "end": 615.27,
-   "text": "Hungary have left one side open, and I am not sure they know.",
-   "caption": "Hungary have left one side open, and I am not sure they know.",
-   "basis": "opinion"
+   "start": 602.24,
+   "end": 608.24,
+   "text": "The penalty spot is twelve yards out, eleven metres. It sounds close, until it is you standing there.",
+   "caption": "The penalty spot is twelve yards out, eleven metres. It sounds close, until it is you standing there.",
+   "basis": "sourced",
+   "law": "penalty_setup"
   },
   {
    "id": "l126",
    "voice": "main",
-   "start": 617.12,
-   "end": 620.6,
-   "text": "Head up from Eckel, and there is a runner. It is Morlock.",
-   "caption": "Head up from Eckel, and there is a runner. It is Morlock.",
-   "basis": "simulated"
+   "start": 611.11,
+   "end": 614.82,
+   "text": "Hungary win it in midfield, Bozsik with a good strong tackle.",
+   "caption": "Hungary win it in midfield, Bozsik with a good strong tackle.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
   },
   {
    "id": "l127",
    "voice": "main",
-   "start": 620.9,
-   "end": 624.03,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
+   "start": 615.12,
+   "end": 618.82,
+   "text": "And it will not come down for Kocsis. Posipal heads it clear.",
+   "caption": "And it will not come down for Kocsis. Posipal heads it clear.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Posipal",
+   "team": "FRG"
   },
   {
    "id": "l128",
    "voice": "second",
-   "start": 624.33,
-   "end": 628.79,
-   "text": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
-   "caption": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
+   "start": 619.12,
+   "end": 621.52,
+   "text": "Neither side has really taken hold of it.",
+   "caption": "Neither side has really taken hold of it.",
    "basis": "opinion"
   },
   {
    "id": "l129",
-   "voice": "main",
-   "start": 631.51,
-   "end": 635.21,
-   "text": "Nice idea. Hidegkuti lets it run through his legs for Kocsis.",
-   "caption": "Nice idea. Hidegkuti lets it run through his legs for Kocsis.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 623.28,
+   "end": 626.71,
+   "text": "Nothing between them so far, on the pitch or on the board.",
+   "caption": "Nothing between them so far, on the pitch or on the board.",
+   "basis": "opinion"
   },
   {
    "id": "l130",
    "voice": "main",
-   "start": 635.51,
-   "end": 638.31,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
+   "start": 632.24,
+   "end": 636.51,
+   "text": "West Germany have scored twenty-two on the way here, and let in twelve.",
+   "caption": "West Germany have scored twenty-two on the way here, and let in twelve.",
+   "basis": "sourced"
   },
   {
    "id": "l131",
    "voice": "second",
-   "start": 638.61,
-   "end": 643.12,
-   "text": "When that ball gets wet it weighs a lot more. Ask anybody who has to head it.",
-   "caption": "When that ball gets wet it weighs a lot more. Ask anybody who has to head it.",
+   "start": 639.6,
+   "end": 641.6,
+   "text": "Neither of them is giving an inch.",
+   "caption": "Neither of them is giving an inch.",
    "basis": "opinion"
   },
   {
    "id": "l132",
    "voice": "second",
-   "start": 644.48,
-   "end": 648.48,
-   "text": "This is the part of the match where your legs start asking questions.",
-   "caption": "This is the part of the match where your legs start asking questions.",
+   "start": 643.0,
+   "end": 646.19,
+   "text": "It looks slow from up here. It is not slow down there.",
+   "caption": "It looks slow from up here. It is not slow down there.",
    "basis": "opinion"
   },
   {
@@ -1509,37 +1617,43 @@
   {
    "id": "l136",
    "voice": "main",
-   "start": 660.84,
-   "end": 664.21,
-   "text": "West Germany start again from the back, with Kohlmeyer.",
-   "caption": "West Germany start again from the back, with Kohlmeyer.",
-   "basis": "simulated"
+   "start": 659.58,
+   "end": 662.94,
+   "text": "Schafer stops, and starts, and he is half a yard clear.",
+   "caption": "Schafer stops, and starts, and he is half a yard clear.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Schafer",
+   "team": "FRG"
   },
   {
    "id": "l137",
    "voice": "main",
-   "start": 664.51,
-   "end": 667.82,
-   "text": "Schafer goes outside, then inside, then outside again.",
-   "caption": "Schafer goes outside, then inside, then outside again.",
-   "basis": "simulated"
+   "start": 663.24,
+   "end": 667.12,
+   "text": "Buzanszky takes no chances, and it goes back where it came from.",
+   "caption": "Buzanszky takes no chances, and it goes back where it came from.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Buzanszky",
+   "team": "HUN"
   },
   {
    "id": "l138",
-   "voice": "main",
-   "start": 668.12,
-   "end": 672.1,
-   "text": "Bozsik intercepts, and now West Germany have to run the other way.",
-   "caption": "Bozsik intercepts, and now West Germany have to run the other way.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 667.42,
+   "end": 671.64,
+   "text": "The distances are too big. Eckel and Morlock are in different postcodes.",
+   "caption": "The distances are too big. Eckel and Morlock are in different postcodes.",
+   "basis": "opinion"
   },
   {
    "id": "l139",
    "voice": "second",
-   "start": 672.4,
-   "end": 676.63,
-   "text": "There, see that? Bozsik lets him have the ball and takes away the pass.",
-   "caption": "There, see that? Bozsik lets him have the ball and takes away the pass.",
+   "start": 674.46,
+   "end": 677.94,
+   "text": "You would not bet on this one yet. Not with your own money.",
+   "caption": "You would not bet on this one yet. Not with your own money.",
    "basis": "opinion"
   },
   {
@@ -1563,68 +1677,50 @@
   {
    "id": "l142",
    "voice": "second",
-   "start": 688.27,
-   "end": 692.38,
-   "text": "When Hungary lose it, count how many run back. That is the real test.",
-   "caption": "When Hungary lose it, count how many run back. That is the real test.",
+   "start": 687.49,
+   "end": 690.23,
+   "text": "Bozsik does not run much. He does not have to.",
+   "caption": "Bozsik does not run much. He does not have to.",
    "basis": "opinion"
   },
   {
    "id": "l143",
-   "voice": "main",
-   "start": 692.68,
-   "end": 695.99,
-   "text": "It is with Zakarias, wide on the right, near the line.",
-   "caption": "It is with Zakarias, wide on the right, near the line.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 692.31,
+   "end": 696.31,
+   "text": "This is the part of the match where your legs start asking questions.",
+   "caption": "This is the part of the match where your legs start asking questions.",
+   "basis": "opinion"
   },
   {
    "id": "l144",
-   "voice": "main",
-   "start": 696.29,
-   "end": 699.2,
-   "text": "Liebrich puts it out for a throw. Safety first.",
-   "caption": "Liebrich puts it out for a throw. Safety first.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 702.24,
+   "end": 707.04,
+   "text": "Uruguay were the last team to try to stop Hungary. They lost by four goals to two.",
+   "caption": "Uruguay were the last team to try to stop Hungary. They lost by four goals to two.",
+   "basis": "sourced"
   },
   {
    "id": "l145",
    "voice": "second",
-   "start": 702.24,
-   "end": 705.96,
-   "text": "Hungary have won every match they have played at this World Cup.",
-   "caption": "Hungary have won every match they have played at this World Cup.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l146",
-   "voice": "main",
-   "start": 710.23,
-   "end": 713.65,
-   "text": "Mai goes himself, he has a lot of grass in front of him.",
-   "caption": "Mai goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l147",
-   "voice": "main",
-   "start": 713.95,
-   "end": 716.52,
-   "text": "Buzanszky gets a foot in. Good defending.",
-   "caption": "Buzanszky gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l148",
-   "voice": "second",
-   "start": 716.82,
-   "end": 720.19,
-   "text": "You have to move the ball quicker than that at this level.",
-   "caption": "You have to move the ball quicker than that at this level.",
+   "start": 711.04,
+   "end": 714.86,
+   "text": "You do not envy Ling. Every decision, half the ground disagrees.",
+   "caption": "You do not envy Ling. Every decision, half the ground disagrees.",
    "basis": "opinion"
   },
   {
-   "id": "l149",
+   "id": "l146",
+   "voice": "second",
+   "start": 716.73,
+   "end": 720.85,
+   "text": "Posipal would rather be anywhere else than one against one with Puskas.",
+   "caption": "Posipal would rather be anywhere else than one against one with Puskas.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l147",
    "voice": "main",
    "start": 722.24,
    "end": 728.1,
@@ -1633,106 +1729,82 @@
    "basis": "sourced"
   },
   {
-   "id": "l150",
+   "id": "l148",
+   "voice": "second",
+   "start": 731.65,
+   "end": 735.93,
+   "text": "It is not the trick that beats a man, it is the change of speed after it.",
+   "caption": "It is not the trick that beats a man, it is the change of speed after it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l149",
    "voice": "main",
-   "start": 730.61,
-   "end": 733.07,
-   "text": "Puskas checks back onto his other foot.",
-   "caption": "Puskas checks back onto his other foot.",
-   "basis": "simulated"
+   "start": 742.24,
+   "end": 747.14,
+   "text": "To get here, West Germany had to go past Austria. They did it by six goals to one.",
+   "caption": "To get here, West Germany had to go past Austria. They did it by six goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l150",
+   "voice": "second",
+   "start": 751.03,
+   "end": 752.98,
+   "text": "Hungary have found a rhythm here.",
+   "caption": "Hungary have found a rhythm here.",
+   "basis": "opinion"
   },
   {
    "id": "l151",
    "voice": "main",
-   "start": 733.37,
-   "end": 735.65,
-   "text": "Nothing there for Hungary this time.",
-   "caption": "Nothing there for Hungary this time.",
-   "basis": "simulated"
+   "start": 754.98,
+   "end": 758.23,
+   "text": "Hidegkuti puts his body between Posipal and the ball.",
+   "caption": "Hidegkuti puts his body between Posipal and the ball.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Hidegkuti",
+   "team": "HUN"
   },
   {
    "id": "l152",
-   "voice": "second",
-   "start": 735.95,
-   "end": 739.61,
-   "text": "You start with eleven and you finish with whoever can stand up.",
-   "caption": "You start with eleven and you finish with whoever can stand up.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 758.53,
+   "end": 761.49,
+   "text": "Posipal does the simple thing, and does it well.",
+   "caption": "Posipal does the simple thing, and does it well.",
+   "basis": "simulated"
   },
   {
    "id": "l153",
    "voice": "second",
-   "start": 742.06,
-   "end": 746.18,
-   "text": "Fritz Walter and Morlock understand each other. You cannot coach that.",
-   "caption": "Fritz Walter and Morlock understand each other. You cannot coach that.",
+   "start": 761.79,
+   "end": 764.94,
+   "text": "There is a pass on there, and Bozsik has not seen it.",
+   "caption": "There is a pass on there, and Bozsik has not seen it.",
    "basis": "opinion"
   },
   {
    "id": "l154",
-   "voice": "main",
-   "start": 749.01,
-   "end": 752.82,
-   "text": "Ottmar Walter rolls his foot over it, and Lorant does not bite.",
-   "caption": "Ottmar Walter rolls his foot over it, and Lorant does not bite.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 753.12,
-   "end": 755.92,
-   "text": "Rahn lets it run too far, and Lorant mops up.",
-   "caption": "Rahn lets it run too far, and Lorant mops up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l156",
    "voice": "second",
-   "start": 756.22,
-   "end": 760.17,
-   "text": "Lorant would rather be anywhere else than one against one with Rahn.",
-   "caption": "Lorant would rather be anywhere else than one against one with Rahn.",
+   "start": 767.46,
+   "end": 772.38,
+   "text": "They are going to have to go round Hungary, because they are not going through them.",
+   "caption": "They are going to have to go round Hungary, because they are not going through them.",
    "basis": "opinion"
   },
   {
-   "id": "l157",
-   "voice": "main",
-   "start": 762.24,
-   "end": 768.22,
-   "text": "Before today West Germany had played five matches here, with twenty-two goals for and twelve against.",
-   "caption": "Before today West Germany had played five matches here, with twenty-two goals for and twelve against.",
-   "basis": "sourced"
+   "id": "l155",
+   "voice": "second",
+   "start": 775.13,
+   "end": 778.73,
+   "text": "Hungary have left one side open, and I am not sure they know.",
+   "caption": "Hungary have left one side open, and I am not sure they know.",
+   "basis": "opinion"
   },
   {
-   "id": "l158",
-   "voice": "main",
-   "start": 771.1,
-   "end": 773.44,
-   "text": "Buzanszky to Lantos, no hurry at all.",
-   "caption": "Buzanszky to Lantos, no hurry at all.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l159",
-   "voice": "main",
-   "start": 773.74,
-   "end": 776.31,
-   "text": "And Hungary are three against three here.",
-   "caption": "And Hungary are three against three here.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l160",
-   "voice": "main",
-   "start": 776.61,
-   "end": 779.64,
-   "text": "Almost. Eckel got the very end of his boot to it.",
-   "caption": "Almost. Eckel got the very end of his boot to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l161",
+   "id": "l156",
    "voice": "main",
    "start": 780.86,
    "end": 781.89,
@@ -1741,7 +1813,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l162",
+   "id": "l157",
    "voice": "main",
    "start": 782.24,
    "end": 784.19,
@@ -1750,88 +1822,68 @@
    "basis": "sourced"
   },
   {
-   "id": "l163",
+   "id": "l158",
    "voice": "main",
-   "start": 787.73,
-   "end": 790.35,
-   "text": "Turek takes his time, then finds Liebrich.",
-   "caption": "Turek takes his time, then finds Liebrich.",
-   "basis": "simulated"
+   "start": 787.89,
+   "end": 791.71,
+   "text": "That is a good first touch from Eckel, and it gives him a yard.",
+   "caption": "That is a good first touch from Eckel, and it gives him a yard.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Eckel",
+   "team": "FRG"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 792.01,
+   "end": 795.15,
+   "text": "A little chip from Mai, down the side of Buzanszky.",
+   "caption": "A little chip from Mai, down the side of Buzanszky.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Mai",
+   "team": "FRG"
+  },
+  {
+   "id": "l160",
+   "voice": "main",
+   "start": 795.45,
+   "end": 799.89,
+   "text": "He cannot find a way through, and West Germany turn round and start again.",
+   "caption": "He cannot find a way through, and West Germany turn round and start again.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l161",
+   "voice": "second",
+   "start": 802.58,
+   "end": 806.75,
+   "text": "There, see that? Eckel lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Eckel lets him have the ball and takes away the pass.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l162",
+   "voice": "second",
+   "start": 812.24,
+   "end": 816.7,
+   "text": "In the quarter-final it was Brazil, and Hungary won it by four goals to two.",
+   "caption": "In the quarter-final it was Brazil, and Hungary won it by four goals to two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l163",
+   "voice": "second",
+   "start": 820.86,
+   "end": 823.67,
+   "text": "This is where the big players put their hand up.",
+   "caption": "This is where the big players put their hand up.",
+   "basis": "opinion"
   },
   {
    "id": "l164",
-   "voice": "main",
-   "start": 790.65,
-   "end": 793.34,
-   "text": "Mai disguises it, and slides it to Morlock.",
-   "caption": "Mai disguises it, and slides it to Morlock.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l165",
-   "voice": "main",
-   "start": 793.64,
-   "end": 796.55,
-   "text": "And Lorant waits, waits, and takes it from him.",
-   "caption": "And Lorant waits, waits, and takes it from him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l166",
-   "voice": "second",
-   "start": 798.41,
-   "end": 800.3,
-   "text": "Bozsik has hardly wasted a ball.",
-   "caption": "Bozsik has hardly wasted a ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l167",
-   "voice": "second",
-   "start": 802.86,
-   "end": 806.8,
-   "text": "A twisted ankle here, and you stay on and limp. That is how it is.",
-   "caption": "A twisted ankle here, and you stay on and limp. That is how it is.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 808.55,
-   "end": 811.58,
-   "text": "Bozsik calls for it early, and Buzanszky listens.",
-   "caption": "Bozsik calls for it early, and Buzanszky listens.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l169",
-   "voice": "main",
-   "start": 811.88,
-   "end": 814.79,
-   "text": "Jozsef Toth against Kohlmeyer, one against one.",
-   "caption": "Jozsef Toth against Kohlmeyer, one against one.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l170",
-   "voice": "main",
-   "start": 815.09,
-   "end": 818.11,
-   "text": "Kohlmeyer slides, and he takes the ball, cleanly.",
-   "caption": "Kohlmeyer slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l171",
-   "voice": "second",
-   "start": 819.64,
-   "end": 823.07,
-   "text": "Mai is still running. I do not know where he gets it from.",
-   "caption": "Mai is still running. I do not know where he gets it from.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l172",
    "voice": "main",
    "start": 828.58,
    "end": 831.89,
@@ -1840,7 +1892,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l173",
+   "id": "l165",
    "voice": "main",
    "start": 832.24,
    "end": 833.9,
@@ -1849,106 +1901,101 @@
    "basis": "sourced"
   },
   {
+   "id": "l166",
+   "voice": "second",
+   "start": 837.65,
+   "end": 843.25,
+   "text": "Hungary are passing it well, but they are passing it in front of West Germany, not behind them.",
+   "caption": "Hungary are passing it well, but they are passing it in front of West Germany, not behind them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l167",
+   "voice": "second",
+   "start": 845.81,
+   "end": 849.52,
+   "text": "Zakarias is still running. I do not know where he gets it from.",
+   "caption": "Zakarias is still running. I do not know where he gets it from.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 851.28,
+   "end": 854.02,
+   "text": "Loose ball, and it is Bozsik who gets there.",
+   "caption": "Loose ball, and it is Bozsik who gets there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l169",
+   "voice": "main",
+   "start": 854.32,
+   "end": 856.71,
+   "text": "Bozsik threads it between two of them.",
+   "caption": "Bozsik threads it between two of them.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Bozsik",
+   "team": "HUN"
+  },
+  {
+   "id": "l170",
+   "voice": "main",
+   "start": 857.01,
+   "end": 860.04,
+   "text": "Kohlmeyer slides, and he takes the ball, cleanly.",
+   "caption": "Kohlmeyer slides, and he takes the ball, cleanly.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l171",
+   "voice": "second",
+   "start": 861.57,
+   "end": 864.32,
+   "text": "Lantos plays with his head. It saves his legs.",
+   "caption": "Lantos plays with his head. It saves his legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l172",
+   "voice": "main",
+   "start": 864.62,
+   "end": 866.1,
+   "text": "Mai slows it all down.",
+   "caption": "Mai slows it all down.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 866.4,
+   "end": 869.14,
+   "text": "Zakarias reads the pass before it is played.",
+   "caption": "Zakarias reads the pass before it is played.",
+   "basis": "simulated"
+  },
+  {
    "id": "l174",
    "voice": "main",
-   "start": 837.8,
-   "end": 839.81,
-   "text": "Rahn waits for Mai to catch up.",
-   "caption": "Rahn waits for Mai to catch up.",
-   "basis": "simulated"
+   "start": 872.24,
+   "end": 877.71,
+   "text": "At a free kick, the other side must stand ten yards away. That is a little over nine metres.",
+   "caption": "At a free kick, the other side must stand ten yards away. That is a little over nine metres.",
+   "basis": "sourced",
+   "law": "ten_yards"
   },
   {
    "id": "l175",
-   "voice": "main",
-   "start": 840.11,
-   "end": 842.73,
-   "text": "Not this time. Zakarias gets back in time.",
-   "caption": "Not this time. Zakarias gets back in time.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 881.34,
+   "end": 883.74,
+   "text": "You can feel it. One goal wins this now.",
+   "caption": "You can feel it. One goal wins this now.",
+   "basis": "opinion"
   },
   {
    "id": "l176",
-   "voice": "second",
-   "start": 843.03,
-   "end": 845.54,
-   "text": "If you have a trick left, now is the time.",
-   "caption": "If you have a trick left, now is the time.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l177",
-   "voice": "second",
-   "start": 847.12,
-   "end": 850.26,
-   "text": "There is a pass on there, and Bozsik has not seen it.",
-   "caption": "There is a pass on there, and Bozsik has not seen it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l178",
-   "voice": "second",
-   "start": 852.24,
-   "end": 857.04,
-   "text": "Uruguay were the last team to try to stop Hungary. They lost by four goals to two.",
-   "caption": "Uruguay were the last team to try to stop Hungary. They lost by four goals to two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l179",
-   "voice": "second",
-   "start": 861.57,
-   "end": 865.34,
-   "text": "Liebrich has kept Jozsef Toth quiet up to now. That is not easy.",
-   "caption": "Liebrich has kept Jozsef Toth quiet up to now. That is not easy.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l180",
-   "voice": "main",
-   "start": 867.31,
-   "end": 869.94,
-   "text": "Lorant chests it down and plays it simple.",
-   "caption": "Lorant chests it down and plays it simple.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 870.24,
-   "end": 872.98,
-   "text": "He slides it into Czibor, between the lines.",
-   "caption": "He slides it into Czibor, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l182",
-   "voice": "main",
-   "start": 873.28,
-   "end": 876.3,
-   "text": "Eckel arrives like a train, and he gets the ball.",
-   "caption": "Eckel arrives like a train, and he gets the ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l183",
-   "voice": "second",
-   "start": 876.6,
-   "end": 879.91,
-   "text": "You can hear them breathing from up here. Well, almost.",
-   "caption": "You can hear them breathing from up here. Well, almost.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l184",
-   "voice": "second",
-   "start": 882.43,
-   "end": 886.43,
-   "text": "Watch Ottmar Walter when he does not have it. He never stops moving.",
-   "caption": "Watch Ottmar Walter when he does not have it. He never stops moving.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l185",
    "voice": "main",
    "start": 889.27,
    "end": 891.89,
@@ -1957,7 +2004,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l186",
+   "id": "l177",
    "voice": "main",
    "start": 892.24,
    "end": 895.66,
@@ -1966,97 +2013,91 @@
    "basis": "sourced"
   },
   {
-   "id": "l187",
+   "id": "l178",
    "voice": "second",
-   "start": 898.95,
-   "end": 902.55,
-   "text": "Eckel is pointing where he wants it. He is the boss in there.",
-   "caption": "Eckel is pointing where he wants it. He is the boss in there.",
+   "start": 897.76,
+   "end": 901.76,
+   "text": "A good defender makes you do what he wants. Kohlmeyer is doing that.",
+   "caption": "A good defender makes you do what he wants. Kohlmeyer is doing that.",
    "basis": "opinion"
   },
   {
-   "id": "l188",
+   "id": "l179",
    "voice": "main",
-   "start": 902.85,
-   "end": 905.14,
-   "text": "Mai, and he waves everybody forward.",
-   "caption": "Mai, and he waves everybody forward.",
+   "start": 904.1,
+   "end": 907.01,
+   "text": "A throw-in to Hungary, taken quickly by Lorant.",
+   "caption": "A throw-in to Hungary, taken quickly by Lorant.",
+   "basis": "simulated",
+   "skill": "throw_in",
+   "player": "Lorant",
+   "team": "HUN"
+  },
+  {
+   "id": "l180",
+   "voice": "main",
+   "start": 907.31,
+   "end": 909.66,
+   "text": "Jozsef Toth spins away from Liebrich.",
+   "caption": "Jozsef Toth spins away from Liebrich.",
    "basis": "simulated"
   },
   {
-   "id": "l189",
+   "id": "l181",
    "voice": "main",
-   "start": 905.44,
-   "end": 908.46,
-   "text": "And that is the end of that. Lorant, up and away.",
-   "caption": "And that is the end of that. Lorant, up and away.",
+   "start": 909.96,
+   "end": 913.09,
+   "text": "And Liebrich says no thanks, and thumps it upfield.",
+   "caption": "And Liebrich says no thanks, and thumps it upfield.",
    "basis": "simulated"
   },
   {
-   "id": "l190",
+   "id": "l182",
    "voice": "second",
-   "start": 910.47,
-   "end": 914.12,
-   "text": "Watch the space behind Posipal. That is where I would play it.",
-   "caption": "Watch the space behind Posipal. That is where I would play it.",
+   "start": 913.39,
+   "end": 917.05,
+   "text": "Czibor keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Czibor keeps drifting inside. That leaves the whole wing open.",
    "basis": "opinion"
   },
   {
-   "id": "l191",
+   "id": "l183",
    "voice": "second",
-   "start": 917.15,
-   "end": 920.97,
-   "text": "It is funny, everybody watches the ball. Watch Zakarias instead.",
-   "caption": "It is funny, everybody watches the ball. Watch Zakarias instead.",
+   "start": 918.59,
+   "end": 921.96,
+   "text": "Do you stick or do you twist? I would not like to choose.",
+   "caption": "Do you stick or do you twist? I would not like to choose.",
    "basis": "opinion"
   },
   {
-   "id": "l192",
+   "id": "l184",
+   "voice": "second",
+   "start": 924.0,
+   "end": 927.19,
+   "text": "Kohlmeyer has a lovely left foot, or a very lucky one.",
+   "caption": "Kohlmeyer has a lovely left foot, or a very lucky one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l185",
    "voice": "main",
-   "start": 922.24,
-   "end": 926.17,
-   "text": "West Germany beat Austria in the semi-final, by six goals to one.",
-   "caption": "West Germany beat Austria in the semi-final, by six goals to one.",
+   "start": 932.24,
+   "end": 936.34,
+   "text": "It began well for West Germany. Turkey, beaten by four goals to one.",
+   "caption": "It began well for West Germany. Turkey, beaten by four goals to one.",
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l186",
    "voice": "second",
-   "start": 929.1,
-   "end": 932.81,
-   "text": "Good players make time. Bozsik has made himself a whole second.",
-   "caption": "Good players make time. Bozsik has made himself a whole second.",
+   "start": 938.91,
+   "end": 942.22,
+   "text": "You can hear them breathing from up here. Well, almost.",
+   "caption": "You can hear them breathing from up here. Well, almost.",
    "basis": "opinion"
   },
   {
-   "id": "l194",
-   "voice": "main",
-   "start": 935.0,
-   "end": 939.1,
-   "text": "Lorant has all the time he wants, and all the pitch in front of him.",
-   "caption": "Lorant has all the time he wants, and all the pitch in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l195",
-   "voice": "main",
-   "start": 939.4,
-   "end": 942.65,
-   "text": "West Germany have everybody back. There is no way in.",
-   "caption": "West Germany have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l196",
-   "voice": "second",
-   "start": 942.95,
-   "end": 947.12,
-   "text": "Czibor is playing on the shoulder of Liebrich. Any slip, and he is in.",
-   "caption": "Czibor is playing on the shoulder of Liebrich. Any slip, and he is in.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l197",
+   "id": "l187",
    "voice": "main",
    "start": 948.3,
    "end": 951.89,
@@ -2065,7 +2106,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l198",
+   "id": "l188",
    "voice": "main",
    "start": 952.64,
    "end": 956.74,
@@ -2074,7 +2115,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l199",
+   "id": "l189",
    "voice": "second",
    "start": 957.09,
    "end": 962.92,
@@ -2083,7 +2124,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l200",
+   "id": "l190",
    "voice": "main",
    "start": 963.27,
    "end": 965.78,
@@ -2092,7 +2133,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l201",
+   "id": "l191",
    "voice": "main",
    "start": 966.13,
    "end": 971.03,
@@ -2101,7 +2142,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l202",
+   "id": "l192",
    "voice": "second",
    "start": 971.38,
    "end": 977.43,
@@ -2110,16 +2151,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l203",
+   "id": "l193",
    "voice": "second",
    "start": 981.36,
-   "end": 985.08,
-   "text": "Morlock keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Morlock keeps drifting inside. That leaves the whole wing open.",
+   "end": 985.25,
+   "text": "Schafer has gone quiet. That worries me more than when he is loud.",
+   "caption": "Schafer has gone quiet. That worries me more than when he is loud.",
    "basis": "opinion"
   },
   {
-   "id": "l204",
+   "id": "l194",
    "voice": "main",
    "start": 989.44,
    "end": 991.89,
@@ -2128,7 +2169,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l205",
+   "id": "l195",
    "voice": "main",
    "start": 992.24,
    "end": 995.89,
@@ -2137,7 +2178,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l206",
+   "id": "l196",
    "voice": "second",
    "start": 996.24,
    "end": 1000.47,
@@ -2146,25 +2187,25 @@
    "basis": "opinion"
   },
   {
-   "id": "l207",
+   "id": "l197",
    "voice": "main",
-   "start": 1002.0,
-   "end": 1003.49,
+   "start": 1002.07,
+   "end": 1003.56,
    "text": "Czibor, from close in!",
    "caption": "Czibor, from close in!",
    "basis": "sourced"
   },
   {
-   "id": "l208",
+   "id": "l198",
    "voice": "main",
-   "start": 1003.84,
-   "end": 1005.85,
+   "start": 1003.91,
+   "end": 1005.91,
    "text": "Turek! Turek has done it again!",
    "caption": "Turek! Turek has done it again!",
    "basis": "sourced"
   },
   {
-   "id": "l209",
+   "id": "l199",
    "voice": "main",
    "start": 1012.54,
    "end": 1014.83,
@@ -2173,7 +2214,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l210",
+   "id": "l200",
    "voice": "main",
    "start": 1015.18,
    "end": 1018.37,
@@ -2182,7 +2223,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l211",
+   "id": "l201",
    "voice": "second",
    "start": 1018.72,
    "end": 1021.98,
@@ -2191,7 +2232,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l212",
+   "id": "l202",
    "voice": "main",
    "start": 1022.33,
    "end": 1026.83,
@@ -2200,7 +2241,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l213",
+   "id": "l203",
    "voice": "main",
    "start": 1027.98,
    "end": 1030.94,
@@ -2209,7 +2250,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l214",
+   "id": "l204",
    "voice": "main",
    "start": 1031.29,
    "end": 1035.28,
@@ -2218,7 +2259,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l215",
+   "id": "l205",
    "voice": "main",
    "start": 1035.63,
    "end": 1040.42,
@@ -2227,7 +2268,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l216",
+   "id": "l206",
    "voice": "second",
    "start": 1040.77,
    "end": 1046.02,
@@ -2236,7 +2277,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l217",
+   "id": "l207",
    "voice": "main",
    "start": 1046.37,
    "end": 1051.38,

@@ -41,85 +41,87 @@ Voice 1 = main commentary, voice 2 = second voice. (~) = simulated linking play,
 `02:09` **2** A German has not touched the ball yet! Not one! And the referee is pointing to the spot!  
 `02:16` **1** Neeskens. A long run up.  
 `02:18` **1** Straight down the middle! The Netherlands lead!  
-`02:22` **2** Maier dived, and the ball went exactly where he had been standing.  
-`02:26` **1** Neeskens, number thirteen, in the second minute. Netherlands one, West Germany nil.  
+`02:21` **2** Maier dived, and the ball went exactly where he had been standing.  
+`02:25` **1** Neeskens, number thirteen, in the second minute. Netherlands one, West Germany nil.  
 `02:31` **2** Hard and straight. It takes nerve, because if the keeper stands still you look foolish.  
 `02:37` **1** The referee reaches for his pocket. It is yellow, for Vogts, number two, West Germany.  
 `02:43` **2** That is for a foul on Cruyff, and he has been told to follow him everywhere. This is going to be a long day.  
-`02:52` **2** The Netherlands look a different team with a goal in the bag.  
-`02:58` **2** How do West Germany react? The next ten minutes will tell us a lot.  
-`03:04` **2** West Germany have not lost their heads. That is a good sign.  
-`03:10` **2** West Germany are still in this, all the way in it.  
-`03:15` **2** You do not envy Taylor. Every decision, half the ground disagrees.  
-`03:25` **2** The Netherlands and West Germany have waited until now to meet at a World Cup.  
-`03:33` **1** (~) Jansen drops deep to collect it.  
-`03:35` **1** (~) Vogts was favourite for that, and he gets it.  
-`03:38` **2** A long ball is only a bad ball if nobody gets to it.  
+`02:52` **1** (~) A long throw from Jongbloed, and Van Hanegem is on to it.  
+`02:56` **1** (~) Van Hanegem floats one forward.  
+`02:58` **1** (~) Vogts gets his body in the way, and that is that.  
+`03:02` **2** You see how Cruyff looks over his shoulder? He knows where Vogts is, all the time.  
+`03:09` **2** How do West Germany react? The next ten minutes will tell us a lot.  
+`03:13` **1** (~) West Germany, patient. Breitner to Maier, and out again to Vogts.  
+`03:18` **1** (~) Rijsbergen is not a man to get past twice.  
+`03:25` **2** First meeting at a World Cup for the Netherlands and West Germany.  
+`03:32` **2** Cruyff keeps drifting inside. That leaves the whole wing open.  
+`03:38` **2** Schwarzenbeck is giving Rensenbrink two metres. I would not give him one.  
 `03:45` **1** There is a brand new trophy waiting. Brazil kept the old one.  
-`03:52` **2** The Olympiastadion. If you play here on a day like this, you tell your grandchildren.  
-`04:00` **2** Hoeness does not run much. He does not have to.  
-`04:05` **2** Maier is a long way off his line. I hope he knows what he is doing.  
-`04:10` **1** (~) Breitner swaps it with Schwarzenbeck, and looks again.  
-`04:13` **1** (~) Van Hanegem arrives like a train, and he gets the ball.  
-`04:19` **1** (~) Rijsbergen is allowed to come, so he comes.  
-`04:22` **1** (~) Hoeness intercepts, and now the Netherlands have to run the other way.  
-`04:27` **2** Jansen has had plenty of the ball already. That is a good sign for the Netherlands.  
-`04:34` **2** A match like this one, Taylor needs good legs and a thick skin.  
-`04:40` **1** (~) Schwarzenbeck, a few steps forward, and a few more.  
-`04:44` **1** (~) Holzenbein drags Suurbier out of position, and there is a hole there now.  
-`04:48` **1** (~) Suurbier takes no chances, and it goes back where it came from.  
-`04:52` **2** I would love to hear what Helmut Schon says to them at the break.  
-`04:59` **1** (~) Rijsbergen looks up, and he has options.  
-`05:02` **1** (~) Rensenbrink against two. Two win.  
-`05:04` **2** The first pass forward is always the hardest one.  
-`05:08` **2** You need one player who is not nervous. For West Germany it is Bonhof.  
-`05:15` **1** Frei Otto helped to design that roof. The model for it was a tent he made for a world fair in Montreal.  
-`05:25` **1** (~) Maier rolls it out to Vogts.  
-`05:27` **1** (~) Cut out by Haan, who has had a very tidy game so far.  
-`05:30` **2** Haan has read everything so far. It is like he has seen the script.  
-`05:36` **2** Nice and calm from Jongbloed. A nervous goalkeeper makes a nervous defence.  
-`05:45` **1** Yellow card for Van Hanegem, number three, the Netherlands.  
-`05:53` **2** First few minutes, you just want a touch. Then you feel better.  
+`03:53` **1** (~) Hoeness and Van Hanegem both go, and Van Hanegem comes out with it.  
+`03:57` **1** (~) Still the Netherlands. Neeskens to Cruyff, and back.  
+`04:00` **1** (~) One pass too many from the Netherlands.  
+`04:06` **1** (~) Beckenbauer stretches, reaches it, and keeps it in.  
+`04:09` **1** (~) Haan gets a foot in. Good defending.  
+`04:12` **2** In the seat of Rinus Michels, I would be quite pleased with that shape.  
+`04:18` **2** You have to move the ball quicker than that at this level.  
+`04:21` **1** (~) Haan brings it down on his thigh, and looks for Neeskens.  
+`04:25` **1** (~) That is over-hit, and he puts up a hand to say sorry.  
+`04:30` **2** Schwarzenbeck is a good size for this kind of match.  
+`04:35` **1** Frei Otto helped to design that roof. The model for it was a tent he made for a world fair in Montreal.  
+`04:44` **1** (~) Overath has a look round first. Now he wants the ball.  
+`04:48` **1** (~) The Netherlands have it now, and Neeskens is asking for calm.  
+`04:52` **2** Suurbier would rather be anywhere else than one against one with Holzenbein.  
+`04:59` **2** Jansen does not run much. He does not have to.  
+`05:04` **1** (~) Neeskens, number thirteen, wants it, and he gets it.  
+`05:07` **1** (~) Jansen hits it long, right across to the other side.  
+`05:11` **1** (~) Hoeness intercepts, and now the Netherlands have to run the other way.  
+`05:15` **2** Watch the goalkeeper's position. He is almost a defender.  
+`05:20` **1** (~) Now West Germany build, through Bonhof.  
+`05:23` **1** (~) Muller and Grabowski go for the same ball, and neither of them gets it.  
+`05:28` **2** West Germany have not lost their heads. That is a good sign.  
+`05:33` **1** (~) The Netherlands have it, and Jansen wants it to feet.  
+`05:36` **1** (~) The Netherlands have got West Germany running towards their own goal.  
+`05:41` **1** (~) That is where Rep wanted it a second ago.  
+`05:45` **2** Two substitutes each, and that is all. If you spend them early, you had better hope that nobody gets hurt.  
+`05:53` **1** Yellow card for Van Hanegem, number three, the Netherlands.  
 `06:00` **1** Holzenbein goes into the box, he is down! Another penalty! Breitner will take it.  
 `06:06` **1** Breitner scores! One each!  
 `06:08` **2** Was it a foul? The Dutch say he dived. They will say it for ever.  
 `06:12` **1** Breitner, number three, in the twenty-fifth minute. It is one each.  
 `06:16` **2** No long run-up, no blast. He sees the keeper lean and he slides it in low.  
-`06:24` **1** (~) The Netherlands start again from the back, with Krol.  
-`06:27` **1** (~) Neeskens goes himself, he has a lot of grass in front of him.  
-`06:31` **1** (~) That is where Rep wanted it a second ago.  
-`06:35` **2** Straight after a goal, that is when you switch off. Be careful.  
-`06:39` **1** (~) West Germany have numbers back, and Beckenbauer starts them off.  
-`06:43` **1** (~) Rijsbergen wins the header, and he wins it well.  
-`06:48` **2** Rensenbrink wants to test Vogts early. I would do the same.  
-`06:55` **2** Nobody has beaten the Netherlands at this tournament yet.  
-`07:01` **1** (~) The Netherlands have won the second ball. It is Neeskens's now.  
-`07:05` **1** (~) Neeskens bends one round the corner, into the path of Rep.  
-`07:09` **1** (~) Bonhof, toe first, and away.  
-`07:11` **2** Now we have a match all over again.  
-`07:15` **1** (~) West Germany go from right to left, Schwarzenbeck to Beckenbauer.  
-`07:19` **1** (~) Too close to Rijsbergen, and he does not need asking twice.  
-`07:23` **2** Taylor has the best view in the ground, and the hardest job.  
-`07:28` **1** (~) Jongbloed drops it on the toe of Van Hanegem. Lovely.  
-`07:32` **1** (~) Rensenbrink takes three men with him, and still has it.  
-`07:35` **1** (~) Not this time. Overath gets back in time.  
-`07:38` **2** Watch Rep when he does not have it. He never stops moving.  
-`07:43` **1** (~) Overath takes it from Beckenbauer, and off they go.  
-`07:46` **1** (~) Head up from Overath, and there is a runner. It is Holzenbein.  
-`07:51` **1** (~) Haan keeps showing him the outside, and in the end there is no pitch left.  
-`07:55` **2** That is a run for the team. Nobody passes to him, and he does it anyway.  
-`08:01` **2** Cruyff keeps drifting inside. That leaves the whole wing open.  
-`08:07` **1** (~) Cruyff waits for Jansen to catch up.  
-`08:10` **1** (~) West Germany have everybody back. There is no way in.  
-`08:14` **2** Half of defending is talking. The other half is running.  
-`08:19` **2** You learn a lot about a player when he does not have the ball. Look at Van Hanegem working.  
-`08:24` **1** (~) Overath lets it run across him. Now he can see the whole pitch.  
-`08:29` **1** (~) Almost. Van Hanegem got the very end of his boot to it.  
-`08:35` **1** The only team to beat West Germany on the way here was East Germany, by one goal to nil.  
-`08:42` **1** Yellow card for Neeskens, number thirteen, the Netherlands.  
-`08:49` **1** (~) Grabowski closes him down, but Krol is out the other side.  
-`08:52` **1** (~) He slides it into Rep, between the lines.  
-`08:55` **1** (~) Vogts slides, and he takes the ball, cleanly.  
+`06:24` **2** Both sides are still finding out how fast the other one is.  
+`06:28` **1** (~) Vogts brings it out of defence for West Germany.  
+`06:31` **1** (~) The Netherlands mop it up, and Haan walks it out.  
+`06:36` **2** You learn a lot about a player when he does not have the ball. Look at Overath working.  
+`06:44` **1** (~) The Netherlands have numbers back, and Haan starts them off.  
+`06:48` **1** (~) Rep takes on Vogts.  
+`06:50` **1** (~) Taken off him by Bonhof, and the Netherlands are caught upfield.  
+`06:55` **2** Fourteen goals in six matches for the Netherlands before today.  
+`07:02` **1** (~) West Germany have won the second ball. It is Bonhof's now.  
+`07:06` **1** (~) Rijsbergen heads it away.  
+`07:08` **2** West Germany are leaving a lot of room when they lose it. That is a risk.  
+`07:15` **2** Rep is pulling them all over the place, and somebody should use it.  
+`07:19` **1** (~) Van Hanegem and Hoeness, shoulder to shoulder, and Van Hanegem has it.  
+`07:24` **1** (~) Schwarzenbeck takes no chances, and it goes back where it came from.  
+`07:29` **1** (~) Holzenbein has Haan backing off, and backing off.  
+`07:33` **1** (~) He looks for Holzenbein. Holzenbein has gone the other way.  
+`07:37` **2** It is funny, everybody watches the ball. Watch Overath instead.  
+`07:42` **1** (~) Jongbloed looks long, thinks again, and gives it to Suurbier.  
+`07:46` **1** (~) Quick, quick, quick. Van Hanegem, Rep, Rensenbrink.  
+`07:49` **1** (~) Bonhof arrives like a train, and he gets the ball.  
+`07:53` **2** There is a pass on there, and Neeskens has not seen it.  
+`07:57` **1** (~) Overath calls for it early, and Schwarzenbeck listens.  
+`08:01` **1** (~) Turned away by Rijsbergen, and the Netherlands can breathe.  
+`08:05` **2** I think Muller is one good touch away from something.  
+`08:10` **2** The full back is dying to go forward. Let him go.  
+`08:15` **1** First match of this World Cup for West Germany, they beat Chile by one goal to nil.  
+`08:24` **2** Half of defending is talking. The other half is running.  
+`08:30` **2** Vogts against Cruyff. I could watch that all day.  
+`08:35` **1** Yellow card for Neeskens, number thirteen, the Netherlands.  
+`08:42` **1** (~) Jongbloed goes long this time, looking for Rensenbrink.  
+`08:46` **1** (~) Rensenbrink flicks it on for Cruyff.  
+`08:48` **1** (~) Vogts shows him the line, and that is a dead end.  
+`08:54` **2** You want Muller running at people, not standing with his back to goal.  
 `09:02` **1** Bonhof on the right, pulls it back to Muller...  
 `09:06` **1** He has turned, he has scored! Gerd Muller! West Germany lead!  
 `09:10` **2** Terrible first touch, by the way. Then one swivel, one little shot, and it is in. That is why they call him Der Bomber.  
@@ -129,112 +131,110 @@ Voice 1 = main commentary, voice 2 = second voice. (~) = simulated linking play,
 `09:35` **2** That tells you who is winning the argument with himself.  
 `09:40` **1** And that is the first half done. Netherlands one, West Germany two.  
 `09:44` **2** The Dutch scored before the Germans had a kick. Forty minutes later they are behind.  
-`09:51` **1** Back we go. Forty-five minutes left, if that is enough.  
+`09:50` **1** Back we go. Forty-five minutes left, if that is enough.  
 
 ## Second half
 
-`09:58` **2** You want Holzenbein running at people, not standing with his back to goal.  
+`09:56` **2** Clever. He used his body before he used his foot.  
 `10:05` **1** A change for the Netherlands at half-time. Number ten, Rene van de Kerkhof, comes on for Rensenbrink.  
-`10:14` **2** Grabowski has tried the outside. I think he will try the inside next.  
-`10:25` **2** It began well for the Netherlands. Uruguay, beaten by two goals to nil.  
-`10:32` **1** (~) West Germany on the ball. Hoeness is the one who makes them tick.  
-`10:37` **1** (~) Holzenbein takes on Krol.  
-`10:39` **1** (~) Holzenbein slips just as he goes to cross it, and the Netherlands are out of trouble.  
-`10:45` **2** The Dutch beat the holders, Brazil, to get here. It was not gentle.  
-`10:52` **1** (~) The Netherlands break up the play, and it is Jansen who comes out with the ball.  
-`10:57` **1** (~) Jansen floats one forward.  
-`10:59` **1** (~) That is gone. Cruyff throws his arms up, he wanted it sooner.  
-`11:03` **2** That is a brave pass. If it goes wrong, everybody blames you.  
-`11:09` **2** Sometimes the best pass is the boring one.  
-`11:13` **1** (~) Maier takes his time, then finds Vogts.  
-`11:16` **1** (~) Muller checks back onto his other foot.  
-`11:19` **1** (~) Haan turns it back to his goalkeeper, no fuss.  
-`11:22` **2** Haan against Holzenbein. I could watch that all day.  
-`11:27` **2** They keep going down that side. Somebody has seen something.  
-`11:33` **1** (~) Nice idea. Rene van de Kerkhof lets it run through his legs for Cruyff.  
-`11:38` **1** (~) Cruyff lets it run too far, and Vogts mops up.  
-`11:41` **2** One goal is never enough. You know that, and they know that.  
-`11:47` **1** (~) Muller holds it up, waits for help.  
-`11:49` **1** (~) The Netherlands have it now, and Jansen is asking for calm.  
-`11:53` **2** You do not stop Holzenbein with one man. You slow him down with one man, and stop him with two.  
-`12:03` **1** Muller, he puts it in the net!  
-`12:05` **1** The flag is up. No goal.  
-`12:07` **2** He does not look convinced. Neither am I.  
-`12:14` **1** (~) The Netherlands have it, and Neeskens wants it to feet.  
-`12:17` **1** (~) A little chip from Neeskens, down the side of Vogts.  
-`12:21` **1** (~) Vogts puts it out for a throw. Safety first.  
-`12:25` **1** West Germany opened this tournament with a win over Chile, by one goal to nil.  
-`12:33` **1** (~) Maier, to Vogts, to Hoeness. Easy.  
-`12:35` **1** (~) Bonhof threads it between two of them.  
-`12:38` **1** (~) Van Hanegem was there again. He is everywhere.  
-`12:44` **1** (~) Muller chases it back to Jongbloed, who plays it round him.  
-`12:48` **1** (~) Well held up by Vogts, until his friends arrive.  
-`12:51` **2** It is funny, everybody watches the ball. Watch Van Hanegem instead.  
-`12:58` **2** There, see that? Jansen lets him have the ball and takes away the pass.  
-`13:04` **2** It looks slow from up here. It is not slow down there.  
-`13:07` **1** (~) Beckenbauer carries it over the halfway line, and nobody stops him.  
-`13:11` **1** (~) Lovely football from West Germany, with nothing at the end of it.  
-`13:18` **1** (~) Jansen and Hoeness, shoulder to shoulder, and Jansen has it.  
-`13:22` **1** (~) Cruyff, a drop of the shoulder, and he is by the first man.  
-`13:26` **1** (~) Hoeness throws a leg at it, and that is enough.  
-`13:30` **1** (~) Overath asks for it, and Breitner gives it to him.  
-`13:34` **1** (~) Rijsbergen sticks to him like chewing gum, and wins it in the end.  
-`13:38` **2** They are doubling up on Grabowski every time he gets it. That is respect.  
-`13:45` **2** Fourteen goals in six matches for the Netherlands before today.  
+`10:13` **1** (~) Bonhof switches it, all the way across the pitch.  
+`10:16` **1** (~) The gap was there. It is not there any more.  
+`10:19` **2** Helmut Schon has one pair of eyes, and eleven men to worry about.  
+`10:24` **2** The Netherlands opened this tournament with a win over Uruguay, by two goals to nil.  
+`10:32` **1** (~) Jongbloed, to Suurbier, to Jansen. Easy.  
+`10:35` **1** (~) Bonhof was there again. He is everywhere.  
+`10:38` **2** Van Hanegem has hardly wasted a ball.  
+`10:44` **2** The Dutch beat the holders, Brazil, to get here. It was not gentle.  
+`10:53` **2** The Netherlands are still in this, all the way in it.  
+`10:56` **1** (~) Neeskens gives it away, straight to Overath.  
+`10:59` **1** (~) He is crowded out. Three of them round him.  
+`11:04` **2** Not everybody knows this one. You cannot be offside from a throw-in.  
+`11:12` **1** (~) Cruyff knocks it past Vogts, and it is a race.  
+`11:15` **1** (~) Overath picks his pocket.  
+`11:17` **2** West Germany do not mind this at all.  
+`11:22` **2** Muller and Holzenbein understand each other. You cannot coach that.  
+`11:26` **1** (~) Rep loses it, and Schwarzenbeck is there to tidy up.  
+`11:30` **1** (~) It bounces up off his shin, and Van Hanegem is on it.  
+`11:35` **2** That was a pass with a message on it. The message was, run.  
+`11:39` **1** (~) Neeskens comes all the way back to get it.  
+`11:42` **1** (~) Cruyff lets it run too far, and Vogts mops up.  
+`11:47` **2** Good defenders do not need to go to ground. They get there early.  
+`11:51` **1** (~) A flat pass from Schwarzenbeck, straight through to Bonhof.  
+`11:55` **1** (~) Muller is on his own in there, and three Dutch shirts come away with it.  
+`12:02` **1** Muller, he puts it in the net!  
+`12:04` **1** The flag is up. No goal.  
+`12:06` **2** He does not look convinced. Neither am I.  
+`12:13` **1** (~) Jongbloed takes his time, then finds Suurbier.  
+`12:16` **1** (~) Neeskens takes it on the run, and does not break his stride.  
+`12:20` **1** (~) West Germany have everybody back. There is no way in.  
+`12:24` **1** The only team to beat West Germany on the way here was East Germany, by one goal to nil.  
+`12:33` **1** (~) Bonhof looks over both shoulders before it comes to him.  
+`12:37` **1** (~) There is space behind Krol, and Muller has smelled it.  
+`12:40` **1** (~) And Krol waits, waits, and takes it from him.  
+`12:43` **2** They talk about forwards all week. It is the Dutch midfield doing the work.  
+`12:49` **1** (~) Back to Van Hanegem, and he tries the other side.  
+`12:53` **1** (~) He waits too long, and Breitner closes the door.  
+`12:56` **2** I like how Neeskens always knows where he is going before the ball arrives.  
+`13:02` **1** (~) Hoeness carries it at Van Hanegem, straight at him.  
+`13:06` **1** (~) It fizzles out, and West Germany have to come back for it.  
+`13:10` **2** Everybody in here has an opinion about Muller. Including Rijsbergen.  
+`13:16` **2** Jansen saw it. Good players see it. The very good ones play it.  
+`13:22` **2** Look at Van Hanegem before he gets it. Two looks over his shoulder. That is half the job.  
+`13:34` **2** Nobody has beaten the Netherlands at this tournament yet.  
+`13:40` **1** (~) Rep asks the question. Has Vogts got an answer?  
+`13:43` **1** (~) West Germany shut the gate, with Hoeness the last man through it.  
+`13:48` **2** Rep is playing on the shoulder of Vogts. Any slip, and he is in.  
 `13:55` **1** A change for the Netherlands. Number seven, De Jong, comes on for Rijsbergen.  
-`14:05` **1** West Germany got here on a pitch that was more like a lake, against Poland.  
-`14:13` **2** West Germany are dropping deeper and deeper. That is always a risk.  
-`14:20` **1** (~) A poor pass by West Germany, and Jansen says thank you.  
-`14:23` **1** (~) Up to Rep, who is all on his own for the moment.  
-`14:26` **1** (~) It fizzles out, and the Netherlands have to come back for it.  
-`14:33` **1** (~) Rene van de Kerkhof loses it, and Breitner is there to tidy up.  
-`14:37` **1** (~) Bonhof clips it up to the head of Holzenbein.  
-`14:40` **1** (~) De Jong does the simple thing, and does it well.  
-`14:45` **1** (~) Neeskens takes it on the run, and does not break his stride.  
-`14:49` **1** (~) Beckenbauer has seen that one before.  
-`14:51` **2** That is good covering. One goes, one stays.  
-`14:55` **2** Good players make time. Bonhof has made himself a whole second.  
-`14:59` **1** (~) The Netherlands drop off, so Schwarzenbeck can bring it forward.  
-`15:04` **1** (~) It is a yard behind Holzenbein, and he has to stop.  
-`15:10` **2** The clock is the best defender West Germany have got.  
-`15:15` **1** (~) Haan hooks it over his shoulder to Van Hanegem.  
-`15:18` **1** (~) It comes to Cruyff, number fourteen, and he has a man to beat.  
-`15:22` **1** (~) Rep is on his own in there, and three German shirts come away with it.  
-`15:27` **2** I like the look of the Netherlands when they play it forward early.  
-`15:33` **1** (~) It is bouncing, it is awkward, but Muller has it under control.  
-`15:37` **1** (~) But De Jong reads it and steps in.  
-`15:40` **2** Holzenbein just needs one to drop for him.  
-`15:45` **1** Before today West Germany had played six matches here, with eleven goals for and three against.  
-`15:54` **1** (~) Krol finds Jansen, between two men.  
-`15:57` **1** (~) Overath nicks it off his toe.  
-`15:59` **2** They talk about forwards all week. It is the German midfield doing the work.  
-`16:06` **1** (~) Hoeness lifts it over Neeskens, and Grabowski is after it.  
-`16:10` **1** (~) De Jong makes himself big, and West Germany have to go back.  
-`16:14` **2** Every clearance is worth a goal to West Germany now.  
-`16:19` **2** The Netherlands need something special, and they need it soon.  
-`16:25` **2** It is a game of small spaces now.  
+`14:04` **1** West Germany got here on a pitch that was more like a lake, against Poland.  
+`14:13` **1** (~) West Germany win it in midfield, Hoeness with a good strong tackle.  
+`14:17` **1** (~) And West Germany are three against three here.  
+`14:21` **1** (~) But De Jong reads it and steps in.  
+`14:24` **1** (~) A poor pass by West Germany, and Neeskens says thank you.  
+`14:28` **1** (~) Schwarzenbeck wins the header, and he wins it well.  
+`14:31` **2** Rep just needs one to drop for him.  
+`14:36` **2** Bonhof against Neeskens. Whoever wins that one, wins the middle.  
+`14:44` **2** The whole of the ball has to be over the whole of the line. Half a ball is no goal at all.  
+`14:52` **1** (~) Overath picks out Muller, forty metres away.  
+`14:55` **1** (~) Krol leaves a leg there, just long enough.  
+`14:58` **2** Every clearance is worth a goal to West Germany now.  
+`15:04` **1** (~) Jongbloed throws it, flat and quick, to De Jong.  
+`15:07` **1** (~) Jansen looks for the gap. Is there one?  
+`15:10` **1** (~) He tries to walk it through Vogts. You do not walk it through Vogts.  
+`15:14` **2** That is a tired pass. They all count, though, tired or not.  
+`15:21` **2** West Germany are dropping deeper and deeper. That is always a risk.  
+`15:25` **1** (~) It is with Bonhof, over on the left side.  
+`15:28` **1** (~) Almost. Jansen got the very end of his boot to it.  
+`15:33` **1** (~) Suurbier drives it along the ground to Rep.  
+`15:35` **1** (~) Vogts slides in and takes it clean.  
+`15:38` **2** Jansen is pointing where he wants it. He is the boss in there.  
+`15:44` **2** When Overath has it, everybody else starts to run. That tells you something.  
+`15:54` **1** Before today West Germany had played six matches here, with eleven goals for and three against.  
+`16:03` **1** (~) Breitner points where he wants Hoeness to go.  
+`16:06` **1** (~) Muller and De Jong have been doing this dance for a while.  
+`16:10` **1** (~) A touch from De Jong, and the danger is over.  
+`16:16` **2** Look at the shape of West Germany. Two lines, very close together.  
+`16:20` **1** (~) Van Hanegem takes it on the half turn, and he is facing the right way.  
+`16:25` **1** (~) Good covering by Hoeness. That could have been a problem.  
 `16:32` **1** Holzenbein is down in the box again!  
-`16:35` **1** Nothing given this time. Jack Taylor waves play on.  
-`16:42` **2** The German fans are looking at their watches more than the pitch.  
-`16:46` **1** (~) The Netherlands win it in midfield, Jansen with a good strong tackle.  
-`16:50` **1** (~) It bounces up off his shin, and Bonhof is on it.  
-`16:55` **1** (~) Vogts, number two, on the ball for West Germany.  
-`16:58` **1** (~) Holzenbein pins Krol, and waits for the ball.  
-`17:01` **1** (~) Krol gets a foot in. Good defending.  
-`17:04` **2** Holzenbein is playing on the shoulder of Krol. Any slip, and he is in.  
-`17:10` **2** That is a tired pass. They all count, though, tired or not.  
-`17:15` **1** (~) Jansen picks up the pieces for the Netherlands.  
-`17:18` **1** (~) Neeskens is going to try to do this on his own.  
-`17:21` **1** (~) The Netherlands want it too quickly, and it comes apart.  
-`17:25` **2** I love that. Head up, no panic, right pass.  
-`17:29` **2** Muller likes it to his feet. Give it to him to his feet.  
+`16:34` **1** Nothing given this time. Jack Taylor waves play on.  
+`16:40` **2** It looks slow from up here. It is not slow down there.  
+`16:44` **1** (~) Vogts reads the long ball and gets there first.  
+`16:48` **1** (~) Holzenbein puts his body between Haan and the ball.  
+`16:51` **1** (~) Muller slips just as he goes to cross it, and the Netherlands are out of trouble.  
+`16:56` **2** Haan has kept Holzenbein quiet up to now. That is not easy.  
+`17:02` **2** They keep going down that side. Somebody has seen something.  
+`17:07` **2** Cruyff likes it to his feet. Give it to him to his feet.  
+`17:11` **1** (~) Jansen picks up the pieces for the Netherlands.  
+`17:14` **1** (~) Vogts goes up in the air for it, and gets there.  
+`17:20` **2** The Netherlands are running out of time, and they know it.  
+`17:25` **2** One goal is never enough. You know that, and they know that.  
 `17:35` **1** He puts the whistle to his mouth. It is finished!  
-`17:39` **1** West Germany are champions of the world, in their own country!  
-`17:43` **2** The better team lost, some people say. The Germans have a trophy that says otherwise.  
+`17:38` **1** West Germany are champions of the world, in their own country!  
+`17:42` **2** The better team lost, some people say. The Germans have a trophy that says otherwise.  
 `17:48` **1** Beckenbauer lifts the cup. Cruyff never plays in another World Cup. But Total Football never went away.  
 `17:55` **1** The Dutch goal. Neeskens, two.  
-`17:58` **1** The German goals. Breitner, twenty-five. Muller, forty-three.  
-`18:02` **1** In the referee's notebook, four yellow cards and no red.  
+`17:57` **1** The German goals. Breitner, twenty-five. Muller, forty-three.  
+`18:01` **1** In the referee's notebook, four yellow cards and no red.  
 `18:05` **1** Helmut Schon is the coach of the champions, and Beckenbauer is their captain.  
 `18:10` **2** Every goal, every card and every change is from the match record. The passing between them is our own, stick by stick.  
-`18:18` **1** Tell us which of the twenty-three you want to see again. And thank you for watching.  
+`18:17` **1** Tell us which of the twenty-three you want to see again. And thank you for watching.  

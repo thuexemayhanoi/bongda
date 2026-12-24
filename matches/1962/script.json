@@ -96,6 +96,11 @@
    "clock_t": 254.67,
    "type": "goal",
    "minute": "15",
+   "skill": [
+    "change_of_pace",
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "TCH",
    "player": "Masopust",
    "number": 6,
@@ -104,6 +109,7 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Tomáš Pospíchal",
+   "signal": "goal",
    "score": {
     "BRA": 0,
     "TCH": 1
@@ -114,6 +120,10 @@
    "clock_t": 274.67,
    "type": "goal",
    "minute": "17",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "BRA",
    "player": "Amarildo",
    "number": 20,
@@ -122,34 +132,42 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Mário Zagallo",
+   "signal": "goal",
    "score": {
     "BRA": 1,
     "TCH": 1
    }
   },
   {
-   "t": 306.05,
+   "t": 306.03,
    "clock_t": 294.67,
    "type": "background",
    "minute": "19"
   },
   {
-   "t": 315.26,
+   "t": 314.85,
    "clock_t": 314.67,
    "type": "save",
    "minute": "21"
   },
   {
-   "t": 354.67,
-   "clock_t": 354.67,
-   "type": "background",
-   "minute": "25"
+   "t": 334.67,
+   "clock_t": 334.67,
+   "type": "law",
+   "law": "backpass_old",
+   "minute": "23"
   },
   {
    "t": 374.67,
    "clock_t": 374.67,
    "type": "save",
    "minute": "27"
+  },
+  {
+   "t": 394.67,
+   "clock_t": 394.67,
+   "type": "background",
+   "minute": "29"
   },
   {
    "t": 414.67,
@@ -188,10 +206,17 @@
    "minute": "43"
   },
   {
-   "t": 609.05,
-   "clock_t": 609.05,
+   "t": 599.05,
+   "clock_t": 599.05,
+   "type": "law",
+   "law": "offside_own_half",
+   "minute": "48"
+  },
+  {
+   "t": 629.05,
+   "clock_t": 629.05,
    "type": "background",
-   "minute": "49"
+   "minute": "51"
   },
   {
    "t": 689.05,
@@ -200,16 +225,20 @@
    "minute": "57"
   },
   {
-   "t": 769.05,
-   "clock_t": 769.05,
+   "t": 749.05,
+   "clock_t": 749.05,
    "type": "background",
-   "minute": "65"
+   "minute": "63"
   },
   {
    "t": 809.05,
    "clock_t": 809.05,
    "type": "goal",
    "minute": "69",
+   "skill": [
+    "header"
+   ],
+   "foot": "R",
    "team": "BRA",
    "player": "Zito",
    "number": 4,
@@ -218,22 +247,34 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Amarildo Tavares da Silveira",
+   "signal": "goal",
    "score": {
     "BRA": 2,
     "TCH": 1
    }
   },
   {
-   "t": 849.05,
-   "clock_t": 849.05,
+   "t": 829.81,
+   "clock_t": 829.05,
    "type": "background",
-   "minute": "73"
+   "minute": "71"
+  },
+  {
+   "t": 879.05,
+   "clock_t": 879.05,
+   "type": "law",
+   "law": "advantage",
+   "minute": "76"
   },
   {
    "t": 899.05,
    "clock_t": 899.05,
    "type": "goal",
    "minute": "78",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "BRA",
    "player": "Vava",
    "number": 19,
@@ -242,16 +283,17 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "BRA": 3,
     "TCH": 1
    }
   },
   {
-   "t": 929.05,
-   "clock_t": 929.05,
+   "t": 939.05,
+   "clock_t": 939.05,
    "type": "background",
-   "minute": "81"
+   "minute": "82"
   }
  ],
  "lines": [
@@ -473,51 +515,45 @@
   },
   {
    "id": "l025",
-   "voice": "main",
-   "start": 106.51,
-   "end": 110.04,
-   "text": "Brazil, patient. Mauro to Gilmar, and out again to Zozimo.",
-   "caption": "Brazil, patient. Mauro to Gilmar, and out again to Zozimo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l026",
-   "voice": "main",
-   "start": 110.34,
-   "end": 113.88,
-   "text": "Good covering by Masopust. That could have been a problem.",
-   "caption": "Good covering by Masopust. That could have been a problem.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l027",
    "voice": "second",
-   "start": 114.18,
-   "end": 118.63,
-   "text": "Gilmar has been a spectator for a while. That is hard as well, you go cold.",
-   "caption": "Gilmar has been a spectator for a while. That is hard as well, you go cold.",
+   "start": 107.29,
+   "end": 111.81,
+   "text": "You put your hand up to see the ball, and you have one hand less to catch it.",
+   "caption": "You put your hand up to see the ball, and you have one hand less to catch it.",
    "basis": "opinion"
   },
   {
-   "id": "l028",
+   "id": "l026",
    "voice": "second",
-   "start": 121.11,
-   "end": 124.42,
+   "start": 114.51,
+   "end": 117.82,
    "text": "That sun is low, and it is no friend of the goalkeepers.",
    "caption": "That sun is low, and it is no friend of the goalkeepers.",
    "basis": "opinion"
   },
   {
-   "id": "l029",
-   "voice": "second",
-   "start": 125.94,
-   "end": 131.08,
-   "text": "The Estadio Nacional. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "The Estadio Nacional. If you play here on a day like this, you tell your grandchildren.",
-   "basis": "opinion"
+   "id": "l027",
+   "voice": "main",
+   "start": 118.12,
+   "end": 120.52,
+   "text": "Zito comes all the way back to get it.",
+   "caption": "Zito comes all the way back to get it.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Zito",
+   "team": "BRA"
   },
   {
-   "id": "l030",
+   "id": "l028",
+   "voice": "main",
+   "start": 120.82,
+   "end": 124.01,
+   "text": "Novak makes himself big, and Brazil have to go back.",
+   "caption": "Novak makes himself big, and Brazil have to go back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l029",
    "voice": "main",
    "start": 131.85,
    "end": 134.02,
@@ -526,7 +562,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l031",
+   "id": "l030",
    "voice": "main",
    "start": 134.37,
    "end": 135.35,
@@ -535,34 +571,25 @@
    "basis": "sourced"
   },
   {
+   "id": "l031",
+   "voice": "second",
+   "start": 139.48,
+   "end": 143.43,
+   "text": "I would love to hear what Rudolf Vytlacil says to them at the break.",
+   "caption": "I would love to hear what Rudolf Vytlacil says to them at the break.",
+   "basis": "opinion"
+  },
+  {
    "id": "l032",
-   "voice": "main",
-   "start": 139.49,
-   "end": 143.59,
-   "text": "Czechoslovakia on the ball. Masopust is the one who makes them tick.",
-   "caption": "Czechoslovakia on the ball. Masopust is the one who makes them tick.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 144.85,
+   "end": 148.17,
+   "text": "Half of defending is talking. The other half is running.",
+   "caption": "Half of defending is talking. The other half is running.",
+   "basis": "opinion"
   },
   {
    "id": "l033",
-   "voice": "main",
-   "start": 143.89,
-   "end": 145.78,
-   "text": "Pospichal floats one forward.",
-   "caption": "Pospichal floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l034",
-   "voice": "main",
-   "start": 146.08,
-   "end": 149.73,
-   "text": "It fizzles out, and Czechoslovakia have to come back for it.",
-   "caption": "It fizzles out, and Czechoslovakia have to come back for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l035",
    "voice": "main",
    "start": 151.79,
    "end": 154.02,
@@ -571,7 +598,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l036",
+   "id": "l034",
    "voice": "main",
    "start": 154.37,
    "end": 156.25,
@@ -580,43 +607,46 @@
    "basis": "sourced"
   },
   {
+   "id": "l035",
+   "voice": "main",
+   "start": 159.93,
+   "end": 163.23,
+   "text": "It is with Masopust, wide on the right, near the line.",
+   "caption": "It is with Masopust, wide on the right, near the line.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l036",
+   "voice": "main",
+   "start": 163.53,
+   "end": 166.56,
+   "text": "Kadraba puts his body between Mauro and the ball.",
+   "caption": "Kadraba puts his body between Mauro and the ball.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Kadraba",
+   "team": "TCH"
+  },
+  {
    "id": "l037",
-   "voice": "second",
-   "start": 160.47,
-   "end": 164.7,
-   "text": "Nice and calm from Gilmar. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Gilmar. A nervous goalkeeper makes a nervous defence.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 166.86,
+   "end": 170.51,
+   "text": "It fizzles out, and Czechoslovakia have to come back for it.",
+   "caption": "It fizzles out, and Czechoslovakia have to come back for it.",
+   "basis": "simulated"
   },
   {
    "id": "l038",
-   "voice": "main",
-   "start": 167.29,
-   "end": 171.22,
-   "text": "Pospichal and Garrincha both go, and Garrincha comes out with it.",
-   "caption": "Pospichal and Garrincha both go, and Garrincha comes out with it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 170.81,
+   "end": 175.66,
+   "text": "Kvasnak has had plenty of the ball already. That is a good sign for Czechoslovakia.",
+   "caption": "Kvasnak has had plenty of the ball already. That is a good sign for Czechoslovakia.",
+   "basis": "opinion"
   },
   {
    "id": "l039",
-   "voice": "main",
-   "start": 171.52,
-   "end": 174.03,
-   "text": "And Brazil are three against three here.",
-   "caption": "And Brazil are three against three here.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l040",
-   "voice": "main",
-   "start": 174.33,
-   "end": 177.58,
-   "text": "It comes to nothing, but you can feel Brazil growing.",
-   "caption": "It comes to nothing, but you can feel Brazil growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l041",
    "voice": "main",
    "start": 181.73,
    "end": 184.02,
@@ -625,7 +655,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l042",
+   "id": "l040",
    "voice": "main",
    "start": 184.37,
    "end": 185.46,
@@ -634,43 +664,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l043",
-   "voice": "main",
-   "start": 188.13,
-   "end": 191.04,
-   "text": "Novak reads the long ball and gets there first.",
-   "caption": "Novak reads the long ball and gets there first.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l044",
-   "voice": "main",
-   "start": 191.34,
-   "end": 194.25,
-   "text": "Kadraba drifts inside and nobody goes with him.",
-   "caption": "Kadraba drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l045",
-   "voice": "main",
-   "start": 194.55,
-   "end": 196.72,
-   "text": "Zito slides across and pinches it.",
-   "caption": "Zito slides across and pinches it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l046",
+   "id": "l041",
    "voice": "second",
-   "start": 197.02,
-   "end": 200.57,
-   "text": "Brazil have left one side open, and I am not sure they know.",
-   "caption": "Brazil have left one side open, and I am not sure they know.",
+   "start": 189.77,
+   "end": 192.69,
+   "text": "It takes a while before a final starts to breathe.",
+   "caption": "It takes a while before a final starts to breathe.",
    "basis": "opinion"
   },
   {
-   "id": "l047",
+   "id": "l042",
+   "voice": "second",
+   "start": 195.56,
+   "end": 199.78,
+   "text": "Nice and calm from Gilmar. A nervous goalkeeper makes a nervous defence.",
+   "caption": "Nice and calm from Gilmar. A nervous goalkeeper makes a nervous defence.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l043",
    "voice": "main",
    "start": 202.47,
    "end": 204.02,
@@ -679,7 +691,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l048",
+   "id": "l044",
    "voice": "main",
    "start": 204.37,
    "end": 206.48,
@@ -688,7 +700,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l049",
+   "id": "l045",
    "voice": "second",
    "start": 206.83,
    "end": 210.32,
@@ -697,34 +709,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l050",
-   "voice": "main",
-   "start": 212.93,
-   "end": 215.62,
-   "text": "Zozimo brings it out of defence for Brazil.",
-   "caption": "Zozimo brings it out of defence for Brazil.",
-   "basis": "simulated"
+   "id": "l046",
+   "voice": "second",
+   "start": 214.01,
+   "end": 217.61,
+   "text": "One good run, that is all it needs. Somebody has to make it.",
+   "caption": "One good run, that is all it needs. Somebody has to make it.",
+   "basis": "opinion"
   },
   {
-   "id": "l051",
-   "voice": "main",
-   "start": 215.92,
-   "end": 219.96,
-   "text": "Zagallo drags Tichy out of position, and there is a hole there now.",
-   "caption": "Zagallo drags Tichy out of position, and there is a hole there now.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l052",
-   "voice": "main",
-   "start": 220.26,
-   "end": 223.29,
-   "text": "Tichy gets his body in the way, and that is that.",
-   "caption": "Tichy gets his body in the way, and that is that.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l053",
+   "id": "l047",
    "voice": "second",
    "start": 224.37,
    "end": 228.48,
@@ -733,43 +727,43 @@
    "basis": "sourced"
   },
   {
-   "id": "l054",
+   "id": "l048",
    "voice": "main",
-   "start": 231.85,
-   "end": 235.33,
-   "text": "Pospichal takes one touch to stop it, and one to move it.",
-   "caption": "Pospichal takes one touch to stop it, and one to move it.",
+   "start": 232.22,
+   "end": 236.1,
+   "text": "Garrincha and Zito, the two of them, passing it round Pospichal.",
+   "caption": "Garrincha and Zito, the two of them, passing it round Pospichal.",
    "basis": "simulated"
   },
   {
-   "id": "l055",
+   "id": "l049",
    "voice": "main",
-   "start": 235.63,
-   "end": 238.59,
-   "text": "Scherer has stayed out wide, and now he gets it.",
-   "caption": "Scherer has stayed out wide, and now he gets it.",
+   "start": 236.4,
+   "end": 239.53,
+   "text": "Zagallo asks the question. Has Novak got an answer?",
+   "caption": "Zagallo asks the question. Has Novak got an answer?",
    "basis": "simulated"
   },
   {
-   "id": "l056",
+   "id": "l050",
    "voice": "main",
-   "start": 238.89,
-   "end": 242.6,
-   "text": "Taken off him by Zito, and Czechoslovakia are caught upfield.",
-   "caption": "Taken off him by Zito, and Czechoslovakia are caught upfield.",
+   "start": 239.83,
+   "end": 241.83,
+   "text": "Pospichal, toe first, and away.",
+   "caption": "Pospichal, toe first, and away.",
    "basis": "simulated"
   },
   {
-   "id": "l057",
+   "id": "l051",
    "voice": "second",
-   "start": 242.9,
-   "end": 245.93,
-   "text": "A long ball is only a bad ball if nobody gets to it.",
-   "caption": "A long ball is only a bad ball if nobody gets to it.",
+   "start": 242.13,
+   "end": 244.42,
+   "text": "Nobody wants to make the first mistake.",
+   "caption": "Nobody wants to make the first mistake.",
    "basis": "opinion"
   },
   {
-   "id": "l058",
+   "id": "l052",
    "voice": "main",
    "start": 251.05,
    "end": 254.02,
@@ -778,7 +772,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l059",
+   "id": "l053",
    "voice": "main",
    "start": 254.77,
    "end": 257.39,
@@ -787,7 +781,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l060",
+   "id": "l054",
    "voice": "second",
    "start": 257.74,
    "end": 262.02,
@@ -796,7 +790,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l061",
+   "id": "l055",
    "voice": "main",
    "start": 262.37,
    "end": 267.04,
@@ -805,7 +799,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l062",
+   "id": "l056",
    "voice": "main",
    "start": 271.45,
    "end": 274.02,
@@ -814,7 +808,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l063",
+   "id": "l057",
    "voice": "main",
    "start": 274.77,
    "end": 277.56,
@@ -823,7 +817,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l064",
+   "id": "l058",
    "voice": "second",
    "start": 277.91,
    "end": 284.2,
@@ -832,7 +826,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l065",
+   "id": "l059",
    "voice": "main",
    "start": 284.55,
    "end": 288.59,
@@ -841,7 +835,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l066",
+   "id": "l060",
    "voice": "second",
    "start": 288.94,
    "end": 295.06,
@@ -850,124 +844,131 @@
    "basis": "opinion"
   },
   {
-   "id": "l067",
+   "id": "l061",
    "voice": "second",
-   "start": 296.13,
-   "end": 304.81,
+   "start": 296.1,
+   "end": 304.78,
    "text": "Can we go back to the goal from Masopust for a second? A midfielder's run. He starts late, he arrives at full speed, and he passes it into the net.",
    "caption": "Can we go back to the goal from Masopust for a second? A midfielder's run. He starts late, he arrives at full speed, and he passes it into the net.",
    "basis": "opinion"
   },
   {
-   "id": "l068",
+   "id": "l062",
    "voice": "main",
-   "start": 306.25,
-   "end": 311.54,
+   "start": 306.23,
+   "end": 311.52,
    "text": "On a clear day you can see the Andes from here. There are worse places to watch football.",
    "caption": "On a clear day you can see the Andes from here. There are worse places to watch football.",
    "basis": "sourced"
   },
   {
-   "id": "l069",
+   "id": "l063",
    "voice": "main",
-   "start": 313.16,
-   "end": 315.11,
+   "start": 312.76,
+   "end": 314.7,
    "text": "A long free kick from Zagallo.",
    "caption": "A long free kick from Zagallo.",
    "basis": "sourced"
   },
   {
-   "id": "l070",
+   "id": "l064",
    "voice": "main",
-   "start": 315.46,
-   "end": 317.06,
+   "start": 315.05,
+   "end": 316.66,
    "text": "Punched away by Schrojf.",
    "caption": "Punched away by Schrojf.",
    "basis": "sourced"
   },
   {
+   "id": "l065",
+   "voice": "second",
+   "start": 320.88,
+   "end": 324.94,
+   "text": "There is a long way to go, and you can see that nobody wants to rush.",
+   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l066",
+   "voice": "second",
+   "start": 327.52,
+   "end": 331.92,
+   "text": "You can see it in how they pass. One goal, and everything feels different.",
+   "caption": "You can see it in how they pass. One goal, and everything feels different.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l067",
+   "voice": "main",
+   "start": 334.37,
+   "end": 342.22,
+   "text": "When a defender kicks it back to his goalkeeper, the goalkeeper may simply pick it up. In nineteen sixty-two, that is quite all right.",
+   "caption": "When a defender kicks it back to his goalkeeper, the goalkeeper may simply pick it up. In nineteen sixty-two, that is quite all right.",
+   "basis": "sourced",
+   "law": "backpass_old"
+  },
+  {
+   "id": "l068",
+   "voice": "main",
+   "start": 345.64,
+   "end": 348.38,
+   "text": "Schrojf throws it, flat and quick, to Tichy.",
+   "caption": "Schrojf throws it, flat and quick, to Tichy.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l069",
+   "voice": "main",
+   "start": 348.68,
+   "end": 351.03,
+   "text": "Mauro is not a man to get past twice.",
+   "caption": "Mauro is not a man to get past twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l070",
+   "voice": "second",
+   "start": 351.33,
+   "end": 355.09,
+   "text": "Straight after a goal, that is when you switch off. Be careful.",
+   "caption": "Straight after a goal, that is when you switch off. Be careful.",
+   "basis": "opinion"
+  },
+  {
    "id": "l071",
    "voice": "main",
-   "start": 321.34,
-   "end": 324.7,
-   "text": "A poor pass by Czechoslovakia, and Zito says thank you.",
-   "caption": "A poor pass by Czechoslovakia, and Zito says thank you.",
-   "basis": "simulated"
+   "start": 357.86,
+   "end": 361.56,
+   "text": "Masopust tries to turn, and Garrincha takes it away from him.",
+   "caption": "Masopust tries to turn, and Garrincha takes it away from him.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Garrincha",
+   "team": "BRA"
   },
   {
    "id": "l072",
    "voice": "main",
-   "start": 325.0,
-   "end": 327.06,
-   "text": "Inside to Didi. Outside to Vava.",
-   "caption": "Inside to Didi. Outside to Vava.",
+   "start": 361.86,
+   "end": 364.6,
+   "text": "Give and go. Garrincha gives, Amarildo goes.",
+   "caption": "Give and go. Garrincha gives, Amarildo goes.",
    "basis": "simulated"
   },
   {
    "id": "l073",
    "voice": "main",
-   "start": 327.36,
-   "end": 329.93,
-   "text": "Not this time. Kvasnak gets back in time.",
-   "caption": "Not this time. Kvasnak gets back in time.",
-   "basis": "simulated"
+   "start": 364.9,
+   "end": 367.98,
+   "text": "Pluskal goes up in the air for it, and gets there.",
+   "caption": "Pluskal goes up in the air for it, and gets there.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Pluskal",
+   "team": "TCH"
   },
   {
    "id": "l074",
-   "voice": "main",
-   "start": 332.91,
-   "end": 335.09,
-   "text": "Masopust drops deep to collect it.",
-   "caption": "Masopust drops deep to collect it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l075",
-   "voice": "main",
-   "start": 335.39,
-   "end": 338.81,
-   "text": "Now the pace goes up. Masopust, Jelinek, Masopust again.",
-   "caption": "Now the pace goes up. Masopust, Jelinek, Masopust again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l076",
-   "voice": "main",
-   "start": 339.11,
-   "end": 343.15,
-   "text": "It is a little bit in front of Jelinek, and a little bit is enough.",
-   "caption": "It is a little bit in front of Jelinek, and a little bit is enough.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l077",
-   "voice": "second",
-   "start": 344.69,
-   "end": 347.66,
-   "text": "It is all very neat. Now somebody has to be brave.",
-   "caption": "It is all very neat. Now somebody has to be brave.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l078",
-   "voice": "second",
-   "start": 354.37,
-   "end": 358.82,
-   "text": "To get here, Brazil had to go past Chile. They did it by four goals to two.",
-   "caption": "To get here, Brazil had to go past Chile. They did it by four goals to two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l079",
-   "voice": "second",
-   "start": 361.82,
-   "end": 365.87,
-   "text": "You do not envy Latyshev. Every decision, half the ground disagrees.",
-   "caption": "You do not envy Latyshev. Every decision, half the ground disagrees.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l080",
    "voice": "main",
    "start": 372.36,
    "end": 374.02,
@@ -976,7 +977,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l081",
+   "id": "l075",
    "voice": "main",
    "start": 374.37,
    "end": 376.65,
@@ -985,61 +986,43 @@
    "basis": "sourced"
   },
   {
-   "id": "l082",
-   "voice": "main",
-   "start": 380.57,
-   "end": 383.42,
-   "text": "Garrincha disguises it, and slides it to Vava.",
-   "caption": "Garrincha disguises it, and slides it to Vava.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l083",
-   "voice": "main",
-   "start": 383.72,
-   "end": 387.76,
-   "text": "Czechoslovakia shut the gate, with Kvasnak the last man through it.",
-   "caption": "Czechoslovakia shut the gate, with Kvasnak the last man through it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l084",
+   "id": "l076",
    "voice": "second",
-   "start": 388.06,
-   "end": 391.95,
-   "text": "Amarildo is asking questions. Novak does not have all the answers.",
-   "caption": "Amarildo is asking questions. Novak does not have all the answers.",
+   "start": 379.45,
+   "end": 383.68,
+   "text": "In the seat of Aymore Moreira, I would be quite pleased with that shape.",
+   "caption": "In the seat of Aymore Moreira, I would be quite pleased with that shape.",
    "basis": "opinion"
   },
   {
-   "id": "l085",
+   "id": "l077",
    "voice": "second",
-   "start": 394.3,
-   "end": 397.73,
-   "text": "That is a leather ball. Heading it is a brave thing to do.",
-   "caption": "That is a leather ball. Heading it is a brave thing to do.",
+   "start": 386.03,
+   "end": 388.72,
+   "text": "Czechoslovakia have started on the front foot.",
+   "caption": "Czechoslovakia have started on the front foot.",
    "basis": "opinion"
   },
   {
-   "id": "l086",
+   "id": "l078",
    "voice": "second",
-   "start": 400.44,
-   "end": 404.27,
-   "text": "A match like this one, Latyshev needs good legs and a thick skin.",
-   "caption": "A match like this one, Latyshev needs good legs and a thick skin.",
+   "start": 394.37,
+   "end": 397.17,
+   "text": "Nobody has beaten Brazil at this tournament yet.",
+   "caption": "Nobody has beaten Brazil at this tournament yet.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l079",
+   "voice": "second",
+   "start": 401.3,
+   "end": 404.44,
+   "text": "I think Kadraba is one good touch away from something.",
+   "caption": "I think Kadraba is one good touch away from something.",
    "basis": "opinion"
   },
   {
-   "id": "l087",
-   "voice": "second",
-   "start": 405.72,
-   "end": 409.78,
-   "text": "Didi is walking a thin line there. One bad step and Masopust is gone.",
-   "caption": "Didi is walking a thin line there. One bad step and Masopust is gone.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l088",
+   "id": "l080",
    "voice": "main",
    "start": 410.99,
    "end": 414.02,
@@ -1048,7 +1031,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l089",
+   "id": "l081",
    "voice": "main",
    "start": 414.37,
    "end": 417.22,
@@ -1057,124 +1040,149 @@
    "basis": "sourced"
   },
   {
-   "id": "l090",
+   "id": "l082",
    "voice": "main",
-   "start": 420.0,
-   "end": 423.03,
-   "text": "On the ball now, Novak, number four, in no hurry.",
-   "caption": "On the ball now, Novak, number four, in no hurry.",
+   "start": 421.15,
+   "end": 423.72,
+   "text": "Schrojf takes his time, then finds Novak.",
+   "caption": "Schrojf takes his time, then finds Novak.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Schrojf",
+   "team": "TCH"
+  },
+  {
+   "id": "l083",
+   "voice": "main",
+   "start": 424.02,
+   "end": 426.71,
+   "text": "Nothing there for Czechoslovakia this time.",
+   "caption": "Nothing there for Czechoslovakia this time.",
    "basis": "simulated"
+  },
+  {
+   "id": "l084",
+   "voice": "second",
+   "start": 427.01,
+   "end": 431.86,
+   "text": "They are going to have to go round Brazil, because they are not going through them.",
+   "caption": "They are going to have to go round Brazil, because they are not going through them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l085",
+   "voice": "main",
+   "start": 434.37,
+   "end": 439.95,
+   "text": "Before today Czechoslovakia had played five matches here, with six goals for and four against.",
+   "caption": "Before today Czechoslovakia had played five matches here, with six goals for and four against.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l086",
+   "voice": "main",
+   "start": 442.88,
+   "end": 446.41,
+   "text": "Brazil win it in midfield, Didi with a good strong tackle.",
+   "caption": "Brazil win it in midfield, Didi with a good strong tackle.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
+  },
+  {
+   "id": "l087",
+   "voice": "main",
+   "start": 446.71,
+   "end": 448.31,
+   "text": "Amarildo takes on Novak.",
+   "caption": "Amarildo takes on Novak.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Amarildo",
+   "team": "BRA"
+  },
+  {
+   "id": "l088",
+   "voice": "main",
+   "start": 448.61,
+   "end": 450.67,
+   "text": "But Novak reads it and steps in.",
+   "caption": "But Novak reads it and steps in.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Novak",
+   "team": "TCH"
+  },
+  {
+   "id": "l089",
+   "voice": "second",
+   "start": 450.97,
+   "end": 453.26,
+   "text": "The next goal is going to be a big one.",
+   "caption": "The next goal is going to be a big one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l090",
+   "voice": "second",
+   "start": 455.0,
+   "end": 458.54,
+   "text": "That was a pass with a message on it. The message was, run.",
+   "caption": "That was a pass with a message on it. The message was, run.",
+   "basis": "opinion"
   },
   {
    "id": "l091",
    "voice": "main",
-   "start": 423.33,
-   "end": 425.89,
-   "text": "Brazil mop it up, and Mauro walks it out.",
-   "caption": "Brazil mop it up, and Mauro walks it out.",
-   "basis": "simulated"
+   "start": 458.84,
+   "end": 461.41,
+   "text": "Kvasnak picks it up in the centre circle.",
+   "caption": "Kvasnak picks it up in the centre circle.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Kvasnak",
+   "team": "TCH"
   },
   {
    "id": "l092",
-   "voice": "second",
-   "start": 426.19,
-   "end": 429.34,
-   "text": "Popluhar has a lovely left foot, or a very lucky one.",
-   "caption": "Popluhar has a lovely left foot, or a very lucky one.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 461.71,
+   "end": 465.7,
+   "text": "Didi intercepts, and now Czechoslovakia have to run the other way.",
+   "caption": "Didi intercepts, and now Czechoslovakia have to run the other way.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Didi",
+   "team": "BRA"
   },
   {
    "id": "l093",
-   "voice": "main",
-   "start": 434.37,
-   "end": 439.44,
-   "text": "First match of this World Cup for Czechoslovakia, they beat Spain by one goal to nil.",
-   "caption": "First match of this World Cup for Czechoslovakia, they beat Spain by one goal to nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l094",
    "voice": "second",
-   "start": 442.09,
-   "end": 446.38,
+   "start": 468.1,
+   "end": 472.38,
    "text": "That is a run for the team. Nobody passes to him, and he does it anyway.",
    "caption": "That is a run for the team. Nobody passes to him, and he does it anyway.",
    "basis": "opinion"
   },
   {
-   "id": "l095",
-   "voice": "main",
-   "start": 446.68,
-   "end": 449.19,
-   "text": "Mauro to Nilton Santos, no hurry at all.",
-   "caption": "Mauro to Nilton Santos, no hurry at all.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l096",
-   "voice": "main",
-   "start": 449.49,
-   "end": 452.28,
-   "text": "Masopust saw that coming from a long way off.",
-   "caption": "Masopust saw that coming from a long way off.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l097",
-   "voice": "main",
-   "start": 454.55,
-   "end": 457.07,
-   "text": "Kadraba checks back onto his other foot.",
-   "caption": "Kadraba checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 457.37,
-   "end": 460.79,
-   "text": "Well held up by Nilton Santos, until his friends arrive.",
-   "caption": "Well held up by Nilton Santos, until his friends arrive.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l099",
-   "voice": "second",
-   "start": 461.09,
-   "end": 465.54,
-   "text": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
-   "caption": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l100",
-   "voice": "second",
-   "start": 467.33,
-   "end": 471.27,
-   "text": "You need one player who is not nervous. For Brazil it is Garrincha.",
-   "caption": "You need one player who is not nervous. For Brazil it is Garrincha.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l101",
+   "id": "l094",
    "voice": "second",
    "start": 474.37,
-   "end": 477.17,
-   "text": "Nobody has beaten Brazil at this tournament yet.",
-   "caption": "Nobody has beaten Brazil at this tournament yet.",
+   "end": 478.02,
+   "text": "It began well for Brazil. Mexico, beaten by two goals to nil.",
+   "caption": "It began well for Brazil. Mexico, beaten by two goals to nil.",
    "basis": "sourced"
   },
   {
-   "id": "l102",
+   "id": "l095",
    "voice": "second",
-   "start": 479.97,
-   "end": 485.11,
-   "text": "You see how Amarildo looks over his shoulder? He knows where Popluhar is, all the time.",
-   "caption": "You see how Amarildo looks over his shoulder? He knows where Popluhar is, all the time.",
+   "start": 480.38,
+   "end": 485.01,
+   "text": "Pospichal wins it, gives it, and goes to win it again. That is his whole job.",
+   "caption": "Pospichal wins it, gives it, and goes to win it again. That is his whole job.",
    "basis": "opinion"
   },
   {
-   "id": "l103",
+   "id": "l096",
    "voice": "main",
    "start": 491.16,
    "end": 494.02,
@@ -1183,7 +1191,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l104",
+   "id": "l097",
    "voice": "main",
    "start": 494.37,
    "end": 496.37,
@@ -1192,43 +1200,52 @@
    "basis": "sourced"
   },
   {
-   "id": "l105",
-   "voice": "main",
-   "start": 499.96,
-   "end": 502.58,
-   "text": "Back to Zito, and he tries the other side.",
-   "caption": "Back to Zito, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l106",
-   "voice": "main",
-   "start": 502.88,
-   "end": 505.91,
-   "text": "Vava looks up, and there is nobody in the middle.",
-   "caption": "Vava looks up, and there is nobody in the middle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l107",
+   "id": "l098",
    "voice": "second",
-   "start": 506.21,
-   "end": 510.72,
-   "text": "When that ball gets wet it weighs a lot more. Ask anybody who has to head it.",
-   "caption": "When that ball gets wet it weighs a lot more. Ask anybody who has to head it.",
+   "start": 499.76,
+   "end": 503.47,
+   "text": "Brazil go left, right, left, like a man looking for his keys.",
+   "caption": "Brazil go left, right, left, like a man looking for his keys.",
    "basis": "opinion"
   },
   {
-   "id": "l108",
+   "id": "l099",
+   "voice": "main",
+   "start": 503.77,
+   "end": 506.45,
+   "text": "Here come Brazil. Garrincha leads them out.",
+   "caption": "Here come Brazil. Garrincha leads them out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l100",
+   "voice": "main",
+   "start": 506.75,
+   "end": 509.72,
+   "text": "He waits too long, and Popluhar closes the door.",
+   "caption": "He waits too long, and Popluhar closes the door.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l101",
    "voice": "second",
-   "start": 513.79,
-   "end": 518.19,
-   "text": "Czechoslovakia are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "Czechoslovakia are leaving a lot of room when they lose it. That is a risk.",
+   "start": 512.0,
+   "end": 515.37,
+   "text": "You have to move the ball quicker than that at this level.",
+   "caption": "You have to move the ball quicker than that at this level.",
    "basis": "opinion"
   },
   {
-   "id": "l109",
+   "id": "l102",
+   "voice": "second",
+   "start": 517.23,
+   "end": 521.51,
+   "text": "Schrojf is talking all the time. A good goalkeeper sees everything first.",
+   "caption": "Schrojf is talking all the time. A good goalkeeper sees everything first.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l103",
    "voice": "main",
    "start": 522.81,
    "end": 524.02,
@@ -1237,7 +1254,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l110",
+   "id": "l104",
    "voice": "main",
    "start": 524.37,
    "end": 525.86,
@@ -1246,7 +1263,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l111",
+   "id": "l105",
    "voice": "second",
    "start": 526.21,
    "end": 528.78,
@@ -1255,7 +1272,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l112",
+   "id": "l106",
    "voice": "main",
    "start": 532.02,
    "end": 534.02,
@@ -1264,7 +1281,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l113",
+   "id": "l107",
    "voice": "main",
    "start": 534.37,
    "end": 536.31,
@@ -1273,34 +1290,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l114",
-   "voice": "second",
-   "start": 539.56,
-   "end": 542.47,
-   "text": "The full back is dying to go forward. Let him go.",
-   "caption": "The full back is dying to go forward. Let him go.",
-   "basis": "opinion"
+   "id": "l108",
+   "voice": "main",
+   "start": 540.28,
+   "end": 542.51,
+   "text": "Pospichal drops deep to collect it.",
+   "caption": "Pospichal drops deep to collect it.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Pospichal",
+   "team": "TCH"
   },
   {
-   "id": "l115",
+   "id": "l109",
    "voice": "main",
-   "start": 542.77,
-   "end": 545.74,
-   "text": "Pospichal calls for it early, and Tichy listens.",
-   "caption": "Pospichal calls for it early, and Tichy listens.",
+   "start": 542.81,
+   "end": 546.69,
+   "text": "It is bouncing, it is awkward, but Scherer has it under control.",
+   "caption": "It is bouncing, it is awkward, but Scherer has it under control.",
    "basis": "simulated"
   },
   {
-   "id": "l116",
+   "id": "l110",
    "voice": "main",
-   "start": 546.04,
-   "end": 550.08,
-   "text": "Czechoslovakia lose it, and look how fast Brazil get men around it.",
-   "caption": "Czechoslovakia lose it, and look how fast Brazil get men around it.",
+   "start": 546.99,
+   "end": 549.78,
+   "text": "Mauro was favourite for that, and he gets it.",
+   "caption": "Mauro was favourite for that, and he gets it.",
    "basis": "simulated"
   },
   {
-   "id": "l117",
+   "id": "l111",
    "voice": "main",
    "start": 554.67,
    "end": 558.49,
@@ -1309,7 +1329,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l118",
+   "id": "l112",
    "voice": "second",
    "start": 558.84,
    "end": 564.26,
@@ -1318,7 +1338,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l119",
+   "id": "l113",
    "voice": "main",
    "start": 565.81,
    "end": 568.1,
@@ -1327,475 +1347,448 @@
    "basis": "sourced"
   },
   {
-   "id": "l120",
-   "voice": "second",
-   "start": 571.41,
-   "end": 575.47,
-   "text": "Pospichal and Didi have run past each other about a hundred times now.",
-   "caption": "Pospichal and Didi have run past each other about a hundred times now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l121",
+   "id": "l114",
    "voice": "main",
-   "start": 575.77,
-   "end": 578.56,
-   "text": "Mauro drives it along the ground to Amarildo.",
-   "caption": "Mauro drives it along the ground to Amarildo.",
+   "start": 571.18,
+   "end": 574.26,
+   "text": "Brazil have won the second ball. It is Didi's now.",
+   "caption": "Brazil have won the second ball. It is Didi's now.",
    "basis": "simulated"
   },
   {
-   "id": "l122",
+   "id": "l115",
    "voice": "main",
-   "start": 578.86,
-   "end": 580.81,
-   "text": "Amarildo against two. Two win.",
-   "caption": "Amarildo against two. Two win.",
+   "start": 574.56,
+   "end": 576.84,
+   "text": "Brazil keep coming. Garrincha again.",
+   "caption": "Brazil keep coming. Garrincha again.",
    "basis": "simulated"
   },
   {
-   "id": "l123",
-   "voice": "second",
-   "start": 583.1,
-   "end": 586.98,
-   "text": "Scherer has gone quiet. That worries me more than when he is loud.",
-   "caption": "Scherer has gone quiet. That worries me more than when he is loud.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l124",
+   "id": "l116",
    "voice": "main",
-   "start": 587.28,
-   "end": 590.25,
-   "text": "Collected by Pluskal, just outside his own area.",
-   "caption": "Collected by Pluskal, just outside his own area.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l125",
-   "voice": "main",
-   "start": 590.55,
-   "end": 594.2,
-   "text": "Nilton Santos stays on his feet, and that is why he wins it.",
-   "caption": "Nilton Santos stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l126",
-   "voice": "second",
-   "start": 596.24,
-   "end": 598.24,
-   "text": "Neither of them is giving an inch.",
-   "caption": "Neither of them is giving an inch.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l127",
-   "voice": "second",
-   "start": 599.75,
-   "end": 602.38,
-   "text": "Brazil need more people in front of the ball.",
-   "caption": "Brazil need more people in front of the ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l128",
-   "voice": "main",
-   "start": 608.75,
-   "end": 613.08,
-   "text": "Czechoslovakia beat Yugoslavia in the semi-final, by three goals to one.",
-   "caption": "Czechoslovakia beat Yugoslavia in the semi-final, by three goals to one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l129",
-   "voice": "main",
-   "start": 616.7,
-   "end": 619.78,
-   "text": "Garrincha, number seven, wants it, and he gets it.",
-   "caption": "Garrincha, number seven, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l130",
-   "voice": "main",
-   "start": 620.08,
-   "end": 623.05,
-   "text": "Quick feet from Zagallo, he skips past Masopust.",
-   "caption": "Quick feet from Zagallo, he skips past Masopust.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l131",
-   "voice": "main",
-   "start": 623.35,
-   "end": 625.35,
-   "text": "Tichy has seen that one before.",
-   "caption": "Tichy has seen that one before.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l132",
-   "voice": "main",
-   "start": 627.0,
-   "end": 630.25,
-   "text": "A long throw from Schrojf, and Pospichal is on to it.",
-   "caption": "A long throw from Schrojf, and Pospichal is on to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 630.55,
-   "end": 634.93,
-   "text": "Kadraba slips just as he goes to cross it, and Brazil are out of trouble.",
-   "caption": "Kadraba slips just as he goes to cross it, and Brazil are out of trouble.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l134",
-   "voice": "second",
-   "start": 635.23,
-   "end": 638.89,
-   "text": "A heavy ball and heavy boots. And still they can make it talk.",
-   "caption": "A heavy ball and heavy boots. And still they can make it talk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l135",
-   "voice": "second",
-   "start": 641.08,
-   "end": 646.34,
-   "text": "Kvasnak is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Kvasnak is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l136",
-   "voice": "main",
-   "start": 646.64,
-   "end": 650.06,
-   "text": "Brazil work it out from the left, Djalma Santos to Didi.",
-   "caption": "Brazil work it out from the left, Djalma Santos to Didi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l137",
-   "voice": "main",
-   "start": 650.36,
-   "end": 653.27,
-   "text": "Smothered. Kvasnak and Novak, one on each side.",
-   "caption": "Smothered. Kvasnak and Novak, one on each side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l138",
-   "voice": "main",
-   "start": 656.25,
-   "end": 658.87,
-   "text": "It is with Kvasnak, over on the left side.",
-   "caption": "It is with Kvasnak, over on the left side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l139",
-   "voice": "main",
-   "start": 659.17,
-   "end": 660.89,
-   "text": "Zito nicks it off his toe.",
-   "caption": "Zito nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l140",
-   "voice": "second",
-   "start": 661.19,
-   "end": 665.42,
-   "text": "Brazil are narrow, very narrow. Kadraba should have chalk on his boots.",
-   "caption": "Brazil are narrow, very narrow. Kadraba should have chalk on his boots.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l141",
-   "voice": "main",
-   "start": 667.81,
-   "end": 671.97,
-   "text": "Brazil break up the play, and it is Zito who comes out with the ball.",
-   "caption": "Brazil break up the play, and it is Zito who comes out with the ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l142",
-   "voice": "main",
-   "start": 672.27,
-   "end": 675.81,
-   "text": "Zito bends one round the corner, into the path of Zagallo.",
-   "caption": "Zito bends one round the corner, into the path of Zagallo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 676.11,
-   "end": 678.9,
-   "text": "That is where Zagallo wanted it a second ago.",
-   "caption": "That is where Zagallo wanted it a second ago.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l144",
-   "voice": "second",
-   "start": 680.4,
-   "end": 683.54,
-   "text": "Nilton Santos plays with his head. It saves his legs.",
-   "caption": "Nilton Santos plays with his head. It saves his legs.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l145",
-   "voice": "second",
-   "start": 688.75,
-   "end": 692.23,
-   "text": "Brazil have scored eleven on the way here, and let in four.",
-   "caption": "Brazil have scored eleven on the way here, and let in four.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l146",
-   "voice": "main",
-   "start": 694.95,
-   "end": 698.66,
-   "text": "Garrincha tries to turn, and Masopust takes it away from him.",
-   "caption": "Garrincha tries to turn, and Masopust takes it away from him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l147",
-   "voice": "main",
-   "start": 698.96,
-   "end": 701.47,
-   "text": "A heavy touch, but Kadraba gets it back.",
-   "caption": "A heavy touch, but Kadraba gets it back.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l148",
-   "voice": "main",
-   "start": 701.77,
-   "end": 704.73,
-   "text": "It is a yard behind Kadraba, and he has to stop.",
-   "caption": "It is a yard behind Kadraba, and he has to stop.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l149",
-   "voice": "main",
-   "start": 706.15,
-   "end": 709.06,
-   "text": "Loose ball, and it is Garrincha who gets there.",
-   "caption": "Loose ball, and it is Garrincha who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l150",
-   "voice": "main",
-   "start": 709.36,
-   "end": 712.27,
+   "start": 577.14,
+   "end": 580.05,
    "text": "Brazil want it too quickly, and it comes apart.",
    "caption": "Brazil want it too quickly, and it comes apart.",
    "basis": "simulated"
   },
   {
-   "id": "l151",
+   "id": "l117",
    "voice": "second",
-   "start": 712.57,
-   "end": 716.57,
-   "text": "Gilmar is a long way off his line. I hope he knows what he is doing.",
-   "caption": "Gilmar is a long way off his line. I hope he knows what he is doing.",
+   "start": 580.35,
+   "end": 584.24,
+   "text": "Zagallo has gone quiet. That worries me more than when he is loud.",
+   "caption": "Zagallo has gone quiet. That worries me more than when he is loud.",
    "basis": "opinion"
   },
   {
-   "id": "l152",
+   "id": "l118",
    "voice": "second",
-   "start": 718.87,
-   "end": 722.87,
-   "text": "Rudolf Vytlacil has one pair of eyes, and eleven men to worry about.",
-   "caption": "Rudolf Vytlacil has one pair of eyes, and eleven men to worry about.",
+   "start": 587.25,
+   "end": 590.91,
+   "text": "Watch Kadraba when he does not have it. He never stops moving.",
+   "caption": "Watch Kadraba when he does not have it. He never stops moving.",
    "basis": "opinion"
   },
   {
-   "id": "l153",
-   "voice": "main",
-   "start": 723.17,
-   "end": 727.39,
-   "text": "Czechoslovakia squeeze up, and Popluhar wins it near the halfway line.",
-   "caption": "Czechoslovakia squeeze up, and Popluhar wins it near the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 727.69,
-   "end": 730.71,
-   "text": "Nilton Santos is strong, and he shepherds it out.",
-   "caption": "Nilton Santos is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 732.6,
-   "end": 735.23,
-   "text": "Quick, quick, quick. Zito, Amarildo, Vava.",
-   "caption": "Quick, quick, quick. Zito, Amarildo, Vava.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l156",
-   "voice": "main",
-   "start": 735.53,
-   "end": 738.44,
-   "text": "Popluhar puts it out for a throw. Safety first.",
-   "caption": "Popluhar puts it out for a throw. Safety first.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l157",
+   "id": "l119",
    "voice": "second",
-   "start": 738.74,
-   "end": 742.96,
-   "text": "Amarildo is pulling them all over the place, and somebody should use it.",
-   "caption": "Amarildo is pulling them all over the place, and somebody should use it.",
+   "start": 593.6,
+   "end": 596.51,
+   "text": "The full back is dying to go forward. Let him go.",
+   "caption": "The full back is dying to go forward. Let him go.",
    "basis": "opinion"
   },
   {
-   "id": "l158",
+   "id": "l120",
    "voice": "second",
-   "start": 744.89,
-   "end": 747.8,
-   "text": "Clever. He used his body before he used his foot.",
-   "caption": "Clever. He used his body before he used his foot.",
+   "start": 598.75,
+   "end": 604.58,
+   "text": "You can never be offside in your own half. That is why some forwards wait right on the halfway line.",
+   "caption": "You can never be offside in your own half. That is why some forwards wait right on the halfway line.",
+   "basis": "sourced",
+   "law": "offside_own_half"
+  },
+  {
+   "id": "l121",
+   "voice": "main",
+   "start": 608.21,
+   "end": 611.18,
+   "text": "Masopust picks up the pieces for Czechoslovakia.",
+   "caption": "Masopust picks up the pieces for Czechoslovakia.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l122",
+   "voice": "main",
+   "start": 611.48,
+   "end": 615.3,
+   "text": "Kadraba pulls out to the left, and Djalma Santos has to follow.",
+   "caption": "Kadraba pulls out to the left, and Djalma Santos has to follow.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l123",
+   "voice": "main",
+   "start": 615.6,
+   "end": 619.07,
+   "text": "Djalma Santos gets his body in the way, and that is that.",
+   "caption": "Djalma Santos gets his body in the way, and that is that.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l124",
+   "voice": "second",
+   "start": 620.72,
+   "end": 623.63,
+   "text": "No substitutes. If you are tired, you are tired.",
+   "caption": "No substitutes. If you are tired, you are tired.",
    "basis": "opinion"
   },
   {
-   "id": "l159",
+   "id": "l125",
    "voice": "main",
-   "start": 748.1,
-   "end": 751.98,
-   "text": "Czechoslovakia from the throw-in. Kvasnak has come over to help.",
-   "caption": "Czechoslovakia from the throw-in. Kvasnak has come over to help.",
-   "basis": "simulated"
+   "start": 628.75,
+   "end": 634.04,
+   "text": "To get here, Czechoslovakia had to go past Yugoslavia. They did it by three goals to one.",
+   "caption": "To get here, Czechoslovakia had to go past Yugoslavia. They did it by three goals to one.",
+   "basis": "sourced"
   },
   {
-   "id": "l160",
-   "voice": "main",
-   "start": 752.28,
-   "end": 754.96,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l161",
-   "voice": "main",
-   "start": 756.87,
-   "end": 759.38,
-   "text": "Amarildo backs into Tichy, and keeps it.",
-   "caption": "Amarildo backs into Tichy, and keeps it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 759.68,
-   "end": 762.82,
-   "text": "Almost. Kvasnak got the very end of his boot to it.",
-   "caption": "Almost. Kvasnak got the very end of his boot to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l163",
+   "id": "l126",
    "voice": "second",
-   "start": 763.12,
-   "end": 767.24,
-   "text": "Simple football is the hardest football. Garrincha makes it look easy.",
-   "caption": "Simple football is the hardest football. Garrincha makes it look easy.",
+   "start": 636.18,
+   "end": 640.19,
+   "text": "Masopust and Didi have run past each other about a hundred times now.",
+   "caption": "Masopust and Didi have run past each other about a hundred times now.",
    "basis": "opinion"
   },
   {
-   "id": "l164",
+   "id": "l127",
    "voice": "main",
-   "start": 768.75,
-   "end": 773.64,
+   "start": 642.1,
+   "end": 644.28,
+   "text": "Now Zozimo fancies a walk with it.",
+   "caption": "Now Zozimo fancies a walk with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l128",
+   "voice": "main",
+   "start": 644.58,
+   "end": 647.26,
+   "text": "Novak leaves a leg there, just long enough.",
+   "caption": "Novak leaves a leg there, just long enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l129",
+   "voice": "second",
+   "start": 647.56,
+   "end": 649.44,
+   "text": "Brazil have found a rhythm here.",
+   "caption": "Brazil have found a rhythm here.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l130",
+   "voice": "second",
+   "start": 651.73,
+   "end": 657.39,
+   "text": "Czechoslovakia are passing it well, but they are passing it in front of Brazil, not behind them.",
+   "caption": "Czechoslovakia are passing it well, but they are passing it in front of Brazil, not behind them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l131",
+   "voice": "second",
+   "start": 660.12,
+   "end": 663.77,
+   "text": "That is a brave pass. If it goes wrong, everybody blames you.",
+   "caption": "That is a brave pass. If it goes wrong, everybody blames you.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l132",
+   "voice": "second",
+   "start": 665.47,
+   "end": 668.56,
+   "text": "Czechoslovakia need more people in front of the ball.",
+   "caption": "Czechoslovakia need more people in front of the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l133",
+   "voice": "main",
+   "start": 671.62,
+   "end": 676.41,
+   "text": "Czechoslovakia break up the play, and it is Kvasnak who comes out with the ball.",
+   "caption": "Czechoslovakia break up the play, and it is Kvasnak who comes out with the ball.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l134",
+   "voice": "main",
+   "start": 676.71,
+   "end": 680.02,
+   "text": "Scherer goes outside, then inside, then outside again.",
+   "caption": "Scherer goes outside, then inside, then outside again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l135",
+   "voice": "main",
+   "start": 680.32,
+   "end": 682.32,
+   "text": "Mauro has seen that one before.",
+   "caption": "Mauro has seen that one before.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Mauro",
+   "team": "BRA"
+  },
+  {
+   "id": "l136",
+   "voice": "second",
+   "start": 682.62,
+   "end": 686.16,
+   "text": "Brazil have left one side open, and I am not sure they know.",
+   "caption": "Brazil have left one side open, and I am not sure they know.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l137",
+   "voice": "second",
+   "start": 688.75,
+   "end": 693.2,
+   "text": "To get here, Brazil had to go past Chile. They did it by four goals to two.",
+   "caption": "To get here, Brazil had to go past Chile. They did it by four goals to two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l138",
+   "voice": "second",
+   "start": 696.62,
+   "end": 698.62,
+   "text": "Neither of them is giving an inch.",
+   "caption": "Neither of them is giving an inch.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l139",
+   "voice": "main",
+   "start": 698.92,
+   "end": 702.45,
+   "text": "Kadraba closes him down, but Zozimo is out the other side.",
+   "caption": "Kadraba closes him down, but Zozimo is out the other side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 702.75,
+   "end": 705.61,
+   "text": "Too long. That runs through to the goalkeeper.",
+   "caption": "Too long. That runs through to the goalkeeper.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l141",
+   "voice": "main",
+   "start": 707.49,
+   "end": 710.01,
+   "text": "Here is Scherer, coming in off the wing.",
+   "caption": "Here is Scherer, coming in off the wing.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l142",
+   "voice": "main",
+   "start": 710.31,
+   "end": 714.86,
+   "text": "Zozimo keeps showing him the outside, and in the end there is no pitch left.",
+   "caption": "Zozimo keeps showing him the outside, and in the end there is no pitch left.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Zozimo",
+   "team": "BRA"
+  },
+  {
+   "id": "l143",
+   "voice": "second",
+   "start": 715.16,
+   "end": 718.99,
+   "text": "Everybody in here has an opinion about Kadraba. Including Zozimo.",
+   "caption": "Everybody in here has an opinion about Kadraba. Including Zozimo.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l144",
+   "voice": "main",
+   "start": 721.44,
+   "end": 725.43,
+   "text": "Zozimo to Zito. Zito to Nilton Santos. Brazil are happy with that.",
+   "caption": "Zozimo to Zito. Zito to Nilton Santos. Brazil are happy with that.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Zozimo",
+   "team": "BRA"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 725.73,
+   "end": 729.32,
+   "text": "That is gone. Vava throws his arms up, he wanted it sooner.",
+   "caption": "That is gone. Vava throws his arms up, he wanted it sooner.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l146",
+   "voice": "second",
+   "start": 729.62,
+   "end": 733.57,
+   "text": "Aymore Moreira has one pair of eyes, and eleven men to worry about.",
+   "caption": "Aymore Moreira has one pair of eyes, and eleven men to worry about.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l147",
+   "voice": "main",
+   "start": 735.65,
+   "end": 739.07,
+   "text": "Popluhar steps in front of Zagallo and takes it off him.",
+   "caption": "Popluhar steps in front of Zagallo and takes it off him.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Popluhar",
+   "team": "TCH"
+  },
+  {
+   "id": "l148",
+   "voice": "main",
+   "start": 739.37,
+   "end": 741.88,
+   "text": "Brazil win it, and now it is their turn.",
+   "caption": "Brazil win it, and now it is their turn.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
+  },
+  {
+   "id": "l149",
+   "voice": "second",
+   "start": 742.18,
+   "end": 746.24,
+   "text": "Schrojf is a long way off his line. I hope he knows what he is doing.",
+   "caption": "Schrojf is a long way off his line. I hope he knows what he is doing.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 748.75,
+   "end": 753.64,
    "text": "In the quarter-final it was Hungary, and Czechoslovakia won it by one goal to nil.",
    "caption": "In the quarter-final it was Hungary, and Czechoslovakia won it by one goal to nil.",
    "basis": "sourced"
   },
   {
-   "id": "l165",
-   "voice": "main",
-   "start": 776.98,
-   "end": 779.38,
-   "text": "Tichy is allowed to come, so he comes.",
-   "caption": "Tichy is allowed to come, so he comes.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l166",
-   "voice": "main",
-   "start": 779.68,
-   "end": 782.7,
-   "text": "Kvasnak, still Kvasnak, he will not let go of it.",
-   "caption": "Kvasnak, still Kvasnak, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l167",
-   "voice": "main",
-   "start": 783.0,
-   "end": 786.25,
-   "text": "That one is for nobody. It rolls all the way through.",
-   "caption": "That one is for nobody. It rolls all the way through.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l168",
+   "id": "l151",
    "voice": "second",
-   "start": 786.55,
-   "end": 790.09,
-   "text": "That was a pass with a message on it. The message was, run.",
-   "caption": "That was a pass with a message on it. The message was, run.",
+   "start": 756.39,
+   "end": 759.93,
+   "text": "You can teach that turn, but you cannot teach when to do it.",
+   "caption": "You can teach that turn, but you cannot teach when to do it.",
    "basis": "opinion"
   },
   {
-   "id": "l169",
+   "id": "l152",
+   "voice": "main",
+   "start": 760.23,
+   "end": 763.59,
+   "text": "A poor pass by Czechoslovakia, and Zito says thank you.",
+   "caption": "A poor pass by Czechoslovakia, and Zito says thank you.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l153",
+   "voice": "main",
+   "start": 763.89,
+   "end": 766.8,
+   "text": "Zagallo lets it run too far, and Tichy mops up.",
+   "caption": "Zagallo lets it run too far, and Tichy mops up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l154",
+   "voice": "main",
+   "start": 769.43,
+   "end": 773.25,
+   "text": "Kvasnak lets it run across him. Now he can see the whole pitch.",
+   "caption": "Kvasnak lets it run across him. Now he can see the whole pitch.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l155",
+   "voice": "main",
+   "start": 773.55,
+   "end": 776.8,
+   "text": "He looks for Kadraba. Kadraba has gone the other way.",
+   "caption": "He looks for Kadraba. Kadraba has gone the other way.",
+   "basis": "simulated",
+   "skill": "scan"
+  },
+  {
+   "id": "l156",
    "voice": "second",
-   "start": 791.89,
-   "end": 796.17,
-   "text": "In the seat of Rudolf Vytlacil, I would be quite pleased with that shape.",
-   "caption": "In the seat of Rudolf Vytlacil, I would be quite pleased with that shape.",
+   "start": 777.1,
+   "end": 782.47,
+   "text": "The first touch from Scherer has been lovely. It gives him a second that others do not have.",
+   "caption": "The first touch from Scherer has been lovely. It gives him a second that others do not have.",
    "basis": "opinion"
   },
   {
-   "id": "l170",
+   "id": "l157",
+   "voice": "second",
+   "start": 784.63,
+   "end": 788.23,
+   "text": "Good players make time. Zito has made himself a whole second.",
+   "caption": "Good players make time. Zito has made himself a whole second.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l158",
    "voice": "main",
-   "start": 796.47,
-   "end": 800.01,
-   "text": "Zito and Didi, the two of them, passing it round Masopust.",
-   "caption": "Zito and Didi, the two of them, passing it round Masopust.",
+   "start": 789.59,
+   "end": 792.1,
+   "text": "Zozimo finds Garrincha, between two men.",
+   "caption": "Zozimo finds Garrincha, between two men.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Garrincha",
+   "team": "BRA"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 792.4,
+   "end": 795.37,
+   "text": "It is a yard behind Zagallo, and he has to stop.",
+   "caption": "It is a yard behind Zagallo, and he has to stop.",
    "basis": "simulated"
   },
   {
-   "id": "l171",
-   "voice": "main",
-   "start": 800.31,
-   "end": 803.33,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
+   "id": "l160",
+   "voice": "second",
+   "start": 795.67,
+   "end": 799.72,
+   "text": "Zagallo is not getting much service. He may have to come and find it.",
+   "caption": "Zagallo is not getting much service. He may have to come and find it.",
+   "basis": "opinion"
   },
   {
-   "id": "l172",
+   "id": "l161",
    "voice": "main",
    "start": 805.54,
    "end": 808.4,
@@ -1804,7 +1797,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l173",
+   "id": "l162",
    "voice": "main",
    "start": 809.15,
    "end": 811.77,
@@ -1813,7 +1806,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l174",
+   "id": "l163",
    "voice": "second",
    "start": 812.12,
    "end": 817.55,
@@ -1822,7 +1815,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l175",
+   "id": "l164",
    "voice": "main",
    "start": 817.9,
    "end": 822.51,
@@ -1831,7 +1824,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l176",
+   "id": "l165",
    "voice": "second",
    "start": 822.86,
    "end": 828.18,
@@ -1840,115 +1833,128 @@
    "basis": "opinion"
   },
   {
-   "id": "l177",
+   "id": "l166",
    "voice": "second",
-   "start": 831.33,
-   "end": 835.72,
-   "text": "Czechoslovakia have to answer. Not in one minute, but they have to answer.",
-   "caption": "Czechoslovakia have to answer. Not in one minute, but they have to answer.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l178",
-   "voice": "second",
-   "start": 837.59,
-   "end": 840.16,
-   "text": "Tichy is playing as a forward now. Why not?",
-   "caption": "Tichy is playing as a forward now. Why not?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l179",
-   "voice": "second",
-   "start": 841.82,
-   "end": 845.42,
-   "text": "Brazil are dropping deeper and deeper. That is always a risk.",
-   "caption": "Brazil are dropping deeper and deeper. That is always a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l180",
-   "voice": "second",
-   "start": 848.75,
-   "end": 853.09,
-   "text": "Brazil opened this tournament with a win over Mexico, by two goals to nil.",
-   "caption": "Brazil opened this tournament with a win over Mexico, by two goals to nil.",
+   "start": 830.01,
+   "end": 834.52,
+   "text": "In the quarter-final it was England, and Brazil won it by three goals to one.",
+   "caption": "In the quarter-final it was England, and Brazil won it by three goals to one.",
    "basis": "sourced"
   },
   {
-   "id": "l181",
+   "id": "l167",
    "voice": "main",
-   "start": 856.6,
-   "end": 858.55,
-   "text": "Schrojf rolls it out to Tichy.",
-   "caption": "Schrojf rolls it out to Tichy.",
+   "start": 838.81,
+   "end": 841.32,
+   "text": "Kvasnak looks for the gap. Is there one?",
+   "caption": "Kvasnak looks for the gap. Is there one?",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Kvasnak",
+   "team": "TCH"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 841.62,
+   "end": 844.42,
+   "text": "The ball skids away from him and out of play.",
+   "caption": "The ball skids away from him and out of play.",
    "basis": "simulated"
   },
   {
-   "id": "l182",
-   "voice": "main",
-   "start": 858.85,
-   "end": 862.49,
-   "text": "Kadraba, a drop of the shoulder, and he is by the first man.",
-   "caption": "Kadraba, a drop of the shoulder, and he is by the first man.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l183",
-   "voice": "main",
-   "start": 862.79,
-   "end": 865.59,
-   "text": "Nilton Santos is not a man to get past twice.",
-   "caption": "Nilton Santos is not a man to get past twice.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l184",
+   "id": "l169",
    "voice": "second",
-   "start": 865.89,
-   "end": 870.46,
-   "text": "Nilton Santos has his sleeves up. Nothing is going past him if he can help it.",
-   "caption": "Nilton Santos has his sleeves up. Nothing is going past him if he can help it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l185",
-   "voice": "second",
-   "start": 873.04,
-   "end": 875.72,
+   "start": 844.72,
+   "end": 847.4,
    "text": "Every clearance is worth a goal to Brazil now.",
    "caption": "Every clearance is worth a goal to Brazil now.",
    "basis": "opinion"
   },
   {
-   "id": "l186",
+   "id": "l170",
+   "voice": "main",
+   "start": 849.18,
+   "end": 851.52,
+   "text": "Gilmar rolls it out to Djalma Santos.",
+   "caption": "Gilmar rolls it out to Djalma Santos.",
+   "basis": "simulated",
+   "skill": "gk_roll",
+   "player": "Gilmar",
+   "team": "BRA"
+  },
+  {
+   "id": "l171",
+   "voice": "main",
+   "start": 851.82,
+   "end": 855.18,
+   "text": "Didi lifts it over Pospichal, and Amarildo is after it.",
+   "caption": "Didi lifts it over Pospichal, and Amarildo is after it.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Didi",
+   "team": "BRA"
+  },
+  {
+   "id": "l172",
+   "voice": "main",
+   "start": 855.48,
+   "end": 858.34,
+   "text": "Pospichal saw that coming from a long way off.",
+   "caption": "Pospichal saw that coming from a long way off.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Pospichal",
+   "team": "TCH"
+  },
+  {
+   "id": "l173",
    "voice": "second",
-   "start": 878.55,
-   "end": 880.95,
-   "text": "Brazil are in no hurry over anything now.",
-   "caption": "Brazil are in no hurry over anything now.",
+   "start": 858.64,
+   "end": 862.12,
+   "text": "Brazil will keep it in the corner all night if you let them.",
+   "caption": "Brazil will keep it in the corner all night if you let them.",
    "basis": "opinion"
   },
   {
-   "id": "l187",
-   "voice": "main",
-   "start": 881.25,
-   "end": 884.56,
-   "text": "Nilton Santos goes past Kadraba as if he is not there.",
-   "caption": "Nilton Santos goes past Kadraba as if he is not there.",
-   "basis": "simulated"
+   "id": "l174",
+   "voice": "second",
+   "start": 864.7,
+   "end": 868.3,
+   "text": "Brazil are dropping deeper and deeper. That is always a risk.",
+   "caption": "Brazil are dropping deeper and deeper. That is always a risk.",
+   "basis": "opinion"
   },
   {
-   "id": "l188",
-   "voice": "main",
-   "start": 884.86,
-   "end": 888.16,
-   "text": "Too close to Novak, and he does not need asking twice.",
-   "caption": "Too close to Novak, and he does not need asking twice.",
-   "basis": "simulated"
+   "id": "l175",
+   "voice": "second",
+   "start": 869.84,
+   "end": 872.64,
+   "text": "Get it into Kadraba, and get people around him.",
+   "caption": "Get it into Kadraba, and get people around him.",
+   "basis": "opinion"
   },
   {
-   "id": "l189",
+   "id": "l176",
+   "voice": "second",
+   "start": 878.75,
+   "end": 885.32,
+   "text": "A good referee knows when to let it go. If a stop only helps the side that did wrong, he can play the advantage.",
+   "caption": "A good referee knows when to let it go. If a stop only helps the side that did wrong, he can play the advantage.",
+   "basis": "sourced",
+   "law": "advantage"
+  },
+  {
+   "id": "l177",
+   "voice": "second",
+   "start": 888.99,
+   "end": 893.22,
+   "text": "In the seat of Rudolf Vytlacil, I would want one more man in the middle.",
+   "caption": "In the seat of Rudolf Vytlacil, I would want one more man in the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l178",
    "voice": "main",
    "start": 894.07,
    "end": 898.4,
@@ -1957,7 +1963,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l190",
+   "id": "l179",
    "voice": "main",
    "start": 899.15,
    "end": 901.37,
@@ -1966,7 +1972,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l191",
+   "id": "l180",
    "voice": "second",
    "start": 901.72,
    "end": 908.07,
@@ -1975,7 +1981,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l192",
+   "id": "l181",
    "voice": "main",
    "start": 908.42,
    "end": 910.81,
@@ -1984,7 +1990,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l182",
    "voice": "main",
    "start": 911.16,
    "end": 916.29,
@@ -1993,7 +1999,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l194",
+   "id": "l183",
    "voice": "second",
    "start": 916.64,
    "end": 921.84,
@@ -2002,169 +2008,176 @@
    "basis": "opinion"
   },
   {
-   "id": "l195",
-   "voice": "main",
-   "start": 928.75,
-   "end": 933.93,
-   "text": "The only team to beat Czechoslovakia on the way here was Mexico, by three goals to one.",
-   "caption": "The only team to beat Czechoslovakia on the way here was Mexico, by three goals to one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l196",
+   "id": "l184",
    "voice": "second",
-   "start": 937.78,
-   "end": 941.32,
-   "text": "You can teach that turn, but you cannot teach when to do it.",
-   "caption": "You can teach that turn, but you cannot teach when to do it.",
+   "start": 924.91,
+   "end": 928.57,
+   "text": "Kvasnak against Zito. Whoever wins that one, wins the middle.",
+   "caption": "Kvasnak against Zito. Whoever wins that one, wins the middle.",
    "basis": "opinion"
   },
   {
-   "id": "l197",
+   "id": "l185",
    "voice": "second",
-   "start": 944.37,
-   "end": 947.91,
-   "text": "They keep going down that side. Somebody has seen something.",
-   "caption": "They keep going down that side. Somebody has seen something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l198",
-   "voice": "second",
-   "start": 950.73,
-   "end": 954.1,
+   "start": 931.38,
+   "end": 934.75,
    "text": "Czechoslovakia are running out of time, and they know it.",
    "caption": "Czechoslovakia are running out of time, and they know it.",
    "basis": "opinion"
   },
   {
+   "id": "l186",
+   "voice": "main",
+   "start": 938.75,
+   "end": 943.93,
+   "text": "The only team to beat Czechoslovakia on the way here was Mexico, by three goals to one.",
+   "caption": "The only team to beat Czechoslovakia on the way here was Mexico, by three goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l187",
+   "voice": "main",
+   "start": 947.93,
+   "end": 951.63,
+   "text": "Pospichal takes the throw himself, and gets it straight back.",
+   "caption": "Pospichal takes the throw himself, and gets it straight back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l188",
+   "voice": "main",
+   "start": 951.93,
+   "end": 955.64,
+   "text": "Scherer goes both ways with his body, and Mauro has to guess.",
+   "caption": "Scherer goes both ways with his body, and Mauro has to guess.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Scherer",
+   "team": "TCH"
+  },
+  {
+   "id": "l189",
+   "voice": "main",
+   "start": 955.94,
+   "end": 959.36,
+   "text": "Brazil shut the gate, with Zito the last man through it.",
+   "caption": "Brazil shut the gate, with Zito the last man through it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l190",
+   "voice": "main",
+   "start": 962.13,
+   "end": 965.78,
+   "text": "Back it goes to Gilmar, and he starts the whole thing again.",
+   "caption": "Back it goes to Gilmar, and he starts the whole thing again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l191",
+   "voice": "main",
+   "start": 966.08,
+   "end": 968.65,
+   "text": "Tichy is strong, and he shepherds it out.",
+   "caption": "Tichy is strong, and he shepherds it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l192",
+   "voice": "second",
+   "start": 968.95,
+   "end": 972.78,
+   "text": "Brazil can take a few more risks now, and that makes them better.",
+   "caption": "Brazil can take a few more risks now, and that makes them better.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l193",
+   "voice": "second",
+   "start": 975.15,
+   "end": 978.41,
+   "text": "Czechoslovakia need two. So they need one very quickly.",
+   "caption": "Czechoslovakia need two. So they need one very quickly.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l194",
+   "voice": "second",
+   "start": 980.4,
+   "end": 984.8,
+   "text": "Czechoslovakia have to answer. Not in one minute, but they have to answer.",
+   "caption": "Czechoslovakia have to answer. Not in one minute, but they have to answer.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l195",
+   "voice": "main",
+   "start": 985.1,
+   "end": 987.78,
+   "text": "Up in the air, and Kvasnak gets above Didi.",
+   "caption": "Up in the air, and Kvasnak gets above Didi.",
+   "basis": "simulated",
+   "skill": "header"
+  },
+  {
+   "id": "l196",
+   "voice": "main",
+   "start": 988.08,
+   "end": 992.24,
+   "text": "Djalma Santos sticks to him like chewing gum, and wins it in the end.",
+   "caption": "Djalma Santos sticks to him like chewing gum, and wins it in the end.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Djalma Santos",
+   "team": "BRA"
+  },
+  {
+   "id": "l197",
+   "voice": "second",
+   "start": 993.64,
+   "end": 996.38,
+   "text": "The clock is the best defender Brazil have got.",
+   "caption": "The clock is the best defender Brazil have got.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l198",
+   "voice": "main",
+   "start": 999.29,
+   "end": 1001.91,
+   "text": "Zozimo hooks it over his shoulder to Zito.",
+   "caption": "Zozimo hooks it over his shoulder to Zito.",
+   "basis": "simulated"
+  },
+  {
    "id": "l199",
    "voice": "main",
-   "start": 954.4,
-   "end": 956.62,
-   "text": "Now Pluskal fancies a walk with it.",
-   "caption": "Now Pluskal fancies a walk with it.",
+   "start": 1002.21,
+   "end": 1005.69,
+   "text": "Zito goes himself, he has a lot of grass in front of him.",
+   "caption": "Zito goes himself, he has a lot of grass in front of him.",
    "basis": "simulated"
   },
   {
    "id": "l200",
    "voice": "main",
-   "start": 956.92,
-   "end": 958.75,
-   "text": "Djalma Santos heads it away.",
-   "caption": "Djalma Santos heads it away.",
+   "start": 1005.99,
+   "end": 1009.35,
+   "text": "Pospichal blocks the pass, and it spins away to nobody.",
+   "caption": "Pospichal blocks the pass, and it spins away to nobody.",
    "basis": "simulated"
   },
   {
    "id": "l201",
-   "voice": "main",
-   "start": 961.25,
-   "end": 963.99,
-   "text": "Gilmar throws it, flat and quick, to Zozimo.",
-   "caption": "Gilmar throws it, flat and quick, to Zozimo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l202",
-   "voice": "main",
-   "start": 964.29,
-   "end": 966.8,
-   "text": "He finds Zagallo, with his back to goal.",
-   "caption": "He finds Zagallo, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l203",
-   "voice": "main",
-   "start": 967.1,
-   "end": 969.55,
-   "text": "Pluskal gets a foot in. Good defending.",
-   "caption": "Pluskal gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l204",
    "voice": "second",
-   "start": 971.96,
-   "end": 975.1,
-   "text": "I think Jelinek is one good touch away from something.",
-   "caption": "I think Jelinek is one good touch away from something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l205",
-   "voice": "main",
-   "start": 977.31,
-   "end": 980.33,
-   "text": "Pospichal picks up the pieces for Czechoslovakia.",
-   "caption": "Pospichal picks up the pieces for Czechoslovakia.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l206",
-   "voice": "main",
-   "start": 980.63,
-   "end": 985.19,
-   "text": "Zozimo keeps showing him the outside, and in the end there is no pitch left.",
-   "caption": "Zozimo keeps showing him the outside, and in the end there is no pitch left.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l207",
-   "voice": "second",
-   "start": 985.49,
-   "end": 989.71,
-   "text": "Czechoslovakia have to throw bodies forward. What have they got to lose?",
-   "caption": "Czechoslovakia have to throw bodies forward. What have they got to lose?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l208",
-   "voice": "main",
-   "start": 992.06,
-   "end": 995.08,
-   "text": "Gilmar goes long this time, looking for Amarildo.",
-   "caption": "Gilmar goes long this time, looking for Amarildo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l209",
-   "voice": "main",
-   "start": 995.38,
-   "end": 999.09,
-   "text": "Novak sticks to him like chewing gum, and wins it in the end.",
-   "caption": "Novak sticks to him like chewing gum, and wins it in the end.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l210",
-   "voice": "second",
-   "start": 999.39,
-   "end": 1002.47,
-   "text": "Every pass sideways is a few more seconds for Brazil.",
-   "caption": "Every pass sideways is a few more seconds for Brazil.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l211",
-   "voice": "second",
-   "start": 1004.64,
-   "end": 1008.47,
-   "text": "Everybody in here has an opinion about Jelinek. Including Zozimo.",
-   "caption": "Everybody in here has an opinion about Jelinek. Including Zozimo.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l212",
-   "voice": "second",
-   "start": 1010.12,
-   "end": 1014.07,
+   "start": 1009.65,
+   "end": 1013.6,
    "text": "The Brazilian fans are looking at their watches more than the pitch.",
    "caption": "The Brazilian fans are looking at their watches more than the pitch.",
    "basis": "opinion"
   },
   {
-   "id": "l213",
+   "id": "l202",
    "voice": "main",
    "start": 1019.05,
    "end": 1021.61,
@@ -2173,7 +2186,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l214",
+   "id": "l203",
    "voice": "main",
    "start": 1021.96,
    "end": 1024.48,
@@ -2182,7 +2195,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l215",
+   "id": "l204",
    "voice": "second",
    "start": 1024.83,
    "end": 1026.71,
@@ -2191,7 +2204,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l216",
+   "id": "l205",
    "voice": "main",
    "start": 1027.06,
    "end": 1031.05,
@@ -2200,7 +2213,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l217",
+   "id": "l206",
    "voice": "main",
    "start": 1032.2,
    "end": 1036.98,
@@ -2209,7 +2222,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l218",
+   "id": "l207",
    "voice": "main",
    "start": 1037.33,
    "end": 1039.9,
@@ -2218,7 +2231,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l219",
+   "id": "l208",
    "voice": "main",
    "start": 1040.25,
    "end": 1044.64,
@@ -2227,7 +2240,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l220",
+   "id": "l209",
    "voice": "second",
    "start": 1044.99,
    "end": 1051.9,
@@ -2236,7 +2249,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l221",
+   "id": "l210",
    "voice": "main",
    "start": 1052.25,
    "end": 1055.84,

@@ -101,7 +101,14 @@ Collected by {d2}, just outside his own area.
 {gk} drops it on the toe of {m}. Lovely.
 {d} heads it on, {m} runs after it.
 {m} takes one touch to stop it, and one to move it.
-{d2} has all the time he wants, and all the pitch in front of him.""".split("\n")
+{d2} has all the time he wants, and all the pitch in front of him.
+{m} looks over both shoulders before it comes to him.
+{m} takes it on the half turn, and he is facing the right way.
+{d} brings it down on his thigh, and looks for {m}.
+{gk} comes to the edge of his area and gathers it.
+{d} points where he wants {m} to go.
+{d} kills it with his first touch.
+{m} has a look round first. Now he wants the ball.""".split("\n")
 MID = """{m} to {m2}, and out to the wing.
 He finds {f}, with his back to goal.
 {f} comes short, lays it off to {m}.
@@ -189,7 +196,16 @@ Here is {f2}, coming in off the wing.
 {m2} steps over it, and {f} is behind him.
 A dummy from {m}, and {om} goes the wrong way.
 {f} drags {od} out of position, and there is a hole there now.
-{T} keep coming. {m2} again.""".split("\n")
+{T} keep coming. {m2} again.
+{f2} goes both ways with his body, and {od} has to guess.
+{m} drags it back with his studs, and turns.
+{f} takes it on his chest with {od} behind him.
+{f} puts his body between {od} and the ball.
+{m} plays it with the outside of his foot, in to {f}.
+{f2} slows down, slows down, and then changes pace.
+{m2} hits it long, right across to the other side.
+{f} shows for it, and spins away from {od}.
+{m} lifts it over one man, down to {f2}.""".split("\n")
 END = """But {od} reads it and steps in.
 {od} gets a foot in. Good defending.
 Too long. That runs through to the goalkeeper.
@@ -277,7 +293,14 @@ He tries to walk it through {od}. You do not walk it through {od}.
 {f2} looks up, and there is nobody in the middle.
 Lovely football from {T}, with nothing at the end of it.
 {od} leaves a leg there, just long enough.
-That is where {f} wanted it a second ago.""".split("\n")
+That is where {f} wanted it a second ago.
+{od} stays on his feet, waits for it, and then puts his foot in.
+{od} slides in and takes it clean.
+{om} picks his pocket.
+{om} reads the pass before it is played.
+{od} slows him down until help arrives.
+{od} goes up in the air for it, and gets there.
+{od} shows him the line, and that is a dead end.""".split("\n")
 REM = """on| I like how {m} always knows where he is going before the ball arrives.
 f_dry&f_long| {f} is not getting much service. He may have to come and find it.
 Watch the space behind {od}. That is where I would play it.
@@ -437,7 +460,19 @@ That is why you play with two up there. One goes short, one goes long.
 Good players make time. {m2} has made himself a whole second.
 {od} has got two jobs there, and only two legs.
 {f} is pulling them all over the place, and somebody should use it.
-It looks slow from up here. It is not slow down there.""".split("\n")
+It looks slow from up here. It is not slow down there.
+Look at {m} before he gets it. Two looks over his shoulder. That is half the job.
+on| The first touch from {f} has been lovely. It gives him a second that others do not have.
+{od} does not dive in. He stands up and makes {f} think. That is good defending.
+Watch how {f} uses his body. {od} can see the ball, but he cannot get to it.
+A goalkeeper works all the time, even now. {gk} moves up when his team move up.
+on| {om} covers for everybody. When one man steps out, he fills the hole.
+It is not the trick that beats a man, it is the change of speed after it.
+{m2} plays with both feet, so you never know which way he will turn.
+When you lose the ball, the first five seconds matter most. Win it back, or get back.
+{gk} is talking all the time. A good goalkeeper sees everything first.
+Good defenders do not need to go to ground. They get there early.
+The best pass is often the simple one, played a second sooner.""".split("\n")
 CTX = {
 "lead_early":["T_dn&fresh| {L} have the goal, and now they can wait and hit on the break.","fresh| {L} look a different team with a goal in the bag.","fresh| How do {B} react? The next ten minutes will tell us a lot.","{B} have not lost their heads. That is a good sign.","one| It is a dangerous lead, one goal. You do not know whether to attack or to hold on.","one| {B} are still in this, all the way in it."],
 "lead_late":["{B} are running out of time, and they know it.","T_up| {L} are in no hurry over anything now.","The {LA} fans are looking at their watches more than the pitch.","{B} have to throw bodies forward. What have they got to lose?","Every clearance is worth a goal to {L} now.","{B} need something special, and they need it soon.","one| {L} are dropping deeper and deeper. That is always a risk.","The clock is the best defender {L} have got."],

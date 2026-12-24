@@ -4,7 +4,7 @@
  "description": "Netherlands against West Germany, Olympiastadion, Munich, Munich, West Germany, 07 July 1974. The whole final, minute by minute, played by stick figures.\nGoals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.",
  "fictional": false,
  "year": 1974,
- "length_s": 1106.6,
+ "length_s": 1106.0,
  "teams": [
   "Netherlands",
   "West Germany"
@@ -48,14 +48,14 @@
   {
    "name": "first half",
    "start": 115.9,
-   "end": 580.54,
+   "end": 580.0,
    "clock_from": 0,
    "clock_to": 46
   },
   {
    "name": "second half",
-   "start": 595.72,
-   "end": 1055.72,
+   "start": 595.17,
+   "end": 1055.17,
    "clock_from": 45,
    "clock_to": 91
   }
@@ -65,13 +65,18 @@
    "t": 125.9,
    "clock_t": 125.9,
    "type": "penalty",
-   "minute": "1"
+   "minute": "1",
+   "signal": "penalty"
   },
   {
-   "t": 138.59,
+   "t": 138.14,
    "clock_t": 135.9,
    "type": "goal",
    "minute": "2",
+   "skill": [
+    "penalty"
+   ],
+   "foot": "R",
    "team": "NED",
    "player": "Neeskens",
    "number": 13,
@@ -80,20 +85,22 @@
    "penalty": true,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "NED": 1,
     "FRG": 0
    }
   },
   {
-   "t": 157.63,
+   "t": 157.55,
    "clock_t": 156.1,
    "type": "card",
    "minute": "4",
    "team": "FRG",
    "player": "Vogts",
    "number": 2,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 205.9,
@@ -108,26 +115,38 @@
    "minute": "11"
   },
   {
-   "t": 315.9,
-   "clock_t": 315.9,
+   "t": 275.9,
+   "clock_t": 275.9,
    "type": "background",
-   "minute": "20"
+   "minute": "16"
   },
   {
-   "t": 346.1,
+   "t": 345.9,
+   "clock_t": 345.9,
+   "type": "law",
+   "law": "two_subs",
+   "minute": "23"
+  },
+  {
+   "t": 353.56,
    "clock_t": 346.1,
    "type": "card",
    "minute": "23",
    "team": "NED",
    "player": "Van Hanegem",
    "number": 3,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 365.9,
    "clock_t": 365.9,
    "type": "goal",
    "minute": "25",
+   "skill": [
+    "penalty"
+   ],
+   "foot": "R",
    "team": "FRG",
    "player": "Breitner",
    "number": 3,
@@ -136,6 +155,7 @@
    "penalty": true,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "NED": 1,
     "FRG": 1
@@ -148,26 +168,32 @@
    "minute": "30"
   },
   {
-   "t": 515.9,
-   "clock_t": 515.9,
+   "t": 495.9,
+   "clock_t": 495.9,
    "type": "background",
-   "minute": "40"
+   "minute": "38"
   },
   {
-   "t": 522.54,
+   "t": 516.1,
    "clock_t": 516.1,
    "type": "card",
    "minute": "40",
    "team": "NED",
    "player": "Neeskens",
    "number": 13,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 545.9,
    "clock_t": 545.9,
    "type": "goal",
    "minute": "43",
+   "skill": [
+    "half_turn",
+    "shot_power"
+   ],
+   "foot": "R",
    "team": "FRG",
    "player": "Muller",
    "number": 13,
@@ -176,24 +202,26 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Rainer Bonhof",
+   "signal": "goal",
    "score": {
     "NED": 1,
     "FRG": 2
    }
   },
   {
-   "t": 570.23,
+   "t": 570.11,
    "clock_t": 565.9,
    "type": "card",
    "minute": "45",
    "team": "NED",
    "player": "Cruyff",
    "number": 14,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
-   "t": 606.02,
-   "clock_t": 606.02,
+   "t": 605.47,
+   "clock_t": 605.47,
    "type": "substitution",
    "minute": "46",
    "team": "NED",
@@ -204,42 +232,51 @@
      "off": "Rensenbrink",
      "off_number": 15
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
-   "t": 625.72,
-   "clock_t": 625.72,
+   "t": 625.17,
+   "clock_t": 625.17,
    "type": "background",
    "minute": "48"
   },
   {
-   "t": 645.72,
-   "clock_t": 645.72,
+   "t": 645.17,
+   "clock_t": 645.17,
    "type": "background",
    "minute": "50"
   },
   {
-   "t": 725.72,
-   "clock_t": 725.72,
-   "type": "disallowed",
-   "minute": "58",
-   "minute_estimated": true
+   "t": 665.17,
+   "clock_t": 665.17,
+   "type": "law",
+   "law": "offside_throw",
+   "minute": "52"
   },
   {
-   "t": 745.72,
-   "clock_t": 745.72,
+   "t": 725.17,
+   "clock_t": 725.17,
+   "type": "disallowed",
+   "minute": "58",
+   "minute_estimated": true,
+   "signal": "flag_offside"
+  },
+  {
+   "t": 745.17,
+   "clock_t": 745.17,
    "type": "background",
    "minute": "60"
   },
   {
-   "t": 825.72,
-   "clock_t": 825.72,
+   "t": 815.17,
+   "clock_t": 815.17,
    "type": "background",
-   "minute": "68"
+   "minute": "67"
   },
   {
-   "t": 836.02,
-   "clock_t": 836.02,
+   "t": 835.47,
+   "clock_t": 835.47,
    "type": "substitution",
    "minute": "69",
    "team": "NED",
@@ -250,23 +287,31 @@
      "off": "Rijsbergen",
      "off_number": 17
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
-   "t": 845.72,
-   "clock_t": 845.72,
+   "t": 845.17,
+   "clock_t": 845.17,
    "type": "background",
    "minute": "70"
   },
   {
-   "t": 945.72,
-   "clock_t": 945.72,
-   "type": "background",
-   "minute": "80"
+   "t": 885.17,
+   "clock_t": 885.17,
+   "type": "law",
+   "law": "whole_ball",
+   "minute": "74"
   },
   {
-   "t": 995.72,
-   "clock_t": 995.72,
+   "t": 955.17,
+   "clock_t": 955.17,
+   "type": "background",
+   "minute": "81"
+  },
+  {
+   "t": 995.17,
+   "clock_t": 995.17,
    "type": "appeal",
    "minute": "85"
   }
@@ -527,8 +572,8 @@
   {
    "id": "l029",
    "voice": "main",
-   "start": 136.84,
-   "end": 138.44,
+   "start": 136.39,
+   "end": 137.99,
    "text": "Neeskens. A long run up.",
    "caption": "Neeskens. A long run up.",
    "basis": "sourced"
@@ -536,8 +581,8 @@
   {
    "id": "l030",
    "voice": "main",
-   "start": 138.79,
-   "end": 141.7,
+   "start": 138.34,
+   "end": 141.25,
    "text": "Straight down the middle! The Netherlands lead!",
    "caption": "Straight down the middle! The Netherlands lead!",
    "basis": "sourced"
@@ -545,8 +590,8 @@
   {
    "id": "l031",
    "voice": "second",
-   "start": 142.05,
-   "end": 145.94,
+   "start": 141.6,
+   "end": 145.49,
    "text": "Maier dived, and the ball went exactly where he had been standing.",
    "caption": "Maier dived, and the ball went exactly where he had been standing.",
    "basis": "opinion"
@@ -554,8 +599,8 @@
   {
    "id": "l032",
    "voice": "main",
-   "start": 146.29,
-   "end": 151.24,
+   "start": 145.84,
+   "end": 150.79,
    "text": "Neeskens, number thirteen, in the second minute. Netherlands one, West Germany nil.",
    "caption": "Neeskens, number thirteen, in the second minute. Netherlands one, West Germany nil.",
    "basis": "sourced"
@@ -563,8 +608,8 @@
   {
    "id": "l033",
    "voice": "second",
-   "start": 151.59,
-   "end": 156.73,
+   "start": 151.14,
+   "end": 156.28,
    "text": "Hard and straight. It takes nerve, because if the keeper stands still you look foolish.",
    "caption": "Hard and straight. It takes nerve, because if the keeper stands still you look foolish.",
    "basis": "opinion"
@@ -572,8 +617,8 @@
   {
    "id": "l034",
    "voice": "main",
-   "start": 157.83,
-   "end": 162.96,
+   "start": 157.75,
+   "end": 162.87,
    "text": "The referee reaches for his pocket. It is yellow, for Vogts, number two, West Germany.",
    "caption": "The referee reaches for his pocket. It is yellow, for Vogts, number two, West Germany.",
    "basis": "sourced"
@@ -581,95 +626,113 @@
   {
    "id": "l035",
    "voice": "second",
-   "start": 163.31,
-   "end": 169.65,
+   "start": 163.22,
+   "end": 169.56,
    "text": "That is for a foul on Cruyff, and he has been told to follow him everywhere. This is going to be a long day.",
    "caption": "That is for a foul on Cruyff, and he has been told to follow him everywhere. This is going to be a long day.",
    "basis": "sourced"
   },
   {
    "id": "l036",
-   "voice": "second",
-   "start": 172.6,
-   "end": 176.15,
-   "text": "The Netherlands look a different team with a goal in the bag.",
-   "caption": "The Netherlands look a different team with a goal in the bag.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 172.81,
+   "end": 176.28,
+   "text": "A long throw from Jongbloed, and Van Hanegem is on to it.",
+   "caption": "A long throw from Jongbloed, and Van Hanegem is on to it.",
+   "basis": "simulated",
+   "skill": "gk_throw",
+   "player": "Jongbloed",
+   "team": "NED"
   },
   {
    "id": "l037",
-   "voice": "second",
-   "start": 178.07,
-   "end": 182.01,
-   "text": "How do West Germany react? The next ten minutes will tell us a lot.",
-   "caption": "How do West Germany react? The next ten minutes will tell us a lot.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 176.58,
+   "end": 178.58,
+   "text": "Van Hanegem floats one forward.",
+   "caption": "Van Hanegem floats one forward.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Van Hanegem",
+   "team": "NED"
   },
   {
    "id": "l038",
-   "voice": "second",
-   "start": 184.65,
-   "end": 188.2,
-   "text": "West Germany have not lost their heads. That is a good sign.",
-   "caption": "West Germany have not lost their heads. That is a good sign.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 178.88,
+   "end": 181.91,
+   "text": "Vogts gets his body in the way, and that is that.",
+   "caption": "Vogts gets his body in the way, and that is that.",
+   "basis": "simulated"
   },
   {
    "id": "l039",
    "voice": "second",
-   "start": 190.6,
-   "end": 193.57,
-   "text": "West Germany are still in this, all the way in it.",
-   "caption": "West Germany are still in this, all the way in it.",
+   "start": 182.21,
+   "end": 187.06,
+   "text": "You see how Cruyff looks over his shoulder? He knows where Vogts is, all the time.",
+   "caption": "You see how Cruyff looks over his shoulder? He knows where Vogts is, all the time.",
    "basis": "opinion"
   },
   {
    "id": "l040",
    "voice": "second",
-   "start": 195.84,
-   "end": 199.78,
-   "text": "You do not envy Taylor. Every decision, half the ground disagrees.",
-   "caption": "You do not envy Taylor. Every decision, half the ground disagrees.",
+   "start": 189.75,
+   "end": 193.69,
+   "text": "How do West Germany react? The next ten minutes will tell us a lot.",
+   "caption": "How do West Germany react? The next ten minutes will tell us a lot.",
    "basis": "opinion"
   },
   {
    "id": "l041",
-   "voice": "second",
-   "start": 205.6,
-   "end": 210.11,
-   "text": "The Netherlands and West Germany have waited until now to meet at a World Cup.",
-   "caption": "The Netherlands and West Germany have waited until now to meet at a World Cup.",
-   "basis": "sourced"
+   "voice": "main",
+   "start": 193.99,
+   "end": 197.93,
+   "text": "West Germany, patient. Breitner to Maier, and out again to Vogts.",
+   "caption": "West Germany, patient. Breitner to Maier, and out again to Vogts.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Breitner",
+   "team": "FRG"
   },
   {
    "id": "l042",
    "voice": "main",
-   "start": 213.47,
-   "end": 215.52,
-   "text": "Jansen drops deep to collect it.",
-   "caption": "Jansen drops deep to collect it.",
+   "start": 198.23,
+   "end": 200.85,
+   "text": "Rijsbergen is not a man to get past twice.",
+   "caption": "Rijsbergen is not a man to get past twice.",
    "basis": "simulated"
   },
   {
    "id": "l043",
-   "voice": "main",
-   "start": 215.82,
-   "end": 218.62,
-   "text": "Vogts was favourite for that, and he gets it.",
-   "caption": "Vogts was favourite for that, and he gets it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 205.6,
+   "end": 209.43,
+   "text": "First meeting at a World Cup for the Netherlands and West Germany.",
+   "caption": "First meeting at a World Cup for the Netherlands and West Germany.",
+   "basis": "sourced"
   },
   {
    "id": "l044",
    "voice": "second",
-   "start": 218.92,
-   "end": 221.95,
-   "text": "A long ball is only a bad ball if nobody gets to it.",
-   "caption": "A long ball is only a bad ball if nobody gets to it.",
+   "start": 212.32,
+   "end": 215.97,
+   "text": "Cruyff keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Cruyff keeps drifting inside. That leaves the whole wing open.",
    "basis": "opinion"
   },
   {
    "id": "l045",
+   "voice": "second",
+   "start": 218.73,
+   "end": 223.02,
+   "text": "Schwarzenbeck is giving Rensenbrink two metres. I would not give him one.",
+   "caption": "Schwarzenbeck is giving Rensenbrink two metres. I would not give him one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l046",
    "voice": "main",
    "start": 225.6,
    "end": 229.3,
@@ -678,223 +741,272 @@
    "basis": "sourced"
   },
   {
-   "id": "l046",
-   "voice": "second",
-   "start": 232.76,
-   "end": 237.79,
-   "text": "The Olympiastadion. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "The Olympiastadion. If you play here on a day like this, you tell your grandchildren.",
-   "basis": "opinion"
-  },
-  {
    "id": "l047",
-   "voice": "second",
-   "start": 240.73,
-   "end": 243.53,
-   "text": "Hoeness does not run much. He does not have to.",
-   "caption": "Hoeness does not run much. He does not have to.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 233.13,
+   "end": 237.18,
+   "text": "Hoeness and Van Hanegem both go, and Van Hanegem comes out with it.",
+   "caption": "Hoeness and Van Hanegem both go, and Van Hanegem comes out with it.",
+   "basis": "simulated"
   },
   {
    "id": "l048",
-   "voice": "second",
-   "start": 245.93,
-   "end": 249.87,
-   "text": "Maier is a long way off his line. I hope he knows what he is doing.",
-   "caption": "Maier is a long way off his line. I hope he knows what he is doing.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 237.48,
+   "end": 240.67,
+   "text": "Still the Netherlands. Neeskens to Cruyff, and back.",
+   "caption": "Still the Netherlands. Neeskens to Cruyff, and back.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Neeskens",
+   "team": "NED"
   },
   {
    "id": "l049",
    "voice": "main",
-   "start": 250.17,
-   "end": 253.48,
-   "text": "Breitner swaps it with Schwarzenbeck, and looks again.",
-   "caption": "Breitner swaps it with Schwarzenbeck, and looks again.",
+   "start": 240.97,
+   "end": 243.42,
+   "text": "One pass too many from the Netherlands.",
+   "caption": "One pass too many from the Netherlands.",
    "basis": "simulated"
   },
   {
    "id": "l050",
    "voice": "main",
-   "start": 253.78,
-   "end": 257.14,
-   "text": "Van Hanegem arrives like a train, and he gets the ball.",
-   "caption": "Van Hanegem arrives like a train, and he gets the ball.",
+   "start": 246.5,
+   "end": 249.64,
+   "text": "Beckenbauer stretches, reaches it, and keeps it in.",
+   "caption": "Beckenbauer stretches, reaches it, and keeps it in.",
    "basis": "simulated"
   },
   {
    "id": "l051",
    "voice": "main",
-   "start": 259.83,
-   "end": 262.51,
-   "text": "Rijsbergen is allowed to come, so he comes.",
-   "caption": "Rijsbergen is allowed to come, so he comes.",
-   "basis": "simulated"
+   "start": 249.94,
+   "end": 252.22,
+   "text": "Haan gets a foot in. Good defending.",
+   "caption": "Haan gets a foot in. Good defending.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Haan",
+   "team": "NED"
   },
   {
    "id": "l052",
-   "voice": "main",
-   "start": 262.81,
-   "end": 267.03,
-   "text": "Hoeness intercepts, and now the Netherlands have to run the other way.",
-   "caption": "Hoeness intercepts, and now the Netherlands have to run the other way.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 252.52,
+   "end": 256.69,
+   "text": "In the seat of Rinus Michels, I would be quite pleased with that shape.",
+   "caption": "In the seat of Rinus Michels, I would be quite pleased with that shape.",
+   "basis": "opinion"
   },
   {
    "id": "l053",
    "voice": "second",
-   "start": 267.33,
-   "end": 272.19,
-   "text": "Jansen has had plenty of the ball already. That is a good sign for the Netherlands.",
-   "caption": "Jansen has had plenty of the ball already. That is a good sign for the Netherlands.",
+   "start": 258.25,
+   "end": 261.62,
+   "text": "You have to move the ball quicker than that at this level.",
+   "caption": "You have to move the ball quicker than that at this level.",
    "basis": "opinion"
   },
   {
    "id": "l054",
-   "voice": "second",
-   "start": 274.63,
-   "end": 278.35,
-   "text": "A match like this one, Taylor needs good legs and a thick skin.",
-   "caption": "A match like this one, Taylor needs good legs and a thick skin.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 261.92,
+   "end": 265.4,
+   "text": "Haan brings it down on his thigh, and looks for Neeskens.",
+   "caption": "Haan brings it down on his thigh, and looks for Neeskens.",
+   "basis": "simulated",
+   "skill": "thigh_control",
+   "player": "Haan",
+   "team": "NED"
   },
   {
    "id": "l055",
    "voice": "main",
-   "start": 280.62,
-   "end": 283.76,
-   "text": "Schwarzenbeck, a few steps forward, and a few more.",
-   "caption": "Schwarzenbeck, a few steps forward, and a few more.",
+   "start": 265.7,
+   "end": 268.95,
+   "text": "That is over-hit, and he puts up a hand to say sorry.",
+   "caption": "That is over-hit, and he puts up a hand to say sorry.",
    "basis": "simulated"
   },
   {
    "id": "l056",
-   "voice": "main",
-   "start": 284.06,
-   "end": 288.44,
-   "text": "Holzenbein drags Suurbier out of position, and there is a hole there now.",
-   "caption": "Holzenbein drags Suurbier out of position, and there is a hole there now.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 270.56,
+   "end": 273.59,
+   "text": "Schwarzenbeck is a good size for this kind of match.",
+   "caption": "Schwarzenbeck is a good size for this kind of match.",
+   "basis": "opinion"
   },
   {
    "id": "l057",
    "voice": "main",
-   "start": 288.74,
-   "end": 292.56,
-   "text": "Suurbier takes no chances, and it goes back where it came from.",
-   "caption": "Suurbier takes no chances, and it goes back where it came from.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l058",
-   "voice": "second",
-   "start": 292.86,
-   "end": 296.64,
-   "text": "I would love to hear what Helmut Schon says to them at the break.",
-   "caption": "I would love to hear what Helmut Schon says to them at the break.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l059",
-   "voice": "main",
-   "start": 299.38,
-   "end": 301.89,
-   "text": "Rijsbergen looks up, and he has options.",
-   "caption": "Rijsbergen looks up, and he has options.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l060",
-   "voice": "main",
-   "start": 302.19,
-   "end": 304.3,
-   "text": "Rensenbrink against two. Two win.",
-   "caption": "Rensenbrink against two. Two win.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l061",
-   "voice": "second",
-   "start": 304.6,
-   "end": 307.46,
-   "text": "The first pass forward is always the hardest one.",
-   "caption": "The first pass forward is always the hardest one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l062",
-   "voice": "second",
-   "start": 308.78,
-   "end": 312.89,
-   "text": "You need one player who is not nervous. For West Germany it is Bonhof.",
-   "caption": "You need one player who is not nervous. For West Germany it is Bonhof.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l063",
-   "voice": "main",
-   "start": 315.6,
-   "end": 321.69,
+   "start": 275.6,
+   "end": 281.69,
    "text": "Frei Otto helped to design that roof. The model for it was a tent he made for a world fair in Montreal.",
    "caption": "Frei Otto helped to design that roof. The model for it was a tent he made for a world fair in Montreal.",
    "basis": "sourced"
   },
   {
+   "id": "l058",
+   "voice": "main",
+   "start": 284.65,
+   "end": 287.95,
+   "text": "Overath has a look round first. Now he wants the ball.",
+   "caption": "Overath has a look round first. Now he wants the ball.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Overath",
+   "team": "FRG"
+  },
+  {
+   "id": "l059",
+   "voice": "main",
+   "start": 288.25,
+   "end": 291.96,
+   "text": "The Netherlands have it now, and Neeskens is asking for calm.",
+   "caption": "The Netherlands have it now, and Neeskens is asking for calm.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Neeskens",
+   "team": "NED"
+  },
+  {
+   "id": "l060",
+   "voice": "second",
+   "start": 292.26,
+   "end": 296.66,
+   "text": "Suurbier would rather be anywhere else than one against one with Holzenbein.",
+   "caption": "Suurbier would rather be anywhere else than one against one with Holzenbein.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l061",
+   "voice": "second",
+   "start": 299.11,
+   "end": 301.85,
+   "text": "Jansen does not run much. He does not have to.",
+   "caption": "Jansen does not run much. He does not have to.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l062",
+   "voice": "main",
+   "start": 304.12,
+   "end": 307.32,
+   "text": "Neeskens, number thirteen, wants it, and he gets it.",
+   "caption": "Neeskens, number thirteen, wants it, and he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l063",
+   "voice": "main",
+   "start": 307.62,
+   "end": 310.81,
+   "text": "Jansen hits it long, right across to the other side.",
+   "caption": "Jansen hits it long, right across to the other side.",
+   "basis": "simulated",
+   "skill": "pass_long",
+   "player": "Jansen",
+   "team": "NED"
+  },
+  {
    "id": "l064",
    "voice": "main",
-   "start": 325.3,
-   "end": 327.13,
-   "text": "Maier rolls it out to Vogts.",
-   "caption": "Maier rolls it out to Vogts.",
-   "basis": "simulated"
+   "start": 311.11,
+   "end": 315.33,
+   "text": "Hoeness intercepts, and now the Netherlands have to run the other way.",
+   "caption": "Hoeness intercepts, and now the Netherlands have to run the other way.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Hoeness",
+   "team": "FRG"
   },
   {
    "id": "l065",
-   "voice": "main",
-   "start": 327.43,
-   "end": 330.68,
-   "text": "Cut out by Haan, who has had a very tidy game so far.",
-   "caption": "Cut out by Haan, who has had a very tidy game so far.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 315.63,
+   "end": 319.0,
+   "text": "Watch the goalkeeper's position. He is almost a defender.",
+   "caption": "Watch the goalkeeper's position. He is almost a defender.",
+   "basis": "opinion"
   },
   {
    "id": "l066",
-   "voice": "second",
-   "start": 330.98,
-   "end": 334.93,
-   "text": "Haan has read everything so far. It is like he has seen the script.",
-   "caption": "Haan has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 320.88,
+   "end": 323.33,
+   "text": "Now West Germany build, through Bonhof.",
+   "caption": "Now West Germany build, through Bonhof.",
+   "basis": "simulated"
   },
   {
    "id": "l067",
-   "voice": "second",
-   "start": 336.26,
-   "end": 340.66,
-   "text": "Nice and calm from Jongbloed. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Jongbloed. A nervous goalkeeper makes a nervous defence.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 323.63,
+   "end": 327.91,
+   "text": "Muller and Grabowski go for the same ball, and neither of them gets it.",
+   "caption": "Muller and Grabowski go for the same ball, and neither of them gets it.",
+   "basis": "simulated"
   },
   {
    "id": "l068",
+   "voice": "second",
+   "start": 328.21,
+   "end": 331.75,
+   "text": "West Germany have not lost their heads. That is a good sign.",
+   "caption": "West Germany have not lost their heads. That is a good sign.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l069",
    "voice": "main",
-   "start": 345.8,
-   "end": 349.39,
+   "start": 333.07,
+   "end": 336.32,
+   "text": "The Netherlands have it, and Jansen wants it to feet.",
+   "caption": "The Netherlands have it, and Jansen wants it to feet.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l070",
+   "voice": "main",
+   "start": 336.62,
+   "end": 340.78,
+   "text": "The Netherlands have got West Germany running towards their own goal.",
+   "caption": "The Netherlands have got West Germany running towards their own goal.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l071",
+   "voice": "main",
+   "start": 341.08,
+   "end": 343.65,
+   "text": "That is where Rep wanted it a second ago.",
+   "caption": "That is where Rep wanted it a second ago.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l072",
+   "voice": "second",
+   "start": 345.6,
+   "end": 351.88,
+   "text": "Two substitutes each, and that is all. If you spend them early, you had better hope that nobody gets hurt.",
+   "caption": "Two substitutes each, and that is all. If you spend them early, you had better hope that nobody gets hurt.",
+   "basis": "sourced",
+   "law": "two_subs"
+  },
+  {
+   "id": "l073",
+   "voice": "main",
+   "start": 353.76,
+   "end": 357.35,
    "text": "Yellow card for Van Hanegem, number three, the Netherlands.",
    "caption": "Yellow card for Van Hanegem, number three, the Netherlands.",
    "basis": "sourced"
   },
   {
-   "id": "l069",
-   "voice": "second",
-   "start": 353.72,
-   "end": 357.49,
-   "text": "First few minutes, you just want a touch. Then you feel better.",
-   "caption": "First few minutes, you just want a touch. Then you feel better.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l070",
+   "id": "l074",
    "voice": "main",
    "start": 360.41,
    "end": 365.25,
@@ -903,7 +1015,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l071",
+   "id": "l075",
    "voice": "main",
    "start": 366.0,
    "end": 367.71,
@@ -912,7 +1024,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l072",
+   "id": "l076",
    "voice": "second",
    "start": 368.06,
    "end": 371.95,
@@ -921,7 +1033,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l073",
+   "id": "l077",
    "voice": "main",
    "start": 372.3,
    "end": 376.34,
@@ -930,7 +1042,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l074",
+   "id": "l078",
    "voice": "second",
    "start": 376.69,
    "end": 381.09,
@@ -939,322 +1051,333 @@
    "basis": "opinion"
   },
   {
-   "id": "l075",
-   "voice": "main",
-   "start": 384.06,
-   "end": 387.31,
-   "text": "The Netherlands start again from the back, with Krol.",
-   "caption": "The Netherlands start again from the back, with Krol.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l076",
-   "voice": "main",
-   "start": 387.61,
-   "end": 391.31,
-   "text": "Neeskens goes himself, he has a lot of grass in front of him.",
-   "caption": "Neeskens goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l077",
-   "voice": "main",
-   "start": 391.61,
-   "end": 394.18,
-   "text": "That is where Rep wanted it a second ago.",
-   "caption": "That is where Rep wanted it a second ago.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l078",
-   "voice": "second",
-   "start": 395.55,
-   "end": 399.32,
-   "text": "Straight after a goal, that is when you switch off. Be careful.",
-   "caption": "Straight after a goal, that is when you switch off. Be careful.",
-   "basis": "opinion"
-  },
-  {
    "id": "l079",
-   "voice": "main",
-   "start": 399.62,
-   "end": 403.49,
-   "text": "West Germany have numbers back, and Beckenbauer starts them off.",
-   "caption": "West Germany have numbers back, and Beckenbauer starts them off.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 384.35,
+   "end": 387.78,
+   "text": "Both sides are still finding out how fast the other one is.",
+   "caption": "Both sides are still finding out how fast the other one is.",
+   "basis": "opinion"
   },
   {
    "id": "l080",
    "voice": "main",
-   "start": 403.79,
-   "end": 406.76,
-   "text": "Rijsbergen wins the header, and he wins it well.",
-   "caption": "Rijsbergen wins the header, and he wins it well.",
+   "start": 388.08,
+   "end": 391.04,
+   "text": "Vogts brings it out of defence for West Germany.",
+   "caption": "Vogts brings it out of defence for West Germany.",
    "basis": "simulated"
   },
   {
    "id": "l081",
-   "voice": "second",
-   "start": 408.2,
-   "end": 411.69,
-   "text": "Rensenbrink wants to test Vogts early. I would do the same.",
-   "caption": "Rensenbrink wants to test Vogts early. I would do the same.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 391.34,
+   "end": 394.37,
+   "text": "The Netherlands mop it up, and Haan walks it out.",
+   "caption": "The Netherlands mop it up, and Haan walks it out.",
+   "basis": "simulated"
   },
   {
    "id": "l082",
    "voice": "second",
-   "start": 415.6,
-   "end": 418.91,
-   "text": "Nobody has beaten the Netherlands at this tournament yet.",
-   "caption": "Nobody has beaten the Netherlands at this tournament yet.",
-   "basis": "sourced"
+   "start": 396.83,
+   "end": 401.92,
+   "text": "You learn a lot about a player when he does not have the ball. Look at Overath working.",
+   "caption": "You learn a lot about a player when he does not have the ball. Look at Overath working.",
+   "basis": "opinion"
   },
   {
    "id": "l083",
    "voice": "main",
-   "start": 421.6,
-   "end": 425.42,
-   "text": "The Netherlands have won the second ball. It is Neeskens's now.",
-   "caption": "The Netherlands have won the second ball. It is Neeskens's now.",
+   "start": 404.76,
+   "end": 408.41,
+   "text": "The Netherlands have numbers back, and Haan starts them off.",
+   "caption": "The Netherlands have numbers back, and Haan starts them off.",
    "basis": "simulated"
   },
   {
    "id": "l084",
    "voice": "main",
-   "start": 425.72,
-   "end": 429.25,
-   "text": "Neeskens bends one round the corner, into the path of Rep.",
-   "caption": "Neeskens bends one round the corner, into the path of Rep.",
-   "basis": "simulated"
+   "start": 408.71,
+   "end": 410.03,
+   "text": "Rep takes on Vogts.",
+   "caption": "Rep takes on Vogts.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Rep",
+   "team": "NED"
   },
   {
    "id": "l085",
    "voice": "main",
-   "start": 429.55,
-   "end": 431.38,
-   "text": "Bonhof, toe first, and away.",
-   "caption": "Bonhof, toe first, and away.",
-   "basis": "simulated"
+   "start": 410.33,
+   "end": 414.21,
+   "text": "Taken off him by Bonhof, and the Netherlands are caught upfield.",
+   "caption": "Taken off him by Bonhof, and the Netherlands are caught upfield.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Bonhof",
+   "team": "FRG"
   },
   {
    "id": "l086",
    "voice": "second",
-   "start": 431.68,
-   "end": 433.74,
-   "text": "Now we have a match all over again.",
-   "caption": "Now we have a match all over again.",
-   "basis": "opinion"
+   "start": 415.6,
+   "end": 419.26,
+   "text": "Fourteen goals in six matches for the Netherlands before today.",
+   "caption": "Fourteen goals in six matches for the Netherlands before today.",
+   "basis": "sourced"
   },
   {
    "id": "l087",
    "voice": "main",
-   "start": 435.12,
-   "end": 439.06,
-   "text": "West Germany go from right to left, Schwarzenbeck to Beckenbauer.",
-   "caption": "West Germany go from right to left, Schwarzenbeck to Beckenbauer.",
+   "start": 422.51,
+   "end": 426.05,
+   "text": "West Germany have won the second ball. It is Bonhof's now.",
+   "caption": "West Germany have won the second ball. It is Bonhof's now.",
    "basis": "simulated"
   },
   {
    "id": "l088",
    "voice": "main",
-   "start": 439.36,
-   "end": 442.95,
-   "text": "Too close to Rijsbergen, and he does not need asking twice.",
-   "caption": "Too close to Rijsbergen, and he does not need asking twice.",
-   "basis": "simulated"
+   "start": 426.35,
+   "end": 428.01,
+   "text": "Rijsbergen heads it away.",
+   "caption": "Rijsbergen heads it away.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Rijsbergen",
+   "team": "NED"
   },
   {
    "id": "l089",
    "voice": "second",
-   "start": 443.25,
-   "end": 446.79,
-   "text": "Taylor has the best view in the ground, and the hardest job.",
-   "caption": "Taylor has the best view in the ground, and the hardest job.",
+   "start": 428.31,
+   "end": 432.59,
+   "text": "West Germany are leaving a lot of room when they lose it. That is a risk.",
+   "caption": "West Germany are leaving a lot of room when they lose it. That is a risk.",
    "basis": "opinion"
   },
   {
    "id": "l090",
-   "voice": "main",
-   "start": 448.54,
-   "end": 451.79,
-   "text": "Jongbloed drops it on the toe of Van Hanegem. Lovely.",
-   "caption": "Jongbloed drops it on the toe of Van Hanegem. Lovely.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 435.49,
+   "end": 439.43,
+   "text": "Rep is pulling them all over the place, and somebody should use it.",
+   "caption": "Rep is pulling them all over the place, and somebody should use it.",
+   "basis": "opinion"
   },
   {
    "id": "l091",
    "voice": "main",
-   "start": 452.09,
-   "end": 455.45,
-   "text": "Rensenbrink takes three men with him, and still has it.",
-   "caption": "Rensenbrink takes three men with him, and still has it.",
-   "basis": "simulated"
+   "start": 439.73,
+   "end": 443.94,
+   "text": "Van Hanegem and Hoeness, shoulder to shoulder, and Van Hanegem has it.",
+   "caption": "Van Hanegem and Hoeness, shoulder to shoulder, and Van Hanegem has it.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Hoeness",
+   "team": "FRG"
   },
   {
    "id": "l092",
    "voice": "main",
-   "start": 455.75,
-   "end": 458.32,
-   "text": "Not this time. Overath gets back in time.",
-   "caption": "Not this time. Overath gets back in time.",
-   "basis": "simulated"
+   "start": 444.24,
+   "end": 448.35,
+   "text": "Schwarzenbeck takes no chances, and it goes back where it came from.",
+   "caption": "Schwarzenbeck takes no chances, and it goes back where it came from.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Schwarzenbeck",
+   "team": "FRG"
   },
   {
    "id": "l093",
-   "voice": "second",
-   "start": 458.62,
-   "end": 462.05,
-   "text": "Watch Rep when he does not have it. He never stops moving.",
-   "caption": "Watch Rep when he does not have it. He never stops moving.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 449.99,
+   "end": 453.01,
+   "text": "Holzenbein has Haan backing off, and backing off.",
+   "caption": "Holzenbein has Haan backing off, and backing off.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Haan",
+   "team": "NED"
   },
   {
    "id": "l094",
    "voice": "main",
-   "start": 463.51,
-   "end": 466.65,
-   "text": "Overath takes it from Beckenbauer, and off they go.",
-   "caption": "Overath takes it from Beckenbauer, and off they go.",
-   "basis": "simulated"
+   "start": 453.31,
+   "end": 456.9,
+   "text": "He looks for Holzenbein. Holzenbein has gone the other way.",
+   "caption": "He looks for Holzenbein. Holzenbein has gone the other way.",
+   "basis": "simulated",
+   "skill": "scan"
   },
   {
    "id": "l095",
-   "voice": "main",
-   "start": 466.95,
-   "end": 470.71,
-   "text": "Head up from Overath, and there is a runner. It is Holzenbein.",
-   "caption": "Head up from Overath, and there is a runner. It is Holzenbein.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 457.2,
+   "end": 460.97,
+   "text": "It is funny, everybody watches the ball. Watch Overath instead.",
+   "caption": "It is funny, everybody watches the ball. Watch Overath instead.",
+   "basis": "opinion"
   },
   {
    "id": "l096",
    "voice": "main",
-   "start": 471.01,
-   "end": 475.45,
-   "text": "Haan keeps showing him the outside, and in the end there is no pitch left.",
-   "caption": "Haan keeps showing him the outside, and in the end there is no pitch left.",
-   "basis": "simulated"
+   "start": 462.52,
+   "end": 466.23,
+   "text": "Jongbloed looks long, thinks again, and gives it to Suurbier.",
+   "caption": "Jongbloed looks long, thinks again, and gives it to Suurbier.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Jongbloed",
+   "team": "NED"
   },
   {
    "id": "l097",
-   "voice": "second",
-   "start": 475.75,
-   "end": 480.04,
-   "text": "That is a run for the team. Nobody passes to him, and he does it anyway.",
-   "caption": "That is a run for the team. Nobody passes to him, and he does it anyway.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 466.53,
+   "end": 469.66,
+   "text": "Quick, quick, quick. Van Hanegem, Rep, Rensenbrink.",
+   "caption": "Quick, quick, quick. Van Hanegem, Rep, Rensenbrink.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l098",
-   "voice": "second",
-   "start": 481.34,
-   "end": 485.0,
-   "text": "Cruyff keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Cruyff keeps drifting inside. That leaves the whole wing open.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 469.96,
+   "end": 473.04,
+   "text": "Bonhof arrives like a train, and he gets the ball.",
+   "caption": "Bonhof arrives like a train, and he gets the ball.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Bonhof",
+   "team": "FRG"
   },
   {
    "id": "l099",
-   "voice": "main",
-   "start": 487.97,
-   "end": 490.26,
-   "text": "Cruyff waits for Jansen to catch up.",
-   "caption": "Cruyff waits for Jansen to catch up.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 473.34,
+   "end": 476.6,
+   "text": "There is a pass on there, and Neeskens has not seen it.",
+   "caption": "There is a pass on there, and Neeskens has not seen it.",
+   "basis": "opinion"
   },
   {
    "id": "l100",
    "voice": "main",
-   "start": 490.56,
-   "end": 493.81,
-   "text": "West Germany have everybody back. There is no way in.",
-   "caption": "West Germany have everybody back. There is no way in.",
+   "start": 477.98,
+   "end": 481.29,
+   "text": "Overath calls for it early, and Schwarzenbeck listens.",
+   "caption": "Overath calls for it early, and Schwarzenbeck listens.",
    "basis": "simulated"
   },
   {
    "id": "l101",
+   "voice": "main",
+   "start": 481.59,
+   "end": 485.18,
+   "text": "Turned away by Rijsbergen, and the Netherlands can breathe.",
+   "caption": "Turned away by Rijsbergen, and the Netherlands can breathe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l102",
    "voice": "second",
-   "start": 494.11,
-   "end": 497.42,
+   "start": 485.48,
+   "end": 488.57,
+   "text": "I think Muller is one good touch away from something.",
+   "caption": "I think Muller is one good touch away from something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l103",
+   "voice": "second",
+   "start": 490.32,
+   "end": 493.23,
+   "text": "The full back is dying to go forward. Let him go.",
+   "caption": "The full back is dying to go forward. Let him go.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l104",
+   "voice": "main",
+   "start": 495.6,
+   "end": 500.55,
+   "text": "First match of this World Cup for West Germany, they beat Chile by one goal to nil.",
+   "caption": "First match of this World Cup for West Germany, they beat Chile by one goal to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l105",
+   "voice": "second",
+   "start": 504.57,
+   "end": 507.88,
    "text": "Half of defending is talking. The other half is running.",
    "caption": "Half of defending is talking. The other half is running.",
    "basis": "opinion"
   },
   {
-   "id": "l102",
+   "id": "l106",
    "voice": "second",
-   "start": 499.36,
-   "end": 504.67,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Van Hanegem working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Van Hanegem working.",
+   "start": 510.61,
+   "end": 513.52,
+   "text": "Vogts against Cruyff. I could watch that all day.",
+   "caption": "Vogts against Cruyff. I could watch that all day.",
    "basis": "opinion"
   },
   {
-   "id": "l103",
+   "id": "l107",
    "voice": "main",
-   "start": 504.97,
-   "end": 508.79,
-   "text": "Overath lets it run across him. Now he can see the whole pitch.",
-   "caption": "Overath lets it run across him. Now he can see the whole pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l104",
-   "voice": "main",
-   "start": 509.09,
-   "end": 512.45,
-   "text": "Almost. Van Hanegem got the very end of his boot to it.",
-   "caption": "Almost. Van Hanegem got the very end of his boot to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 515.6,
-   "end": 520.83,
-   "text": "The only team to beat West Germany on the way here was East Germany, by one goal to nil.",
-   "caption": "The only team to beat West Germany on the way here was East Germany, by one goal to nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l106",
-   "voice": "main",
-   "start": 522.74,
-   "end": 526.33,
+   "start": 515.8,
+   "end": 519.39,
    "text": "Yellow card for Neeskens, number thirteen, the Netherlands.",
    "caption": "Yellow card for Neeskens, number thirteen, the Netherlands.",
    "basis": "sourced"
   },
   {
-   "id": "l107",
-   "voice": "main",
-   "start": 529.02,
-   "end": 532.56,
-   "text": "Grabowski closes him down, but Krol is out the other side.",
-   "caption": "Grabowski closes him down, but Krol is out the other side.",
-   "basis": "simulated"
-  },
-  {
    "id": "l108",
    "voice": "main",
-   "start": 532.86,
-   "end": 535.42,
-   "text": "He slides it into Rep, between the lines.",
-   "caption": "He slides it into Rep, between the lines.",
-   "basis": "simulated"
+   "start": 522.57,
+   "end": 525.94,
+   "text": "Jongbloed goes long this time, looking for Rensenbrink.",
+   "caption": "Jongbloed goes long this time, looking for Rensenbrink.",
+   "basis": "simulated",
+   "skill": "gk_punt",
+   "player": "Jongbloed",
+   "team": "NED"
   },
   {
    "id": "l109",
    "voice": "main",
-   "start": 535.72,
-   "end": 538.52,
-   "text": "Vogts slides, and he takes the ball, cleanly.",
-   "caption": "Vogts slides, and he takes the ball, cleanly.",
+   "start": 526.24,
+   "end": 528.52,
+   "text": "Rensenbrink flicks it on for Cruyff.",
+   "caption": "Rensenbrink flicks it on for Cruyff.",
    "basis": "simulated"
   },
   {
    "id": "l110",
+   "voice": "main",
+   "start": 528.82,
+   "end": 531.84,
+   "text": "Vogts shows him the line, and that is a dead end.",
+   "caption": "Vogts shows him the line, and that is a dead end.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l111",
+   "voice": "second",
+   "start": 534.02,
+   "end": 538.13,
+   "text": "You want Muller running at people, not standing with his back to goal.",
+   "caption": "You want Muller running at people, not standing with his back to goal.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l112",
    "voice": "main",
    "start": 542.34,
    "end": 545.25,
@@ -1263,7 +1386,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l111",
+   "id": "l113",
    "voice": "main",
    "start": 546.0,
    "end": 549.7,
@@ -1272,7 +1395,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l112",
+   "id": "l114",
    "voice": "second",
    "start": 550.05,
    "end": 557.19,
@@ -1281,7 +1404,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l113",
+   "id": "l115",
    "voice": "main",
    "start": 557.54,
    "end": 562.66,
@@ -1290,7 +1413,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l114",
+   "id": "l116",
    "voice": "second",
    "start": 563.01,
    "end": 569.36,
@@ -1299,910 +1422,944 @@
    "basis": "opinion"
   },
   {
-   "id": "l115",
+   "id": "l117",
    "voice": "main",
-   "start": 570.43,
-   "end": 575.44,
+   "start": 570.31,
+   "end": 575.32,
    "text": "And at the whistle Cruyff is talking to the referee. He talks too much. Yellow card.",
    "caption": "And at the whistle Cruyff is talking to the referee. He talks too much. Yellow card.",
    "basis": "sourced"
   },
   {
-   "id": "l116",
+   "id": "l118",
    "voice": "second",
-   "start": 575.79,
-   "end": 579.05,
+   "start": 575.67,
+   "end": 578.93,
    "text": "That tells you who is winning the argument with himself.",
    "caption": "That tells you who is winning the argument with himself.",
    "basis": "opinion"
   },
   {
-   "id": "l117",
+   "id": "l119",
    "voice": "main",
-   "start": 580.54,
-   "end": 584.59,
+   "start": 580.0,
+   "end": 584.04,
    "text": "And that is the first half done. Netherlands one, West Germany two.",
    "caption": "And that is the first half done. Netherlands one, West Germany two.",
    "basis": "sourced"
   },
   {
-   "id": "l118",
+   "id": "l120",
    "voice": "second",
-   "start": 584.94,
-   "end": 589.85,
+   "start": 584.39,
+   "end": 589.31,
    "text": "The Dutch scored before the Germans had a kick. Forty minutes later they are behind.",
    "caption": "The Dutch scored before the Germans had a kick. Forty minutes later they are behind.",
    "basis": "opinion"
   },
   {
-   "id": "l119",
+   "id": "l121",
    "voice": "main",
-   "start": 591.4,
-   "end": 594.77,
+   "start": 590.86,
+   "end": 594.22,
    "text": "Back we go. Forty-five minutes left, if that is enough.",
    "caption": "Back we go. Forty-five minutes left, if that is enough.",
    "basis": "sourced"
   },
   {
-   "id": "l120",
+   "id": "l122",
    "voice": "second",
-   "start": 598.31,
-   "end": 602.65,
-   "text": "You want Holzenbein running at people, not standing with his back to goal.",
-   "caption": "You want Holzenbein running at people, not standing with his back to goal.",
+   "start": 596.68,
+   "end": 599.6,
+   "text": "Clever. He used his body before he used his foot.",
+   "caption": "Clever. He used his body before he used his foot.",
    "basis": "opinion"
   },
   {
-   "id": "l121",
+   "id": "l123",
    "voice": "main",
-   "start": 605.72,
-   "end": 611.69,
+   "start": 605.17,
+   "end": 611.15,
    "text": "A change for the Netherlands at half-time. Number ten, Rene van de Kerkhof, comes on for Rensenbrink.",
    "caption": "A change for the Netherlands at half-time. Number ten, Rene van de Kerkhof, comes on for Rensenbrink.",
    "basis": "sourced"
   },
   {
-   "id": "l122",
-   "voice": "second",
-   "start": 614.42,
-   "end": 618.47,
-   "text": "Grabowski has tried the outside. I think he will try the inside next.",
-   "caption": "Grabowski has tried the outside. I think he will try the inside next.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l123",
-   "voice": "second",
-   "start": 625.42,
-   "end": 629.64,
-   "text": "It began well for the Netherlands. Uruguay, beaten by two goals to nil.",
-   "caption": "It began well for the Netherlands. Uruguay, beaten by two goals to nil.",
-   "basis": "sourced"
-  },
-  {
    "id": "l124",
    "voice": "main",
-   "start": 632.89,
-   "end": 636.82,
-   "text": "West Germany on the ball. Hoeness is the one who makes them tick.",
-   "caption": "West Germany on the ball. Hoeness is the one who makes them tick.",
-   "basis": "simulated"
+   "start": 613.55,
+   "end": 616.57,
+   "text": "Bonhof switches it, all the way across the pitch.",
+   "caption": "Bonhof switches it, all the way across the pitch.",
+   "basis": "simulated",
+   "skill": "pass_long",
+   "player": "Bonhof",
+   "team": "FRG"
   },
   {
    "id": "l125",
    "voice": "main",
-   "start": 637.12,
-   "end": 638.78,
-   "text": "Holzenbein takes on Krol.",
-   "caption": "Holzenbein takes on Krol.",
+   "start": 616.87,
+   "end": 619.61,
+   "text": "The gap was there. It is not there any more.",
+   "caption": "The gap was there. It is not there any more.",
    "basis": "simulated"
   },
   {
    "id": "l126",
-   "voice": "main",
-   "start": 639.08,
-   "end": 644.15,
-   "text": "Holzenbein slips just as he goes to cross it, and the Netherlands are out of trouble.",
-   "caption": "Holzenbein slips just as he goes to cross it, and the Netherlands are out of trouble.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 619.91,
+   "end": 623.74,
+   "text": "Helmut Schon has one pair of eyes, and eleven men to worry about.",
+   "caption": "Helmut Schon has one pair of eyes, and eleven men to worry about.",
+   "basis": "opinion"
   },
   {
    "id": "l127",
    "voice": "second",
-   "start": 645.42,
-   "end": 649.47,
-   "text": "The Dutch beat the holders, Brazil, to get here. It was not gentle.",
-   "caption": "The Dutch beat the holders, Brazil, to get here. It was not gentle.",
+   "start": 624.87,
+   "end": 629.79,
+   "text": "The Netherlands opened this tournament with a win over Uruguay, by two goals to nil.",
+   "caption": "The Netherlands opened this tournament with a win over Uruguay, by two goals to nil.",
    "basis": "sourced"
   },
   {
    "id": "l128",
    "voice": "main",
-   "start": 652.02,
-   "end": 656.81,
-   "text": "The Netherlands break up the play, and it is Jansen who comes out with the ball.",
-   "caption": "The Netherlands break up the play, and it is Jansen who comes out with the ball.",
+   "start": 632.84,
+   "end": 635.35,
+   "text": "Jongbloed, to Suurbier, to Jansen. Easy.",
+   "caption": "Jongbloed, to Suurbier, to Jansen. Easy.",
    "basis": "simulated"
   },
   {
    "id": "l129",
    "voice": "main",
-   "start": 657.11,
-   "end": 658.83,
-   "text": "Jansen floats one forward.",
-   "caption": "Jansen floats one forward.",
+   "start": 635.65,
+   "end": 638.22,
+   "text": "Bonhof was there again. He is everywhere.",
+   "caption": "Bonhof was there again. He is everywhere.",
    "basis": "simulated"
   },
   {
    "id": "l130",
-   "voice": "main",
-   "start": 659.13,
-   "end": 662.83,
-   "text": "That is gone. Cruyff throws his arms up, he wanted it sooner.",
-   "caption": "That is gone. Cruyff throws his arms up, he wanted it sooner.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 638.52,
+   "end": 640.69,
+   "text": "Van Hanegem has hardly wasted a ball.",
+   "caption": "Van Hanegem has hardly wasted a ball.",
+   "basis": "opinion"
   },
   {
    "id": "l131",
    "voice": "second",
-   "start": 663.13,
-   "end": 666.78,
-   "text": "That is a brave pass. If it goes wrong, everybody blames you.",
-   "caption": "That is a brave pass. If it goes wrong, everybody blames you.",
-   "basis": "opinion"
+   "start": 644.87,
+   "end": 648.92,
+   "text": "The Dutch beat the holders, Brazil, to get here. It was not gentle.",
+   "caption": "The Dutch beat the holders, Brazil, to get here. It was not gentle.",
+   "basis": "sourced"
   },
   {
    "id": "l132",
    "voice": "second",
-   "start": 669.77,
-   "end": 672.22,
-   "text": "Sometimes the best pass is the boring one.",
-   "caption": "Sometimes the best pass is the boring one.",
+   "start": 653.44,
+   "end": 656.58,
+   "text": "The Netherlands are still in this, all the way in it.",
+   "caption": "The Netherlands are still in this, all the way in it.",
    "basis": "opinion"
   },
   {
    "id": "l133",
    "voice": "main",
-   "start": 673.95,
-   "end": 676.4,
-   "text": "Maier takes his time, then finds Vogts.",
-   "caption": "Maier takes his time, then finds Vogts.",
-   "basis": "simulated"
+   "start": 656.88,
+   "end": 659.62,
+   "text": "Neeskens gives it away, straight to Overath.",
+   "caption": "Neeskens gives it away, straight to Overath.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Neeskens",
+   "team": "NED"
   },
   {
    "id": "l134",
    "voice": "main",
-   "start": 676.7,
-   "end": 679.16,
-   "text": "Muller checks back onto his other foot.",
-   "caption": "Muller checks back onto his other foot.",
+   "start": 659.92,
+   "end": 662.6,
+   "text": "He is crowded out. Three of them round him.",
+   "caption": "He is crowded out. Three of them round him.",
    "basis": "simulated"
   },
   {
    "id": "l135",
-   "voice": "main",
-   "start": 679.46,
-   "end": 682.31,
-   "text": "Haan turns it back to his goalkeeper, no fuss.",
-   "caption": "Haan turns it back to his goalkeeper, no fuss.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 664.87,
+   "end": 668.87,
+   "text": "Not everybody knows this one. You cannot be offside from a throw-in.",
+   "caption": "Not everybody knows this one. You cannot be offside from a throw-in.",
+   "basis": "sourced",
+   "law": "offside_throw"
   },
   {
    "id": "l136",
-   "voice": "second",
-   "start": 682.61,
-   "end": 685.7,
-   "text": "Haan against Holzenbein. I could watch that all day.",
-   "caption": "Haan against Holzenbein. I could watch that all day.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l137",
-   "voice": "second",
-   "start": 687.4,
-   "end": 690.94,
-   "text": "They keep going down that side. Somebody has seen something.",
-   "caption": "They keep going down that side. Somebody has seen something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l138",
    "voice": "main",
-   "start": 693.65,
-   "end": 697.92,
-   "text": "Nice idea. Rene van de Kerkhof lets it run through his legs for Cruyff.",
-   "caption": "Nice idea. Rene van de Kerkhof lets it run through his legs for Cruyff.",
+   "start": 672.59,
+   "end": 675.45,
+   "text": "Cruyff knocks it past Vogts, and it is a race.",
+   "caption": "Cruyff knocks it past Vogts, and it is a race.",
    "basis": "simulated"
   },
   {
-   "id": "l139",
+   "id": "l137",
    "voice": "main",
-   "start": 698.22,
-   "end": 701.08,
+   "start": 675.75,
+   "end": 677.41,
+   "text": "Overath picks his pocket.",
+   "caption": "Overath picks his pocket.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Overath",
+   "team": "FRG"
+  },
+  {
+   "id": "l138",
+   "voice": "second",
+   "start": 677.71,
+   "end": 679.88,
+   "text": "West Germany do not mind this at all.",
+   "caption": "West Germany do not mind this at all.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l139",
+   "voice": "second",
+   "start": 682.33,
+   "end": 686.27,
+   "text": "Muller and Holzenbein understand each other. You cannot coach that.",
+   "caption": "Muller and Holzenbein understand each other. You cannot coach that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 686.57,
+   "end": 689.76,
+   "text": "Rep loses it, and Schwarzenbeck is there to tidy up.",
+   "caption": "Rep loses it, and Schwarzenbeck is there to tidy up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l141",
+   "voice": "main",
+   "start": 690.06,
+   "end": 693.31,
+   "text": "It bounces up off his shin, and Van Hanegem is on it.",
+   "caption": "It bounces up off his shin, and Van Hanegem is on it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l142",
+   "voice": "second",
+   "start": 695.51,
+   "end": 699.05,
+   "text": "That was a pass with a message on it. The message was, run.",
+   "caption": "That was a pass with a message on it. The message was, run.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 699.35,
+   "end": 701.97,
+   "text": "Neeskens comes all the way back to get it.",
+   "caption": "Neeskens comes all the way back to get it.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Neeskens",
+   "team": "NED"
+  },
+  {
+   "id": "l144",
+   "voice": "main",
+   "start": 702.27,
+   "end": 705.13,
    "text": "Cruyff lets it run too far, and Vogts mops up.",
    "caption": "Cruyff lets it run too far, and Vogts mops up.",
    "basis": "simulated"
   },
   {
-   "id": "l140",
-   "voice": "second",
-   "start": 701.38,
-   "end": 704.97,
-   "text": "One goal is never enough. You know that, and they know that.",
-   "caption": "One goal is never enough. You know that, and they know that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l141",
-   "voice": "main",
-   "start": 707.29,
-   "end": 709.52,
-   "text": "Muller holds it up, waits for help.",
-   "caption": "Muller holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l142",
-   "voice": "main",
-   "start": 709.82,
-   "end": 713.41,
-   "text": "The Netherlands have it now, and Jansen is asking for calm.",
-   "caption": "The Netherlands have it now, and Jansen is asking for calm.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
-   "voice": "second",
-   "start": 713.71,
-   "end": 719.31,
-   "text": "You do not stop Holzenbein with one man. You slow him down with one man, and stop him with two.",
-   "caption": "You do not stop Holzenbein with one man. You slow him down with one man, and stop him with two.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l144",
-   "voice": "main",
-   "start": 723.12,
-   "end": 725.07,
-   "text": "Muller, he puts it in the net!",
-   "caption": "Muller, he puts it in the net!",
-   "basis": "sourced"
-  },
-  {
    "id": "l145",
-   "voice": "main",
-   "start": 725.42,
-   "end": 727.02,
-   "text": "The flag is up. No goal.",
-   "caption": "The flag is up. No goal.",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 707.44,
+   "end": 711.27,
+   "text": "Good defenders do not need to go to ground. They get there early.",
+   "caption": "Good defenders do not need to go to ground. They get there early.",
+   "basis": "opinion"
   },
   {
    "id": "l146",
-   "voice": "second",
-   "start": 727.37,
-   "end": 729.82,
-   "text": "He does not look convinced. Neither am I.",
-   "caption": "He does not look convinced. Neither am I.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 711.57,
+   "end": 715.16,
+   "text": "A flat pass from Schwarzenbeck, straight through to Bonhof.",
+   "caption": "A flat pass from Schwarzenbeck, straight through to Bonhof.",
+   "basis": "simulated"
   },
   {
    "id": "l147",
    "voice": "main",
-   "start": 734.13,
-   "end": 737.5,
-   "text": "The Netherlands have it, and Neeskens wants it to feet.",
-   "caption": "The Netherlands have it, and Neeskens wants it to feet.",
+   "start": 715.46,
+   "end": 719.79,
+   "text": "Muller is on his own in there, and three Dutch shirts come away with it.",
+   "caption": "Muller is on his own in there, and three Dutch shirts come away with it.",
    "basis": "simulated"
   },
   {
    "id": "l148",
    "voice": "main",
-   "start": 737.8,
-   "end": 740.99,
-   "text": "A little chip from Neeskens, down the side of Vogts.",
-   "caption": "A little chip from Neeskens, down the side of Vogts.",
-   "basis": "simulated"
+   "start": 722.58,
+   "end": 724.52,
+   "text": "Muller, he puts it in the net!",
+   "caption": "Muller, he puts it in the net!",
+   "basis": "sourced"
   },
   {
    "id": "l149",
    "voice": "main",
-   "start": 741.29,
-   "end": 744.03,
-   "text": "Vogts puts it out for a throw. Safety first.",
-   "caption": "Vogts puts it out for a throw. Safety first.",
-   "basis": "simulated"
+   "start": 724.87,
+   "end": 726.47,
+   "text": "The flag is up. No goal.",
+   "caption": "The flag is up. No goal.",
+   "basis": "sourced"
   },
   {
    "id": "l150",
-   "voice": "main",
-   "start": 745.42,
-   "end": 750.09,
-   "text": "West Germany opened this tournament with a win over Chile, by one goal to nil.",
-   "caption": "West Germany opened this tournament with a win over Chile, by one goal to nil.",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 726.82,
+   "end": 729.28,
+   "text": "He does not look convinced. Neither am I.",
+   "caption": "He does not look convinced. Neither am I.",
+   "basis": "opinion"
   },
   {
    "id": "l151",
    "voice": "main",
-   "start": 753.33,
-   "end": 755.5,
-   "text": "Maier, to Vogts, to Hoeness. Easy.",
-   "caption": "Maier, to Vogts, to Hoeness. Easy.",
-   "basis": "simulated"
+   "start": 733.13,
+   "end": 735.98,
+   "text": "Jongbloed takes his time, then finds Suurbier.",
+   "caption": "Jongbloed takes his time, then finds Suurbier.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Jongbloed",
+   "team": "NED"
   },
   {
    "id": "l152",
    "voice": "main",
-   "start": 755.8,
-   "end": 758.19,
-   "text": "Bonhof threads it between two of them.",
-   "caption": "Bonhof threads it between two of them.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l153",
-   "voice": "main",
-   "start": 758.49,
-   "end": 761.35,
-   "text": "Van Hanegem was there again. He is everywhere.",
-   "caption": "Van Hanegem was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 764.19,
-   "end": 767.78,
-   "text": "Muller chases it back to Jongbloed, who plays it round him.",
-   "caption": "Muller chases it back to Jongbloed, who plays it round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 768.08,
-   "end": 771.05,
-   "text": "Well held up by Vogts, until his friends arrive.",
-   "caption": "Well held up by Vogts, until his friends arrive.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l156",
-   "voice": "second",
-   "start": 771.35,
-   "end": 775.34,
-   "text": "It is funny, everybody watches the ball. Watch Van Hanegem instead.",
-   "caption": "It is funny, everybody watches the ball. Watch Van Hanegem instead.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l157",
-   "voice": "second",
-   "start": 778.39,
-   "end": 782.62,
-   "text": "There, see that? Jansen lets him have the ball and takes away the pass.",
-   "caption": "There, see that? Jansen lets him have the ball and takes away the pass.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l158",
-   "voice": "second",
-   "start": 784.06,
-   "end": 787.25,
-   "text": "It looks slow from up here. It is not slow down there.",
-   "caption": "It looks slow from up here. It is not slow down there.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l159",
-   "voice": "main",
-   "start": 787.55,
-   "end": 791.6,
-   "text": "Beckenbauer carries it over the halfway line, and nobody stops him.",
-   "caption": "Beckenbauer carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l160",
-   "voice": "main",
-   "start": 791.9,
-   "end": 795.83,
-   "text": "Lovely football from West Germany, with nothing at the end of it.",
-   "caption": "Lovely football from West Germany, with nothing at the end of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l161",
-   "voice": "main",
-   "start": 798.66,
-   "end": 802.3,
-   "text": "Jansen and Hoeness, shoulder to shoulder, and Jansen has it.",
-   "caption": "Jansen and Hoeness, shoulder to shoulder, and Jansen has it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 802.6,
-   "end": 806.2,
-   "text": "Cruyff, a drop of the shoulder, and he is by the first man.",
-   "caption": "Cruyff, a drop of the shoulder, and he is by the first man.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l163",
-   "voice": "main",
-   "start": 806.5,
-   "end": 809.4,
-   "text": "Hoeness throws a leg at it, and that is enough.",
-   "caption": "Hoeness throws a leg at it, and that is enough.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l164",
-   "voice": "main",
-   "start": 810.99,
-   "end": 814.07,
-   "text": "Overath asks for it, and Breitner gives it to him.",
-   "caption": "Overath asks for it, and Breitner gives it to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l165",
-   "voice": "main",
-   "start": 814.37,
-   "end": 818.36,
-   "text": "Rijsbergen sticks to him like chewing gum, and wins it in the end.",
-   "caption": "Rijsbergen sticks to him like chewing gum, and wins it in the end.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l166",
-   "voice": "second",
-   "start": 818.66,
-   "end": 822.95,
-   "text": "They are doubling up on Grabowski every time he gets it. That is respect.",
-   "caption": "They are doubling up on Grabowski every time he gets it. That is respect.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l167",
-   "voice": "second",
-   "start": 825.42,
-   "end": 829.07,
-   "text": "Fourteen goals in six matches for the Netherlands before today.",
-   "caption": "Fourteen goals in six matches for the Netherlands before today.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 835.72,
-   "end": 840.33,
-   "text": "A change for the Netherlands. Number seven, De Jong, comes on for Rijsbergen.",
-   "caption": "A change for the Netherlands. Number seven, De Jong, comes on for Rijsbergen.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l169",
-   "voice": "main",
-   "start": 845.42,
-   "end": 849.92,
-   "text": "West Germany got here on a pitch that was more like a lake, against Poland.",
-   "caption": "West Germany got here on a pitch that was more like a lake, against Poland.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l170",
-   "voice": "second",
-   "start": 853.43,
-   "end": 857.37,
-   "text": "West Germany are dropping deeper and deeper. That is always a risk.",
-   "caption": "West Germany are dropping deeper and deeper. That is always a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l171",
-   "voice": "main",
-   "start": 860.03,
-   "end": 863.39,
-   "text": "A poor pass by West Germany, and Jansen says thank you.",
-   "caption": "A poor pass by West Germany, and Jansen says thank you.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l172",
-   "voice": "main",
-   "start": 863.69,
-   "end": 866.66,
-   "text": "Up to Rep, who is all on his own for the moment.",
-   "caption": "Up to Rep, who is all on his own for the moment.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l173",
-   "voice": "main",
-   "start": 866.96,
-   "end": 870.66,
-   "text": "It fizzles out, and the Netherlands have to come back for it.",
-   "caption": "It fizzles out, and the Netherlands have to come back for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l174",
-   "voice": "main",
-   "start": 873.49,
-   "end": 877.3,
-   "text": "Rene van de Kerkhof loses it, and Breitner is there to tidy up.",
-   "caption": "Rene van de Kerkhof loses it, and Breitner is there to tidy up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l175",
-   "voice": "main",
-   "start": 877.6,
-   "end": 880.4,
-   "text": "Bonhof clips it up to the head of Holzenbein.",
-   "caption": "Bonhof clips it up to the head of Holzenbein.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 880.7,
-   "end": 883.67,
-   "text": "De Jong does the simple thing, and does it well.",
-   "caption": "De Jong does the simple thing, and does it well.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l177",
-   "voice": "main",
-   "start": 885.12,
-   "end": 888.76,
+   "start": 736.28,
+   "end": 739.93,
    "text": "Neeskens takes it on the run, and does not break his stride.",
    "caption": "Neeskens takes it on the run, and does not break his stride.",
    "basis": "simulated"
   },
   {
-   "id": "l178",
+   "id": "l153",
    "voice": "main",
-   "start": 889.06,
-   "end": 891.41,
-   "text": "Beckenbauer has seen that one before.",
-   "caption": "Beckenbauer has seen that one before.",
+   "start": 740.23,
+   "end": 743.48,
+   "text": "West Germany have everybody back. There is no way in.",
+   "caption": "West Germany have everybody back. There is no way in.",
    "basis": "simulated"
+  },
+  {
+   "id": "l154",
+   "voice": "main",
+   "start": 744.87,
+   "end": 750.11,
+   "text": "The only team to beat West Germany on the way here was East Germany, by one goal to nil.",
+   "caption": "The only team to beat West Germany on the way here was East Germany, by one goal to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l155",
+   "voice": "main",
+   "start": 753.5,
+   "end": 756.92,
+   "text": "Bonhof looks over both shoulders before it comes to him.",
+   "caption": "Bonhof looks over both shoulders before it comes to him.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Bonhof",
+   "team": "FRG"
+  },
+  {
+   "id": "l156",
+   "voice": "main",
+   "start": 757.22,
+   "end": 760.53,
+   "text": "There is space behind Krol, and Muller has smelled it.",
+   "caption": "There is space behind Krol, and Muller has smelled it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l157",
+   "voice": "main",
+   "start": 760.83,
+   "end": 763.63,
+   "text": "And Krol waits, waits, and takes it from him.",
+   "caption": "And Krol waits, waits, and takes it from him.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Krol",
+   "team": "NED"
+  },
+  {
+   "id": "l158",
+   "voice": "second",
+   "start": 763.93,
+   "end": 768.33,
+   "text": "They talk about forwards all week. It is the Dutch midfield doing the work.",
+   "caption": "They talk about forwards all week. It is the Dutch midfield doing the work.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 769.8,
+   "end": 772.82,
+   "text": "Back to Van Hanegem, and he tries the other side.",
+   "caption": "Back to Van Hanegem, and he tries the other side.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l160",
+   "voice": "main",
+   "start": 773.12,
+   "end": 776.09,
+   "text": "He waits too long, and Breitner closes the door.",
+   "caption": "He waits too long, and Breitner closes the door.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l161",
+   "voice": "second",
+   "start": 776.39,
+   "end": 780.73,
+   "text": "I like how Neeskens always knows where he is going before the ball arrives.",
+   "caption": "I like how Neeskens always knows where he is going before the ball arrives.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l162",
+   "voice": "main",
+   "start": 782.89,
+   "end": 786.03,
+   "text": "Hoeness carries it at Van Hanegem, straight at him.",
+   "caption": "Hoeness carries it at Van Hanegem, straight at him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l163",
+   "voice": "main",
+   "start": 786.33,
+   "end": 789.86,
+   "text": "It fizzles out, and West Germany have to come back for it.",
+   "caption": "It fizzles out, and West Germany have to come back for it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l164",
+   "voice": "second",
+   "start": 790.16,
+   "end": 794.16,
+   "text": "Everybody in here has an opinion about Muller. Including Rijsbergen.",
+   "caption": "Everybody in here has an opinion about Muller. Including Rijsbergen.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l165",
+   "voice": "second",
+   "start": 796.63,
+   "end": 800.39,
+   "text": "Jansen saw it. Good players see it. The very good ones play it.",
+   "caption": "Jansen saw it. Good players see it. The very good ones play it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l166",
+   "voice": "second",
+   "start": 802.75,
+   "end": 808.01,
+   "text": "Look at Van Hanegem before he gets it. Two looks over his shoulder. That is half the job.",
+   "caption": "Look at Van Hanegem before he gets it. Two looks over his shoulder. That is half the job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l167",
+   "voice": "second",
+   "start": 814.87,
+   "end": 818.19,
+   "text": "Nobody has beaten the Netherlands at this tournament yet.",
+   "caption": "Nobody has beaten the Netherlands at this tournament yet.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 820.61,
+   "end": 823.51,
+   "text": "Rep asks the question. Has Vogts got an answer?",
+   "caption": "Rep asks the question. Has Vogts got an answer?",
+   "basis": "simulated"
+  },
+  {
+   "id": "l169",
+   "voice": "main",
+   "start": 823.81,
+   "end": 827.75,
+   "text": "West Germany shut the gate, with Hoeness the last man through it.",
+   "caption": "West Germany shut the gate, with Hoeness the last man through it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l170",
+   "voice": "second",
+   "start": 828.05,
+   "end": 831.87,
+   "text": "Rep is playing on the shoulder of Vogts. Any slip, and he is in.",
+   "caption": "Rep is playing on the shoulder of Vogts. Any slip, and he is in.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l171",
+   "voice": "main",
+   "start": 835.17,
+   "end": 839.78,
+   "text": "A change for the Netherlands. Number seven, De Jong, comes on for Rijsbergen.",
+   "caption": "A change for the Netherlands. Number seven, De Jong, comes on for Rijsbergen.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l172",
+   "voice": "main",
+   "start": 844.87,
+   "end": 849.37,
+   "text": "West Germany got here on a pitch that was more like a lake, against Poland.",
+   "caption": "West Germany got here on a pitch that was more like a lake, against Poland.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 853.5,
+   "end": 857.55,
+   "text": "West Germany win it in midfield, Hoeness with a good strong tackle.",
+   "caption": "West Germany win it in midfield, Hoeness with a good strong tackle.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
+  },
+  {
+   "id": "l174",
+   "voice": "main",
+   "start": 857.85,
+   "end": 860.7,
+   "text": "And West Germany are three against three here.",
+   "caption": "And West Germany are three against three here.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l175",
+   "voice": "main",
+   "start": 861.0,
+   "end": 863.17,
+   "text": "But De Jong reads it and steps in.",
+   "caption": "But De Jong reads it and steps in.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "De Jong",
+   "team": "NED"
+  },
+  {
+   "id": "l176",
+   "voice": "main",
+   "start": 864.61,
+   "end": 868.09,
+   "text": "A poor pass by West Germany, and Neeskens says thank you.",
+   "caption": "A poor pass by West Germany, and Neeskens says thank you.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l177",
+   "voice": "main",
+   "start": 868.39,
+   "end": 871.53,
+   "text": "Schwarzenbeck wins the header, and he wins it well.",
+   "caption": "Schwarzenbeck wins the header, and he wins it well.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Schwarzenbeck",
+   "team": "FRG"
+  },
+  {
+   "id": "l178",
+   "voice": "second",
+   "start": 871.83,
+   "end": 873.88,
+   "text": "Rep just needs one to drop for him.",
+   "caption": "Rep just needs one to drop for him.",
+   "basis": "opinion"
   },
   {
    "id": "l179",
    "voice": "second",
-   "start": 891.71,
-   "end": 894.33,
-   "text": "That is good covering. One goes, one stays.",
-   "caption": "That is good covering. One goes, one stays.",
+   "start": 876.97,
+   "end": 880.8,
+   "text": "Bonhof against Neeskens. Whoever wins that one, wins the middle.",
+   "caption": "Bonhof against Neeskens. Whoever wins that one, wins the middle.",
    "basis": "opinion"
   },
   {
    "id": "l180",
    "voice": "second",
-   "start": 895.9,
-   "end": 899.61,
-   "text": "Good players make time. Bonhof has made himself a whole second.",
-   "caption": "Good players make time. Bonhof has made himself a whole second.",
-   "basis": "opinion"
+   "start": 884.87,
+   "end": 890.13,
+   "text": "The whole of the ball has to be over the whole of the line. Half a ball is no goal at all.",
+   "caption": "The whole of the ball has to be over the whole of the line. Half a ball is no goal at all.",
+   "basis": "sourced",
+   "law": "whole_ball"
   },
   {
    "id": "l181",
    "voice": "main",
-   "start": 899.91,
-   "end": 903.79,
-   "text": "The Netherlands drop off, so Schwarzenbeck can bring it forward.",
-   "caption": "The Netherlands drop off, so Schwarzenbeck can bring it forward.",
-   "basis": "simulated"
+   "start": 892.84,
+   "end": 895.58,
+   "text": "Overath picks out Muller, forty metres away.",
+   "caption": "Overath picks out Muller, forty metres away.",
+   "basis": "simulated",
+   "skill": "pass_long",
+   "player": "Muller",
+   "team": "FRG"
   },
   {
    "id": "l182",
    "voice": "main",
-   "start": 904.09,
-   "end": 907.22,
-   "text": "It is a yard behind Holzenbein, and he has to stop.",
-   "caption": "It is a yard behind Holzenbein, and he has to stop.",
+   "start": 895.88,
+   "end": 898.5,
+   "text": "Krol leaves a leg there, just long enough.",
+   "caption": "Krol leaves a leg there, just long enough.",
    "basis": "simulated"
   },
   {
    "id": "l183",
    "voice": "second",
-   "start": 910.21,
-   "end": 913.29,
-   "text": "The clock is the best defender West Germany have got.",
-   "caption": "The clock is the best defender West Germany have got.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l184",
-   "voice": "main",
-   "start": 915.27,
-   "end": 918.18,
-   "text": "Haan hooks it over his shoulder to Van Hanegem.",
-   "caption": "Haan hooks it over his shoulder to Van Hanegem.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l185",
-   "voice": "main",
-   "start": 918.48,
-   "end": 922.24,
-   "text": "It comes to Cruyff, number fourteen, and he has a man to beat.",
-   "caption": "It comes to Cruyff, number fourteen, and he has a man to beat.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l186",
-   "voice": "main",
-   "start": 922.54,
-   "end": 926.75,
-   "text": "Rep is on his own in there, and three German shirts come away with it.",
-   "caption": "Rep is on his own in there, and three German shirts come away with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l187",
-   "voice": "second",
-   "start": 927.05,
-   "end": 930.94,
-   "text": "I like the look of the Netherlands when they play it forward early.",
-   "caption": "I like the look of the Netherlands when they play it forward early.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l188",
-   "voice": "main",
-   "start": 933.72,
-   "end": 937.54,
-   "text": "It is bouncing, it is awkward, but Muller has it under control.",
-   "caption": "It is bouncing, it is awkward, but Muller has it under control.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 937.84,
-   "end": 940.01,
-   "text": "But De Jong reads it and steps in.",
-   "caption": "But De Jong reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l190",
-   "voice": "second",
-   "start": 940.31,
-   "end": 942.77,
-   "text": "Holzenbein just needs one to drop for him.",
-   "caption": "Holzenbein just needs one to drop for him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l191",
-   "voice": "main",
-   "start": 945.42,
-   "end": 951.05,
-   "text": "Before today West Germany had played six matches here, with eleven goals for and three against.",
-   "caption": "Before today West Germany had played six matches here, with eleven goals for and three against.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l192",
-   "voice": "main",
-   "start": 954.82,
-   "end": 957.05,
-   "text": "Krol finds Jansen, between two men.",
-   "caption": "Krol finds Jansen, between two men.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l193",
-   "voice": "main",
-   "start": 957.35,
-   "end": 959.24,
-   "text": "Overath nicks it off his toe.",
-   "caption": "Overath nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l194",
-   "voice": "second",
-   "start": 959.54,
-   "end": 963.99,
-   "text": "They talk about forwards all week. It is the German midfield doing the work.",
-   "caption": "They talk about forwards all week. It is the German midfield doing the work.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l195",
-   "voice": "main",
-   "start": 966.73,
-   "end": 970.26,
-   "text": "Hoeness lifts it over Neeskens, and Grabowski is after it.",
-   "caption": "Hoeness lifts it over Neeskens, and Grabowski is after it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l196",
-   "voice": "main",
-   "start": 970.56,
-   "end": 974.21,
-   "text": "De Jong makes himself big, and West Germany have to go back.",
-   "caption": "De Jong makes himself big, and West Germany have to go back.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l197",
-   "voice": "second",
-   "start": 974.51,
-   "end": 977.54,
+   "start": 898.8,
+   "end": 901.83,
    "text": "Every clearance is worth a goal to West Germany now.",
    "caption": "Every clearance is worth a goal to West Germany now.",
    "basis": "opinion"
   },
   {
-   "id": "l198",
-   "voice": "second",
-   "start": 979.79,
-   "end": 983.45,
-   "text": "The Netherlands need something special, and they need it soon.",
-   "caption": "The Netherlands need something special, and they need it soon.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l199",
-   "voice": "second",
-   "start": 985.3,
-   "end": 987.24,
-   "text": "It is a game of small spaces now.",
-   "caption": "It is a game of small spaces now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l200",
+   "id": "l184",
    "voice": "main",
-   "start": 992.78,
-   "end": 995.07,
-   "text": "Holzenbein is down in the box again!",
-   "caption": "Holzenbein is down in the box again!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l201",
-   "voice": "main",
-   "start": 995.42,
-   "end": 998.55,
-   "text": "Nothing given this time. Jack Taylor waves play on.",
-   "caption": "Nothing given this time. Jack Taylor waves play on.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l202",
-   "voice": "second",
-   "start": 1002.34,
-   "end": 1006.11,
-   "text": "The German fans are looking at their watches more than the pitch.",
-   "caption": "The German fans are looking at their watches more than the pitch.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l203",
-   "voice": "main",
-   "start": 1006.41,
-   "end": 1010.57,
-   "text": "The Netherlands win it in midfield, Jansen with a good strong tackle.",
-   "caption": "The Netherlands win it in midfield, Jansen with a good strong tackle.",
+   "start": 904.26,
+   "end": 907.23,
+   "text": "Jongbloed throws it, flat and quick, to De Jong.",
+   "caption": "Jongbloed throws it, flat and quick, to De Jong.",
    "basis": "simulated"
   },
   {
-   "id": "l204",
+   "id": "l185",
    "voice": "main",
-   "start": 1010.87,
-   "end": 1013.84,
-   "text": "It bounces up off his shin, and Bonhof is on it.",
-   "caption": "It bounces up off his shin, and Bonhof is on it.",
+   "start": 907.53,
+   "end": 909.98,
+   "text": "Jansen looks for the gap. Is there one?",
+   "caption": "Jansen looks for the gap. Is there one?",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Jansen",
+   "team": "NED"
+  },
+  {
+   "id": "l186",
+   "voice": "main",
+   "start": 910.28,
+   "end": 914.38,
+   "text": "He tries to walk it through Vogts. You do not walk it through Vogts.",
+   "caption": "He tries to walk it through Vogts. You do not walk it through Vogts.",
    "basis": "simulated"
   },
   {
-   "id": "l205",
-   "voice": "main",
-   "start": 1015.45,
-   "end": 1018.41,
-   "text": "Vogts, number two, on the ball for West Germany.",
-   "caption": "Vogts, number two, on the ball for West Germany.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l206",
-   "voice": "main",
-   "start": 1018.71,
-   "end": 1021.51,
-   "text": "Holzenbein pins Krol, and waits for the ball.",
-   "caption": "Holzenbein pins Krol, and waits for the ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l207",
-   "voice": "main",
-   "start": 1021.81,
-   "end": 1024.1,
-   "text": "Krol gets a foot in. Good defending.",
-   "caption": "Krol gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l208",
+   "id": "l187",
    "voice": "second",
-   "start": 1024.4,
-   "end": 1028.56,
-   "text": "Holzenbein is playing on the shoulder of Krol. Any slip, and he is in.",
-   "caption": "Holzenbein is playing on the shoulder of Krol. Any slip, and he is in.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l209",
-   "voice": "second",
-   "start": 1030.01,
-   "end": 1033.6,
+   "start": 914.68,
+   "end": 918.28,
    "text": "That is a tired pass. They all count, though, tired or not.",
    "caption": "That is a tired pass. They all count, though, tired or not.",
    "basis": "opinion"
   },
   {
-   "id": "l210",
+   "id": "l188",
+   "voice": "second",
+   "start": 921.22,
+   "end": 925.16,
+   "text": "West Germany are dropping deeper and deeper. That is always a risk.",
+   "caption": "West Germany are dropping deeper and deeper. That is always a risk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l189",
    "voice": "main",
-   "start": 1035.14,
-   "end": 1038.05,
+   "start": 925.46,
+   "end": 928.03,
+   "text": "It is with Bonhof, over on the left side.",
+   "caption": "It is with Bonhof, over on the left side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l190",
+   "voice": "main",
+   "start": 928.33,
+   "end": 931.41,
+   "text": "Almost. Jansen got the very end of his boot to it.",
+   "caption": "Almost. Jansen got the very end of his boot to it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l191",
+   "voice": "main",
+   "start": 933.01,
+   "end": 935.69,
+   "text": "Suurbier drives it along the ground to Rep.",
+   "caption": "Suurbier drives it along the ground to Rep.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l192",
+   "voice": "main",
+   "start": 935.99,
+   "end": 938.22,
+   "text": "Vogts slides in and takes it clean.",
+   "caption": "Vogts slides in and takes it clean.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Vogts",
+   "team": "FRG"
+  },
+  {
+   "id": "l193",
+   "voice": "second",
+   "start": 938.52,
+   "end": 942.18,
+   "text": "Jansen is pointing where he wants it. He is the boss in there.",
+   "caption": "Jansen is pointing where he wants it. He is the boss in there.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l194",
+   "voice": "second",
+   "start": 944.43,
+   "end": 948.94,
+   "text": "When Overath has it, everybody else starts to run. That tells you something.",
+   "caption": "When Overath has it, everybody else starts to run. That tells you something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l195",
+   "voice": "main",
+   "start": 954.87,
+   "end": 960.51,
+   "text": "Before today West Germany had played six matches here, with eleven goals for and three against.",
+   "caption": "Before today West Germany had played six matches here, with eleven goals for and three against.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l196",
+   "voice": "main",
+   "start": 963.69,
+   "end": 966.48,
+   "text": "Breitner points where he wants Hoeness to go.",
+   "caption": "Breitner points where he wants Hoeness to go.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Breitner",
+   "team": "FRG"
+  },
+  {
+   "id": "l197",
+   "voice": "main",
+   "start": 966.78,
+   "end": 970.32,
+   "text": "Muller and De Jong have been doing this dance for a while.",
+   "caption": "Muller and De Jong have been doing this dance for a while.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l198",
+   "voice": "main",
+   "start": 970.62,
+   "end": 973.42,
+   "text": "A touch from De Jong, and the danger is over.",
+   "caption": "A touch from De Jong, and the danger is over.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l199",
+   "voice": "second",
+   "start": 976.4,
+   "end": 980.34,
+   "text": "Look at the shape of West Germany. Two lines, very close together.",
+   "caption": "Look at the shape of West Germany. Two lines, very close together.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l200",
+   "voice": "main",
+   "start": 980.64,
+   "end": 984.85,
+   "text": "Van Hanegem takes it on the half turn, and he is facing the right way.",
+   "caption": "Van Hanegem takes it on the half turn, and he is facing the right way.",
+   "basis": "simulated",
+   "skill": "half_turn",
+   "player": "Van Hanegem",
+   "team": "NED"
+  },
+  {
+   "id": "l201",
+   "voice": "main",
+   "start": 985.15,
+   "end": 988.63,
+   "text": "Good covering by Hoeness. That could have been a problem.",
+   "caption": "Good covering by Hoeness. That could have been a problem.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l202",
+   "voice": "main",
+   "start": 992.24,
+   "end": 994.52,
+   "text": "Holzenbein is down in the box again!",
+   "caption": "Holzenbein is down in the box again!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l203",
+   "voice": "main",
+   "start": 994.87,
+   "end": 998.01,
+   "text": "Nothing given this time. Jack Taylor waves play on.",
+   "caption": "Nothing given this time. Jack Taylor waves play on.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l204",
+   "voice": "second",
+   "start": 1000.33,
+   "end": 1003.53,
+   "text": "It looks slow from up here. It is not slow down there.",
+   "caption": "It looks slow from up here. It is not slow down there.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l205",
+   "voice": "main",
+   "start": 1004.98,
+   "end": 1007.89,
+   "text": "Vogts reads the long ball and gets there first.",
+   "caption": "Vogts reads the long ball and gets there first.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l206",
+   "voice": "main",
+   "start": 1008.19,
+   "end": 1011.33,
+   "text": "Holzenbein puts his body between Haan and the ball.",
+   "caption": "Holzenbein puts his body between Haan and the ball.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Holzenbein",
+   "team": "FRG"
+  },
+  {
+   "id": "l207",
+   "voice": "main",
+   "start": 1011.63,
+   "end": 1016.47,
+   "text": "Muller slips just as he goes to cross it, and the Netherlands are out of trouble.",
+   "caption": "Muller slips just as he goes to cross it, and the Netherlands are out of trouble.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l208",
+   "voice": "second",
+   "start": 1016.77,
+   "end": 1020.25,
+   "text": "Haan has kept Holzenbein quiet up to now. That is not easy.",
+   "caption": "Haan has kept Holzenbein quiet up to now. That is not easy.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l209",
+   "voice": "second",
+   "start": 1022.25,
+   "end": 1025.79,
+   "text": "They keep going down that side. Somebody has seen something.",
+   "caption": "They keep going down that side. Somebody has seen something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l210",
+   "voice": "second",
+   "start": 1027.92,
+   "end": 1031.24,
+   "text": "Cruyff likes it to his feet. Give it to him to his feet.",
+   "caption": "Cruyff likes it to his feet. Give it to him to his feet.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l211",
+   "voice": "main",
+   "start": 1031.54,
+   "end": 1034.44,
    "text": "Jansen picks up the pieces for the Netherlands.",
    "caption": "Jansen picks up the pieces for the Netherlands.",
    "basis": "simulated"
   },
   {
-   "id": "l211",
-   "voice": "main",
-   "start": 1038.35,
-   "end": 1041.25,
-   "text": "Neeskens is going to try to do this on his own.",
-   "caption": "Neeskens is going to try to do this on his own.",
-   "basis": "simulated"
-  },
-  {
    "id": "l212",
    "voice": "main",
-   "start": 1041.55,
-   "end": 1044.98,
-   "text": "The Netherlands want it too quickly, and it comes apart.",
-   "caption": "The Netherlands want it too quickly, and it comes apart.",
-   "basis": "simulated"
+   "start": 1034.74,
+   "end": 1037.71,
+   "text": "Vogts goes up in the air for it, and gets there.",
+   "caption": "Vogts goes up in the air for it, and gets there.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Vogts",
+   "team": "FRG"
   },
   {
    "id": "l213",
    "voice": "second",
-   "start": 1045.28,
-   "end": 1047.96,
-   "text": "I love that. Head up, no panic, right pass.",
-   "caption": "I love that. Head up, no panic, right pass.",
+   "start": 1040.51,
+   "end": 1043.94,
+   "text": "The Netherlands are running out of time, and they know it.",
+   "caption": "The Netherlands are running out of time, and they know it.",
    "basis": "opinion"
   },
   {
    "id": "l214",
    "voice": "second",
-   "start": 1049.54,
-   "end": 1052.85,
-   "text": "Muller likes it to his feet. Give it to him to his feet.",
-   "caption": "Muller likes it to his feet. Give it to him to his feet.",
+   "start": 1045.63,
+   "end": 1049.23,
+   "text": "One goal is never enough. You know that, and they know that.",
+   "caption": "One goal is never enough. You know that, and they know that.",
    "basis": "opinion"
   },
   {
    "id": "l215",
    "voice": "main",
-   "start": 1055.72,
-   "end": 1058.74,
+   "start": 1055.17,
+   "end": 1058.19,
    "text": "He puts the whistle to his mouth. It is finished!",
    "caption": "He puts the whistle to his mouth. It is finished!",
    "basis": "sourced"
@@ -2210,8 +2367,8 @@
   {
    "id": "l216",
    "voice": "main",
-   "start": 1059.09,
-   "end": 1062.85,
+   "start": 1058.54,
+   "end": 1062.31,
    "text": "West Germany are champions of the world, in their own country!",
    "caption": "West Germany are champions of the world, in their own country!",
    "basis": "sourced"
@@ -2219,8 +2376,8 @@
   {
    "id": "l217",
    "voice": "second",
-   "start": 1063.2,
-   "end": 1068.23,
+   "start": 1062.66,
+   "end": 1067.68,
    "text": "The better team lost, some people say. The Germans have a trophy that says otherwise.",
    "caption": "The better team lost, some people say. The Germans have a trophy that says otherwise.",
    "basis": "opinion"
@@ -2228,8 +2385,8 @@
   {
    "id": "l218",
    "voice": "main",
-   "start": 1068.58,
-   "end": 1074.67,
+   "start": 1068.03,
+   "end": 1074.12,
    "text": "Beckenbauer lifts the cup. Cruyff never plays in another World Cup. But Total Football never went away.",
    "caption": "Beckenbauer lifts the cup. Cruyff never plays in another World Cup. But Total Football never went away.",
    "basis": "sourced"
@@ -2237,8 +2394,8 @@
   {
    "id": "l219",
    "voice": "main",
-   "start": 1075.82,
-   "end": 1077.76,
+   "start": 1075.27,
+   "end": 1077.22,
    "text": "The Dutch goal. Neeskens, two.",
    "caption": "The Dutch goal. Neeskens, two.",
    "basis": "sourced"
@@ -2246,8 +2403,8 @@
   {
    "id": "l220",
    "voice": "main",
-   "start": 1078.11,
-   "end": 1081.82,
+   "start": 1077.57,
+   "end": 1081.27,
    "text": "The German goals. Breitner, twenty-five. Muller, forty-three.",
    "caption": "The German goals. Breitner, twenty-five. Muller, forty-three.",
    "basis": "sourced"
@@ -2255,8 +2412,8 @@
   {
    "id": "l221",
    "voice": "main",
-   "start": 1082.17,
-   "end": 1085.59,
+   "start": 1081.62,
+   "end": 1085.04,
    "text": "In the referee's notebook, four yellow cards and no red.",
    "caption": "In the referee's notebook, four yellow cards and no red.",
    "basis": "sourced"
@@ -2264,8 +2421,8 @@
   {
    "id": "l222",
    "voice": "main",
-   "start": 1085.94,
-   "end": 1090.55,
+   "start": 1085.39,
+   "end": 1090.01,
    "text": "Helmut Schon is the coach of the champions, and Beckenbauer is their captain.",
    "caption": "Helmut Schon is the coach of the champions, and Beckenbauer is their captain.",
    "basis": "sourced"
@@ -2273,8 +2430,8 @@
   {
    "id": "l223",
    "voice": "second",
-   "start": 1090.9,
-   "end": 1097.87,
+   "start": 1090.36,
+   "end": 1097.33,
    "text": "Every goal, every card and every change is from the match record. The passing between them is our own, stick by stick.",
    "caption": "Every goal, every card and every change is from the match record. The passing between them is our own, stick by stick.",
    "basis": "sourced"
@@ -2282,8 +2439,8 @@
   {
    "id": "l224",
    "voice": "main",
-   "start": 1098.22,
-   "end": 1103.23,
+   "start": 1097.68,
+   "end": 1102.69,
    "text": "Tell us which of the twenty-three you want to see again. And thank you for watching.",
    "caption": "Tell us which of the twenty-three you want to see again. And thank you for watching.",
    "basis": "opinion"

@@ -82,10 +82,16 @@
    "minute": "8"
   },
   {
-   "t": 202.43,
-   "clock_t": 202.43,
+   "t": 192.43,
+   "clock_t": 192.43,
    "type": "background",
-   "minute": "11"
+   "minute": "10"
+  },
+  {
+   "t": 272.43,
+   "clock_t": 272.43,
+   "type": "background",
+   "minute": "18"
   },
   {
    "t": 312.43,
@@ -94,16 +100,17 @@
    "minute": "22"
   },
   {
-   "t": 332.43,
-   "clock_t": 332.43,
-   "type": "background",
-   "minute": "24"
+   "t": 362.43,
+   "clock_t": 362.43,
+   "type": "law",
+   "law": "no_arc",
+   "minute": "27"
   },
   {
-   "t": 432.43,
-   "clock_t": 432.43,
+   "t": 452.43,
+   "clock_t": 452.43,
    "type": "background",
-   "minute": "34"
+   "minute": "36"
   },
   {
    "t": 482.43,
@@ -112,10 +119,16 @@
    "minute": "39"
   },
   {
-   "t": 585.49,
-   "clock_t": 585.49,
+   "t": 522.43,
+   "clock_t": 522.43,
    "type": "background",
-   "minute": "48"
+   "minute": "43"
+  },
+  {
+   "t": 635.49,
+   "clock_t": 635.49,
+   "type": "background",
+   "minute": "53"
   },
   {
    "t": 655.49,
@@ -124,22 +137,21 @@
    "minute": "55"
   },
   {
-   "t": 685.49,
-   "clock_t": 685.49,
-   "type": "background",
-   "minute": "58"
-  },
-  {
-   "t": 795.49,
-   "clock_t": 795.49,
-   "type": "background",
-   "minute": "69"
+   "t": 725.49,
+   "clock_t": 725.49,
+   "type": "law",
+   "law": "offside_throw",
+   "minute": "62"
   },
   {
    "t": 815.49,
    "clock_t": 815.49,
    "type": "goal",
    "minute": "71",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "TCH",
    "player": "Puc",
    "number": null,
@@ -148,10 +160,17 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "TCH": 1,
     "ITA": 0
    }
+  },
+  {
+   "t": 837.85,
+   "clock_t": 835.49,
+   "type": "background",
+   "minute": "73"
   },
   {
    "t": 855.49,
@@ -161,10 +180,20 @@
    "minute_estimated": true
   },
   {
+   "t": 895.49,
+   "clock_t": 895.49,
+   "type": "background",
+   "minute": "79"
+  },
+  {
    "t": 915.49,
    "clock_t": 915.49,
    "type": "goal",
    "minute": "81",
+   "skill": [
+    "shot_curled"
+   ],
+   "foot": "R",
    "team": "ITA",
    "player": "Orsi",
    "number": null,
@@ -173,28 +202,27 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "TCH": 1,
     "ITA": 1
    }
   },
   {
-   "t": 937.87,
-   "clock_t": 935.49,
+   "t": 985.49,
+   "clock_t": 985.49,
    "type": "background",
-   "minute": "83"
-  },
-  {
-   "t": 1047.59,
-   "clock_t": 1047.59,
-   "type": "background",
-   "minute": "93"
+   "minute": "88"
   },
   {
    "t": 1067.59,
    "clock_t": 1067.59,
    "type": "goal",
    "minute": "95",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "ITA",
    "player": "Schiavio",
    "number": null,
@@ -203,10 +231,18 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Enrique Guaita",
+   "signal": "goal",
    "score": {
     "TCH": 1,
     "ITA": 2
    }
+  },
+  {
+   "t": 1097.59,
+   "clock_t": 1097.59,
+   "type": "law",
+   "law": "offside_two",
+   "minute": "98"
   },
   {
    "t": 1193.66,
@@ -444,8 +480,8 @@
   {
    "id": "l026",
    "voice": "second",
-   "start": 95.01,
-   "end": 99.01,
+   "start": 93.89,
+   "end": 97.89,
    "text": "When Italy lose it, count how many run back. That is the real test.",
    "caption": "When Italy lose it, count how many run back. That is the real test.",
    "basis": "opinion"
@@ -453,17 +489,17 @@
   {
    "id": "l027",
    "voice": "main",
-   "start": 99.31,
-   "end": 102.96,
-   "text": "A flat pass from Allemandi, straight through to Ferraris IV.",
-   "caption": "A flat pass from Allemandi, straight through to Ferraris IV.",
+   "start": 98.19,
+   "end": 101.5,
+   "text": "A flat pass from Monzeglio, straight through to Monti.",
+   "caption": "A flat pass from Monzeglio, straight through to Monti.",
    "basis": "simulated"
   },
   {
    "id": "l028",
    "voice": "main",
-   "start": 103.26,
-   "end": 106.79,
+   "start": 101.8,
+   "end": 105.33,
    "text": "Lovely football from Italy, with nothing at the end of it.",
    "caption": "Lovely football from Italy, with nothing at the end of it.",
    "basis": "simulated"
@@ -471,8 +507,8 @@
   {
    "id": "l029",
    "voice": "second",
-   "start": 108.67,
-   "end": 111.58,
+   "start": 107.21,
+   "end": 110.12,
    "text": "No substitutes. If you are tired, you are tired.",
    "caption": "No substitutes. If you are tired, you are tired.",
    "basis": "opinion"
@@ -480,8 +516,8 @@
   {
    "id": "l030",
    "voice": "main",
-   "start": 113.41,
-   "end": 116.32,
+   "start": 111.95,
+   "end": 114.86,
    "text": "Planicka drops it on the toe of Cambal. Lovely.",
    "caption": "Planicka drops it on the toe of Cambal. Lovely.",
    "basis": "simulated"
@@ -489,8 +525,8 @@
   {
    "id": "l031",
    "voice": "main",
-   "start": 116.62,
-   "end": 118.62,
+   "start": 115.16,
+   "end": 117.16,
    "text": "Junek flicks it on for Sobotka.",
    "caption": "Junek flicks it on for Sobotka.",
    "basis": "simulated"
@@ -498,8 +534,8 @@
   {
    "id": "l032",
    "voice": "main",
-   "start": 118.92,
-   "end": 121.55,
+   "start": 117.46,
+   "end": 120.09,
    "text": "Monzeglio gets up early, and gets it away.",
    "caption": "Monzeglio gets up early, and gets it away.",
    "basis": "simulated"
@@ -507,8 +543,8 @@
   {
    "id": "l033",
    "voice": "second",
-   "start": 121.85,
-   "end": 124.76,
+   "start": 120.39,
+   "end": 123.3,
    "text": "Monzeglio plays with his head. It saves his legs.",
    "caption": "Monzeglio plays with his head. It saves his legs.",
    "basis": "opinion"
@@ -516,8 +552,8 @@
   {
    "id": "l034",
    "voice": "second",
-   "start": 127.0,
-   "end": 130.65,
+   "start": 125.54,
+   "end": 129.19,
    "text": "Watch the space behind Zenisek. That is where I would play it.",
    "caption": "Watch the space behind Zenisek. That is where I would play it.",
    "basis": "opinion"
@@ -525,26 +561,32 @@
   {
    "id": "l035",
    "voice": "main",
-   "start": 132.82,
-   "end": 136.35,
+   "start": 131.36,
+   "end": 134.89,
    "text": "Combi looks long, thinks again, and gives it to Monzeglio.",
    "caption": "Combi looks long, thinks again, and gives it to Monzeglio.",
-   "basis": "simulated"
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Combi",
+   "team": "ITA"
   },
   {
    "id": "l036",
    "voice": "main",
-   "start": 136.65,
-   "end": 139.73,
+   "start": 135.19,
+   "end": 138.27,
    "text": "Meazza takes three men with him, and still has it.",
    "caption": "Meazza takes three men with him, and still has it.",
-   "basis": "simulated"
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Meazza",
+   "team": "ITA"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 140.03,
-   "end": 144.02,
+   "start": 138.57,
+   "end": 142.56,
    "text": "Czechoslovakia shut the gate, with Cambal the last man through it.",
    "caption": "Czechoslovakia shut the gate, with Cambal the last man through it.",
    "basis": "simulated"
@@ -552,17 +594,20 @@
   {
    "id": "l038",
    "voice": "main",
-   "start": 145.37,
-   "end": 148.33,
+   "start": 143.91,
+   "end": 146.87,
    "text": "Planicka with a short one, and Zenisek has time.",
    "caption": "Planicka with a short one, and Zenisek has time.",
-   "basis": "simulated"
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Planicka",
+   "team": "TCH"
   },
   {
    "id": "l039",
    "voice": "main",
-   "start": 148.63,
-   "end": 152.28,
+   "start": 147.17,
+   "end": 150.82,
    "text": "There is space behind Monzeglio, and Sobotka has smelled it.",
    "caption": "There is space behind Monzeglio, and Sobotka has smelled it.",
    "basis": "simulated"
@@ -570,8 +615,8 @@
   {
    "id": "l040",
    "voice": "main",
-   "start": 152.58,
-   "end": 154.58,
+   "start": 151.12,
+   "end": 153.12,
    "text": "Bertolini, toe first, and away.",
    "caption": "Bertolini, toe first, and away.",
    "basis": "simulated"
@@ -579,8 +624,8 @@
   {
    "id": "l041",
    "voice": "second",
-   "start": 154.88,
-   "end": 158.42,
+   "start": 153.42,
+   "end": 156.96,
    "text": "That was a pass with a message on it. The message was, run.",
    "caption": "That was a pass with a message on it. The message was, run.",
    "basis": "opinion"
@@ -588,8 +633,8 @@
   {
    "id": "l042",
    "voice": "second",
-   "start": 161.09,
-   "end": 164.23,
+   "start": 159.63,
+   "end": 162.77,
    "text": "If you let Bertolini turn, you are running backwards.",
    "caption": "If you let Bertolini turn, you are running backwards.",
    "basis": "opinion"
@@ -597,10 +642,10 @@
   {
    "id": "l043",
    "voice": "second",
-   "start": 165.67,
-   "end": 169.04,
-   "text": "You have to move the ball quicker than that at this level.",
-   "caption": "You have to move the ball quicker than that at this level.",
+   "start": 164.21,
+   "end": 168.49,
+   "text": "Bertolini plays with both feet, so you never know which way he will turn.",
+   "caption": "Bertolini plays with both feet, so you never know which way he will turn.",
    "basis": "opinion"
   },
   {
@@ -615,17 +660,20 @@
   {
    "id": "l045",
    "voice": "main",
-   "start": 180.42,
-   "end": 183.9,
+   "start": 179.82,
+   "end": 183.29,
    "text": "Orsi, a drop of the shoulder, and he is by the first man.",
    "caption": "Orsi, a drop of the shoulder, and he is by the first man.",
-   "basis": "simulated"
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Orsi",
+   "team": "ITA"
   },
   {
    "id": "l046",
    "voice": "main",
-   "start": 184.2,
-   "end": 186.94,
+   "start": 183.59,
+   "end": 186.33,
    "text": "He runs into a crowd of Czechoslovak shirts.",
    "caption": "He runs into a crowd of Czechoslovak shirts.",
    "basis": "simulated"
@@ -633,275 +681,252 @@
   {
    "id": "l047",
    "voice": "second",
-   "start": 187.24,
-   "end": 190.15,
-   "text": "The full back is dying to go forward. Let him go.",
-   "caption": "The full back is dying to go forward. Let him go.",
+   "start": 186.63,
+   "end": 189.49,
+   "text": "Svoboda is on his own up there. He looks lonely.",
+   "caption": "Svoboda is on his own up there. He looks lonely.",
    "basis": "opinion"
   },
   {
    "id": "l048",
    "voice": "second",
-   "start": 191.96,
-   "end": 195.5,
-   "text": "You can tell a lot from the first tackles. Nobody is hiding.",
-   "caption": "You can tell a lot from the first tackles. Nobody is hiding.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l049",
-   "voice": "main",
-   "start": 195.8,
-   "end": 198.14,
-   "text": "Ctyroky looks up, and he has options.",
-   "caption": "Ctyroky looks up, and he has options.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l050",
-   "voice": "main",
-   "start": 198.44,
-   "end": 199.59,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l051",
-   "voice": "second",
-   "start": 202.13,
-   "end": 206.19,
+   "start": 192.13,
+   "end": 196.19,
    "text": "Czechoslovakia and Italy have waited until now to meet at a World Cup.",
    "caption": "Czechoslovakia and Italy have waited until now to meet at a World Cup.",
    "basis": "sourced"
   },
   {
+   "id": "l049",
+   "voice": "second",
+   "start": 198.92,
+   "end": 202.69,
+   "text": "First few minutes, you just want a touch. Then you feel better.",
+   "caption": "First few minutes, you just want a touch. Then you feel better.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l050",
+   "voice": "main",
+   "start": 202.99,
+   "end": 205.33,
+   "text": "Zenisek looks up, and he has options.",
+   "caption": "Zenisek looks up, and he has options.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Zenisek",
+   "team": "TCH"
+  },
+  {
+   "id": "l051",
+   "voice": "main",
+   "start": 205.63,
+   "end": 206.78,
+   "text": "Out for a throw.",
+   "caption": "Out for a throw.",
+   "basis": "simulated",
+   "skill": "throw_in"
+  },
+  {
    "id": "l052",
    "voice": "main",
-   "start": 209.88,
-   "end": 212.85,
-   "text": "A throw-in to Italy, taken quickly by Allemandi.",
-   "caption": "A throw-in to Italy, taken quickly by Allemandi.",
-   "basis": "simulated"
+   "start": 209.77,
+   "end": 213.36,
+   "text": "Bertolini looks over both shoulders before it comes to him.",
+   "caption": "Bertolini looks over both shoulders before it comes to him.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Bertolini",
+   "team": "ITA"
   },
   {
    "id": "l053",
    "voice": "main",
-   "start": 213.15,
-   "end": 215.71,
-   "text": "Meazza comes short, lays it off to Monti.",
-   "caption": "Meazza comes short, lays it off to Monti.",
-   "basis": "simulated"
+   "start": 213.66,
+   "end": 216.18,
+   "text": "Meazza backs into Ctyroky, and keeps it.",
+   "caption": "Meazza backs into Ctyroky, and keeps it.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Meazza",
+   "team": "ITA"
   },
   {
    "id": "l054",
    "voice": "main",
-   "start": 216.01,
-   "end": 220.0,
-   "text": "Italy lose it, and look how fast Czechoslovakia get men around it.",
-   "caption": "Italy lose it, and look how fast Czechoslovakia get men around it.",
-   "basis": "simulated"
+   "start": 216.48,
+   "end": 220.18,
+   "text": "And it will not come down for Meazza. Ctyroky heads it clear.",
+   "caption": "And it will not come down for Meazza. Ctyroky heads it clear.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Ctyroky",
+   "team": "TCH"
   },
   {
    "id": "l055",
-   "voice": "main",
-   "start": 221.71,
-   "end": 225.53,
-   "text": "Zenisek carries it over the halfway line, and nobody stops him.",
-   "caption": "Zenisek carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 221.66,
+   "end": 225.37,
+   "text": "I would love to hear what Karel Petru says to them at the break.",
+   "caption": "I would love to hear what Karel Petru says to them at the break.",
+   "basis": "opinion"
   },
   {
    "id": "l056",
-   "voice": "main",
-   "start": 225.83,
-   "end": 228.79,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 227.32,
+   "end": 229.72,
+   "text": "Neither side has really taken hold of it.",
+   "caption": "Neither side has really taken hold of it.",
+   "basis": "opinion"
   },
   {
    "id": "l057",
+   "voice": "main",
+   "start": 232.18,
+   "end": 234.69,
+   "text": "Kostalek to Cambal, and out to the wing.",
+   "caption": "Kostalek to Cambal, and out to the wing.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Kostalek",
+   "team": "TCH"
+  },
+  {
+   "id": "l058",
+   "voice": "main",
+   "start": 234.99,
+   "end": 236.88,
+   "text": "Nejedly against two. Two win.",
+   "caption": "Nejedly against two. Two win.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l059",
    "voice": "second",
-   "start": 229.09,
-   "end": 232.52,
+   "start": 237.18,
+   "end": 240.26,
+   "text": "I cannot separate these two, and I have been trying.",
+   "caption": "I cannot separate these two, and I have been trying.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l060",
+   "voice": "second",
+   "start": 242.69,
+   "end": 246.12,
    "text": "Nothing between them so far, on the pitch or on the board.",
    "caption": "Nothing between them so far, on the pitch or on the board.",
    "basis": "opinion"
   },
   {
-   "id": "l058",
-   "voice": "main",
-   "start": 235.01,
-   "end": 238.21,
-   "text": "Italy go from right to left, Monzeglio to Allemandi.",
-   "caption": "Italy go from right to left, Monzeglio to Allemandi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l059",
-   "voice": "main",
-   "start": 238.51,
-   "end": 241.64,
-   "text": "Up to Meazza, who is all on his own for the moment.",
-   "caption": "Up to Meazza, who is all on his own for the moment.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l060",
-   "voice": "main",
-   "start": 241.94,
-   "end": 244.91,
-   "text": "And Ctyroky waits, waits, and takes it from him.",
-   "caption": "And Ctyroky waits, waits, and takes it from him.",
-   "basis": "simulated"
-  },
-  {
    "id": "l061",
-   "voice": "second",
-   "start": 245.21,
-   "end": 249.26,
-   "text": "Look at the shape of Czechoslovakia. Two lines, very close together.",
-   "caption": "Look at the shape of Czechoslovakia. Two lines, very close together.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 246.42,
+   "end": 250.69,
+   "text": "Monzeglio has all the time he wants, and all the pitch in front of him.",
+   "caption": "Monzeglio has all the time he wants, and all the pitch in front of him.",
+   "basis": "simulated"
   },
   {
    "id": "l062",
    "voice": "main",
-   "start": 252.33,
-   "end": 256.2,
-   "text": "That is a good first touch from Cambal, and it gives him a yard.",
-   "caption": "That is a good first touch from Cambal, and it gives him a yard.",
-   "basis": "simulated"
+   "start": 250.99,
+   "end": 253.78,
+   "text": "Ctyroky wins the header, and he wins it well.",
+   "caption": "Ctyroky wins the header, and he wins it well.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Ctyroky",
+   "team": "TCH"
   },
   {
    "id": "l063",
    "voice": "main",
-   "start": 256.5,
-   "end": 259.64,
-   "text": "Kostalek, still Kostalek, he will not let go of it.",
-   "caption": "Kostalek, still Kostalek, he will not let go of it.",
+   "start": 255.96,
+   "end": 258.99,
+   "text": "Kostalek calls for it early, and Ctyroky listens.",
+   "caption": "Kostalek calls for it early, and Ctyroky listens.",
    "basis": "simulated"
   },
   {
    "id": "l064",
    "voice": "main",
-   "start": 259.94,
-   "end": 262.9,
-   "text": "Puc looks up, and there is nobody in the middle.",
-   "caption": "Puc looks up, and there is nobody in the middle.",
-   "basis": "simulated"
+   "start": 259.29,
+   "end": 261.86,
+   "text": "Monzeglio gets a foot in. Good defending.",
+   "caption": "Monzeglio gets a foot in. Good defending.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Monzeglio",
+   "team": "ITA"
   },
   {
    "id": "l065",
-   "voice": "main",
-   "start": 264.38,
-   "end": 267.35,
-   "text": "Italy start again from the back, with Monzeglio.",
-   "caption": "Italy start again from the back, with Monzeglio.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l066",
-   "voice": "main",
-   "start": 267.65,
-   "end": 271.36,
-   "text": "Bertolini takes it on the run, and does not break his stride.",
-   "caption": "Bertolini takes it on the run, and does not break his stride.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l067",
-   "voice": "main",
-   "start": 271.66,
-   "end": 274.45,
-   "text": "Ctyroky leaves a leg there, just long enough.",
-   "caption": "Ctyroky leaves a leg there, just long enough.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l068",
-   "voice": "main",
-   "start": 275.95,
-   "end": 279.37,
-   "text": "Ctyroky steps in front of Schiavio and takes it off him.",
-   "caption": "Ctyroky steps in front of Schiavio and takes it off him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l069",
-   "voice": "main",
-   "start": 279.67,
-   "end": 283.71,
-   "text": "Monti intercepts, and now Czechoslovakia have to run the other way.",
-   "caption": "Monti intercepts, and now Czechoslovakia have to run the other way.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l070",
    "voice": "second",
-   "start": 284.01,
-   "end": 286.3,
-   "text": "Nobody wants to make the first mistake.",
-   "caption": "Nobody wants to make the first mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l071",
-   "voice": "main",
-   "start": 288.13,
-   "end": 291.04,
-   "text": "Allemandi takes it down on his thigh. No panic.",
-   "caption": "Allemandi takes it down on his thigh. No panic.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l072",
-   "voice": "main",
-   "start": 291.34,
-   "end": 294.08,
-   "text": "The gap was there. It is not there any more.",
-   "caption": "The gap was there. It is not there any more.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l073",
-   "voice": "second",
-   "start": 294.38,
-   "end": 297.86,
+   "start": 262.16,
+   "end": 265.64,
    "text": "You would not bet on this one yet. Not with your own money.",
    "caption": "You would not bet on this one yet. Not with your own money.",
    "basis": "opinion"
   },
   {
-   "id": "l074",
+   "id": "l066",
    "voice": "main",
-   "start": 299.42,
-   "end": 300.97,
-   "text": "Krcil speeds it all up.",
-   "caption": "Krcil speeds it all up.",
+   "start": 272.13,
+   "end": 279.7,
+   "text": "The full name of this stadium carries the letters of the ruling party. That tells you what kind of afternoon this is meant to be.",
+   "caption": "The full name of this stadium carries the letters of the ruling party. That tells you what kind of afternoon this is meant to be.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l067",
+   "voice": "main",
+   "start": 282.76,
+   "end": 285.67,
+   "text": "Monzeglio, a few steps forward, and a few more.",
+   "caption": "Monzeglio, a few steps forward, and a few more.",
    "basis": "simulated"
   },
   {
-   "id": "l075",
+   "id": "l068",
    "voice": "main",
-   "start": 301.27,
-   "end": 304.97,
-   "text": "Czechoslovakia have got Italy running towards their own goal.",
-   "caption": "Czechoslovakia have got Italy running towards their own goal.",
+   "start": 285.97,
+   "end": 289.05,
+   "text": "And that is the end of that. Ctyroky, up and away.",
+   "caption": "And that is the end of that. Ctyroky, up and away.",
    "basis": "simulated"
   },
   {
-   "id": "l076",
-   "voice": "main",
-   "start": 305.27,
-   "end": 307.95,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
+   "id": "l069",
+   "voice": "second",
+   "start": 289.35,
+   "end": 293.86,
+   "text": "Czechoslovakia are narrow, very narrow. Orsi should have chalk on his boots.",
+   "caption": "Czechoslovakia are narrow, very narrow. Orsi should have chalk on his boots.",
+   "basis": "opinion"
   },
   {
-   "id": "l077",
+   "id": "l070",
+   "voice": "second",
+   "start": 296.53,
+   "end": 299.62,
+   "text": "You could not put a sheet of paper between these two.",
+   "caption": "You could not put a sheet of paper between these two.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l071",
+   "voice": "second",
+   "start": 302.34,
+   "end": 307.43,
+   "text": "When you lose the ball, the first five seconds matter most. Win it back, or get back.",
+   "caption": "When you lose the ball, the first five seconds matter most. Win it back, or get back.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l072",
    "voice": "second",
    "start": 312.13,
    "end": 318.18,
@@ -910,313 +935,316 @@
    "basis": "sourced"
   },
   {
-   "id": "l078",
-   "voice": "main",
-   "start": 321.75,
-   "end": 324.15,
-   "text": "Monzeglio plays it short to Bertolini.",
-   "caption": "Monzeglio plays it short to Bertolini.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l079",
-   "voice": "main",
-   "start": 324.45,
-   "end": 327.7,
-   "text": "Schiavio drops off the front, and Bertolini sees him.",
-   "caption": "Schiavio drops off the front, and Bertolini sees him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l080",
-   "voice": "main",
-   "start": 328.0,
-   "end": 330.91,
-   "text": "He waits too long, and Zenisek closes the door.",
-   "caption": "He waits too long, and Zenisek closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l081",
-   "voice": "main",
-   "start": 332.13,
-   "end": 339.7,
-   "text": "The full name of this stadium carries the letters of the ruling party. That tells you what kind of afternoon this is meant to be.",
-   "caption": "The full name of this stadium carries the letters of the ruling party. That tells you what kind of afternoon this is meant to be.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l082",
+   "id": "l073",
    "voice": "second",
-   "start": 342.48,
-   "end": 345.57,
-   "text": "Zenisek has a lovely left foot, or a very lucky one.",
-   "caption": "Zenisek has a lovely left foot, or a very lucky one.",
+   "start": 321.57,
+   "end": 325.74,
+   "text": "Svoboda and Sobotka are too close together. One man can mark them both.",
+   "caption": "Svoboda and Sobotka are too close together. One man can mark them both.",
    "basis": "opinion"
   },
   {
-   "id": "l083",
-   "voice": "second",
-   "start": 347.6,
-   "end": 350.92,
-   "text": "Half of defending is talking. The other half is running.",
-   "caption": "Half of defending is talking. The other half is running.",
-   "basis": "opinion"
+   "id": "l074",
+   "voice": "main",
+   "start": 326.04,
+   "end": 328.78,
+   "text": "Ctyroky takes a touch and has a look around.",
+   "caption": "Ctyroky takes a touch and has a look around.",
+   "basis": "simulated"
   },
   {
-   "id": "l084",
+   "id": "l075",
+   "voice": "main",
+   "start": 329.08,
+   "end": 333.36,
+   "text": "Bertolini intercepts, and now Czechoslovakia have to run the other way.",
+   "caption": "Bertolini intercepts, and now Czechoslovakia have to run the other way.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Bertolini",
+   "team": "ITA"
+  },
+  {
+   "id": "l076",
    "voice": "second",
-   "start": 352.71,
-   "end": 356.77,
+   "start": 335.18,
+   "end": 339.24,
    "text": "There is a long way to go, and you can see that nobody wants to rush.",
    "caption": "There is a long way to go, and you can see that nobody wants to rush.",
    "basis": "opinion"
   },
   {
+   "id": "l077",
+   "voice": "main",
+   "start": 341.51,
+   "end": 344.25,
+   "text": "Allemandi points where he wants Monti to go.",
+   "caption": "Allemandi points where he wants Monti to go.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Allemandi",
+   "team": "ITA"
+  },
+  {
+   "id": "l078",
+   "voice": "main",
+   "start": 344.55,
+   "end": 347.01,
+   "text": "Zenisek is not a man to get past twice.",
+   "caption": "Zenisek is not a man to get past twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l079",
+   "voice": "second",
+   "start": 347.31,
+   "end": 352.16,
+   "text": "Watch how Guaita uses his body. Zenisek can see the ball, but he cannot get to it.",
+   "caption": "Watch how Guaita uses his body. Zenisek can see the ball, but he cannot get to it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l080",
+   "voice": "second",
+   "start": 353.52,
+   "end": 356.94,
+   "text": "That is a leather ball. Heading it is a brave thing to do.",
+   "caption": "That is a leather ball. Heading it is a brave thing to do.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l081",
+   "voice": "second",
+   "start": 362.13,
+   "end": 369.27,
+   "text": "Look at the edge of the penalty area. There is no curved line there. That will not be painted until nineteen thirty-seven.",
+   "caption": "Look at the edge of the penalty area. There is no curved line there. That will not be painted until nineteen thirty-seven.",
+   "basis": "sourced",
+   "law": "no_arc"
+  },
+  {
+   "id": "l082",
+   "voice": "second",
+   "start": 373.29,
+   "end": 377.29,
+   "text": "Monti is walking a thin line there. One bad step and Cambal is gone.",
+   "caption": "Monti is walking a thin line there. One bad step and Cambal is gone.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l083",
+   "voice": "main",
+   "start": 379.7,
+   "end": 382.32,
+   "text": "Cambal plays it round the corner to Junek.",
+   "caption": "Cambal plays it round the corner to Junek.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Cambal",
+   "team": "TCH"
+  },
+  {
+   "id": "l084",
+   "voice": "main",
+   "start": 382.62,
+   "end": 386.38,
+   "text": "That is gone. Sobotka throws his arms up, he wanted it sooner.",
+   "caption": "That is gone. Sobotka throws his arms up, he wanted it sooner.",
+   "basis": "simulated"
+  },
+  {
    "id": "l085",
-   "voice": "main",
-   "start": 358.49,
-   "end": 361.23,
-   "text": "Planicka takes his time, then finds Ctyroky.",
-   "caption": "Planicka takes his time, then finds Ctyroky.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l086",
-   "voice": "main",
-   "start": 361.53,
-   "end": 364.55,
-   "text": "Still Czechoslovakia. Krcil to Nejedly, and back.",
-   "caption": "Still Czechoslovakia. Krcil to Nejedly, and back.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l087",
-   "voice": "main",
-   "start": 364.85,
-   "end": 367.88,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l088",
    "voice": "second",
-   "start": 368.18,
-   "end": 371.55,
-   "text": "Allemandi has kept Puc quiet up to now. That is not easy.",
-   "caption": "Allemandi has kept Puc quiet up to now. That is not easy.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l089",
-   "voice": "main",
-   "start": 373.76,
-   "end": 377.41,
-   "text": "Italy on the ball. Bertolini is the one who makes them tick.",
-   "caption": "Italy on the ball. Bertolini is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l090",
-   "voice": "main",
-   "start": 377.71,
-   "end": 380.84,
-   "text": "Three passes, four passes, and Italy are moving up.",
-   "caption": "Three passes, four passes, and Italy are moving up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l091",
-   "voice": "main",
-   "start": 381.14,
-   "end": 384.05,
-   "text": "Ctyroky was favourite for that, and he gets it.",
-   "caption": "Ctyroky was favourite for that, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l092",
-   "voice": "second",
-   "start": 386.27,
-   "end": 389.69,
-   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l093",
-   "voice": "main",
-   "start": 391.98,
-   "end": 394.21,
-   "text": "Czechoslovakia again. Krcil has it.",
-   "caption": "Czechoslovakia again. Krcil has it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l094",
-   "voice": "main",
-   "start": 394.51,
-   "end": 397.65,
-   "text": "Sobotka has Allemandi backing off, and backing off.",
-   "caption": "Sobotka has Allemandi backing off, and backing off.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l095",
-   "voice": "main",
-   "start": 397.95,
-   "end": 400.75,
-   "text": "That is where Svoboda wanted it a second ago.",
-   "caption": "That is where Svoboda wanted it a second ago.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l096",
-   "voice": "second",
-   "start": 401.05,
-   "end": 405.21,
-   "text": "Czechoslovakia go left, right, left, like a man looking for his keys.",
-   "caption": "Czechoslovakia go left, right, left, like a man looking for his keys.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l097",
-   "voice": "second",
-   "start": 406.72,
-   "end": 409.57,
-   "text": "Sobotka is on his own up there. He looks lonely.",
-   "caption": "Sobotka is on his own up there. He looks lonely.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 411.25,
-   "end": 414.84,
-   "text": "Czechoslovakia drop off, so Monzeglio can bring it forward.",
-   "caption": "Czechoslovakia drop off, so Monzeglio can bring it forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l099",
-   "voice": "main",
-   "start": 415.14,
-   "end": 418.56,
-   "text": "Meazza pulls out to the left, and Zenisek has to follow.",
-   "caption": "Meazza pulls out to the left, and Zenisek has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l100",
-   "voice": "main",
-   "start": 418.86,
-   "end": 421.66,
-   "text": "Krcil throws a leg at it, and that is enough.",
-   "caption": "Krcil throws a leg at it, and that is enough.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l101",
-   "voice": "second",
-   "start": 423.03,
-   "end": 425.43,
-   "text": "Neither side has really taken hold of it.",
-   "caption": "Neither side has really taken hold of it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l102",
-   "voice": "second",
-   "start": 432.13,
-   "end": 436.99,
-   "text": "Czechoslovakia opened this tournament with a win over Romania, by two goals to one.",
-   "caption": "Czechoslovakia opened this tournament with a win over Romania, by two goals to one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l103",
-   "voice": "main",
-   "start": 441.38,
-   "end": 445.14,
-   "text": "Nicely stepped in by Ctyroky, and Czechoslovakia have it back.",
-   "caption": "Nicely stepped in by Ctyroky, and Czechoslovakia have it back.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l104",
-   "voice": "main",
-   "start": 445.44,
-   "end": 449.37,
-   "text": "Czechoslovakia pull them left, and then hit it right, to Nejedly.",
-   "caption": "Czechoslovakia pull them left, and then hit it right, to Nejedly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 449.67,
-   "end": 452.07,
-   "text": "One pass too many from Czechoslovakia.",
-   "caption": "One pass too many from Czechoslovakia.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l106",
-   "voice": "second",
-   "start": 452.37,
-   "end": 456.08,
-   "text": "Junek and Nejedly understand each other. You cannot coach that.",
-   "caption": "Junek and Nejedly understand each other. You cannot coach that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l107",
-   "voice": "second",
-   "start": 457.84,
-   "end": 462.01,
-   "text": "That is why you play with two up there. One goes short, one goes long.",
-   "caption": "That is why you play with two up there. One goes short, one goes long.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 463.86,
-   "end": 466.99,
-   "text": "Italy keep it. Allemandi, Monti, back to Allemandi.",
-   "caption": "Italy keep it. Allemandi, Monti, back to Allemandi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
-   "voice": "main",
-   "start": 467.29,
-   "end": 469.86,
-   "text": "Cambal was there again. He is everywhere.",
-   "caption": "Cambal was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l110",
-   "voice": "second",
-   "start": 470.16,
-   "end": 471.82,
+   "start": 386.68,
+   "end": 388.34,
    "text": "It is still finely balanced.",
    "caption": "It is still finely balanced.",
    "basis": "opinion"
   },
   {
-   "id": "l111",
+   "id": "l086",
+   "voice": "main",
+   "start": 390.72,
+   "end": 393.12,
+   "text": "It breaks to Bertolini, and he is off.",
+   "caption": "It breaks to Bertolini, and he is off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l087",
+   "voice": "main",
+   "start": 393.42,
+   "end": 396.67,
+   "text": "It drops to Zenisek, and he puts his foot through it.",
+   "caption": "It drops to Zenisek, and he puts his foot through it.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Zenisek",
+   "team": "TCH"
+  },
+  {
+   "id": "l088",
    "voice": "second",
-   "start": 474.08,
-   "end": 477.62,
-   "text": "You can teach that turn, but you cannot teach when to do it.",
-   "caption": "You can teach that turn, but you cannot teach when to do it.",
+   "start": 396.97,
+   "end": 400.68,
+   "text": "A match like this one, Eklind needs good legs and a thick skin.",
+   "caption": "A match like this one, Eklind needs good legs and a thick skin.",
    "basis": "opinion"
   },
   {
-   "id": "l112",
+   "id": "l089",
+   "voice": "main",
+   "start": 402.72,
+   "end": 405.69,
+   "text": "A poor pass by Italy, and Cambal says thank you.",
+   "caption": "A poor pass by Italy, and Cambal says thank you.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l090",
+   "voice": "main",
+   "start": 405.99,
+   "end": 408.84,
+   "text": "It comes to Nejedly, and he has a man to beat.",
+   "caption": "It comes to Nejedly, and he has a man to beat.",
+   "basis": "simulated",
+   "skill": "first_touch"
+  },
+  {
+   "id": "l091",
+   "voice": "main",
+   "start": 409.14,
+   "end": 412.33,
+   "text": "Italy have it now, and Bertolini is asking for calm.",
+   "caption": "Italy have it now, and Bertolini is asking for calm.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Bertolini",
+   "team": "ITA"
+  },
+  {
+   "id": "l092",
+   "voice": "second",
+   "start": 412.63,
+   "end": 416.92,
+   "text": "Svoboda is playing on the shoulder of Allemandi. Any slip, and he is in.",
+   "caption": "Svoboda is playing on the shoulder of Allemandi. Any slip, and he is in.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l093",
+   "voice": "second",
+   "start": 418.72,
+   "end": 423.46,
+   "text": "A goalkeeper works all the time, even now. Combi moves up when his team move up.",
+   "caption": "A goalkeeper works all the time, even now. Combi moves up when his team move up.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l094",
+   "voice": "main",
+   "start": 426.12,
+   "end": 429.26,
+   "text": "Three passes, four passes, and Italy are moving up.",
+   "caption": "Three passes, four passes, and Italy are moving up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l095",
+   "voice": "main",
+   "start": 429.56,
+   "end": 433.78,
+   "text": "There were three to choose from, and he picked the one who was marked.",
+   "caption": "There were three to choose from, and he picked the one who was marked.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l096",
+   "voice": "second",
+   "start": 434.08,
+   "end": 437.62,
+   "text": "Zenisek is giving Orsi two metres. I would not give him one.",
+   "caption": "Zenisek is giving Orsi two metres. I would not give him one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l097",
+   "voice": "main",
+   "start": 440.7,
+   "end": 443.22,
+   "text": "He finds Svoboda, with his back to goal.",
+   "caption": "He finds Svoboda, with his back to goal.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l098",
+   "voice": "main",
+   "start": 443.52,
+   "end": 446.48,
+   "text": "Puc looks up, and there is nobody in the middle.",
+   "caption": "Puc looks up, and there is nobody in the middle.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Puc",
+   "team": "TCH"
+  },
+  {
+   "id": "l099",
+   "voice": "second",
+   "start": 446.78,
+   "end": 449.07,
+   "text": "The next goal is going to be a big one.",
+   "caption": "The next goal is going to be a big one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l100",
+   "voice": "second",
+   "start": 452.13,
+   "end": 457.39,
+   "text": "Germany were the last team to try to stop Czechoslovakia. They lost by three goals to one.",
+   "caption": "Germany were the last team to try to stop Czechoslovakia. They lost by three goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l101",
+   "voice": "second",
+   "start": 460.62,
+   "end": 464.62,
+   "text": "Ferraris IV against Cambal. Whoever wins that one, wins the middle.",
+   "caption": "Ferraris IV against Cambal. Whoever wins that one, wins the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l102",
+   "voice": "main",
+   "start": 466.73,
+   "end": 470.32,
+   "text": "Back it goes to Combi, and he starts the whole thing again.",
+   "caption": "Back it goes to Combi, and he starts the whole thing again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l103",
+   "voice": "main",
+   "start": 470.62,
+   "end": 473.76,
+   "text": "A yard too heavy, and the chance to attack is gone.",
+   "caption": "A yard too heavy, and the chance to attack is gone.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l104",
+   "voice": "second",
+   "start": 474.06,
+   "end": 477.37,
+   "text": "I like the look of Italy when they play it forward early.",
+   "caption": "I like the look of Italy when they play it forward early.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l105",
    "voice": "main",
    "start": 482.13,
    "end": 485.55,
@@ -1225,97 +1253,118 @@
    "basis": "sourced"
   },
   {
-   "id": "l113",
+   "id": "l106",
+   "voice": "main",
+   "start": 489.07,
+   "end": 491.18,
+   "text": "Planicka rolls it out to Ctyroky.",
+   "caption": "Planicka rolls it out to Ctyroky.",
+   "basis": "simulated",
+   "skill": "gk_roll",
+   "player": "Planicka",
+   "team": "TCH"
+  },
+  {
+   "id": "l107",
+   "voice": "main",
+   "start": 491.48,
+   "end": 495.75,
+   "text": "Kostalek, on the outside, and Svoboda has gone inside to make the room.",
+   "caption": "Kostalek, on the outside, and Svoboda has gone inside to make the room.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l108",
+   "voice": "main",
+   "start": 496.05,
+   "end": 498.91,
+   "text": "Bertolini saw that coming from a long way off.",
+   "caption": "Bertolini saw that coming from a long way off.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Bertolini",
+   "team": "ITA"
+  },
+  {
+   "id": "l109",
    "voice": "second",
-   "start": 488.59,
-   "end": 494.19,
-   "text": "Czechoslovakia are passing it well, but they are passing it in front of Italy, not behind them.",
-   "caption": "Czechoslovakia are passing it well, but they are passing it in front of Italy, not behind them.",
+   "start": 499.21,
+   "end": 503.55,
+   "text": "Planicka is talking all the time. A good goalkeeper sees everything first.",
+   "caption": "Planicka is talking all the time. A good goalkeeper sees everything first.",
    "basis": "opinion"
+  },
+  {
+   "id": "l110",
+   "voice": "main",
+   "start": 506.59,
+   "end": 509.04,
+   "text": "And Italy are three against three here.",
+   "caption": "And Italy are three against three here.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l111",
+   "voice": "main",
+   "start": 509.34,
+   "end": 512.25,
+   "text": "Ctyroky slides, and he takes the ball, cleanly.",
+   "caption": "Ctyroky slides, and he takes the ball, cleanly.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l112",
+   "voice": "second",
+   "start": 512.55,
+   "end": 516.43,
+   "text": "It is funny, everybody watches the ball. Watch Bertolini instead.",
+   "caption": "It is funny, everybody watches the ball. Watch Bertolini instead.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l113",
+   "voice": "main",
+   "start": 522.13,
+   "end": 526.57,
+   "text": "To get here, Italy had to go past Austria. They did it by one goal to nil.",
+   "caption": "To get here, Italy had to go past Austria. They did it by one goal to nil.",
+   "basis": "sourced"
   },
   {
    "id": "l114",
-   "voice": "second",
-   "start": 496.67,
-   "end": 500.61,
-   "text": "You do not envy Eklind. Every decision, half the ground disagrees.",
-   "caption": "You do not envy Eklind. Every decision, half the ground disagrees.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 530.79,
+   "end": 534.66,
+   "text": "That is a good first touch from Cambal, and it gives him a yard.",
+   "caption": "That is a good first touch from Cambal, and it gives him a yard.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Cambal",
+   "team": "TCH"
   },
   {
    "id": "l115",
-   "voice": "second",
-   "start": 503.43,
-   "end": 507.03,
-   "text": "The defenders are winning so far. I say that as a compliment.",
-   "caption": "The defenders are winning so far. I say that as a compliment.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 534.96,
+   "end": 537.19,
+   "text": "Allemandi has seen that one before.",
+   "caption": "Allemandi has seen that one before.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Allemandi",
+   "team": "ITA"
   },
   {
    "id": "l116",
-   "voice": "main",
-   "start": 509.74,
-   "end": 513.33,
-   "text": "Monti and Kostalek both go, and Kostalek comes out with it.",
-   "caption": "Monti and Kostalek both go, and Kostalek comes out with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l117",
-   "voice": "main",
-   "start": 513.63,
-   "end": 516.82,
-   "text": "Now the pace goes up. Cambal, Sobotka, Cambal again.",
-   "caption": "Now the pace goes up. Cambal, Sobotka, Cambal again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l118",
-   "voice": "main",
-   "start": 517.12,
-   "end": 520.49,
-   "text": "It drops to Allemandi, and he puts his foot through it.",
-   "caption": "It drops to Allemandi, and he puts his foot through it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l119",
    "voice": "second",
-   "start": 520.79,
-   "end": 524.96,
-   "text": "Allemandi would rather be anywhere else than one against one with Junek.",
-   "caption": "Allemandi would rather be anywhere else than one against one with Junek.",
+   "start": 537.49,
+   "end": 541.32,
+   "text": "Good defenders do not need to go to ground. They get there early.",
+   "caption": "Good defenders do not need to go to ground. They get there early.",
    "basis": "opinion"
   },
   {
-   "id": "l120",
-   "voice": "main",
-   "start": 527.57,
-   "end": 530.36,
-   "text": "Monti turns on the ball, that is nicely done.",
-   "caption": "Monti turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l121",
-   "voice": "main",
-   "start": 530.66,
-   "end": 534.65,
-   "text": "Guaita leaves it for Meazza. They did not even look at each other.",
-   "caption": "Guaita leaves it for Meazza. They did not even look at each other.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l122",
-   "voice": "main",
-   "start": 534.95,
-   "end": 537.75,
-   "text": "A touch from Ctyroky, and the danger is over.",
-   "caption": "A touch from Ctyroky, and the danger is over.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l123",
+   "id": "l117",
    "voice": "main",
    "start": 542.43,
    "end": 545.45,
@@ -1324,7 +1373,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l124",
+   "id": "l118",
    "voice": "second",
    "start": 545.8,
    "end": 549.86,
@@ -1333,7 +1382,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l125",
+   "id": "l119",
    "voice": "main",
    "start": 551.41,
    "end": 554.54,
@@ -1342,196 +1391,224 @@
    "basis": "sourced"
   },
   {
+   "id": "l120",
+   "voice": "second",
+   "start": 557.67,
+   "end": 559.96,
+   "text": "All those forwards, and still nothing.",
+   "caption": "All those forwards, and still nothing.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l121",
+   "voice": "main",
+   "start": 562.66,
+   "end": 566.48,
+   "text": "Ferraris IV takes the throw himself, and gets it straight back.",
+   "caption": "Ferraris IV takes the throw himself, and gets it straight back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l122",
+   "voice": "main",
+   "start": 566.78,
+   "end": 569.64,
+   "text": "Schiavio pins Ctyroky, and waits for the ball.",
+   "caption": "Schiavio pins Ctyroky, and waits for the ball.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Schiavio",
+   "team": "ITA"
+  },
+  {
+   "id": "l123",
+   "voice": "main",
+   "start": 569.94,
+   "end": 572.22,
+   "text": "Cambal slides across and pinches it.",
+   "caption": "Cambal slides across and pinches it.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Cambal",
+   "team": "TCH"
+  },
+  {
+   "id": "l124",
+   "voice": "second",
+   "start": 572.52,
+   "end": 577.03,
+   "text": "When that ball gets wet it weighs a lot more. Ask anybody who has to head it.",
+   "caption": "When that ball gets wet it weighs a lot more. Ask anybody who has to head it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l125",
+   "voice": "main",
+   "start": 578.39,
+   "end": 582.26,
+   "text": "Krcil takes it on the half turn, and he is facing the right way.",
+   "caption": "Krcil takes it on the half turn, and he is facing the right way.",
+   "basis": "simulated",
+   "skill": "half_turn",
+   "player": "Krcil",
+   "team": "TCH"
+  },
+  {
    "id": "l126",
    "voice": "main",
-   "start": 556.93,
-   "end": 559.44,
-   "text": "Kostalek threads it between two of them.",
-   "caption": "Kostalek threads it between two of them.",
+   "start": 582.56,
+   "end": 584.62,
+   "text": "Junek spins away from Allemandi.",
+   "caption": "Junek spins away from Allemandi.",
    "basis": "simulated"
   },
   {
    "id": "l127",
    "voice": "main",
-   "start": 559.74,
-   "end": 562.59,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
+   "start": 584.92,
+   "end": 586.46,
+   "text": "Monti picks his pocket.",
+   "caption": "Monti picks his pocket.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Monti",
+   "team": "ITA"
   },
   {
    "id": "l128",
-   "voice": "second",
-   "start": 562.89,
-   "end": 565.98,
-   "text": "I cannot separate these two, and I have been trying.",
-   "caption": "I cannot separate these two, and I have been trying.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 589.09,
+   "end": 592.91,
+   "text": "Italy, patient. Monzeglio to Combi, and out again to Allemandi.",
+   "caption": "Italy, patient. Monzeglio to Combi, and out again to Allemandi.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Monzeglio",
+   "team": "ITA"
   },
   {
    "id": "l129",
-   "voice": "second",
-   "start": 568.71,
-   "end": 572.08,
-   "text": "The longer it stays like this, the heavier the ball gets.",
-   "caption": "The longer it stays like this, the heavier the ball gets.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 593.21,
+   "end": 596.35,
+   "text": "Krcil blocks the pass, and it spins away to nobody.",
+   "caption": "Krcil blocks the pass, and it spins away to nobody.",
+   "basis": "simulated"
   },
   {
    "id": "l130",
    "voice": "second",
-   "start": 573.68,
-   "end": 575.68,
-   "text": "Neither of them is giving an inch.",
-   "caption": "Neither of them is giving an inch.",
+   "start": 596.65,
+   "end": 599.27,
+   "text": "Italy are getting closer together. It helps.",
+   "caption": "Italy are getting closer together. It helps.",
    "basis": "opinion"
   },
   {
    "id": "l131",
-   "voice": "main",
-   "start": 575.98,
-   "end": 579.52,
-   "text": "Italy work it out from the left, Allemandi to Ferraris IV.",
-   "caption": "Italy work it out from the left, Allemandi to Ferraris IV.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 602.01,
+   "end": 605.6,
+   "text": "The defenders are winning so far. I say that as a compliment.",
+   "caption": "The defenders are winning so far. I say that as a compliment.",
+   "basis": "opinion"
   },
   {
    "id": "l132",
-   "voice": "main",
-   "start": 579.82,
-   "end": 582.67,
-   "text": "Zenisek puts it out for a throw. Safety first.",
-   "caption": "Zenisek puts it out for a throw. Safety first.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 607.21,
+   "end": 611.78,
+   "text": "Planicka has been a spectator for a while. That is hard as well, you go cold.",
+   "caption": "Planicka has been a spectator for a while. That is hard as well, you go cold.",
+   "basis": "opinion"
   },
   {
    "id": "l133",
    "voice": "main",
-   "start": 585.19,
-   "end": 590.6,
-   "text": "First match of this World Cup for Italy, they beat the United States by seven goals to one.",
-   "caption": "First match of this World Cup for Italy, they beat the United States by seven goals to one.",
-   "basis": "sourced"
+   "start": 612.08,
+   "end": 615.04,
+   "text": "Kostalek turns on the ball, that is nicely done.",
+   "caption": "Kostalek turns on the ball, that is nicely done.",
+   "basis": "simulated"
   },
   {
    "id": "l134",
    "voice": "main",
-   "start": 594.37,
-   "end": 597.28,
-   "text": "Ctyroky stretches, reaches it, and keeps it in.",
-   "caption": "Ctyroky stretches, reaches it, and keeps it in.",
+   "start": 615.34,
+   "end": 618.59,
+   "text": "Monzeglio shows him the line, and that is a dead end.",
+   "caption": "Monzeglio shows him the line, and that is a dead end.",
    "basis": "simulated"
   },
   {
    "id": "l135",
    "voice": "main",
-   "start": 597.58,
-   "end": 600.44,
-   "text": "It comes to Sobotka, and he has a man to beat.",
-   "caption": "It comes to Sobotka, and he has a man to beat.",
+   "start": 621.69,
+   "end": 625.05,
+   "text": "Italy have numbers back, and Monzeglio starts them off.",
+   "caption": "Italy have numbers back, and Monzeglio starts them off.",
    "basis": "simulated"
   },
   {
    "id": "l136",
    "voice": "main",
-   "start": 600.74,
-   "end": 604.95,
-   "text": "Nejedly and Sobotka go for the same ball, and neither of them gets it.",
-   "caption": "Nejedly and Sobotka go for the same ball, and neither of them gets it.",
-   "basis": "simulated"
+   "start": 625.35,
+   "end": 628.77,
+   "text": "Monti plays it with the outside of his foot, in to Orsi.",
+   "caption": "Monti plays it with the outside of his foot, in to Orsi.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Monti",
+   "team": "ITA"
   },
   {
    "id": "l137",
-   "voice": "second",
-   "start": 605.25,
-   "end": 608.34,
-   "text": "You could not put a sheet of paper between these two.",
-   "caption": "You could not put a sheet of paper between these two.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 629.07,
+   "end": 631.87,
+   "text": "Zenisek leaves a leg there, just long enough.",
+   "caption": "Zenisek leaves a leg there, just long enough.",
+   "basis": "simulated"
   },
   {
    "id": "l138",
-   "voice": "main",
-   "start": 610.74,
-   "end": 614.61,
-   "text": "Italy win it in midfield, Ferraris IV with a good strong tackle.",
-   "caption": "Italy win it in midfield, Ferraris IV with a good strong tackle.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 635.19,
+   "end": 638.79,
+   "text": "Two teams, and not one defeat between them at this World Cup.",
+   "caption": "Two teams, and not one defeat between them at this World Cup.",
+   "basis": "sourced"
   },
   {
    "id": "l139",
    "voice": "main",
-   "start": 614.91,
-   "end": 617.26,
-   "text": "Schiavio waits for Monti to catch up.",
-   "caption": "Schiavio waits for Monti to catch up.",
+   "start": 641.67,
+   "end": 643.9,
+   "text": "Low into Junek, and he has company.",
+   "caption": "Low into Junek, and he has company.",
    "basis": "simulated"
   },
   {
    "id": "l140",
    "voice": "main",
-   "start": 617.56,
-   "end": 620.64,
-   "text": "Well held up by Zenisek, until his friends arrive.",
-   "caption": "Well held up by Zenisek, until his friends arrive.",
-   "basis": "simulated"
+   "start": 644.2,
+   "end": 646.66,
+   "text": "Italy win it, and now it is their turn.",
+   "caption": "Italy win it, and now it is their turn.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
   },
   {
    "id": "l141",
    "voice": "second",
-   "start": 623.52,
-   "end": 627.86,
-   "text": "Bertolini is walking a thin line there. One bad step and Kostalek is gone.",
-   "caption": "Bertolini is walking a thin line there. One bad step and Kostalek is gone.",
+   "start": 646.96,
+   "end": 650.33,
+   "text": "You have to move the ball quicker than that at this level.",
+   "caption": "You have to move the ball quicker than that at this level.",
    "basis": "opinion"
   },
   {
    "id": "l142",
-   "voice": "main",
-   "start": 629.25,
-   "end": 632.67,
-   "text": "Kostalek takes one touch to stop it, and one to move it.",
-   "caption": "Kostalek takes one touch to stop it, and one to move it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 632.97,
-   "end": 634.91,
-   "text": "Puc spins away from Monzeglio.",
-   "caption": "Puc spins away from Monzeglio.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l144",
-   "voice": "main",
-   "start": 635.21,
-   "end": 637.78,
-   "text": "Monzeglio gets a foot in. Good defending.",
-   "caption": "Monzeglio gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l145",
-   "voice": "second",
-   "start": 640.75,
-   "end": 644.24,
-   "text": "They need one pass, just one, between those two defenders.",
-   "caption": "They need one pass, just one, between those two defenders.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l146",
-   "voice": "second",
-   "start": 646.48,
-   "end": 650.14,
-   "text": "That is a brave pass. If it goes wrong, everybody blames you.",
-   "caption": "That is a brave pass. If it goes wrong, everybody blames you.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l147",
    "voice": "second",
    "start": 655.19,
    "end": 661.02,
@@ -1540,277 +1617,339 @@
    "basis": "sourced"
   },
   {
+   "id": "l143",
+   "voice": "main",
+   "start": 663.09,
+   "end": 665.6,
+   "text": "Monzeglio plays it short to Ferraris IV.",
+   "caption": "Monzeglio plays it short to Ferraris IV.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Monzeglio",
+   "team": "ITA"
+  },
+  {
+   "id": "l144",
+   "voice": "main",
+   "start": 665.9,
+   "end": 670.74,
+   "text": "Schiavio is on his own in there, and three Czechoslovak shirts come away with it.",
+   "caption": "Schiavio is on his own in there, and three Czechoslovak shirts come away with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l145",
+   "voice": "second",
+   "start": 671.04,
+   "end": 674.98,
+   "text": "Everybody in here has an opinion about Schiavio. Including Ctyroky.",
+   "caption": "Everybody in here has an opinion about Schiavio. Including Ctyroky.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l146",
+   "voice": "main",
+   "start": 677.83,
+   "end": 680.4,
+   "text": "A simple ball from Ctyroky into Kostalek.",
+   "caption": "A simple ball from Ctyroky into Kostalek.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Ctyroky",
+   "team": "TCH"
+  },
+  {
+   "id": "l147",
+   "voice": "main",
+   "start": 680.7,
+   "end": 683.66,
+   "text": "Cambal steps over it, and Nejedly is behind him.",
+   "caption": "Cambal steps over it, and Nejedly is behind him.",
+   "basis": "simulated"
+  },
+  {
    "id": "l148",
    "voice": "main",
-   "start": 665.12,
-   "end": 669.05,
-   "text": "Bertolini lets it run across him. Now he can see the whole pitch.",
-   "caption": "Bertolini lets it run across him. Now he can see the whole pitch.",
+   "start": 683.96,
+   "end": 687.44,
+   "text": "Not quite the weight on it, and Monzeglio says thank you.",
+   "caption": "Not quite the weight on it, and Monzeglio says thank you.",
    "basis": "simulated"
   },
   {
    "id": "l149",
    "voice": "main",
-   "start": 669.35,
-   "end": 670.84,
-   "text": "Ctyroky heads it away.",
-   "caption": "Ctyroky heads it away.",
-   "basis": "simulated"
+   "start": 689.41,
+   "end": 692.27,
+   "text": "Allemandi goes past Puc as if he is not there.",
+   "caption": "Allemandi goes past Puc as if he is not there.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Allemandi",
+   "team": "ITA"
   },
   {
    "id": "l150",
-   "voice": "second",
-   "start": 671.14,
-   "end": 674.34,
-   "text": "It looks slow from up here. It is not slow down there.",
-   "caption": "It looks slow from up here. It is not slow down there.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 692.57,
+   "end": 695.31,
+   "text": "He slides it into Guaita, between the lines.",
+   "caption": "He slides it into Guaita, between the lines.",
+   "basis": "simulated",
+   "skill": "pass_through"
   },
   {
    "id": "l151",
-   "voice": "second",
-   "start": 676.62,
-   "end": 680.39,
-   "text": "Karel Petru has one pair of eyes, and eleven men to worry about.",
-   "caption": "Karel Petru has one pair of eyes, and eleven men to worry about.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 695.61,
+   "end": 698.86,
+   "text": "That is over-hit, and he puts up a hand to say sorry.",
+   "caption": "That is over-hit, and he puts up a hand to say sorry.",
+   "basis": "simulated"
   },
   {
    "id": "l152",
    "voice": "second",
-   "start": 685.19,
-   "end": 688.74,
-   "text": "Eight goals in three matches for Czechoslovakia before today.",
-   "caption": "Eight goals in three matches for Czechoslovakia before today.",
-   "basis": "sourced"
+   "start": 701.47,
+   "end": 706.89,
+   "text": "You do not stop Nejedly with one man. You slow him down with one man, and stop him with two.",
+   "caption": "You do not stop Nejedly with one man. You slow him down with one man, and stop him with two.",
+   "basis": "opinion"
   },
   {
    "id": "l153",
    "voice": "second",
-   "start": 692.08,
-   "end": 696.48,
-   "text": "Monti wins it, gives it, and goes to win it again. That is his whole job.",
-   "caption": "Monti wins it, gives it, and goes to win it again. That is his whole job.",
+   "start": 709.09,
+   "end": 714.0,
+   "text": "You see how Puc looks over his shoulder? He knows where Monzeglio is, all the time.",
+   "caption": "You see how Puc looks over his shoulder? He knows where Monzeglio is, all the time.",
    "basis": "opinion"
   },
   {
    "id": "l154",
    "voice": "main",
-   "start": 696.78,
-   "end": 699.29,
-   "text": "Ctyroky is allowed to come, so he comes.",
-   "caption": "Ctyroky is allowed to come, so he comes.",
+   "start": 714.3,
+   "end": 716.7,
+   "text": "On the ball now, Ctyroky, in no hurry.",
+   "caption": "On the ball now, Ctyroky, in no hurry.",
    "basis": "simulated"
   },
   {
    "id": "l155",
    "voice": "main",
-   "start": 699.59,
-   "end": 702.73,
-   "text": "Monti blocks the pass, and it spins away to nobody.",
-   "caption": "Monti blocks the pass, and it spins away to nobody.",
-   "basis": "simulated"
+   "start": 717.0,
+   "end": 720.13,
+   "text": "It is cleared, but only as far as the halfway line.",
+   "caption": "It is cleared, but only as far as the halfway line.",
+   "basis": "simulated",
+   "skill": "clearance"
   },
   {
    "id": "l156",
    "voice": "second",
-   "start": 704.4,
-   "end": 709.83,
-   "text": "You do not stop Ferrari with one man. You slow him down with one man, and stop him with two.",
-   "caption": "You do not stop Ferrari with one man. You slow him down with one man, and stop him with two.",
-   "basis": "opinion"
+   "start": 725.19,
+   "end": 729.19,
+   "text": "Not everybody knows this one. You cannot be offside from a throw-in.",
+   "caption": "Not everybody knows this one. You cannot be offside from a throw-in.",
+   "basis": "sourced",
+   "law": "offside_throw"
   },
   {
    "id": "l157",
-   "voice": "second",
-   "start": 711.6,
-   "end": 713.89,
-   "text": "Czechoslovakia do not mind this at all.",
-   "caption": "Czechoslovakia do not mind this at all.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 732.13,
+   "end": 735.04,
+   "text": "A long throw from Combi, and Monti is on to it.",
+   "caption": "A long throw from Combi, and Monti is on to it.",
+   "basis": "simulated",
+   "skill": "gk_throw",
+   "player": "Combi",
+   "team": "ITA"
   },
   {
    "id": "l158",
-   "voice": "second",
-   "start": 716.72,
-   "end": 720.6,
-   "text": "Bertolini against Cambal. Whoever wins that one, wins the middle.",
-   "caption": "Bertolini against Cambal. Whoever wins that one, wins the middle.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 735.34,
+   "end": 738.31,
+   "text": "Bertolini picks out Schiavio, forty metres away.",
+   "caption": "Bertolini picks out Schiavio, forty metres away.",
+   "basis": "simulated",
+   "skill": "pass_long",
+   "player": "Schiavio",
+   "team": "ITA"
   },
   {
    "id": "l159",
-   "voice": "second",
-   "start": 722.95,
-   "end": 726.84,
-   "text": "Meazza has tried the outside. I think he will try the inside next.",
-   "caption": "Meazza has tried the outside. I think he will try the inside next.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 738.61,
+   "end": 743.22,
+   "text": "Zenisek keeps showing him the outside, and in the end there is no pitch left.",
+   "caption": "Zenisek keeps showing him the outside, and in the end there is no pitch left.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Zenisek",
+   "team": "TCH"
   },
   {
    "id": "l160",
-   "voice": "main",
-   "start": 727.14,
-   "end": 729.48,
-   "text": "Now Allemandi fancies a walk with it.",
-   "caption": "Now Allemandi fancies a walk with it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 743.52,
+   "end": 747.18,
+   "text": "Watch Ferrari when he does not have it. He never stops moving.",
+   "caption": "Watch Ferrari when he does not have it. He never stops moving.",
+   "basis": "opinion"
   },
   {
    "id": "l161",
    "voice": "main",
-   "start": 729.78,
-   "end": 732.58,
-   "text": "It is a yard behind Orsi, and he has to stop.",
-   "caption": "It is a yard behind Orsi, and he has to stop.",
-   "basis": "simulated"
+   "start": 748.81,
+   "end": 751.1,
+   "text": "Ctyroky to Zenisek, no hurry at all.",
+   "caption": "Ctyroky to Zenisek, no hurry at all.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Ctyroky",
+   "team": "TCH"
   },
   {
    "id": "l162",
    "voice": "main",
-   "start": 734.48,
-   "end": 737.33,
-   "text": "Cambal picks up the pieces for Czechoslovakia.",
-   "caption": "Cambal picks up the pieces for Czechoslovakia.",
-   "basis": "simulated"
+   "start": 751.4,
+   "end": 754.59,
+   "text": "Nejedly turns Allemandi one way, and goes the other.",
+   "caption": "Nejedly turns Allemandi one way, and goes the other.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Nejedly",
+   "team": "TCH"
   },
   {
    "id": "l163",
    "voice": "main",
-   "start": 737.63,
-   "end": 740.83,
-   "text": "Sobotka turns Monzeglio one way, and goes the other.",
-   "caption": "Sobotka turns Monzeglio one way, and goes the other.",
-   "basis": "simulated"
+   "start": 754.89,
+   "end": 759.45,
+   "text": "He cannot find a way through, and Czechoslovakia turn round and start again.",
+   "caption": "He cannot find a way through, and Czechoslovakia turn round and start again.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l164",
-   "voice": "main",
-   "start": 741.13,
-   "end": 744.26,
-   "text": "Monzeglio turns it back to his goalkeeper, no fuss.",
-   "caption": "Monzeglio turns it back to his goalkeeper, no fuss.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 759.75,
+   "end": 762.95,
+   "text": "It looks slow from up here. It is not slow down there.",
+   "caption": "It looks slow from up here. It is not slow down there.",
+   "basis": "opinion"
   },
   {
    "id": "l165",
    "voice": "main",
-   "start": 747.16,
-   "end": 750.01,
-   "text": "Combi goes long this time, looking for Meazza.",
-   "caption": "Combi goes long this time, looking for Meazza.",
-   "basis": "simulated"
+   "start": 765.25,
+   "end": 768.16,
+   "text": "Allemandi takes it down on his thigh. No panic.",
+   "caption": "Allemandi takes it down on his thigh. No panic.",
+   "basis": "simulated",
+   "skill": "thigh_control",
+   "player": "Allemandi",
+   "team": "ITA"
   },
   {
    "id": "l166",
    "voice": "main",
-   "start": 750.31,
-   "end": 752.43,
-   "text": "And there is Meazza, on the move.",
-   "caption": "And there is Meazza, on the move.",
+   "start": 768.46,
+   "end": 772.22,
+   "text": "Head up from Bertolini, and there is a runner. It is Schiavio.",
+   "caption": "Head up from Bertolini, and there is a runner. It is Schiavio.",
    "basis": "simulated"
   },
   {
    "id": "l167",
    "voice": "main",
-   "start": 752.73,
-   "end": 755.86,
-   "text": "Czechoslovakia mop it up, and Ctyroky walks it out.",
-   "caption": "Czechoslovakia mop it up, and Ctyroky walks it out.",
-   "basis": "simulated"
+   "start": 772.52,
+   "end": 775.83,
+   "text": "Ctyroky stays on his feet, and that is why he wins it.",
+   "caption": "Ctyroky stays on his feet, and that is why he wins it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Ctyroky",
+   "team": "TCH"
   },
   {
    "id": "l168",
-   "voice": "main",
-   "start": 757.37,
-   "end": 760.79,
-   "text": "Orsi closes him down, but Zenisek is out the other side.",
-   "caption": "Orsi closes him down, but Zenisek is out the other side.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 777.46,
+   "end": 780.37,
+   "text": "Clever. He used his body before he used his foot.",
+   "caption": "Clever. He used his body before he used his foot.",
+   "basis": "opinion"
   },
   {
    "id": "l169",
-   "voice": "main",
-   "start": 761.09,
-   "end": 763.03,
-   "text": "Ball over the top for Svoboda.",
-   "caption": "Ball over the top for Svoboda.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 782.72,
+   "end": 787.46,
+   "text": "Ferraris IV wins it, gives it, and goes to win it again. That is his whole job.",
+   "caption": "Ferraris IV wins it, gives it, and goes to win it again. That is his whole job.",
+   "basis": "opinion"
   },
   {
    "id": "l170",
    "voice": "main",
-   "start": 763.33,
-   "end": 766.35,
-   "text": "Monti arrives like a train, and he gets the ball.",
-   "caption": "Monti arrives like a train, and he gets the ball.",
-   "basis": "simulated"
+   "start": 787.76,
+   "end": 791.07,
+   "text": "Planicka comes to the edge of his area and gathers it.",
+   "caption": "Planicka comes to the edge of his area and gathers it.",
+   "basis": "simulated",
+   "skill": "gk_catch_low",
+   "player": "Planicka",
+   "team": "TCH"
   },
   {
    "id": "l171",
-   "voice": "second",
-   "start": 766.65,
-   "end": 770.94,
-   "text": "Svoboda is playing on the shoulder of Allemandi. Any slip, and he is in.",
-   "caption": "Svoboda is playing on the shoulder of Allemandi. Any slip, and he is in.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 791.37,
+   "end": 794.73,
+   "text": "Straight to Ferraris IV. He could not believe his luck.",
+   "caption": "Straight to Ferraris IV. He could not believe his luck.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l172",
-   "voice": "second",
-   "start": 773.92,
-   "end": 776.55,
-   "text": "Italy are getting closer together. It helps.",
-   "caption": "Italy are getting closer together. It helps.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 796.64,
+   "end": 800.45,
+   "text": "Monzeglio brings it down on his thigh, and looks for Bertolini.",
+   "caption": "Monzeglio brings it down on his thigh, and looks for Bertolini.",
+   "basis": "simulated",
+   "skill": "thigh_control",
+   "player": "Monzeglio",
+   "team": "ITA"
   },
   {
    "id": "l173",
-   "voice": "second",
-   "start": 779.25,
-   "end": 782.79,
-   "text": "Eklind has the best view in the ground, and the hardest job.",
-   "caption": "Eklind has the best view in the ground, and the hardest job.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 800.75,
+   "end": 803.72,
+   "text": "Meazza comes across, and takes Zenisek with him.",
+   "caption": "Meazza comes across, and takes Zenisek with him.",
+   "basis": "simulated"
   },
   {
    "id": "l174",
    "voice": "main",
-   "start": 783.09,
-   "end": 786.23,
-   "text": "Monzeglio swaps it with Allemandi, and looks again.",
-   "caption": "Monzeglio swaps it with Allemandi, and looks again.",
-   "basis": "simulated"
+   "start": 804.02,
+   "end": 806.99,
+   "text": "Kostalek throws a leg at it, and that is enough.",
+   "caption": "Kostalek throws a leg at it, and that is enough.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Kostalek",
+   "team": "TCH"
   },
   {
    "id": "l175",
-   "voice": "main",
-   "start": 786.53,
-   "end": 790.23,
-   "text": "And it will not come down for Meazza. Ctyroky heads it clear.",
-   "caption": "And it will not come down for Meazza. Ctyroky heads it clear.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 795.19,
-   "end": 800.2,
-   "text": "Before today Italy had played four matches here, with ten goals for and two against.",
-   "caption": "Before today Italy had played four matches here, with ten goals for and two against.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l177",
-   "voice": "second",
-   "start": 802.4,
-   "end": 807.32,
-   "text": "Czechoslovakia have width. What they do not have is somebody arriving in the middle.",
-   "caption": "Czechoslovakia have width. What they do not have is somebody arriving in the middle.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l178",
    "voice": "main",
    "start": 811.71,
    "end": 814.84,
@@ -1819,7 +1958,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l179",
+   "id": "l176",
    "voice": "main",
    "start": 815.59,
    "end": 818.39,
@@ -1828,7 +1967,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l180",
+   "id": "l177",
    "voice": "second",
    "start": 818.74,
    "end": 823.82,
@@ -1837,7 +1976,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l181",
+   "id": "l178",
    "voice": "main",
    "start": 824.17,
    "end": 827.31,
@@ -1846,7 +1985,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l182",
+   "id": "l179",
    "voice": "main",
    "start": 827.66,
    "end": 831.53,
@@ -1855,7 +1994,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l183",
+   "id": "l180",
    "voice": "second",
    "start": 831.88,
    "end": 836.28,
@@ -1864,25 +2003,25 @@
    "basis": "opinion"
   },
   {
-   "id": "l184",
+   "id": "l181",
+   "voice": "main",
+   "start": 838.05,
+   "end": 842.43,
+   "text": "It began well for Italy. The United States, beaten by seven goals to one.",
+   "caption": "It began well for Italy. The United States, beaten by seven goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l182",
    "voice": "second",
-   "start": 839.5,
-   "end": 842.65,
-   "text": "Every clearance is worth a goal to Czechoslovakia now.",
-   "caption": "Every clearance is worth a goal to Czechoslovakia now.",
+   "start": 845.52,
+   "end": 849.8,
+   "text": "That is a run for the team. Nobody passes to him, and he does it anyway.",
+   "caption": "That is a run for the team. Nobody passes to him, and he does it anyway.",
    "basis": "opinion"
   },
   {
-   "id": "l185",
-   "voice": "second",
-   "start": 844.21,
-   "end": 847.63,
-   "text": "That is a leather ball. Heading it is a brave thing to do.",
-   "caption": "That is a leather ball. Heading it is a brave thing to do.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l186",
+   "id": "l183",
    "voice": "main",
    "start": 852.05,
    "end": 854.84,
@@ -1891,7 +2030,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l187",
+   "id": "l184",
    "voice": "main",
    "start": 855.19,
    "end": 858.73,
@@ -1900,7 +2039,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l188",
+   "id": "l185",
    "voice": "second",
    "start": 859.08,
    "end": 862.5,
@@ -1909,97 +2048,88 @@
    "basis": "opinion"
   },
   {
-   "id": "l189",
+   "id": "l186",
    "voice": "main",
-   "start": 865.24,
-   "end": 869.0,
-   "text": "Back it goes to Planicka, and he starts the whole thing again.",
-   "caption": "Back it goes to Planicka, and he starts the whole thing again.",
+   "start": 866.17,
+   "end": 869.3,
+   "text": "Sobotka drops off the front, and Kostalek sees him.",
+   "caption": "Sobotka drops off the front, and Kostalek sees him.",
    "basis": "simulated"
+  },
+  {
+   "id": "l187",
+   "voice": "main",
+   "start": 869.6,
+   "end": 872.4,
+   "text": "That is where Sobotka wanted it a second ago.",
+   "caption": "That is where Sobotka wanted it a second ago.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l188",
+   "voice": "second",
+   "start": 872.7,
+   "end": 876.87,
+   "text": "Czechoslovakia go left, right, left, like a man looking for his keys.",
+   "caption": "Czechoslovakia go left, right, left, like a man looking for his keys.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l189",
+   "voice": "second",
+   "start": 879.05,
+   "end": 882.48,
+   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
+   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
+   "basis": "opinion"
   },
   {
    "id": "l190",
-   "voice": "main",
-   "start": 869.3,
-   "end": 870.96,
-   "text": "Puc against two. Two win.",
-   "caption": "Puc against two. Two win.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 884.26,
+   "end": 887.35,
+   "text": "Italy need something special, and they need it soon.",
+   "caption": "Italy need something special, and they need it soon.",
+   "basis": "opinion"
   },
   {
    "id": "l191",
-   "voice": "second",
-   "start": 871.26,
-   "end": 874.51,
-   "text": "There is a pass on there, and Kostalek has not seen it.",
-   "caption": "There is a pass on there, and Kostalek has not seen it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 887.65,
+   "end": 890.39,
+   "text": "Monzeglio, on the ball, inside his own half.",
+   "caption": "Monzeglio, on the ball, inside his own half.",
+   "basis": "simulated"
   },
   {
    "id": "l192",
    "voice": "main",
-   "start": 877.26,
-   "end": 880.23,
-   "text": "Puc loses it, and Allemandi is there to tidy up.",
-   "caption": "Puc loses it, and Allemandi is there to tidy up.",
+   "start": 890.69,
+   "end": 893.59,
+   "text": "It is a yard behind Meazza, and he has to stop.",
+   "caption": "It is a yard behind Meazza, and he has to stop.",
    "basis": "simulated"
   },
   {
    "id": "l193",
-   "voice": "main",
-   "start": 880.53,
-   "end": 883.5,
-   "text": "Zenisek does the simple thing, and does it well.",
-   "caption": "Zenisek does the simple thing, and does it well.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 895.19,
+   "end": 900.85,
+   "text": "Before today Czechoslovakia had played three matches here, with eight goals for and four against.",
+   "caption": "Before today Czechoslovakia had played three matches here, with eight goals for and four against.",
+   "basis": "sourced"
   },
   {
    "id": "l194",
    "voice": "second",
-   "start": 883.8,
-   "end": 887.62,
-   "text": "Italy are sending everybody forward. It leaves Combi very lonely.",
-   "caption": "Italy are sending everybody forward. It leaves Combi very lonely.",
+   "start": 903.94,
+   "end": 906.97,
+   "text": "A long ball is only a bad ball if nobody gets to it.",
+   "caption": "A long ball is only a bad ball if nobody gets to it.",
    "basis": "opinion"
   },
   {
    "id": "l195",
-   "voice": "main",
-   "start": 889.36,
-   "end": 891.93,
-   "text": "A simple ball from Zenisek into Kostalek.",
-   "caption": "A simple ball from Zenisek into Kostalek.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l196",
-   "voice": "main",
-   "start": 892.23,
-   "end": 895.48,
-   "text": "He looks for Nejedly. Nejedly has gone the other way.",
-   "caption": "He looks for Nejedly. Nejedly has gone the other way.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l197",
-   "voice": "second",
-   "start": 895.78,
-   "end": 899.89,
-   "text": "The Czechoslovak fans are looking at their watches more than the pitch.",
-   "caption": "The Czechoslovak fans are looking at their watches more than the pitch.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l198",
-   "voice": "second",
-   "start": 902.0,
-   "end": 906.8,
-   "text": "They talk about forwards all week. It is the Czechoslovak midfield doing the work.",
-   "caption": "They talk about forwards all week. It is the Czechoslovak midfield doing the work.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l199",
    "voice": "main",
    "start": 912.22,
    "end": 914.84,
@@ -2008,7 +2138,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l200",
+   "id": "l196",
    "voice": "main",
    "start": 915.59,
    "end": 918.28,
@@ -2017,7 +2147,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l201",
+   "id": "l197",
    "voice": "second",
    "start": 918.63,
    "end": 923.65,
@@ -2026,7 +2156,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l202",
+   "id": "l198",
    "voice": "main",
    "start": 924.0,
    "end": 927.14,
@@ -2035,7 +2165,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l203",
+   "id": "l199",
    "voice": "main",
    "start": 927.49,
    "end": 930.51,
@@ -2044,7 +2174,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l204",
+   "id": "l200",
    "voice": "second",
    "start": 930.86,
    "end": 936.81,
@@ -2053,142 +2183,118 @@
    "basis": "opinion"
   },
   {
-   "id": "l205",
+   "id": "l201",
    "voice": "second",
-   "start": 938.07,
-   "end": 941.67,
-   "text": "Two teams, and not one defeat between them at this World Cup.",
-   "caption": "Two teams, and not one defeat between them at this World Cup.",
-   "basis": "sourced"
+   "start": 940.01,
+   "end": 943.61,
+   "text": "Cambal is still running. I do not know where he gets it from.",
+   "caption": "Cambal is still running. I do not know where he gets it from.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l202",
+   "voice": "second",
+   "start": 945.0,
+   "end": 948.37,
+   "text": "Do you stick or do you twist? I would not like to choose.",
+   "caption": "Do you stick or do you twist? I would not like to choose.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l203",
+   "voice": "main",
+   "start": 950.18,
+   "end": 953.88,
+   "text": "Krcil lets it run across him. Now he can see the whole pitch.",
+   "caption": "Krcil lets it run across him. Now he can see the whole pitch.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l204",
+   "voice": "main",
+   "start": 954.18,
+   "end": 957.6,
+   "text": "Nice idea. Puc lets it run through his legs for Nejedly.",
+   "caption": "Nice idea. Puc lets it run through his legs for Nejedly.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l205",
+   "voice": "main",
+   "start": 957.9,
+   "end": 961.1,
+   "text": "And Monzeglio says no thanks, and thumps it upfield.",
+   "caption": "And Monzeglio says no thanks, and thumps it upfield.",
+   "basis": "simulated"
   },
   {
    "id": "l206",
-   "voice": "main",
-   "start": 944.38,
-   "end": 947.74,
-   "text": "Italy have numbers back, and Allemandi starts them off.",
-   "caption": "Italy have numbers back, and Allemandi starts them off.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 961.4,
+   "end": 967.0,
+   "text": "Czechoslovakia are passing it well, but they are passing it in front of Italy, not behind them.",
+   "caption": "Czechoslovakia are passing it well, but they are passing it in front of Italy, not behind them.",
+   "basis": "opinion"
   },
   {
    "id": "l207",
    "voice": "main",
-   "start": 948.04,
-   "end": 950.1,
-   "text": "Italy have five men forward now.",
-   "caption": "Italy have five men forward now.",
-   "basis": "simulated"
+   "start": 969.7,
+   "end": 973.69,
+   "text": "Ferraris IV bends one round the corner, into the path of Schiavio.",
+   "caption": "Ferraris IV bends one round the corner, into the path of Schiavio.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Ferraris IV",
+   "team": "ITA"
   },
   {
    "id": "l208",
    "voice": "main",
-   "start": 950.4,
-   "end": 953.82,
-   "text": "Too close to Ctyroky, and he does not need asking twice.",
-   "caption": "Too close to Ctyroky, and he does not need asking twice.",
+   "start": 973.99,
+   "end": 976.9,
+   "text": "He waits too long, and Ctyroky closes the door.",
+   "caption": "He waits too long, and Ctyroky closes the door.",
    "basis": "simulated"
   },
   {
    "id": "l209",
-   "voice": "main",
-   "start": 956.51,
-   "end": 958.91,
-   "text": "Planicka, to Ctyroky, to Cambal. Easy.",
-   "caption": "Planicka, to Ctyroky, to Cambal. Easy.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 977.2,
+   "end": 980.85,
+   "text": "You start with eleven and you finish with whoever can stand up.",
+   "caption": "You start with eleven and you finish with whoever can stand up.",
+   "basis": "opinion"
   },
   {
    "id": "l210",
    "voice": "main",
-   "start": 959.21,
-   "end": 963.14,
-   "text": "Allemandi sticks to him like chewing gum, and wins it in the end.",
-   "caption": "Allemandi sticks to him like chewing gum, and wins it in the end.",
-   "basis": "simulated"
+   "start": 985.19,
+   "end": 988.5,
+   "text": "Italy have scored ten on the way here, and let in two.",
+   "caption": "Italy have scored ten on the way here, and let in two.",
+   "basis": "sourced"
   },
   {
    "id": "l211",
    "voice": "second",
-   "start": 963.44,
-   "end": 967.67,
-   "text": "I like how Cambal always knows where he is going before the ball arrives.",
-   "caption": "I like how Cambal always knows where he is going before the ball arrives.",
+   "start": 991.89,
+   "end": 994.69,
+   "text": "Whoever scores next may not have to score again.",
+   "caption": "Whoever scores next may not have to score again.",
    "basis": "opinion"
   },
   {
    "id": "l212",
-   "voice": "main",
-   "start": 969.78,
-   "end": 972.29,
-   "text": "On the ball now, Monzeglio, in no hurry.",
-   "caption": "On the ball now, Monzeglio, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l213",
-   "voice": "main",
-   "start": 972.59,
-   "end": 975.96,
-   "text": "Ferrari stops, and starts, and he is half a yard clear.",
-   "caption": "Ferrari stops, and starts, and he is half a yard clear.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l214",
-   "voice": "main",
-   "start": 976.26,
-   "end": 979.34,
-   "text": "And Ctyroky says no thanks, and thumps it upfield.",
-   "caption": "And Ctyroky says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l215",
    "voice": "second",
-   "start": 979.64,
-   "end": 982.95,
-   "text": "You can hear them breathing from up here. Well, almost.",
-   "caption": "You can hear them breathing from up here. Well, almost.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l216",
-   "voice": "main",
-   "start": 985.66,
-   "end": 988.86,
-   "text": "Czechoslovakia have it, and Cambal wants it to feet.",
-   "caption": "Czechoslovakia have it, and Cambal wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l217",
-   "voice": "main",
-   "start": 989.16,
-   "end": 992.12,
-   "text": "Turned away by Allemandi, and Italy can breathe.",
-   "caption": "Turned away by Allemandi, and Italy can breathe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l218",
-   "voice": "second",
-   "start": 992.42,
-   "end": 995.28,
+   "start": 997.64,
+   "end": 1000.5,
    "text": "Nobody wants to be the man who makes the mistake.",
    "caption": "Nobody wants to be the man who makes the mistake.",
    "basis": "opinion"
   },
   {
-   "id": "l219",
-   "voice": "second",
-   "start": 997.66,
-   "end": 1000.46,
-   "text": "This is where the big players put their hand up.",
-   "caption": "This is where the big players put their hand up.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l220",
+   "id": "l213",
    "voice": "main",
    "start": 1005.49,
    "end": 1009.77,
@@ -2197,7 +2303,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l221",
+   "id": "l214",
    "voice": "main",
    "start": 1010.12,
    "end": 1015.64,
@@ -2206,97 +2312,116 @@
    "basis": "sourced"
   },
   {
-   "id": "l222",
+   "id": "l215",
    "voice": "main",
-   "start": 1019.92,
-   "end": 1023.0,
-   "text": "A clever little pass inside, and Meazza is moving.",
-   "caption": "A clever little pass inside, and Meazza is moving.",
+   "start": 1019.74,
+   "end": 1023.51,
+   "text": "Straight out of Bertolini's feet, and Krcil is up and running.",
+   "caption": "Straight out of Bertolini's feet, and Krcil is up and running.",
    "basis": "simulated"
   },
   {
-   "id": "l223",
+   "id": "l216",
    "voice": "main",
-   "start": 1023.3,
-   "end": 1026.55,
-   "text": "Taken off him by Krcil, and Italy are caught upfield.",
-   "caption": "Taken off him by Krcil, and Italy are caught upfield.",
-   "basis": "simulated"
+   "start": 1023.81,
+   "end": 1026.94,
+   "text": "Around the edge of the area now, Kostalek to Krcil.",
+   "caption": "Around the edge of the area now, Kostalek to Krcil.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Kostalek",
+   "team": "TCH"
   },
   {
-   "id": "l224",
-   "voice": "second",
-   "start": 1026.85,
-   "end": 1030.62,
-   "text": "Bertolini is still running. I do not know where he gets it from.",
-   "caption": "Bertolini is still running. I do not know where he gets it from.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l225",
+   "id": "l217",
    "voice": "main",
-   "start": 1033.25,
-   "end": 1036.21,
-   "text": "Collected by Zenisek, just outside his own area.",
-   "caption": "Collected by Zenisek, just outside his own area.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l226",
-   "voice": "main",
-   "start": 1036.51,
-   "end": 1039.37,
-   "text": "Puc hugs the line, and the ball sticks to him.",
-   "caption": "Puc hugs the line, and the ball sticks to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l227",
-   "voice": "main",
-   "start": 1039.67,
-   "end": 1041.95,
-   "text": "But Monzeglio reads it and steps in.",
-   "caption": "But Monzeglio reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l228",
-   "voice": "main",
-   "start": 1047.29,
-   "end": 1050.77,
-   "text": "Italy beat Austria in the semi-final, by one goal to nil.",
-   "caption": "Italy beat Austria in the semi-final, by one goal to nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l229",
-   "voice": "main",
-   "start": 1053.44,
-   "end": 1055.67,
-   "text": "One-two between Monti and Schiavio.",
-   "caption": "One-two between Monti and Schiavio.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l230",
-   "voice": "main",
-   "start": 1055.97,
-   "end": 1059.22,
+   "start": 1027.24,
+   "end": 1030.49,
    "text": "That one is for nobody. It rolls all the way through.",
    "caption": "That one is for nobody. It rolls all the way through.",
    "basis": "simulated"
   },
   {
-   "id": "l231",
+   "id": "l218",
    "voice": "second",
-   "start": 1059.52,
-   "end": 1063.11,
-   "text": "That is a tired pass. They all count, though, tired or not.",
-   "caption": "That is a tired pass. They all count, though, tired or not.",
+   "start": 1030.79,
+   "end": 1033.08,
+   "text": "Sobotka just needs one to drop for him.",
+   "caption": "Sobotka just needs one to drop for him.",
    "basis": "opinion"
   },
   {
-   "id": "l232",
+   "id": "l219",
+   "voice": "main",
+   "start": 1034.8,
+   "end": 1037.6,
+   "text": "Guaita comes short, lays it off to Bertolini.",
+   "caption": "Guaita comes short, lays it off to Bertolini.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Guaita",
+   "team": "ITA"
+  },
+  {
+   "id": "l220",
+   "voice": "main",
+   "start": 1037.9,
+   "end": 1041.88,
+   "text": "It is a little bit in front of Guaita, and a little bit is enough.",
+   "caption": "It is a little bit in front of Guaita, and a little bit is enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l221",
+   "voice": "second",
+   "start": 1042.18,
+   "end": 1046.13,
+   "text": "You do not run to the ball in extra time. You hope it comes to you.",
+   "caption": "You do not run to the ball in extra time. You hope it comes to you.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l222",
+   "voice": "main",
+   "start": 1048.02,
+   "end": 1050.93,
+   "text": "Zenisek stretches, reaches it, and keeps it in.",
+   "caption": "Zenisek stretches, reaches it, and keeps it in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l223",
+   "voice": "main",
+   "start": 1051.23,
+   "end": 1053.57,
+   "text": "Inside to Cambal. Outside to Nejedly.",
+   "caption": "Inside to Cambal. Outside to Nejedly.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l224",
+   "voice": "main",
+   "start": 1053.87,
+   "end": 1056.95,
+   "text": "And Allemandi waits, waits, and takes it from him.",
+   "caption": "And Allemandi waits, waits, and takes it from him.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Allemandi",
+   "team": "ITA"
+  },
+  {
+   "id": "l225",
+   "voice": "second",
+   "start": 1057.25,
+   "end": 1060.79,
+   "text": "Socks down, shirts out. That is what extra time looks like.",
+   "caption": "Socks down, shirts out. That is what extra time looks like.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l226",
    "voice": "main",
    "start": 1065.05,
    "end": 1066.94,
@@ -2305,7 +2430,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l233",
+   "id": "l227",
    "voice": "main",
    "start": 1067.69,
    "end": 1071.96,
@@ -2314,7 +2439,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l234",
+   "id": "l228",
    "voice": "second",
    "start": 1072.31,
    "end": 1077.85,
@@ -2323,7 +2448,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l235",
+   "id": "l229",
    "voice": "main",
    "start": 1078.2,
    "end": 1082.3,
@@ -2332,7 +2457,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l236",
+   "id": "l230",
    "voice": "second",
    "start": 1082.65,
    "end": 1086.7,
@@ -2341,151 +2466,161 @@
    "basis": "opinion"
   },
   {
-   "id": "l237",
+   "id": "l231",
+   "voice": "second",
+   "start": 1089.83,
+   "end": 1093.43,
+   "text": "That is a tired pass. They all count, though, tired or not.",
+   "caption": "That is a tired pass. They all count, though, tired or not.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l232",
+   "voice": "second",
+   "start": 1097.29,
+   "end": 1103.4,
+   "text": "To be onside you need two opponents between you and the goal line. The goalkeeper is usually one of them.",
+   "caption": "To be onside you need two opponents between you and the goal line. The goalkeeper is usually one of them.",
+   "basis": "sourced",
+   "law": "offside_two"
+  },
+  {
+   "id": "l233",
+   "voice": "second",
+   "start": 1106.82,
+   "end": 1108.59,
+   "text": "Every sprint costs double now.",
+   "caption": "Every sprint costs double now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l234",
    "voice": "main",
-   "start": 1090.28,
-   "end": 1091.88,
-   "text": "Krcil slows it all down.",
-   "caption": "Krcil slows it all down.",
+   "start": 1110.26,
+   "end": 1113.34,
+   "text": "A clever little pass inside, and Guaita is moving.",
+   "caption": "A clever little pass inside, and Guaita is moving.",
    "basis": "simulated"
+  },
+  {
+   "id": "l235",
+   "voice": "main",
+   "start": 1113.64,
+   "end": 1117.68,
+   "text": "Ctyroky stays on his feet, waits for it, and then puts his foot in.",
+   "caption": "Ctyroky stays on his feet, waits for it, and then puts his foot in.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Ctyroky",
+   "team": "TCH"
+  },
+  {
+   "id": "l236",
+   "voice": "second",
+   "start": 1117.98,
+   "end": 1121.41,
+   "text": "Italy will keep it in the corner all night if you let them.",
+   "caption": "Italy will keep it in the corner all night if you let them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l237",
+   "voice": "second",
+   "start": 1123.95,
+   "end": 1128.06,
+   "text": "Planicka is a long way off his line. I hope he knows what he is doing.",
+   "caption": "Planicka is a long way off his line. I hope he knows what he is doing.",
+   "basis": "opinion"
   },
   {
    "id": "l238",
    "voice": "main",
-   "start": 1092.18,
-   "end": 1095.43,
-   "text": "A little chip from Krcil, down the side of Monzeglio.",
-   "caption": "A little chip from Krcil, down the side of Monzeglio.",
-   "basis": "simulated"
+   "start": 1128.36,
+   "end": 1131.21,
+   "text": "A header from Zenisek, and it drops for Krcil.",
+   "caption": "A header from Zenisek, and it drops for Krcil.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Zenisek",
+   "team": "TCH"
   },
   {
    "id": "l239",
    "voice": "main",
-   "start": 1095.73,
-   "end": 1099.95,
-   "text": "Junek slips just as he goes to cross it, and Italy are out of trouble.",
-   "caption": "Junek slips just as he goes to cross it, and Italy are out of trouble.",
-   "basis": "simulated"
+   "start": 1131.51,
+   "end": 1135.44,
+   "text": "Allemandi sticks to him like chewing gum, and wins it in the end.",
+   "caption": "Allemandi sticks to him like chewing gum, and wins it in the end.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Allemandi",
+   "team": "ITA"
   },
   {
    "id": "l240",
-   "voice": "second",
-   "start": 1100.25,
-   "end": 1104.76,
-   "text": "When that ball gets wet it weighs a lot more. Ask anybody who has to head it.",
-   "caption": "When that ball gets wet it weighs a lot more. Ask anybody who has to head it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1137.48,
+   "end": 1139.6,
+   "text": "Allemandi, on the ball for Italy.",
+   "caption": "Allemandi, on the ball for Italy.",
+   "basis": "simulated"
   },
   {
    "id": "l241",
    "voice": "main",
-   "start": 1107.21,
-   "end": 1109.78,
-   "text": "Schiavio down the line now, at full pace.",
-   "caption": "Schiavio down the line now, at full pace.",
+   "start": 1139.9,
+   "end": 1142.63,
+   "text": "The gap was there. It is not there any more.",
+   "caption": "The gap was there. It is not there any more.",
    "basis": "simulated"
   },
   {
    "id": "l242",
-   "voice": "main",
-   "start": 1110.08,
-   "end": 1113.22,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1142.93,
+   "end": 1145.96,
+   "text": "Every pass sideways is a few more seconds for Italy.",
+   "caption": "Every pass sideways is a few more seconds for Italy.",
+   "basis": "opinion"
   },
   {
    "id": "l243",
-   "voice": "second",
-   "start": 1113.52,
-   "end": 1117.63,
-   "text": "You want Guaita running at people, not standing with his back to goal.",
-   "caption": "You want Guaita running at people, not standing with his back to goal.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1147.59,
+   "end": 1150.73,
+   "text": "Czechoslovakia have it, and Krcil wants it to feet.",
+   "caption": "Czechoslovakia have it, and Krcil wants it to feet.",
+   "basis": "simulated"
   },
   {
    "id": "l244",
-   "voice": "second",
-   "start": 1119.87,
-   "end": 1122.79,
-   "text": "Clever. He used his body before he used his foot.",
-   "caption": "Clever. He used his body before he used his foot.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1151.03,
+   "end": 1154.33,
+   "text": "Sobotka goes outside, then inside, then outside again.",
+   "caption": "Sobotka goes outside, then inside, then outside again.",
+   "basis": "simulated"
   },
   {
    "id": "l245",
    "voice": "main",
-   "start": 1123.09,
-   "end": 1126.17,
-   "text": "Kostalek asks for it, and Zenisek gives it to him.",
-   "caption": "Kostalek asks for it, and Zenisek gives it to him.",
+   "start": 1154.63,
+   "end": 1157.43,
+   "text": "The ball skids away from him and out of play.",
+   "caption": "The ball skids away from him and out of play.",
    "basis": "simulated"
   },
   {
    "id": "l246",
-   "voice": "main",
-   "start": 1126.47,
-   "end": 1129.83,
-   "text": "Smothered. Ferraris IV and Allemandi, one on each side.",
-   "caption": "Smothered. Ferraris IV and Allemandi, one on each side.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1160.03,
+   "end": 1162.43,
+   "text": "Whoever has something left will win this.",
+   "caption": "Whoever has something left will win this.",
+   "basis": "opinion"
   },
   {
    "id": "l247",
-   "voice": "second",
-   "start": 1132.19,
-   "end": 1135.84,
-   "text": "It is funny, everybody watches the ball. Watch Monti instead.",
-   "caption": "It is funny, everybody watches the ball. Watch Monti instead.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l248",
-   "voice": "main",
-   "start": 1138.08,
-   "end": 1141.79,
-   "text": "Kostalek tries to turn, and Bertolini takes it away from him.",
-   "caption": "Kostalek tries to turn, and Bertolini takes it away from him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l249",
-   "voice": "main",
-   "start": 1142.09,
-   "end": 1145.79,
-   "text": "It is bouncing, it is awkward, but Orsi has it under control.",
-   "caption": "It is bouncing, it is awkward, but Orsi has it under control.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l250",
-   "voice": "main",
-   "start": 1146.09,
-   "end": 1150.08,
-   "text": "It is a little bit in front of Guaita, and a little bit is enough.",
-   "caption": "It is a little bit in front of Guaita, and a little bit is enough.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l251",
-   "voice": "second",
-   "start": 1152.1,
-   "end": 1155.19,
-   "text": "Allemandi has got two jobs there, and only two legs.",
-   "caption": "Allemandi has got two jobs there, and only two legs.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l252",
-   "voice": "second",
-   "start": 1157.74,
-   "end": 1160.37,
-   "text": "That is good covering. One goes, one stays.",
-   "caption": "That is good covering. One goes, one stays.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l253",
    "voice": "main",
    "start": 1167.59,
    "end": 1172.71,
@@ -2494,304 +2629,302 @@
    "basis": "sourced"
   },
   {
-   "id": "l254",
+   "id": "l248",
    "voice": "second",
-   "start": 1175.82,
-   "end": 1179.65,
-   "text": "Czechoslovakia play as if they have all afternoon to find the gap.",
-   "caption": "Czechoslovakia play as if they have all afternoon to find the gap.",
+   "start": 1175.95,
+   "end": 1179.27,
+   "text": "This is not about tactics any more. This is about heart.",
+   "caption": "This is not about tactics any more. This is about heart.",
    "basis": "opinion"
   },
   {
-   "id": "l255",
+   "id": "l249",
    "voice": "main",
-   "start": 1181.36,
-   "end": 1183.98,
-   "text": "Kostalek plays it round the corner to Puc.",
-   "caption": "Kostalek plays it round the corner to Puc.",
+   "start": 1179.57,
+   "end": 1182.76,
+   "text": "Sobotka loses it, and Allemandi is there to tidy up.",
+   "caption": "Sobotka loses it, and Allemandi is there to tidy up.",
    "basis": "simulated"
   },
   {
-   "id": "l256",
+   "id": "l250",
    "voice": "main",
-   "start": 1184.28,
-   "end": 1186.85,
-   "text": "Allemandi is not a man to get past twice.",
-   "caption": "Allemandi is not a man to get past twice.",
+   "start": 1183.06,
+   "end": 1185.86,
+   "text": "A touch from Ctyroky, and the danger is over.",
+   "caption": "A touch from Ctyroky, and the danger is over.",
    "basis": "simulated"
   },
   {
-   "id": "l257",
-   "voice": "second",
-   "start": 1187.15,
-   "end": 1191.5,
-   "text": "You need one player who is not nervous. For Czechoslovakia it is Kostalek.",
-   "caption": "You need one player who is not nervous. For Czechoslovakia it is Kostalek.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l258",
+   "id": "l251",
    "voice": "second",
    "start": 1193.36,
-   "end": 1198.45,
-   "text": "To get here, Czechoslovakia had to go past Germany. They did it by three goals to one.",
-   "caption": "To get here, Czechoslovakia had to go past Germany. They did it by three goals to one.",
+   "end": 1198.22,
+   "text": "Czechoslovakia opened this tournament with a win over Romania, by two goals to one.",
+   "caption": "Czechoslovakia opened this tournament with a win over Romania, by two goals to one.",
    "basis": "sourced"
   },
   {
-   "id": "l259",
+   "id": "l252",
+   "voice": "main",
+   "start": 1201.78,
+   "end": 1203.95,
+   "text": "Ctyroky heads it down to Kostalek.",
+   "caption": "Ctyroky heads it down to Kostalek.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Ctyroky",
+   "team": "TCH"
+  },
+  {
+   "id": "l253",
+   "voice": "main",
+   "start": 1204.25,
+   "end": 1207.16,
+   "text": "Kostalek is going to try to do this on his own.",
+   "caption": "Kostalek is going to try to do this on his own.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l254",
+   "voice": "main",
+   "start": 1207.46,
+   "end": 1210.54,
+   "text": "Monzeglio does the simple thing, and does it well.",
+   "caption": "Monzeglio does the simple thing, and does it well.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l255",
    "voice": "second",
-   "start": 1201.47,
-   "end": 1204.84,
-   "text": "Twenty-two tired men, and one ball that never gets tired.",
-   "caption": "Twenty-two tired men, and one ball that never gets tired.",
+   "start": 1213.31,
+   "end": 1218.51,
+   "text": "The first touch from Orsi has been lovely. It gives him a second that others do not have.",
+   "caption": "The first touch from Orsi has been lovely. It gives him a second that others do not have.",
    "basis": "opinion"
   },
   {
-   "id": "l260",
-   "voice": "main",
-   "start": 1205.14,
-   "end": 1207.99,
-   "text": "Combi throws it, flat and quick, to Monzeglio.",
-   "caption": "Combi throws it, flat and quick, to Monzeglio.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l261",
-   "voice": "main",
-   "start": 1208.29,
-   "end": 1211.54,
-   "text": "Zenisek makes himself big, and Italy have to go back.",
-   "caption": "Zenisek makes himself big, and Italy have to go back.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l262",
-   "voice": "main",
-   "start": 1214.06,
-   "end": 1217.25,
-   "text": "Ctyroky brings it out of defence for Czechoslovakia.",
-   "caption": "Ctyroky brings it out of defence for Czechoslovakia.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l263",
-   "voice": "main",
-   "start": 1217.55,
-   "end": 1220.46,
-   "text": "Puc knocks it past Allemandi, and it is a race.",
-   "caption": "Puc knocks it past Allemandi, and it is a race.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l264",
-   "voice": "main",
-   "start": 1220.76,
-   "end": 1224.01,
-   "text": "Allemandi gets his body in the way, and that is that.",
-   "caption": "Allemandi gets his body in the way, and that is that.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l265",
+   "id": "l256",
    "voice": "second",
-   "start": 1226.29,
-   "end": 1228.69,
-   "text": "Whoever has something left will win this.",
-   "caption": "Whoever has something left will win this.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l266",
-   "voice": "main",
-   "start": 1231.23,
-   "end": 1235.33,
-   "text": "Ferraris IV and Krcil, shoulder to shoulder, and Ferraris IV has it.",
-   "caption": "Ferraris IV and Krcil, shoulder to shoulder, and Ferraris IV has it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l267",
-   "voice": "main",
-   "start": 1235.63,
-   "end": 1238.31,
-   "text": "Wide now, to Schiavio, and he has got room.",
-   "caption": "Wide now, to Schiavio, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l268",
-   "voice": "main",
-   "start": 1238.61,
-   "end": 1241.69,
-   "text": "And that is the end of that. Ctyroky, up and away.",
-   "caption": "And that is the end of that. Ctyroky, up and away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l269",
-   "voice": "main",
-   "start": 1243.48,
-   "end": 1247.47,
-   "text": "Cambal with his back to play. He turns, and he is away from Monti.",
-   "caption": "Cambal with his back to play. He turns, and he is away from Monti.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l270",
-   "voice": "main",
-   "start": 1247.77,
-   "end": 1250.05,
-   "text": "Nejedly holds it up, waits for help.",
-   "caption": "Nejedly holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l271",
-   "voice": "main",
-   "start": 1250.35,
-   "end": 1253.15,
-   "text": "Monzeglio is strong, and he shepherds it out.",
-   "caption": "Monzeglio is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l272",
-   "voice": "second",
-   "start": 1253.45,
-   "end": 1256.59,
-   "text": "I think Nejedly is one good touch away from something.",
-   "caption": "I think Nejedly is one good touch away from something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l273",
-   "voice": "second",
-   "start": 1258.06,
-   "end": 1261.71,
-   "text": "Ctyroky is giving Meazza two metres. I would not give him one.",
-   "caption": "Ctyroky is giving Meazza two metres. I would not give him one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l274",
-   "voice": "main",
-   "start": 1264.26,
-   "end": 1267.28,
-   "text": "Monzeglio heads it on, Ferraris IV runs after it.",
-   "caption": "Monzeglio heads it on, Ferraris IV runs after it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l275",
-   "voice": "main",
-   "start": 1267.58,
-   "end": 1271.8,
-   "text": "There were three to choose from, and he picked the one who was marked.",
-   "caption": "There were three to choose from, and he picked the one who was marked.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l276",
-   "voice": "second",
-   "start": 1272.1,
-   "end": 1275.64,
+   "start": 1221.07,
+   "end": 1224.6,
    "text": "They are not leaving Orsi alone again. Two men, every time.",
    "caption": "They are not leaving Orsi alone again. Two men, every time.",
    "basis": "opinion"
   },
   {
-   "id": "l277",
+   "id": "l257",
+   "voice": "second",
+   "start": 1227.69,
+   "end": 1231.18,
+   "text": "One ball into the box, that is all it takes to change this.",
+   "caption": "One ball into the box, that is all it takes to change this.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l258",
    "voice": "main",
-   "start": 1278.52,
-   "end": 1282.17,
-   "text": "Nejedly rolls his foot over it, and Monzeglio does not bite.",
-   "caption": "Nejedly rolls his foot over it, and Monzeglio does not bite.",
+   "start": 1233.91,
+   "end": 1236.31,
+   "text": "Orsi against Ctyroky, one against one.",
+   "caption": "Orsi against Ctyroky, one against one.",
    "basis": "simulated"
+  },
+  {
+   "id": "l259",
+   "voice": "main",
+   "start": 1236.61,
+   "end": 1240.14,
+   "text": "Good covering by Kostalek. That could have been a problem.",
+   "caption": "Good covering by Kostalek. That could have been a problem.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l260",
+   "voice": "second",
+   "start": 1240.44,
+   "end": 1243.41,
+   "text": "Ctyroky has got two jobs there, and only two legs.",
+   "caption": "Ctyroky has got two jobs there, and only two legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l261",
+   "voice": "second",
+   "start": 1246.05,
+   "end": 1248.63,
+   "text": "At this stage every leg on that pitch hurts.",
+   "caption": "At this stage every leg on that pitch hurts.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l262",
+   "voice": "second",
+   "start": 1251.23,
+   "end": 1253.51,
+   "text": "Some of them are running on memory now.",
+   "caption": "Some of them are running on memory now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l263",
+   "voice": "main",
+   "start": 1256.1,
+   "end": 1259.46,
+   "text": "Kostalek has a look round first. Now he wants the ball.",
+   "caption": "Kostalek has a look round first. Now he wants the ball.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Kostalek",
+   "team": "TCH"
+  },
+  {
+   "id": "l264",
+   "voice": "main",
+   "start": 1259.76,
+   "end": 1262.96,
+   "text": "Still Czechoslovakia. Kostalek to Svoboda, and back.",
+   "caption": "Still Czechoslovakia. Kostalek to Svoboda, and back.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Kostalek",
+   "team": "TCH"
+  },
+  {
+   "id": "l265",
+   "voice": "main",
+   "start": 1263.26,
+   "end": 1267.24,
+   "text": "Puc and Svoboda go for the same ball, and neither of them gets it.",
+   "caption": "Puc and Svoboda go for the same ball, and neither of them gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l266",
+   "voice": "main",
+   "start": 1268.94,
+   "end": 1272.13,
+   "text": "Puc chases it back to Combi, who plays it round him.",
+   "caption": "Puc chases it back to Combi, who plays it round him.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Puc",
+   "team": "TCH"
+  },
+  {
+   "id": "l267",
+   "voice": "main",
+   "start": 1272.43,
+   "end": 1275.74,
+   "text": "Ferraris IV switches it, all the way across the pitch.",
+   "caption": "Ferraris IV switches it, all the way across the pitch.",
+   "basis": "simulated",
+   "skill": "pass_long",
+   "player": "Ferraris IV",
+   "team": "ITA"
+  },
+  {
+   "id": "l268",
+   "voice": "main",
+   "start": 1276.04,
+   "end": 1279.29,
+   "text": "Taken off him by Krcil, and Italy are caught upfield.",
+   "caption": "Taken off him by Krcil, and Italy are caught upfield.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Krcil",
+   "team": "TCH"
+  },
+  {
+   "id": "l269",
+   "voice": "main",
+   "start": 1280.89,
+   "end": 1284.65,
+   "text": "Czechoslovakia work it out from the left, Zenisek to Kostalek.",
+   "caption": "Czechoslovakia work it out from the left, Zenisek to Kostalek.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Zenisek",
+   "team": "TCH"
+  },
+  {
+   "id": "l270",
+   "voice": "main",
+   "start": 1284.95,
+   "end": 1287.01,
+   "text": "Kostalek drives forward with it.",
+   "caption": "Kostalek drives forward with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l271",
+   "voice": "main",
+   "start": 1287.31,
+   "end": 1290.16,
+   "text": "Too long. That runs through to the goalkeeper.",
+   "caption": "Too long. That runs through to the goalkeeper.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l272",
+   "voice": "second",
+   "start": 1290.46,
+   "end": 1294.63,
+   "text": "Monti covers for everybody. When one man steps out, he fills the hole.",
+   "caption": "Monti covers for everybody. When one man steps out, he fills the hole.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l273",
+   "voice": "second",
+   "start": 1296.1,
+   "end": 1300.04,
+   "text": "You do not envy Eklind. Every decision, half the ground disagrees.",
+   "caption": "You do not envy Eklind. Every decision, half the ground disagrees.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l274",
+   "voice": "main",
+   "start": 1302.58,
+   "end": 1305.49,
+   "text": "Up in the air, and Bertolini gets above Cambal.",
+   "caption": "Up in the air, and Bertolini gets above Cambal.",
+   "basis": "simulated",
+   "skill": "header"
+  },
+  {
+   "id": "l275",
+   "voice": "main",
+   "start": 1305.79,
+   "end": 1308.87,
+   "text": "Well held up by Ctyroky, until his friends arrive.",
+   "caption": "Well held up by Ctyroky, until his friends arrive.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Ctyroky",
+   "team": "TCH"
+  },
+  {
+   "id": "l276",
+   "voice": "second",
+   "start": 1309.17,
+   "end": 1312.83,
+   "text": "The best pass is often the simple one, played a second sooner.",
+   "caption": "The best pass is often the simple one, played a second sooner.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l277",
+   "voice": "second",
+   "start": 1314.95,
+   "end": 1317.63,
+   "text": "I love that. Head up, no panic, right pass.",
+   "caption": "I love that. Head up, no panic, right pass.",
+   "basis": "opinion"
   },
   {
    "id": "l278",
-   "voice": "main",
-   "start": 1282.47,
-   "end": 1284.7,
-   "text": "Monti slides across and pinches it.",
-   "caption": "Monti slides across and pinches it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l279",
-   "voice": "second",
-   "start": 1285.0,
-   "end": 1288.83,
-   "text": "Good players make time. Kostalek has made himself a whole second.",
-   "caption": "Good players make time. Kostalek has made himself a whole second.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l280",
-   "voice": "main",
-   "start": 1290.82,
-   "end": 1294.36,
-   "text": "Around the edge of the area now, Ferraris IV to Bertolini.",
-   "caption": "Around the edge of the area now, Ferraris IV to Bertolini.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l281",
-   "voice": "main",
-   "start": 1294.66,
-   "end": 1296.72,
-   "text": "And Krcil tracks back to win it.",
-   "caption": "And Krcil tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l282",
-   "voice": "second",
-   "start": 1297.02,
-   "end": 1301.99,
-   "text": "You see how Meazza looks over his shoulder? He knows where Zenisek is, all the time.",
-   "caption": "You see how Meazza looks over his shoulder? He knows where Zenisek is, all the time.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l283",
-   "voice": "main",
-   "start": 1303.58,
-   "end": 1307.85,
-   "text": "Czechoslovakia, patient. Zenisek to Planicka, and out again to Ctyroky.",
-   "caption": "Czechoslovakia, patient. Zenisek to Planicka, and out again to Ctyroky.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l284",
-   "voice": "main",
-   "start": 1308.15,
-   "end": 1311.35,
-   "text": "Junek goes outside, then inside, then outside again.",
-   "caption": "Junek goes outside, then inside, then outside again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l285",
-   "voice": "main",
-   "start": 1311.65,
-   "end": 1314.44,
-   "text": "Not this time. Ferraris IV gets back in time.",
-   "caption": "Not this time. Ferraris IV gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l286",
-   "voice": "second",
-   "start": 1314.74,
-   "end": 1317.83,
-   "text": "Czechoslovakia need more people in front of the ball.",
-   "caption": "Czechoslovakia need more people in front of the ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l287",
    "voice": "main",
    "start": 1323.66,
    "end": 1325.32,
@@ -2800,7 +2933,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l288",
+   "id": "l279",
    "voice": "main",
    "start": 1325.67,
    "end": 1330.17,
@@ -2809,7 +2942,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l289",
+   "id": "l280",
    "voice": "second",
    "start": 1330.52,
    "end": 1333.61,
@@ -2818,7 +2951,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l290",
+   "id": "l281",
    "voice": "main",
    "start": 1333.96,
    "end": 1336.75,
@@ -2827,7 +2960,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l291",
+   "id": "l282",
    "voice": "main",
    "start": 1337.9,
    "end": 1340.41,
@@ -2836,7 +2969,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l292",
+   "id": "l283",
    "voice": "main",
    "start": 1340.76,
    "end": 1344.36,
@@ -2845,7 +2978,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l293",
+   "id": "l284",
    "voice": "main",
    "start": 1344.71,
    "end": 1349.09,
@@ -2854,7 +2987,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l294",
+   "id": "l285",
    "voice": "second",
    "start": 1349.44,
    "end": 1354.7,
@@ -2863,7 +2996,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l295",
+   "id": "l286",
    "voice": "main",
    "start": 1355.05,
    "end": 1358.64,

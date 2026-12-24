@@ -107,6 +107,62 @@ ok("no line is shared by more than 7 videos", len(top[1]) <= 7, f"most: {len(top
 share = total["simulated"] / sum(total.values())
 ok("simulated passing stays under 45% of the lines", share < 0.45, f"{share:.0%} of {sum(total.values())}")
 
+# skills: the motion is measured, the catalogue and the scripts agree with it
+from multiprocessing import get_context
+
+from engine import laws, skills
+
+F = {n: m.faults() for n, m in skills.MOVES.items()}
+weak = [(n, k, round(v[k], 3)) for n, v in F.items() for k, top in dict(short=0.05, slide=0.02, gap=0.06).items() if v[k] > top] + [(n, "in the grass", round(v["low"], 3)) for n, v in F.items() if v["low"] < -0.035]
+ok(f"{len(F)} skills move cleanly: feet reach the ground, standing feet do not slide, the ball is where the body plays it", not weak, str(weak) if weak else f"worst slide {max(v['slide'] for v in F.values()) * 100:.1f} cm, worst ball gap {max(v['gap'] for v in F.values()) * 100:.1f} cm")
+
+
+def run_in(n):
+    return n, skills.Actor(0, 9, [(0, 0, 0), (1.6, 7, 0), (6.5, 20, 3)], [(1.6, n)]).faults()
+
+
+with get_context("fork").Pool(min(4, os.cpu_count())) as pool:
+    J = dict(pool.map(run_in, list(F)))
+weak = [(n, {k: round(x) for k, x in v.items()}) for n, v in J.items() if v["speed"] > 10 or v["jump"] > 30]
+A = skills.Actor(0, 9, [(0, 0, 0), (1.5, 8, 0), (4.6, 18, 2), (7.6, 30, 4)], [(1.5, "first_touch"), (4.2, "step_over"), (6.9, "shot_power")]).faults()
+far = skills.Actor(0, 9, [(0, 0, 0), (1.5, 8, 0), (3, 26, 0)], [(1.4, "first_touch")]).faults()
+ok("a player runs into and out of every skill without a jump, and an impossible run is caught", not weak and A["speed"] < 10 and A["jump"] < 30 and far["speed"] > 12, str(weak[:6]) if weak else f"fastest hand or foot {max(v['jump'] for v in J.values()):.0f} m/s")
+CAT = json.load(open(f"{ROOT}/data/skills.json", encoding="utf8"))
+SK = {q["id"]: q for q in CAT["skills"]}
+ok("skill catalogue matches the engine, 7 positions", set(SK) == set(skills.MOVES) and len(CAT["positions"]) == 7 and all(set(p["skills"]) <= set(SK) for p in CAT["positions"]) and all(q["source"] for q in SK.values() if q.get("signature")))
+D = {f["year"]: json.load(open(f"{ROOT}/matches/{f['year']}/script.json", encoding="utf8")) for f in FIN}
+weak, cued = [], 0
+for y, d in D.items():
+    for g in [x for x in d["events"] if x["type"] == "goal"]:
+        for k in g.get("skill") or ["missing"]:
+            if k not in SK or SK[k].get("from", 0) > y or (SK[k].get("signature") and "chipped penalty" not in g["technique"]): weak.append((y, g["player"], k))
+        if ("left-foot" in g["technique"]) != (g.get("foot") == "L"): weak.append((y, g["player"], "wrong foot"))
+    for l in d["lines"]:
+        k = l.get("skill"); cued += bool(k)
+        if k and (k not in SK or SK[k].get("signature") or l["basis"] != "simulated"): weak.append((y, l["text"], k))
+        if l.get("player") and l["player"] not in l["text"]: weak.append((y, l["text"], l["player"]))
+ok("every goal has its skill; no famous trick is given to a real player without a record", not weak, str(weak[:6]) if weak else f"{cued} lines with a skill")
+
+# laws: right for the year, sourced, spoken, and the positions the engine offers are legal
+weak = [r["id"] for r in laws.LAWS.values() if not r["source"].startswith("http") or not 1930 <= r["from"] <= r["to"] <= 2026 or any(a < r["from"] or b > r["to"] for a, b, _, _ in r["say"])]
+for y, d in D.items():
+    said = [l for l in d["lines"] if l.get("law")]
+    if len(said) < 3: weak.append((y, "fewer than three laws"))
+    weak += [(y, l["law"]) for l in said if not laws.applies(l["law"], y) or not any(a <= y <= b and t == l["text"] for a, b, _, t in laws.LAWS[l["law"]]["say"])]
+    for x in d["events"]:
+        if x.get("signal") and x["signal"] not in laws.SIGNALS: weak.append((y, x["signal"]))
+        if y < 1970 and x.get("signal") in ("yellow_card", "red_card", "flag_substitution"): weak.append((y, "too early", x["signal"]))
+    for t in LU[str(y)]:  # one more for the goalkeeper in 1994, one more for a concussion in 2022
+        if len(t["subs"]) > laws.subs_allowed(y, next(f for f in FIN if f["year"] == y)["extra_time"]) + (y == 1994) + (y == 2022): weak.append((y, t["team"], len(t["subs"]), "substitutes"))
+ok(f"{len(laws.LAWS)} laws with a source, spoken only in the years they applied; cards and substitutes fit the year", not weak, str(weak[:6]) if weak else "")
+k0, w0, p0 = laws.kick_off(), laws.wall((29, -7), 4), laws.penalty()
+legal = not (laws.faults("kick_off", *k0) + laws.faults("free_kick", *w0) + laws.faults("penalty", *p0))
+move1 = lambda L, i, x: [(s, n, x if j == i else a, b) for j, (s, n, a, b) in enumerate(L)]
+caught = laws.faults("kick_off", move1(k0[0], 4, 5), k0[1]) and laws.faults("free_kick", move1(w0[0], 2, 31), w0[1]) and laws.faults("penalty", move1(p0[0], 3, 40), p0[1]) and laws.faults("penalty", move1(p0[0], 1, 50), p0[1])
+ok("kick-off, wall and penalty positions are legal, and wrong ones are caught", legal and bool(caught))
+B = [51, 34, 30]
+ok("offside: level is off until 1990 and on from 1994, own half and behind the ball are on", laws.offside(34, B, 20, 1966) and not laws.offside(34, B, 20, 2018) and laws.offside(36, B, 20, 2018) and not laws.offside(36, B, 37, 2018) and not laws.offside(-1, [51, -5], -20, 2018))
+
 # sounds
 import soundfile as sf
 

@@ -1,0 +1,834 @@
+[
+ {
+  "id": "offside_two",
+  "vi": "Việt vị: phải còn hai đối thủ",
+  "from": 1930,
+  "to": 2026,
+  "changed": 1925,
+  "title": "Offside",
+  "card": "Two opponents must be between you and the goal line. The goalkeeper usually counts as one.",
+  "scene": "offside",
+  "say": [
+   [
+    1930,
+    2026,
+    "s",
+    "To be onside you need two opponents between you and the goal line. The goalkeeper is usually one of them."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+ },
+ {
+  "id": "offside_level_old",
+  "vi": "Ngang hàng vẫn việt vị",
+  "from": 1930,
+  "to": 1990,
+  "changed": 1925,
+  "title": "Level is offside",
+  "card": "Until 1990 a forward level with the second last opponent was offside.",
+  "scene": "offside",
+  "say": [
+   [
+    1950,
+    1986,
+    "m",
+    "A word about offside. If the forward is level with the second last man, he is off. Level is not good enough."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+ },
+ {
+  "id": "offside_level",
+  "vi": "Ngang hàng là không việt vị",
+  "from": 1994,
+  "to": 2026,
+  "changed": 1990,
+  "title": "Level is onside",
+  "card": "A forward level with the second last opponent is onside. Changed in 1990.",
+  "scene": "offside",
+  "say": [
+   [
+    1994,
+    2026,
+    "m",
+    "If a forward is level with the second last defender, he is onside. It has been that way since nineteen ninety."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+ },
+ {
+  "id": "offside_own_half",
+  "vi": "Không việt vị ở sân nhà",
+  "from": 1930,
+  "to": 2026,
+  "changed": 1907,
+  "title": "Your own half",
+  "card": "You cannot be offside in your own half.",
+  "scene": "kickoff",
+  "say": [
+   [
+    1930,
+    2026,
+    "s",
+    "You can never be offside in your own half. That is why some forwards wait right on the halfway line."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+ },
+ {
+  "id": "offside_throw",
+  "vi": "Ném biên không việt vị",
+  "from": 1930,
+  "to": 2026,
+  "changed": 1920,
+  "title": "Throw-ins",
+  "card": "You cannot be offside from a throw-in.",
+  "scene": "signal:flag_throw_in",
+  "say": [
+   [
+    1930,
+    2026,
+    "s",
+    "Not everybody knows this one. You cannot be offside from a throw-in."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+ },
+ {
+  "id": "throw_in",
+  "vi": "Cách ném biên",
+  "from": 1930,
+  "to": 2026,
+  "changed": null,
+  "title": "The throw-in",
+  "card": "Both hands, from behind the head, both feet on the ground.",
+  "scene": "signal:flag_throw_in",
+  "say": [
+   [
+    1994,
+    2026,
+    "s",
+    "A proper throw-in needs both hands, from behind the head, and both feet on the ground."
+   ]
+  ],
+  "source": "https://downloads.theifab.com/downloads/laws-of-the-game-202627-double-pages?l=en"
+ },
+ {
+  "id": "corner_goal",
+  "vi": "Phạt góc vào thẳng vẫn tính",
+  "from": 1930,
+  "to": 2026,
+  "changed": 1924,
+  "title": "Straight in",
+  "card": "A corner may go straight into the net, and it counts.",
+  "scene": "signal:corner",
+  "say": [
+   [
+    1930,
+    2026,
+    "m",
+    "A corner may go straight into the net, by the way, and it counts. It has done since nineteen twenty-four."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+ },
+ {
+  "id": "whole_ball",
+  "vi": "Cả quả bóng qua cả vạch",
+  "from": 1930,
+  "to": 2026,
+  "changed": null,
+  "title": "Over the line",
+  "card": "The whole ball must cross the whole line.",
+  "scene": "signal:goal",
+  "say": [
+   [
+    1930,
+    2026,
+    "s",
+    "The whole of the ball has to be over the whole of the line. Half a ball is no goal at all."
+   ]
+  ],
+  "source": "https://downloads.theifab.com/downloads/laws-of-the-game-202627-double-pages?l=en"
+ },
+ {
+  "id": "ten_yards",
+  "vi": "Hàng rào cách 9,15 mét",
+  "from": 1930,
+  "to": 2026,
+  "changed": null,
+  "title": "Ten yards",
+  "card": "At a free kick the wall stands 9.15 metres from the ball.",
+  "scene": "wall",
+  "say": [
+   [
+    1950,
+    2026,
+    "m",
+    "At a free kick, the other side must stand ten yards away. That is a little over nine metres."
+   ]
+  ],
+  "source": "https://downloads.theifab.com/downloads/laws-of-the-game-202627-double-pages?l=en"
+ },
+ {
+  "id": "advantage",
+  "vi": "Phép lợi thế",
+  "from": 1930,
+  "to": 2026,
+  "changed": null,
+  "title": "Advantage",
+  "card": "The referee may let play go on when a stop would help the side that broke the law.",
+  "scene": "signal:advantage",
+  "say": [
+   [
+    1950,
+    2026,
+    "s",
+    "A good referee knows when to let it go. If a stop only helps the side that did wrong, he can play the advantage."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+ },
+ {
+  "id": "keeper_hands",
+  "vi": "Thủ môn chỉ dùng tay trong vùng cấm",
+  "from": 1930,
+  "to": 2026,
+  "changed": 1912,
+  "title": "The goalkeeper's hands",
+  "card": "The goalkeeper may handle the ball only inside his own penalty area.",
+  "scene": "penalty",
+  "say": [
+   [
+    1930,
+    2026,
+    "m",
+    "The goalkeeper may use his hands only in his own penalty area. One step outside, and he is the same as anybody else."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+ },
+ {
+  "id": "penalty_setup",
+  "vi": "Đá phạt đền",
+  "from": 1930,
+  "to": 2026,
+  "changed": null,
+  "title": "The penalty kick",
+  "card": "Eleven metres. Only the taker and the goalkeeper. Everybody else outside the area.",
+  "scene": "penalty",
+  "say": [
+   [
+    1950,
+    2026,
+    "s",
+    "The penalty spot is twelve yards out, eleven metres. It sounds close, until it is you standing there."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+ },
+ {
+  "id": "penalty_keeper_still",
+  "vi": "Thủ môn đứng yên trên vạch",
+  "from": 1930,
+  "to": 1994,
+  "changed": 1930,
+  "title": "The goalkeeper stays still",
+  "card": "On a penalty the goalkeeper stands on his line and may not move his feet before the kick.",
+  "scene": "penalty",
+  "say": [
+   [
+    1950,
+    1994,
+    "m",
+    "At a penalty, the goalkeeper has to stand on his line, and he may not move his feet until the ball is kicked."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+ },
+ {
+  "id": "penalty_keeper_side",
+  "vi": "Thủ môn được di chuyển ngang",
+  "from": 1998,
+  "to": 2018,
+  "changed": 1997,
+  "title": "The goalkeeper may move",
+  "card": "On a penalty the goalkeeper may move along his line, not off it. Changed in 1997.",
+  "scene": "penalty",
+  "say": [
+   [
+    1998,
+    2018,
+    "m",
+    "At a penalty, the goalkeeper may move along his line now, left or right. He may not come off it."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+ },
+ {
+  "id": "penalty_keeper_foot",
+  "vi": "Thủ môn giữ một chân trên vạch",
+  "from": 2022,
+  "to": 2026,
+  "changed": 2019,
+  "title": "One foot on the line",
+  "card": "When a penalty is kicked, part of one foot must be on or behind the line. Changed in 2019.",
+  "scene": "penalty",
+  "say": [
+   [
+    2022,
+    2026,
+    "m",
+    "At a penalty, the goalkeeper needs at least part of one foot on his line, or behind it, when the ball is kicked."
+   ]
+  ],
+  "source": "https://downloads.theifab.com/downloads/laws-of-the-game-202627-double-pages?l=en"
+ },
+ {
+  "id": "penalty_arc",
+  "vi": "Vòng cung ngoài vùng cấm",
+  "from": 1938,
+  "to": 2026,
+  "changed": 1937,
+  "title": "The arc",
+  "card": "The arc keeps every player 9.15 metres from the penalty spot. Added in 1937.",
+  "scene": "penalty",
+  "say": [
+   [
+    1938,
+    1938,
+    "s",
+    "See the curved line on the edge of the penalty area? That is new. It came in only last year, and it keeps everybody ten yards from a penalty."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+ },
+ {
+  "id": "no_arc",
+  "vi": "Chưa có vòng cung",
+  "from": 1930,
+  "to": 1934,
+  "changed": null,
+  "title": "No arc yet",
+  "card": "The curved line on the edge of the penalty area was added in 1937.",
+  "scene": "penalty",
+  "say": [
+   [
+    1934,
+    1934,
+    "s",
+    "Look at the edge of the penalty area. There is no curved line there. That will not be painted until nineteen thirty-seven."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Penalty_kick_(association_football)"
+ },
+ {
+  "id": "no_subs",
+  "vi": "Không được thay người",
+  "from": 1930,
+  "to": 1966,
+  "changed": null,
+  "title": "No substitutes",
+  "card": "The World Cup had no substitutes before 1970.",
+  "scene": "signal:play_on",
+  "say": [
+   [
+    1930,
+    1930,
+    "m",
+    "There are no substitutes in this World Cup. If a man is hurt, his team must go on without him."
+   ],
+   [
+    1958,
+    1958,
+    "m",
+    "The laws have a line about substitutes this year, for the first time. But there are none in the World Cup. The eleven who start have to finish."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Substitute_(association_football)"
+ },
+ {
+  "id": "no_cards",
+  "vi": "Chưa có thẻ",
+  "from": 1930,
+  "to": 1966,
+  "changed": null,
+  "title": "No cards yet",
+  "card": "Yellow and red cards were first used at the 1970 World Cup.",
+  "scene": "signal:book",
+  "say": [
+   [
+    1966,
+    1966,
+    "m",
+    "The referee has no cards in his pocket. Yellow and red will only arrive at the next World Cup."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Penalty_card"
+ },
+ {
+  "id": "cards_subs_1970",
+  "vi": "Thẻ và thay người lần đầu",
+  "from": 1970,
+  "to": 1970,
+  "changed": 1970,
+  "title": "New in 1970",
+  "card": "Yellow cards, red cards and two substitutes for each team.",
+  "scene": "signal:yellow_card",
+  "say": [
+   [
+    1970,
+    1970,
+    "m",
+    "Two things are new at this World Cup. The referee has yellow and red cards, and each team may use two substitutes."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+ },
+ {
+  "id": "two_subs",
+  "vi": "Hai quyền thay người",
+  "from": 1970,
+  "to": 1990,
+  "changed": 1970,
+  "title": "Two substitutes",
+  "card": "Each team may make two changes.",
+  "scene": "signal:flag_substitution",
+  "say": [
+   [
+    1974,
+    1974,
+    "s",
+    "Two substitutes each, and that is all. If you spend them early, you had better hope that nobody gets hurt."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Laws_of_the_Game_(association_football)"
+ },
+ {
+  "id": "subs_1994",
+  "vi": "Hai người, thêm thủ môn",
+  "from": 1994,
+  "to": 1994,
+  "changed": 1994,
+  "title": "Two and a goalkeeper",
+  "card": "Two substitutions, plus one for the goalkeeper.",
+  "scene": "signal:flag_substitution",
+  "say": [
+   [
+    1994,
+    1994,
+    "s",
+    "Each team has two substitutes today, and a third one, but only for the goalkeeper."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_final"
+ },
+ {
+  "id": "three_subs",
+  "vi": "Ba quyền thay người",
+  "from": 1998,
+  "to": 2014,
+  "changed": 1998,
+  "title": "Three substitutes",
+  "card": "Each team may make three changes.",
+  "scene": "signal:flag_substitution",
+  "say": [],
+  "source": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_final"
+ },
+ {
+  "id": "fourth_sub",
+  "vi": "Người thứ tư trong hiệp phụ",
+  "from": 2018,
+  "to": 2018,
+  "changed": 2018,
+  "title": "A fourth in extra time",
+  "card": "Three substitutions, and a fourth in extra time.",
+  "scene": "signal:flag_substitution",
+  "say": [],
+  "source": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup_final"
+ },
+ {
+  "id": "five_subs",
+  "vi": "Năm quyền thay người",
+  "from": 2022,
+  "to": 2026,
+  "changed": 2022,
+  "title": "Five substitutes",
+  "card": "Five substitutions, and a sixth in extra time.",
+  "scene": "signal:flag_substitution",
+  "say": [
+   [
+    2022,
+    2022,
+    "s",
+    "Five substitutes each now, and a sixth if there is extra time. A coach can change half of his team."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_final"
+ },
+ {
+  "id": "concussion_sub",
+  "vi": "Thay người do chấn thương đầu",
+  "from": 2022,
+  "to": 2022,
+  "changed": 2021,
+  "title": "The concussion change",
+  "card": "A change for a suspected concussion does not count towards the limit.",
+  "scene": "signal:flag_substitution",
+  "say": [
+   [
+    2022,
+    2022,
+    "m",
+    "There is one more change that nobody wants to use. If a player may have a concussion, his team can replace him, and it does not count towards the limit."
+   ]
+  ],
+  "source": "https://www.marca.com/en/world-cup/2022/12/19/63a098df22601d37768b45c1.html"
+ },
+ {
+  "id": "replay",
+  "vi": "Hòa thì đá lại",
+  "from": 1978,
+  "to": 1978,
+  "changed": null,
+  "title": "A replay",
+  "card": "If the 1978 final had stayed level after extra time, there would have been a replay.",
+  "scene": null,
+  "say": [
+   [
+    1978,
+    1978,
+    "m",
+    "If they cannot be separated after extra time, there are no penalties. They come back another day, and play it again."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/List_of_FIFA_World_Cup_penalty_shoot-outs"
+ },
+ {
+  "id": "shootout",
+  "vi": "Luân lưu",
+  "from": 1986,
+  "to": 2026,
+  "changed": 1970,
+  "title": "The shoot-out",
+  "card": "Five penalties each, then one each until somebody misses. In the laws since 1970.",
+  "scene": "penalty",
+  "say": [
+   [
+    1986,
+    1986,
+    "s",
+    "If it is still level after extra time, there will be penalties. Five each, and then one each until somebody misses."
+   ]
+  ],
+  "source": "http://www.theifab.com/history/milestones/determining-the-winner"
+ },
+ {
+  "id": "backpass_old",
+  "vi": "Thủ môn được nhặt bóng trả về",
+  "from": 1930,
+  "to": 1990,
+  "changed": null,
+  "title": "Picking up a back-pass",
+  "card": "Until 1992 the goalkeeper could pick up a pass from his own player.",
+  "scene": "signal:play_on",
+  "say": [
+   [
+    1962,
+    1962,
+    "m",
+    "When a defender kicks it back to his goalkeeper, the goalkeeper may simply pick it up. In nineteen sixty-two, that is quite all right."
+   ],
+   [
+    1990,
+    1990,
+    "m",
+    "The goalkeeper can still pick up a pass from his own defender, and we have seen a lot of that this summer. In two years, it will be against the laws."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Back-pass_rule"
+ },
+ {
+  "id": "backpass",
+  "vi": "Cấm bắt bóng trả về",
+  "from": 1994,
+  "to": 2026,
+  "changed": 1992,
+  "title": "The back-pass",
+  "card": "The goalkeeper may not handle a ball that a team-mate kicks to him on purpose. Changed in 1992.",
+  "scene": "signal:indirect_free_kick",
+  "say": [
+   [
+    1994,
+    1994,
+    "m",
+    "This is the first World Cup with the new back-pass law. If a team-mate kicks it back to him, the goalkeeper has to leave his hands out of it."
+   ],
+   [
+    1998,
+    2026,
+    "s",
+    "If a defender kicks it back to his goalkeeper on purpose, no hands allowed. You will see him take it with his feet."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Back-pass_rule"
+ },
+ {
+  "id": "indirect",
+  "vi": "Phạt gián tiếp",
+  "from": 1994,
+  "to": 2026,
+  "changed": null,
+  "title": "The indirect free kick",
+  "card": "It cannot go straight in. The referee keeps one arm up until a second player touches the ball.",
+  "scene": "signal:indirect_free_kick",
+  "say": [
+   [
+    1994,
+    2026,
+    "m",
+    "When the referee holds one arm straight up, the free kick is indirect. Somebody else has to touch it before it can go in."
+   ]
+  ],
+  "source": "https://downloads.theifab.com/downloads/laws-of-the-game-202627-double-pages?l=en"
+ },
+ {
+  "id": "golden_goal",
+  "vi": "Bàn thắng vàng",
+  "from": 1998,
+  "to": 2002,
+  "changed": 1993,
+  "title": "The golden goal",
+  "card": "The first goal in extra time ends the match. World Cups of 1998 and 2002.",
+  "scene": "signal:goal",
+  "say": [
+   [
+    1998,
+    1998,
+    "m",
+    "If there is extra time tonight, the first goal wins it. They call it the golden goal, and this is the first World Cup to have it."
+   ],
+   [
+    2002,
+    2002,
+    "m",
+    "The golden goal is still with us. If this goes to extra time, one goal ends it on the spot."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Golden_goal"
+ },
+ {
+  "id": "no_golden_goal",
+  "vi": "Bỏ bàn thắng vàng",
+  "from": 2006,
+  "to": 2026,
+  "changed": 2004,
+  "title": "The full thirty minutes",
+  "card": "The golden goal was dropped in 2004. Extra time is played to the end.",
+  "scene": null,
+  "say": [
+   [
+    2006,
+    2006,
+    "m",
+    "The golden goal is gone. They dropped it two years ago. If there is extra time tonight, they play all thirty minutes of it."
+   ]
+  ],
+  "source": "http://www.theifab.com/history/milestones/determining-the-winner"
+ },
+ {
+  "id": "assistants",
+  "vi": "Trợ lý trọng tài",
+  "from": 1998,
+  "to": 2026,
+  "changed": 1996,
+  "title": "Assistant referees",
+  "card": "Linesmen were renamed assistant referees in 1996.",
+  "scene": "signal:flag_offside",
+  "say": [
+   [
+    2002,
+    2002,
+    "s",
+    "The men with the flags used to be called linesmen. Since nineteen ninety-six, they are assistant referees."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Assistant_referee_(association_football)"
+ },
+ {
+  "id": "no_technology",
+  "vi": "Chưa có công nghệ",
+  "from": 1930,
+  "to": 2010,
+  "changed": null,
+  "title": "Only his eyes",
+  "card": "Goal-line technology came to the World Cup in 2014.",
+  "scene": "signal:goal",
+  "say": [
+   [
+    2010,
+    2010,
+    "m",
+    "There is no camera on the goal line to help the referee, and no screen to look at. What he sees is what we get."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Goal-line_technology"
+ },
+ {
+  "id": "goal_line_tech",
+  "vi": "Công nghệ vạch gôn",
+  "from": 2014,
+  "to": 2026,
+  "changed": 2014,
+  "title": "Goal-line technology",
+  "card": "Cameras tell the referee whether the ball is over the line. First World Cup: 2014.",
+  "scene": "signal:goal",
+  "say": [
+   [
+    2014,
+    2014,
+    "m",
+    "For the first time at a World Cup, there are cameras on the goal line. If the ball is over it, the referee knows."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Goal-line_technology"
+ },
+ {
+  "id": "spray",
+  "vi": "Bình xịt vạch",
+  "from": 2014,
+  "to": 2026,
+  "changed": 2014,
+  "title": "Vanishing spray",
+  "card": "White foam marks the ten yards, then it disappears. First World Cup: 2014.",
+  "scene": "wall",
+  "say": [
+   [
+    2014,
+    2014,
+    "s",
+    "The referee has a can of white foam on his belt. He sprays a line for the wall, and a minute later it is gone."
+   ]
+  ],
+  "source": "https://en.wikipedia.org/wiki/Vanishing_spray"
+ },
+ {
+  "id": "var",
+  "vi": "Trợ lý video",
+  "from": 2018,
+  "to": 2026,
+  "changed": 2018,
+  "title": "The video assistant",
+  "card": "The video assistant referee checks goals, penalties, red cards and mistaken identity.",
+  "scene": "signal:var_screen",
+  "say": [
+   [
+    2018,
+    2018,
+    "m",
+    "This World Cup is the first one with a video assistant referee. If he draws a square in the air, he wants to look at the screen."
+   ]
+  ],
+  "source": "https://sportstar.thehindu.com/football/fifa-world-cup-2026-new-law-changes-explained-ifab/article71047027.ece"
+ },
+ {
+  "id": "kickoff_forward",
+  "vi": "Giao bóng phải về phía trước",
+  "from": 1930,
+  "to": 2014,
+  "changed": null,
+  "title": "Kick-off, forward",
+  "card": "Until 2016 the ball had to go forward at the kick-off.",
+  "scene": "kickoff",
+  "say": [],
+  "source": "https://downloads.theifab.com/downloads/laws-of-the-game-2015-16?l=en"
+ },
+ {
+  "id": "kickoff_any",
+  "vi": "Giao bóng hướng nào cũng được",
+  "from": 2018,
+  "to": 2026,
+  "changed": 2016,
+  "title": "Kick-off, any way",
+  "card": "Since 2016 the kick-off may go in any direction.",
+  "scene": "kickoff",
+  "say": [
+   [
+    2018,
+    2018,
+    "s",
+    "You may have noticed the kick-off. It can go backwards now. Until two years ago, it had to go forwards."
+   ]
+  ],
+  "source": "https://downloads.theifab.com/downloads/laws-of-the-game-2016-17?l=en"
+ },
+ {
+  "id": "semi_auto",
+  "vi": "Việt vị bán tự động",
+  "from": 2022,
+  "to": 2026,
+  "changed": 2022,
+  "title": "Semi-automated offside",
+  "card": "Twelve cameras under the roof follow the ball and every player. First World Cup: 2022.",
+  "scene": "offside",
+  "say": [
+   [
+    2022,
+    2022,
+    "m",
+    "There are twelve cameras under this roof only for offside. They follow the ball, and every player, fifty times a second."
+   ]
+  ],
+  "source": "https://inside.fifa.com/innovation/world-cup-2022/semi-automated-offside-technology"
+ },
+ {
+  "id": "eight_seconds",
+  "vi": "Thủ môn giữ bóng 8 giây",
+  "from": 2026,
+  "to": 2026,
+  "changed": 2025,
+  "title": "Eight seconds",
+  "card": "The goalkeeper may hold the ball for eight seconds. After that it is a corner.",
+  "scene": "signal:countdown",
+  "say": [
+   [
+    2026,
+    2026,
+    "m",
+    "A goalkeeper has eight seconds with the ball in his hands now. The referee counts the last five on his fingers."
+   ]
+  ],
+  "source": "https://downloads.theifab.com/downloads/changes-to-the-laws-of-the-game-2025-26?l=en"
+ },
+ {
+  "id": "hydration",
+  "vi": "Nghỉ uống nước",
+  "from": 2026,
+  "to": 2026,
+  "changed": 2026,
+  "title": "The water break",
+  "card": "Three minutes in each half of every match in 2026.",
+  "scene": null,
+  "say": [],
+  "source": "https://inside.fifa.com/organisation/news/hydration-breaks-world-cup-2026-player-welfare"
+ },
+ {
+  "id": "countdown",
+  "vi": "Đếm ngược ném biên",
+  "from": 2026,
+  "to": 2026,
+  "changed": 2026,
+  "title": "Five seconds",
+  "card": "A slow throw-in goes to the other side. A slow goal kick becomes a corner.",
+  "scene": "signal:countdown",
+  "say": [
+   [
+    2026,
+    2026,
+    "s",
+    "Nobody should be slow with a throw-in here. The referee can count down from five, and then it goes to the other side."
+   ]
+  ],
+  "source": "https://inside.fifa.com/refereeing/media-releases/ifab-introduces-further-measures-improve-match-flow-player-behaviour"
+ }
+]

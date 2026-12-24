@@ -75,7 +75,8 @@
    "team": "ARG",
    "player": "Dezotti",
    "number": 9,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 178.05,
@@ -96,16 +97,16 @@
    "minute": "12"
   },
   {
+   "t": 258.05,
+   "clock_t": 258.05,
+   "type": "background",
+   "minute": "16"
+  },
+  {
    "t": 278.05,
    "clock_t": 278.05,
    "type": "appeal",
    "minute": "18"
-  },
-  {
-   "t": 298.05,
-   "clock_t": 298.05,
-   "type": "background",
-   "minute": "20"
   },
   {
    "t": 328.05,
@@ -114,10 +115,11 @@
    "minute": "23"
   },
   {
-   "t": 378.05,
-   "clock_t": 378.05,
-   "type": "background",
-   "minute": "28"
+   "t": 348.05,
+   "clock_t": 348.05,
+   "type": "law",
+   "law": "backpass_old",
+   "minute": "25"
   },
   {
    "t": 398.05,
@@ -126,16 +128,28 @@
    "minute": "30"
   },
   {
+   "t": 418.05,
+   "clock_t": 418.05,
+   "type": "background",
+   "minute": "32"
+  },
+  {
+   "t": 458.05,
+   "clock_t": 458.05,
+   "type": "background",
+   "minute": "36"
+  },
+  {
    "t": 478.05,
    "clock_t": 478.05,
    "type": "chance",
    "minute": "38"
   },
   {
-   "t": 498.05,
-   "clock_t": 498.05,
+   "t": 528.05,
+   "clock_t": 528.05,
    "type": "background",
-   "minute": "40"
+   "minute": "43"
   },
   {
    "t": 582.22,
@@ -150,7 +164,8 @@
      "off": "Ruggeri",
      "off_number": 19
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
    "t": 601.92,
@@ -160,23 +175,25 @@
    "minute_estimated": true
   },
   {
-   "t": 621.92,
-   "clock_t": 621.92,
-   "type": "background",
-   "minute": "50"
+   "t": 641.92,
+   "clock_t": 641.92,
+   "type": "law",
+   "law": "penalty_keeper_still",
+   "minute": "52"
   },
   {
-   "t": 642.12,
+   "t": 649.09,
    "clock_t": 642.12,
    "type": "card",
    "minute": "52",
    "team": "FRG",
    "player": "Voller",
    "number": 9,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
-   "t": 652.22,
+   "t": 654.42,
    "clock_t": 652.22,
    "type": "substitution",
    "minute": "53",
@@ -188,7 +205,8 @@
      "off": "Burruchaga",
      "off_number": 7
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
    "t": 701.92,
@@ -210,13 +228,14 @@
    "team": "ARG",
    "player": "Monzon",
    "number": 15,
-   "card": "red"
+   "card": "red",
+   "signal": "red_card"
   },
   {
-   "t": 821.92,
-   "clock_t": 821.92,
+   "t": 791.92,
+   "clock_t": 791.92,
    "type": "background",
-   "minute": "70"
+   "minute": "67"
   },
   {
    "t": 852.22,
@@ -231,7 +250,15 @@
      "off": "Berthold",
      "off_number": 14
     }
-   ]
+   ],
+   "signal": "flag_substitution"
+  },
+  {
+   "t": 861.92,
+   "clock_t": 861.92,
+   "type": "law",
+   "law": "offside_two",
+   "minute": "74"
   },
   {
    "t": 901.92,
@@ -240,10 +267,10 @@
    "minute": "78"
   },
   {
-   "t": 921.92,
-   "clock_t": 921.92,
+   "t": 931.92,
+   "clock_t": 931.92,
    "type": "background",
-   "minute": "80"
+   "minute": "81"
   },
   {
    "t": 962.12,
@@ -253,13 +280,18 @@
    "team": "ARG",
    "player": "Troglio",
    "number": 21,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
-   "t": 976.22,
+   "t": 974.7,
    "clock_t": 971.92,
    "type": "goal",
    "minute": "85",
+   "skill": [
+    "penalty"
+   ],
+   "foot": "R",
    "team": "FRG",
    "player": "Brehme",
    "number": 3,
@@ -268,30 +300,33 @@
    "penalty": true,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "ARG": 0,
     "FRG": 1
    }
   },
   {
-   "t": 1004.27,
+   "t": 1002.44,
    "clock_t": 991.92,
    "type": "card",
    "minute": "87",
    "team": "ARG",
    "player": "Dezotti",
    "number": 9,
-   "card": "red"
+   "card": "red",
+   "signal": "red_card"
   },
   {
-   "t": 1012.23,
+   "t": 1010.74,
    "clock_t": 992.12,
    "type": "card",
    "minute": "87",
    "team": "ARG",
    "player": "Maradona",
    "number": 10,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   }
  ],
  "lines": [
@@ -504,51 +539,45 @@
   },
   {
    "id": "l024",
-   "voice": "second",
-   "start": 100.1,
-   "end": 103.07,
-   "text": "There is nothing like a big match under the lights.",
-   "caption": "There is nothing like a big match under the lights.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 100.82,
+   "end": 103.79,
+   "text": "Troglio carries it at Matthaus, straight at him.",
+   "caption": "Troglio carries it at Matthaus, straight at him.",
+   "basis": "simulated"
   },
   {
    "id": "l025",
-   "voice": "second",
-   "start": 105.44,
-   "end": 106.64,
-   "text": "What a night for it.",
-   "caption": "What a night for it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 104.09,
+   "end": 108.02,
+   "text": "Matthaus intercepts, and now Argentina have to run the other way.",
+   "caption": "Matthaus intercepts, and now Argentina have to run the other way.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Matthaus",
+   "team": "FRG"
   },
   {
    "id": "l026",
-   "voice": "main",
-   "start": 106.94,
-   "end": 110.76,
-   "text": "Back it goes to Goycochea, and he starts the whole thing again.",
-   "caption": "Back it goes to Goycochea, and he starts the whole thing again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l027",
-   "voice": "main",
-   "start": 111.06,
-   "end": 113.85,
-   "text": "That is where Dezotti wanted it a second ago.",
-   "caption": "That is where Dezotti wanted it a second ago.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l028",
    "voice": "second",
-   "start": 116.44,
-   "end": 119.92,
-   "text": "Klinsmann likes it to his feet. Give it to him to his feet.",
-   "caption": "Klinsmann likes it to his feet. Give it to him to his feet.",
+   "start": 108.32,
+   "end": 112.49,
+   "text": "They are doubling up on Dezotti every time he gets it. That is respect.",
+   "caption": "They are doubling up on Dezotti every time he gets it. That is respect.",
    "basis": "opinion"
   },
   {
-   "id": "l029",
+   "id": "l027",
+   "voice": "second",
+   "start": 114.81,
+   "end": 117.89,
+   "text": "If you let Matthaus turn, you are running backwards.",
+   "caption": "If you let Matthaus turn, you are running backwards.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l028",
    "voice": "main",
    "start": 125.01,
    "end": 127.4,
@@ -557,7 +586,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l030",
+   "id": "l029",
    "voice": "main",
    "start": 127.75,
    "end": 129.24,
@@ -566,21 +595,30 @@
    "basis": "sourced"
   },
   {
+   "id": "l030",
+   "voice": "second",
+   "start": 132.62,
+   "end": 133.82,
+   "text": "What a night for it.",
+   "caption": "What a night for it.",
+   "basis": "opinion"
+  },
+  {
    "id": "l031",
    "voice": "second",
-   "start": 133.79,
-   "end": 137.5,
-   "text": "The floodlights, the noise, the colour. This is why you play.",
-   "caption": "The floodlights, the noise, the colour. This is why you play.",
+   "start": 136.26,
+   "end": 140.37,
+   "text": "You want Voller running at people, not standing with his back to goal.",
+   "caption": "You want Voller running at people, not standing with his back to goal.",
    "basis": "opinion"
   },
   {
    "id": "l032",
    "voice": "second",
-   "start": 139.95,
-   "end": 143.37,
-   "text": "The midfield is where this will be decided. It usually is.",
-   "caption": "The midfield is where this will be decided. It usually is.",
+   "start": 141.91,
+   "end": 144.49,
+   "text": "West Germany have started on the front foot.",
+   "caption": "West Germany have started on the front foot.",
    "basis": "opinion"
   },
   {
@@ -604,37 +642,40 @@
   {
    "id": "l035",
    "voice": "main",
-   "start": 160.5,
-   "end": 164.09,
-   "text": "Illgner looks long, thinks again, and gives it to Berthold.",
-   "caption": "Illgner looks long, thinks again, and gives it to Berthold.",
+   "start": 159.64,
+   "end": 162.5,
+   "text": "Buchwald picks up the pieces for West Germany.",
+   "caption": "Buchwald picks up the pieces for West Germany.",
    "basis": "simulated"
   },
   {
    "id": "l036",
    "voice": "main",
-   "start": 164.39,
-   "end": 167.81,
-   "text": "A dummy from Littbarski, and Lorenzo goes the wrong way.",
-   "caption": "A dummy from Littbarski, and Lorenzo goes the wrong way.",
+   "start": 162.8,
+   "end": 165.88,
+   "text": "A lovely touch from Voller, and he is facing goal.",
+   "caption": "A lovely touch from Voller, and he is facing goal.",
    "basis": "simulated"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 168.11,
-   "end": 170.4,
-   "text": "One pass too many from West Germany.",
-   "caption": "One pass too many from West Germany.",
-   "basis": "simulated"
+   "start": 166.18,
+   "end": 168.86,
+   "text": "Simon wins the header, and he wins it well.",
+   "caption": "Simon wins the header, and he wins it well.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Simon",
+   "team": "ARG"
   },
   {
    "id": "l038",
    "voice": "second",
-   "start": 170.7,
-   "end": 174.98,
-   "text": "Sensini would rather be anywhere else than one against one with Klinsmann.",
-   "caption": "Sensini would rather be anywhere else than one against one with Klinsmann.",
+   "start": 170.57,
+   "end": 173.54,
+   "text": "There is nothing like a big match under the lights.",
+   "caption": "There is nothing like a big match under the lights.",
    "basis": "opinion"
   },
   {
@@ -657,42 +698,33 @@
   },
   {
    "id": "l041",
-   "voice": "main",
-   "start": 181.49,
-   "end": 184.74,
-   "text": "Sensini, number seventeen, on the ball for Argentina.",
-   "caption": "Sensini, number seventeen, on the ball for Argentina.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 181.75,
+   "end": 184.67,
+   "text": "It takes a while before a final starts to breathe.",
+   "caption": "It takes a while before a final starts to breathe.",
+   "basis": "opinion"
   },
   {
    "id": "l042",
    "voice": "main",
-   "start": 185.04,
-   "end": 187.04,
-   "text": "Ball over the top for Maradona.",
-   "caption": "Ball over the top for Maradona.",
+   "start": 184.97,
+   "end": 188.62,
+   "text": "Basualdo takes the throw himself, and gets it straight back.",
+   "caption": "Basualdo takes the throw himself, and gets it straight back.",
    "basis": "simulated"
   },
   {
    "id": "l043",
    "voice": "main",
-   "start": 187.34,
-   "end": 190.48,
-   "text": "Straight to Hassler. He could not believe his luck.",
-   "caption": "Straight to Hassler. He could not believe his luck.",
+   "start": 188.92,
+   "end": 191.77,
+   "text": "Buchwald leaves a leg there, just long enough.",
+   "caption": "Buchwald leaves a leg there, just long enough.",
    "basis": "simulated"
   },
   {
    "id": "l044",
-   "voice": "second",
-   "start": 192.19,
-   "end": 195.95,
-   "text": "Look at the shape of Argentina. Two lines, very close together.",
-   "caption": "Look at the shape of Argentina. Two lines, very close together.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l045",
    "voice": "second",
    "start": 197.75,
    "end": 203.64,
@@ -701,16 +733,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l046",
+   "id": "l045",
    "voice": "second",
-   "start": 206.89,
-   "end": 210.37,
-   "text": "Klinsmann wants to test Ruggeri early. I would do the same.",
-   "caption": "Klinsmann wants to test Ruggeri early. I would do the same.",
+   "start": 206.57,
+   "end": 210.63,
+   "text": "Simple football is the hardest football. Buchwald makes it look easy.",
+   "caption": "Simple football is the hardest football. Buchwald makes it look easy.",
    "basis": "opinion"
   },
   {
-   "id": "l047",
+   "id": "l046",
    "voice": "main",
    "start": 215.97,
    "end": 217.4,
@@ -719,7 +751,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l048",
+   "id": "l047",
    "voice": "main",
    "start": 217.75,
    "end": 219.07,
@@ -728,115 +760,106 @@
    "basis": "sourced"
   },
   {
+   "id": "l048",
+   "voice": "second",
+   "start": 223.47,
+   "end": 227.07,
+   "text": "Codesal has the best view in the ground, and the hardest job.",
+   "caption": "Codesal has the best view in the ground, and the hardest job.",
+   "basis": "opinion"
+  },
+  {
    "id": "l049",
    "voice": "main",
-   "start": 222.74,
-   "end": 226.04,
-   "text": "Dezotti loses it, and Augenthaler is there to tidy up.",
-   "caption": "Dezotti loses it, and Augenthaler is there to tidy up.",
-   "basis": "simulated"
+   "start": 227.37,
+   "end": 229.93,
+   "text": "Augenthaler to Berthold, no hurry at all.",
+   "caption": "Augenthaler to Berthold, no hurry at all.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Augenthaler",
+   "team": "FRG"
   },
   {
    "id": "l050",
    "voice": "main",
-   "start": 226.34,
-   "end": 229.94,
-   "text": "Voller, a drop of the shoulder, and he is by the first man.",
-   "caption": "Voller, a drop of the shoulder, and he is by the first man.",
-   "basis": "simulated"
+   "start": 230.23,
+   "end": 232.58,
+   "text": "And Burruchaga tracks back to win it.",
+   "caption": "And Burruchaga tracks back to win it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Burruchaga",
+   "team": "ARG"
   },
   {
    "id": "l051",
-   "voice": "main",
-   "start": 230.24,
-   "end": 233.49,
-   "text": "Turned away by Serrizuela, and Argentina can breathe.",
-   "caption": "Turned away by Serrizuela, and Argentina can breathe.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 234.71,
+   "end": 239.05,
+   "text": "Hassler is walking a thin line there. One bad step and Burruchaga is gone.",
+   "caption": "Hassler is walking a thin line there. One bad step and Burruchaga is gone.",
+   "basis": "opinion"
   },
   {
    "id": "l052",
    "voice": "main",
-   "start": 236.51,
-   "end": 240.95,
-   "text": "Sensini to Burruchaga. Burruchaga to Simon. Argentina are happy with that.",
-   "caption": "Sensini to Burruchaga. Burruchaga to Simon. Argentina are happy with that.",
-   "basis": "simulated"
+   "start": 240.47,
+   "end": 243.15,
+   "text": "Simon takes it down on his thigh. No panic.",
+   "caption": "Simon takes it down on his thigh. No panic.",
+   "basis": "simulated",
+   "skill": "thigh_control",
+   "player": "Simon",
+   "team": "ARG"
   },
   {
    "id": "l053",
    "voice": "main",
-   "start": 241.25,
-   "end": 245.47,
-   "text": "Lorenzo, on the outside, and Dezotti has gone inside to make the room.",
-   "caption": "Lorenzo, on the outside, and Dezotti has gone inside to make the room.",
+   "start": 243.45,
+   "end": 247.05,
+   "text": "Troglio takes it on the run, and does not break his stride.",
+   "caption": "Troglio takes it on the run, and does not break his stride.",
    "basis": "simulated"
   },
   {
    "id": "l054",
    "voice": "main",
-   "start": 245.77,
-   "end": 248.62,
-   "text": "A touch from Buchwald, and the danger is over.",
-   "caption": "A touch from Buchwald, and the danger is over.",
+   "start": 247.35,
+   "end": 249.46,
+   "text": "One pass too many from Argentina.",
+   "caption": "One pass too many from Argentina.",
    "basis": "simulated"
   },
   {
    "id": "l055",
    "voice": "second",
-   "start": 248.92,
-   "end": 253.32,
-   "text": "In the seat of Franz Beckenbauer, I would be quite pleased with that shape.",
-   "caption": "In the seat of Franz Beckenbauer, I would be quite pleased with that shape.",
+   "start": 252.09,
+   "end": 256.43,
+   "text": "Argentina are happy to sit and wait. It takes patience to break that down.",
+   "caption": "Argentina are happy to sit and wait. It takes patience to break that down.",
    "basis": "opinion"
   },
   {
    "id": "l056",
    "voice": "main",
-   "start": 254.98,
-   "end": 257.44,
-   "text": "Berthold finds Brehme, between two men.",
-   "caption": "Berthold finds Brehme, between two men.",
-   "basis": "simulated"
+   "start": 257.75,
+   "end": 263.67,
+   "text": "Argentina lost their first match here, to Cameroon, by one goal to nil. And look where they are now.",
+   "caption": "Argentina lost their first match here, to Cameroon, by one goal to nil. And look where they are now.",
+   "basis": "sourced"
   },
   {
    "id": "l057",
-   "voice": "main",
-   "start": 257.74,
-   "end": 260.88,
-   "text": "Up to Voller, who is all on his own for the moment.",
-   "caption": "Up to Voller, who is all on his own for the moment.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 266.97,
+   "end": 270.29,
+   "text": "Voller likes it to his feet. Give it to him to his feet.",
+   "caption": "Voller likes it to his feet. Give it to him to his feet.",
+   "basis": "opinion"
   },
   {
    "id": "l058",
-   "voice": "main",
-   "start": 261.18,
-   "end": 264.43,
-   "text": "It drops to Sensini, and he puts his foot through it.",
-   "caption": "It drops to Sensini, and he puts his foot through it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l059",
-   "voice": "second",
-   "start": 264.73,
-   "end": 268.16,
-   "text": "Both sides are still finding out how fast the other one is.",
-   "caption": "Both sides are still finding out how fast the other one is.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l060",
-   "voice": "second",
-   "start": 269.55,
-   "end": 273.55,
-   "text": "You need one player who is not nervous. For Argentina it is Troglio.",
-   "caption": "You need one player who is not nervous. For Argentina it is Troglio.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l061",
    "voice": "main",
    "start": 275.52,
    "end": 277.4,
@@ -845,7 +868,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l062",
+   "id": "l059",
    "voice": "main",
    "start": 277.75,
    "end": 279.47,
@@ -854,79 +877,89 @@
    "basis": "sourced"
   },
   {
+   "id": "l060",
+   "voice": "main",
+   "start": 282.21,
+   "end": 286.15,
+   "text": "West Germany on the ball. Hassler is the one who makes them tick.",
+   "caption": "West Germany on the ball. Hassler is the one who makes them tick.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l061",
+   "voice": "main",
+   "start": 286.45,
+   "end": 288.9,
+   "text": "Low into Klinsmann, and he has company.",
+   "caption": "Low into Klinsmann, and he has company.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l062",
+   "voice": "main",
+   "start": 289.2,
+   "end": 292.34,
+   "text": "He looks for Voller. Voller has gone the other way.",
+   "caption": "He looks for Voller. Voller has gone the other way.",
+   "basis": "simulated",
+   "skill": "scan"
+  },
+  {
    "id": "l063",
    "voice": "second",
-   "start": 283.29,
-   "end": 287.86,
-   "text": "Lorenzo has had plenty of the ball already. That is a good sign for Argentina.",
-   "caption": "Lorenzo has had plenty of the ball already. That is a good sign for Argentina.",
+   "start": 294.36,
+   "end": 298.76,
+   "text": "Nice and calm from Goycochea. A nervous goalkeeper makes a nervous defence.",
+   "caption": "Nice and calm from Goycochea. A nervous goalkeeper makes a nervous defence.",
    "basis": "opinion"
   },
   {
    "id": "l064",
-   "voice": "main",
-   "start": 288.16,
-   "end": 291.07,
-   "text": "Lorenzo turns on the ball, that is nicely done.",
-   "caption": "Lorenzo turns on the ball, that is nicely done.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 300.28,
+   "end": 304.45,
+   "text": "That is why you play with two up there. One goes short, one goes long.",
+   "caption": "That is why you play with two up there. One goes short, one goes long.",
+   "basis": "opinion"
   },
   {
    "id": "l065",
    "voice": "main",
-   "start": 291.37,
-   "end": 294.79,
-   "text": "It comes to nothing, but you can feel Argentina growing.",
-   "caption": "It comes to nothing, but you can feel Argentina growing.",
+   "start": 306.9,
+   "end": 310.6,
+   "text": "Nice idea. Dezotti lets it run through his legs for Maradona.",
+   "caption": "Nice idea. Dezotti lets it run through his legs for Maradona.",
    "basis": "simulated"
   },
   {
    "id": "l066",
    "voice": "main",
-   "start": 297.75,
-   "end": 303.28,
-   "text": "Argentina needed penalties to beat Italy in the semi-final. It was one each after extra time.",
-   "caption": "Argentina needed penalties to beat Italy in the semi-final. It was one each after extra time.",
-   "basis": "sourced"
+   "start": 310.9,
+   "end": 313.87,
+   "text": "It is a yard behind Dezotti, and he has to stop.",
+   "caption": "It is a yard behind Dezotti, and he has to stop.",
+   "basis": "simulated"
   },
   {
    "id": "l067",
    "voice": "second",
-   "start": 305.34,
-   "end": 309.17,
-   "text": "I would try one from distance, just to make the goalkeeper think.",
-   "caption": "I would try one from distance, just to make the goalkeeper think.",
+   "start": 314.17,
+   "end": 316.45,
+   "text": "All those forwards, and still nothing.",
+   "caption": "All those forwards, and still nothing.",
    "basis": "opinion"
   },
   {
    "id": "l068",
-   "voice": "main",
-   "start": 311.98,
-   "end": 314.38,
-   "text": "Berthold plays it short to Littbarski.",
-   "caption": "Berthold plays it short to Littbarski.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 318.5,
+   "end": 321.99,
+   "text": "Klinsmann wants to test Sensini early. I would do the same.",
+   "caption": "Klinsmann wants to test Sensini early. I would do the same.",
+   "basis": "opinion"
   },
   {
    "id": "l069",
-   "voice": "main",
-   "start": 314.68,
-   "end": 317.14,
-   "text": "West Germany have five men forward now.",
-   "caption": "West Germany have five men forward now.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l070",
-   "voice": "main",
-   "start": 317.44,
-   "end": 321.54,
-   "text": "He tries to walk it through Simon. You do not walk it through Simon.",
-   "caption": "He tries to walk it through Simon. You do not walk it through Simon.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l071",
    "voice": "main",
    "start": 325.4,
    "end": 327.4,
@@ -935,7 +968,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l072",
+   "id": "l070",
    "voice": "main",
    "start": 327.75,
    "end": 329.53,
@@ -944,133 +977,116 @@
    "basis": "sourced"
   },
   {
+   "id": "l071",
+   "voice": "second",
+   "start": 333.48,
+   "end": 336.91,
+   "text": "The midfield is where this will be decided. It usually is.",
+   "caption": "The midfield is where this will be decided. It usually is.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l072",
+   "voice": "second",
+   "start": 338.59,
+   "end": 341.96,
+   "text": "The longer it stays like this, the heavier the ball gets.",
+   "caption": "The longer it stays like this, the heavier the ball gets.",
+   "basis": "opinion"
+  },
+  {
    "id": "l073",
    "voice": "main",
-   "start": 331.81,
-   "end": 334.21,
-   "text": "Now Serrizuela fancies a walk with it.",
-   "caption": "Now Serrizuela fancies a walk with it.",
-   "basis": "simulated"
+   "start": 347.75,
+   "end": 356.46,
+   "text": "The goalkeeper can still pick up a pass from his own defender, and we have seen a lot of that this summer. In two years, it will be against the laws.",
+   "caption": "The goalkeeper can still pick up a pass from his own defender, and we have seen a lot of that this summer. In two years, it will be against the laws.",
+   "basis": "sourced",
+   "law": "backpass_old"
   },
   {
    "id": "l074",
    "voice": "main",
-   "start": 334.51,
-   "end": 337.19,
-   "text": "Burruchaga looks for the gap. Is there one?",
-   "caption": "Burruchaga looks for the gap. Is there one?",
-   "basis": "simulated"
+   "start": 359.48,
+   "end": 362.56,
+   "text": "Berthold goes past Maradona as if he is not there.",
+   "caption": "Berthold goes past Maradona as if he is not there.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Berthold",
+   "team": "FRG"
   },
   {
    "id": "l075",
    "voice": "main",
-   "start": 337.49,
-   "end": 339.67,
-   "text": "Buchwald has seen that one before.",
-   "caption": "Buchwald has seen that one before.",
-   "basis": "simulated"
+   "start": 362.86,
+   "end": 366.63,
+   "text": "Klinsmann, a drop of the shoulder, and he is by the first man.",
+   "caption": "Klinsmann, a drop of the shoulder, and he is by the first man.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Klinsmann",
+   "team": "FRG"
   },
   {
    "id": "l076",
-   "voice": "second",
-   "start": 339.97,
-   "end": 342.99,
-   "text": "Serrizuela and Sensini have hardly put a foot wrong.",
-   "caption": "Serrizuela and Sensini have hardly put a foot wrong.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 366.93,
+   "end": 370.35,
+   "text": "Cut out by Ruggeri, who has had a very tidy game so far.",
+   "caption": "Cut out by Ruggeri, who has had a very tidy game so far.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Ruggeri",
+   "team": "ARG"
   },
   {
    "id": "l077",
    "voice": "second",
-   "start": 344.87,
-   "end": 347.16,
-   "text": "All those forwards, and still nothing.",
-   "caption": "All those forwards, and still nothing.",
+   "start": 370.65,
+   "end": 374.76,
+   "text": "It is not that they are playing badly. The defenders are playing well.",
+   "caption": "It is not that they are playing badly. The defenders are playing well.",
    "basis": "opinion"
   },
   {
    "id": "l078",
-   "voice": "main",
-   "start": 349.01,
-   "end": 352.94,
-   "text": "Lorenzo and Littbarski both go, and Littbarski comes out with it.",
-   "caption": "Lorenzo and Littbarski both go, and Littbarski comes out with it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 376.21,
+   "end": 379.97,
+   "text": "First few minutes, you just want a touch. Then you feel better.",
+   "caption": "First few minutes, you just want a touch. Then you feel better.",
+   "basis": "opinion"
   },
   {
    "id": "l079",
-   "voice": "main",
-   "start": 353.24,
-   "end": 356.09,
-   "text": "Brehme plays it round the corner to Klinsmann.",
-   "caption": "Brehme plays it round the corner to Klinsmann.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 382.04,
+   "end": 384.33,
+   "text": "The next goal is going to be a big one.",
+   "caption": "The next goal is going to be a big one.",
+   "basis": "opinion"
   },
   {
    "id": "l080",
-   "voice": "main",
-   "start": 356.39,
-   "end": 359.7,
-   "text": "Argentina have it now, and Lorenzo is asking for calm.",
-   "caption": "Argentina have it now, and Lorenzo is asking for calm.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 385.67,
+   "end": 389.84,
+   "text": "Buchwald has read everything so far. It is like he has seen the script.",
+   "caption": "Buchwald has read everything so far. It is like he has seen the script.",
+   "basis": "opinion"
   },
   {
    "id": "l081",
-   "voice": "main",
-   "start": 361.37,
-   "end": 364.39,
-   "text": "Serrizuela drives it along the ground to Dezotti.",
-   "caption": "Serrizuela drives it along the ground to Dezotti.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 392.72,
+   "end": 396.2,
+   "text": "They need one pass, just one, between those two defenders.",
+   "caption": "They need one pass, just one, between those two defenders.",
+   "basis": "opinion"
   },
   {
    "id": "l082",
-   "voice": "main",
-   "start": 364.69,
-   "end": 368.51,
-   "text": "Argentina have got West Germany running towards their own goal.",
-   "caption": "Argentina have got West Germany running towards their own goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l083",
-   "voice": "main",
-   "start": 368.81,
-   "end": 372.0,
-   "text": "Buchwald gets his body in the way, and that is that.",
-   "caption": "Buchwald gets his body in the way, and that is that.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l084",
-   "voice": "second",
-   "start": 377.75,
-   "end": 383.47,
-   "text": "West Germany needed penalties to beat England in the semi-final. It was one each after extra time.",
-   "caption": "West Germany needed penalties to beat England in the semi-final. It was one each after extra time.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l085",
-   "voice": "second",
-   "start": 387.27,
-   "end": 390.19,
-   "text": "It takes a while before a final starts to breathe.",
-   "caption": "It takes a while before a final starts to breathe.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l086",
-   "voice": "second",
-   "start": 391.76,
-   "end": 394.68,
-   "text": "Argentina defend as if every ball is the last one.",
-   "caption": "Argentina defend as if every ball is the last one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l087",
    "voice": "main",
    "start": 397.75,
    "end": 403.22,
@@ -1079,124 +1095,136 @@
    "basis": "sourced"
   },
   {
-   "id": "l088",
-   "voice": "second",
+   "id": "l083",
+   "voice": "main",
    "start": 406.32,
-   "end": 409.69,
-   "text": "The longer it stays like this, the heavier the ball gets.",
-   "caption": "The longer it stays like this, the heavier the ball gets.",
-   "basis": "opinion"
+   "end": 409.8,
+   "text": "Nicely stepped in by Sensini, and Argentina have it back.",
+   "caption": "Nicely stepped in by Sensini, and Argentina have it back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l084",
+   "voice": "main",
+   "start": 410.1,
+   "end": 413.41,
+   "text": "A little chip from Troglio, down the side of Buchwald.",
+   "caption": "A little chip from Troglio, down the side of Buchwald.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Troglio",
+   "team": "ARG"
+  },
+  {
+   "id": "l085",
+   "voice": "main",
+   "start": 413.71,
+   "end": 416.1,
+   "text": "He runs into a crowd of German shirts.",
+   "caption": "He runs into a crowd of German shirts.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l086",
+   "voice": "second",
+   "start": 417.75,
+   "end": 422.84,
+   "text": "In the quarter-final it was Czechoslovakia, and West Germany won it by one goal to nil.",
+   "caption": "In the quarter-final it was Czechoslovakia, and West Germany won it by one goal to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l087",
+   "voice": "main",
+   "start": 425.68,
+   "end": 429.5,
+   "text": "Voller wants it in behind. Littbarski gives it to him in front.",
+   "caption": "Voller wants it in behind. Littbarski gives it to him in front.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Littbarski",
+   "team": "FRG"
+  },
+  {
+   "id": "l088",
+   "voice": "main",
+   "start": 429.8,
+   "end": 432.94,
+   "text": "It drops to Simon, and he puts his foot through it.",
+   "caption": "It drops to Simon, and he puts his foot through it.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Simon",
+   "team": "ARG"
   },
   {
    "id": "l089",
    "voice": "second",
-   "start": 411.74,
-   "end": 415.33,
-   "text": "One good run, that is all it needs. Somebody has to make it.",
-   "caption": "One good run, that is all it needs. Somebody has to make it.",
+   "start": 433.24,
+   "end": 437.06,
+   "text": "I would try one from distance, just to make the goalkeeper think.",
+   "caption": "I would try one from distance, just to make the goalkeeper think.",
    "basis": "opinion"
   },
   {
    "id": "l090",
-   "voice": "second",
-   "start": 417.81,
-   "end": 421.53,
-   "text": "There is a bit of needle in this one. You can hear the tackles.",
-   "caption": "There is a bit of needle in this one. You can hear the tackles.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 439.48,
+   "end": 441.53,
+   "text": "Simon heads it down to Basualdo.",
+   "caption": "Simon heads it down to Basualdo.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Simon",
+   "team": "ARG"
   },
   {
    "id": "l091",
-   "voice": "second",
-   "start": 423.96,
-   "end": 427.39,
-   "text": "I would not like to be on the end of some of these tackles.",
-   "caption": "I would not like to be on the end of some of these tackles.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 441.83,
+   "end": 444.35,
+   "text": "Argentina keep coming. Burruchaga again.",
+   "caption": "Argentina keep coming. Burruchaga again.",
+   "basis": "simulated"
   },
   {
    "id": "l092",
-   "voice": "second",
-   "start": 428.96,
-   "end": 433.07,
-   "text": "It is not that they are playing badly. The defenders are playing well.",
-   "caption": "It is not that they are playing badly. The defenders are playing well.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 444.65,
+   "end": 447.78,
+   "text": "And Buchwald says no thanks, and thumps it upfield.",
+   "caption": "And Buchwald says no thanks, and thumps it upfield.",
+   "basis": "simulated"
   },
   {
    "id": "l093",
-   "voice": "main",
-   "start": 434.76,
-   "end": 438.35,
-   "text": "West Germany keep it. Berthold, Buchwald, back to Berthold.",
-   "caption": "West Germany keep it. Berthold, Buchwald, back to Berthold.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 448.08,
+   "end": 450.37,
+   "text": "Nobody wants to make the first mistake.",
+   "caption": "Nobody wants to make the first mistake.",
+   "basis": "opinion"
   },
   {
    "id": "l094",
    "voice": "main",
-   "start": 438.65,
-   "end": 442.18,
-   "text": "Three passes, four passes, and West Germany are moving up.",
-   "caption": "Three passes, four passes, and West Germany are moving up.",
-   "basis": "simulated"
+   "start": 457.75,
+   "end": 463.28,
+   "text": "Argentina needed penalties to beat Italy in the semi-final. It was one each after extra time.",
+   "caption": "Argentina needed penalties to beat Italy in the semi-final. It was one each after extra time.",
+   "basis": "sourced"
   },
   {
    "id": "l095",
-   "voice": "main",
-   "start": 442.48,
-   "end": 446.92,
-   "text": "He cannot find a way through, and West Germany turn round and start again.",
-   "caption": "He cannot find a way through, and West Germany turn round and start again.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 467.28,
+   "end": 471.56,
+   "text": "There, see that? Lorenzo lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Lorenzo lets him have the ball and takes away the pass.",
+   "basis": "opinion"
   },
   {
    "id": "l096",
-   "voice": "second",
-   "start": 447.22,
-   "end": 450.19,
-   "text": "Ruggeri has got two jobs there, and only two legs.",
-   "caption": "Ruggeri has got two jobs there, and only two legs.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l097",
-   "voice": "second",
-   "start": 452.59,
-   "end": 454.64,
-   "text": "Argentina have found a rhythm here.",
-   "caption": "Argentina have found a rhythm here.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l098",
-   "voice": "second",
-   "start": 457.14,
-   "end": 460.69,
-   "text": "Buchwald has kept Dezotti quiet up to now. That is not easy.",
-   "caption": "Buchwald has kept Dezotti quiet up to now. That is not easy.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l099",
-   "voice": "main",
-   "start": 460.99,
-   "end": 464.63,
-   "text": "Nicely stepped in by Serrizuela, and Argentina have it back.",
-   "caption": "Nicely stepped in by Serrizuela, and Argentina have it back.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l100",
-   "voice": "main",
-   "start": 464.93,
-   "end": 469.6,
-   "text": "Buchwald keeps showing him the outside, and in the end there is no pitch left.",
-   "caption": "Buchwald keeps showing him the outside, and in the end there is no pitch left.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l101",
    "voice": "main",
    "start": 472.68,
    "end": 477.4,
@@ -1205,7 +1233,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l102",
+   "id": "l097",
    "voice": "main",
    "start": 477.75,
    "end": 480.49,
@@ -1214,7 +1242,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l103",
+   "id": "l098",
    "voice": "second",
    "start": 480.84,
    "end": 483.59,
@@ -1223,133 +1251,130 @@
    "basis": "opinion"
   },
   {
-   "id": "l104",
+   "id": "l099",
    "voice": "second",
-   "start": 486.5,
-   "end": 490.73,
-   "text": "Voller and Klinsmann are too close together. One man can mark them both.",
-   "caption": "Voller and Klinsmann are too close together. One man can mark them both.",
+   "start": 487.95,
+   "end": 491.66,
+   "text": "Good players make time. Brehme has made himself a whole second.",
+   "caption": "Good players make time. Brehme has made himself a whole second.",
    "basis": "opinion"
   },
   {
-   "id": "l105",
+   "id": "l100",
+   "voice": "second",
+   "start": 494.13,
+   "end": 498.99,
+   "text": "A goalkeeper works all the time, even now. Illgner moves up when his team move up.",
+   "caption": "A goalkeeper works all the time, even now. Illgner moves up when his team move up.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l101",
    "voice": "main",
-   "start": 497.75,
-   "end": 501.0,
-   "text": "Five goals in six matches for Argentina before today.",
-   "caption": "Five goals in six matches for Argentina before today.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l106",
-   "voice": "second",
-   "start": 505.13,
-   "end": 508.73,
-   "text": "The defenders are winning so far. I say that as a compliment.",
-   "caption": "The defenders are winning so far. I say that as a compliment.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l107",
-   "voice": "second",
-   "start": 511.2,
-   "end": 515.26,
-   "text": "Voller is asking questions. Serrizuela does not have all the answers.",
-   "caption": "Voller is asking questions. Serrizuela does not have all the answers.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 515.56,
-   "end": 518.98,
+   "start": 499.29,
+   "end": 502.71,
    "text": "On the ball now, Berthold, number fourteen, in no hurry.",
    "caption": "On the ball now, Berthold, number fourteen, in no hurry.",
    "basis": "simulated"
   },
   {
+   "id": "l102",
+   "voice": "main",
+   "start": 503.01,
+   "end": 506.09,
+   "text": "It bounces up off his shin, and Basualdo is on it.",
+   "caption": "It bounces up off his shin, and Basualdo is on it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l103",
+   "voice": "main",
+   "start": 508.62,
+   "end": 512.32,
+   "text": "Troglio plays it with the outside of his foot, in to Dezotti.",
+   "caption": "Troglio plays it with the outside of his foot, in to Dezotti.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Troglio",
+   "team": "ARG"
+  },
+  {
+   "id": "l104",
+   "voice": "main",
+   "start": 512.62,
+   "end": 515.99,
+   "text": "Buchwald stays on his feet, and that is why he wins it.",
+   "caption": "Buchwald stays on his feet, and that is why he wins it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Buchwald",
+   "team": "FRG"
+  },
+  {
+   "id": "l105",
+   "voice": "second",
+   "start": 516.29,
+   "end": 520.17,
+   "text": "I would love to hear what Carlos Bilardo says to them at the break.",
+   "caption": "I would love to hear what Carlos Bilardo says to them at the break.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l106",
+   "voice": "second",
+   "start": 522.61,
+   "end": 526.2,
+   "text": "One good run, that is all it needs. Somebody has to make it.",
+   "caption": "One good run, that is all it needs. Somebody has to make it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l107",
+   "voice": "second",
+   "start": 527.75,
+   "end": 533.47,
+   "text": "West Germany needed penalties to beat England in the semi-final. It was one each after extra time.",
+   "caption": "West Germany needed penalties to beat England in the semi-final. It was one each after extra time.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l108",
+   "voice": "main",
+   "start": 536.66,
+   "end": 538.89,
+   "text": "One-two between Hassler and Voller.",
+   "caption": "One-two between Hassler and Voller.",
+   "basis": "simulated"
+  },
+  {
    "id": "l109",
    "voice": "main",
-   "start": 519.28,
-   "end": 521.22,
-   "text": "Basualdo, toe first, and away.",
-   "caption": "Basualdo, toe first, and away.",
+   "start": 539.19,
+   "end": 542.15,
+   "text": "Sensini does the simple thing, and does it well.",
+   "caption": "Sensini does the simple thing, and does it well.",
    "basis": "simulated"
   },
   {
    "id": "l110",
-   "voice": "main",
-   "start": 523.85,
-   "end": 527.1,
-   "text": "Around the edge of the area now, Troglio to Basualdo.",
-   "caption": "Around the edge of the area now, Troglio to Basualdo.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 542.45,
+   "end": 546.17,
+   "text": "There is a bit of needle in this one. You can hear the tackles.",
+   "caption": "There is a bit of needle in this one. You can hear the tackles.",
+   "basis": "opinion"
   },
   {
    "id": "l111",
-   "voice": "main",
-   "start": 527.4,
-   "end": 530.25,
-   "text": "Buchwald leaves a leg there, just long enough.",
-   "caption": "Buchwald leaves a leg there, just long enough.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 547.85,
+   "end": 551.9,
+   "text": "Maradona is asking questions. Buchwald does not have all the answers.",
+   "caption": "Maradona is asking questions. Buchwald does not have all the answers.",
+   "basis": "opinion"
   },
   {
    "id": "l112",
-   "voice": "second",
-   "start": 530.55,
-   "end": 533.69,
-   "text": "Buchwald against Dezotti. I could watch that all day.",
-   "caption": "Buchwald against Dezotti. I could watch that all day.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l113",
-   "voice": "second",
-   "start": 535.05,
-   "end": 539.34,
-   "text": "You want Klinsmann running at people, not standing with his back to goal.",
-   "caption": "You want Klinsmann running at people, not standing with his back to goal.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l114",
-   "voice": "main",
-   "start": 541.42,
-   "end": 544.33,
-   "text": "He slides it into Klinsmann, between the lines.",
-   "caption": "He slides it into Klinsmann, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l115",
-   "voice": "main",
-   "start": 544.63,
-   "end": 547.43,
-   "text": "Basualdo saw that coming from a long way off.",
-   "caption": "Basualdo saw that coming from a long way off.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l116",
-   "voice": "second",
-   "start": 547.73,
-   "end": 550.64,
-   "text": "Augenthaler is a good size for this kind of match.",
-   "caption": "Augenthaler is a good size for this kind of match.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l117",
-   "voice": "second",
-   "start": 552.33,
-   "end": 556.32,
-   "text": "You do not envy Codesal. Every decision, half the ground disagrees.",
-   "caption": "You do not envy Codesal. Every decision, half the ground disagrees.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l118",
    "voice": "main",
    "start": 558.05,
    "end": 561.19,
@@ -1358,7 +1383,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l119",
+   "id": "l113",
    "voice": "second",
    "start": 561.54,
    "end": 566.28,
@@ -1367,7 +1392,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l120",
+   "id": "l114",
    "voice": "main",
    "start": 567.83,
    "end": 570.97,
@@ -1376,16 +1401,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l121",
+   "id": "l115",
    "voice": "second",
-   "start": 574.54,
-   "end": 578.65,
-   "text": "Maradona is not getting much service. He may have to come and find it.",
-   "caption": "Maradona is not getting much service. He may have to come and find it.",
+   "start": 574.2,
+   "end": 579.63,
+   "text": "The first touch from Maradona has been lovely. It gives him a second that others do not have.",
+   "caption": "The first touch from Maradona has been lovely. It gives him a second that others do not have.",
    "basis": "opinion"
   },
   {
-   "id": "l122",
+   "id": "l116",
    "voice": "main",
    "start": 581.92,
    "end": 586.82,
@@ -1394,16 +1419,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l123",
+   "id": "l117",
    "voice": "second",
-   "start": 589.82,
-   "end": 593.7,
-   "text": "Dezotti has gone quiet. That worries me more than when he is loud.",
-   "caption": "Dezotti has gone quiet. That worries me more than when he is loud.",
+   "start": 591.04,
+   "end": 594.24,
+   "text": "I think Maradona is one good touch away from something.",
+   "caption": "I think Maradona is one good touch away from something.",
    "basis": "opinion"
   },
   {
-   "id": "l124",
+   "id": "l118",
    "voice": "main",
    "start": 598.3,
    "end": 601.27,
@@ -1412,7 +1437,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l125",
+   "id": "l119",
    "voice": "main",
    "start": 601.62,
    "end": 603.11,
@@ -1421,151 +1446,170 @@
    "basis": "sourced"
   },
   {
+   "id": "l120",
+   "voice": "second",
+   "start": 606.2,
+   "end": 610.71,
+   "text": "When Lorenzo has it, everybody else starts to run. That tells you something.",
+   "caption": "When Lorenzo has it, everybody else starts to run. That tells you something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l121",
+   "voice": "second",
+   "start": 613.09,
+   "end": 616.98,
+   "text": "West Germany have left one side open, and I am not sure they know.",
+   "caption": "West Germany have left one side open, and I am not sure they know.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l122",
+   "voice": "second",
+   "start": 619.01,
+   "end": 622.61,
+   "text": "The defenders are winning so far. I say that as a compliment.",
+   "caption": "The defenders are winning so far. I say that as a compliment.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l123",
+   "voice": "main",
+   "start": 622.91,
+   "end": 625.25,
+   "text": "It breaks to Basualdo, and he is off.",
+   "caption": "It breaks to Basualdo, and he is off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l124",
+   "voice": "main",
+   "start": 625.55,
+   "end": 628.35,
+   "text": "That is where Dezotti wanted it a second ago.",
+   "caption": "That is where Dezotti wanted it a second ago.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l125",
+   "voice": "second",
+   "start": 630.36,
+   "end": 635.16,
+   "text": "Look how early Buchwald turns his head. He has the picture before he has the ball.",
+   "caption": "Look how early Buchwald turns his head. He has the picture before he has the ball.",
+   "basis": "opinion"
+  },
+  {
    "id": "l126",
    "voice": "main",
-   "start": 607.37,
-   "end": 609.49,
-   "text": "Dezotti spins away from Buchwald.",
-   "caption": "Dezotti spins away from Buchwald.",
-   "basis": "simulated"
+   "start": 641.62,
+   "end": 648.05,
+   "text": "At a penalty, the goalkeeper has to stand on his line, and he may not move his feet until the ball is kicked.",
+   "caption": "At a penalty, the goalkeeper has to stand on his line, and he may not move his feet until the ball is kicked.",
+   "basis": "sourced",
+   "law": "penalty_keeper_still"
   },
   {
    "id": "l127",
    "voice": "main",
-   "start": 609.79,
-   "end": 612.3,
-   "text": "Buchwald gets a foot in. Good defending.",
-   "caption": "Buchwald gets a foot in. Good defending.",
-   "basis": "simulated"
+   "start": 649.29,
+   "end": 653.28,
+   "text": "Voller goes into the book. Yellow card, number nine, West Germany.",
+   "caption": "Voller goes into the book. Yellow card, number nine, West Germany.",
+   "basis": "sourced"
   },
   {
    "id": "l128",
-   "voice": "second",
-   "start": 612.6,
-   "end": 616.77,
-   "text": "Buchwald has read everything so far. It is like he has seen the script.",
-   "caption": "Buchwald has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l129",
-   "voice": "second",
-   "start": 621.62,
-   "end": 625.11,
-   "text": "Fourteen goals in six matches for West Germany before today.",
-   "caption": "Fourteen goals in six matches for West Germany before today.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l130",
    "voice": "main",
-   "start": 628.6,
-   "end": 631.79,
-   "text": "Collected by Augenthaler, just outside his own area.",
-   "caption": "Collected by Augenthaler, just outside his own area.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l131",
-   "voice": "main",
-   "start": 632.09,
-   "end": 634.72,
-   "text": "A heavy touch, but Klinsmann gets it back.",
-   "caption": "A heavy touch, but Klinsmann gets it back.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l132",
-   "voice": "main",
-   "start": 635.02,
-   "end": 639.74,
-   "text": "Klinsmann is on his own in there, and three Argentine shirts come away with it.",
-   "caption": "Klinsmann is on his own in there, and three Argentine shirts come away with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 641.82,
-   "end": 644.9,
-   "text": "Yellow card for Voller, number nine, West Germany.",
-   "caption": "Yellow card for Voller, number nine, West Germany.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l134",
-   "voice": "main",
-   "start": 651.92,
-   "end": 656.13,
+   "start": 654.62,
+   "end": 658.84,
    "text": "A change for Argentina. Number six, Calderon, comes on for Burruchaga.",
    "caption": "A change for Argentina. Number six, Calderon, comes on for Burruchaga.",
    "basis": "sourced"
   },
   {
+   "id": "l129",
+   "voice": "main",
+   "start": 662.85,
+   "end": 665.81,
+   "text": "Illgner drops it on the toe of Matthaus. Lovely.",
+   "caption": "Illgner drops it on the toe of Matthaus. Lovely.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l130",
+   "voice": "main",
+   "start": 666.11,
+   "end": 668.62,
+   "text": "Voller backs into Sensini, and keeps it.",
+   "caption": "Voller backs into Sensini, and keeps it.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Voller",
+   "team": "FRG"
+  },
+  {
+   "id": "l131",
+   "voice": "main",
+   "start": 668.92,
+   "end": 671.83,
+   "text": "Troglio throws a leg at it, and that is enough.",
+   "caption": "Troglio throws a leg at it, and that is enough.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Troglio",
+   "team": "ARG"
+  },
+  {
+   "id": "l132",
+   "voice": "second",
+   "start": 672.13,
+   "end": 676.19,
+   "text": "West Germany go left, right, left, like a man looking for his keys.",
+   "caption": "West Germany go left, right, left, like a man looking for his keys.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l133",
+   "voice": "main",
+   "start": 678.72,
+   "end": 682.88,
+   "text": "Maradona leaves it for Dezotti. They did not even look at each other.",
+   "caption": "Maradona leaves it for Dezotti. They did not even look at each other.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l134",
+   "voice": "main",
+   "start": 683.18,
+   "end": 687.0,
+   "text": "Buchwald takes no chances, and it goes back where it came from.",
+   "caption": "Buchwald takes no chances, and it goes back where it came from.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Buchwald",
+   "team": "FRG"
+  },
+  {
    "id": "l135",
    "voice": "second",
-   "start": 659.63,
-   "end": 664.03,
-   "text": "The distances are too big. Basualdo and Dezotti are in different postcodes.",
-   "caption": "The distances are too big. Basualdo and Dezotti are in different postcodes.",
+   "start": 687.3,
+   "end": 689.24,
+   "text": "Lorenzo has hardly wasted a ball.",
+   "caption": "Lorenzo has hardly wasted a ball.",
    "basis": "opinion"
   },
   {
    "id": "l136",
-   "voice": "main",
-   "start": 664.33,
-   "end": 668.21,
-   "text": "Basualdo and Hassler, shoulder to shoulder, and Basualdo has it.",
-   "caption": "Basualdo and Hassler, shoulder to shoulder, and Basualdo has it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 690.77,
+   "end": 695.74,
+   "text": "Simon does not dive in. He stands up and makes Voller think. That is good defending.",
+   "caption": "Simon does not dive in. He stands up and makes Voller think. That is good defending.",
+   "basis": "opinion"
   },
   {
    "id": "l137",
-   "voice": "main",
-   "start": 668.51,
-   "end": 671.93,
-   "text": "Not quite the weight on it, and Buchwald says thank you.",
-   "caption": "Not quite the weight on it, and Buchwald says thank you.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l138",
-   "voice": "second",
-   "start": 673.59,
-   "end": 677.93,
-   "text": "Argentina are happy to sit and wait. It takes patience to break that down.",
-   "caption": "Argentina are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l139",
-   "voice": "second",
-   "start": 680.16,
-   "end": 684.21,
-   "text": "Simple football is the hardest football. Matthaus makes it look easy.",
-   "caption": "Simple football is the hardest football. Matthaus makes it look easy.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l140",
-   "voice": "second",
-   "start": 685.79,
-   "end": 690.07,
-   "text": "West Germany are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "West Germany are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l141",
-   "voice": "second",
-   "start": 692.79,
-   "end": 696.56,
-   "text": "A match like this one, Codesal needs good legs and a thick skin.",
-   "caption": "A match like this one, Codesal needs good legs and a thick skin.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l142",
    "voice": "main",
    "start": 698.19,
    "end": 701.27,
@@ -1574,7 +1618,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l143",
+   "id": "l138",
    "voice": "main",
    "start": 701.62,
    "end": 704.24,
@@ -1583,7 +1627,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l144",
+   "id": "l139",
    "voice": "second",
    "start": 704.59,
    "end": 706.99,
@@ -1592,124 +1636,124 @@
    "basis": "opinion"
   },
   {
+   "id": "l140",
+   "voice": "main",
+   "start": 710.13,
+   "end": 713.72,
+   "text": "Illgner looks long, thinks again, and gives it to Berthold.",
+   "caption": "Illgner looks long, thinks again, and gives it to Berthold.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Illgner",
+   "team": "FRG"
+  },
+  {
+   "id": "l141",
+   "voice": "main",
+   "start": 714.02,
+   "end": 716.19,
+   "text": "Klinsmann flicks it on for Voller.",
+   "caption": "Klinsmann flicks it on for Voller.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l142",
+   "voice": "main",
+   "start": 716.49,
+   "end": 718.72,
+   "text": "Simon slides in and takes it clean.",
+   "caption": "Simon slides in and takes it clean.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Simon",
+   "team": "ARG"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 721.62,
+   "end": 726.97,
+   "text": "Before today Argentina had played six matches here, with five goals for and three against.",
+   "caption": "Before today Argentina had played six matches here, with five goals for and three against.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l144",
+   "voice": "main",
+   "start": 729.61,
+   "end": 733.54,
+   "text": "Lorenzo and Calderon, the two of them, passing it round Matthaus.",
+   "caption": "Lorenzo and Calderon, the two of them, passing it round Matthaus.",
+   "basis": "simulated"
+  },
+  {
    "id": "l145",
    "voice": "main",
-   "start": 709.99,
-   "end": 712.39,
-   "text": "Klinsmann holds it up, waits for help.",
-   "caption": "Klinsmann holds it up, waits for help.",
-   "basis": "simulated"
+   "start": 733.84,
+   "end": 737.26,
+   "text": "Maradona takes it on his chest with Buchwald behind him.",
+   "caption": "Maradona takes it on his chest with Buchwald behind him.",
+   "basis": "simulated",
+   "skill": "chest_control",
+   "player": "Maradona",
+   "team": "ARG"
   },
   {
    "id": "l146",
    "voice": "main",
-   "start": 712.69,
-   "end": 715.77,
-   "text": "It is a yard behind Klinsmann, and he has to stop.",
-   "caption": "It is a yard behind Klinsmann, and he has to stop.",
+   "start": 737.56,
+   "end": 740.98,
+   "text": "Not quite the weight on it, and Buchwald says thank you.",
+   "caption": "Not quite the weight on it, and Buchwald says thank you.",
    "basis": "simulated"
   },
   {
    "id": "l147",
    "voice": "second",
-   "start": 716.07,
-   "end": 719.78,
-   "text": "Argentina have left one side open, and I am not sure they know.",
-   "caption": "Argentina have left one side open, and I am not sure they know.",
+   "start": 741.28,
+   "end": 746.31,
+   "text": "Watch how Maradona uses his body. Buchwald can see the ball, but he cannot get to it.",
+   "caption": "Watch how Maradona uses his body. Buchwald can see the ball, but he cannot get to it.",
    "basis": "opinion"
   },
   {
    "id": "l148",
-   "voice": "main",
-   "start": 721.62,
-   "end": 726.91,
-   "text": "It is easy to forget that Cameroon beat Argentina in the first match, by one goal to nil.",
-   "caption": "It is easy to forget that Cameroon beat Argentina in the first match, by one goal to nil.",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 749.02,
+   "end": 753.53,
+   "text": "Troglio wins it, gives it, and goes to win it again. That is his whole job.",
+   "caption": "Troglio wins it, gives it, and goes to win it again. That is his whole job.",
+   "basis": "opinion"
   },
   {
    "id": "l149",
-   "voice": "second",
-   "start": 729.1,
-   "end": 732.81,
-   "text": "Troglio is pointing where he wants it. He is the boss in there.",
-   "caption": "Troglio is pointing where he wants it. He is the boss in there.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 754.96,
+   "end": 757.87,
+   "text": "Illgner throws it, flat and quick, to Berthold.",
+   "caption": "Illgner throws it, flat and quick, to Berthold.",
+   "basis": "simulated"
   },
   {
    "id": "l150",
    "voice": "main",
-   "start": 734.68,
-   "end": 737.82,
-   "text": "Goycochea goes long this time, looking for Dezotti.",
-   "caption": "Goycochea goes long this time, looking for Dezotti.",
+   "start": 758.17,
+   "end": 761.42,
+   "text": "And there is Klinsmann, number eighteen, on the move.",
+   "caption": "And there is Klinsmann, number eighteen, on the move.",
    "basis": "simulated"
   },
   {
    "id": "l151",
    "voice": "main",
-   "start": 738.12,
-   "end": 740.46,
-   "text": "Low into Dezotti, and he has company.",
-   "caption": "Low into Dezotti, and he has company.",
+   "start": 761.72,
+   "end": 764.69,
+   "text": "A touch from Serrizuela, and the danger is over.",
+   "caption": "A touch from Serrizuela, and the danger is over.",
    "basis": "simulated"
   },
   {
    "id": "l152",
-   "voice": "main",
-   "start": 740.76,
-   "end": 744.86,
-   "text": "Argentina lose it, and look how fast West Germany get men around it.",
-   "caption": "Argentina lose it, and look how fast West Germany get men around it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l153",
-   "voice": "second",
-   "start": 745.16,
-   "end": 747.16,
-   "text": "Calderon has hardly wasted a ball.",
-   "caption": "Calderon has hardly wasted a ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 748.67,
-   "end": 752.77,
-   "text": "West Germany win it in midfield, Buchwald with a good strong tackle.",
-   "caption": "West Germany win it in midfield, Buchwald with a good strong tackle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 753.07,
-   "end": 755.98,
-   "text": "Klinsmann pins Sensini, and waits for the ball.",
-   "caption": "Klinsmann pins Sensini, and waits for the ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l156",
-   "voice": "main",
-   "start": 756.28,
-   "end": 760.21,
-   "text": "Lovely football from West Germany, with nothing at the end of it.",
-   "caption": "Lovely football from West Germany, with nothing at the end of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l157",
-   "voice": "second",
-   "start": 760.51,
-   "end": 763.31,
-   "text": "Sensini plays with his head. It saves his legs.",
-   "caption": "Sensini plays with his head. It saves his legs.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l158",
    "voice": "main",
    "start": 768.42,
    "end": 771.27,
@@ -1718,7 +1762,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l159",
+   "id": "l153",
    "voice": "main",
    "start": 771.62,
    "end": 773.79,
@@ -1727,7 +1771,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l160",
+   "id": "l154",
    "voice": "second",
    "start": 774.14,
    "end": 782.48,
@@ -1736,133 +1780,141 @@
    "basis": "opinion"
   },
   {
-   "id": "l161",
+   "id": "l155",
+   "voice": "second",
+   "start": 791.62,
+   "end": 794.76,
+   "text": "Nobody has beaten West Germany at this tournament yet.",
+   "caption": "Nobody has beaten West Germany at this tournament yet.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l156",
    "voice": "main",
-   "start": 786.63,
-   "end": 789.93,
-   "text": "It is with Basualdo, wide on the right, near the line.",
-   "caption": "It is with Basualdo, wide on the right, near the line.",
+   "start": 798.41,
+   "end": 801.32,
+   "text": "Lorenzo turns on the ball, that is nicely done.",
+   "caption": "Lorenzo turns on the ball, that is nicely done.",
    "basis": "simulated"
+  },
+  {
+   "id": "l157",
+   "voice": "main",
+   "start": 801.62,
+   "end": 803.62,
+   "text": "Lorenzo drives forward with it.",
+   "caption": "Lorenzo drives forward with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l158",
+   "voice": "main",
+   "start": 803.92,
+   "end": 806.54,
+   "text": "Hassler was there again. He is everywhere.",
+   "caption": "Hassler was there again. He is everywhere.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 808.99,
+   "end": 812.01,
+   "text": "Quick, quick, quick. Buchwald, Voller, Klinsmann.",
+   "caption": "Quick, quick, quick. Buchwald, Voller, Klinsmann.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l160",
+   "voice": "main",
+   "start": 812.31,
+   "end": 814.99,
+   "text": "Troglio reads the pass before it is played.",
+   "caption": "Troglio reads the pass before it is played.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l161",
+   "voice": "second",
+   "start": 815.29,
+   "end": 818.72,
+   "text": "I would not like to be on the end of some of these tackles.",
+   "caption": "I would not like to be on the end of some of these tackles.",
+   "basis": "opinion"
   },
   {
    "id": "l162",
    "voice": "main",
-   "start": 790.23,
-   "end": 793.6,
-   "text": "Dezotti and Maradona, side by side, both asking for it.",
-   "caption": "Dezotti and Maradona, side by side, both asking for it.",
-   "basis": "simulated"
+   "start": 821.5,
+   "end": 824.01,
+   "text": "Dezotti down the line now, at full pace.",
+   "caption": "Dezotti down the line now, at full pace.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Dezotti",
+   "team": "ARG"
   },
   {
    "id": "l163",
    "voice": "main",
-   "start": 793.9,
-   "end": 796.75,
-   "text": "Buchwald wins the header, and he wins it well.",
-   "caption": "Buchwald wins the header, and he wins it well.",
-   "basis": "simulated"
+   "start": 824.31,
+   "end": 827.22,
+   "text": "Buchwald puts it out for a throw. Safety first.",
+   "caption": "Buchwald puts it out for a throw. Safety first.",
+   "basis": "simulated",
+   "skill": "throw_in",
+   "player": "Buchwald",
+   "team": "FRG"
   },
   {
    "id": "l164",
    "voice": "second",
-   "start": 799.44,
-   "end": 803.27,
-   "text": "Everybody in here has an opinion about Voller. Including Sensini.",
-   "caption": "Everybody in here has an opinion about Voller. Including Sensini.",
+   "start": 827.52,
+   "end": 831.4,
+   "text": "Maradona and Dezotti understand each other. You cannot coach that.",
+   "caption": "Maradona and Dezotti understand each other. You cannot coach that.",
    "basis": "opinion"
   },
   {
    "id": "l165",
    "voice": "main",
-   "start": 803.57,
-   "end": 806.93,
-   "text": "Hassler takes one touch to stop it, and one to move it.",
-   "caption": "Hassler takes one touch to stop it, and one to move it.",
-   "basis": "simulated"
+   "start": 833.88,
+   "end": 836.23,
+   "text": "Inside to Hassler. Outside to Voller.",
+   "caption": "Inside to Hassler. Outside to Voller.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l166",
    "voice": "main",
-   "start": 807.23,
-   "end": 809.63,
-   "text": "Calderon slides across and pinches it.",
-   "caption": "Calderon slides across and pinches it.",
+   "start": 836.53,
+   "end": 839.32,
+   "text": "Simon slides, and he takes the ball, cleanly.",
+   "caption": "Simon slides, and he takes the ball, cleanly.",
    "basis": "simulated"
   },
   {
    "id": "l167",
    "voice": "second",
-   "start": 812.02,
-   "end": 816.14,
-   "text": "Hassler and Troglio have run past each other about a hundred times now.",
-   "caption": "Hassler and Troglio have run past each other about a hundred times now.",
+   "start": 839.62,
+   "end": 841.74,
+   "text": "Now the simple things get difficult.",
+   "caption": "Now the simple things get difficult.",
    "basis": "opinion"
   },
   {
    "id": "l168",
    "voice": "second",
-   "start": 821.62,
-   "end": 826.7,
-   "text": "In the quarter-final it was Czechoslovakia, and West Germany won it by one goal to nil.",
-   "caption": "In the quarter-final it was Czechoslovakia, and West Germany won it by one goal to nil.",
-   "basis": "sourced"
+   "start": 843.45,
+   "end": 846.82,
+   "text": "Do you stick or do you twist? I would not like to choose.",
+   "caption": "Do you stick or do you twist? I would not like to choose.",
+   "basis": "opinion"
   },
   {
    "id": "l169",
-   "voice": "main",
-   "start": 829.39,
-   "end": 832.53,
-   "text": "Maradona hugs the line, and the ball sticks to him.",
-   "caption": "Maradona hugs the line, and the ball sticks to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l170",
-   "voice": "main",
-   "start": 832.83,
-   "end": 835.97,
-   "text": "Almost. Hassler got the very end of his boot to it.",
-   "caption": "Almost. Hassler got the very end of his boot to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l171",
-   "voice": "second",
-   "start": 836.27,
-   "end": 839.63,
-   "text": "It only needs one. One bounce, one slip, one good idea.",
-   "caption": "It only needs one. One bounce, one slip, one good idea.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l172",
-   "voice": "main",
-   "start": 842.18,
-   "end": 845.09,
-   "text": "Here come West Germany. Hassler leads them out.",
-   "caption": "Here come West Germany. Hassler leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l173",
-   "voice": "main",
-   "start": 845.39,
-   "end": 847.73,
-   "text": "But Serrizuela reads it and steps in.",
-   "caption": "But Serrizuela reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l174",
-   "voice": "second",
-   "start": 848.03,
-   "end": 850.89,
-   "text": "Nobody wants to be the man who makes the mistake.",
-   "caption": "Nobody wants to be the man who makes the mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l175",
    "voice": "main",
    "start": 851.92,
    "end": 856.08,
@@ -1871,79 +1923,63 @@
    "basis": "sourced"
   },
   {
-   "id": "l176",
+   "id": "l170",
    "voice": "second",
-   "start": 859.96,
-   "end": 862.47,
+   "start": 861.62,
+   "end": 867.73,
+   "text": "To be onside you need two opponents between you and the goal line. The goalkeeper is usually one of them.",
+   "caption": "To be onside you need two opponents between you and the goal line. The goalkeeper is usually one of them.",
+   "basis": "sourced",
+   "law": "offside_two"
+  },
+  {
+   "id": "l171",
+   "voice": "second",
+   "start": 870.27,
+   "end": 873.64,
+   "text": "It only needs one. One bounce, one slip, one good idea.",
+   "caption": "It only needs one. One bounce, one slip, one good idea.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l172",
+   "voice": "main",
+   "start": 873.94,
+   "end": 877.3,
+   "text": "West Germany drop off, so Sensini can bring it forward.",
+   "caption": "West Germany drop off, so Sensini can bring it forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 877.6,
+   "end": 880.45,
+   "text": "West Germany win it, and now it is their turn.",
+   "caption": "West Germany win it, and now it is their turn.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
+  },
+  {
+   "id": "l174",
+   "voice": "second",
+   "start": 883.27,
+   "end": 885.79,
    "text": "If you have a trick left, now is the time.",
    "caption": "If you have a trick left, now is the time.",
    "basis": "opinion"
   },
   {
-   "id": "l177",
-   "voice": "main",
-   "start": 862.77,
-   "end": 865.63,
-   "text": "Littbarski gives it away, straight to Lorenzo.",
-   "caption": "Littbarski gives it away, straight to Lorenzo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l178",
-   "voice": "main",
-   "start": 865.93,
-   "end": 868.89,
-   "text": "He waits too long, and Buchwald closes the door.",
-   "caption": "He waits too long, and Buchwald closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l179",
+   "id": "l175",
    "voice": "second",
-   "start": 871.71,
-   "end": 875.77,
-   "text": "The space is on the far side. West Germany have not looked there yet.",
-   "caption": "The space is on the far side. West Germany have not looked there yet.",
+   "start": 888.59,
+   "end": 892.65,
+   "text": "Illgner has kept them out up to now. He will be counting the minutes.",
+   "caption": "Illgner has kept them out up to now. He will be counting the minutes.",
    "basis": "opinion"
   },
   {
-   "id": "l180",
-   "voice": "main",
-   "start": 878.57,
-   "end": 881.43,
-   "text": "And West Germany are three against three here.",
-   "caption": "And West Germany are three against three here.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 881.73,
-   "end": 885.54,
-   "text": "Argentina shut the gate, with Calderon the last man through it.",
-   "caption": "Argentina shut the gate, with Calderon the last man through it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l182",
-   "voice": "second",
-   "start": 885.84,
-   "end": 888.64,
-   "text": "Whoever scores next may not have to score again.",
-   "caption": "Whoever scores next may not have to score again.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l183",
-   "voice": "second",
-   "start": 891.01,
-   "end": 895.24,
-   "text": "When Argentina lose it, count how many run back. That is the real test.",
-   "caption": "When Argentina lose it, count how many run back. That is the real test.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l184",
+   "id": "l176",
    "voice": "main",
    "start": 899.1,
    "end": 901.27,
@@ -1952,7 +1988,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l185",
+   "id": "l177",
    "voice": "main",
    "start": 901.62,
    "end": 904.87,
@@ -1961,223 +1997,233 @@
    "basis": "sourced"
   },
   {
+   "id": "l178",
+   "voice": "main",
+   "start": 907.4,
+   "end": 910.59,
+   "text": "It is with Brehme, wide on the right, near the line.",
+   "caption": "It is with Brehme, wide on the right, near the line.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l179",
+   "voice": "main",
+   "start": 910.89,
+   "end": 913.63,
+   "text": "He slides it into Voller, between the lines.",
+   "caption": "He slides it into Voller, between the lines.",
+   "basis": "simulated",
+   "skill": "pass_through"
+  },
+  {
+   "id": "l180",
+   "voice": "main",
+   "start": 913.93,
+   "end": 918.03,
+   "text": "West Germany lose it, and look how fast Argentina get men around it.",
+   "caption": "West Germany lose it, and look how fast Argentina get men around it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l181",
+   "voice": "main",
+   "start": 920.99,
+   "end": 924.3,
+   "text": "Now the pace goes up. Lorenzo, Dezotti, Lorenzo again.",
+   "caption": "Now the pace goes up. Lorenzo, Dezotti, Lorenzo again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l182",
+   "voice": "main",
+   "start": 924.6,
+   "end": 927.33,
+   "text": "Buchwald is strong, and he shepherds it out.",
+   "caption": "Buchwald is strong, and he shepherds it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l183",
+   "voice": "second",
+   "start": 927.63,
+   "end": 930.72,
+   "text": "Sensini has a lovely left foot, or a very lucky one.",
+   "caption": "Sensini has a lovely left foot, or a very lucky one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l184",
+   "voice": "main",
+   "start": 931.62,
+   "end": 937.31,
+   "text": "Before today West Germany had played six matches here, with fourteen goals for and five against.",
+   "caption": "Before today West Germany had played six matches here, with fourteen goals for and five against.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l185",
+   "voice": "main",
+   "start": 940.46,
+   "end": 943.37,
+   "text": "Matthaus takes it from Kohler, and off they go.",
+   "caption": "Matthaus takes it from Kohler, and off they go.",
+   "basis": "simulated"
+  },
+  {
    "id": "l186",
    "voice": "main",
-   "start": 907.97,
-   "end": 910.77,
-   "text": "Sensini, a few steps forward, and a few more.",
-   "caption": "Sensini, a few steps forward, and a few more.",
+   "start": 943.67,
+   "end": 946.64,
+   "text": "Smothered. Calderon and Simon, one on each side.",
+   "caption": "Smothered. Calderon and Simon, one on each side.",
    "basis": "simulated"
   },
   {
    "id": "l187",
-   "voice": "main",
-   "start": 911.07,
-   "end": 913.52,
-   "text": "Inside to Lorenzo. Outside to Maradona.",
-   "caption": "Inside to Lorenzo. Outside to Maradona.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 946.94,
+   "end": 950.65,
+   "text": "It is funny, everybody watches the ball. Watch Brehme instead.",
+   "caption": "It is funny, everybody watches the ball. Watch Brehme instead.",
+   "basis": "opinion"
   },
   {
    "id": "l188",
-   "voice": "main",
-   "start": 913.82,
-   "end": 916.9,
-   "text": "Buchwald turns it back to his goalkeeper, no fuss.",
-   "caption": "Buchwald turns it back to his goalkeeper, no fuss.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 952.26,
+   "end": 955.29,
+   "text": "Buchwald has got two jobs there, and only two legs.",
+   "caption": "Buchwald has got two jobs there, and only two legs.",
+   "basis": "opinion"
   },
   {
    "id": "l189",
-   "voice": "second",
-   "start": 917.2,
-   "end": 919.49,
-   "text": "Dezotti just needs one to drop for him.",
-   "caption": "Dezotti just needs one to drop for him.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 961.82,
+   "end": 966.03,
+   "text": "Troglio goes into the book. Yellow card, number twenty-one, Argentina.",
+   "caption": "Troglio goes into the book. Yellow card, number twenty-one, Argentina.",
+   "basis": "sourced"
   },
   {
    "id": "l190",
-   "voice": "main",
-   "start": 921.62,
-   "end": 926.69,
-   "text": "West Germany opened this tournament with a win over Yugoslavia, by four goals to one.",
-   "caption": "West Germany opened this tournament with a win over Yugoslavia, by four goals to one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l191",
    "voice": "second",
-   "start": 929.67,
-   "end": 933.32,
-   "text": "Hassler is still running. I do not know where he gets it from.",
-   "caption": "Hassler is still running. I do not know where he gets it from.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l192",
-   "voice": "second",
-   "start": 935.39,
-   "end": 938.36,
-   "text": "Littbarski does not run much. He does not have to.",
-   "caption": "Littbarski does not run much. He does not have to.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l193",
-   "voice": "main",
-   "start": 941.18,
-   "end": 945.11,
-   "text": "West Germany from the throw-in. Littbarski has come over to help.",
-   "caption": "West Germany from the throw-in. Littbarski has come over to help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l194",
-   "voice": "main",
-   "start": 945.41,
-   "end": 948.72,
-   "text": "Cut out by Simon, who has had a very tidy game so far.",
-   "caption": "Cut out by Simon, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l195",
-   "voice": "second",
-   "start": 949.02,
-   "end": 953.82,
-   "text": "West Germany have width. What they do not have is somebody arriving in the middle.",
-   "caption": "West Germany have width. What they do not have is somebody arriving in the middle.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l196",
-   "voice": "second",
-   "start": 956.29,
-   "end": 960.69,
-   "text": "Littbarski is walking a thin line there. One bad step and Calderon is gone.",
-   "caption": "Littbarski is walking a thin line there. One bad step and Calderon is gone.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l197",
-   "voice": "main",
-   "start": 961.82,
-   "end": 967.28,
-   "text": "The referee reaches for his pocket. It is yellow, for Troglio, number twenty-one, Argentina.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Troglio, number twenty-one, Argentina.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l198",
-   "voice": "second",
-   "start": 967.63,
-   "end": 969.52,
+   "start": 966.38,
+   "end": 968.27,
    "text": "He is arguing about the penalty.",
    "caption": "He is arguing about the penalty.",
    "basis": "sourced"
   },
   {
-   "id": "l199",
+   "id": "l191",
    "voice": "main",
-   "start": 971.23,
-   "end": 976.07,
+   "start": 969.71,
+   "end": 974.55,
    "text": "Voller goes down in the box! Penalty! Argentina are furious! Brehme will take it.",
    "caption": "Voller goes down in the box! Penalty! Argentina are furious! Brehme will take it.",
    "basis": "sourced"
   },
   {
-   "id": "l200",
+   "id": "l192",
    "voice": "main",
-   "start": 976.42,
-   "end": 981.09,
+   "start": 974.9,
+   "end": 979.57,
    "text": "He scores! Low, right in the corner! West Germany lead with five minutes left!",
    "caption": "He scores! Low, right in the corner! West Germany lead with five minutes left!",
    "basis": "sourced"
   },
   {
-   "id": "l201",
+   "id": "l193",
    "voice": "second",
-   "start": 981.44,
-   "end": 987.61,
+   "start": 979.92,
+   "end": 986.09,
    "text": "Goycochea guessed right. He has saved penalties all through this tournament. He could not reach that one.",
    "caption": "Goycochea guessed right. He has saved penalties all through this tournament. He could not reach that one.",
    "basis": "opinion"
   },
   {
-   "id": "l202",
+   "id": "l194",
    "voice": "main",
-   "start": 987.96,
-   "end": 992.86,
+   "start": 986.44,
+   "end": 991.34,
    "text": "Brehme, number three, in the eighty-fifth minute. Argentina nil, West Germany one.",
    "caption": "Brehme, number three, in the eighty-fifth minute. Argentina nil, West Germany one.",
    "basis": "sourced"
   },
   {
-   "id": "l203",
+   "id": "l195",
    "voice": "second",
-   "start": 993.21,
-   "end": 999.32,
+   "start": 991.69,
+   "end": 997.8,
    "text": "Right foot, low, right in the side netting. Even if the keeper goes the right way, he runs out of arm.",
    "caption": "Right foot, low, right in the side netting. Even if the keeper goes the right way, he runs out of arm.",
    "basis": "opinion"
   },
   {
-   "id": "l204",
+   "id": "l196",
    "voice": "main",
-   "start": 1001.09,
-   "end": 1004.12,
+   "start": 999.26,
+   "end": 1002.29,
    "text": "Now there is trouble, Dezotti has hold of Kohler!",
    "caption": "Now there is trouble, Dezotti has hold of Kohler!",
    "basis": "sourced"
   },
   {
-   "id": "l205",
+   "id": "l197",
    "voice": "main",
-   "start": 1004.47,
-   "end": 1006.98,
+   "start": 1002.64,
+   "end": 1005.15,
    "text": "Another red! Argentina are down to nine!",
    "caption": "Another red! Argentina are down to nine!",
    "basis": "sourced"
   },
   {
-   "id": "l206",
+   "id": "l198",
    "voice": "second",
-   "start": 1007.33,
-   "end": 1011.39,
+   "start": 1005.5,
+   "end": 1009.56,
    "text": "It has all boiled over. This is not going to win any beauty contests.",
    "caption": "It has all boiled over. This is not going to win any beauty contests.",
    "basis": "opinion"
   },
   {
-   "id": "l207",
+   "id": "l199",
    "voice": "main",
-   "start": 1012.43,
-   "end": 1017.55,
-   "text": "The referee reaches for his pocket. It is yellow, for Maradona, number ten, Argentina.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Maradona, number ten, Argentina.",
+   "start": 1010.94,
+   "end": 1014.81,
+   "text": "Maradona goes into the book. Yellow card, number ten, Argentina.",
+   "caption": "Maradona goes into the book. Yellow card, number ten, Argentina.",
    "basis": "sourced"
   },
   {
-   "id": "l208",
+   "id": "l200",
    "voice": "second",
-   "start": 1017.9,
-   "end": 1021.44,
+   "start": 1015.16,
+   "end": 1018.71,
    "text": "He has told the referee what he thinks, and it has cost him.",
    "caption": "He has told the referee what he thinks, and it has cost him.",
    "basis": "sourced"
   },
   {
-   "id": "l209",
+   "id": "l201",
    "voice": "second",
-   "start": 1024.59,
-   "end": 1027.67,
-   "text": "Argentina are running out of time, and they know it.",
-   "caption": "Argentina are running out of time, and they know it.",
+   "start": 1021.78,
+   "end": 1024.64,
+   "text": "Get it into Maradona, and get people around him.",
+   "caption": "Get it into Maradona, and get people around him.",
    "basis": "opinion"
   },
   {
-   "id": "l210",
+   "id": "l202",
+   "voice": "second",
+   "start": 1026.19,
+   "end": 1029.22,
+   "text": "Every clearance is worth a goal to West Germany now.",
+   "caption": "Every clearance is worth a goal to West Germany now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l203",
    "voice": "main",
    "start": 1031.92,
    "end": 1033.58,
@@ -2186,7 +2232,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l211",
+   "id": "l204",
    "voice": "main",
    "start": 1033.93,
    "end": 1036.44,
@@ -2195,7 +2241,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l212",
+   "id": "l205",
    "voice": "second",
    "start": 1036.79,
    "end": 1039.02,
@@ -2204,7 +2250,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l213",
+   "id": "l206",
    "voice": "main",
    "start": 1039.37,
    "end": 1044.66,
@@ -2213,7 +2259,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l214",
+   "id": "l207",
    "voice": "second",
    "start": 1045.01,
    "end": 1047.07,
@@ -2222,7 +2268,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l215",
+   "id": "l208",
    "voice": "main",
    "start": 1048.22,
    "end": 1050.56,
@@ -2231,7 +2277,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l216",
+   "id": "l209",
    "voice": "main",
    "start": 1050.91,
    "end": 1054.39,
@@ -2240,7 +2286,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l217",
+   "id": "l210",
    "voice": "main",
    "start": 1054.74,
    "end": 1059.46,
@@ -2249,7 +2295,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l218",
+   "id": "l211",
    "voice": "second",
    "start": 1059.81,
    "end": 1068.21,
@@ -2258,7 +2304,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l219",
+   "id": "l212",
    "voice": "main",
    "start": 1068.56,
    "end": 1073.29,

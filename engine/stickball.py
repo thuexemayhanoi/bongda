@@ -493,7 +493,8 @@ def pitch(c, cam, mode):
             ln((52.5 * s, -y), ((52.5 - d) * s, -y))
             ln((52.5 * s, y), ((52.5 - d) * s, y))
             ln(((52.5 - d) * s, -y), ((52.5 - d) * s, y))
-        arc(41.5 * s, 0, 9.15, *((math.pi - 0.925, math.pi + 0.925) if s > 0 else (-0.925, 0.925)))
+        if ERA >= 1938:  # the arc came into the laws in 1937
+            arc(41.5 * s, 0, 9.15, *((math.pi - 0.925, math.pi + 0.925) if s > 0 else (-0.925, 0.925)))
         fill(
             c,
             cam.poly(
@@ -904,6 +905,58 @@ def player(c, cam, pl):
     arm(b)
 
 
+def prop(c, cam, J, kind):
+    "what an official holds in his right hand: yellow, red, notebook, flag"
+    (e, h), z = cam.P([J["elR"], J["haR"]])
+    m = cam.f / max(z[1], 0.3)
+    c.save()
+    if kind == "screen":  # the square a referee draws in the air when he goes to the video screen
+        g = (J["haL"] + J["haR"]) / 2
+        w = (J["haL"] - J["haR"]) / 2
+        q = [cam.P([*(g + w * i)[:2], j])[0] for i, j in ((-1, 2.32), (1, 2.32), (1, 1.6), (-1, 1.6))]
+        c.move_to(*q[0])
+        for r in q[1:]:
+            c.line_to(*r)
+        c.close_path()
+        c.set_source_rgba(*WHITE, 0.95)
+        c.set_line_width(0.05 * m)
+        c.set_dash([0.12 * m, 0.09 * m])
+        c.stroke()
+        c.restore()
+        return
+    c.translate(*h)
+    if kind == "flag":
+        d = nz(J["haR"] - J["elR"])
+        (a, b), _ = cam.P([J["haR"] - d * 0.1, J["haR"] + d * 0.75])
+        c.translate(*-h)
+        line(c, a, b, 0.05 * m, INK)
+        u = (b - a) / max(1e-6, np.linalg.norm(b - a))
+        v = np.array([-u[1], u[0]])
+        v = v if v[1] > 0 or abs(v[1]) < 0.2 else -v  # the cloth hangs down
+        L = 0.42 * m
+        w = 0.06 * m * math.sin(TM * 7)
+        q = [b, b - u * L, b - u * L + v * L * 0.95 + u * w, b + v * L * 0.95 + u * w]
+        fill(c, q, YELLOW)
+        g = (q[0] + q[1] + q[2] + q[3]) / 4
+        for x, y in ((0, 2), (2, 0)):
+            fill(c, [q[x], (q[x] + q[x + 1]) / 2, g, (q[x] + q[(x - 1) % 4]) / 2], (0.86, 0.12, 0.14))
+        c.set_line_width(0.022 * m)
+        c.move_to(*q[0])
+        for r in q[1:]:
+            c.line_to(*r)
+        c.close_path()
+    else:
+        k, l = (0.13, 0.19) if kind == "notebook" else (0.15, 0.23)
+        up = kind == "notebook"
+        c.rectangle(-k * m, -l * m * (1 if up else 1.75), 2 * k * m, 1.6 * l * m)
+        c.set_source_rgb(*{"yellow": YELLOW, "red": (0.88, 0.1, 0.12), "notebook": WHITE}[kind])
+        c.fill_preserve()
+        c.set_line_width(0.035 * m)
+    c.set_source_rgb(*INK)
+    c.stroke()
+    c.restore()
+
+
 BALL = "classic"  # classic (white, dark panels) | leather (brown) | orange | modern
 BALLS = dict(
     classic=((1, 1, 1), INK),
@@ -1092,6 +1145,8 @@ def shot(
             continue
         if k == "p":
             player(c, cam, p)
+            if p.get("prop"):
+                prop(c, cam, p["J"], p["prop"])
         elif k == "b":
             ball(c, cam, bl, spin=TM * 9, trail=trail)
         elif k == "g":

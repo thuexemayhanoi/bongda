@@ -9,17 +9,21 @@ Rules: nothing about the result, the score or the cards is said before it happen
 """
 import collections, datetime, itertools, json, os, random, re, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
-import finals_research as R, stories_a, stories_b, match_extra as X, phrases as P
+import finals_research as R, stories_a, stories_b, match_extra as X, phrases as P, cues
 
 FIN = json.load(open(f"{ROOT}/data/finals.json", encoding="utf8")); FIN = {m["year"]: m for m in (FIN if isinstance(FIN, list) else FIN["matches"])}
 LINEUPS = {int(k): v for k, v in json.load(open(f"{ROOT}/data/lineups.json")).items()}
 S = {**stories_a.S, **stories_b.S}
 ROAD = json.load(open(f"{ROOT}/data/road.json", encoding="utf8"))
 STADIUM = {int(k): v for k, v in json.load(open(f"{ROOT}/data/stadiums.json", encoding="utf8")).items()}
+LAWS = json.load(open(f"{ROOT}/data/laws.json", encoding="utf8"))
 SAME = 4  # a line without a name in it is used in this many videos at most
 USED = collections.Counter()
 
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+def least(*a):
+    "the wording that fewer videos have used so far"
+    t = min(a, key=lambda q: USED[q]); USED[t] += 1; return t
 TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
 def num(n):
     if n < 20: return ONES[n]
@@ -87,10 +91,11 @@ class Match:
     # --- writing lines
     def say(s, v, text, basis, at=None, gap=.35, **k):
         text = re.sub(r"([.!?] )the Netherlands", r"\1The Netherlands", cap(the(text.strip()))); st = max(s.now, at or 0); en = st + dur(text, {"m": "main", "s": "second"}[v])
+        if basis == "simulated": k = {**cues.line(text, {n: c for c, n in s.num}), **k}
         s.lines.append(dict(id=f"l{len(s.lines) + 1:03}", voice={"m": "main", "s": "second"}[v], start=round(st, 2), end=round(en, 2), text=text, caption=text, basis=basis, **k)); s.now = en + gap
         return st, en
-    def block(s, items, gap=.35):
-        for v, t, b in items: s.say(v, t, b, gap=gap)
+    def block(s, items, gap=.35, **k):
+        for v, t, b in items: s.say(v, t, b, gap=gap, **k)
     @staticmethod
     def length(items, gap=.35): return sum(dur(the(t), {"m": "main", "s": "second"}[v]) + gap for v, t, _ in items)
 
@@ -178,11 +183,11 @@ class Match:
             s.now = max(s.now, want, t0 + .2)
             s.block(b["lead"]); ev = b.get("event"); hit = max(clock(b["m"]), s.now - .2)
             if ev:
-                s.events.append(dict(t=round(hit, 2), clock_t=round(clock(b["m"]), 2), **ev))
+                sig = cues.signal(ev, s.y); s.events.append(dict(t=round(hit, 2), clock_t=round(clock(b["m"]), 2), **ev, **({"signal": sig} if sig else {})))
                 if hit - clock(b["m"]) > 4: s.late.append((ev["type"], ev["minute"], round(hit - clock(b["m"]), 1)))
             if b["pri"] == 1: s.now = max(s.now, clock(b["m"]) + .1)
             if b.get("goal"): s.goal(b, q, clock, later)
-            else: s.block(b["body"])
+            else: s.block(b["body"], **({"law": ev["law"]} if ev and "law" in ev else {}))
             s.now += s.rng.uniform(.6, 1.6)
         s.fill(end - .5, first, t0); s.now = max(s.now, end)
         s.periods[-1]["end"] = round(s.now, 2)
@@ -250,11 +255,11 @@ class Match:
                 pool = [n for (c, n) in s.num if c == by]; hit = [n for n in pool if key(n) == full] or [n for n in pool if key(n)[-1] in full] or [n for n in pool if key(n)[0] == full[0]]
                 assert len(hit) == 1, (y, g["player"], hit)
                 k.update(pri=1, goal={"for": f, "by": by, "player": hit[0], "own": own, "i": gi, "when": s.when(mi, add)})
-                k["event"].update(team=f, player=hit[0], number=s.num[by, hit[0]], technique=X.TECH[y][gi][0], how=R.HOW[y][gi][1], penalty=bool(g.get("penalty")), own_goal=own, assist=g.get("assist")); gi += 1
+                sk, foot = cues.goal(X.TECH[y][gi][0]); k["event"].update(skill=sk, foot=foot, team=f, player=hit[0], number=s.num[by, hit[0]], technique=X.TECH[y][gi][0], how=R.HOW[y][gi][1], penalty=bool(g.get("penalty")), own_goal=own, assist=g.get("assist")); gi += 1
             out.append(k)
         for mi, lines in X.FACTS.get(y, []): out.append(dict(m=mi, per=mi, pri=2, lead=[], body=[(v, t, "sourced") for v, t in lines], event=dict(type="background", minute=str(mi))))
         assert gi == len(s.m["goals"]), y
-        s.place(out, s.road())
+        s.place(out, s.laws(), s.road())
         first = True
         for mi, c, p, col, why in s.cards:
             base, _, ad = mi.partition("+"); base = int(base); ev = dict(type="card", minute=mi, team=c, player=p, number=s.num.get((c, p)), card=col)
@@ -305,7 +310,7 @@ class Match:
             both_ok = all(m["us"] >= m["them"] for q in R_["road"].values() for m in q)
             if both_ok:
                 mine = [q for q in mine if not q.startswith(("Nobody has beaten", f"{t} have won every"))]
-                if t == s.t[0]["team"]: mine.insert(0, one("Neither of these two has lost a match at this tournament. After today, that changes for one of them.", "Two teams, and not one defeat between them at this World Cup.") if y != 1950 else "Two teams, and not one defeat between them at this World Cup.")
+                if t == s.t[0]["team"]: mine.insert(0, least("Neither of these two has lost a match at this tournament. After today, that changes for one of them.", "Two teams, and not one defeat between them at this World Cup.") if y != 1950 else "Two teams, and not one defeat between them at this World Cup.")
             r.shuffle(mine); out.append(mine[:5 if s.m["extra_time"] else 4])
         met = [m for m in R_["met"] if m["year"] != y]; both = []; a, b = [q["team"] for q in s.t]; ga, gb = a.replace("West ", ""), b.replace("West ", "")
         same = [m for m in R_["road"][a] if m["opp"] == b]; said = re.search(r"\bmet\b|rematch", told)
@@ -321,14 +326,27 @@ class Match:
             elif k and not w and y - k[-1] > 4 and "lost" not in told: both.append(f"{t} have been this close before, in {year_words(k[-1])}, and it got away from them.")
         q = [x for p in itertools.zip_longest(both, STADIUM[y]["say"][1:], *out) for x in p if x]
         return [(("s", "m")[i % 2], x) for i, x in enumerate(q)]
-    def place(s, out, facts):
-        """Spread the facts over the quiet minutes, away from everything that is on record."""
+    def laws(s, want=3):
+        """What the laws said in that year (data/laws.json): first the lines written for this final, then general ones, the least used first."""
+        own, gen = [], []
+        for r in LAWS:
+            for a, b, v, t in r["say"]:
+                if a <= s.y <= b: (own if a == b else gen).append((v, t, r["id"]))
+        gen = [g for g in gen if USED[g[1]] < SAME]; s.rng.shuffle(gen); gen.sort(key=lambda g: USED[g[1]])
+        o = own + gen[:max(0, want - len(own))]
+        for g in o: USED[g[1]] += 1
+        return o
+
+    def place(s, out, laws, facts):
+        """Spread the laws and the facts over the quiet minutes, away from everything that is on record."""
+        n = len(laws) + len(facts); at = {round((i + .5) * n / len(laws)) for i in range(len(laws))} if laws else set(); L, F = list(laws), list(facts)
+        facts = [L.pop(0) if L and (i in at or not F) else F.pop(0) if F else L.pop(0) for i in range(n)]
         busy = [k["m"] for k in out]; hi = 112 if s.m["extra_time"] else 86; free = [m for m in range(5, hi) if m not in (44, 45, 46, 47, 89, 90, 91, 104, 105, 106) and all(abs(m - b) >= 1.6 for b in busy)]
-        for i, (v, x) in enumerate(facts):
+        for i, (v, x, *law) in enumerate(facts):
             want = 5 + (hi - 6) * (i + .5) / len(facts)
             if not free: break
             m = min(free, key=lambda q: abs(q - want)); free = [q for q in free if abs(q - m) >= 3]
-            out.append(dict(m=m, per=m, pri=2, lead=[], body=[(v, x, "sourced")], event=dict(type="background", minute=str(m))))
+            out.append(dict(m=m, per=m, pri=2, lead=[], body=[(v, x, "sourced")], event=dict(type="law", law=law[0], minute=str(m)) if law else dict(type="background", minute=str(m))))
 
     def tally(s):
         a, c = [t["code"] for t in s.t]; x, z = s.score[a], s.score[c]
@@ -380,7 +398,7 @@ class Match:
             last = i == len(kicks) - 1; sc[code] += ok
             res = (f"He scores! {full[code]} have won the World Cup on penalties!" if ok and last else good[(i * 3 + y) % len(good)] if ok else
                    f"Over the bar! Over the bar! {full[opp]} have won the World Cup!" if last else "Over the bar! He has put it over the bar!" if "over" in det else "Off the bar! He has missed!" if "crossbar" in det else "Wide! It is wide!" if "wide" in det else f"Saved! {gk[opp]} saves!")
-            st, _ = s.say("m", res, "sourced"); s.events.append(dict(t=round(st, 2), type="shoot-out kick", team=code, player=p, number=n, scored=bool(ok), detail=det, tally={a: sc[a], c: sc[c]}))
+            st, _ = s.say("m", res, "sourced"); s.events.append(dict(t=round(st, 2), type="shoot-out kick", skill=["penalty"], team=code, player=p, number=n, scored=bool(ok), detail=det, tally={a: sc[a], c: sc[c]}))
             if (code, p) in after: s.say("s", after[code, p], "opinion")
             if not last: s.say("m", f"{s.name[a]} {nil(sc[a])}, {s.name[c]} {nil(sc[c])}." if sc[a] != sc[c] else (f"{cap(num(sc[a]))} each." if sc[a] else "Still nobody has scored."), "sourced")
         s.pens = dict(sc); s.periods.append(dict(name="shoot-out", start=round(t0, 2), end=round(s.now, 2)))

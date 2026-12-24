@@ -10,6 +10,10 @@ Kịch bản và tiêu đề 23 trận: [matches/README.md](matches/README.md). 
 
 ![Áo đấu 23 trận](qa/sheets/kits.jpg)
 
+![Luật theo từng thời kỳ](qa/sheets/laws.jpg)
+
+55 động tác cầu thủ: `qa/sheets/moves_1.jpg` đến `moves_6.jpg`. Tín hiệu trọng tài: [signals.jpg](qa/sheets/signals.jpg).
+
 ## Cài đặt
 
 Cần Python 3.10 trở lên và FFmpeg.
@@ -22,8 +26,8 @@ mkdir -p ~/.fonts && cp assets/fonts/*.ttf ~/.fonts/ && fc-cache -f
 ## Dùng
 
 ```bash
-python3 qa/check.py                                  # kiểm dữ liệu, áo, sân, kịch bản, âm thanh
-python3 qa/sheets.py                                 # vẽ lại ảnh kiểm tra, thêm "stadiums" hoặc "teams" để chỉ vẽ sân, thẻ đội hình
+python3 qa/check.py                                  # kiểm dữ liệu, áo, sân, kịch bản, động tác, luật, âm thanh
+python3 qa/sheets.py                                 # vẽ lại ảnh kiểm tra, thêm "stadiums", "teams", "moves" hoặc "rules" để chỉ vẽ một loại
 python3 demo/film.py still 7.9 14.3                  # ảnh tĩnh của trận mẫu
 python3 scripts/build_scripts.py                     # viết lại cả 23 kịch bản
 python3 scripts/check_script.py matches/*/script.json # kịch bản có lộ tên MC hay lộ kết quả không
@@ -39,6 +43,7 @@ Giọng đọc cần hai file mô hình Kokoro (khoảng 350 MB). Tải từ Git
 - Đội hình, thẻ, thay người, diễn biến: bài Wikipedia của từng trận và các nguồn trong `scripts/finals_research.py`. Lời bình tự viết.
 - Áo đấu: nguồn từng trận ghi trong `data/finals.json`.
 - Sân đấu: bài Wikipedia của từng sân, link trong `data/stadiums.json`. Hình vẽ giản lược, không đúng tỷ lệ.
+- Luật: nguồn từng luật ghi trong `data/laws.json`.
 - Phông chữ Anton và Barlow Condensed: SIL Open Font License, bản giấy phép trong `assets/fonts`.
 
 Dự án độc lập, không liên kết với FIFA hay liên đoàn nào.

@@ -1,6 +1,7 @@
 """Full-screen cards: the ground and the two line-ups. Countries in alphabetical order, nothing about the result."""
 
 import json, math, os
+import numpy as np
 from . import stickball as e
 from . import stadium
 
@@ -97,3 +98,74 @@ def teams(year, out=None):
     if out:
         cv2.imwrite(out, img[..., :3], [1, 92])
     return img
+
+
+def _side(L, year, ref=None):
+    "positions from laws.py into players for stickball.shot(): everybody looks at the ball"
+    from . import laws, skills
+
+    pos, b = L
+    out = []
+    for i, (s, n, x, y) in enumerate(pos):
+        gk = n == 1
+        h = math.atan2(b[1] - y, b[0] - x) if (x, y) != tuple(b) else 0
+        p = skills.solve({**skills.BASE, **skills.SET})[0] if gk else skills.solve({**skills.BASE, "up": 0.86 - 0.01 * (i % 3), "h": 0})[0]
+        q = dict(t=("K" + s) if gk else s, n=n, x=x, y=y, h=h, pose=p, emo="focus")
+        out.append(q)
+    return out + ([ref] if ref else [])
+
+
+def law(year, name, out=None):
+    "explain one law with a picture, as it was in that year"
+    from . import laws
+
+    f, r = FIN[year], laws.LAWS[name]
+    assert laws.applies(name, year), f"{name} did not apply in {year}"
+    e.set_match(f)
+    kind, _, signal = (r["scene"] or "kickoff").partition(":")
+    marks, bl = [], None  # marks: lines on the grass, drawn over the picture
+    if kind == "signal":
+        flag = signal.startswith("flag")
+        m = laws.SIGNALS[signal]
+        ps = [laws.official(signal, laws.PEAK.get(signal, m.len / 2), 10, -34.8 if flag else 0, laws.VIEW.get(signal, math.pi / 2 if flag else -math.pi / 2 + 0.35))]
+        cam = e.Cam((6.5, -26, 2.2), (9.2, -34.8, 1.55), 1500) if flag else e.Cam((8, -8.6, 2), (8.7, 0, 1.55), 1500)
+    elif kind == "offside":
+        old = name == "offside_level_old"
+        line = 34.0
+        L = [("B", 1, 50.5, 0.4), ("B", 5, line, -5), ("B", 4, 31.2, 4), ("B", 3, 30, 11), ("A", 9, line if name != "offside_two" else 38.2, 1.2), ("A", 10, 21, -3.4), ("A", 7, 24, 12), ("B", 6, 23, -0.5)]
+        ps, bl = _side((L, (21.8, -3.4)), year), (21.8, -3.4, 0.2)
+        off = laws.offside(L[4][2], [q[2] for q in L if q[0] == "B"], bl[0], year)
+        marks = [((line, -34), (line, 34), (0.95, 0.2, 0.2) if off else e.YELLOW)]
+        cam = e.Cam((line - 7, -36, 13), (line - 2, 1, 0.4), 1700)
+    elif kind == "penalty":
+        ps, bl = _side(laws.penalty(year), year), (*laws.penalty(year)[1], 0.2)
+        cam = e.Cam((30, -31, 12), (42, 0.5, 0.3), 1450)
+    elif kind == "wall":
+        q = laws.wall((29, -7), 4, year)
+        ps, bl = _side(q, year), (29, -7, 0.2)
+        d = [w for w in q[0] if w[0] == "B" and 4 <= w[1] <= 7]
+        mx, my = sum(w[2] for w in d) / 4, sum(w[3] for w in d) / 4
+        marks = [((29, -7), (mx, my), e.YELLOW)]
+        cam = e.Cam((25, -33, 11), (35, -3, 0.3), 1700)
+    else:
+        q = laws.kick_off()
+        ps, bl = _side(q, year), (0, 0, 0.2)
+        cam = e.Cam((-3, -62, 25), (0, 0, 0), 1500)
+
+    def over(c):
+        for a, b, col in marks:
+            a, b = [np.array([*p, 0.02]) for p in (a, b)]
+            u = (b - a) / np.linalg.norm(b - a)
+            n = np.array([-u[1], u[0], 0]) * 0.09
+            e.fill(c, cam.poly([a + n, b + n, b - n, a - n]), col, 0.72)
+        c.rectangle(0, e.H - 212, e.W, 212)
+        c.set_source_rgba(*e.INK, 0.88)
+        c.fill()
+        c.rectangle(0, e.H - 212, 16, 212)
+        c.set_source_rgb(*e.YELLOW)
+        c.fill()
+        fit(c, f"THE LAWS  {year}", e.W - 60, e.H - 140, 44, 500, e.YELLOW, "Barlow Condensed", 1)
+        fit(c, r["title"].upper(), 64, e.H - 112, 84, 1240, e.WHITE)
+        fit(c, r["card"], 66, e.H - 40, 46, e.W - 130, (0.86, 0.88, 0.92), "Barlow Condensed")
+
+    return e.shot(cam, ps, bl, out, mode=f["light"], energy=0.3, dof=2 if kind == "signal" else 0, over=over, flag=kind != "signal")

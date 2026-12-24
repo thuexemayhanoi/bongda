@@ -4,7 +4,7 @@ import numpy as np, cv2
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 sys.path.insert(0, ROOT)
-from engine import cards, stickball as e
+from engine import cards, laws, skills, stickball as e
 from engine.poses import POSES
 
 OUT = os.path.join(ROOT, "qa", "sheets")
@@ -180,6 +180,96 @@ def teams():
     board("teams", [r[0] for r in many("teams")])
 
 
-for k in sys.argv[1:] or ["kits", "poses", "grounds", "finals", "crowd", "balls", "stadiums", "teams"]:
+def strip(job):
+    "one skill as eight pictures in a row, seen from the side the player faces to the right"
+    name, n = job
+    use(FIN[17])
+    m = skills.MOVES[name]
+    T = np.linspace(0, m.len * (1 - 1 / n if m.loop else 1), n)
+    t = "KA" if name.startswith("gk") else "A" if len(name) % 2 else "B"
+    xs = [m.at(q)["x"] for q in T]
+    ys = [m.at(q)["y"] for q in T]
+    cx, cy = (min(xs) + max(xs)) / 2 + 0.25, (min(ys) + max(ys)) / 2
+    dive = "dive" in name and name != "diving_header"
+    h0 = -pi / 2 if dive else 0.0  # a dive is seen from the front
+    wide = max(xs) - min(xs) + max(ys) - min(ys)
+    row = []
+    for q in T:
+        s, c = e.surf()
+        a = m.at(q, h=h0)
+        cam = e.Cam((cy if dive else cx, -9.5, 2.6), (cy if dive else cx, 0, 1.25), 1500 if wide < 2.4 else 1200)
+        e.sky(c, cam, "day")
+        e.pitch(c, cam, "day")
+        img = e.arr(s)
+        e.grass(img, cam)
+        s.mark_dirty()
+        p = {**P(t, 10 if t[0] != "K" else 1, a["x"], a["y"], a["h"], a["pose"]), "look": a["look"]}
+        p["J"] = e.skel(p)
+        b = a["ball"]
+        e.shadows(c, cam, [p["J"]], "day")
+        front = b is not None and (b - cam.p) @ cam.d < (p["J"]["pel"] - cam.p) @ cam.d
+        if b is not None and not front:
+            e.ball(c, cam, tuple(b), spin=q * 5)
+        e.player(c, cam, p)
+        if front:
+            e.ball(c, cam, tuple(b), spin=q * 5)
+        row.append(cv2.resize(e.arr(s)[90:990, 510:1410], (240, 240), interpolation=cv2.INTER_AREA))
+    im = np.ascontiguousarray(np.hstack(row))
+    lab(im, name.replace("_", " "), 125, 30, 30)
+    return im
+
+
+def moves():
+    "every skill of engine/skills.py as a strip of pictures: qa/sheets/moves_1.jpg, moves_2.jpg ..."
+    from multiprocessing import Pool
+
+    N = list(skills.MOVES)
+    with Pool(min(4, os.cpu_count())) as p:
+        R = p.map(strip, [(n, 8) for n in N], 1)
+    for i in range(0, len(R), 10):
+        cv2.imwrite(f"{OUT}/moves_{i // 10 + 1}.jpg", np.vstack(R[i : i + 10])[..., :3], [1, 90])
+
+
+def signal(name):
+    use(FIN[21])
+    flag = name.startswith("flag")
+    m = laws.SIGNALS[name]
+    s, c = e.surf()
+    cam = e.Cam((-1.6, -8.2, 2.1), (0.2, 0, 1.6), 1500)
+    e.sky(c, cam, "day")
+    e.pitch(c, cam, "day")
+    img = e.arr(s)
+    e.grass(img, cam)
+    s.mark_dirty()
+    p = laws.official(name, laws.PEAK.get(name, m.len / 2), 0, 0, laws.VIEW.get(name, pi / 2 if flag else -pi / 2 + 0.55))
+    p["J"] = e.skel(p)
+    e.shadows(c, cam, [p["J"]], "day")
+    e.player(c, cam, p)
+    if p["prop"]:
+        e.prop(c, cam, p["J"], p["prop"])
+    im = np.ascontiguousarray(cv2.resize(e.arr(s)[30:1050, 520:1400], (331, 384), interpolation=cv2.INTER_AREA))
+    lab(im, name.replace("_", " "), 165, 368, 30)
+    return im
+
+
+CARDS = [(1934, "no_arc"), (1938, "penalty_arc"), (1966, "offside_level_old"), (1966, "no_cards"), (1970, "cards_subs_1970"), (1994, "offside_level"), (2014, "spray"), (2018, "var"), (2022, "penalty_keeper_foot"), (2026, "kickoff_any"), (2026, "offside_two"), (2026, "backpass")]
+
+
+def card(job):
+    return cv2.resize(cards.law(*job)[..., :3], (960, 540), interpolation=cv2.INTER_AREA)
+
+
+def rules():
+    "qa/sheets/signals.jpg: every signal of the officials · qa/sheets/laws.jpg: law cards"
+    from multiprocessing import Pool
+
+    with Pool(min(4, os.cpu_count())) as p:
+        R, Q = p.map(signal, list(laws.SIGNALS), 1), p.map(card, CARDS, 1)
+    R += [np.full_like(R[0], 30)] * (-len(R) % 6)
+    cv2.imwrite(f"{OUT}/signals.jpg", np.vstack([np.hstack(R[i : i + 6]) for i in range(0, len(R), 6)])[..., :3], [1, 90])
+    board("laws", Q, 3)
+
+
+for k in sys.argv[1:] or ["moves", "rules", "kits", "poses", "grounds", "finals", "crowd", "balls", "stadiums", "teams"]:
     globals()[k]()
     print("drawn", k)

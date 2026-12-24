@@ -68,7 +68,7 @@
    "minute": "7"
   },
   {
-   "t": 178.41,
+   "t": 179.01,
    "clock_t": 168.98,
    "type": "substitution",
    "minute": "7",
@@ -80,7 +80,8 @@
      "off": "Graziani",
      "off_number": 19
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
    "t": 188.68,
@@ -95,16 +96,17 @@
    "minute": "12"
   },
   {
-   "t": 268.68,
-   "clock_t": 268.68,
+   "t": 238.68,
+   "clock_t": 238.68,
    "type": "background",
-   "minute": "17"
+   "minute": "14"
   },
   {
-   "t": 328.68,
-   "clock_t": 328.68,
-   "type": "background",
-   "minute": "23"
+   "t": 298.68,
+   "clock_t": 298.68,
+   "type": "law",
+   "law": "advantage",
+   "minute": "20"
   },
   {
    "t": 348.68,
@@ -114,6 +116,12 @@
    "minute_estimated": true
   },
   {
+   "t": 368.68,
+   "clock_t": 368.68,
+   "type": "background",
+   "minute": "27"
+  },
+  {
    "t": 408.88,
    "clock_t": 408.88,
    "type": "card",
@@ -121,7 +129,8 @@
    "team": "ITA",
    "player": "Conti",
    "number": 16,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 428.68,
@@ -130,10 +139,10 @@
    "minute": "33"
   },
   {
-   "t": 508.68,
-   "clock_t": 508.68,
+   "t": 488.68,
+   "clock_t": 488.68,
    "type": "background",
-   "minute": "41"
+   "minute": "39"
   },
   {
    "t": 528.68,
@@ -142,22 +151,27 @@
    "minute": "43"
   },
   {
-   "t": 612.43,
-   "clock_t": 612.43,
-   "type": "background",
-   "minute": "49"
+   "t": 602.43,
+   "clock_t": 602.43,
+   "type": "law",
+   "law": "offside_level_old",
+   "minute": "48"
   },
   {
-   "t": 672.43,
-   "clock_t": 672.43,
+   "t": 632.43,
+   "clock_t": 632.43,
    "type": "background",
-   "minute": "55"
+   "minute": "51"
   },
   {
    "t": 692.43,
    "clock_t": 692.43,
    "type": "goal",
    "minute": "57",
+   "skill": [
+    "header"
+   ],
+   "foot": "R",
    "team": "ITA",
    "player": "Rossi",
    "number": 20,
@@ -166,10 +180,17 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Claudio Gentile",
+   "signal": "goal",
    "score": {
     "ITA": 1,
     "FRG": 0
    }
+  },
+  {
+   "t": 712.43,
+   "clock_t": 712.43,
+   "type": "background",
+   "minute": "59"
   },
   {
    "t": 732.63,
@@ -179,7 +200,8 @@
    "team": "FRG",
    "player": "Dremmler",
    "number": 6,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 742.73,
@@ -194,19 +216,24 @@
      "off": "Dremmler",
      "off_number": 6
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
-   "t": 772.43,
-   "clock_t": 772.43,
+   "t": 752.43,
+   "clock_t": 752.43,
    "type": "background",
-   "minute": "65"
+   "minute": "63"
   },
   {
    "t": 812.43,
    "clock_t": 812.43,
    "type": "goal",
    "minute": "69",
+   "skill": [
+    "shot_power"
+   ],
+   "foot": "L",
    "team": "ITA",
    "player": "Tardelli",
    "number": 14,
@@ -215,13 +242,14 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Gaetano Scirea",
+   "signal": "goal",
    "score": {
     "ITA": 2,
     "FRG": 0
    }
   },
   {
-   "t": 836.77,
+   "t": 836.44,
    "clock_t": 822.73,
    "type": "substitution",
    "minute": "70",
@@ -233,33 +261,43 @@
      "off": "Rummenigge",
      "off_number": 11
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
-   "t": 852.43,
-   "clock_t": 852.43,
+   "t": 842.34,
+   "clock_t": 832.43,
    "type": "background",
-   "minute": "73"
+   "minute": "71"
   },
   {
-   "t": 857.72,
+   "t": 852.63,
    "clock_t": 852.63,
    "type": "card",
    "minute": "73",
    "team": "ITA",
    "player": "Oriali",
    "number": 13,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
-   "t": 868.6,
+   "t": 862.14,
    "clock_t": 852.63,
    "type": "card",
    "minute": "73",
    "team": "FRG",
    "player": "Stielike",
    "number": 15,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
+  },
+  {
+   "t": 882.43,
+   "clock_t": 882.43,
+   "type": "law",
+   "law": "whole_ball",
+   "minute": "76"
   },
   {
    "t": 912.43,
@@ -272,6 +310,11 @@
    "clock_t": 932.43,
    "type": "goal",
    "minute": "81",
+   "skill": [
+    "body_feint",
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "ITA",
    "player": "Altobelli",
    "number": 18,
@@ -280,6 +323,7 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Bruno Conti",
+   "signal": "goal",
    "score": {
     "ITA": 3,
     "FRG": 0
@@ -290,6 +334,10 @@
    "clock_t": 952.43,
    "type": "goal",
    "minute": "83",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "FRG",
    "player": "Breitner",
    "number": 3,
@@ -298,6 +346,7 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "ITA": 3,
     "FRG": 1
@@ -311,7 +360,8 @@
    "team": "FRG",
    "player": "Littbarski",
    "number": 7,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 1012.73,
@@ -326,7 +376,8 @@
      "off": "Altobelli",
      "off_number": 18
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   }
  ],
  "lines": [
@@ -539,146 +590,156 @@
   },
   {
    "id": "l024",
-   "voice": "second",
-   "start": 101.39,
-   "end": 104.82,
-   "text": "The midfield is where this will be decided. It usually is.",
-   "caption": "The midfield is where this will be decided. It usually is.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 100.58,
+   "end": 103.03,
+   "text": "Here come Italy. Oriali leads them out.",
+   "caption": "Here come Italy. Oriali leads them out.",
+   "basis": "simulated"
   },
   {
    "id": "l025",
    "voice": "main",
-   "start": 105.12,
-   "end": 108.14,
-   "text": "Tardelli calls for it early, and Gentile listens.",
-   "caption": "Tardelli calls for it early, and Gentile listens.",
+   "start": 103.33,
+   "end": 107.38,
+   "text": "Graziani leaves it for Rossi. They did not even look at each other.",
+   "caption": "Graziani leaves it for Rossi. They did not even look at each other.",
    "basis": "simulated"
   },
   {
    "id": "l026",
    "voice": "main",
-   "start": 108.44,
-   "end": 112.09,
-   "text": "Briegel intercepts, and now Italy have to run the other way.",
-   "caption": "Briegel intercepts, and now Italy have to run the other way.",
-   "basis": "simulated"
+   "start": 107.68,
+   "end": 110.87,
+   "text": "Bernd Forster puts it out for a throw. Safety first.",
+   "caption": "Bernd Forster puts it out for a throw. Safety first.",
+   "basis": "simulated",
+   "skill": "throw_in",
+   "player": "Bernd Forster",
+   "team": "FRG"
   },
   {
    "id": "l027",
-   "voice": "main",
-   "start": 113.94,
-   "end": 117.92,
-   "text": "West Germany on the ball. Breitner is the one who makes them tick.",
-   "caption": "West Germany on the ball. Breitner is the one who makes them tick.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 111.17,
+   "end": 114.71,
+   "text": "You can tell a lot from the first tackles. Nobody is hiding.",
+   "caption": "You can tell a lot from the first tackles. Nobody is hiding.",
+   "basis": "opinion"
   },
   {
    "id": "l028",
    "voice": "main",
-   "start": 118.22,
-   "end": 121.48,
-   "text": "Still West Germany. Dremmler to Rummenigge, and back.",
-   "caption": "Still West Germany. Dremmler to Rummenigge, and back.",
+   "start": 116.24,
+   "end": 120.06,
+   "text": "Bernd Forster swaps it with Karlheinz Forster, and looks again.",
+   "caption": "Bernd Forster swaps it with Karlheinz Forster, and looks again.",
    "basis": "simulated"
   },
   {
    "id": "l029",
    "voice": "main",
-   "start": 121.78,
-   "end": 126.16,
-   "text": "Fischer and Rummenigge go for the same ball, and neither of them gets it.",
-   "caption": "Fischer and Rummenigge go for the same ball, and neither of them gets it.",
-   "basis": "simulated"
+   "start": 120.36,
+   "end": 122.81,
+   "text": "Bergomi gets a foot in. Good defending.",
+   "caption": "Bergomi gets a foot in. Good defending.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Bergomi",
+   "team": "ITA"
   },
   {
    "id": "l030",
-   "voice": "main",
-   "start": 128.67,
-   "end": 131.87,
-   "text": "Graziani asks the question. Has Kaltz got an answer?",
-   "caption": "Graziani asks the question. Has Kaltz got an answer?",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 123.11,
+   "end": 126.08,
+   "text": "Bergomi has got two jobs there, and only two legs.",
+   "caption": "Bergomi has got two jobs there, and only two legs.",
+   "basis": "opinion"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 132.17,
-   "end": 135.02,
-   "text": "West Germany win it, and now it is their turn.",
-   "caption": "West Germany win it, and now it is their turn.",
+   "start": 127.75,
+   "end": 130.21,
+   "text": "Tardelli picks up the pieces for Italy.",
+   "caption": "Tardelli picks up the pieces for Italy.",
    "basis": "simulated"
   },
   {
    "id": "l032",
-   "voice": "second",
-   "start": 135.32,
-   "end": 138.8,
-   "text": "They need one pass, just one, between those two defenders.",
-   "caption": "They need one pass, just one, between those two defenders.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 130.51,
+   "end": 133.36,
+   "text": "Quick feet from Rossi, he skips past Breitner.",
+   "caption": "Quick feet from Rossi, he skips past Breitner.",
+   "basis": "simulated"
   },
   {
    "id": "l033",
    "voice": "main",
-   "start": 141.69,
-   "end": 144.83,
-   "text": "Schumacher drops it on the toe of Breitner. Lovely.",
-   "caption": "Schumacher drops it on the toe of Breitner. Lovely.",
+   "start": 133.66,
+   "end": 137.31,
+   "text": "And Karlheinz Forster says no thanks, and thumps it upfield.",
+   "caption": "And Karlheinz Forster says no thanks, and thumps it upfield.",
    "basis": "simulated"
   },
   {
    "id": "l034",
-   "voice": "main",
-   "start": 145.13,
-   "end": 147.98,
-   "text": "Quick feet from Fischer, he skips past Oriali.",
-   "caption": "Quick feet from Fischer, he skips past Oriali.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 138.64,
+   "end": 143.44,
+   "text": "West Germany have width. What they do not have is somebody arriving in the middle.",
+   "caption": "West Germany have width. What they do not have is somebody arriving in the middle.",
+   "basis": "opinion"
   },
   {
    "id": "l035",
    "voice": "main",
-   "start": 148.28,
-   "end": 150.74,
-   "text": "He runs into a crowd of Italian shirts.",
-   "caption": "He runs into a crowd of Italian shirts.",
+   "start": 146.46,
+   "end": 149.26,
+   "text": "Now Karlheinz Forster fancies a walk with it.",
+   "caption": "Now Karlheinz Forster fancies a walk with it.",
    "basis": "simulated"
   },
   {
    "id": "l036",
-   "voice": "second",
-   "start": 151.04,
-   "end": 154.01,
-   "text": "There is nothing like a big match under the lights.",
-   "caption": "There is nothing like a big match under the lights.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 149.56,
+   "end": 152.07,
+   "text": "He finds Fischer, with his back to goal.",
+   "caption": "He finds Fischer, with his back to goal.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 156.47,
-   "end": 159.44,
-   "text": "Conti switches it, all the way across the pitch.",
-   "caption": "Conti switches it, all the way across the pitch.",
-   "basis": "simulated"
+   "start": 152.37,
+   "end": 155.34,
+   "text": "Italy have it now, and Conti is asking for calm.",
+   "caption": "Italy have it now, and Conti is asking for calm.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Conti",
+   "team": "ITA"
   },
   {
    "id": "l038",
-   "voice": "main",
-   "start": 159.74,
-   "end": 162.59,
-   "text": "And Kaltz waits, waits, and takes it from him.",
-   "caption": "And Kaltz waits, waits, and takes it from him.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 155.64,
+   "end": 159.29,
+   "text": "Watch the space behind Cabrini. That is where I would play it.",
+   "caption": "Watch the space behind Cabrini. That is where I would play it.",
+   "basis": "opinion"
   },
   {
    "id": "l039",
    "voice": "second",
-   "start": 162.89,
-   "end": 165.81,
-   "text": "It takes a while before a final starts to breathe.",
-   "caption": "It takes a while before a final starts to breathe.",
+   "start": 161.55,
+   "end": 164.69,
+   "text": "There is a pass on there, and Oriali has not seen it.",
+   "caption": "There is a pass on there, and Oriali has not seen it.",
    "basis": "opinion"
   },
   {
@@ -702,8 +763,8 @@
   {
    "id": "l042",
    "voice": "main",
-   "start": 178.61,
-   "end": 182.83,
+   "start": 179.21,
+   "end": 183.42,
    "text": "A change for Italy. Number eighteen, Altobelli, comes on for Graziani.",
    "caption": "A change for Italy. Number eighteen, Altobelli, comes on for Graziani.",
    "basis": "sourced"
@@ -719,38 +780,41 @@
   },
   {
    "id": "l044",
-   "voice": "main",
-   "start": 196.74,
-   "end": 199.48,
-   "text": "Littbarski backs into Cabrini, and keeps it.",
-   "caption": "Littbarski backs into Cabrini, and keeps it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 198.25,
+   "end": 199.45,
+   "text": "What a night for it.",
+   "caption": "What a night for it.",
+   "basis": "opinion"
   },
   {
    "id": "l045",
    "voice": "main",
-   "start": 199.78,
-   "end": 202.69,
-   "text": "He waits too long, and Cabrini closes the door.",
-   "caption": "He waits too long, and Cabrini closes the door.",
-   "basis": "simulated"
+   "start": 199.75,
+   "end": 202.83,
+   "text": "Zoff comes to the edge of his area and gathers it.",
+   "caption": "Zoff comes to the edge of his area and gathers it.",
+   "basis": "simulated",
+   "skill": "gk_catch_low",
+   "player": "Zoff",
+   "team": "ITA"
   },
   {
    "id": "l046",
-   "voice": "second",
-   "start": 202.99,
-   "end": 207.11,
-   "text": "Italy are happy to sit and wait. It takes patience to break that down.",
-   "caption": "Italy are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 203.13,
+   "end": 205.3,
+   "text": "Nothing there for Italy this time.",
+   "caption": "Nothing there for Italy this time.",
+   "basis": "simulated"
   },
   {
    "id": "l047",
    "voice": "second",
-   "start": 209.92,
-   "end": 214.32,
-   "text": "Italy have width. What they do not have is somebody arriving in the middle.",
-   "caption": "Italy have width. What they do not have is somebody arriving in the middle.",
+   "start": 208.25,
+   "end": 212.59,
+   "text": "They are doubling up on Littbarski every time he gets it. That is respect.",
+   "caption": "They are doubling up on Littbarski every time he gets it. That is respect.",
    "basis": "opinion"
   },
   {
@@ -764,222 +828,212 @@
   },
   {
    "id": "l049",
-   "voice": "main",
-   "start": 227.66,
-   "end": 230.45,
-   "text": "Cabrini hooks it over his shoulder to Oriali.",
-   "caption": "Cabrini hooks it over his shoulder to Oriali.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 228.09,
+   "end": 232.89,
+   "text": "They are going to have to go round Italy, because they are not going through them.",
+   "caption": "They are going to have to go round Italy, because they are not going through them.",
+   "basis": "opinion"
   },
   {
    "id": "l050",
    "voice": "main",
-   "start": 230.75,
-   "end": 232.81,
-   "text": "Ball over the top for Altobelli.",
-   "caption": "Ball over the top for Altobelli.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l051",
-   "voice": "main",
-   "start": 233.11,
-   "end": 235.96,
-   "text": "A touch from Stielike, and the danger is over.",
-   "caption": "A touch from Stielike, and the danger is over.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l052",
-   "voice": "second",
-   "start": 236.26,
-   "end": 237.46,
-   "text": "What a night for it.",
-   "caption": "What a night for it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l053",
-   "voice": "main",
-   "start": 240.52,
-   "end": 243.54,
-   "text": "Dremmler plays it round the corner to Littbarski.",
-   "caption": "Dremmler plays it round the corner to Littbarski.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l054",
-   "voice": "main",
-   "start": 243.84,
-   "end": 247.43,
-   "text": "It comes to nothing, but you can feel West Germany growing.",
-   "caption": "It comes to nothing, but you can feel West Germany growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l055",
-   "voice": "second",
-   "start": 247.73,
-   "end": 251.44,
-   "text": "The floodlights, the noise, the colour. This is why you play.",
-   "caption": "The floodlights, the noise, the colour. This is why you play.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l056",
-   "voice": "second",
-   "start": 253.45,
-   "end": 258.76,
-   "text": "You do not stop Rossi with one man. You slow him down with one man, and stop him with two.",
-   "caption": "You do not stop Rossi with one man. You slow him down with one man, and stop him with two.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l057",
-   "voice": "main",
-   "start": 259.06,
-   "end": 261.68,
-   "text": "Won back by Conti, and Italy can go again.",
-   "caption": "Won back by Conti, and Italy can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l058",
-   "voice": "main",
-   "start": 261.98,
-   "end": 265.23,
-   "text": "Rossi lets it run too far, and Bernd Forster mops up.",
-   "caption": "Rossi lets it run too far, and Bernd Forster mops up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l059",
-   "voice": "main",
-   "start": 268.38,
-   "end": 274.76,
+   "start": 238.38,
+   "end": 244.76,
    "text": "This stadium held one hundred and twenty thousand before the building work. Now it is about ninety thousand.",
    "caption": "This stadium held one hundred and twenty thousand before the building work. Now it is about ninety thousand.",
    "basis": "sourced"
   },
   {
+   "id": "l051",
+   "voice": "second",
+   "start": 248.79,
+   "end": 251.76,
+   "text": "There is nothing like a big match under the lights.",
+   "caption": "There is nothing like a big match under the lights.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l052",
+   "voice": "main",
+   "start": 252.06,
+   "end": 255.66,
+   "text": "Bernd Forster steps in front of Rossi and takes it off him.",
+   "caption": "Bernd Forster steps in front of Rossi and takes it off him.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Bernd Forster",
+   "team": "FRG"
+  },
+  {
+   "id": "l053",
+   "voice": "main",
+   "start": 255.96,
+   "end": 259.89,
+   "text": "Lovely football from West Germany, with nothing at the end of it.",
+   "caption": "Lovely football from West Germany, with nothing at the end of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l054",
+   "voice": "main",
+   "start": 261.65,
+   "end": 264.44,
+   "text": "Rossi comes across, and takes Kaltz with him.",
+   "caption": "Rossi comes across, and takes Kaltz with him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l055",
+   "voice": "main",
+   "start": 264.74,
+   "end": 267.94,
+   "text": "It comes to nothing, but you can feel Italy growing.",
+   "caption": "It comes to nothing, but you can feel Italy growing.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l056",
+   "voice": "second",
+   "start": 268.24,
+   "end": 271.95,
+   "text": "The floodlights, the noise, the colour. This is why you play.",
+   "caption": "The floodlights, the noise, the colour. This is why you play.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l057",
+   "voice": "second",
+   "start": 274.26,
+   "end": 279.57,
+   "text": "Gentile does not dive in. He stands up and makes Littbarski think. That is good defending.",
+   "caption": "Gentile does not dive in. He stands up and makes Littbarski think. That is good defending.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l058",
+   "voice": "second",
+   "start": 282.46,
+   "end": 286.69,
+   "text": "You need one player who is not nervous. For West Germany it is Breitner.",
+   "caption": "You need one player who is not nervous. For West Germany it is Breitner.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l059",
+   "voice": "main",
+   "start": 286.99,
+   "end": 290.07,
+   "text": "A header from Stielike, and it drops for Breitner.",
+   "caption": "A header from Stielike, and it drops for Breitner.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Stielike",
+   "team": "FRG"
+  },
+  {
    "id": "l060",
    "voice": "main",
-   "start": 278.68,
-   "end": 282.27,
-   "text": "A header from Karlheinz Forster, and it drops for Breitner.",
-   "caption": "A header from Karlheinz Forster, and it drops for Breitner.",
+   "start": 290.37,
+   "end": 293.34,
+   "text": "It bounces up off his shin, and Oriali is on it.",
+   "caption": "It bounces up off his shin, and Oriali is on it.",
    "basis": "simulated"
   },
   {
    "id": "l061",
-   "voice": "main",
-   "start": 282.57,
-   "end": 285.93,
-   "text": "Up to Littbarski, who is all on his own for the moment.",
-   "caption": "Up to Littbarski, who is all on his own for the moment.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 298.38,
+   "end": 304.95,
+   "text": "A good referee knows when to let it go. If a stop only helps the side that did wrong, he can play the advantage.",
+   "caption": "A good referee knows when to let it go. If a stop only helps the side that did wrong, he can play the advantage.",
+   "basis": "sourced",
+   "law": "advantage"
   },
   {
    "id": "l062",
    "voice": "main",
-   "start": 286.23,
-   "end": 289.25,
-   "text": "Well held up by Scirea, until his friends arrive.",
-   "caption": "Well held up by Scirea, until his friends arrive.",
-   "basis": "simulated"
+   "start": 308.29,
+   "end": 311.54,
+   "text": "Conti takes one touch to stop it, and one to move it.",
+   "caption": "Conti takes one touch to stop it, and one to move it.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Conti",
+   "team": "ITA"
   },
   {
    "id": "l063",
-   "voice": "second",
-   "start": 289.55,
-   "end": 293.73,
-   "text": "They are doubling up on Fischer every time he gets it. That is respect.",
-   "caption": "They are doubling up on Fischer every time he gets it. That is respect.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 311.84,
+   "end": 314.58,
+   "text": "Conti is going to try to do this on his own.",
+   "caption": "Conti is going to try to do this on his own.",
+   "basis": "simulated"
   },
   {
    "id": "l064",
-   "voice": "second",
-   "start": 295.23,
-   "end": 299.69,
-   "text": "They talk about forwards all week. It is the German midfield doing the work.",
-   "caption": "They talk about forwards all week. It is the German midfield doing the work.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 314.88,
+   "end": 318.64,
+   "text": "Cut out by Bernd Forster, who has had a very tidy game so far.",
+   "caption": "Cut out by Bernd Forster, who has had a very tidy game so far.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Bernd Forster",
+   "team": "FRG"
   },
   {
    "id": "l065",
    "voice": "second",
-   "start": 302.68,
-   "end": 306.11,
-   "text": "I would not like to be on the end of some of these tackles.",
-   "caption": "I would not like to be on the end of some of these tackles.",
+   "start": 321.41,
+   "end": 324.09,
+   "text": "Italy defend as if every ball is the last one.",
+   "caption": "Italy defend as if every ball is the last one.",
    "basis": "opinion"
   },
   {
    "id": "l066",
    "voice": "main",
-   "start": 308.12,
-   "end": 310.97,
-   "text": "Rossi has stayed out wide, and now he gets it.",
-   "caption": "Rossi has stayed out wide, and now he gets it.",
-   "basis": "simulated"
+   "start": 326.62,
+   "end": 329.13,
+   "text": "A heavy touch, but Fischer gets it back.",
+   "caption": "A heavy touch, but Fischer gets it back.",
+   "basis": "simulated",
+   "skill": "first_touch"
   },
   {
    "id": "l067",
    "voice": "main",
-   "start": 311.27,
-   "end": 314.75,
-   "text": "Good covering by Briegel. That could have been a problem.",
-   "caption": "Good covering by Briegel. That could have been a problem.",
-   "basis": "simulated"
+   "start": 329.43,
+   "end": 332.74,
+   "text": "Cabrini stays on his feet, and that is why he wins it.",
+   "caption": "Cabrini stays on his feet, and that is why he wins it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Cabrini",
+   "team": "ITA"
   },
   {
    "id": "l068",
    "voice": "second",
-   "start": 315.05,
-   "end": 318.88,
-   "text": "I would try one from distance, just to make the goalkeeper think.",
-   "caption": "I would try one from distance, just to make the goalkeeper think.",
+   "start": 333.04,
+   "end": 337.38,
+   "text": "There, see that? Tardelli lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Tardelli lets him have the ball and takes away the pass.",
    "basis": "opinion"
   },
   {
    "id": "l069",
    "voice": "second",
-   "start": 320.27,
-   "end": 322.55,
-   "text": "All those forwards, and still nothing.",
-   "caption": "All those forwards, and still nothing.",
+   "start": 338.93,
+   "end": 341.79,
+   "text": "The first pass forward is always the hardest one.",
+   "caption": "The first pass forward is always the hardest one.",
    "basis": "opinion"
   },
   {
    "id": "l070",
-   "voice": "second",
-   "start": 328.38,
-   "end": 331.13,
-   "text": "Nobody has beaten Italy at this tournament yet.",
-   "caption": "Nobody has beaten Italy at this tournament yet.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l071",
-   "voice": "second",
-   "start": 334.05,
-   "end": 337.14,
-   "text": "You could not put a sheet of paper between these two.",
-   "caption": "You could not put a sheet of paper between these two.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l072",
-   "voice": "second",
-   "start": 338.9,
-   "end": 343.01,
-   "text": "Gentile has read everything so far. It is like he has seen the script.",
-   "caption": "Gentile has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l073",
    "voice": "main",
    "start": 344.78,
    "end": 348.03,
@@ -988,7 +1042,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l074",
+   "id": "l071",
    "voice": "main",
    "start": 348.38,
    "end": 350.04,
@@ -997,7 +1051,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l075",
+   "id": "l072",
    "voice": "second",
    "start": 350.39,
    "end": 356.33,
@@ -1006,106 +1060,92 @@
    "basis": "opinion"
   },
   {
-   "id": "l076",
+   "id": "l073",
    "voice": "second",
-   "start": 359.32,
-   "end": 363.43,
+   "start": 359.7,
+   "end": 363.81,
    "text": "It is not that they are playing badly. The defenders are playing well.",
    "caption": "It is not that they are playing badly. The defenders are playing well.",
    "basis": "opinion"
   },
   {
+   "id": "l074",
+   "voice": "second",
+   "start": 368.38,
+   "end": 371.13,
+   "text": "Nobody has beaten Italy at this tournament yet.",
+   "caption": "Nobody has beaten Italy at this tournament yet.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l075",
+   "voice": "second",
+   "start": 374.64,
+   "end": 378.35,
+   "text": "There is a bit of needle in this one. You can hear the tackles.",
+   "caption": "There is a bit of needle in this one. You can hear the tackles.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l076",
+   "voice": "main",
+   "start": 380.14,
+   "end": 382.77,
+   "text": "Cabrini, on the ball, inside his own half.",
+   "caption": "Cabrini, on the ball, inside his own half.",
+   "basis": "simulated"
+  },
+  {
    "id": "l077",
    "voice": "main",
-   "start": 365.8,
-   "end": 369.68,
-   "text": "Stielike carries it over the halfway line, and nobody stops him.",
-   "caption": "Stielike carries it over the halfway line, and nobody stops him.",
+   "start": 383.07,
+   "end": 387.28,
+   "text": "Altobelli and Rossi go for the same ball, and neither of them gets it.",
+   "caption": "Altobelli and Rossi go for the same ball, and neither of them gets it.",
    "basis": "simulated"
   },
   {
    "id": "l078",
-   "voice": "main",
-   "start": 369.98,
-   "end": 373.68,
-   "text": "Dremmler goes himself, he has a lot of grass in front of him.",
-   "caption": "Dremmler goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 387.58,
+   "end": 391.01,
+   "text": "I would not like to be on the end of some of these tackles.",
+   "caption": "I would not like to be on the end of some of these tackles.",
+   "basis": "opinion"
   },
   {
    "id": "l079",
    "voice": "main",
-   "start": 373.98,
-   "end": 378.42,
-   "text": "He cannot find a way through, and West Germany turn round and start again.",
-   "caption": "He cannot find a way through, and West Germany turn round and start again.",
-   "basis": "simulated"
+   "start": 393.93,
+   "end": 397.81,
+   "text": "It comes to Rummenigge, number eleven, and he has a man to beat.",
+   "caption": "It comes to Rummenigge, number eleven, and he has a man to beat.",
+   "basis": "simulated",
+   "skill": "first_touch"
   },
   {
    "id": "l080",
    "voice": "main",
-   "start": 381.48,
-   "end": 383.71,
-   "text": "Now Bergomi fancies a walk with it.",
-   "caption": "Now Bergomi fancies a walk with it.",
-   "basis": "simulated"
+   "start": 398.11,
+   "end": 400.91,
+   "text": "Tardelli saw that coming from a long way off.",
+   "caption": "Tardelli saw that coming from a long way off.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Tardelli",
+   "team": "ITA"
   },
   {
    "id": "l081",
-   "voice": "main",
-   "start": 384.01,
-   "end": 386.81,
-   "text": "Conti, still Conti, he will not let go of it.",
-   "caption": "Conti, still Conti, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l082",
-   "voice": "main",
-   "start": 387.11,
-   "end": 390.42,
-   "text": "Cut out by Kaltz, who has had a very tidy game so far.",
-   "caption": "Cut out by Kaltz, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l083",
    "voice": "second",
-   "start": 390.72,
-   "end": 393.8,
-   "text": "West Germany defend as if every ball is the last one.",
-   "caption": "West Germany defend as if every ball is the last one.",
+   "start": 401.21,
+   "end": 404.12,
+   "text": "It takes a while before a final starts to breathe.",
+   "caption": "It takes a while before a final starts to breathe.",
    "basis": "opinion"
   },
   {
-   "id": "l084",
-   "voice": "main",
-   "start": 395.14,
-   "end": 397.77,
-   "text": "Breitner comes all the way back to get it.",
-   "caption": "Breitner comes all the way back to get it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l085",
-   "voice": "main",
-   "start": 398.07,
-   "end": 400.87,
-   "text": "Fischer cushions it, first time, to Breitner.",
-   "caption": "Fischer cushions it, first time, to Breitner.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l086",
-   "voice": "main",
-   "start": 401.17,
-   "end": 405.67,
-   "text": "Littbarski slips just as he goes to cross it, and Italy are out of trouble.",
-   "caption": "Littbarski slips just as he goes to cross it, and Italy are out of trouble.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l087",
+   "id": "l082",
    "voice": "main",
    "start": 408.58,
    "end": 413.54,
@@ -1114,7 +1154,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l088",
+   "id": "l083",
    "voice": "second",
    "start": 413.89,
    "end": 414.97,
@@ -1123,16 +1163,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l089",
+   "id": "l084",
    "voice": "second",
-   "start": 419.42,
-   "end": 423.76,
+   "start": 418.67,
+   "end": 423.01,
    "text": "Zoff has been a spectator for a while. That is hard as well, you go cold.",
    "caption": "Zoff has been a spectator for a while. That is hard as well, you go cold.",
    "basis": "opinion"
   },
   {
-   "id": "l090",
+   "id": "l085",
    "voice": "main",
    "start": 428.38,
    "end": 433.85,
@@ -1141,178 +1181,212 @@
    "basis": "sourced"
   },
   {
-   "id": "l091",
-   "voice": "main",
-   "start": 436.65,
-   "end": 438.82,
-   "text": "Collovati heads it down to Oriali.",
-   "caption": "Collovati heads it down to Oriali.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l092",
-   "voice": "main",
-   "start": 439.12,
-   "end": 441.58,
-   "text": "Oriali looks for the gap. Is there one?",
-   "caption": "Oriali looks for the gap. Is there one?",
-   "basis": "simulated"
-  },
-  {
-   "id": "l093",
-   "voice": "main",
-   "start": 441.88,
-   "end": 444.67,
-   "text": "Dremmler saw that coming from a long way off.",
-   "caption": "Dremmler saw that coming from a long way off.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l094",
+   "id": "l086",
    "voice": "second",
-   "start": 444.97,
-   "end": 447.94,
-   "text": "Cabrini and Collovati have hardly put a foot wrong.",
-   "caption": "Cabrini and Collovati have hardly put a foot wrong.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l095",
-   "voice": "second",
-   "start": 449.58,
-   "end": 454.38,
-   "text": "They are going to have to go round Italy, because they are not going through them.",
-   "caption": "They are going to have to go round Italy, because they are not going through them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l096",
-   "voice": "main",
-   "start": 457.31,
-   "end": 459.82,
-   "text": "Kaltz, on the ball, inside his own half.",
-   "caption": "Kaltz, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l097",
-   "voice": "main",
-   "start": 460.12,
-   "end": 462.91,
-   "text": "Wide now, to Littbarski, and he has got room.",
-   "caption": "Wide now, to Littbarski, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 463.21,
-   "end": 466.58,
-   "text": "Littbarski looks up, and there is nobody in the middle.",
-   "caption": "Littbarski looks up, and there is nobody in the middle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l099",
-   "voice": "second",
-   "start": 468.75,
-   "end": 471.03,
-   "text": "The next goal is going to be a big one.",
-   "caption": "The next goal is going to be a big one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l100",
-   "voice": "main",
-   "start": 473.29,
-   "end": 476.2,
-   "text": "Scirea drives it along the ground to Altobelli.",
-   "caption": "Scirea drives it along the ground to Altobelli.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l101",
-   "voice": "main",
-   "start": 476.5,
-   "end": 480.14,
-   "text": "And that is the end of that. Karlheinz Forster, up and away.",
-   "caption": "And that is the end of that. Karlheinz Forster, up and away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l102",
-   "voice": "second",
-   "start": 480.44,
-   "end": 483.81,
-   "text": "The longer it stays like this, the heavier the ball gets.",
-   "caption": "The longer it stays like this, the heavier the ball gets.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l103",
-   "voice": "second",
-   "start": 485.38,
-   "end": 488.98,
+   "start": 436.97,
+   "end": 440.57,
    "text": "The defenders are winning so far. I say that as a compliment.",
    "caption": "The defenders are winning so far. I say that as a compliment.",
    "basis": "opinion"
   },
   {
-   "id": "l104",
+   "id": "l087",
    "voice": "second",
-   "start": 491.53,
-   "end": 496.05,
-   "text": "Kaltz is more of a midfielder than a defender when West Germany have the ball.",
-   "caption": "Kaltz is more of a midfielder than a defender when West Germany have the ball.",
+   "start": 442.48,
+   "end": 445.96,
+   "text": "They need one pass, just one, between those two defenders.",
+   "caption": "They need one pass, just one, between those two defenders.",
    "basis": "opinion"
   },
   {
-   "id": "l105",
+   "id": "l088",
    "voice": "main",
-   "start": 496.35,
-   "end": 500.28,
-   "text": "West Germany squeeze up, and Kaltz wins it near the halfway line.",
-   "caption": "West Germany squeeze up, and Kaltz wins it near the halfway line.",
+   "start": 448.54,
+   "end": 452.02,
+   "text": "Italy on the ball. Oriali is the one who makes them tick.",
+   "caption": "Italy on the ball. Oriali is the one who makes them tick.",
    "basis": "simulated"
   },
   {
-   "id": "l106",
+   "id": "l089",
    "voice": "main",
-   "start": 500.58,
-   "end": 503.94,
-   "text": "Not quite the weight on it, and Bergomi says thank you.",
-   "caption": "Not quite the weight on it, and Bergomi says thank you.",
+   "start": 452.32,
+   "end": 454.83,
+   "text": "Wide now, to Rossi, and he has got room.",
+   "caption": "Wide now, to Rossi, and he has got room.",
    "basis": "simulated"
   },
   {
-   "id": "l107",
+   "id": "l090",
+   "voice": "main",
+   "start": 455.13,
+   "end": 457.99,
+   "text": "Bernd Forster gets up early, and gets it away.",
+   "caption": "Bernd Forster gets up early, and gets it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l091",
+   "voice": "main",
+   "start": 460.16,
+   "end": 462.95,
+   "text": "Back to Briegel, and he tries the other side.",
+   "caption": "Back to Briegel, and he tries the other side.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l092",
+   "voice": "main",
+   "start": 463.25,
+   "end": 465.37,
+   "text": "Bergomi has seen that one before.",
+   "caption": "Bergomi has seen that one before.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Bergomi",
+   "team": "ITA"
+  },
+  {
+   "id": "l093",
    "voice": "second",
-   "start": 508.38,
-   "end": 513.07,
+   "start": 465.67,
+   "end": 470.12,
+   "text": "Nice and calm from Schumacher. A nervous goalkeeper makes a nervous defence.",
+   "caption": "Nice and calm from Schumacher. A nervous goalkeeper makes a nervous defence.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l094",
+   "voice": "main",
+   "start": 472.3,
+   "end": 475.15,
+   "text": "A long throw from Zoff, and Conti is on to it.",
+   "caption": "A long throw from Zoff, and Conti is on to it.",
+   "basis": "simulated",
+   "skill": "gk_throw",
+   "player": "Zoff",
+   "team": "ITA"
+  },
+  {
+   "id": "l095",
+   "voice": "main",
+   "start": 475.45,
+   "end": 477.85,
+   "text": "Conti looks for the gap. Is there one?",
+   "caption": "Conti looks for the gap. Is there one?",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Conti",
+   "team": "ITA"
+  },
+  {
+   "id": "l096",
+   "voice": "main",
+   "start": 478.15,
+   "end": 481.86,
+   "text": "And it will not come down for Rossi. Stielike heads it clear.",
+   "caption": "And it will not come down for Rossi. Stielike heads it clear.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Stielike",
+   "team": "FRG"
+  },
+  {
+   "id": "l097",
+   "voice": "second",
+   "start": 482.16,
+   "end": 485.07,
+   "text": "Collovati and Scirea have hardly put a foot wrong.",
+   "caption": "Collovati and Scirea have hardly put a foot wrong.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l098",
+   "voice": "second",
+   "start": 488.38,
+   "end": 493.07,
    "text": "Italy have won this trophy twice before, most recently in nineteen thirty-eight.",
    "caption": "Italy have won this trophy twice before, most recently in nineteen thirty-eight.",
    "basis": "sourced"
   },
   {
-   "id": "l108",
+   "id": "l099",
+   "voice": "main",
+   "start": 496.21,
+   "end": 500.08,
+   "text": "Back it goes to Schumacher, and he starts the whole thing again.",
+   "caption": "Back it goes to Schumacher, and he starts the whole thing again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l100",
+   "voice": "main",
+   "start": 500.38,
+   "end": 503.63,
+   "text": "Littbarski drops off the front, and Briegel sees him.",
+   "caption": "Littbarski drops off the front, and Briegel sees him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l101",
+   "voice": "main",
+   "start": 503.93,
+   "end": 505.71,
+   "text": "Conti nicks it off his toe.",
+   "caption": "Conti nicks it off his toe.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Conti",
+   "team": "ITA"
+  },
+  {
+   "id": "l102",
    "voice": "second",
-   "start": 516.55,
-   "end": 521.18,
-   "text": "Look how early Conti turns his head. He has the picture before he has the ball.",
-   "caption": "Look how early Conti turns his head. He has the picture before he has the ball.",
+   "start": 506.01,
+   "end": 508.29,
+   "text": "Nobody wants to make the first mistake.",
+   "caption": "Nobody wants to make the first mistake.",
    "basis": "opinion"
   },
   {
-   "id": "l109",
+   "id": "l103",
    "voice": "second",
-   "start": 523.3,
-   "end": 527.42,
-   "text": "The distances are too big. Conti and Rossi are in different postcodes.",
-   "caption": "The distances are too big. Conti and Rossi are in different postcodes.",
+   "start": 510.75,
+   "end": 515.44,
+   "text": "Karlheinz Forster has read everything so far. It is like he has seen the script.",
+   "caption": "Karlheinz Forster has read everything so far. It is like he has seen the script.",
    "basis": "opinion"
   },
   {
-   "id": "l110",
+   "id": "l104",
+   "voice": "main",
+   "start": 517.68,
+   "end": 520.36,
+   "text": "Loose ball, and it is Conti who gets there.",
+   "caption": "Loose ball, and it is Conti who gets there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l105",
+   "voice": "main",
+   "start": 520.66,
+   "end": 523.86,
+   "text": "Altobelli hugs the line, and the ball sticks to him.",
+   "caption": "Altobelli hugs the line, and the ball sticks to him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l106",
+   "voice": "main",
+   "start": 524.16,
+   "end": 527.46,
+   "text": "Breitner blocks the pass, and it spins away to nobody.",
+   "caption": "Breitner blocks the pass, and it spins away to nobody.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l107",
    "voice": "second",
    "start": 528.38,
    "end": 533.53,
@@ -1321,43 +1395,46 @@
    "basis": "sourced"
   },
   {
-   "id": "l111",
+   "id": "l108",
    "voice": "main",
-   "start": 536.95,
-   "end": 539.29,
-   "text": "It breaks to Tardelli, and he is off.",
-   "caption": "It breaks to Tardelli, and he is off.",
+   "start": 537.46,
+   "end": 540.83,
+   "text": "Stielike, number fifteen, on the ball for West Germany.",
+   "caption": "Stielike, number fifteen, on the ball for West Germany.",
    "basis": "simulated"
+  },
+  {
+   "id": "l109",
+   "voice": "main",
+   "start": 541.13,
+   "end": 544.49,
+   "text": "Too close to Scirea, and he does not need asking twice.",
+   "caption": "Too close to Scirea, and he does not need asking twice.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Scirea",
+   "team": "ITA"
+  },
+  {
+   "id": "l110",
+   "voice": "second",
+   "start": 544.79,
+   "end": 548.16,
+   "text": "The longer it stays like this, the heavier the ball gets.",
+   "caption": "The longer it stays like this, the heavier the ball gets.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l111",
+   "voice": "second",
+   "start": 550.97,
+   "end": 554.8,
+   "text": "I would try one from distance, just to make the goalkeeper think.",
+   "caption": "I would try one from distance, just to make the goalkeeper think.",
+   "basis": "opinion"
   },
   {
    "id": "l112",
-   "voice": "main",
-   "start": 539.59,
-   "end": 543.24,
-   "text": "Kaltz takes no chances, and it goes back where it came from.",
-   "caption": "Kaltz takes no chances, and it goes back where it came from.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l113",
-   "voice": "second",
-   "start": 543.54,
-   "end": 547.77,
-   "text": "Dremmler and Tardelli have run past each other about a hundred times now.",
-   "caption": "Dremmler and Tardelli have run past each other about a hundred times now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l114",
-   "voice": "second",
-   "start": 550.57,
-   "end": 554.23,
-   "text": "Watch the space behind Gentile. That is where I would play it.",
-   "caption": "Watch the space behind Gentile. That is where I would play it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l115",
    "voice": "main",
    "start": 558.68,
    "end": 563.07,
@@ -1366,7 +1443,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l116",
+   "id": "l113",
    "voice": "second",
    "start": 563.42,
    "end": 567.13,
@@ -1375,7 +1452,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l117",
+   "id": "l114",
    "voice": "main",
    "start": 568.68,
    "end": 571.48,
@@ -1384,232 +1461,231 @@
    "basis": "sourced"
   },
   {
+   "id": "l115",
+   "voice": "main",
+   "start": 575.26,
+   "end": 578.45,
+   "text": "Rossi slows down, slows down, and then changes pace.",
+   "caption": "Rossi slows down, slows down, and then changes pace.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Rossi",
+   "team": "ITA"
+  },
+  {
+   "id": "l116",
+   "voice": "main",
+   "start": 578.75,
+   "end": 581.83,
+   "text": "Smothered. Briegel and Stielike, one on each side.",
+   "caption": "Smothered. Briegel and Stielike, one on each side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l117",
+   "voice": "second",
+   "start": 582.13,
+   "end": 586.82,
+   "text": "A goalkeeper works all the time, even now. Zoff moves up when his team move up.",
+   "caption": "A goalkeeper works all the time, even now. Zoff moves up when his team move up.",
+   "basis": "opinion"
+  },
+  {
    "id": "l118",
    "voice": "second",
-   "start": 574.5,
-   "end": 577.92,
-   "text": "Bernd Forster has a lovely left foot, or a very lucky one.",
-   "caption": "Bernd Forster has a lovely left foot, or a very lucky one.",
+   "start": 588.25,
+   "end": 590.54,
+   "text": "All those forwards, and still nothing.",
+   "caption": "All those forwards, and still nothing.",
    "basis": "opinion"
   },
   {
    "id": "l119",
-   "voice": "second",
-   "start": 580.86,
-   "end": 585.09,
-   "text": "Littbarski is asking questions. Collovati does not have all the answers.",
-   "caption": "Littbarski is asking questions. Collovati does not have all the answers.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 590.84,
+   "end": 594.26,
+   "text": "Conti tries to turn, and Briegel takes it away from him.",
+   "caption": "Conti tries to turn, and Briegel takes it away from him.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Briegel",
+   "team": "FRG"
   },
   {
    "id": "l120",
    "voice": "main",
-   "start": 587.7,
-   "end": 590.16,
-   "text": "Rummenigge flicks it on for Littbarski.",
-   "caption": "Rummenigge flicks it on for Littbarski.",
-   "basis": "simulated"
+   "start": 594.56,
+   "end": 597.01,
+   "text": "Italy win it, and now it is their turn.",
+   "caption": "Italy win it, and now it is their turn.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
   },
   {
    "id": "l121",
    "voice": "main",
-   "start": 590.46,
-   "end": 593.48,
-   "text": "Almost. Conti got the very end of his boot to it.",
-   "caption": "Almost. Conti got the very end of his boot to it.",
-   "basis": "simulated"
+   "start": 602.13,
+   "end": 608.5,
+   "text": "A word about offside. If the forward is level with the second last man, he is off. Level is not good enough.",
+   "caption": "A word about offside. If the forward is level with the second last man, he is off. Level is not good enough.",
+   "basis": "sourced",
+   "law": "offside_level_old"
   },
   {
    "id": "l122",
-   "voice": "second",
-   "start": 593.78,
-   "end": 597.5,
-   "text": "I like the look of West Germany when they play it forward early.",
-   "caption": "I like the look of West Germany when they play it forward early.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 611.08,
+   "end": 613.47,
+   "text": "Gentile kills it with his first touch.",
+   "caption": "Gentile kills it with his first touch.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Gentile",
+   "team": "ITA"
   },
   {
    "id": "l123",
    "voice": "main",
-   "start": 599.23,
-   "end": 602.59,
-   "text": "A dummy from Tardelli, and Dremmler goes the wrong way.",
-   "caption": "A dummy from Tardelli, and Dremmler goes the wrong way.",
+   "start": 613.77,
+   "end": 617.76,
+   "text": "It is bouncing, it is awkward, but Altobelli has it under control.",
+   "caption": "It is bouncing, it is awkward, but Altobelli has it under control.",
    "basis": "simulated"
   },
   {
    "id": "l124",
    "voice": "main",
-   "start": 602.89,
-   "end": 606.14,
-   "text": "West Germany have everybody back. There is no way in.",
-   "caption": "West Germany have everybody back. There is no way in.",
+   "start": 618.06,
+   "end": 620.92,
+   "text": "Italy want it too quickly, and it comes apart.",
+   "caption": "Italy want it too quickly, and it comes apart.",
    "basis": "simulated"
   },
   {
    "id": "l125",
    "voice": "second",
-   "start": 606.44,
-   "end": 609.47,
-   "text": "I think Rossi is one good touch away from something.",
-   "caption": "I think Rossi is one good touch away from something.",
+   "start": 621.22,
+   "end": 624.87,
+   "text": "The best pass is often the simple one, played a second sooner.",
+   "caption": "The best pass is often the simple one, played a second sooner.",
    "basis": "opinion"
   },
   {
    "id": "l126",
-   "voice": "main",
-   "start": 612.13,
-   "end": 616.8,
-   "text": "Poland were the last team to try to stop Italy. They lost by two goals to nil.",
-   "caption": "Poland were the last team to try to stop Italy. They lost by two goals to nil.",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 626.56,
+   "end": 629.99,
+   "text": "Bernd Forster has a lovely left foot, or a very lucky one.",
+   "caption": "Bernd Forster has a lovely left foot, or a very lucky one.",
+   "basis": "opinion"
   },
   {
    "id": "l127",
-   "voice": "second",
-   "start": 619.47,
-   "end": 623.52,
-   "text": "Simple football is the hardest football. Breitner makes it look easy.",
-   "caption": "Simple football is the hardest football. Breitner makes it look easy.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 632.13,
+   "end": 636.06,
+   "text": "Only a draw for Italy in their first match, nil nil, with Poland.",
+   "caption": "Only a draw for Italy in their first match, nil nil, with Poland.",
+   "basis": "sourced"
   },
   {
    "id": "l128",
-   "voice": "second",
-   "start": 625.41,
-   "end": 629.07,
-   "text": "Watch Fischer when he does not have it. He never stops moving.",
-   "caption": "Watch Fischer when he does not have it. He never stops moving.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 640.03,
+   "end": 643.68,
+   "text": "Breitner takes the throw himself, and gets it straight back.",
+   "caption": "Breitner takes the throw himself, and gets it straight back.",
+   "basis": "simulated"
   },
   {
    "id": "l129",
    "voice": "main",
-   "start": 630.61,
-   "end": 633.92,
-   "text": "Rummenigge drops off the front, and Dremmler sees him.",
-   "caption": "Rummenigge drops off the front, and Dremmler sees him.",
-   "basis": "simulated"
+   "start": 643.98,
+   "end": 647.63,
+   "text": "Taken off him by Conti, and West Germany are caught upfield.",
+   "caption": "Taken off him by Conti, and West Germany are caught upfield.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Conti",
+   "team": "ITA"
   },
   {
    "id": "l130",
-   "voice": "main",
-   "start": 634.22,
-   "end": 638.44,
-   "text": "It is a little bit in front of Rummenigge, and a little bit is enough.",
-   "caption": "It is a little bit in front of Rummenigge, and a little bit is enough.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 647.93,
+   "end": 650.84,
+   "text": "Clever. He used his body before he used his foot.",
+   "caption": "Clever. He used his body before he used his foot.",
+   "basis": "opinion"
   },
   {
    "id": "l131",
-   "voice": "second",
-   "start": 638.74,
-   "end": 643.19,
-   "text": "Nice and calm from Schumacher. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Schumacher. A nervous goalkeeper makes a nervous defence.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 652.77,
+   "end": 655.57,
+   "text": "Conti turns on the ball, that is nicely done.",
+   "caption": "Conti turns on the ball, that is nicely done.",
+   "basis": "simulated"
   },
   {
    "id": "l132",
    "voice": "main",
-   "start": 644.55,
-   "end": 647.52,
-   "text": "Tardelli takes it from Bergomi, and off they go.",
-   "caption": "Tardelli takes it from Bergomi, and off they go.",
-   "basis": "simulated"
+   "start": 655.87,
+   "end": 659.51,
+   "text": "Karlheinz Forster goes up in the air for it, and gets there.",
+   "caption": "Karlheinz Forster goes up in the air for it, and gets there.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Karlheinz Forster",
+   "team": "FRG"
   },
   {
    "id": "l133",
-   "voice": "main",
-   "start": 647.82,
-   "end": 651.07,
-   "text": "Altobelli takes three men with him, and still has it.",
-   "caption": "Altobelli takes three men with him, and still has it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 659.81,
+   "end": 663.7,
+   "text": "West Germany have left one side open, and I am not sure they know.",
+   "caption": "West Germany have left one side open, and I am not sure they know.",
+   "basis": "opinion"
   },
   {
    "id": "l134",
    "voice": "main",
-   "start": 651.37,
-   "end": 653.14,
-   "text": "Rossi against two. Two win.",
-   "caption": "Rossi against two. Two win.",
+   "start": 665.09,
+   "end": 668.28,
+   "text": "And there is Rummenigge, number eleven, on the move.",
+   "caption": "And there is Rummenigge, number eleven, on the move.",
    "basis": "simulated"
   },
   {
    "id": "l135",
-   "voice": "second",
-   "start": 653.44,
-   "end": 657.16,
-   "text": "It is funny, everybody watches the ball. Watch Oriali instead.",
-   "caption": "It is funny, everybody watches the ball. Watch Oriali instead.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 668.58,
+   "end": 672.12,
+   "text": "It fizzles out, and West Germany have to come back for it.",
+   "caption": "It fizzles out, and West Germany have to come back for it.",
+   "basis": "simulated"
   },
   {
    "id": "l136",
    "voice": "second",
-   "start": 659.03,
-   "end": 662.06,
-   "text": "If you let Briegel turn, you are running backwards.",
-   "caption": "If you let Briegel turn, you are running backwards.",
+   "start": 672.42,
+   "end": 676.64,
+   "text": "Oriali covers for everybody. When one man steps out, he fills the hole.",
+   "caption": "Oriali covers for everybody. When one man steps out, he fills the hole.",
    "basis": "opinion"
   },
   {
    "id": "l137",
-   "voice": "main",
-   "start": 662.36,
-   "end": 665.5,
-   "text": "Bernd Forster takes it down on his thigh. No panic.",
-   "caption": "Bernd Forster takes it down on his thigh. No panic.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 679.52,
+   "end": 683.4,
+   "text": "Italy are leaving a lot of room when they lose it. That is a risk.",
+   "caption": "Italy are leaving a lot of room when they lose it. That is a risk.",
+   "basis": "opinion"
   },
   {
    "id": "l138",
-   "voice": "main",
-   "start": 665.8,
-   "end": 668.42,
-   "text": "Not this time. Tardelli gets back in time.",
-   "caption": "Not this time. Tardelli gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l139",
-   "voice": "second",
-   "start": 672.13,
-   "end": 676.01,
-   "text": "West Germany have scored eleven on the way here, and let in seven.",
-   "caption": "West Germany have scored eleven on the way here, and let in seven.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l140",
-   "voice": "main",
-   "start": 678.65,
-   "end": 680.42,
-   "text": "Italy again. Oriali has it.",
-   "caption": "Italy again. Oriali has it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l141",
-   "voice": "main",
-   "start": 680.72,
-   "end": 683.92,
-   "text": "Altobelli hugs the line, and the ball sticks to him.",
-   "caption": "Altobelli hugs the line, and the ball sticks to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l142",
-   "voice": "main",
-   "start": 684.22,
-   "end": 687.87,
-   "text": "That is gone. Rossi throws his arms up, he wanted it sooner.",
-   "caption": "That is gone. Rossi throws his arms up, he wanted it sooner.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
    "voice": "main",
    "start": 688.7,
    "end": 691.78,
@@ -1618,7 +1694,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l144",
+   "id": "l139",
    "voice": "main",
    "start": 692.53,
    "end": 694.36,
@@ -1627,7 +1703,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l145",
+   "id": "l140",
    "voice": "second",
    "start": 694.71,
    "end": 698.42,
@@ -1636,7 +1712,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l146",
+   "id": "l141",
    "voice": "main",
    "start": 698.77,
    "end": 703.5,
@@ -1645,7 +1721,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l147",
+   "id": "l142",
    "voice": "second",
    "start": 703.85,
    "end": 708.64,
@@ -1654,43 +1730,34 @@
    "basis": "opinion"
   },
   {
-   "id": "l148",
-   "voice": "main",
-   "start": 712.53,
-   "end": 716.81,
-   "text": "Dremmler with his back to play. He turns, and he is away from Tardelli.",
-   "caption": "Dremmler with his back to play. He turns, and he is away from Tardelli.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l149",
-   "voice": "main",
-   "start": 717.11,
-   "end": 719.62,
-   "text": "West Germany keep coming. Briegel again.",
-   "caption": "West Germany keep coming. Briegel again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l150",
-   "voice": "main",
-   "start": 719.92,
-   "end": 722.72,
-   "text": "Cabrini wins the header, and he wins it well.",
-   "caption": "Cabrini wins the header, and he wins it well.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l151",
+   "id": "l143",
    "voice": "second",
-   "start": 725.01,
-   "end": 727.47,
-   "text": "The noise has not stopped since that goal.",
-   "caption": "The noise has not stopped since that goal.",
+   "start": 712.13,
+   "end": 716.01,
+   "text": "West Germany have scored eleven on the way here, and let in seven.",
+   "caption": "West Germany have scored eleven on the way here, and let in seven.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l144",
+   "voice": "second",
+   "start": 719.31,
+   "end": 723.6,
+   "text": "It is not the trick that beats a man, it is the change of speed after it.",
+   "caption": "It is not the trick that beats a man, it is the change of speed after it.",
    "basis": "opinion"
   },
   {
-   "id": "l152",
+   "id": "l145",
+   "voice": "second",
+   "start": 726.25,
+   "end": 730.54,
+   "text": "The distances are too big. Tardelli and Rossi are in different postcodes.",
+   "caption": "The distances are too big. Tardelli and Rossi are in different postcodes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l146",
    "voice": "main",
    "start": 732.33,
    "end": 736.37,
@@ -1699,7 +1766,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l153",
+   "id": "l147",
    "voice": "main",
    "start": 742.43,
    "end": 746.76,
@@ -1708,97 +1775,137 @@
    "basis": "sourced"
   },
   {
-   "id": "l154",
-   "voice": "second",
-   "start": 750.67,
-   "end": 754.67,
-   "text": "Give Rossi half a yard, and you know what happens. We have seen it.",
-   "caption": "Give Rossi half a yard, and you know what happens. We have seen it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l155",
+   "id": "l148",
    "voice": "main",
-   "start": 754.97,
-   "end": 758.79,
-   "text": "Straight out of Briegel's feet, and Tardelli is up and running.",
-   "caption": "Straight out of Briegel's feet, and Tardelli is up and running.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l156",
-   "voice": "main",
-   "start": 759.09,
-   "end": 762.17,
-   "text": "West Germany mop it up, and Stielike walks it out.",
-   "caption": "West Germany mop it up, and Stielike walks it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l157",
-   "voice": "second",
-   "start": 763.73,
-   "end": 768.01,
-   "text": "West Germany have to answer. Not in one minute, but they have to answer.",
-   "caption": "West Germany have to answer. Not in one minute, but they have to answer.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l158",
-   "voice": "main",
-   "start": 772.13,
-   "end": 777.31,
+   "start": 752.13,
+   "end": 757.31,
    "text": "West Germany have won this trophy twice before, most recently in nineteen seventy-four.",
    "caption": "West Germany have won this trophy twice before, most recently in nineteen seventy-four.",
    "basis": "sourced"
   },
   {
-   "id": "l159",
+   "id": "l149",
+   "voice": "main",
+   "start": 760.6,
+   "end": 763.74,
+   "text": "Cabrini goes past Rummenigge as if he is not there.",
+   "caption": "Cabrini goes past Rummenigge as if he is not there.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Cabrini",
+   "team": "ITA"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 764.04,
+   "end": 768.31,
+   "text": "Altobelli goes both ways with his body, and Bernd Forster has to guess.",
+   "caption": "Altobelli goes both ways with his body, and Bernd Forster has to guess.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Altobelli",
+   "team": "ITA"
+  },
+  {
+   "id": "l151",
+   "voice": "main",
+   "start": 768.61,
+   "end": 770.95,
+   "text": "Briegel slides across and pinches it.",
+   "caption": "Briegel slides across and pinches it.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Briegel",
+   "team": "FRG"
+  },
+  {
+   "id": "l152",
    "voice": "second",
-   "start": 780.82,
-   "end": 783.73,
-   "text": "West Germany do not need to panic. There is time.",
-   "caption": "West Germany do not need to panic. There is time.",
+   "start": 771.25,
+   "end": 773.71,
+   "text": "The noise has not stopped since that goal.",
+   "caption": "The noise has not stopped since that goal.",
    "basis": "opinion"
+  },
+  {
+   "id": "l153",
+   "voice": "second",
+   "start": 775.38,
+   "end": 779.09,
+   "text": "West Germany play as if they have all afternoon to find the gap.",
+   "caption": "West Germany play as if they have all afternoon to find the gap.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l154",
+   "voice": "second",
+   "start": 780.63,
+   "end": 783.37,
+   "text": "Rossi is on his own up there. He looks lonely.",
+   "caption": "Rossi is on his own up there. He looks lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l155",
+   "voice": "second",
+   "start": 785.56,
+   "end": 788.13,
+   "text": "Kaltz is a good size for this kind of match.",
+   "caption": "Kaltz is a good size for this kind of match.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l156",
+   "voice": "main",
+   "start": 788.43,
+   "end": 792.42,
+   "text": "That is a good first touch from Breitner, and it gives him a yard.",
+   "caption": "That is a good first touch from Breitner, and it gives him a yard.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Breitner",
+   "team": "FRG"
+  },
+  {
+   "id": "l157",
+   "voice": "main",
+   "start": 792.72,
+   "end": 795.8,
+   "text": "Scirea gets his body in the way, and that is that.",
+   "caption": "Scirea gets his body in the way, and that is that.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l158",
+   "voice": "main",
+   "start": 798.03,
+   "end": 799.86,
+   "text": "Ball over the top for Rossi.",
+   "caption": "Ball over the top for Rossi.",
+   "basis": "simulated",
+   "skill": "pass_long"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 800.16,
+   "end": 804.15,
+   "text": "West Germany shut the gate, with Breitner the last man through it.",
+   "caption": "West Germany shut the gate, with Breitner the last man through it.",
+   "basis": "simulated"
   },
   {
    "id": "l160",
    "voice": "second",
-   "start": 785.81,
-   "end": 790.21,
-   "text": "When West Germany lose it, count how many run back. That is the real test.",
-   "caption": "When West Germany lose it, count how many run back. That is the real test.",
+   "start": 804.45,
+   "end": 807.19,
+   "text": "West Germany need the ball, and Italy know it.",
+   "caption": "West Germany need the ball, and Italy know it.",
    "basis": "opinion"
   },
   {
    "id": "l161",
-   "voice": "main",
-   "start": 793.28,
-   "end": 794.94,
-   "text": "Briegel speeds it all up.",
-   "caption": "Briegel speeds it all up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 795.24,
-   "end": 798.95,
-   "text": "And it will not come down for Fischer. Scirea heads it clear.",
-   "caption": "And it will not come down for Fischer. Scirea heads it clear.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l163",
-   "voice": "second",
-   "start": 799.25,
-   "end": 802.85,
-   "text": "Italy can choose when to run now. That is a nice place to be.",
-   "caption": "Italy can choose when to run now. That is a nice place to be.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l164",
    "voice": "main",
    "start": 808.81,
    "end": 811.78,
@@ -1807,7 +1914,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l165",
+   "id": "l162",
    "voice": "main",
    "start": 812.53,
    "end": 814.42,
@@ -1816,7 +1923,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l166",
+   "id": "l163",
    "voice": "second",
    "start": 814.77,
    "end": 821.05,
@@ -1825,7 +1932,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l167",
+   "id": "l164",
    "voice": "main",
    "start": 821.4,
    "end": 823.97,
@@ -1834,7 +1941,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l168",
+   "id": "l165",
    "voice": "main",
    "start": 824.32,
    "end": 829.21,
@@ -1843,7 +1950,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l169",
+   "id": "l166",
    "voice": "second",
    "start": 829.56,
    "end": 835.11,
@@ -1852,160 +1959,116 @@
    "basis": "opinion"
   },
   {
-   "id": "l170",
+   "id": "l167",
    "voice": "main",
-   "start": 836.97,
-   "end": 841.58,
+   "start": 836.64,
+   "end": 841.25,
    "text": "A change for West Germany. Number ten, Hansi Muller, comes on for Rummenigge.",
    "caption": "A change for West Germany. Number ten, Hansi Muller, comes on for Rummenigge.",
    "basis": "sourced"
   },
   {
-   "id": "l171",
+   "id": "l168",
    "voice": "second",
-   "start": 844.19,
-   "end": 847.62,
-   "text": "Italy will keep it in the corner all night if you let them.",
-   "caption": "Italy will keep it in the corner all night if you let them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l172",
-   "voice": "second",
-   "start": 852.13,
-   "end": 856.13,
-   "text": "Italy started this tournament with a draw, nil nil, against Poland.",
-   "caption": "Italy started this tournament with a draw, nil nil, against Poland.",
+   "start": 842.54,
+   "end": 846.93,
+   "text": "To get here, Italy had to go past Poland. They did it by two goals to nil.",
+   "caption": "To get here, Italy had to go past Poland. They did it by two goals to nil.",
    "basis": "sourced"
   },
   {
-   "id": "l173",
+   "id": "l169",
    "voice": "main",
-   "start": 857.92,
-   "end": 861.74,
-   "text": "Oriali goes into the book. Yellow card, number thirteen, Italy.",
-   "caption": "Oriali goes into the book. Yellow card, number thirteen, Italy.",
+   "start": 852.33,
+   "end": 855.24,
+   "text": "Yellow card for Oriali, number thirteen, Italy.",
+   "caption": "Yellow card for Oriali, number thirteen, Italy.",
    "basis": "sourced"
   },
   {
-   "id": "l174",
+   "id": "l170",
    "voice": "second",
-   "start": 862.09,
-   "end": 866.89,
+   "start": 855.59,
+   "end": 860.39,
    "text": "He and Stielike have been arguing, and the referee has had enough of both of them.",
    "caption": "He and Stielike have been arguing, and the referee has had enough of both of them.",
    "basis": "sourced"
   },
   {
-   "id": "l175",
+   "id": "l171",
    "voice": "main",
-   "start": 868.8,
-   "end": 872.17,
-   "text": "Yellow card for Stielike, number fifteen, West Germany.",
-   "caption": "Yellow card for Stielike, number fifteen, West Germany.",
+   "start": 862.34,
+   "end": 867.86,
+   "text": "The referee reaches for his pocket. It is yellow, for Stielike, number fifteen, West Germany.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Stielike, number fifteen, West Germany.",
    "basis": "sourced"
+  },
+  {
+   "id": "l172",
+   "voice": "second",
+   "start": 871.82,
+   "end": 876.33,
+   "text": "West Germany are sending everybody forward. It leaves Schumacher very lonely.",
+   "caption": "West Germany are sending everybody forward. It leaves Schumacher very lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l173",
+   "voice": "second",
+   "start": 882.13,
+   "end": 887.39,
+   "text": "The whole of the ball has to be over the whole of the line. Half a ball is no goal at all.",
+   "caption": "The whole of the ball has to be over the whole of the line. Half a ball is no goal at all.",
+   "basis": "sourced",
+   "law": "whole_ball"
+  },
+  {
+   "id": "l174",
+   "voice": "second",
+   "start": 891.27,
+   "end": 894.87,
+   "text": "That is a tired pass. They all count, though, tired or not.",
+   "caption": "That is a tired pass. They all count, though, tired or not.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l175",
+   "voice": "second",
+   "start": 897.77,
+   "end": 901.89,
+   "text": "In the seat of Enzo Bearzot, I would be quite pleased with that shape.",
+   "caption": "In the seat of Enzo Bearzot, I would be quite pleased with that shape.",
+   "basis": "opinion"
   },
   {
    "id": "l176",
    "voice": "second",
-   "start": 875.21,
-   "end": 878.69,
-   "text": "West Germany need something special, and they need it soon.",
-   "caption": "West Germany need something special, and they need it soon.",
+   "start": 904.4,
+   "end": 907.54,
+   "text": "West Germany need two. So they need one very quickly.",
+   "caption": "West Germany need two. So they need one very quickly.",
    "basis": "opinion"
   },
   {
    "id": "l177",
    "voice": "main",
-   "start": 878.99,
-   "end": 882.47,
-   "text": "West Germany drop off, so Collovati can bring it forward.",
-   "caption": "West Germany drop off, so Collovati can bring it forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l178",
-   "voice": "main",
-   "start": 882.77,
-   "end": 886.14,
-   "text": "Bernd Forster turns it back to his goalkeeper, no fuss.",
-   "caption": "Bernd Forster turns it back to his goalkeeper, no fuss.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l179",
-   "voice": "main",
-   "start": 887.99,
-   "end": 891.58,
-   "text": "Schumacher throws it, flat and quick, to Karlheinz Forster.",
-   "caption": "Schumacher throws it, flat and quick, to Karlheinz Forster.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l180",
-   "voice": "main",
-   "start": 891.88,
-   "end": 895.02,
-   "text": "Breitner waits, and waits, and slips it to Fischer.",
-   "caption": "Breitner waits, and waits, and slips it to Fischer.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 895.32,
-   "end": 899.53,
-   "text": "He tries to walk it through Scirea. You do not walk it through Scirea.",
-   "caption": "He tries to walk it through Scirea. You do not walk it through Scirea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l182",
-   "voice": "main",
-   "start": 902.44,
-   "end": 905.06,
-   "text": "Tardelli picks it up in the centre circle.",
-   "caption": "Tardelli picks it up in the centre circle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l183",
-   "voice": "main",
-   "start": 905.36,
-   "end": 906.74,
-   "text": "Kaltz heads it away.",
-   "caption": "Kaltz heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l184",
-   "voice": "second",
-   "start": 907.04,
-   "end": 910.98,
-   "text": "Tardelli against Hrubesch. Whoever wins that one, wins the middle.",
-   "caption": "Tardelli against Hrubesch. Whoever wins that one, wins the middle.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l185",
-   "voice": "main",
    "start": 912.13,
-   "end": 917.2,
-   "text": "Before today Italy had played six matches here, with nine goals for and five against.",
-   "caption": "Before today Italy had played six matches here, with nine goals for and five against.",
+   "end": 915.15,
+   "text": "Nine goals in six matches for Italy before today.",
+   "caption": "Nine goals in six matches for Italy before today.",
    "basis": "sourced"
   },
   {
-   "id": "l186",
+   "id": "l178",
    "voice": "second",
-   "start": 921.25,
-   "end": 924.51,
-   "text": "West Germany are running out of time, and they know it.",
-   "caption": "West Germany are running out of time, and they know it.",
+   "start": 918.12,
+   "end": 922.68,
+   "text": "When Breitner has it, everybody else starts to run. That tells you something.",
+   "caption": "When Breitner has it, everybody else starts to run. That tells you something.",
    "basis": "opinion"
   },
   {
-   "id": "l187",
+   "id": "l179",
    "voice": "main",
    "start": 928.24,
    "end": 931.78,
@@ -2014,7 +2077,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l188",
+   "id": "l180",
    "voice": "main",
    "start": 932.53,
    "end": 935.89,
@@ -2023,7 +2086,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l189",
+   "id": "l181",
    "voice": "second",
    "start": 936.24,
    "end": 941.73,
@@ -2032,7 +2095,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l190",
+   "id": "l182",
    "voice": "main",
    "start": 942.08,
    "end": 947.2,
@@ -2041,7 +2104,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l191",
+   "id": "l183",
    "voice": "main",
    "start": 950.46,
    "end": 951.78,
@@ -2050,7 +2113,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l192",
+   "id": "l184",
    "voice": "main",
    "start": 952.53,
    "end": 954.7,
@@ -2059,7 +2122,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l185",
    "voice": "second",
    "start": 955.05,
    "end": 959.56,
@@ -2068,7 +2131,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l194",
+   "id": "l186",
    "voice": "main",
    "start": 959.91,
    "end": 964.81,
@@ -2077,7 +2140,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l195",
+   "id": "l187",
    "voice": "second",
    "start": 965.16,
    "end": 966.88,
@@ -2086,70 +2149,61 @@
    "basis": "opinion"
   },
   {
-   "id": "l196",
+   "id": "l188",
    "voice": "second",
-   "start": 968.28,
-   "end": 976.51,
+   "start": 968.09,
+   "end": 976.32,
    "text": "Can we go back to the goal from Altobelli for a second? He waits for the goalkeeper to go to ground, then rolls the ball past him. Ice cold.",
    "caption": "Can we go back to the goal from Altobelli for a second? He waits for the goalkeeper to go to ground, then rolls the ball past him. Ice cold.",
    "basis": "opinion"
   },
   {
-   "id": "l197",
+   "id": "l189",
+   "voice": "second",
+   "start": 980.32,
+   "end": 984.6,
+   "text": "West Germany have to answer. Not in one minute, but they have to answer.",
+   "caption": "West Germany have to answer. Not in one minute, but they have to answer.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l190",
    "voice": "main",
-   "start": 980.83,
-   "end": 984.08,
-   "text": "A flat pass from Kaltz, straight through to Breitner.",
-   "caption": "A flat pass from Kaltz, straight through to Breitner.",
+   "start": 984.9,
+   "end": 987.19,
+   "text": "West Germany again. Breitner has it.",
+   "caption": "West Germany again. Breitner has it.",
    "basis": "simulated"
   },
   {
-   "id": "l198",
+   "id": "l191",
    "voice": "main",
-   "start": 984.38,
-   "end": 987.63,
-   "text": "It is a yard behind Hansi Muller, and he has to stop.",
-   "caption": "It is a yard behind Hansi Muller, and he has to stop.",
+   "start": 987.49,
+   "end": 990.11,
+   "text": "Not this time. Tardelli gets back in time.",
+   "caption": "Not this time. Tardelli gets back in time.",
    "basis": "simulated"
   },
   {
-   "id": "l199",
+   "id": "l192",
    "voice": "second",
-   "start": 987.93,
-   "end": 990.56,
-   "text": "Every clearance is worth a goal to Italy now.",
-   "caption": "Every clearance is worth a goal to Italy now.",
+   "start": 992.95,
+   "end": 996.78,
+   "text": "The Italian fans are looking at their watches more than the pitch.",
+   "caption": "The Italian fans are looking at their watches more than the pitch.",
    "basis": "opinion"
   },
   {
-   "id": "l200",
-   "voice": "second",
-   "start": 991.98,
-   "end": 994.32,
-   "text": "Italy are in no hurry over anything now.",
-   "caption": "Italy are in no hurry over anything now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l201",
-   "voice": "second",
-   "start": 995.83,
-   "end": 998.45,
-   "text": "Look at Italy now. Everybody wants the ball.",
-   "caption": "Look at Italy now. Everybody wants the ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l202",
+   "id": "l193",
    "voice": "main",
    "start": 1002.33,
-   "end": 1007.85,
-   "text": "The referee reaches for his pocket. It is yellow, for Littbarski, number seven, West Germany.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Littbarski, number seven, West Germany.",
+   "end": 1005.69,
+   "text": "Yellow card for Littbarski, number seven, West Germany.",
+   "caption": "Yellow card for Littbarski, number seven, West Germany.",
    "basis": "sourced"
   },
   {
-   "id": "l203",
+   "id": "l194",
    "voice": "main",
    "start": 1012.43,
    "end": 1016.47,
@@ -2158,34 +2212,34 @@
    "basis": "sourced"
   },
   {
-   "id": "l204",
+   "id": "l195",
    "voice": "main",
-   "start": 1020.18,
-   "end": 1024.0,
-   "text": "Oriali and Tardelli, the two of them, passing it round Briegel.",
-   "caption": "Oriali and Tardelli, the two of them, passing it round Briegel.",
+   "start": 1019.6,
+   "end": 1022.51,
+   "text": "Collovati, a few steps forward, and a few more.",
+   "caption": "Collovati, a few steps forward, and a few more.",
    "basis": "simulated"
   },
   {
-   "id": "l205",
+   "id": "l196",
    "voice": "main",
-   "start": 1024.3,
-   "end": 1027.38,
-   "text": "A lovely touch from Causio, and he is facing goal.",
-   "caption": "A lovely touch from Causio, and he is facing goal.",
+   "start": 1022.81,
+   "end": 1026.12,
+   "text": "A dummy from Tardelli, and Briegel goes the wrong way.",
+   "caption": "A dummy from Tardelli, and Briegel goes the wrong way.",
    "basis": "simulated"
   },
   {
-   "id": "l206",
+   "id": "l197",
    "voice": "main",
-   "start": 1027.68,
-   "end": 1029.85,
-   "text": "Nothing there for Italy this time.",
-   "caption": "Nothing there for Italy this time.",
+   "start": 1026.42,
+   "end": 1028.81,
+   "text": "He runs into a crowd of German shirts.",
+   "caption": "He runs into a crowd of German shirts.",
    "basis": "simulated"
   },
   {
-   "id": "l207",
+   "id": "l198",
    "voice": "main",
    "start": 1032.43,
    "end": 1034.77,
@@ -2194,7 +2248,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l208",
+   "id": "l199",
    "voice": "main",
    "start": 1035.12,
    "end": 1038.31,
@@ -2203,7 +2257,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l209",
+   "id": "l200",
    "voice": "second",
    "start": 1038.66,
    "end": 1043.52,
@@ -2212,7 +2266,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l210",
+   "id": "l201",
    "voice": "main",
    "start": 1043.87,
    "end": 1047.52,
@@ -2221,7 +2275,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l211",
+   "id": "l202",
    "voice": "main",
    "start": 1048.67,
    "end": 1053.62,
@@ -2230,7 +2284,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l212",
+   "id": "l203",
    "voice": "main",
    "start": 1053.97,
    "end": 1056.48,
@@ -2239,7 +2293,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l213",
+   "id": "l204",
    "voice": "main",
    "start": 1056.83,
    "end": 1060.25,
@@ -2248,7 +2302,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l214",
+   "id": "l205",
    "voice": "main",
    "start": 1060.6,
    "end": 1064.82,
@@ -2257,7 +2311,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l215",
+   "id": "l206",
    "voice": "second",
    "start": 1065.17,
    "end": 1071.8,
@@ -2266,7 +2320,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l216",
+   "id": "l207",
    "voice": "main",
    "start": 1072.15,
    "end": 1075.74,

@@ -1,0 +1,479 @@
+{
+ "note": "Skills the engine can play (engine/skills.py). Position profiles are general football knowledge, never ratings of real players. A signature move is only given to a real player in a real match when it is on record.",
+ "skills": [
+  {
+   "id": "first_touch",
+   "vi": "Khống chế bước một",
+   "en": "First touch",
+   "group": "receiving"
+  },
+  {
+   "id": "half_turn",
+   "vi": "Nhận bóng xoay người",
+   "en": "Receiving on the half turn",
+   "group": "receiving"
+  },
+  {
+   "id": "chest_control",
+   "vi": "Đỡ bóng bằng ngực",
+   "en": "Chest control",
+   "group": "receiving"
+  },
+  {
+   "id": "thigh_control",
+   "vi": "Đỡ bóng bằng đùi",
+   "en": "Thigh control",
+   "group": "receiving"
+  },
+  {
+   "id": "juggling",
+   "vi": "Tâng bóng",
+   "en": "Juggling",
+   "group": "receiving"
+  },
+  {
+   "id": "shield",
+   "vi": "Che bóng, tì đè",
+   "en": "Shielding the ball",
+   "group": "receiving"
+  },
+  {
+   "id": "pass_short",
+   "vi": "Chuyền ngắn lòng trong",
+   "en": "Short pass, inside of the foot",
+   "group": "passing"
+  },
+  {
+   "id": "pass_outside",
+   "vi": "Chuyền má ngoài",
+   "en": "Pass with the outside of the foot",
+   "group": "passing"
+  },
+  {
+   "id": "pass_through",
+   "vi": "Chọc khe",
+   "en": "Through ball",
+   "group": "passing"
+  },
+  {
+   "id": "pass_long",
+   "vi": "Chuyền dài",
+   "en": "Long pass",
+   "group": "passing"
+  },
+  {
+   "id": "chip_pass",
+   "vi": "Bấm bóng",
+   "en": "Chipped pass",
+   "group": "passing"
+  },
+  {
+   "id": "cross",
+   "vi": "Tạt bóng",
+   "en": "Cross",
+   "group": "passing"
+  },
+  {
+   "id": "throw_in",
+   "vi": "Ném biên",
+   "en": "Throw-in",
+   "group": "passing"
+  },
+  {
+   "id": "body_feint",
+   "vi": "Đảo người",
+   "en": "Body feint",
+   "group": "one against one"
+  },
+  {
+   "id": "drag_back",
+   "vi": "Kéo bóng về",
+   "en": "Drag back",
+   "group": "one against one"
+  },
+  {
+   "id": "change_of_pace",
+   "vi": "Tăng tốc",
+   "en": "Change of pace",
+   "group": "one against one"
+  },
+  {
+   "id": "shot_placed",
+   "vi": "Sút đặt lòng",
+   "en": "Placed shot",
+   "group": "finishing"
+  },
+  {
+   "id": "shot_power",
+   "vi": "Sút mu, sút mạnh",
+   "en": "Driven shot",
+   "group": "finishing"
+  },
+  {
+   "id": "shot_curled",
+   "vi": "Sút xoáy",
+   "en": "Curled shot",
+   "group": "finishing"
+  },
+  {
+   "id": "volley",
+   "vi": "Vô lê",
+   "en": "Volley",
+   "group": "finishing"
+  },
+  {
+   "id": "half_volley",
+   "vi": "Nửa vô lê",
+   "en": "Half-volley",
+   "group": "finishing"
+  },
+  {
+   "id": "slide_finish",
+   "vi": "Xoạc bóng dứt điểm",
+   "en": "Sliding finish",
+   "group": "finishing"
+  },
+  {
+   "id": "header",
+   "vi": "Đánh đầu",
+   "en": "Header",
+   "group": "finishing"
+  },
+  {
+   "id": "diving_header",
+   "vi": "Bay người đánh đầu",
+   "en": "Diving header",
+   "group": "finishing"
+  },
+  {
+   "id": "bicycle_kick",
+   "vi": "Ngả bàn đèn",
+   "en": "Bicycle kick",
+   "group": "finishing"
+  },
+  {
+   "id": "free_kick",
+   "vi": "Đá phạt trực tiếp",
+   "en": "Free kick",
+   "group": "set pieces"
+  },
+  {
+   "id": "penalty",
+   "vi": "Đá phạt đền",
+   "en": "Penalty",
+   "group": "set pieces"
+  },
+  {
+   "id": "corner_kick",
+   "vi": "Đá phạt góc",
+   "en": "Corner kick",
+   "group": "set pieces"
+  },
+  {
+   "id": "goal_kick",
+   "vi": "Phát bóng",
+   "en": "Goal kick",
+   "group": "set pieces"
+  },
+  {
+   "id": "jockey",
+   "vi": "Lùi kèm, giữ khoảng cách",
+   "en": "Jockeying",
+   "group": "defending"
+  },
+  {
+   "id": "standing_tackle",
+   "vi": "Tranh bóng đứng",
+   "en": "Standing tackle",
+   "group": "defending"
+  },
+  {
+   "id": "slide_tackle",
+   "vi": "Xoạc bóng",
+   "en": "Sliding tackle",
+   "group": "defending"
+  },
+  {
+   "id": "interception",
+   "vi": "Cắt bóng",
+   "en": "Interception",
+   "group": "defending"
+  },
+  {
+   "id": "block",
+   "vi": "Chắn bóng",
+   "en": "Block",
+   "group": "defending"
+  },
+  {
+   "id": "clearance",
+   "vi": "Phá bóng",
+   "en": "Clearance",
+   "group": "defending"
+  },
+  {
+   "id": "scan",
+   "vi": "Quan sát trước khi nhận bóng",
+   "en": "Scanning",
+   "group": "without the ball"
+  },
+  {
+   "id": "point_and_call",
+   "vi": "Chỉ tay, gọi đồng đội",
+   "en": "Pointing and calling",
+   "group": "without the ball"
+  },
+  {
+   "id": "clap",
+   "vi": "Vỗ tay động viên",
+   "en": "Encouraging",
+   "group": "without the ball"
+  },
+  {
+   "id": "gk_set",
+   "vi": "Tư thế chuẩn bị",
+   "en": "Set position",
+   "group": "goalkeeper"
+  },
+  {
+   "id": "gk_catch_low",
+   "vi": "Ôm bóng sệt",
+   "en": "Low catch",
+   "group": "goalkeeper"
+  },
+  {
+   "id": "gk_catch_high",
+   "vi": "Bắt bóng bổng",
+   "en": "High catch",
+   "group": "goalkeeper"
+  },
+  {
+   "id": "gk_punch",
+   "vi": "Đấm bóng",
+   "en": "Punch",
+   "group": "goalkeeper"
+  },
+  {
+   "id": "gk_dive_low",
+   "vi": "Bay người bóng thấp",
+   "en": "Low dive",
+   "group": "goalkeeper"
+  },
+  {
+   "id": "gk_dive_high",
+   "vi": "Bay người bóng cao",
+   "en": "High dive",
+   "group": "goalkeeper"
+  },
+  {
+   "id": "gk_spread",
+   "vi": "Khép góc một đối một",
+   "en": "Spreading in a one-on-one",
+   "group": "goalkeeper"
+  },
+  {
+   "id": "gk_throw",
+   "vi": "Ném bóng dài",
+   "en": "Overarm throw",
+   "group": "goalkeeper"
+  },
+  {
+   "id": "gk_roll",
+   "vi": "Lăn bóng",
+   "en": "Rolling it out",
+   "group": "goalkeeper"
+  },
+  {
+   "id": "gk_punt",
+   "vi": "Đá bóng từ tay",
+   "en": "Punt",
+   "group": "goalkeeper"
+  },
+  {
+   "id": "step_over",
+   "vi": "Đảo chân qua bóng",
+   "en": "Step over",
+   "group": "one against one",
+   "from": 1930,
+   "signature": true,
+   "note": "Linked with Pedro Calomino in the 1910s and Law Adam in the 1930s.",
+   "source": "the owner's research document on players' skills"
+  },
+  {
+   "id": "cruyff_turn",
+   "vi": "Xoay người kiểu Cruyff",
+   "en": "Cruyff turn",
+   "group": "one against one",
+   "from": 1974,
+   "signature": true,
+   "note": "First seen at the 1974 World Cup, Netherlands against Sweden.",
+   "source": "the owner's research document on players' skills"
+  },
+  {
+   "id": "elastico",
+   "vi": "Elastico",
+   "en": "Elastico",
+   "group": "one against one",
+   "from": 1970,
+   "signature": true,
+   "note": "Linked with Rivellino at the 1970 World Cup.",
+   "source": "the owner's research document on players' skills"
+  },
+  {
+   "id": "roulette",
+   "vi": "Xoay compa",
+   "en": "Roulette",
+   "group": "one against one",
+   "from": 1986,
+   "signature": true,
+   "note": "Linked with Maradona and Zidane; its origin is disputed.",
+   "source": "the owner's research document on players' skills"
+  },
+  {
+   "id": "rabona",
+   "vi": "Rabona",
+   "en": "Rabona",
+   "group": "passing",
+   "from": 1950,
+   "signature": true,
+   "note": "Linked with Ricardo Infante, 1948.",
+   "source": "the owner's research document on players' skills"
+  },
+  {
+   "id": "rainbow_flick",
+   "vi": "Cầu vồng",
+   "en": "Rainbow flick",
+   "group": "one against one",
+   "from": 2002,
+   "signature": true,
+   "note": "Linked with Jay-Jay Okocha and Neymar.",
+   "source": "the owner's research document on players' skills"
+  },
+  {
+   "id": "panenka",
+   "vi": "Panenka",
+   "en": "Chipped penalty",
+   "group": "set pieces",
+   "from": 1978,
+   "signature": true,
+   "note": "Named after Antonin Panenka, final of the 1976 European Championship.",
+   "source": "https://www.uefa.com/uefaeuro/history/news/0253-0d7d2111437a-04b4248f94f0-1000--the-man-who-gave-the-panenka-penalty-its-name"
+  }
+ ],
+ "positions": [
+  {
+   "id": "GK",
+   "vi": "Thủ môn",
+   "en": "Goalkeeper",
+   "skills": [
+    "gk_set",
+    "gk_dive_low",
+    "gk_dive_high",
+    "gk_catch_low",
+    "gk_catch_high",
+    "gk_punch",
+    "gk_spread",
+    "gk_throw",
+    "gk_roll",
+    "gk_punt",
+    "point_and_call",
+    "pass_short"
+   ],
+   "physical": "phản xạ, sức bật, sải tay"
+  },
+  {
+   "id": "CB",
+   "vi": "Trung vệ",
+   "en": "Centre back",
+   "skills": [
+    "interception",
+    "header",
+    "block",
+    "clearance",
+    "standing_tackle",
+    "slide_tackle",
+    "jockey",
+    "pass_long",
+    "point_and_call"
+   ],
+   "physical": "sức mạnh, bật nhảy"
+  },
+  {
+   "id": "FB",
+   "vi": "Hậu vệ biên",
+   "en": "Full back",
+   "skills": [
+    "jockey",
+    "standing_tackle",
+    "slide_tackle",
+    "cross",
+    "throw_in",
+    "change_of_pace",
+    "pass_short"
+   ],
+   "physical": "tốc độ, sức bền"
+  },
+  {
+   "id": "DM",
+   "vi": "Tiền vệ phòng ngự",
+   "en": "Holding midfielder",
+   "skills": [
+    "scan",
+    "interception",
+    "standing_tackle",
+    "first_touch",
+    "pass_short",
+    "pass_long",
+    "half_turn"
+   ],
+   "physical": "sức bền, thăng bằng"
+  },
+  {
+   "id": "AM",
+   "vi": "Tiền vệ kiến thiết",
+   "en": "Playmaker",
+   "skills": [
+    "scan",
+    "half_turn",
+    "first_touch",
+    "pass_through",
+    "chip_pass",
+    "pass_outside",
+    "shot_curled",
+    "free_kick",
+    "body_feint"
+   ],
+   "physical": "nhanh nhẹn, phối hợp"
+  },
+  {
+   "id": "W",
+   "vi": "Tiền đạo cánh",
+   "en": "Winger",
+   "skills": [
+    "change_of_pace",
+    "body_feint",
+    "step_over",
+    "cross",
+    "shot_curled",
+    "drag_back"
+   ],
+   "physical": "tăng tốc, tốc độ"
+  },
+  {
+   "id": "ST",
+   "vi": "Tiền đạo cắm",
+   "en": "Striker",
+   "skills": [
+    "shield",
+    "header",
+    "shot_placed",
+    "shot_power",
+    "volley",
+    "half_volley",
+    "slide_finish",
+    "chest_control"
+   ],
+   "physical": "sức mạnh, phản ứng"
+  }
+ ]
+}

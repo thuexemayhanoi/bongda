@@ -4,7 +4,7 @@
  "description": "Netherlands against Spain, Soccer City, Johannesburg, South Africa, 11 July 2010. The whole final, minute by minute, played by stick figures.\nGoals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.",
  "fictional": false,
  "year": 2010,
- "length_s": 1453.9,
+ "length_s": 1452.3,
  "teams": [
   "Netherlands",
   "Spain"
@@ -69,7 +69,7 @@
   {
    "name": "extra time, second half",
    "start": 1240.5,
-   "end": 1412.09,
+   "end": 1410.5,
    "clock_from": 105,
    "clock_to": 122
   }
@@ -101,23 +101,25 @@
    "team": "NED",
    "player": "Van Persie",
    "number": 9,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
-   "t": 273.96,
+   "t": 273.76,
+   "clock_t": 273.76,
+   "type": "background",
+   "minute": "16"
+  },
+  {
+   "t": 280.47,
    "clock_t": 273.96,
    "type": "card",
    "minute": "16",
    "team": "ESP",
    "player": "Puyol",
    "number": 5,
-   "card": "yellow"
-  },
-  {
-   "t": 303.76,
-   "clock_t": 303.76,
-   "type": "background",
-   "minute": "19"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 333.96,
@@ -127,7 +129,8 @@
    "team": "NED",
    "player": "Van Bommel",
    "number": 6,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 343.96,
@@ -137,7 +140,15 @@
    "team": "ESP",
    "player": "Sergio Ramos",
    "number": 15,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
+  },
+  {
+   "t": 353.76,
+   "clock_t": 353.76,
+   "type": "law",
+   "law": "no_technology",
+   "minute": "24"
   },
   {
    "t": 393.76,
@@ -147,13 +158,14 @@
    "team": "NED",
    "player": "Nigel de Jong",
    "number": 8,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
-   "t": 413.76,
-   "clock_t": 413.76,
+   "t": 423.76,
+   "clock_t": 423.76,
    "type": "background",
-   "minute": "30"
+   "minute": "31"
   },
   {
    "t": 483.76,
@@ -180,14 +192,21 @@
    "minute": "48"
   },
   {
-   "t": 684.92,
+   "t": 684.72,
+   "clock_t": 684.72,
+   "type": "background",
+   "minute": "54"
+  },
+  {
+   "t": 690.6,
    "clock_t": 684.92,
    "type": "card",
    "minute": "54",
    "team": "NED",
    "player": "Van Bronckhorst",
    "number": 5,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 714.92,
@@ -197,16 +216,18 @@
    "team": "NED",
    "player": "Heitinga",
    "number": 3,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
-   "t": 724.72,
-   "clock_t": 724.72,
-   "type": "background",
-   "minute": "58"
+   "t": 744.72,
+   "clock_t": 744.72,
+   "type": "law",
+   "law": "penalty_keeper_side",
+   "minute": "60"
   },
   {
-   "t": 745.02,
+   "t": 751.01,
    "clock_t": 745.02,
    "type": "substitution",
    "minute": "60",
@@ -218,7 +239,8 @@
      "off": "Pedro",
      "off_number": 18
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
    "t": 764.72,
@@ -234,7 +256,8 @@
    "team": "ESP",
    "player": "Capdevila",
    "number": 11,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 824.72,
@@ -261,19 +284,20 @@
      "off": "Kuyt",
      "off_number": 7
     }
-   ]
+   ],
+   "signal": "flag_substitution"
+  },
+  {
+   "t": 894.72,
+   "clock_t": 894.72,
+   "type": "background",
+   "minute": "75"
   },
   {
    "t": 914.72,
    "clock_t": 914.72,
    "type": "chance",
    "minute": "77"
-  },
-  {
-   "t": 934.72,
-   "clock_t": 934.72,
-   "type": "background",
-   "minute": "79"
   },
   {
    "t": 974.72,
@@ -289,16 +313,17 @@
    "team": "NED",
    "player": "Robben",
    "number": 11,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
-   "t": 1014.72,
-   "clock_t": 1014.72,
+   "t": 994.72,
+   "clock_t": 994.72,
    "type": "background",
-   "minute": "87"
+   "minute": "85"
   },
   {
-   "t": 1019.4,
+   "t": 1015.02,
    "clock_t": 1015.02,
    "type": "substitution",
    "minute": "87",
@@ -310,7 +335,14 @@
      "off": "Xabi Alonso",
      "off_number": 14
     }
-   ]
+   ],
+   "signal": "flag_substitution"
+  },
+  {
+   "t": 1094.6,
+   "clock_t": 1094.6,
+   "type": "background",
+   "minute": "92"
   },
   {
    "t": 1124.6,
@@ -325,13 +357,14 @@
    "minute": "96"
   },
   {
-   "t": 1154.6,
-   "clock_t": 1154.6,
-   "type": "background",
-   "minute": "98"
+   "t": 1164.6,
+   "clock_t": 1164.6,
+   "type": "law",
+   "law": "offside_level",
+   "minute": "99"
   },
   {
-   "t": 1164.9,
+   "t": 1172.1,
    "clock_t": 1164.9,
    "type": "substitution",
    "minute": "99",
@@ -343,7 +376,8 @@
      "off": "Nigel de Jong",
      "off_number": 8
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
    "t": 1184.6,
@@ -364,7 +398,8 @@
      "off": "Van Bronckhorst",
      "off_number": 5
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
    "t": 1250.8,
@@ -379,7 +414,8 @@
      "off": "Villa",
      "off_number": 7
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
    "t": 1260.5,
@@ -395,7 +431,8 @@
    "team": "NED",
    "player": "Heitinga",
    "number": 3,
-   "card": "second yellow, red"
+   "card": "second yellow, red",
+   "signal": "red_card"
   },
   {
    "t": 1300.7,
@@ -405,7 +442,8 @@
    "team": "NED",
    "player": "Van der Wiel",
    "number": 2,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 1340.5,
@@ -414,10 +452,14 @@
    "minute": "115"
   },
   {
-   "t": 1353.76,
+   "t": 1353.37,
    "clock_t": 1350.5,
    "type": "goal",
    "minute": "116",
+   "skill": [
+    "half_volley"
+   ],
+   "foot": "R",
    "team": "ESP",
    "player": "Iniesta",
    "number": 6,
@@ -426,40 +468,44 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Cesc Fàbregas",
+   "signal": "goal",
    "score": {
     "NED": 0,
     "ESP": 1
    }
   },
   {
-   "t": 1382.33,
+   "t": 1382.28,
    "clock_t": 1360.7,
    "type": "card",
    "minute": "117",
    "team": "NED",
    "player": "Mathijsen",
    "number": 4,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
-   "t": 1393.52,
+   "t": 1392.42,
    "clock_t": 1370.7,
    "type": "card",
    "minute": "118",
    "team": "ESP",
    "player": "Iniesta",
    "number": 6,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
-   "t": 1403.62,
+   "t": 1400.7,
    "clock_t": 1400.7,
    "type": "card",
    "minute": "120+1",
    "team": "ESP",
    "player": "Xavi",
    "number": 8,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   }
  ],
  "lines": [
@@ -700,95 +746,78 @@
   {
    "id": "l027",
    "voice": "main",
-   "start": 115.32,
-   "end": 118.23,
-   "text": "Nigel de Jong picks it up in the centre circle.",
-   "caption": "Nigel de Jong picks it up in the centre circle.",
+   "start": 115.8,
+   "end": 119.91,
+   "text": "Van der Wiel carries it over the halfway line, and nobody stops him.",
+   "caption": "Van der Wiel carries it over the halfway line, and nobody stops him.",
    "basis": "simulated"
   },
   {
    "id": "l028",
    "voice": "main",
-   "start": 118.53,
-   "end": 123.03,
-   "text": "Nigel de Jong, on the outside, and Robben has gone inside to make the room.",
-   "caption": "Nigel de Jong, on the outside, and Robben has gone inside to make the room.",
+   "start": 120.21,
+   "end": 124.31,
+   "text": "He tries to walk it through Puyol. You do not walk it through Puyol.",
+   "caption": "He tries to walk it through Puyol. You do not walk it through Puyol.",
    "basis": "simulated"
   },
   {
    "id": "l029",
-   "voice": "main",
-   "start": 123.33,
-   "end": 126.47,
-   "text": "It drops to Pique, and he puts his foot through it.",
-   "caption": "It drops to Pique, and he puts his foot through it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 124.61,
+   "end": 129.24,
+   "text": "Soccer City. If you play here on a day like this, you tell your grandchildren.",
+   "caption": "Soccer City. If you play here on a day like this, you tell your grandchildren.",
+   "basis": "opinion"
   },
   {
    "id": "l030",
-   "voice": "second",
-   "start": 129.49,
-   "end": 133.03,
-   "text": "Villa wants to test Van der Wiel early. I would do the same.",
-   "caption": "Villa wants to test Van der Wiel early. I would do the same.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 130.97,
+   "end": 134.68,
+   "text": "Spain win it in midfield, Busquets with a good strong tackle.",
+   "caption": "Spain win it in midfield, Busquets with a good strong tackle.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 133.33,
-   "end": 136.12,
-   "text": "Pique hooks it over his shoulder to Busquets.",
-   "caption": "Pique hooks it over his shoulder to Busquets.",
+   "start": 134.98,
+   "end": 137.15,
+   "text": "Nothing there for Spain this time.",
+   "caption": "Nothing there for Spain this time.",
    "basis": "simulated"
   },
   {
    "id": "l032",
-   "voice": "main",
-   "start": 136.42,
-   "end": 139.45,
-   "text": "The Netherlands win it, and now it is their turn.",
-   "caption": "The Netherlands win it, and now it is their turn.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 137.45,
+   "end": 141.9,
+   "text": "There, see that? Van Bommel lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Van Bommel lets him have the ball and takes away the pass.",
+   "basis": "opinion"
   },
   {
    "id": "l033",
-   "voice": "main",
-   "start": 141.08,
-   "end": 144.16,
-   "text": "Stekelenburg takes his time, then finds Mathijsen.",
-   "caption": "Stekelenburg takes his time, then finds Mathijsen.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 143.76,
+   "end": 148.33,
+   "text": "Stekelenburg is talking all the time. A good goalkeeper sees everything first.",
+   "caption": "Stekelenburg is talking all the time. A good goalkeeper sees everything first.",
+   "basis": "opinion"
   },
   {
    "id": "l034",
-   "voice": "main",
-   "start": 144.46,
-   "end": 148.22,
-   "text": "It comes to nothing, but you can feel the Netherlands growing.",
-   "caption": "It comes to nothing, but you can feel the Netherlands growing.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 150.84,
+   "end": 155.36,
+   "text": "Nigel de Jong plays with both feet, so you never know which way he will turn.",
+   "caption": "Nigel de Jong plays with both feet, so you never know which way he will turn.",
+   "basis": "opinion"
   },
   {
    "id": "l035",
-   "voice": "second",
-   "start": 148.52,
-   "end": 151.26,
-   "text": "Villa is on his own up there. He looks lonely.",
-   "caption": "Villa is on his own up there. He looks lonely.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l036",
-   "voice": "second",
-   "start": 154.33,
-   "end": 156.5,
-   "text": "Spain have started on the front foot.",
-   "caption": "Spain have started on the front foot.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l037",
    "voice": "main",
    "start": 160.6,
    "end": 163.11,
@@ -797,7 +826,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l038",
+   "id": "l036",
    "voice": "main",
    "start": 163.46,
    "end": 166.37,
@@ -806,79 +835,94 @@
    "basis": "sourced"
   },
   {
+   "id": "l037",
+   "voice": "second",
+   "start": 169.96,
+   "end": 173.85,
+   "text": "The Netherlands play as if they have all afternoon to find the gap.",
+   "caption": "The Netherlands play as if they have all afternoon to find the gap.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l038",
+   "voice": "second",
+   "start": 176.91,
+   "end": 181.43,
+   "text": "They talk about forwards all week. It is the Spanish midfield doing the work.",
+   "caption": "They talk about forwards all week. It is the Spanish midfield doing the work.",
+   "basis": "opinion"
+  },
+  {
    "id": "l039",
    "voice": "second",
-   "start": 170.39,
-   "end": 174.79,
-   "text": "Spain have width. What they do not have is somebody arriving in the middle.",
-   "caption": "Spain have width. What they do not have is somebody arriving in the middle.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l040",
-   "voice": "main",
-   "start": 175.09,
-   "end": 179.14,
-   "text": "Xabi Alonso lets it run across him. Now he can see the whole pitch.",
-   "caption": "Xabi Alonso lets it run across him. Now he can see the whole pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l041",
-   "voice": "main",
-   "start": 179.44,
-   "end": 182.52,
-   "text": "A touch from Van der Wiel, and the danger is over.",
-   "caption": "A touch from Van der Wiel, and the danger is over.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l042",
-   "voice": "second",
-   "start": 184.91,
-   "end": 187.99,
-   "text": "Sergio Ramos plays with his head. It saves his legs.",
-   "caption": "Sergio Ramos plays with his head. It saves his legs.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l043",
-   "voice": "second",
-   "start": 191.06,
-   "end": 194.94,
-   "text": "I like the look of the Netherlands when they play it forward early.",
-   "caption": "I like the look of the Netherlands when they play it forward early.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l044",
-   "voice": "second",
-   "start": 197.65,
-   "end": 201.59,
+   "start": 184.13,
+   "end": 188.08,
    "text": "Watch the space behind Sergio Ramos. That is where I would play it.",
    "caption": "Watch the space behind Sergio Ramos. That is where I would play it.",
    "basis": "opinion"
   },
   {
-   "id": "l045",
+   "id": "l040",
    "voice": "second",
-   "start": 203.46,
-   "end": 206.89,
-   "text": "First meeting at a World Cup for the Netherlands and Spain.",
-   "caption": "First meeting at a World Cup for the Netherlands and Spain.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l046",
-   "voice": "second",
-   "start": 210.18,
-   "end": 214.41,
-   "text": "Van Persie is asking questions. Capdevila does not have all the answers.",
-   "caption": "Van Persie is asking questions. Capdevila does not have all the answers.",
+   "start": 190.79,
+   "end": 193.7,
+   "text": "Pique against Robben. I could watch that all day.",
+   "caption": "Pique against Robben. I could watch that all day.",
    "basis": "opinion"
   },
   {
-   "id": "l047",
+   "id": "l041",
+   "voice": "main",
+   "start": 194.0,
+   "end": 197.53,
+   "text": "Stekelenburg comes to the edge of his area and gathers it.",
+   "caption": "Stekelenburg comes to the edge of his area and gathers it.",
+   "basis": "simulated",
+   "skill": "gk_catch_low",
+   "player": "Stekelenburg",
+   "team": "NED"
+  },
+  {
+   "id": "l042",
+   "voice": "main",
+   "start": 197.83,
+   "end": 201.14,
+   "text": "Too close to Pique, and he does not need asking twice.",
+   "caption": "Too close to Pique, and he does not need asking twice.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Pique",
+   "team": "ESP"
+  },
+  {
+   "id": "l043",
+   "voice": "second",
+   "start": 203.46,
+   "end": 206.55,
+   "text": "These two have never met at a World Cup before today.",
+   "caption": "These two have never met at a World Cup before today.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l044",
+   "voice": "second",
+   "start": 209.04,
+   "end": 212.69,
+   "text": "The space is on the far side. Spain have not looked there yet.",
+   "caption": "The space is on the far side. Spain have not looked there yet.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l045",
+   "voice": "second",
+   "start": 215.63,
+   "end": 218.66,
+   "text": "Heitinga has got two jobs there, and only two legs.",
+   "caption": "Heitinga has got two jobs there, and only two legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l046",
    "voice": "main",
    "start": 221.06,
    "end": 223.11,
@@ -887,7 +931,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l048",
+   "id": "l047",
    "voice": "main",
    "start": 223.46,
    "end": 227.91,
@@ -896,91 +940,106 @@
    "basis": "sourced"
   },
   {
+   "id": "l048",
+   "voice": "main",
+   "start": 230.42,
+   "end": 232.76,
+   "text": "Low into Iniesta, and he has company.",
+   "caption": "Low into Iniesta, and he has company.",
+   "basis": "simulated"
+  },
+  {
    "id": "l049",
    "voice": "main",
-   "start": 230.58,
-   "end": 233.88,
-   "text": "A lovely touch from Van Persie, and he is facing goal.",
-   "caption": "A lovely touch from Van Persie, and he is facing goal.",
-   "basis": "simulated"
+   "start": 233.06,
+   "end": 236.31,
+   "text": "Nigel de Jong throws a leg at it, and that is enough.",
+   "caption": "Nigel de Jong throws a leg at it, and that is enough.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Nigel de Jong",
+   "team": "NED"
   },
   {
    "id": "l050",
-   "voice": "main",
-   "start": 234.18,
-   "end": 237.09,
-   "text": "Pique turns it back to his goalkeeper, no fuss.",
-   "caption": "Pique turns it back to his goalkeeper, no fuss.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 236.61,
+   "end": 240.27,
+   "text": "Watch Iniesta when he does not have it. He never stops moving.",
+   "caption": "Watch Iniesta when he does not have it. He never stops moving.",
+   "basis": "opinion"
   },
   {
    "id": "l051",
-   "voice": "second",
-   "start": 237.39,
-   "end": 240.93,
-   "text": "Pique is giving Robben two metres. I would not give him one.",
-   "caption": "Pique is giving Robben two metres. I would not give him one.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 241.65,
+   "end": 244.85,
+   "text": "A poor pass by Spain, and Van Bommel says thank you.",
+   "caption": "A poor pass by Spain, and Van Bommel says thank you.",
+   "basis": "simulated"
   },
   {
    "id": "l052",
    "voice": "main",
-   "start": 243.82,
-   "end": 246.16,
-   "text": "Now Capdevila fancies a walk with it.",
-   "caption": "Now Capdevila fancies a walk with it.",
-   "basis": "simulated"
+   "start": 245.15,
+   "end": 247.09,
+   "text": "Busquets nicks it off his toe.",
+   "caption": "Busquets nicks it off his toe.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Busquets",
+   "team": "ESP"
   },
   {
    "id": "l053",
-   "voice": "main",
-   "start": 246.46,
-   "end": 250.16,
-   "text": "Head up from Xabi Alonso, and there is a runner. It is Pedro.",
-   "caption": "Head up from Xabi Alonso, and there is a runner. It is Pedro.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l054",
-   "voice": "main",
-   "start": 250.46,
-   "end": 254.06,
-   "text": "Van Bronckhorst gets his body in the way, and that is that.",
-   "caption": "Van Bronckhorst gets his body in the way, and that is that.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l055",
    "voice": "second",
-   "start": 256.22,
-   "end": 260.44,
-   "text": "Van Bommel against Xabi Alonso. Whoever wins that one, wins the middle.",
-   "caption": "Van Bommel against Xabi Alonso. Whoever wins that one, wins the middle.",
+   "start": 247.39,
+   "end": 252.65,
+   "text": "Nigel de Jong has had plenty of the ball already. That is a good sign for the Netherlands.",
+   "caption": "Nigel de Jong has had plenty of the ball already. That is a good sign for the Netherlands.",
    "basis": "opinion"
   },
   {
-   "id": "l056",
+   "id": "l054",
+   "voice": "second",
+   "start": 255.05,
+   "end": 259.17,
+   "text": "Casillas is a long way off his line. I hope he knows what he is doing.",
+   "caption": "Casillas is a long way off his line. I hope he knows what he is doing.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l055",
    "voice": "main",
    "start": 263.66,
-   "end": 267.14,
-   "text": "Yellow card for Van Persie, number nine, the Netherlands.",
-   "caption": "Yellow card for Van Persie, number nine, the Netherlands.",
+   "end": 269.3,
+   "text": "The referee reaches for his pocket. It is yellow, for Van Persie, number nine, the Netherlands.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Van Persie, number nine, the Netherlands.",
    "basis": "sourced"
   },
   {
-   "id": "l057",
+   "id": "l056",
    "voice": "second",
-   "start": 267.49,
-   "end": 268.69,
+   "start": 269.65,
+   "end": 270.85,
    "text": "A foul on Capdevila.",
    "caption": "A foul on Capdevila.",
    "basis": "sourced"
   },
   {
+   "id": "l057",
+   "voice": "main",
+   "start": 273.46,
+   "end": 279.44,
+   "text": "There is a line in the design of this stadium that points to Berlin, where the last final was played.",
+   "caption": "There is a line in the design of this stadium that points to Berlin, where the last final was played.",
+   "basis": "sourced"
+  },
+  {
    "id": "l058",
    "voice": "main",
-   "start": 273.66,
-   "end": 278.45,
+   "start": 280.67,
+   "end": 285.45,
    "text": "The referee reaches for his pocket. It is yellow, for Puyol, number five, Spain.",
    "caption": "The referee reaches for his pocket. It is yellow, for Puyol, number five, Spain.",
    "basis": "sourced"
@@ -988,176 +1047,213 @@
   {
    "id": "l059",
    "voice": "second",
-   "start": 278.8,
-   "end": 280.57,
+   "start": 285.8,
+   "end": 287.57,
    "text": "High on Robben. One each now.",
    "caption": "High on Robben. One each now.",
    "basis": "sourced"
   },
   {
    "id": "l060",
-   "voice": "second",
-   "start": 284.56,
-   "end": 289.64,
-   "text": "Van Bommel has had plenty of the ball already. That is a good sign for the Netherlands.",
-   "caption": "Van Bommel has had plenty of the ball already. That is a good sign for the Netherlands.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 289.8,
+   "end": 293.22,
+   "text": "Kuyt chases it back to Casillas, who plays it round him.",
+   "caption": "Kuyt chases it back to Casillas, who plays it round him.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Kuyt",
+   "team": "NED"
   },
   {
    "id": "l061",
-   "voice": "second",
-   "start": 292.05,
-   "end": 296.51,
-   "text": "The Netherlands are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "The Netherlands are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 293.52,
+   "end": 296.31,
+   "text": "Iniesta is on his toes, waiting for this one.",
+   "caption": "Iniesta is on his toes, waiting for this one.",
+   "basis": "simulated"
   },
   {
    "id": "l062",
    "voice": "main",
-   "start": 303.46,
-   "end": 309.44,
-   "text": "There is a line in the design of this stadium that points to Berlin, where the last final was played.",
-   "caption": "There is a line in the design of this stadium that points to Berlin, where the last final was played.",
-   "basis": "sourced"
+   "start": 296.61,
+   "end": 299.52,
+   "text": "Heitinga puts it out for a throw. Safety first.",
+   "caption": "Heitinga puts it out for a throw. Safety first.",
+   "basis": "simulated",
+   "skill": "throw_in",
+   "player": "Heitinga",
+   "team": "NED"
   },
   {
    "id": "l063",
-   "voice": "main",
-   "start": 313.69,
-   "end": 317.0,
-   "text": "Kuyt and Puyol have been doing this dance for a while.",
-   "caption": "Kuyt and Puyol have been doing this dance for a while.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 299.82,
+   "end": 304.05,
+   "text": "Iniesta is playing on the shoulder of Heitinga. Any slip, and he is in.",
+   "caption": "Iniesta is playing on the shoulder of Heitinga. Any slip, and he is in.",
+   "basis": "opinion"
   },
   {
    "id": "l064",
    "voice": "main",
-   "start": 317.3,
-   "end": 319.64,
-   "text": "Puyol is not a man to get past twice.",
-   "caption": "Puyol is not a man to get past twice.",
-   "basis": "simulated"
+   "start": 306.31,
+   "end": 309.67,
+   "text": "Sneijder slows down, slows down, and then changes pace.",
+   "caption": "Sneijder slows down, slows down, and then changes pace.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Sneijder",
+   "team": "NED"
   },
   {
    "id": "l065",
-   "voice": "second",
-   "start": 319.94,
-   "end": 324.4,
-   "text": "In the seat of Vicente del Bosque, I would be quite pleased with that shape.",
-   "caption": "In the seat of Vicente del Bosque, I would be quite pleased with that shape.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 309.97,
+   "end": 314.02,
+   "text": "The Netherlands lose it, and look how fast Spain get men around it.",
+   "caption": "The Netherlands lose it, and look how fast Spain get men around it.",
+   "basis": "simulated"
   },
   {
    "id": "l066",
    "voice": "second",
-   "start": 325.8,
-   "end": 330.37,
-   "text": "Casillas has been a spectator for a while. That is hard as well, you go cold.",
-   "caption": "Casillas has been a spectator for a while. That is hard as well, you go cold.",
+   "start": 314.32,
+   "end": 317.06,
+   "text": "The Netherlands have started on the front foot.",
+   "caption": "The Netherlands have started on the front foot.",
    "basis": "opinion"
   },
   {
    "id": "l067",
-   "voice": "main",
-   "start": 333.66,
-   "end": 339.24,
-   "text": "The referee reaches for his pocket. It is yellow, for Van Bommel, number six, the Netherlands.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Van Bommel, number six, the Netherlands.",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 319.46,
+   "end": 323.06,
+   "text": "Pedro keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Pedro keeps drifting inside. That leaves the whole wing open.",
+   "basis": "opinion"
   },
   {
    "id": "l068",
    "voice": "second",
-   "start": 339.59,
-   "end": 341.53,
-   "text": "He slid straight through Iniesta.",
-   "caption": "He slid straight through Iniesta.",
-   "basis": "sourced"
+   "start": 325.88,
+   "end": 329.88,
+   "text": "A good defender makes you do what he wants. Mathijsen is doing that.",
+   "caption": "A good defender makes you do what he wants. Mathijsen is doing that.",
+   "basis": "opinion"
   },
   {
    "id": "l069",
    "voice": "main",
-   "start": 343.66,
-   "end": 347.77,
-   "text": "Sergio Ramos goes into the book. Yellow card, number fifteen, Spain.",
-   "caption": "Sergio Ramos goes into the book. Yellow card, number fifteen, Spain.",
+   "start": 333.66,
+   "end": 337.08,
+   "text": "Yellow card for Van Bommel, number six, the Netherlands.",
+   "caption": "Yellow card for Van Bommel, number six, the Netherlands.",
    "basis": "sourced"
   },
   {
    "id": "l070",
    "voice": "second",
-   "start": 348.12,
-   "end": 350.69,
+   "start": 337.43,
+   "end": 339.38,
+   "text": "He slid straight through Iniesta.",
+   "caption": "He slid straight through Iniesta.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l071",
+   "voice": "main",
+   "start": 343.66,
+   "end": 346.86,
+   "text": "Yellow card for Sergio Ramos, number fifteen, Spain.",
+   "caption": "Yellow card for Sergio Ramos, number fifteen, Spain.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l072",
+   "voice": "second",
+   "start": 347.21,
+   "end": 349.78,
    "text": "He brought down Kuyt. That is four already!",
    "caption": "He brought down Kuyt. That is four already!",
    "basis": "sourced"
   },
   {
-   "id": "l071",
-   "voice": "second",
-   "start": 353.48,
-   "end": 356.74,
-   "text": "The Netherlands defend as if every ball is the last one.",
-   "caption": "The Netherlands defend as if every ball is the last one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l072",
-   "voice": "main",
-   "start": 357.04,
-   "end": 360.18,
-   "text": "Spain go from right to left, Puyol to Sergio Ramos.",
-   "caption": "Spain go from right to left, Puyol to Sergio Ramos.",
-   "basis": "simulated"
-  },
-  {
    "id": "l073",
    "voice": "main",
-   "start": 360.48,
-   "end": 363.44,
-   "text": "Nigel de Jong was there again. He is everywhere.",
-   "caption": "Nigel de Jong was there again. He is everywhere.",
-   "basis": "simulated"
+   "start": 353.46,
+   "end": 360.01,
+   "text": "There is no camera on the goal line to help the referee, and no screen to look at. What he sees is what we get.",
+   "caption": "There is no camera on the goal line to help the referee, and no screen to look at. What he sees is what we get.",
+   "basis": "sourced",
+   "law": "no_technology"
   },
   {
    "id": "l074",
    "voice": "main",
-   "start": 366.48,
-   "end": 370.41,
-   "text": "Xabi Alonso tries to turn, and Van Bommel takes it away from him.",
-   "caption": "Xabi Alonso tries to turn, and Van Bommel takes it away from him.",
-   "basis": "simulated"
+   "start": 363.58,
+   "end": 367.39,
+   "text": "Xabi Alonso plays it with the outside of his foot, in to Villa.",
+   "caption": "Xabi Alonso plays it with the outside of his foot, in to Villa.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Xabi Alonso",
+   "team": "ESP"
   },
   {
    "id": "l075",
    "voice": "main",
-   "start": 370.71,
-   "end": 374.08,
-   "text": "Van Bommel steps over it, and Van Persie is behind him.",
-   "caption": "Van Bommel steps over it, and Van Persie is behind him.",
-   "basis": "simulated"
+   "start": 367.69,
+   "end": 371.97,
+   "text": "Van Bronckhorst sticks to him like chewing gum, and wins it in the end.",
+   "caption": "Van Bronckhorst sticks to him like chewing gum, and wins it in the end.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Van Bronckhorst",
+   "team": "NED"
   },
   {
    "id": "l076",
-   "voice": "main",
-   "start": 374.38,
-   "end": 377.34,
-   "text": "That is where Van Persie wanted it a second ago.",
-   "caption": "That is where Van Persie wanted it a second ago.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l077",
    "voice": "second",
-   "start": 380.04,
-   "end": 384.66,
-   "text": "Soccer City. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "Soccer City. If you play here on a day like this, you tell your grandchildren.",
+   "start": 372.27,
+   "end": 376.32,
+   "text": "Xabi Alonso saw it. Good players see it. The very good ones play it.",
+   "caption": "Xabi Alonso saw it. Good players see it. The very good ones play it.",
    "basis": "opinion"
   },
   {
+   "id": "l077",
+   "voice": "main",
+   "start": 378.9,
+   "end": 382.43,
+   "text": "Van der Wiel, number two, on the ball for the Netherlands.",
+   "caption": "Van der Wiel, number two, on the ball for the Netherlands.",
+   "basis": "simulated"
+  },
+  {
    "id": "l078",
+   "voice": "main",
+   "start": 382.73,
+   "end": 384.84,
+   "text": "Nigel de Jong floats one forward.",
+   "caption": "Nigel de Jong floats one forward.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Nigel de Jong",
+   "team": "NED"
+  },
+  {
+   "id": "l079",
+   "voice": "main",
+   "start": 385.14,
+   "end": 387.77,
+   "text": "Capdevila gets up early, and gets it away.",
+   "caption": "Capdevila gets up early, and gets it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l080",
    "voice": "main",
    "start": 390.77,
    "end": 393.11,
@@ -1166,7 +1262,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l079",
+   "id": "l081",
    "voice": "main",
    "start": 393.46,
    "end": 397.57,
@@ -1175,7 +1271,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l080",
+   "id": "l082",
    "voice": "second",
    "start": 397.92,
    "end": 403.17,
@@ -1184,133 +1280,143 @@
    "basis": "opinion"
   },
   {
-   "id": "l081",
-   "voice": "second",
-   "start": 406.67,
-   "end": 409.24,
-   "text": "Spain need more people in front of the ball.",
-   "caption": "Spain need more people in front of the ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l082",
-   "voice": "second",
-   "start": 413.46,
-   "end": 418.66,
-   "text": "First match of this World Cup for the Netherlands, they beat Denmark by two goals to nil.",
-   "caption": "First match of this World Cup for the Netherlands, they beat Denmark by two goals to nil.",
-   "basis": "sourced"
-  },
-  {
    "id": "l083",
    "voice": "main",
-   "start": 420.99,
-   "end": 424.35,
-   "text": "Nicely stepped in by Capdevila, and Spain have it back.",
-   "caption": "Nicely stepped in by Capdevila, and Spain have it back.",
-   "basis": "simulated"
+   "start": 406.21,
+   "end": 409.52,
+   "text": "A header from Capdevila, and it drops for Xabi Alonso.",
+   "caption": "A header from Capdevila, and it drops for Xabi Alonso.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Capdevila",
+   "team": "ESP"
   },
   {
    "id": "l084",
    "voice": "main",
-   "start": 424.65,
-   "end": 428.87,
-   "text": "Xabi Alonso is running beyond Iniesta, and nobody has told Van Bommel.",
-   "caption": "Xabi Alonso is running beyond Iniesta, and nobody has told Van Bommel.",
-   "basis": "simulated"
+   "start": 409.82,
+   "end": 412.67,
+   "text": "Pedro comes short, lays it off to Xabi Alonso.",
+   "caption": "Pedro comes short, lays it off to Xabi Alonso.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Pedro",
+   "team": "ESP"
   },
   {
    "id": "l085",
    "voice": "main",
-   "start": 429.17,
-   "end": 432.53,
-   "text": "Mathijsen makes himself big, and Spain have to go back.",
-   "caption": "Mathijsen makes himself big, and Spain have to go back.",
-   "basis": "simulated"
+   "start": 412.97,
+   "end": 416.45,
+   "text": "Straight to Nigel de Jong. He could not believe his luck.",
+   "caption": "Straight to Nigel de Jong. He could not believe his luck.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l086",
    "voice": "second",
-   "start": 434.25,
-   "end": 438.6,
-   "text": "They are doubling up on Van Persie every time he gets it. That is respect.",
-   "caption": "They are doubling up on Van Persie every time he gets it. That is respect.",
-   "basis": "opinion"
+   "start": 423.46,
+   "end": 428.32,
+   "text": "In the quarter-final it was Brazil, and the Netherlands won it by two goals to one.",
+   "caption": "In the quarter-final it was Brazil, and the Netherlands won it by two goals to one.",
+   "basis": "sourced"
   },
   {
    "id": "l087",
-   "voice": "main",
-   "start": 439.92,
-   "end": 443.12,
-   "text": "Nigel de Jong clips it up to the head of Van Persie.",
-   "caption": "Nigel de Jong clips it up to the head of Van Persie.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 432.05,
+   "end": 436.05,
+   "text": "I would love to hear what Bert van Marwijk says to them at the break.",
+   "caption": "I would love to hear what Bert van Marwijk says to them at the break.",
+   "basis": "opinion"
   },
   {
    "id": "l088",
-   "voice": "main",
-   "start": 443.42,
-   "end": 446.55,
-   "text": "Xabi Alonso throws a leg at it, and that is enough.",
-   "caption": "Xabi Alonso throws a leg at it, and that is enough.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 438.93,
+   "end": 442.82,
+   "text": "Van Bommel is pointing where he wants it. He is the boss in there.",
+   "caption": "Van Bommel is pointing where he wants it. He is the boss in there.",
+   "basis": "opinion"
   },
   {
    "id": "l089",
-   "voice": "second",
-   "start": 446.85,
-   "end": 451.94,
-   "text": "You see how Van Persie looks over his shoulder? He knows where Pique is, all the time.",
-   "caption": "You see how Van Persie looks over his shoulder? He knows where Pique is, all the time.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 443.12,
+   "end": 445.69,
+   "text": "Heitinga is allowed to come, so he comes.",
+   "caption": "Heitinga is allowed to come, so he comes.",
+   "basis": "simulated"
   },
   {
    "id": "l090",
    "voice": "main",
-   "start": 454.36,
-   "end": 458.51,
-   "text": "That is a good first touch from Xabi Alonso, and it gives him a yard.",
-   "caption": "That is a good first touch from Xabi Alonso, and it gives him a yard.",
+   "start": 445.99,
+   "end": 448.1,
+   "text": "Xabi Alonso, toe first, and away.",
+   "caption": "Xabi Alonso, toe first, and away.",
    "basis": "simulated"
   },
   {
    "id": "l091",
    "voice": "main",
-   "start": 458.81,
-   "end": 462.92,
-   "text": "Pedro drags Heitinga out of position, and there is a hole there now.",
-   "caption": "Pedro drags Heitinga out of position, and there is a hole there now.",
+   "start": 450.38,
+   "end": 454.43,
+   "text": "Puyol has all the time he wants, and all the pitch in front of him.",
+   "caption": "Puyol has all the time he wants, and all the pitch in front of him.",
    "basis": "simulated"
   },
   {
    "id": "l092",
    "voice": "main",
-   "start": 463.22,
-   "end": 467.04,
-   "text": "The Netherlands have it now, and Van Bommel is asking for calm.",
-   "caption": "The Netherlands have it now, and Van Bommel is asking for calm.",
-   "basis": "simulated"
+   "start": 454.73,
+   "end": 457.64,
+   "text": "Xabi Alonso plays it round the corner to Villa.",
+   "caption": "Xabi Alonso plays it round the corner to Villa.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Xabi Alonso",
+   "team": "ESP"
   },
   {
    "id": "l093",
-   "voice": "second",
-   "start": 467.34,
-   "end": 471.68,
-   "text": "Capdevila is more of a midfielder than a defender when Spain have the ball.",
-   "caption": "Capdevila is more of a midfielder than a defender when Spain have the ball.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 457.94,
+   "end": 461.13,
+   "text": "Van der Wiel was favourite for that, and he gets it.",
+   "caption": "Van der Wiel was favourite for that, and he gets it.",
+   "basis": "simulated"
   },
   {
    "id": "l094",
    "voice": "second",
-   "start": 474.46,
-   "end": 478.06,
-   "text": "Everybody in here has an opinion about Kuyt. Including Puyol.",
-   "caption": "Everybody in here has an opinion about Kuyt. Including Puyol.",
+   "start": 461.43,
+   "end": 464.86,
+   "text": "There is a pass on there, and Xabi Alonso has not seen it.",
+   "caption": "There is a pass on there, and Xabi Alonso has not seen it.",
    "basis": "opinion"
   },
   {
    "id": "l095",
+   "voice": "second",
+   "start": 467.73,
+   "end": 473.22,
+   "text": "Xabi Alonso is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "caption": "Xabi Alonso is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l096",
+   "voice": "second",
+   "start": 475.44,
+   "end": 479.09,
+   "text": "Capdevila has kept Sneijder quiet up to now. That is not easy.",
+   "caption": "Capdevila has kept Sneijder quiet up to now. That is not easy.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l097",
    "voice": "main",
    "start": 480.94,
    "end": 483.11,
@@ -1319,7 +1425,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l096",
+   "id": "l098",
    "voice": "main",
    "start": 483.46,
    "end": 485.41,
@@ -1328,124 +1434,148 @@
    "basis": "sourced"
   },
   {
-   "id": "l097",
-   "voice": "main",
-   "start": 489.12,
-   "end": 492.71,
-   "text": "It is with Nigel de Jong, wide on the right, near the line.",
-   "caption": "It is with Nigel de Jong, wide on the right, near the line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 493.01,
-   "end": 496.26,
-   "text": "Robben has Sergio Ramos backing off, and backing off.",
-   "caption": "Robben has Sergio Ramos backing off, and backing off.",
-   "basis": "simulated"
-  },
-  {
    "id": "l099",
    "voice": "main",
-   "start": 496.56,
-   "end": 501.45,
-   "text": "Sergio Ramos keeps showing him the outside, and in the end there is no pitch left.",
-   "caption": "Sergio Ramos keeps showing him the outside, and in the end there is no pitch left.",
-   "basis": "simulated"
+   "start": 488.17,
+   "end": 491.59,
+   "text": "Stekelenburg takes his time, then finds Van Bronckhorst.",
+   "caption": "Stekelenburg takes his time, then finds Van Bronckhorst.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Stekelenburg",
+   "team": "NED"
   },
   {
    "id": "l100",
    "voice": "main",
-   "start": 503.46,
-   "end": 509.33,
-   "text": "Spain lost their first match here, to Switzerland, by one goal to nil. And look where they are now.",
-   "caption": "Spain lost their first match here, to Switzerland, by one goal to nil. And look where they are now.",
-   "basis": "sourced"
+   "start": 491.89,
+   "end": 494.23,
+   "text": "Puyol gets a foot in. Good defending.",
+   "caption": "Puyol gets a foot in. Good defending.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Puyol",
+   "team": "ESP"
   },
   {
    "id": "l101",
-   "voice": "main",
-   "start": 512.82,
-   "end": 516.29,
-   "text": "There is space behind Mathijsen, and Xavi has smelled it.",
-   "caption": "There is space behind Mathijsen, and Xavi has smelled it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 494.53,
+   "end": 497.68,
+   "text": "Nigel de Jong does not run much. He does not have to.",
+   "caption": "Nigel de Jong does not run much. He does not have to.",
+   "basis": "opinion"
   },
   {
    "id": "l102",
    "voice": "main",
-   "start": 516.59,
-   "end": 519.22,
-   "text": "Mathijsen gets up early, and gets it away.",
-   "caption": "Mathijsen gets up early, and gets it away.",
-   "basis": "simulated"
+   "start": 503.46,
+   "end": 506.54,
+   "text": "Seven goals in six matches for Spain before today.",
+   "caption": "Seven goals in six matches for Spain before today.",
+   "basis": "sourced"
   },
   {
    "id": "l103",
-   "voice": "second",
-   "start": 519.52,
-   "end": 524.09,
-   "text": "The Netherlands are narrow, very narrow. Xavi should have chalk on his boots.",
-   "caption": "The Netherlands are narrow, very narrow. Xavi should have chalk on his boots.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 509.85,
+   "end": 513.61,
+   "text": "Spain have got the Netherlands running towards their own goal.",
+   "caption": "Spain have got the Netherlands running towards their own goal.",
+   "basis": "simulated"
   },
   {
    "id": "l104",
-   "voice": "second",
-   "start": 526.87,
-   "end": 531.56,
-   "text": "You need one player who is not nervous. For the Netherlands it is Nigel de Jong.",
-   "caption": "You need one player who is not nervous. For the Netherlands it is Nigel de Jong.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 513.91,
+   "end": 517.73,
+   "text": "Good covering by Nigel de Jong. That could have been a problem.",
+   "caption": "Good covering by Nigel de Jong. That could have been a problem.",
+   "basis": "simulated"
   },
   {
    "id": "l105",
    "voice": "second",
-   "start": 533.56,
-   "end": 537.78,
-   "text": "You want Sneijder running at people, not standing with his back to goal.",
-   "caption": "You want Sneijder running at people, not standing with his back to goal.",
+   "start": 518.03,
+   "end": 522.66,
+   "text": "Nigel de Jong covers for everybody. When one man steps out, he fills the hole.",
+   "caption": "Nigel de Jong covers for everybody. When one man steps out, he fills the hole.",
    "basis": "opinion"
   },
   {
    "id": "l106",
    "voice": "main",
-   "start": 538.08,
-   "end": 540.82,
-   "text": "Van Bommel comes all the way back to get it.",
-   "caption": "Van Bommel comes all the way back to get it.",
+   "start": 525.33,
+   "end": 528.98,
+   "text": "The Netherlands have it, and Nigel de Jong wants it to feet.",
+   "caption": "The Netherlands have it, and Nigel de Jong wants it to feet.",
    "basis": "simulated"
   },
   {
    "id": "l107",
    "voice": "main",
-   "start": 541.12,
-   "end": 544.32,
-   "text": "Straight to Busquets. He could not believe his luck.",
-   "caption": "Straight to Busquets. He could not believe his luck.",
+   "start": 529.28,
+   "end": 532.47,
+   "text": "Nigel de Jong is going to try to do this on his own.",
+   "caption": "Nigel de Jong is going to try to do this on his own.",
    "basis": "simulated"
   },
   {
    "id": "l108",
-   "voice": "second",
-   "start": 546.67,
-   "end": 551.02,
-   "text": "I like how Busquets always knows where he is going before the ball arrives.",
-   "caption": "I like how Busquets always knows where he is going before the ball arrives.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 532.77,
+   "end": 536.02,
+   "text": "Capdevila shows him the line, and that is a dead end.",
+   "caption": "Capdevila shows him the line, and that is a dead end.",
+   "basis": "simulated"
   },
   {
    "id": "l109",
    "voice": "second",
-   "start": 553.94,
-   "end": 557.19,
-   "text": "Van der Wiel has got two jobs there, and only two legs.",
-   "caption": "Van der Wiel has got two jobs there, and only two legs.",
+   "start": 536.32,
+   "end": 540.83,
+   "text": "The distances are too big. Nigel de Jong and Kuyt are in different postcodes.",
+   "caption": "The distances are too big. Nigel de Jong and Kuyt are in different postcodes.",
    "basis": "opinion"
   },
   {
    "id": "l110",
+   "voice": "main",
+   "start": 543.9,
+   "end": 547.72,
+   "text": "Xabi Alonso takes the throw himself, and gets it straight back.",
+   "caption": "Xabi Alonso takes the throw himself, and gets it straight back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l111",
+   "voice": "main",
+   "start": 548.02,
+   "end": 551.27,
+   "text": "Xabi Alonso steps over it, and Iniesta is behind him.",
+   "caption": "Xabi Alonso steps over it, and Iniesta is behind him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l112",
+   "voice": "main",
+   "start": 551.57,
+   "end": 553.46,
+   "text": "Iniesta against two. Two win.",
+   "caption": "Iniesta against two. Two win.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l113",
+   "voice": "second",
+   "start": 553.76,
+   "end": 557.02,
+   "text": "Sergio Ramos and Capdevila have hardly put a foot wrong.",
+   "caption": "Sergio Ramos and Capdevila have hardly put a foot wrong.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l114",
    "voice": "main",
    "start": 559.64,
    "end": 563.11,
@@ -1454,7 +1584,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l111",
+   "id": "l115",
    "voice": "main",
    "start": 563.46,
    "end": 566.26,
@@ -1463,34 +1593,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l112",
+   "id": "l116",
+   "voice": "main",
+   "start": 569.2,
+   "end": 571.32,
+   "text": "Van Persie spins away from Pique.",
+   "caption": "Van Persie spins away from Pique.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l117",
+   "voice": "main",
+   "start": 571.62,
+   "end": 574.64,
+   "text": "Kuyt looks up, and there is nobody in the middle.",
+   "caption": "Kuyt looks up, and there is nobody in the middle.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Kuyt",
+   "team": "NED"
+  },
+  {
+   "id": "l118",
    "voice": "second",
-   "start": 569.58,
-   "end": 575.18,
-   "text": "Nigel de Jong is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Nigel de Jong is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "start": 574.94,
+   "end": 579.8,
+   "text": "When Nigel de Jong has it, everybody else starts to run. That tells you something.",
+   "caption": "When Nigel de Jong has it, everybody else starts to run. That tells you something.",
    "basis": "opinion"
   },
   {
-   "id": "l113",
-   "voice": "main",
-   "start": 575.48,
-   "end": 578.79,
-   "text": "Kuyt closes him down, but Pique is out the other side.",
-   "caption": "Kuyt closes him down, but Pique is out the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l114",
-   "voice": "main",
-   "start": 579.09,
-   "end": 581.6,
-   "text": "And Nigel de Jong tracks back to win it.",
-   "caption": "And Nigel de Jong tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l115",
+   "id": "l119",
    "voice": "main",
    "start": 583.76,
    "end": 587.35,
@@ -1499,7 +1632,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l116",
+   "id": "l120",
    "voice": "second",
    "start": 587.7,
    "end": 589.93,
@@ -1508,7 +1641,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l117",
+   "id": "l121",
    "voice": "main",
    "start": 591.48,
    "end": 593.77,
@@ -1517,268 +1650,323 @@
    "basis": "sourced"
   },
   {
-   "id": "l118",
-   "voice": "second",
-   "start": 597.52,
-   "end": 600.72,
-   "text": "The Netherlands are getting closer together. It helps.",
-   "caption": "The Netherlands are getting closer together. It helps.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l119",
-   "voice": "second",
-   "start": 602.84,
-   "end": 606.67,
-   "text": "Robben has gone quiet. That worries me more than when he is loud.",
-   "caption": "Robben has gone quiet. That worries me more than when he is loud.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l120",
-   "voice": "main",
-   "start": 606.97,
-   "end": 610.45,
-   "text": "Van Bronckhorst swaps it with Mathijsen, and looks again.",
-   "caption": "Van Bronckhorst swaps it with Mathijsen, and looks again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l121",
-   "voice": "main",
-   "start": 610.75,
-   "end": 613.94,
-   "text": "And Capdevila says no thanks, and thumps it upfield.",
-   "caption": "And Capdevila says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
    "id": "l122",
-   "voice": "second",
-   "start": 615.72,
-   "end": 618.69,
-   "text": "I think Xavi is one good touch away from something.",
-   "caption": "I think Xavi is one good touch away from something.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 597.31,
+   "end": 600.33,
+   "text": "Spain keep it. Pique, Xabi Alonso, back to Pique.",
+   "caption": "Spain keep it. Pique, Xabi Alonso, back to Pique.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Xabi Alonso",
+   "team": "ESP"
   },
   {
    "id": "l123",
-   "voice": "second",
-   "start": 624.42,
-   "end": 629.28,
-   "text": "In the quarter-final it was Brazil, and the Netherlands won it by two goals to one.",
-   "caption": "In the quarter-final it was Brazil, and the Netherlands won it by two goals to one.",
-   "basis": "sourced"
+   "voice": "main",
+   "start": 600.63,
+   "end": 603.66,
+   "text": "Mathijsen slides, and he takes the ball, cleanly.",
+   "caption": "Mathijsen slides, and he takes the ball, cleanly.",
+   "basis": "simulated"
   },
   {
    "id": "l124",
    "voice": "second",
-   "start": 632.64,
-   "end": 636.3,
-   "text": "The space is on the far side. Spain have not looked there yet.",
-   "caption": "The space is on the far side. Spain have not looked there yet.",
+   "start": 603.96,
+   "end": 607.21,
+   "text": "The Netherlands defend as if every ball is the last one.",
+   "caption": "The Netherlands defend as if every ball is the last one.",
    "basis": "opinion"
   },
   {
    "id": "l125",
    "voice": "main",
-   "start": 636.6,
-   "end": 639.17,
-   "text": "Here come Spain. Busquets leads them out.",
-   "caption": "Here come Spain. Busquets leads them out.",
-   "basis": "simulated"
+   "start": 609.19,
+   "end": 612.33,
+   "text": "A simple ball from Van Bronckhorst into Van Bommel.",
+   "caption": "A simple ball from Van Bronckhorst into Van Bommel.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Van Bronckhorst",
+   "team": "NED"
   },
   {
    "id": "l126",
    "voice": "main",
-   "start": 639.47,
-   "end": 642.83,
-   "text": "It bounces up off his shin, and Nigel de Jong is on it.",
-   "caption": "It bounces up off his shin, and Nigel de Jong is on it.",
-   "basis": "simulated"
+   "start": 612.63,
+   "end": 615.94,
+   "text": "Sneijder and Robben, side by side, both asking for it.",
+   "caption": "Sneijder and Robben, side by side, both asking for it.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Robben",
+   "team": "NED"
   },
   {
    "id": "l127",
-   "voice": "second",
-   "start": 645.35,
-   "end": 648.89,
-   "text": "Look at the shape of Spain. Two lines, very close together.",
-   "caption": "Look at the shape of Spain. Two lines, very close together.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 616.24,
+   "end": 619.09,
+   "text": "Robben lets it run too far, and Pique mops up.",
+   "caption": "Robben lets it run too far, and Pique mops up.",
+   "basis": "simulated"
   },
   {
    "id": "l128",
    "voice": "second",
-   "start": 651.12,
-   "end": 655.24,
-   "text": "Van Persie has tried the outside. I think he will try the inside next.",
-   "caption": "Van Persie has tried the outside. I think he will try the inside next.",
-   "basis": "opinion"
+   "start": 624.42,
+   "end": 629.73,
+   "text": "Uruguay were the last team to try to stop the Netherlands. They lost by three goals to two.",
+   "caption": "Uruguay were the last team to try to stop the Netherlands. They lost by three goals to two.",
+   "basis": "sourced"
   },
   {
    "id": "l129",
    "voice": "main",
-   "start": 658.14,
-   "end": 661.11,
-   "text": "Van Bronckhorst is allowed to come, so he comes.",
-   "caption": "Van Bronckhorst is allowed to come, so he comes.",
-   "basis": "simulated"
+   "start": 633.17,
+   "end": 636.14,
+   "text": "Villa pins Van der Wiel, and waits for the ball.",
+   "caption": "Villa pins Van der Wiel, and waits for the ball.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Villa",
+   "team": "ESP"
   },
   {
    "id": "l130",
    "voice": "main",
-   "start": 661.41,
-   "end": 663.58,
-   "text": "Van Bommel drives forward with it.",
-   "caption": "Van Bommel drives forward with it.",
-   "basis": "simulated"
+   "start": 636.44,
+   "end": 639.74,
+   "text": "Van der Wiel turns it back to his goalkeeper, no fuss.",
+   "caption": "Van der Wiel turns it back to his goalkeeper, no fuss.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Van der Wiel",
+   "team": "NED"
   },
   {
    "id": "l131",
-   "voice": "main",
-   "start": 663.88,
-   "end": 667.92,
-   "text": "The Netherlands lose it, and look how fast Spain get men around it.",
-   "caption": "The Netherlands lose it, and look how fast Spain get men around it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 640.04,
+   "end": 643.81,
+   "text": "Villa has gone quiet. That worries me more than when he is loud.",
+   "caption": "Villa has gone quiet. That worries me more than when he is loud.",
+   "basis": "opinion"
   },
   {
    "id": "l132",
-   "voice": "second",
-   "start": 669.33,
-   "end": 673.33,
-   "text": "A good defender makes you do what he wants. Mathijsen is doing that.",
-   "caption": "A good defender makes you do what he wants. Mathijsen is doing that.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 645.37,
+   "end": 648.73,
+   "text": "Van der Wiel points where he wants Nigel de Jong to go.",
+   "caption": "Van der Wiel points where he wants Nigel de Jong to go.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Van der Wiel",
+   "team": "NED"
   },
   {
    "id": "l133",
-   "voice": "second",
-   "start": 676.18,
-   "end": 679.6,
-   "text": "Webb has the best view in the ground, and the hardest job.",
-   "caption": "Webb has the best view in the ground, and the hardest job.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 649.03,
+   "end": 651.54,
+   "text": "Spain mop it up, and Puyol walks it out.",
+   "caption": "Spain mop it up, and Puyol walks it out.",
+   "basis": "simulated"
   },
   {
    "id": "l134",
-   "voice": "main",
-   "start": 684.62,
-   "end": 689.29,
-   "text": "Van Bronckhorst goes into the book. Yellow card, number five, the Netherlands.",
-   "caption": "Van Bronckhorst goes into the book. Yellow card, number five, the Netherlands.",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 651.84,
+   "end": 655.04,
+   "text": "If you let Van Bommel turn, you are running backwards.",
+   "caption": "If you let Van Bommel turn, you are running backwards.",
+   "basis": "opinion"
   },
   {
    "id": "l135",
    "voice": "second",
-   "start": 689.64,
-   "end": 691.7,
-   "text": "The captain is in the book as well.",
-   "caption": "The captain is in the book as well.",
-   "basis": "sourced"
+   "start": 657.37,
+   "end": 660.29,
+   "text": "Sneijder is on his own up there. He looks lonely.",
+   "caption": "Sneijder is on his own up there. He looks lonely.",
+   "basis": "opinion"
   },
   {
    "id": "l136",
    "voice": "second",
-   "start": 695.03,
-   "end": 698.29,
-   "text": "There is a pass on there, and Busquets has not seen it.",
-   "caption": "There is a pass on there, and Busquets has not seen it.",
+   "start": 662.53,
+   "end": 666.24,
+   "text": "Mathijsen is giving Villa two metres. I would not give him one.",
+   "caption": "Mathijsen is giving Villa two metres. I would not give him one.",
    "basis": "opinion"
   },
   {
    "id": "l137",
-   "voice": "second",
-   "start": 700.59,
-   "end": 704.88,
-   "text": "The distances are too big. Busquets and Pedro are in different postcodes.",
-   "caption": "The distances are too big. Busquets and Pedro are in different postcodes.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 669.02,
+   "end": 672.55,
+   "text": "Puyol brings it down on his thigh, and looks for Busquets.",
+   "caption": "Puyol brings it down on his thigh, and looks for Busquets.",
+   "basis": "simulated",
+   "skill": "thigh_control",
+   "player": "Puyol",
+   "team": "ESP"
   },
   {
    "id": "l138",
-   "voice": "second",
-   "start": 706.32,
-   "end": 710.2,
-   "text": "Xavi is not getting much service. He may have to come and find it.",
-   "caption": "Xavi is not getting much service. He may have to come and find it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 672.85,
+   "end": 675.99,
+   "text": "Heitinga goes up in the air for it, and gets there.",
+   "caption": "Heitinga goes up in the air for it, and gets there.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Heitinga",
+   "team": "NED"
   },
   {
    "id": "l139",
-   "voice": "main",
-   "start": 714.62,
-   "end": 718.04,
-   "text": "Yellow card for Heitinga, number three, the Netherlands.",
-   "caption": "Yellow card for Heitinga, number three, the Netherlands.",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 676.29,
+   "end": 680.63,
+   "text": "I like how Busquets always knows where he is going before the ball arrives.",
+   "caption": "I like how Busquets always knows where he is going before the ball arrives.",
+   "basis": "opinion"
   },
   {
    "id": "l140",
-   "voice": "second",
-   "start": 718.39,
-   "end": 721.7,
-   "text": "A foul on Villa. That is four of theirs in the book now.",
-   "caption": "A foul on Villa. That is four of theirs in the book now.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l141",
    "voice": "main",
-   "start": 724.42,
-   "end": 728.86,
+   "start": 684.42,
+   "end": 688.86,
    "text": "In the quarter-final it was Paraguay, and Spain won it by one goal to nil.",
    "caption": "In the quarter-final it was Paraguay, and Spain won it by one goal to nil.",
    "basis": "sourced"
   },
   {
-   "id": "l142",
+   "id": "l141",
    "voice": "main",
-   "start": 731.26,
-   "end": 735.7,
-   "text": "Sergio Ramos has all the time he wants, and all the pitch in front of him.",
-   "caption": "Sergio Ramos has all the time he wants, and all the pitch in front of him.",
-   "basis": "simulated"
+   "start": 690.8,
+   "end": 696.72,
+   "text": "The referee reaches for his pocket. It is yellow, for Van Bronckhorst, number five, the Netherlands.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Van Bronckhorst, number five, the Netherlands.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l142",
+   "voice": "second",
+   "start": 697.07,
+   "end": 699.13,
+   "text": "The captain is in the book as well.",
+   "caption": "The captain is in the book as well.",
+   "basis": "sourced"
   },
   {
    "id": "l143",
    "voice": "main",
-   "start": 736.0,
-   "end": 738.23,
-   "text": "But Heitinga reads it and steps in.",
-   "caption": "But Heitinga reads it and steps in.",
-   "basis": "simulated"
+   "start": 702.34,
+   "end": 705.94,
+   "text": "Robben, a drop of the shoulder, and he is by the first man.",
+   "caption": "Robben, a drop of the shoulder, and he is by the first man.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Robben",
+   "team": "NED"
   },
   {
    "id": "l144",
-   "voice": "second",
-   "start": 738.53,
-   "end": 742.88,
-   "text": "Nice and calm from Casillas. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Casillas. A nervous goalkeeper makes a nervous defence.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 706.24,
+   "end": 709.83,
+   "text": "Spain shut the gate, with Busquets the last man through it.",
+   "caption": "Spain shut the gate, with Busquets the last man through it.",
+   "basis": "simulated"
   },
   {
    "id": "l145",
+   "voice": "second",
+   "start": 710.13,
+   "end": 713.33,
+   "text": "The Netherlands are getting closer together. It helps.",
+   "caption": "The Netherlands are getting closer together. It helps.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l146",
    "voice": "main",
-   "start": 744.72,
-   "end": 748.65,
+   "start": 714.62,
+   "end": 718.95,
+   "text": "Heitinga goes into the book. Yellow card, number three, the Netherlands.",
+   "caption": "Heitinga goes into the book. Yellow card, number three, the Netherlands.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l147",
+   "voice": "second",
+   "start": 719.3,
+   "end": 722.61,
+   "text": "A foul on Villa. That is four of theirs in the book now.",
+   "caption": "A foul on Villa. That is four of theirs in the book now.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l148",
+   "voice": "second",
+   "start": 727.15,
+   "end": 731.21,
+   "text": "They are doubling up on Pedro every time he gets it. That is respect.",
+   "caption": "They are doubling up on Pedro every time he gets it. That is respect.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l149",
+   "voice": "main",
+   "start": 732.66,
+   "end": 735.45,
+   "text": "Capdevila drives it along the ground to Xavi.",
+   "caption": "Capdevila drives it along the ground to Xavi.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 735.75,
+   "end": 738.32,
+   "text": "Mathijsen is not a man to get past twice.",
+   "caption": "Mathijsen is not a man to get past twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l151",
+   "voice": "second",
+   "start": 738.62,
+   "end": 743.48,
+   "text": "Watch how Xavi uses his body. Mathijsen can see the ball, but he cannot get to it.",
+   "caption": "Watch how Xavi uses his body. Mathijsen can see the ball, but he cannot get to it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l152",
+   "voice": "main",
+   "start": 744.42,
+   "end": 750.11,
+   "text": "At a penalty, the goalkeeper may move along his line now, left or right. He may not come off it.",
+   "caption": "At a penalty, the goalkeeper may move along his line now, left or right. He may not come off it.",
+   "basis": "sourced",
+   "law": "penalty_keeper_side"
+  },
+  {
+   "id": "l153",
+   "voice": "main",
+   "start": 751.21,
+   "end": 755.14,
    "text": "A change for Spain. Number twenty-two, Navas, comes on for Pedro.",
    "caption": "A change for Spain. Number twenty-two, Navas, comes on for Pedro.",
    "basis": "sourced"
   },
   {
-   "id": "l146",
-   "voice": "second",
-   "start": 751.97,
-   "end": 755.97,
-   "text": "Pique has read everything so far. It is like he has seen the script.",
-   "caption": "Pique has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l147",
+   "id": "l154",
    "voice": "main",
    "start": 760.19,
    "end": 764.07,
@@ -1787,7 +1975,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l148",
+   "id": "l155",
    "voice": "main",
    "start": 764.42,
    "end": 766.42,
@@ -1796,7 +1984,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l149",
+   "id": "l156",
    "voice": "second",
    "start": 766.77,
    "end": 772.31,
@@ -1805,124 +1993,118 @@
    "basis": "opinion"
   },
   {
-   "id": "l150",
-   "voice": "main",
-   "start": 774.62,
-   "end": 777.64,
-   "text": "Now the Netherlands build, through Nigel de Jong.",
-   "caption": "Now the Netherlands build, through Nigel de Jong.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l151",
-   "voice": "main",
-   "start": 777.94,
-   "end": 779.43,
-   "text": "Robben takes on Puyol.",
-   "caption": "Robben takes on Puyol.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l152",
-   "voice": "main",
-   "start": 779.73,
-   "end": 782.87,
-   "text": "Robben looks up, and there is nobody in the middle.",
-   "caption": "Robben looks up, and there is nobody in the middle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l153",
-   "voice": "second",
-   "start": 783.17,
-   "end": 786.82,
-   "text": "Robben keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Robben keeps drifting inside. That leaves the whole wing open.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 788.77,
-   "end": 792.02,
-   "text": "Spain have won the second ball. It is Busquets's now.",
-   "caption": "Spain have won the second ball. It is Busquets's now.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 792.32,
-   "end": 794.83,
-   "text": "He finds Iniesta, with his back to goal.",
-   "caption": "He finds Iniesta, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l156",
-   "voice": "main",
-   "start": 795.13,
-   "end": 798.95,
-   "text": "Smothered. Nigel de Jong and Van Bronckhorst, one on each side.",
-   "caption": "Smothered. Nigel de Jong and Van Bronckhorst, one on each side.",
-   "basis": "simulated"
-  },
-  {
    "id": "l157",
-   "voice": "second",
-   "start": 799.25,
-   "end": 804.22,
-   "text": "Look how early Xabi Alonso turns his head. He has the picture before he has the ball.",
-   "caption": "Look how early Xabi Alonso turns his head. He has the picture before he has the ball.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 776.32,
+   "end": 778.33,
+   "text": "Nigel de Jong speeds it all up.",
+   "caption": "Nigel de Jong speeds it all up.",
+   "basis": "simulated"
   },
   {
    "id": "l158",
-   "voice": "second",
-   "start": 806.2,
-   "end": 809.46,
-   "text": "Mathijsen and Van der Wiel have hardly put a foot wrong.",
-   "caption": "Mathijsen and Van der Wiel have hardly put a foot wrong.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 778.63,
+   "end": 782.56,
+   "text": "Nigel de Jong takes it on the run, and does not break his stride.",
+   "caption": "Nigel de Jong takes it on the run, and does not break his stride.",
+   "basis": "simulated"
   },
   {
    "id": "l159",
    "voice": "main",
-   "start": 814.62,
-   "end": 817.58,
-   "text": "Yellow card for Capdevila, number eleven, Spain.",
-   "caption": "Yellow card for Capdevila, number eleven, Spain.",
-   "basis": "sourced"
+   "start": 782.86,
+   "end": 785.54,
+   "text": "Puyol wins the header, and he wins it well.",
+   "caption": "Puyol wins the header, and he wins it well.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Puyol",
+   "team": "ESP"
   },
   {
    "id": "l160",
    "voice": "second",
-   "start": 817.93,
-   "end": 819.19,
+   "start": 787.46,
+   "end": 791.52,
+   "text": "The Netherlands have left one side open, and I am not sure they know.",
+   "caption": "The Netherlands have left one side open, and I am not sure they know.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l161",
+   "voice": "main",
+   "start": 794.49,
+   "end": 798.31,
+   "text": "Robben closes him down, but Sergio Ramos is out the other side.",
+   "caption": "Robben closes him down, but Sergio Ramos is out the other side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l162",
+   "voice": "main",
+   "start": 798.61,
+   "end": 802.31,
+   "text": "Head up from Xabi Alonso, and there is a runner. It is Villa.",
+   "caption": "Head up from Xabi Alonso, and there is a runner. It is Villa.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l163",
+   "voice": "main",
+   "start": 802.61,
+   "end": 805.92,
+   "text": "Almost. Van Bommel got the very end of his boot to it.",
+   "caption": "Almost. Van Bommel got the very end of his boot to it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l164",
+   "voice": "second",
+   "start": 806.22,
+   "end": 810.62,
+   "text": "Spain have width. What they do not have is somebody arriving in the middle.",
+   "caption": "Spain have width. What they do not have is somebody arriving in the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l165",
+   "voice": "main",
+   "start": 814.62,
+   "end": 818.49,
+   "text": "Capdevila goes into the book. Yellow card, number eleven, Spain.",
+   "caption": "Capdevila goes into the book. Yellow card, number eleven, Spain.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l166",
+   "voice": "second",
+   "start": 818.84,
+   "end": 820.1,
    "text": "A foul on Van Persie.",
    "caption": "A foul on Van Persie.",
    "basis": "sourced"
   },
   {
-   "id": "l161",
+   "id": "l167",
    "voice": "second",
    "start": 824.42,
-   "end": 829.56,
-   "text": "To get here, the Netherlands had to go past Uruguay. They did it by three goals to two.",
-   "caption": "To get here, the Netherlands had to go past Uruguay. They did it by three goals to two.",
+   "end": 829.62,
+   "text": "First match of this World Cup for the Netherlands, they beat Denmark by two goals to nil.",
+   "caption": "First match of this World Cup for the Netherlands, they beat Denmark by two goals to nil.",
    "basis": "sourced"
   },
   {
-   "id": "l162",
+   "id": "l168",
    "voice": "second",
-   "start": 832.87,
-   "end": 835.21,
-   "text": "Sneijder just needs one to drop for him.",
-   "caption": "Sneijder just needs one to drop for him.",
+   "start": 832.22,
+   "end": 835.64,
+   "text": "Webb has the best view in the ground, and the hardest job.",
+   "caption": "Webb has the best view in the ground, and the hardest job.",
    "basis": "opinion"
   },
   {
-   "id": "l163",
+   "id": "l169",
    "voice": "main",
    "start": 841.56,
    "end": 844.07,
@@ -1931,7 +2113,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l164",
+   "id": "l170",
    "voice": "main",
    "start": 844.42,
    "end": 846.65,
@@ -1940,7 +2122,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l165",
+   "id": "l171",
    "voice": "second",
    "start": 847.0,
    "end": 848.37,
@@ -1949,7 +2131,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l166",
+   "id": "l172",
    "voice": "main",
    "start": 854.72,
    "end": 859.05,
@@ -1958,106 +2140,110 @@
    "basis": "sourced"
   },
   {
-   "id": "l167",
+   "id": "l173",
+   "voice": "main",
+   "start": 862.08,
+   "end": 865.84,
+   "text": "A flat pass from Mathijsen, straight through to Nigel de Jong.",
+   "caption": "A flat pass from Mathijsen, straight through to Nigel de Jong.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l174",
+   "voice": "main",
+   "start": 866.14,
+   "end": 868.48,
+   "text": "A heavy touch, but Elia gets it back.",
+   "caption": "A heavy touch, but Elia gets it back.",
+   "basis": "simulated",
+   "skill": "first_touch"
+  },
+  {
+   "id": "l175",
+   "voice": "main",
+   "start": 868.78,
+   "end": 872.03,
+   "text": "It bounces up off his shin, and Xabi Alonso is on it.",
+   "caption": "It bounces up off his shin, and Xabi Alonso is on it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l176",
    "voice": "second",
-   "start": 861.69,
-   "end": 865.06,
+   "start": 872.33,
+   "end": 875.7,
    "text": "It only needs one. One bounce, one slip, one good idea.",
    "caption": "It only needs one. One bounce, one slip, one good idea.",
    "basis": "opinion"
   },
   {
-   "id": "l168",
+   "id": "l177",
    "voice": "main",
-   "start": 865.36,
-   "end": 867.81,
-   "text": "Stekelenburg rolls it out to Mathijsen.",
-   "caption": "Stekelenburg rolls it out to Mathijsen.",
+   "start": 878.42,
+   "end": 881.1,
+   "text": "It is with Busquets, over on the left side.",
+   "caption": "It is with Busquets, over on the left side.",
    "basis": "simulated"
   },
   {
-   "id": "l169",
+   "id": "l178",
    "voice": "main",
-   "start": 868.11,
-   "end": 871.7,
-   "text": "He looks for Van Persie. Van Persie has gone the other way.",
-   "caption": "He looks for Van Persie. Van Persie has gone the other way.",
+   "start": 881.4,
+   "end": 884.25,
+   "text": "Van Bommel reads the pass before it is played.",
+   "caption": "Van Bommel reads the pass before it is played.",
    "basis": "simulated"
   },
   {
-   "id": "l170",
+   "id": "l179",
    "voice": "second",
-   "start": 873.19,
-   "end": 877.3,
+   "start": 884.55,
+   "end": 888.66,
    "text": "Casillas has kept them out up to now. He will be counting the minutes.",
    "caption": "Casillas has kept them out up to now. He will be counting the minutes.",
    "basis": "opinion"
   },
   {
-   "id": "l171",
+   "id": "l180",
    "voice": "main",
-   "start": 879.06,
-   "end": 881.17,
-   "text": "Xavi holds it up, waits for help.",
-   "caption": "Xavi holds it up, waits for help.",
+   "start": 894.42,
+   "end": 897.9,
+   "text": "Spain beat Germany in the semi-final, by one goal to nil.",
+   "caption": "Spain beat Germany in the semi-final, by one goal to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l181",
+   "voice": "main",
+   "start": 901.0,
+   "end": 903.86,
+   "text": "Robben knocks it past Pique, and it is a race.",
+   "caption": "Robben knocks it past Pique, and it is a race.",
    "basis": "simulated"
   },
   {
-   "id": "l172",
+   "id": "l182",
    "voice": "main",
-   "start": 881.47,
-   "end": 884.55,
-   "text": "And Mathijsen waits, waits, and takes it from him.",
-   "caption": "And Mathijsen waits, waits, and takes it from him.",
-   "basis": "simulated"
+   "start": 904.16,
+   "end": 907.29,
+   "text": "It drops to Pique, and he puts his foot through it.",
+   "caption": "It drops to Pique, and he puts his foot through it.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Pique",
+   "team": "ESP"
   },
   {
-   "id": "l173",
+   "id": "l183",
    "voice": "second",
-   "start": 884.85,
-   "end": 888.16,
-   "text": "You can hear them breathing from up here. Well, almost.",
-   "caption": "You can hear them breathing from up here. Well, almost.",
+   "start": 907.59,
+   "end": 910.39,
+   "text": "This is where the big players put their hand up.",
+   "caption": "This is where the big players put their hand up.",
    "basis": "opinion"
   },
   {
-   "id": "l174",
-   "voice": "second",
-   "start": 890.84,
-   "end": 894.9,
-   "text": "Sneijder and Elia are too close together. One man can mark them both.",
-   "caption": "Sneijder and Elia are too close together. One man can mark them both.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l175",
-   "voice": "main",
-   "start": 897.74,
-   "end": 901.33,
-   "text": "Van Bommel calls for it early, and Van Bronckhorst listens.",
-   "caption": "Van Bommel calls for it early, and Van Bronckhorst listens.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 901.63,
-   "end": 905.05,
-   "text": "Elia pulls out to the left, and Capdevila has to follow.",
-   "caption": "Elia pulls out to the left, and Capdevila has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l177",
-   "voice": "main",
-   "start": 905.35,
-   "end": 908.77,
-   "text": "Capdevila stays on his feet, and that is why he wins it.",
-   "caption": "Capdevila stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l178",
+   "id": "l184",
    "voice": "main",
    "start": 911.04,
    "end": 914.07,
@@ -2066,7 +2252,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l179",
+   "id": "l185",
    "voice": "main",
    "start": 914.42,
    "end": 916.25,
@@ -2075,106 +2261,112 @@
    "basis": "sourced"
   },
   {
-   "id": "l180",
-   "voice": "main",
-   "start": 919.19,
-   "end": 922.15,
-   "text": "Won back by Xabi Alonso, and Spain can go again.",
-   "caption": "Won back by Xabi Alonso, and Spain can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 922.45,
-   "end": 925.53,
-   "text": "Xabi Alonso is going to try to do this on his own.",
-   "caption": "Xabi Alonso is going to try to do this on his own.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l182",
-   "voice": "main",
-   "start": 925.83,
-   "end": 927.72,
-   "text": "One pass too many from Spain.",
-   "caption": "One pass too many from Spain.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l183",
-   "voice": "second",
-   "start": 928.02,
-   "end": 930.42,
-   "text": "You can feel it. One goal wins this now.",
-   "caption": "You can feel it. One goal wins this now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l184",
-   "voice": "main",
-   "start": 934.42,
-   "end": 939.49,
-   "text": "Before today Spain had played six matches here, with seven goals for and two against.",
-   "caption": "Before today Spain had played six matches here, with seven goals for and two against.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l185",
-   "voice": "second",
-   "start": 942.12,
-   "end": 946.12,
-   "text": "Nigel de Jong is still running. I do not know where he gets it from.",
-   "caption": "Nigel de Jong is still running. I do not know where he gets it from.",
-   "basis": "opinion"
-  },
-  {
    "id": "l186",
-   "voice": "second",
-   "start": 948.38,
-   "end": 950.5,
-   "text": "Now the simple things get difficult.",
-   "caption": "Now the simple things get difficult.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 920.04,
+   "end": 923.29,
+   "text": "Nigel de Jong gives it away, straight to Xabi Alonso.",
+   "caption": "Nigel de Jong gives it away, straight to Xabi Alonso.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Nigel de Jong",
+   "team": "NED"
   },
   {
    "id": "l187",
    "voice": "main",
-   "start": 952.32,
-   "end": 955.57,
-   "text": "Van Persie cushions it, first time, to Nigel de Jong.",
-   "caption": "Van Persie cushions it, first time, to Nigel de Jong.",
+   "start": 923.59,
+   "end": 927.8,
+   "text": "Busquets is running beyond Iniesta, and nobody has told Nigel de Jong.",
+   "caption": "Busquets is running beyond Iniesta, and nobody has told Nigel de Jong.",
    "basis": "simulated"
   },
   {
    "id": "l188",
    "voice": "main",
-   "start": 955.87,
-   "end": 959.23,
-   "text": "Almost. Xabi Alonso got the very end of his boot to it.",
-   "caption": "Almost. Xabi Alonso got the very end of his boot to it.",
+   "start": 928.1,
+   "end": 931.64,
+   "text": "And that is the end of that. Van Bronckhorst, up and away.",
+   "caption": "And that is the end of that. Van Bronckhorst, up and away.",
    "basis": "simulated"
   },
   {
    "id": "l189",
-   "voice": "second",
-   "start": 959.53,
-   "end": 963.42,
-   "text": "The Netherlands play as if they have all afternoon to find the gap.",
-   "caption": "The Netherlands play as if they have all afternoon to find the gap.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 934.24,
+   "end": 936.87,
+   "text": "The Netherlands have five men forward now.",
+   "caption": "The Netherlands have five men forward now.",
+   "basis": "simulated"
   },
   {
    "id": "l190",
-   "voice": "second",
-   "start": 964.82,
-   "end": 968.08,
-   "text": "If you let Xabi Alonso turn, you are running backwards.",
-   "caption": "If you let Xabi Alonso turn, you are running backwards.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 937.17,
+   "end": 940.13,
+   "text": "Sergio Ramos is strong, and he shepherds it out.",
+   "caption": "Sergio Ramos is strong, and he shepherds it out.",
+   "basis": "simulated"
   },
   {
    "id": "l191",
+   "voice": "second",
+   "start": 940.43,
+   "end": 943.35,
+   "text": "Legs are heavy, and the pitch looks twice as big.",
+   "caption": "Legs are heavy, and the pitch looks twice as big.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l192",
+   "voice": "second",
+   "start": 946.19,
+   "end": 948.36,
+   "text": "Villa just needs one to drop for him.",
+   "caption": "Villa just needs one to drop for him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l193",
+   "voice": "main",
+   "start": 948.66,
+   "end": 952.65,
+   "text": "Straight out of Van Bommel's feet, and Busquets is up and running.",
+   "caption": "Straight out of Van Bommel's feet, and Busquets is up and running.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l194",
+   "voice": "main",
+   "start": 952.95,
+   "end": 955.29,
+   "text": "And Van Bommel tracks back to win it.",
+   "caption": "And Van Bommel tracks back to win it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Van Bommel",
+   "team": "NED"
+  },
+  {
+   "id": "l195",
+   "voice": "second",
+   "start": 957.93,
+   "end": 961.93,
+   "text": "Nigel de Jong is still running. I do not know where he gets it from.",
+   "caption": "Nigel de Jong is still running. I do not know where he gets it from.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l196",
+   "voice": "second",
+   "start": 964.87,
+   "end": 969.67,
+   "text": "Stekelenburg has been a spectator for a while. That is hard as well, you go cold.",
+   "caption": "Stekelenburg has been a spectator for a while. That is hard as well, you go cold.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l197",
    "voice": "main",
    "start": 971.56,
    "end": 974.07,
@@ -2183,7 +2375,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l192",
+   "id": "l198",
    "voice": "main",
    "start": 974.42,
    "end": 976.42,
@@ -2192,7 +2384,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l199",
    "voice": "second",
    "start": 976.77,
    "end": 979.56,
@@ -2201,151 +2393,148 @@
    "basis": "opinion"
   },
   {
-   "id": "l194",
+   "id": "l200",
    "voice": "main",
    "start": 984.62,
-   "end": 990.14,
-   "text": "The referee reaches for his pocket. It is yellow, for Robben, number eleven, the Netherlands.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Robben, number eleven, the Netherlands.",
+   "end": 988.89,
+   "text": "Robben goes into the book. Yellow card, number eleven, the Netherlands.",
+   "caption": "Robben goes into the book. Yellow card, number eleven, the Netherlands.",
    "basis": "sourced"
   },
   {
-   "id": "l195",
+   "id": "l201",
    "voice": "second",
-   "start": 990.49,
-   "end": 994.26,
+   "start": 989.24,
+   "end": 993.01,
    "text": "He wanted a free kick against Puyol, and he would not let it go.",
    "caption": "He wanted a free kick against Puyol, and he would not let it go.",
    "basis": "sourced"
   },
   {
-   "id": "l196",
+   "id": "l202",
    "voice": "second",
-   "start": 997.66,
-   "end": 1001.66,
-   "text": "When Spain lose it, count how many run back. That is the real test.",
-   "caption": "When Spain lose it, count how many run back. That is the real test.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l197",
-   "voice": "main",
-   "start": 1003.97,
-   "end": 1006.99,
-   "text": "On the ball now, Puyol, number five, in no hurry.",
-   "caption": "On the ball now, Puyol, number five, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l198",
-   "voice": "main",
-   "start": 1007.29,
-   "end": 1010.6,
-   "text": "Van Bommel arrives like a train, and he gets the ball.",
-   "caption": "Van Bommel arrives like a train, and he gets the ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l199",
-   "voice": "second",
-   "start": 1010.9,
-   "end": 1013.7,
-   "text": "This is where the big players put their hand up.",
-   "caption": "This is where the big players put their hand up.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l200",
-   "voice": "second",
-   "start": 1014.42,
-   "end": 1017.96,
-   "text": "Twelve goals in six matches for the Netherlands before today.",
-   "caption": "Twelve goals in six matches for the Netherlands before today.",
+   "start": 994.89,
+   "end": 999.06,
+   "text": "The Netherlands have won every match they have played at this World Cup.",
+   "caption": "The Netherlands have won every match they have played at this World Cup.",
    "basis": "sourced"
   },
   {
-   "id": "l201",
+   "id": "l203",
+   "voice": "second",
+   "start": 1001.97,
+   "end": 1007.12,
+   "text": "You learn a lot about a player when he does not have the ball. Look at Busquets working.",
+   "caption": "You learn a lot about a player when he does not have the ball. Look at Busquets working.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l204",
+   "voice": "second",
+   "start": 1009.21,
+   "end": 1011.32,
+   "text": "Now the simple things get difficult.",
+   "caption": "Now the simple things get difficult.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l205",
    "voice": "main",
-   "start": 1019.6,
-   "end": 1023.65,
+   "start": 1014.72,
+   "end": 1018.76,
    "text": "A change for Spain. Number ten, Fabregas, comes on for Xabi Alonso.",
    "caption": "A change for Spain. Number ten, Fabregas, comes on for Xabi Alonso.",
    "basis": "sourced"
   },
   {
-   "id": "l202",
-   "voice": "second",
-   "start": 1027.65,
-   "end": 1030.56,
-   "text": "Legs are heavy, and the pitch looks twice as big.",
-   "caption": "Legs are heavy, and the pitch looks twice as big.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l203",
-   "voice": "main",
-   "start": 1030.86,
-   "end": 1033.55,
-   "text": "Van Bommel, and he waves everybody forward.",
-   "caption": "Van Bommel, and he waves everybody forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l204",
-   "voice": "main",
-   "start": 1033.85,
-   "end": 1036.93,
-   "text": "Capdevila does the simple thing, and does it well.",
-   "caption": "Capdevila does the simple thing, and does it well.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l205",
-   "voice": "second",
-   "start": 1039.4,
-   "end": 1042.77,
-   "text": "Do you stick or do you twist? I would not like to choose.",
-   "caption": "Do you stick or do you twist? I would not like to choose.",
-   "basis": "opinion"
-  },
-  {
    "id": "l206",
    "voice": "second",
-   "start": 1045.53,
-   "end": 1051.19,
-   "text": "Spain are passing it well, but they are passing it in front of the Netherlands, not behind them.",
-   "caption": "Spain are passing it well, but they are passing it in front of the Netherlands, not behind them.",
+   "start": 1022.18,
+   "end": 1026.24,
+   "text": "Bert van Marwijk has one pair of eyes, and eleven men to worry about.",
+   "caption": "Bert van Marwijk has one pair of eyes, and eleven men to worry about.",
    "basis": "opinion"
   },
   {
    "id": "l207",
-   "voice": "main",
-   "start": 1053.7,
-   "end": 1057.35,
-   "text": "The Netherlands drop off, so Capdevila can bring it forward.",
-   "caption": "The Netherlands drop off, so Capdevila can bring it forward.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1028.5,
+   "end": 1032.5,
+   "text": "Sneijder has tried the outside. I think he will try the inside next.",
+   "caption": "Sneijder has tried the outside. I think he will try the inside next.",
+   "basis": "opinion"
   },
   {
    "id": "l208",
    "voice": "main",
-   "start": 1057.65,
-   "end": 1060.78,
-   "text": "Fabregas waits, and waits, and slips it to Iniesta.",
-   "caption": "Fabregas waits, and waits, and slips it to Iniesta.",
-   "basis": "simulated"
+   "start": 1034.32,
+   "end": 1037.51,
+   "text": "Sneijder has Capdevila backing off, and backing off.",
+   "caption": "Sneijder has Capdevila backing off, and backing off.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Capdevila",
+   "team": "ESP"
   },
   {
    "id": "l209",
    "voice": "main",
-   "start": 1061.08,
-   "end": 1063.59,
-   "text": "Heitinga gets a foot in. Good defending.",
-   "caption": "Heitinga gets a foot in. Good defending.",
-   "basis": "simulated"
+   "start": 1037.81,
+   "end": 1040.89,
+   "text": "And Capdevila waits, waits, and takes it from him.",
+   "caption": "And Capdevila waits, waits, and takes it from him.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Capdevila",
+   "team": "ESP"
   },
   {
    "id": "l210",
+   "voice": "second",
+   "start": 1041.19,
+   "end": 1045.54,
+   "text": "You want Van Persie running at people, not standing with his back to goal.",
+   "caption": "You want Van Persie running at people, not standing with his back to goal.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l211",
+   "voice": "main",
+   "start": 1048.42,
+   "end": 1052.46,
+   "text": "Nigel de Jong and Busquets both go, and Busquets comes out with it.",
+   "caption": "Nigel de Jong and Busquets both go, and Busquets comes out with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l212",
+   "voice": "main",
+   "start": 1052.76,
+   "end": 1055.16,
+   "text": "Here is Villa, coming in off the wing.",
+   "caption": "Here is Villa, coming in off the wing.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l213",
+   "voice": "main",
+   "start": 1055.46,
+   "end": 1058.37,
+   "text": "Not this time. Nigel de Jong gets back in time.",
+   "caption": "Not this time. Nigel de Jong gets back in time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l214",
+   "voice": "second",
+   "start": 1058.67,
+   "end": 1062.27,
+   "text": "A match like this one, Webb needs good legs and a thick skin.",
+   "caption": "A match like this one, Webb needs good legs and a thick skin.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l215",
    "voice": "main",
    "start": 1064.72,
    "end": 1068.82,
@@ -2354,7 +2543,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l211",
+   "id": "l216",
    "voice": "main",
    "start": 1069.17,
    "end": 1072.65,
@@ -2363,97 +2552,91 @@
    "basis": "sourced"
   },
   {
-   "id": "l212",
-   "voice": "main",
-   "start": 1076.74,
-   "end": 1080.67,
-   "text": "Stekelenburg looks long, thinks again, and gives it to Mathijsen.",
-   "caption": "Stekelenburg looks long, thinks again, and gives it to Mathijsen.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l213",
-   "voice": "main",
-   "start": 1080.97,
-   "end": 1084.62,
-   "text": "It comes to Robben, number eleven, and he has a man to beat.",
-   "caption": "It comes to Robben, number eleven, and he has a man to beat.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l214",
-   "voice": "main",
-   "start": 1084.92,
-   "end": 1087.55,
-   "text": "Not this time. Busquets gets back in time.",
-   "caption": "Not this time. Busquets gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l215",
-   "voice": "second",
-   "start": 1087.85,
-   "end": 1092.02,
-   "text": "Nigel de Jong saw it. Good players see it. The very good ones play it.",
-   "caption": "Nigel de Jong saw it. Good players see it. The very good ones play it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l216",
-   "voice": "main",
-   "start": 1094.74,
-   "end": 1096.63,
-   "text": "Spain again. Busquets has it.",
-   "caption": "Spain again. Busquets has it.",
-   "basis": "simulated"
-  },
-  {
    "id": "l217",
    "voice": "main",
-   "start": 1096.93,
-   "end": 1100.97,
-   "text": "Iniesta and Xavi go for the same ball, and neither of them gets it.",
-   "caption": "Iniesta and Xavi go for the same ball, and neither of them gets it.",
+   "start": 1077.54,
+   "end": 1080.22,
+   "text": "Van Bommel, and he waves everybody forward.",
+   "caption": "Van Bommel, and he waves everybody forward.",
    "basis": "simulated"
   },
   {
    "id": "l218",
-   "voice": "second",
-   "start": 1101.27,
-   "end": 1105.33,
-   "text": "The Netherlands have left one side open, and I am not sure they know.",
-   "caption": "The Netherlands have left one side open, and I am not sure they know.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1080.52,
+   "end": 1083.54,
+   "text": "And the Netherlands are three against three here.",
+   "caption": "And the Netherlands are three against three here.",
+   "basis": "simulated"
   },
   {
    "id": "l219",
    "voice": "main",
-   "start": 1107.23,
-   "end": 1110.13,
-   "text": "Van Bronckhorst heads it down to Nigel de Jong.",
-   "caption": "Van Bronckhorst heads it down to Nigel de Jong.",
+   "start": 1083.84,
+   "end": 1086.75,
+   "text": "It is a yard behind Robben, and he has to stop.",
+   "caption": "It is a yard behind Robben, and he has to stop.",
    "basis": "simulated"
   },
   {
    "id": "l220",
-   "voice": "main",
-   "start": 1110.43,
-   "end": 1114.54,
-   "text": "Lovely football from the Netherlands, with nothing at the end of it.",
-   "caption": "Lovely football from the Netherlands, with nothing at the end of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l221",
    "voice": "second",
-   "start": 1114.84,
-   "end": 1118.89,
-   "text": "Bert van Marwijk has one pair of eyes, and eleven men to worry about.",
-   "caption": "Bert van Marwijk has one pair of eyes, and eleven men to worry about.",
+   "start": 1089.29,
+   "end": 1092.09,
+   "text": "You can see penalties from here, if you squint.",
+   "caption": "You can see penalties from here, if you squint.",
    "basis": "opinion"
   },
   {
+   "id": "l221",
+   "voice": "main",
+   "start": 1094.3,
+   "end": 1099.54,
+   "text": "It is easy to forget that Switzerland beat Spain in the first match, by one goal to nil.",
+   "caption": "It is easy to forget that Switzerland beat Spain in the first match, by one goal to nil.",
+   "basis": "sourced"
+  },
+  {
    "id": "l222",
+   "voice": "second",
+   "start": 1102.46,
+   "end": 1105.43,
+   "text": "Sergio Ramos is a good size for this kind of match.",
+   "caption": "Sergio Ramos is a good size for this kind of match.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l223",
+   "voice": "main",
+   "start": 1105.73,
+   "end": 1108.59,
+   "text": "Collected by Puyol, just outside his own area.",
+   "caption": "Collected by Puyol, just outside his own area.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Puyol",
+   "team": "ESP"
+  },
+  {
+   "id": "l224",
+   "voice": "main",
+   "start": 1108.89,
+   "end": 1112.42,
+   "text": "Turned away by Mathijsen, and the Netherlands can breathe.",
+   "caption": "Turned away by Mathijsen, and the Netherlands can breathe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l225",
+   "voice": "second",
+   "start": 1114.63,
+   "end": 1119.83,
+   "text": "Look at Van Bommel before he gets it. Two looks over his shoulder. That is half the job.",
+   "caption": "Look at Van Bommel before he gets it. Two looks over his shoulder. That is half the job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l226",
    "voice": "main",
    "start": 1121.09,
    "end": 1123.95,
@@ -2462,7 +2645,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l223",
+   "id": "l227",
    "voice": "main",
    "start": 1124.3,
    "end": 1126.13,
@@ -2471,7 +2654,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l224",
+   "id": "l228",
    "voice": "main",
    "start": 1130.53,
    "end": 1133.95,
@@ -2480,7 +2663,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l225",
+   "id": "l229",
    "voice": "main",
    "start": 1134.3,
    "end": 1137.83,
@@ -2489,52 +2672,65 @@
    "basis": "sourced"
   },
   {
-   "id": "l226",
+   "id": "l230",
+   "voice": "main",
+   "start": 1141.56,
+   "end": 1145.03,
+   "text": "Van Bommel has a look round first. Now he wants the ball.",
+   "caption": "Van Bommel has a look round first. Now he wants the ball.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Van Bommel",
+   "team": "NED"
+  },
+  {
+   "id": "l231",
+   "voice": "main",
+   "start": 1145.33,
+   "end": 1148.24,
+   "text": "A touch from Capdevila, and the danger is over.",
+   "caption": "A touch from Capdevila, and the danger is over.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l232",
    "voice": "second",
-   "start": 1140.94,
-   "end": 1144.88,
-   "text": "You do not run to the ball in extra time. You hope it comes to you.",
-   "caption": "You do not run to the ball in extra time. You hope it comes to you.",
+   "start": 1148.54,
+   "end": 1152.66,
+   "text": "Spain are happy to sit and wait. It takes patience to break that down.",
+   "caption": "Spain are happy to sit and wait. It takes patience to break that down.",
    "basis": "opinion"
   },
   {
-   "id": "l227",
+   "id": "l233",
    "voice": "second",
-   "start": 1146.6,
-   "end": 1149.17,
-   "text": "At this stage every leg on that pitch hurts.",
-   "caption": "At this stage every leg on that pitch hurts.",
+   "start": 1154.72,
+   "end": 1158.04,
+   "text": "I like the look of Spain when they play it forward early.",
+   "caption": "I like the look of Spain when they play it forward early.",
    "basis": "opinion"
   },
   {
-   "id": "l228",
+   "id": "l234",
    "voice": "main",
-   "start": 1154.3,
-   "end": 1157.78,
-   "text": "Spain beat Germany in the semi-final, by one goal to nil.",
-   "caption": "Spain beat Germany in the semi-final, by one goal to nil.",
-   "basis": "sourced"
+   "start": 1164.3,
+   "end": 1170.79,
+   "text": "If a forward is level with the second last defender, he is onside. It has been that way since nineteen ninety.",
+   "caption": "If a forward is level with the second last defender, he is onside. It has been that way since nineteen ninety.",
+   "basis": "sourced",
+   "law": "offside_level"
   },
   {
-   "id": "l229",
+   "id": "l235",
    "voice": "main",
-   "start": 1164.6,
-   "end": 1170.12,
+   "start": 1172.3,
+   "end": 1177.82,
    "text": "A change for the Netherlands. Number twenty-three, Van der Vaart, comes on for Nigel de Jong.",
    "caption": "A change for the Netherlands. Number twenty-three, Van der Vaart, comes on for Nigel de Jong.",
    "basis": "sourced"
   },
   {
-   "id": "l230",
-   "voice": "second",
-   "start": 1173.56,
-   "end": 1178.93,
-   "text": "They are going to have to go round the Netherlands, because they are not going through them.",
-   "caption": "They are going to have to go round the Netherlands, because they are not going through them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l231",
+   "id": "l236",
    "voice": "main",
    "start": 1181.78,
    "end": 1183.95,
@@ -2543,7 +2739,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l232",
+   "id": "l237",
    "voice": "main",
    "start": 1184.3,
    "end": 1187.89,
@@ -2552,79 +2748,76 @@
    "basis": "sourced"
   },
   {
-   "id": "l233",
-   "voice": "main",
-   "start": 1190.51,
-   "end": 1193.76,
-   "text": "Casillas with a short one, and Sergio Ramos has time.",
-   "caption": "Casillas with a short one, and Sergio Ramos has time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l234",
-   "voice": "main",
-   "start": 1194.06,
-   "end": 1196.4,
-   "text": "A heavy touch, but Xavi gets it back.",
-   "caption": "A heavy touch, but Xavi gets it back.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l235",
-   "voice": "main",
-   "start": 1196.7,
-   "end": 1200.58,
-   "text": "Turned away by Van Bronckhorst, and the Netherlands can breathe.",
-   "caption": "Turned away by Van Bronckhorst, and the Netherlands can breathe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l236",
-   "voice": "second",
-   "start": 1200.88,
-   "end": 1203.73,
-   "text": "Busquets does not run much. He does not have to.",
-   "caption": "Busquets does not run much. He does not have to.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l237",
-   "voice": "main",
-   "start": 1206.62,
-   "end": 1208.97,
-   "text": "Here is Elia, coming in off the wing.",
-   "caption": "Here is Elia, coming in off the wing.",
-   "basis": "simulated"
-  },
-  {
    "id": "l238",
-   "voice": "main",
-   "start": 1209.27,
-   "end": 1212.97,
-   "text": "Cut out by Sergio Ramos, who has had a very tidy game so far.",
-   "caption": "Cut out by Sergio Ramos, who has had a very tidy game so far.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1190.81,
+   "end": 1194.7,
+   "text": "Villa and Xavi are too close together. One man can mark them both.",
+   "caption": "Villa and Xavi are too close together. One man can mark them both.",
+   "basis": "opinion"
   },
   {
    "id": "l239",
-   "voice": "second",
-   "start": 1213.27,
-   "end": 1217.1,
-   "text": "You do not envy Webb. Every decision, half the ground disagrees.",
-   "caption": "You do not envy Webb. Every decision, half the ground disagrees.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1195.0,
+   "end": 1197.34,
+   "text": "It breaks to Fabregas, and he is off.",
+   "caption": "It breaks to Fabregas, and he is off.",
+   "basis": "simulated"
   },
   {
    "id": "l240",
-   "voice": "second",
-   "start": 1219.23,
-   "end": 1222.6,
-   "text": "Iniesta likes it to his feet. Give it to him to his feet.",
-   "caption": "Iniesta likes it to his feet. Give it to him to his feet.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1197.64,
+   "end": 1200.15,
+   "text": "Van Bommel slides across and pinches it.",
+   "caption": "Van Bommel slides across and pinches it.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Van Bommel",
+   "team": "NED"
   },
   {
    "id": "l241",
+   "voice": "main",
+   "start": 1201.63,
+   "end": 1206.02,
+   "text": "The Netherlands work it out from the left, Van der Wiel to Van der Vaart.",
+   "caption": "The Netherlands work it out from the left, Van der Wiel to Van der Vaart.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Van der Wiel",
+   "team": "NED"
+  },
+  {
+   "id": "l242",
+   "voice": "main",
+   "start": 1206.32,
+   "end": 1209.68,
+   "text": "Van Bommel, still Van Bommel, he will not let go of it.",
+   "caption": "Van Bommel, still Van Bommel, he will not let go of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l243",
+   "voice": "main",
+   "start": 1209.98,
+   "end": 1213.41,
+   "text": "The Netherlands want it too quickly, and it comes apart.",
+   "caption": "The Netherlands want it too quickly, and it comes apart.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l244",
+   "voice": "second",
+   "start": 1215.37,
+   "end": 1219.02,
+   "text": "Spain go left, right, left, like a man looking for his keys.",
+   "caption": "Spain go left, right, left, like a man looking for his keys.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l245",
    "voice": "main",
    "start": 1224.6,
    "end": 1229.72,
@@ -2633,7 +2826,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l242",
+   "id": "l246",
    "voice": "main",
    "start": 1234.6,
    "end": 1239.55,
@@ -2642,16 +2835,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l243",
+   "id": "l247",
    "voice": "second",
-   "start": 1243.43,
-   "end": 1245.2,
-   "text": "Every sprint costs double now.",
-   "caption": "Every sprint costs double now.",
+   "start": 1243.0,
+   "end": 1244.83,
+   "text": "Spain have found a rhythm here.",
+   "caption": "Spain have found a rhythm here.",
    "basis": "opinion"
   },
   {
-   "id": "l244",
+   "id": "l248",
    "voice": "main",
    "start": 1250.5,
    "end": 1254.89,
@@ -2660,25 +2853,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l245",
+   "id": "l249",
    "voice": "second",
    "start": 1260.2,
-   "end": 1264.38,
-   "text": "The Netherlands have won every match they have played at this World Cup.",
-   "caption": "The Netherlands have won every match they have played at this World Cup.",
+   "end": 1265.86,
+   "text": "Before today the Netherlands had played six matches here, with twelve goals for and five against.",
+   "caption": "Before today the Netherlands had played six matches here, with twelve goals for and five against.",
    "basis": "sourced"
   },
   {
-   "id": "l246",
+   "id": "l250",
    "voice": "second",
-   "start": 1268.55,
-   "end": 1271.93,
-   "text": "Somebody on each side is already thinking about a penalty.",
-   "caption": "Somebody on each side is already thinking about a penalty.",
+   "start": 1269.62,
+   "end": 1273.5,
+   "text": "Spain are leaving a lot of room when they lose it. That is a risk.",
+   "caption": "Spain are leaving a lot of room when they lose it. That is a risk.",
    "basis": "opinion"
   },
   {
-   "id": "l247",
+   "id": "l251",
    "voice": "main",
    "start": 1277.4,
    "end": 1279.85,
@@ -2687,7 +2880,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l248",
+   "id": "l252",
    "voice": "main",
    "start": 1280.2,
    "end": 1284.3,
@@ -2696,7 +2889,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l249",
+   "id": "l253",
    "voice": "second",
    "start": 1284.65,
    "end": 1289.4,
@@ -2705,16 +2898,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l250",
+   "id": "l254",
    "voice": "second",
-   "start": 1292.14,
-   "end": 1294.43,
-   "text": "Some of them are running on memory now.",
-   "caption": "Some of them are running on memory now.",
+   "start": 1292.65,
+   "end": 1296.48,
+   "text": "Everybody in here has an opinion about Xavi. Including Mathijsen.",
+   "caption": "Everybody in here has an opinion about Xavi. Including Mathijsen.",
    "basis": "opinion"
   },
   {
-   "id": "l251",
+   "id": "l255",
    "voice": "main",
    "start": 1300.4,
    "end": 1303.94,
@@ -2723,7 +2916,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l252",
+   "id": "l256",
    "voice": "second",
    "start": 1304.29,
    "end": 1305.71,
@@ -2732,70 +2925,79 @@
    "basis": "sourced"
   },
   {
-   "id": "l253",
-   "voice": "second",
-   "start": 1307.92,
-   "end": 1310.71,
-   "text": "You can see penalties from here, if you squint.",
-   "caption": "You can see penalties from here, if you squint.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l254",
-   "voice": "main",
-   "start": 1311.01,
-   "end": 1314.04,
-   "text": "Casillas drops it on the toe of Fabregas. Lovely.",
-   "caption": "Casillas drops it on the toe of Fabregas. Lovely.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l255",
-   "voice": "main",
-   "start": 1314.34,
-   "end": 1318.61,
-   "text": "Navas is on his own in there, and three Dutch shirts come away with it.",
-   "caption": "Navas is on his own in there, and three Dutch shirts come away with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l256",
-   "voice": "second",
-   "start": 1321.17,
-   "end": 1324.14,
-   "text": "Van der Wiel is a good size for this kind of match.",
-   "caption": "Van der Wiel is a good size for this kind of match.",
-   "basis": "opinion"
-  },
-  {
    "id": "l257",
    "voice": "main",
-   "start": 1327.08,
-   "end": 1330.22,
-   "text": "Van der Wiel heads it on, Van Bommel runs after it.",
-   "caption": "Van der Wiel heads it on, Van Bommel runs after it.",
-   "basis": "simulated"
+   "start": 1308.33,
+   "end": 1311.7,
+   "text": "Spain go from right to left, Sergio Ramos to Capdevila.",
+   "caption": "Spain go from right to left, Sergio Ramos to Capdevila.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Sergio Ramos",
+   "team": "ESP"
   },
   {
    "id": "l258",
    "voice": "main",
-   "start": 1330.52,
-   "end": 1332.29,
-   "text": "Sergio Ramos heads it away.",
-   "caption": "Sergio Ramos heads it away.",
-   "basis": "simulated"
+   "start": 1312.0,
+   "end": 1314.79,
+   "text": "Fabregas lifts it over one man, down to Xavi.",
+   "caption": "Fabregas lifts it over one man, down to Xavi.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Fabregas",
+   "team": "ESP"
   },
   {
    "id": "l259",
-   "voice": "second",
-   "start": 1332.59,
-   "end": 1336.71,
-   "text": "Good players make time. Van der Vaart has made himself a whole second.",
-   "caption": "Good players make time. Van der Vaart has made himself a whole second.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1315.09,
+   "end": 1318.29,
+   "text": "Well held up by Mathijsen, until his friends arrive.",
+   "caption": "Well held up by Mathijsen, until his friends arrive.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Mathijsen",
+   "team": "NED"
   },
   {
    "id": "l260",
+   "voice": "second",
+   "start": 1318.59,
+   "end": 1322.93,
+   "text": "Nice and calm from Casillas. A nervous goalkeeper makes a nervous defence.",
+   "caption": "Nice and calm from Casillas. A nervous goalkeeper makes a nervous defence.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l261",
+   "voice": "main",
+   "start": 1325.21,
+   "end": 1327.89,
+   "text": "Wide now, to Sneijder, and he has got room.",
+   "caption": "Wide now, to Sneijder, and he has got room.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l262",
+   "voice": "main",
+   "start": 1328.19,
+   "end": 1331.5,
+   "text": "Fabregas blocks the pass, and it spins away to nobody.",
+   "caption": "Fabregas blocks the pass, and it spins away to nobody.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l263",
+   "voice": "second",
+   "start": 1331.8,
+   "end": 1335.34,
+   "text": "Socks down, shirts out. That is what extra time looks like.",
+   "caption": "Socks down, shirts out. That is what extra time looks like.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l264",
    "voice": "main",
    "start": 1338.25,
    "end": 1339.85,
@@ -2804,7 +3006,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l261",
+   "id": "l265",
    "voice": "main",
    "start": 1340.2,
    "end": 1345.04,
@@ -2813,7 +3015,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l262",
+   "id": "l266",
    "voice": "second",
    "start": 1345.39,
    "end": 1348.93,
@@ -2822,181 +3024,181 @@
    "basis": "opinion"
   },
   {
-   "id": "l263",
+   "id": "l267",
    "voice": "main",
-   "start": 1350.41,
-   "end": 1353.61,
+   "start": 1350.02,
+   "end": 1353.22,
    "text": "It breaks to Fabregas. He sees Iniesta on the right!",
    "caption": "It breaks to Fabregas. He sees Iniesta on the right!",
    "basis": "sourced"
   },
   {
-   "id": "l264",
+   "id": "l268",
    "voice": "main",
-   "start": 1353.96,
-   "end": 1357.38,
+   "start": 1353.57,
+   "end": 1356.99,
    "text": "Iniesta! Spain have scored! Four minutes from penalties!",
    "caption": "Iniesta! Spain have scored! Four minutes from penalties!",
    "basis": "sourced"
   },
   {
-   "id": "l265",
+   "id": "l269",
    "voice": "second",
-   "start": 1357.73,
-   "end": 1364.01,
+   "start": 1357.34,
+   "end": 1363.62,
    "text": "He let it bounce, he waited for it, and he hit it across Stekelenburg. Fingertips, but no more than that.",
    "caption": "He let it bounce, he waited for it, and he hit it across Stekelenburg. Fingertips, but no more than that.",
    "basis": "opinion"
   },
   {
-   "id": "l266",
+   "id": "l270",
    "voice": "main",
-   "start": 1364.36,
-   "end": 1368.58,
+   "start": 1363.97,
+   "end": 1368.18,
    "text": "The quietest man on the pitch has made the loudest noise of the night.",
    "caption": "The quietest man on the pitch has made the loudest noise of the night.",
    "basis": "sourced"
   },
   {
-   "id": "l267",
+   "id": "l271",
    "voice": "main",
-   "start": 1368.93,
-   "end": 1374.22,
+   "start": 1368.53,
+   "end": 1373.83,
    "text": "Iniesta, number six, in the one hundred and sixteenth minute. Netherlands nil, Spain one.",
    "caption": "Iniesta, number six, in the one hundred and sixteenth minute. Netherlands nil, Spain one.",
    "basis": "sourced"
   },
   {
-   "id": "l268",
+   "id": "l272",
    "voice": "second",
-   "start": 1374.57,
-   "end": 1381.14,
+   "start": 1374.18,
+   "end": 1380.75,
    "text": "One touch with the right foot to set it, he waits for the bounce, and he strikes it clean across the goalkeeper.",
    "caption": "One touch with the right foot to set it, he waits for the bounce, and he strikes it clean across the goalkeeper.",
    "basis": "opinion"
   },
   {
-   "id": "l269",
-   "voice": "main",
-   "start": 1382.53,
-   "end": 1386.86,
-   "text": "Mathijsen goes into the book. Yellow card, number four, the Netherlands.",
-   "caption": "Mathijsen goes into the book. Yellow card, number four, the Netherlands.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l270",
-   "voice": "second",
-   "start": 1387.21,
-   "end": 1392.07,
-   "text": "He threw the ball down. They wanted a corner at the other end just before all this.",
-   "caption": "He threw the ball down. They wanted a corner at the other end just before all this.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l271",
-   "voice": "main",
-   "start": 1393.72,
-   "end": 1398.56,
-   "text": "The referee reaches for his pocket. It is yellow, for Iniesta, number six, Spain.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Iniesta, number six, Spain.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l272",
-   "voice": "second",
-   "start": 1398.91,
-   "end": 1402.45,
-   "text": "He took his shirt off to celebrate. I do not think he minds.",
-   "caption": "He took his shirt off to celebrate. I do not think he minds.",
-   "basis": "sourced"
-  },
-  {
    "id": "l273",
    "voice": "main",
-   "start": 1403.82,
-   "end": 1407.35,
-   "text": "Xavi goes into the book. Yellow card, number eight, Spain.",
-   "caption": "Xavi goes into the book. Yellow card, number eight, Spain.",
+   "start": 1382.48,
+   "end": 1385.9,
+   "text": "Yellow card for Mathijsen, number four, the Netherlands.",
+   "caption": "Yellow card for Mathijsen, number four, the Netherlands.",
    "basis": "sourced"
   },
   {
    "id": "l274",
    "voice": "second",
-   "start": 1407.7,
-   "end": 1411.01,
-   "text": "Kicked the ball away. He knows exactly what he is doing.",
-   "caption": "Kicked the ball away. He knows exactly what he is doing.",
+   "start": 1386.25,
+   "end": 1391.11,
+   "text": "He threw the ball down. They wanted a corner at the other end just before all this.",
+   "caption": "He threw the ball down. They wanted a corner at the other end just before all this.",
    "basis": "sourced"
   },
   {
    "id": "l275",
    "voice": "main",
-   "start": 1412.09,
-   "end": 1414.37,
-   "text": "No more time. That is the end of it!",
-   "caption": "No more time. That is the end of it!",
+   "start": 1392.62,
+   "end": 1395.3,
+   "text": "Yellow card for Iniesta, number six, Spain.",
+   "caption": "Yellow card for Iniesta, number six, Spain.",
    "basis": "sourced"
   },
   {
    "id": "l276",
-   "voice": "main",
-   "start": 1414.72,
-   "end": 1417.92,
-   "text": "Spain are champions of the world for the first time.",
-   "caption": "Spain are champions of the world for the first time.",
+   "voice": "second",
+   "start": 1395.65,
+   "end": 1399.19,
+   "text": "He took his shirt off to celebrate. I do not think he minds.",
+   "caption": "He took his shirt off to celebrate. I do not think he minds.",
    "basis": "sourced"
   },
   {
    "id": "l277",
-   "voice": "second",
-   "start": 1418.27,
-   "end": 1423.24,
-   "text": "Three finals, three defeats for the Dutch. Football can be very cruel to good teams.",
-   "caption": "Three finals, three defeats for the Dutch. Football can be very cruel to good teams.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1400.61,
+   "end": 1403.23,
+   "text": "Yellow card for Xavi, number eight, Spain.",
+   "caption": "Yellow card for Xavi, number eight, Spain.",
+   "basis": "sourced"
   },
   {
    "id": "l278",
-   "voice": "main",
-   "start": 1424.39,
-   "end": 1427.52,
-   "text": "The Spanish goal. Iniesta, one hundred and sixteen.",
-   "caption": "The Spanish goal. Iniesta, one hundred and sixteen.",
+   "voice": "second",
+   "start": 1403.58,
+   "end": 1406.9,
+   "text": "Kicked the ball away. He knows exactly what he is doing.",
+   "caption": "Kicked the ball away. He knows exactly what he is doing.",
    "basis": "sourced"
   },
   {
    "id": "l279",
    "voice": "main",
-   "start": 1427.87,
-   "end": 1431.58,
-   "text": "In the referee's notebook, fourteen yellow cards and one red.",
-   "caption": "In the referee's notebook, fourteen yellow cards and one red.",
+   "start": 1410.5,
+   "end": 1412.79,
+   "text": "No more time. That is the end of it!",
+   "caption": "No more time. That is the end of it!",
    "basis": "sourced"
   },
   {
    "id": "l280",
    "voice": "main",
-   "start": 1431.93,
-   "end": 1436.71,
-   "text": "Vicente del Bosque is the coach of the champions, and Casillas is their captain.",
-   "caption": "Vicente del Bosque is the coach of the champions, and Casillas is their captain.",
+   "start": 1413.14,
+   "end": 1416.33,
+   "text": "Spain are champions of the world for the first time.",
+   "caption": "Spain are champions of the world for the first time.",
    "basis": "sourced"
   },
   {
    "id": "l281",
    "voice": "second",
-   "start": 1437.06,
-   "end": 1445.46,
+   "start": 1416.68,
+   "end": 1421.65,
+   "text": "Three finals, three defeats for the Dutch. Football can be very cruel to good teams.",
+   "caption": "Three finals, three defeats for the Dutch. Football can be very cruel to good teams.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l282",
+   "voice": "main",
+   "start": 1422.8,
+   "end": 1425.94,
+   "text": "The Spanish goal. Iniesta, one hundred and sixteen.",
+   "caption": "The Spanish goal. Iniesta, one hundred and sixteen.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l283",
+   "voice": "main",
+   "start": 1426.29,
+   "end": 1429.99,
+   "text": "In the referee's notebook, fourteen yellow cards and one red.",
+   "caption": "In the referee's notebook, fourteen yellow cards and one red.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l284",
+   "voice": "main",
+   "start": 1430.34,
+   "end": 1435.13,
+   "text": "Vicente del Bosque is the coach of the champions, and Casillas is their captain.",
+   "caption": "Vicente del Bosque is the coach of the champions, and Casillas is their captain.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l285",
+   "voice": "second",
+   "start": 1435.48,
+   "end": 1443.87,
    "text": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
    "caption": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
    "basis": "sourced"
   },
   {
-   "id": "l282",
+   "id": "l286",
    "voice": "main",
-   "start": 1445.81,
-   "end": 1450.53,
+   "start": 1444.22,
+   "end": 1448.95,
    "text": "If you liked this one, there are twenty-two more. See you at the next kick-off.",
    "caption": "If you liked this one, there are twenty-two more. See you at the next kick-off.",
    "basis": "opinion"

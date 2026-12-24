@@ -4,7 +4,7 @@
  "description": "Brazil against Sweden, Rasunda Stadium, Solna, Sweden, 29 June 1958. The whole final, minute by minute, played by stick figures.\nGoals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.",
  "fictional": false,
  "year": 1958,
- "length_s": 1080.7,
+ "length_s": 1080.9,
  "teams": [
   "Brazil",
   "Sweden"
@@ -55,7 +55,7 @@
   {
    "name": "second half",
    "start": 564.27,
-   "end": 1032.24,
+   "end": 1032.43,
    "clock_from": 45,
    "clock_to": 91
   }
@@ -66,6 +66,11 @@
    "clock_t": 139.55,
    "type": "goal",
    "minute": "4",
+   "skill": [
+    "change_of_pace",
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "SWE",
    "player": "Liedholm",
    "number": 4,
@@ -74,6 +79,7 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Agne Simonsson",
+   "signal": "goal",
    "score": {
     "BRA": 0,
     "SWE": 1
@@ -90,6 +96,10 @@
    "clock_t": 189.55,
    "type": "goal",
    "minute": "9",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "BRA",
    "player": "Vava",
    "number": 20,
@@ -98,16 +108,24 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Garrincha",
+   "signal": "goal",
    "score": {
     "BRA": 1,
     "SWE": 1
    }
   },
   {
-   "t": 259.55,
-   "clock_t": 259.55,
+   "t": 239.55,
+   "clock_t": 239.55,
    "type": "background",
-   "minute": "16"
+   "minute": "14"
+  },
+  {
+   "t": 279.55,
+   "clock_t": 279.55,
+   "type": "law",
+   "law": "no_subs",
+   "minute": "18"
   },
   {
    "t": 299.55,
@@ -116,10 +134,10 @@
    "minute": "20"
   },
   {
-   "t": 329.55,
-   "clock_t": 329.55,
+   "t": 349.55,
+   "clock_t": 349.55,
    "type": "background",
-   "minute": "23"
+   "minute": "25"
   },
   {
    "t": 399.55,
@@ -132,6 +150,10 @@
    "clock_t": 419.55,
    "type": "goal",
    "minute": "32",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "BRA",
    "player": "Vava",
    "number": 20,
@@ -140,16 +162,23 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Garrincha",
+   "signal": "goal",
    "score": {
     "BRA": 2,
     "SWE": 1
    }
   },
   {
-   "t": 479.55,
-   "clock_t": 479.55,
+   "t": 459.55,
+   "clock_t": 459.55,
    "type": "background",
-   "minute": "38"
+   "minute": "36"
+  },
+  {
+   "t": 509.55,
+   "clock_t": 509.55,
+   "type": "background",
+   "minute": "41"
   },
   {
    "t": 529.55,
@@ -160,20 +189,26 @@
   {
    "t": 594.27,
    "clock_t": 594.27,
-   "type": "background",
+   "type": "law",
+   "law": "penalty_keeper_still",
    "minute": "48"
   },
   {
-   "t": 634.27,
-   "clock_t": 634.27,
+   "t": 644.27,
+   "clock_t": 644.27,
    "type": "background",
-   "minute": "52"
+   "minute": "53"
   },
   {
    "t": 664.27,
    "clock_t": 664.27,
    "type": "goal",
    "minute": "55",
+   "skill": [
+    "chest_control",
+    "volley"
+   ],
+   "foot": "R",
    "team": "BRA",
    "player": "Pele",
    "number": 10,
@@ -182,16 +217,17 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Nílton Santos",
+   "signal": "goal",
    "score": {
     "BRA": 3,
     "SWE": 1
    }
   },
   {
-   "t": 714.27,
-   "clock_t": 714.27,
+   "t": 704.27,
+   "clock_t": 704.27,
    "type": "background",
-   "minute": "60"
+   "minute": "59"
   },
   {
    "t": 734.27,
@@ -200,16 +236,20 @@
    "minute": "62"
   },
   {
-   "t": 774.27,
-   "clock_t": 774.27,
+   "t": 764.27,
+   "clock_t": 764.27,
    "type": "background",
-   "minute": "66"
+   "minute": "65"
   },
   {
    "t": 794.27,
    "clock_t": 794.27,
    "type": "goal",
    "minute": "68",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "BRA",
    "player": "Zagallo",
    "number": 7,
@@ -218,22 +258,34 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "BRA": 4,
     "SWE": 1
    }
   },
   {
-   "t": 854.27,
-   "clock_t": 854.27,
+   "t": 824.27,
+   "clock_t": 824.27,
    "type": "background",
-   "minute": "74"
+   "minute": "71"
+  },
+  {
+   "t": 874.27,
+   "clock_t": 874.27,
+   "type": "law",
+   "law": "offside_two",
+   "minute": "76"
   },
   {
    "t": 914.27,
    "clock_t": 914.27,
    "type": "goal",
    "minute": "80",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "SWE",
    "player": "Simonsson",
    "number": 9,
@@ -242,6 +294,7 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Nils Liedholm",
+   "signal": "goal",
    "score": {
     "BRA": 4,
     "SWE": 2
@@ -258,6 +311,10 @@
    "clock_t": 1014.27,
    "type": "goal",
    "minute": "90",
+   "skill": [
+    "header"
+   ],
+   "foot": "R",
    "team": "BRA",
    "player": "Pele",
    "number": 10,
@@ -266,6 +323,7 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Mário Zagallo",
+   "signal": "goal",
    "score": {
     "BRA": 5,
     "SWE": 2
@@ -491,78 +549,60 @@
   },
   {
    "id": "l025",
-   "voice": "main",
-   "start": 101.54,
-   "end": 104.67,
-   "text": "Didi calls for it early, and Djalma Santos listens.",
-   "caption": "Didi calls for it early, and Djalma Santos listens.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 102.06,
+   "end": 106.35,
+   "text": "Bellini is more of a midfielder than a defender when Brazil have the ball.",
+   "caption": "Bellini is more of a midfielder than a defender when Brazil have the ball.",
+   "basis": "opinion"
   },
   {
    "id": "l026",
    "voice": "main",
-   "start": 104.97,
-   "end": 107.65,
-   "text": "Hamrin saw that coming from a long way off.",
-   "caption": "Hamrin saw that coming from a long way off.",
+   "start": 108.17,
+   "end": 110.68,
+   "text": "And Brazil are three against three here.",
+   "caption": "And Brazil are three against three here.",
    "basis": "simulated"
   },
   {
    "id": "l027",
-   "voice": "second",
-   "start": 107.95,
-   "end": 111.38,
-   "text": "The midfield is where this will be decided. It usually is.",
-   "caption": "The midfield is where this will be decided. It usually is.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 110.98,
+   "end": 113.89,
+   "text": "Vava lets it run too far, and Bergmark mops up.",
+   "caption": "Vava lets it run too far, and Bergmark mops up.",
+   "basis": "simulated"
   },
   {
    "id": "l028",
-   "voice": "main",
-   "start": 112.77,
-   "end": 115.56,
-   "text": "Axbom drives it along the ground to Liedholm.",
-   "caption": "Axbom drives it along the ground to Liedholm.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 114.19,
+   "end": 118.71,
+   "text": "They talk about forwards all week. It is the Swedish midfield doing the work.",
+   "caption": "They talk about forwards all week. It is the Swedish midfield doing the work.",
+   "basis": "opinion"
   },
   {
    "id": "l029",
-   "voice": "main",
-   "start": 115.86,
-   "end": 119.62,
-   "text": "Orlando takes no chances, and it goes back where it came from.",
-   "caption": "Orlando takes no chances, and it goes back where it came from.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 120.25,
+   "end": 124.3,
+   "text": "Simonsson has tried the outside. I think he will try the inside next.",
+   "caption": "Simonsson has tried the outside. I think he will try the inside next.",
+   "basis": "opinion"
   },
   {
    "id": "l030",
    "voice": "second",
-   "start": 119.92,
-   "end": 122.95,
-   "text": "A long ball is only a bad ball if nobody gets to it.",
-   "caption": "A long ball is only a bad ball if nobody gets to it.",
+   "start": 127.07,
+   "end": 129.3,
+   "text": "Sweden have started on the front foot.",
+   "caption": "Sweden have started on the front foot.",
    "basis": "opinion"
   },
   {
    "id": "l031",
-   "voice": "second",
-   "start": 124.43,
-   "end": 127.92,
-   "text": "They need one pass, just one, between those two defenders.",
-   "caption": "They need one pass, just one, between those two defenders.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l032",
-   "voice": "second",
-   "start": 129.82,
-   "end": 134.05,
-   "text": "Zito has had plenty of the ball already. That is a good sign for Brazil.",
-   "caption": "Zito has had plenty of the ball already. That is a good sign for Brazil.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l033",
    "voice": "main",
    "start": 135.87,
    "end": 138.9,
@@ -571,7 +611,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l034",
+   "id": "l032",
    "voice": "main",
    "start": 139.65,
    "end": 142.33,
@@ -580,7 +620,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l035",
+   "id": "l033",
    "voice": "second",
    "start": 142.68,
    "end": 147.94,
@@ -589,7 +629,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l036",
+   "id": "l034",
    "voice": "main",
    "start": 148.29,
    "end": 152.39,
@@ -598,7 +638,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l037",
+   "id": "l035",
    "voice": "second",
    "start": 152.74,
    "end": 157.25,
@@ -607,16 +647,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l038",
+   "id": "l036",
    "voice": "second",
-   "start": 160.39,
-   "end": 165.47,
-   "text": "The Rasunda Stadium. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "The Rasunda Stadium. If you play here on a day like this, you tell your grandchildren.",
+   "start": 160.6,
+   "end": 165.0,
+   "text": "You can see it in how they pass. One goal, and everything feels different.",
+   "caption": "You can see it in how they pass. One goal, and everything feels different.",
    "basis": "opinion"
   },
   {
-   "id": "l039",
+   "id": "l037",
    "voice": "second",
    "start": 169.25,
    "end": 175.19,
@@ -625,16 +665,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l040",
+   "id": "l038",
    "voice": "second",
-   "start": 178.17,
-   "end": 182.4,
-   "text": "There, see that? Hamrin lets him have the ball and takes away the pass.",
-   "caption": "There, see that? Hamrin lets him have the ball and takes away the pass.",
+   "start": 177.57,
+   "end": 181.17,
+   "text": "How do Brazil react? The next ten minutes will tell us a lot.",
+   "caption": "How do Brazil react? The next ten minutes will tell us a lot.",
    "basis": "opinion"
   },
   {
-   "id": "l041",
+   "id": "l039",
    "voice": "main",
    "start": 185.65,
    "end": 188.9,
@@ -643,7 +683,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l042",
+   "id": "l040",
    "voice": "main",
    "start": 189.65,
    "end": 192.44,
@@ -652,7 +692,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l043",
+   "id": "l041",
    "voice": "second",
    "start": 192.79,
    "end": 197.36,
@@ -661,7 +701,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l044",
+   "id": "l042",
    "voice": "main",
    "start": 197.71,
    "end": 201.19,
@@ -670,7 +710,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l045",
+   "id": "l043",
    "voice": "second",
    "start": 201.54,
    "end": 208.23,
@@ -679,187 +719,149 @@
    "basis": "opinion"
   },
   {
-   "id": "l046",
-   "voice": "main",
-   "start": 210.72,
-   "end": 213.34,
-   "text": "A heavy touch, but Garrincha gets it back.",
-   "caption": "A heavy touch, but Garrincha gets it back.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l047",
-   "voice": "main",
-   "start": 213.64,
-   "end": 216.61,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l048",
+   "id": "l044",
    "voice": "second",
-   "start": 216.91,
-   "end": 220.74,
-   "text": "I would love to hear what Vicente Feola says to them at the break.",
-   "caption": "I would love to hear what Vicente Feola says to them at the break.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l049",
-   "voice": "main",
-   "start": 222.58,
-   "end": 225.49,
-   "text": "Borjesson, a few steps forward, and a few more.",
-   "caption": "Borjesson, a few steps forward, and a few more.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l050",
-   "voice": "main",
-   "start": 225.79,
-   "end": 228.76,
-   "text": "Straight to Didi. He could not believe his luck.",
-   "caption": "Straight to Didi. He could not believe his luck.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l051",
-   "voice": "second",
-   "start": 229.06,
-   "end": 233.11,
-   "text": "There is a long way to go, and you can see that nobody wants to rush.",
-   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l052",
-   "voice": "main",
-   "start": 235.39,
-   "end": 237.9,
-   "text": "Bellini heads it on, Zito runs after it.",
-   "caption": "Bellini heads it on, Zito runs after it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l053",
-   "voice": "main",
-   "start": 238.2,
-   "end": 241.45,
-   "text": "That one is for nobody. It rolls all the way through.",
-   "caption": "That one is for nobody. It rolls all the way through.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l054",
-   "voice": "second",
-   "start": 241.75,
-   "end": 245.01,
-   "text": "Vava wants to test Bergmark early. I would do the same.",
-   "caption": "Vava wants to test Bergmark early. I would do the same.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l055",
-   "voice": "second",
-   "start": 247.64,
-   "end": 250.5,
-   "text": "The first pass forward is always the hardest one.",
-   "caption": "The first pass forward is always the hardest one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l056",
-   "voice": "second",
-   "start": 252.14,
-   "end": 255.91,
+   "start": 212.1,
+   "end": 215.87,
    "text": "First few minutes, you just want a touch. Then you feel better.",
    "caption": "First few minutes, you just want a touch. Then you feel better.",
    "basis": "opinion"
   },
   {
-   "id": "l057",
+   "id": "l045",
    "voice": "main",
-   "start": 259.25,
-   "end": 266.13,
+   "start": 216.17,
+   "end": 219.59,
+   "text": "Nicely stepped in by Borjesson, and Sweden have it back.",
+   "caption": "Nicely stepped in by Borjesson, and Sweden have it back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l046",
+   "voice": "main",
+   "start": 219.89,
+   "end": 223.14,
+   "text": "It comes to nothing, but you can feel Sweden growing.",
+   "caption": "It comes to nothing, but you can feel Sweden growing.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l047",
+   "voice": "main",
+   "start": 225.01,
+   "end": 227.52,
+   "text": "Zito clips it up to the head of Zagallo.",
+   "caption": "Zito clips it up to the head of Zagallo.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Zito",
+   "team": "BRA"
+  },
+  {
+   "id": "l048",
+   "voice": "main",
+   "start": 227.82,
+   "end": 229.71,
+   "text": "Parling nicks it off his toe.",
+   "caption": "Parling nicks it off his toe.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Parling",
+   "team": "SWE"
+  },
+  {
+   "id": "l049",
+   "voice": "second",
+   "start": 230.01,
+   "end": 233.9,
+   "text": "Axbom would rather be anywhere else than one against one with Pele.",
+   "caption": "Axbom would rather be anywhere else than one against one with Pele.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l050",
+   "voice": "main",
+   "start": 239.25,
+   "end": 246.13,
    "text": "There was an older ground on this site before. Some of the football at the nineteen twelve Olympics was played there.",
    "caption": "There was an older ground on this site before. Some of the football at the nineteen twelve Olympics was played there.",
    "basis": "sourced"
   },
   {
-   "id": "l058",
+   "id": "l051",
    "voice": "main",
-   "start": 269.49,
-   "end": 273.02,
-   "text": "Straight out of Zito's feet, and Hamrin is up and running.",
-   "caption": "Straight out of Zito's feet, and Hamrin is up and running.",
+   "start": 248.75,
+   "end": 252.29,
+   "text": "Simonsson shows for it, and spins away from Djalma Santos.",
+   "caption": "Simonsson shows for it, and spins away from Djalma Santos.",
    "basis": "simulated"
   },
   {
-   "id": "l059",
+   "id": "l052",
    "voice": "main",
-   "start": 273.32,
-   "end": 276.06,
-   "text": "Liedholm cushions it, first time, to Hamrin.",
-   "caption": "Liedholm cushions it, first time, to Hamrin.",
+   "start": 252.59,
+   "end": 256.07,
+   "text": "Djalma Santos shows him the line, and that is a dead end.",
+   "caption": "Djalma Santos shows him the line, and that is a dead end.",
    "basis": "simulated"
   },
   {
-   "id": "l060",
-   "voice": "main",
-   "start": 276.36,
-   "end": 279.67,
-   "text": "Orlando stays on his feet, and that is why he wins it.",
-   "caption": "Orlando stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l061",
+   "id": "l053",
    "voice": "second",
-   "start": 279.97,
-   "end": 283.74,
+   "start": 256.37,
+   "end": 260.42,
+   "text": "There is a long way to go, and you can see that nobody wants to rush.",
+   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l054",
+   "voice": "second",
+   "start": 262.78,
+   "end": 264.84,
+   "text": "Now we have a match all over again.",
+   "caption": "Now we have a match all over again.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l055",
+   "voice": "second",
+   "start": 267.18,
+   "end": 270.95,
    "text": "Straight after a goal, that is when you switch off. Be careful.",
    "caption": "Straight after a goal, that is when you switch off. Be careful.",
    "basis": "opinion"
   },
   {
-   "id": "l062",
-   "voice": "main",
-   "start": 285.94,
-   "end": 289.19,
-   "text": "Gren loses it, and Nilton Santos is there to tidy up.",
-   "caption": "Gren loses it, and Nilton Santos is there to tidy up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l063",
-   "voice": "main",
-   "start": 289.49,
-   "end": 291.83,
-   "text": "Pele down the line now, at full pace.",
-   "caption": "Pele down the line now, at full pace.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l064",
-   "voice": "main",
-   "start": 292.13,
-   "end": 295.1,
-   "text": "Bergmark was favourite for that, and he gets it.",
-   "caption": "Bergmark was favourite for that, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l065",
+   "id": "l056",
    "voice": "second",
-   "start": 295.4,
-   "end": 298.25,
-   "text": "If you let Didi turn, you are running backwards.",
-   "caption": "If you let Didi turn, you are running backwards.",
+   "start": 272.9,
+   "end": 277.75,
+   "text": "They are going to have to go round Sweden, because they are not going through them.",
+   "caption": "They are going to have to go round Sweden, because they are not going through them.",
    "basis": "opinion"
   },
   {
-   "id": "l066",
+   "id": "l057",
+   "voice": "main",
+   "start": 279.25,
+   "end": 287.61,
+   "text": "The laws have a line about substitutes this year, for the first time. But there are none in the World Cup. The eleven who start have to finish.",
+   "caption": "The laws have a line about substitutes this year, for the first time. But there are none in the World Cup. The eleven who start have to finish.",
+   "basis": "sourced",
+   "law": "no_subs"
+  },
+  {
+   "id": "l058",
+   "voice": "second",
+   "start": 290.9,
+   "end": 294.33,
+   "text": "The midfield is where this will be decided. It usually is.",
+   "caption": "The midfield is where this will be decided. It usually is.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l059",
    "voice": "main",
    "start": 299.25,
    "end": 304.26,
@@ -868,196 +870,223 @@
    "basis": "sourced"
   },
   {
+   "id": "l060",
+   "voice": "main",
+   "start": 307.41,
+   "end": 309.58,
+   "text": "Gilmar, to Orlando, to Didi. Easy.",
+   "caption": "Gilmar, to Orlando, to Didi. Easy.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l061",
+   "voice": "main",
+   "start": 309.88,
+   "end": 312.57,
+   "text": "Garrincha cushions it, first time, to Zito.",
+   "caption": "Garrincha cushions it, first time, to Zito.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Garrincha",
+   "team": "BRA"
+  },
+  {
+   "id": "l062",
+   "voice": "main",
+   "start": 312.87,
+   "end": 315.78,
+   "text": "Parling throws a leg at it, and that is enough.",
+   "caption": "Parling throws a leg at it, and that is enough.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Parling",
+   "team": "SWE"
+  },
+  {
+   "id": "l063",
+   "voice": "main",
+   "start": 318.13,
+   "end": 320.7,
+   "text": "Hamrin plays it round the corner to Gren.",
+   "caption": "Hamrin plays it round the corner to Gren.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Hamrin",
+   "team": "SWE"
+  },
+  {
+   "id": "l064",
+   "voice": "main",
+   "start": 321.0,
+   "end": 324.37,
+   "text": "Djalma Santos turns it back to his goalkeeper, no fuss.",
+   "caption": "Djalma Santos turns it back to his goalkeeper, no fuss.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Djalma Santos",
+   "team": "BRA"
+  },
+  {
+   "id": "l065",
+   "voice": "second",
+   "start": 324.67,
+   "end": 328.72,
+   "text": "Brazil are narrow, very narrow. Gren should have chalk on his boots.",
+   "caption": "Brazil are narrow, very narrow. Gren should have chalk on his boots.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l066",
+   "voice": "main",
+   "start": 330.32,
+   "end": 332.72,
+   "text": "Zito picks it up in the centre circle.",
+   "caption": "Zito picks it up in the centre circle.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Zito",
+   "team": "BRA"
+  },
+  {
    "id": "l067",
    "voice": "main",
-   "start": 307.94,
-   "end": 310.34,
-   "text": "Give and go. Parling gives, Gren goes.",
-   "caption": "Give and go. Parling gives, Gren goes.",
+   "start": 333.02,
+   "end": 335.93,
+   "text": "A touch from Borjesson, and the danger is over.",
+   "caption": "A touch from Borjesson, and the danger is over.",
    "basis": "simulated"
   },
   {
    "id": "l068",
-   "voice": "main",
-   "start": 310.64,
-   "end": 312.35,
-   "text": "Zito, toe first, and away.",
-   "caption": "Zito, toe first, and away.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 336.23,
+   "end": 338.12,
+   "text": "Brazil have found a rhythm here.",
+   "caption": "Brazil have found a rhythm here.",
+   "basis": "opinion"
   },
   {
    "id": "l069",
    "voice": "second",
-   "start": 312.65,
-   "end": 316.71,
-   "text": "Gren and Skoglund are too close together. One man can mark them both.",
-   "caption": "Gren and Skoglund are too close together. One man can mark them both.",
+   "start": 340.06,
+   "end": 345.15,
+   "text": "The Rasunda Stadium. If you play here on a day like this, you tell your grandchildren.",
+   "caption": "The Rasunda Stadium. If you play here on a day like this, you tell your grandchildren.",
    "basis": "opinion"
   },
   {
    "id": "l070",
    "voice": "second",
-   "start": 318.68,
-   "end": 321.13,
-   "text": "Sometimes the best pass is the boring one.",
-   "caption": "Sometimes the best pass is the boring one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l071",
-   "voice": "second",
-   "start": 323.75,
-   "end": 325.58,
-   "text": "Sweden do not mind this at all.",
-   "caption": "Sweden do not mind this at all.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l072",
-   "voice": "second",
-   "start": 329.25,
-   "end": 332.67,
-   "text": "Brazil have scored eleven on the way here, and let in two.",
-   "caption": "Brazil have scored eleven on the way here, and let in two.",
+   "start": 349.25,
+   "end": 353.07,
+   "text": "It began well for Brazil. Austria, beaten by three goals to nil.",
+   "caption": "It began well for Brazil. Austria, beaten by three goals to nil.",
    "basis": "sourced"
   },
   {
+   "id": "l071",
+   "voice": "main",
+   "start": 355.98,
+   "end": 358.38,
+   "text": "Hamrin picks up the pieces for Sweden.",
+   "caption": "Hamrin picks up the pieces for Sweden.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l072",
+   "voice": "main",
+   "start": 358.68,
+   "end": 361.02,
+   "text": "Gren checks back onto his other foot.",
+   "caption": "Gren checks back onto his other foot.",
+   "basis": "simulated"
+  },
+  {
    "id": "l073",
-   "voice": "second",
-   "start": 336.28,
-   "end": 341.48,
-   "text": "Brazil are passing it well, but they are passing it in front of Sweden, not behind them.",
-   "caption": "Brazil are passing it well, but they are passing it in front of Sweden, not behind them.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 361.32,
+   "end": 364.01,
+   "text": "Djalma Santos slides in and takes it clean.",
+   "caption": "Djalma Santos slides in and takes it clean.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Djalma Santos",
+   "team": "BRA"
   },
   {
    "id": "l074",
-   "voice": "main",
-   "start": 342.95,
-   "end": 345.35,
-   "text": "Didi picks it up in the centre circle.",
-   "caption": "Didi picks it up in the centre circle.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 364.31,
+   "end": 366.31,
+   "text": "Neither of them is giving an inch.",
+   "caption": "Neither of them is giving an inch.",
+   "basis": "opinion"
   },
   {
    "id": "l075",
-   "voice": "main",
-   "start": 345.65,
-   "end": 348.62,
-   "text": "A lovely touch from Vava, and he is facing goal.",
-   "caption": "A lovely touch from Vava, and he is facing goal.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 369.15,
+   "end": 372.75,
+   "text": "Good players make time. Zito has made himself a whole second.",
+   "caption": "Good players make time. Zito has made himself a whole second.",
+   "basis": "opinion"
   },
   {
    "id": "l076",
-   "voice": "main",
-   "start": 348.92,
-   "end": 351.14,
-   "text": "Nothing there for Brazil this time.",
-   "caption": "Nothing there for Brazil this time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l077",
-   "voice": "main",
-   "start": 352.79,
-   "end": 356.61,
-   "text": "Parling lets it run across him. Now he can see the whole pitch.",
-   "caption": "Parling lets it run across him. Now he can see the whole pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l078",
-   "voice": "main",
-   "start": 356.91,
-   "end": 360.11,
-   "text": "Skoglund pins Djalma Santos, and waits for the ball.",
-   "caption": "Skoglund pins Djalma Santos, and waits for the ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l079",
-   "voice": "main",
-   "start": 360.41,
-   "end": 363.43,
-   "text": "Gren looks up, and there is nobody in the middle.",
-   "caption": "Gren looks up, and there is nobody in the middle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l080",
    "voice": "second",
-   "start": 363.73,
-   "end": 368.24,
-   "text": "When Parling has it, everybody else starts to run. That tells you something.",
-   "caption": "When Parling has it, everybody else starts to run. That tells you something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l081",
-   "voice": "main",
-   "start": 370.23,
-   "end": 372.91,
-   "text": "Orlando chests it down and plays it simple.",
-   "caption": "Orlando chests it down and plays it simple.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l082",
-   "voice": "main",
-   "start": 373.21,
-   "end": 376.35,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l083",
-   "voice": "second",
-   "start": 376.65,
-   "end": 381.16,
-   "text": "Parling wins it, gives it, and goes to win it again. That is his whole job.",
-   "caption": "Parling wins it, gives it, and goes to win it again. That is his whole job.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l084",
-   "voice": "second",
-   "start": 384.08,
-   "end": 388.24,
+   "start": 375.31,
+   "end": 379.48,
    "text": "That is why you play with two up there. One goes short, one goes long.",
    "caption": "That is why you play with two up there. One goes short, one goes long.",
    "basis": "opinion"
   },
   {
-   "id": "l085",
+   "id": "l077",
    "voice": "second",
-   "start": 390.96,
-   "end": 394.33,
-   "text": "Watch the goalkeeper's position. He is almost a defender.",
-   "caption": "Watch the goalkeeper's position. He is almost a defender.",
+   "start": 382.19,
+   "end": 385.85,
+   "text": "That is a brave pass. If it goes wrong, everybody blames you.",
+   "caption": "That is a brave pass. If it goes wrong, everybody blames you.",
    "basis": "opinion"
   },
   {
-   "id": "l086",
+   "id": "l078",
+   "voice": "second",
+   "start": 387.46,
+   "end": 390.55,
+   "text": "You could not put a sheet of paper between these two.",
+   "caption": "You could not put a sheet of paper between these two.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l079",
+   "voice": "second",
+   "start": 393.45,
+   "end": 396.48,
+   "text": "There is a pass on there, and Zito has not seen it.",
+   "caption": "There is a pass on there, and Zito has not seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l080",
    "voice": "main",
    "start": 399.25,
-   "end": 404.43,
-   "text": "West Germany were the last team to try to stop Sweden. They lost by three goals to one.",
-   "caption": "West Germany were the last team to try to stop Sweden. They lost by three goals to one.",
+   "end": 404.09,
+   "text": "First match of this World Cup for Sweden, they beat Mexico by three goals to nil.",
+   "caption": "First match of this World Cup for Sweden, they beat Mexico by three goals to nil.",
    "basis": "sourced"
   },
   {
-   "id": "l087",
+   "id": "l081",
    "voice": "second",
-   "start": 408.2,
-   "end": 412.83,
-   "text": "They talk about forwards all week. It is the Brazilian midfield doing the work.",
-   "caption": "They talk about forwards all week. It is the Brazilian midfield doing the work.",
+   "start": 407.56,
+   "end": 411.05,
+   "text": "Gustavsson has kept Pele quiet up to now. That is not easy.",
+   "caption": "Gustavsson has kept Pele quiet up to now. That is not easy.",
    "basis": "opinion"
   },
   {
-   "id": "l088",
+   "id": "l082",
    "voice": "main",
    "start": 416.16,
    "end": 418.9,
@@ -1066,7 +1095,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l089",
+   "id": "l083",
    "voice": "main",
    "start": 419.65,
    "end": 422.95,
@@ -1075,7 +1104,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l090",
+   "id": "l084",
    "voice": "second",
    "start": 423.3,
    "end": 425.42,
@@ -1084,7 +1113,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l091",
+   "id": "l085",
    "voice": "main",
    "start": 425.77,
    "end": 430.16,
@@ -1093,7 +1122,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l092",
+   "id": "l086",
    "voice": "second",
    "start": 430.51,
    "end": 435.53,
@@ -1102,196 +1131,184 @@
    "basis": "opinion"
   },
   {
-   "id": "l093",
+   "id": "l087",
    "voice": "main",
-   "start": 438.91,
-   "end": 441.99,
-   "text": "Borjesson, number fifteen, on the ball for Sweden.",
-   "caption": "Borjesson, number fifteen, on the ball for Sweden.",
+   "start": 439.63,
+   "end": 442.88,
+   "text": "Bellini swaps it with Djalma Santos, and looks again.",
+   "caption": "Bellini swaps it with Djalma Santos, and looks again.",
    "basis": "simulated"
   },
   {
-   "id": "l094",
+   "id": "l088",
    "voice": "main",
-   "start": 442.29,
-   "end": 445.71,
-   "text": "Gren asks the question. Has Djalma Santos got an answer?",
-   "caption": "Gren asks the question. Has Djalma Santos got an answer?",
+   "start": 443.18,
+   "end": 445.35,
+   "text": "Didi to Zito, and out to the wing.",
+   "caption": "Didi to Zito, and out to the wing.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Didi",
+   "team": "BRA"
+  },
+  {
+   "id": "l089",
+   "voice": "main",
+   "start": 445.65,
+   "end": 447.59,
+   "text": "One pass too many from Brazil.",
+   "caption": "One pass too many from Brazil.",
    "basis": "simulated"
   },
   {
-   "id": "l095",
-   "voice": "main",
-   "start": 446.01,
-   "end": 449.43,
-   "text": "Well held up by Djalma Santos, until his friends arrive.",
-   "caption": "Well held up by Djalma Santos, until his friends arrive.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l096",
+   "id": "l090",
    "voice": "second",
-   "start": 450.94,
-   "end": 453.57,
-   "text": "Zito does not run much. He does not have to.",
-   "caption": "Zito does not run much. He does not have to.",
+   "start": 447.89,
+   "end": 451.84,
+   "text": "Sweden have to answer. Not in one minute, but they have to answer.",
+   "caption": "Sweden have to answer. Not in one minute, but they have to answer.",
    "basis": "opinion"
   },
   {
-   "id": "l097",
-   "voice": "main",
-   "start": 455.16,
-   "end": 456.7,
-   "text": "Zito slows it all down.",
-   "caption": "Zito slows it all down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 457.0,
-   "end": 459.17,
-   "text": "Zito to Didi, and out to the wing.",
-   "caption": "Zito to Didi, and out to the wing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l099",
-   "voice": "main",
-   "start": 459.47,
-   "end": 463.07,
-   "text": "Lovely football from Brazil, with nothing at the end of it.",
-   "caption": "Lovely football from Brazil, with nothing at the end of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l100",
+   "id": "l091",
    "voice": "second",
-   "start": 463.37,
-   "end": 467.02,
-   "text": "Brazil can choose when to run now. That is a nice place to be.",
-   "caption": "Brazil can choose when to run now. That is a nice place to be.",
+   "start": 453.38,
+   "end": 456.69,
+   "text": "Half of defending is talking. The other half is running.",
+   "caption": "Half of defending is talking. The other half is running.",
    "basis": "opinion"
   },
   {
-   "id": "l101",
+   "id": "l092",
    "voice": "second",
-   "start": 469.51,
-   "end": 471.97,
-   "text": "The noise has not stopped since that goal.",
-   "caption": "The noise has not stopped since that goal.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l102",
-   "voice": "second",
-   "start": 474.19,
-   "end": 478.59,
-   "text": "You can see it in how they pass. One goal, and everything feels different.",
-   "caption": "You can see it in how they pass. One goal, and everything feels different.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l103",
-   "voice": "second",
-   "start": 479.25,
-   "end": 484.05,
+   "start": 459.25,
+   "end": 464.05,
    "text": "Brazil have been this close before, in nineteen fifty, and it got away from them.",
    "caption": "Brazil have been this close before, in nineteen fifty, and it got away from them.",
    "basis": "sourced"
   },
   {
-   "id": "l104",
-   "voice": "main",
-   "start": 487.26,
-   "end": 488.86,
-   "text": "Hamrin speeds it all up.",
-   "caption": "Hamrin speeds it all up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 489.16,
-   "end": 491.34,
-   "text": "Didi slides across and pinches it.",
-   "caption": "Didi slides across and pinches it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l106",
+   "id": "l093",
    "voice": "second",
-   "start": 491.64,
-   "end": 495.75,
-   "text": "In the seat of George Raynor, I would want one more man in the middle.",
-   "caption": "In the seat of George Raynor, I would want one more man in the middle.",
+   "start": 467.11,
+   "end": 470.76,
+   "text": "A heavy ball and heavy boots. And still they can make it talk.",
+   "caption": "A heavy ball and heavy boots. And still they can make it talk.",
    "basis": "opinion"
   },
   {
-   "id": "l107",
-   "voice": "main",
-   "start": 498.31,
-   "end": 500.93,
-   "text": "Won back by Zito, and Brazil can go again.",
-   "caption": "Won back by Zito, and Brazil can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 501.23,
-   "end": 504.31,
-   "text": "Garrincha has stayed out wide, and now he gets it.",
-   "caption": "Garrincha has stayed out wide, and now he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
-   "voice": "main",
-   "start": 504.61,
-   "end": 507.29,
-   "text": "Gustavsson gets up early, and gets it away.",
-   "caption": "Gustavsson gets up early, and gets it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l110",
+   "id": "l094",
    "voice": "second",
-   "start": 510.06,
-   "end": 513.26,
+   "start": 473.58,
+   "end": 477.41,
+   "text": "Brazil have the goal, and now they can wait and hit on the break.",
+   "caption": "Brazil have the goal, and now they can wait and hit on the break.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l095",
+   "voice": "main",
+   "start": 478.82,
+   "end": 481.56,
+   "text": "Parling carries it at Zito, straight at him.",
+   "caption": "Parling carries it at Zito, straight at him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l096",
+   "voice": "main",
+   "start": 481.86,
+   "end": 485.23,
+   "text": "Not quite the weight on it, and Bellini says thank you.",
+   "caption": "Not quite the weight on it, and Bellini says thank you.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l097",
+   "voice": "second",
+   "start": 485.53,
+   "end": 488.15,
+   "text": "Sweden need more people in front of the ball.",
+   "caption": "Sweden need more people in front of the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l098",
+   "voice": "main",
+   "start": 490.26,
+   "end": 493.51,
+   "text": "Head up from Didi, and there is a runner. It is Vava.",
+   "caption": "Head up from Didi, and there is a runner. It is Vava.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l099",
+   "voice": "main",
+   "start": 493.81,
+   "end": 498.03,
+   "text": "There were three to choose from, and he picked the one who was marked.",
+   "caption": "There were three to choose from, and he picked the one who was marked.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l100",
+   "voice": "second",
+   "start": 498.33,
+   "end": 501.53,
    "text": "Sweden have not lost their heads. That is a good sign.",
    "caption": "Sweden have not lost their heads. That is a good sign.",
    "basis": "opinion"
   },
   {
-   "id": "l111",
+   "id": "l101",
    "voice": "second",
-   "start": 515.23,
-   "end": 517.86,
-   "text": "Sweden are still in this, all the way in it.",
-   "caption": "Sweden are still in this, all the way in it.",
+   "start": 503.74,
+   "end": 507.85,
+   "text": "In the seat of George Raynor, I would want one more man in the middle.",
+   "caption": "In the seat of George Raynor, I would want one more man in the middle.",
    "basis": "opinion"
   },
   {
-   "id": "l112",
+   "id": "l102",
    "voice": "main",
-   "start": 518.16,
-   "end": 521.07,
-   "text": "Svensson goes long this time, looking for Gren.",
-   "caption": "Svensson goes long this time, looking for Gren.",
+   "start": 509.25,
+   "end": 514.49,
+   "text": "Before today Brazil had played five matches here, with eleven goals for and two against.",
+   "caption": "Before today Brazil had played five matches here, with eleven goals for and two against.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l103",
+   "voice": "second",
+   "start": 517.88,
+   "end": 522.34,
+   "text": "When Hamrin has it, everybody else starts to run. That tells you something.",
+   "caption": "When Hamrin has it, everybody else starts to run. That tells you something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l104",
+   "voice": "main",
+   "start": 522.64,
+   "end": 525.66,
+   "text": "Sweden start again from the back, with Borjesson.",
+   "caption": "Sweden start again from the back, with Borjesson.",
    "basis": "simulated"
   },
   {
-   "id": "l113",
+   "id": "l105",
    "voice": "main",
-   "start": 521.37,
-   "end": 525.81,
-   "text": "Gren is on his own in there, and three Brazilian shirts come away with it.",
-   "caption": "Gren is on his own in there, and three Brazilian shirts come away with it.",
-   "basis": "simulated"
+   "start": 525.96,
+   "end": 527.45,
+   "text": "Zito picks his pocket.",
+   "caption": "Zito picks his pocket.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Zito",
+   "team": "BRA"
   },
   {
-   "id": "l114",
+   "id": "l106",
    "voice": "second",
    "start": 529.25,
    "end": 533.87,
@@ -1300,34 +1317,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l115",
+   "id": "l107",
+   "voice": "main",
+   "start": 536.4,
+   "end": 539.02,
+   "text": "Gilmar takes his time, then finds Orlando.",
+   "caption": "Gilmar takes his time, then finds Orlando.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Gilmar",
+   "team": "BRA"
+  },
+  {
+   "id": "l108",
+   "voice": "main",
+   "start": 539.32,
+   "end": 542.52,
+   "text": "And that is the end of that. Borjesson, up and away.",
+   "caption": "And that is the end of that. Borjesson, up and away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l109",
    "voice": "second",
-   "start": 536.88,
-   "end": 540.48,
-   "text": "One goal is never enough. You know that, and they know that.",
-   "caption": "One goal is never enough. You know that, and they know that.",
+   "start": 542.82,
+   "end": 545.27,
+   "text": "Sweden need the ball, and Brazil know it.",
+   "caption": "Sweden need the ball, and Brazil know it.",
    "basis": "opinion"
   },
   {
-   "id": "l116",
-   "voice": "main",
-   "start": 540.78,
-   "end": 543.86,
-   "text": "It is with Zito, wide on the right, near the line.",
-   "caption": "It is with Zito, wide on the right, near the line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l117",
-   "voice": "main",
-   "start": 544.16,
-   "end": 548.38,
-   "text": "There were three to choose from, and he picked the one who was marked.",
-   "caption": "There were three to choose from, and he picked the one who was marked.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l118",
+   "id": "l110",
    "voice": "main",
    "start": 549.55,
    "end": 553.65,
@@ -1336,7 +1356,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l119",
+   "id": "l111",
    "voice": "second",
    "start": 554.0,
    "end": 558.97,
@@ -1345,7 +1365,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l120",
+   "id": "l112",
    "voice": "main",
    "start": 560.52,
    "end": 563.32,
@@ -1354,178 +1374,194 @@
    "basis": "sourced"
   },
   {
-   "id": "l121",
+   "id": "l113",
+   "voice": "main",
+   "start": 565.76,
+   "end": 568.27,
+   "text": "Parling, and he waves everybody forward.",
+   "caption": "Parling, and he waves everybody forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l114",
+   "voice": "main",
+   "start": 568.57,
+   "end": 572.16,
+   "text": "Parling takes it on the run, and does not break his stride.",
+   "caption": "Parling takes it on the run, and does not break his stride.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l115",
+   "voice": "main",
+   "start": 572.46,
+   "end": 575.71,
+   "text": "Turned away by Djalma Santos, and Brazil can breathe.",
+   "caption": "Turned away by Djalma Santos, and Brazil can breathe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l116",
+   "voice": "main",
+   "start": 577.95,
+   "end": 581.25,
+   "text": "Brazil have got Sweden running towards their own goal.",
+   "caption": "Brazil have got Sweden running towards their own goal.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l117",
+   "voice": "main",
+   "start": 581.55,
+   "end": 584.01,
+   "text": "He runs into a crowd of Swedish shirts.",
+   "caption": "He runs into a crowd of Swedish shirts.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l118",
    "voice": "second",
-   "start": 567.21,
-   "end": 572.06,
+   "start": 584.31,
+   "end": 587.85,
+   "text": "Sweden have left one side open, and I am not sure they know.",
+   "caption": "Sweden have left one side open, and I am not sure they know.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l119",
+   "voice": "main",
+   "start": 593.97,
+   "end": 600.4,
+   "text": "At a penalty, the goalkeeper has to stand on his line, and he may not move his feet until the ball is kicked.",
+   "caption": "At a penalty, the goalkeeper has to stand on his line, and he may not move his feet until the ball is kicked.",
+   "basis": "sourced",
+   "law": "penalty_keeper_still"
+  },
+  {
+   "id": "l120",
+   "voice": "second",
+   "start": 602.8,
+   "end": 607.66,
    "text": "It is a dangerous lead, one goal. You do not know whether to attack or to hold on.",
    "caption": "It is a dangerous lead, one goal. You do not know whether to attack or to hold on.",
    "basis": "opinion"
   },
   {
+   "id": "l121",
+   "voice": "main",
+   "start": 607.96,
+   "end": 611.1,
+   "text": "Collected by Gustavsson, just outside his own area.",
+   "caption": "Collected by Gustavsson, just outside his own area.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Gustavsson",
+   "team": "SWE"
+  },
+  {
    "id": "l122",
    "voice": "main",
-   "start": 574.54,
-   "end": 576.88,
-   "text": "Gustavsson to Axbom, no hurry at all.",
-   "caption": "Gustavsson to Axbom, no hurry at all.",
-   "basis": "simulated"
+   "start": 611.4,
+   "end": 614.7,
+   "text": "Simonsson looks up, and there is nobody in the middle.",
+   "caption": "Simonsson looks up, and there is nobody in the middle.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Simonsson",
+   "team": "SWE"
   },
   {
    "id": "l123",
    "voice": "main",
-   "start": 577.18,
-   "end": 580.04,
-   "text": "Parling is going to try to do this on his own.",
-   "caption": "Parling is going to try to do this on his own.",
-   "basis": "simulated"
+   "start": 616.24,
+   "end": 619.43,
+   "text": "Gilmar comes to the edge of his area and gathers it.",
+   "caption": "Gilmar comes to the edge of his area and gathers it.",
+   "basis": "simulated",
+   "skill": "gk_catch_low",
+   "player": "Gilmar",
+   "team": "BRA"
   },
   {
    "id": "l124",
    "voice": "main",
-   "start": 580.34,
-   "end": 584.04,
-   "text": "Not quite the weight on it, and Nilton Santos says thank you.",
-   "caption": "Not quite the weight on it, and Nilton Santos says thank you.",
+   "start": 619.73,
+   "end": 622.59,
+   "text": "Sweden mop it up, and Gustavsson walks it out.",
+   "caption": "Sweden mop it up, and Gustavsson walks it out.",
    "basis": "simulated"
   },
   {
    "id": "l125",
    "voice": "second",
-   "start": 584.34,
-   "end": 586.8,
-   "text": "Sweden need the ball, and Brazil know it.",
-   "caption": "Sweden need the ball, and Brazil know it.",
+   "start": 622.89,
+   "end": 625.51,
+   "text": "Sweden are still in this, all the way in it.",
+   "caption": "Sweden are still in this, all the way in it.",
    "basis": "opinion"
   },
   {
    "id": "l126",
    "voice": "main",
-   "start": 593.97,
-   "end": 598.58,
-   "text": "Brazil opened this tournament with a win over Austria, by three goals to nil.",
-   "caption": "Brazil opened this tournament with a win over Austria, by three goals to nil.",
-   "basis": "sourced"
+   "start": 627.07,
+   "end": 630.83,
+   "text": "Sweden squeeze up, and Bergmark wins it near the halfway line.",
+   "caption": "Sweden squeeze up, and Bergmark wins it near the halfway line.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Bergmark",
+   "team": "SWE"
   },
   {
    "id": "l127",
    "voice": "main",
-   "start": 601.84,
-   "end": 604.52,
-   "text": "Gilmar drops it on the toe of Didi. Lovely.",
-   "caption": "Gilmar drops it on the toe of Didi. Lovely.",
+   "start": 631.13,
+   "end": 633.93,
+   "text": "Gren has stayed out wide, and now he gets it.",
+   "caption": "Gren has stayed out wide, and now he gets it.",
    "basis": "simulated"
   },
   {
    "id": "l128",
    "voice": "main",
-   "start": 604.82,
-   "end": 607.9,
-   "text": "Zagallo comes across, and takes Bergmark with him.",
-   "caption": "Zagallo comes across, and takes Bergmark with him.",
-   "basis": "simulated"
+   "start": 634.23,
+   "end": 637.19,
+   "text": "Brazil have it now, and Didi is asking for calm.",
+   "caption": "Brazil have it now, and Didi is asking for calm.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Didi",
+   "team": "BRA"
   },
   {
    "id": "l129",
-   "voice": "main",
-   "start": 608.2,
-   "end": 611.28,
-   "text": "Sweden have it now, and Hamrin is asking for calm.",
-   "caption": "Sweden have it now, and Hamrin is asking for calm.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 638.51,
+   "end": 642.05,
+   "text": "They are not leaving Vava alone again. Two men, every time.",
+   "caption": "They are not leaving Vava alone again. Two men, every time.",
+   "basis": "opinion"
   },
   {
    "id": "l130",
    "voice": "second",
-   "start": 612.89,
-   "end": 615.46,
-   "text": "Sweden do not need to panic. There is time.",
-   "caption": "Sweden do not need to panic. There is time.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l131",
-   "voice": "main",
-   "start": 618.55,
-   "end": 620.72,
-   "text": "Now Sweden build, through Parling.",
-   "caption": "Now Sweden build, through Parling.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l132",
-   "voice": "main",
-   "start": 621.02,
-   "end": 623.24,
-   "text": "Skoglund takes it on the half turn.",
-   "caption": "Skoglund takes it on the half turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 623.54,
-   "end": 626.74,
-   "text": "It fizzles out, and Sweden have to come back for it.",
-   "caption": "It fizzles out, and Sweden have to come back for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l134",
-   "voice": "second",
-   "start": 627.04,
-   "end": 631.04,
-   "text": "This is the part of the match where your legs start asking questions.",
-   "caption": "This is the part of the match where your legs start asking questions.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l135",
-   "voice": "second",
-   "start": 633.97,
-   "end": 636.88,
-   "text": "Ten goals in five matches for Sweden before today.",
-   "caption": "Ten goals in five matches for Sweden before today.",
+   "start": 643.97,
+   "end": 648.88,
+   "text": "In the quarter-final it was the Soviet Union, and Sweden won it by two goals to nil.",
+   "caption": "In the quarter-final it was the Soviet Union, and Sweden won it by two goals to nil.",
    "basis": "sourced"
   },
   {
-   "id": "l136",
-   "voice": "main",
-   "start": 640.51,
-   "end": 645.01,
-   "text": "Nilton Santos has all the time he wants, and all the pitch in front of him.",
-   "caption": "Nilton Santos has all the time he wants, and all the pitch in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l137",
-   "voice": "main",
-   "start": 645.31,
-   "end": 647.99,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l138",
+   "id": "l131",
    "voice": "second",
-   "start": 648.29,
-   "end": 651.83,
-   "text": "Didi is pointing where he wants it. He is the boss in there.",
-   "caption": "Didi is pointing where he wants it. He is the boss in there.",
+   "start": 651.36,
+   "end": 655.36,
+   "text": "The distances are too big. Zito and Vava are in different postcodes.",
+   "caption": "The distances are too big. Zito and Vava are in different postcodes.",
    "basis": "opinion"
   },
   {
-   "id": "l139",
-   "voice": "second",
-   "start": 653.39,
-   "end": 657.04,
-   "text": "Watch the space behind Bellini. That is where I would play it.",
-   "caption": "Watch the space behind Bellini. That is where I would play it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l140",
+   "id": "l132",
    "voice": "main",
    "start": 659.74,
    "end": 663.62,
@@ -1534,7 +1570,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l141",
+   "id": "l133",
    "voice": "main",
    "start": 664.37,
    "end": 667.73,
@@ -1543,7 +1579,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l142",
+   "id": "l134",
    "voice": "second",
    "start": 668.08,
    "end": 672.88,
@@ -1552,7 +1588,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l143",
+   "id": "l135",
    "voice": "main",
    "start": 673.23,
    "end": 675.51,
@@ -1561,7 +1597,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l144",
+   "id": "l136",
    "voice": "main",
    "start": 675.86,
    "end": 680.08,
@@ -1570,7 +1606,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l145",
+   "id": "l137",
    "voice": "second",
    "start": 680.43,
    "end": 684.94,
@@ -1579,97 +1615,76 @@
    "basis": "opinion"
   },
   {
-   "id": "l146",
-   "voice": "main",
-   "start": 687.97,
-   "end": 690.71,
-   "text": "Sweden have it, and Hamrin wants it to feet.",
-   "caption": "Sweden have it, and Hamrin wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l147",
-   "voice": "main",
-   "start": 691.01,
-   "end": 693.8,
-   "text": "Bellini wins the header, and he wins it well.",
-   "caption": "Bellini wins the header, and he wins it well.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l148",
+   "id": "l138",
    "voice": "second",
-   "start": 694.1,
-   "end": 697.93,
-   "text": "Brazil can take a few more risks now, and that makes them better.",
-   "caption": "Brazil can take a few more risks now, and that makes them better.",
+   "start": 688.79,
+   "end": 692.96,
+   "text": "Garrincha is not getting much service. He may have to come and find it.",
+   "caption": "Garrincha is not getting much service. He may have to come and find it.",
    "basis": "opinion"
   },
   {
-   "id": "l149",
+   "id": "l139",
    "voice": "second",
-   "start": 700.02,
-   "end": 703.96,
-   "text": "Sweden have to answer. Not in one minute, but they have to answer.",
-   "caption": "Sweden have to answer. Not in one minute, but they have to answer.",
+   "start": 694.99,
+   "end": 697.45,
+   "text": "The noise has not stopped since that goal.",
+   "caption": "The noise has not stopped since that goal.",
    "basis": "opinion"
   },
   {
-   "id": "l150",
-   "voice": "second",
-   "start": 706.95,
-   "end": 711.98,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Hamrin working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Hamrin working.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l151",
+   "id": "l140",
    "voice": "main",
-   "start": 713.97,
-   "end": 717.67,
-   "text": "Two teams, and not one defeat between them at this World Cup.",
-   "caption": "Two teams, and not one defeat between them at this World Cup.",
+   "start": 703.97,
+   "end": 708.3,
+   "text": "In the quarter-final it was Wales, and Brazil won it by one goal to nil.",
+   "caption": "In the quarter-final it was Wales, and Brazil won it by one goal to nil.",
    "basis": "sourced"
   },
   {
-   "id": "l152",
+   "id": "l141",
    "voice": "main",
-   "start": 720.18,
-   "end": 722.8,
-   "text": "Up in the air, and Zito gets above Hamrin.",
-   "caption": "Up in the air, and Zito gets above Hamrin.",
+   "start": 712.67,
+   "end": 715.52,
+   "text": "Didi asks for it, and Bellini gives it to him.",
+   "caption": "Didi asks for it, and Bellini gives it to him.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Didi",
+   "team": "BRA"
+  },
+  {
+   "id": "l142",
+   "voice": "main",
+   "start": 715.82,
+   "end": 719.64,
+   "text": "Pele goes both ways with his body, and Gustavsson has to guess.",
+   "caption": "Pele goes both ways with his body, and Gustavsson has to guess.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Pele",
+   "team": "BRA"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 719.94,
+   "end": 723.08,
+   "text": "A yard too heavy, and the chance to attack is gone.",
+   "caption": "A yard too heavy, and the chance to attack is gone.",
    "basis": "simulated"
   },
   {
-   "id": "l153",
-   "voice": "main",
-   "start": 723.1,
-   "end": 726.01,
-   "text": "Zagallo drifts inside and nobody goes with him.",
-   "caption": "Zagallo drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 726.31,
-   "end": 728.14,
-   "text": "Hamrin nicks it off his toe.",
-   "caption": "Hamrin nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
+   "id": "l144",
    "voice": "second",
-   "start": 728.44,
-   "end": 732.1,
-   "text": "Didi saw it. Good players see it. The very good ones play it.",
-   "caption": "Didi saw it. Good players see it. The very good ones play it.",
+   "start": 725.27,
+   "end": 728.29,
+   "text": "Brazil look a different team with a goal in the bag.",
+   "caption": "Brazil look a different team with a goal in the bag.",
    "basis": "opinion"
   },
   {
-   "id": "l156",
+   "id": "l145",
    "voice": "main",
    "start": 733.97,
    "end": 739.77,
@@ -1678,79 +1693,91 @@
    "basis": "sourced"
   },
   {
-   "id": "l157",
+   "id": "l146",
    "voice": "second",
-   "start": 743.44,
-   "end": 747.15,
-   "text": "The space is on the far side. Sweden have not looked there yet.",
-   "caption": "The space is on the far side. Sweden have not looked there yet.",
+   "start": 743.88,
+   "end": 745.71,
+   "text": "Brazil do not mind this at all.",
+   "caption": "Brazil do not mind this at all.",
    "basis": "opinion"
   },
   {
-   "id": "l158",
+   "id": "l147",
    "voice": "main",
-   "start": 748.71,
-   "end": 751.79,
-   "text": "Gustavsson stretches, reaches it, and keeps it in.",
-   "caption": "Gustavsson stretches, reaches it, and keeps it in.",
+   "start": 746.01,
+   "end": 749.09,
+   "text": "Svensson throws it, flat and quick, to Gustavsson.",
+   "caption": "Svensson throws it, flat and quick, to Gustavsson.",
    "basis": "simulated"
   },
   {
-   "id": "l159",
+   "id": "l148",
    "voice": "main",
-   "start": 752.09,
-   "end": 754.94,
-   "text": "That is where Liedholm wanted it a second ago.",
-   "caption": "That is where Liedholm wanted it a second ago.",
+   "start": 749.39,
+   "end": 752.36,
+   "text": "Almost. Zito got the very end of his boot to it.",
+   "caption": "Almost. Zito got the very end of his boot to it.",
    "basis": "simulated"
   },
   {
-   "id": "l160",
+   "id": "l149",
    "voice": "second",
-   "start": 755.24,
-   "end": 757.92,
-   "text": "Sweden are getting closer together. It helps.",
-   "caption": "Sweden are getting closer together. It helps.",
+   "start": 753.67,
+   "end": 757.33,
+   "text": "Brazil can choose when to run now. That is a nice place to be.",
+   "caption": "Brazil can choose when to run now. That is a nice place to be.",
    "basis": "opinion"
   },
   {
-   "id": "l161",
+   "id": "l150",
    "voice": "second",
-   "start": 759.78,
-   "end": 763.89,
-   "text": "I like how Zito always knows where he is going before the ball arrives.",
-   "caption": "I like how Zito always knows where he is going before the ball arrives.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l162",
-   "voice": "second",
-   "start": 765.45,
-   "end": 768.48,
-   "text": "Bergmark has got two jobs there, and only two legs.",
-   "caption": "Bergmark has got two jobs there, and only two legs.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l163",
-   "voice": "second",
-   "start": 773.97,
-   "end": 778.88,
-   "text": "In the quarter-final it was the Soviet Union, and Sweden won it by two goals to nil.",
-   "caption": "In the quarter-final it was the Soviet Union, and Sweden won it by two goals to nil.",
+   "start": 763.97,
+   "end": 766.88,
+   "text": "Ten goals in five matches for Sweden before today.",
+   "caption": "Ten goals in five matches for Sweden before today.",
    "basis": "sourced"
   },
   {
-   "id": "l164",
+   "id": "l151",
    "voice": "second",
-   "start": 781.57,
-   "end": 785.28,
-   "text": "Brazil go left, right, left, like a man looking for his keys.",
-   "caption": "Brazil go left, right, left, like a man looking for his keys.",
+   "start": 769.85,
+   "end": 773.68,
+   "text": "Brazil can take a few more risks now, and that makes them better.",
+   "caption": "Brazil can take a few more risks now, and that makes them better.",
    "basis": "opinion"
   },
   {
-   "id": "l165",
+   "id": "l152",
+   "voice": "main",
+   "start": 776.48,
+   "end": 779.56,
+   "text": "Gilmar goes long this time, looking for Garrincha.",
+   "caption": "Gilmar goes long this time, looking for Garrincha.",
+   "basis": "simulated",
+   "skill": "gk_punt",
+   "player": "Gilmar",
+   "team": "BRA"
+  },
+  {
+   "id": "l153",
+   "voice": "main",
+   "start": 779.86,
+   "end": 782.89,
+   "text": "Garrincha drops off the front, and Didi sees him.",
+   "caption": "Garrincha drops off the front, and Didi sees him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l154",
+   "voice": "main",
+   "start": 783.19,
+   "end": 785.19,
+   "text": "Garrincha against two. Two win.",
+   "caption": "Garrincha against two. Two win.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l155",
    "voice": "main",
    "start": 790.37,
    "end": 793.62,
@@ -1759,7 +1786,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l166",
+   "id": "l156",
    "voice": "main",
    "start": 794.37,
    "end": 797.5,
@@ -1768,7 +1795,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l167",
+   "id": "l157",
    "voice": "second",
    "start": 797.85,
    "end": 801.34,
@@ -1777,7 +1804,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l168",
+   "id": "l158",
    "voice": "main",
    "start": 801.69,
    "end": 806.19,
@@ -1786,7 +1813,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l169",
+   "id": "l159",
    "voice": "second",
    "start": 806.54,
    "end": 810.77,
@@ -1795,205 +1822,204 @@
    "basis": "opinion"
   },
   {
-   "id": "l170",
+   "id": "l160",
    "voice": "second",
-   "start": 813.77,
-   "end": 816.68,
-   "text": "No substitutes. If you are tired, you are tired.",
-   "caption": "No substitutes. If you are tired, you are tired.",
+   "start": 814.72,
+   "end": 818.89,
+   "text": "Give Liedholm half a yard, and you know what happens. We have seen it.",
+   "caption": "Give Liedholm half a yard, and you know what happens. We have seen it.",
    "basis": "opinion"
   },
   {
-   "id": "l171",
+   "id": "l161",
    "voice": "main",
-   "start": 816.98,
-   "end": 820.0,
-   "text": "Orlando goes past Skoglund as if he is not there.",
-   "caption": "Orlando goes past Skoglund as if he is not there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l172",
-   "voice": "main",
-   "start": 820.3,
-   "end": 822.53,
-   "text": "But Bergmark reads it and steps in.",
-   "caption": "But Bergmark reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l173",
-   "voice": "main",
-   "start": 825.26,
-   "end": 828.45,
-   "text": "Borjesson swaps it with Gustavsson, and looks again.",
-   "caption": "Borjesson swaps it with Gustavsson, and looks again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l174",
-   "voice": "main",
-   "start": 828.75,
-   "end": 831.04,
-   "text": "One-two between Hamrin and Liedholm.",
-   "caption": "One-two between Hamrin and Liedholm.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l175",
-   "voice": "main",
-   "start": 831.34,
-   "end": 834.08,
-   "text": "Zito throws a leg at it, and that is enough.",
-   "caption": "Zito throws a leg at it, and that is enough.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l176",
-   "voice": "second",
-   "start": 836.77,
-   "end": 840.54,
-   "text": "Sweden have to throw bodies forward. What have they got to lose?",
-   "caption": "Sweden have to throw bodies forward. What have they got to lose?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l177",
-   "voice": "main",
-   "start": 840.84,
-   "end": 843.46,
-   "text": "Bellini, on the ball, inside his own half.",
-   "caption": "Bellini, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l178",
-   "voice": "main",
-   "start": 843.76,
-   "end": 846.84,
-   "text": "Hamrin arrives like a train, and he gets the ball.",
-   "caption": "Hamrin arrives like a train, and he gets the ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l179",
-   "voice": "second",
-   "start": 848.39,
-   "end": 851.19,
-   "text": "Sweden need two. So they need one very quickly.",
-   "caption": "Sweden need two. So they need one very quickly.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l180",
-   "voice": "main",
-   "start": 853.97,
-   "end": 858.3,
-   "text": "In the quarter-final it was Wales, and Brazil won it by one goal to nil.",
-   "caption": "In the quarter-final it was Wales, and Brazil won it by one goal to nil.",
+   "start": 823.97,
+   "end": 827.67,
+   "text": "Two teams, and not one defeat between them at this World Cup.",
+   "caption": "Two teams, and not one defeat between them at this World Cup.",
    "basis": "sourced"
   },
   {
-   "id": "l181",
+   "id": "l162",
+   "voice": "second",
+   "start": 830.84,
+   "end": 835.01,
+   "text": "In the seat of Vicente Feola, I would be quite pleased with that shape.",
+   "caption": "In the seat of Vicente Feola, I would be quite pleased with that shape.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l163",
    "voice": "main",
-   "start": 861.42,
-   "end": 864.67,
-   "text": "Hamrin lifts it over Zito, and Simonsson is after it.",
-   "caption": "Hamrin lifts it over Zito, and Simonsson is after it.",
+   "start": 835.31,
+   "end": 838.11,
+   "text": "Gustavsson heads it on, Hamrin runs after it.",
+   "caption": "Gustavsson heads it on, Hamrin runs after it.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Gustavsson",
+   "team": "SWE"
+  },
+  {
+   "id": "l164",
+   "voice": "main",
+   "start": 838.41,
+   "end": 841.37,
+   "text": "Didi arrives like a train, and he gets the ball.",
+   "caption": "Didi arrives like a train, and he gets the ball.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Didi",
+   "team": "BRA"
+  },
+  {
+   "id": "l165",
+   "voice": "second",
+   "start": 843.27,
+   "end": 846.01,
+   "text": "The clock is the best defender Brazil have got.",
+   "caption": "The clock is the best defender Brazil have got.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l166",
+   "voice": "main",
+   "start": 846.31,
+   "end": 848.99,
+   "text": "A simple ball from Nilton Santos into Zito.",
+   "caption": "A simple ball from Nilton Santos into Zito.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Nilton Santos",
+   "team": "BRA"
+  },
+  {
+   "id": "l167",
+   "voice": "main",
+   "start": 849.29,
+   "end": 851.86,
+   "text": "Hamrin was there again. He is everywhere.",
+   "caption": "Hamrin was there again. He is everywhere.",
    "basis": "simulated"
   },
   {
-   "id": "l182",
+   "id": "l168",
    "voice": "main",
-   "start": 864.97,
-   "end": 869.98,
+   "start": 854.08,
+   "end": 856.7,
+   "text": "It is with Parling, over on the left side.",
+   "caption": "It is with Parling, over on the left side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l169",
+   "voice": "main",
+   "start": 857.0,
+   "end": 858.72,
+   "text": "Hamrin floats one forward.",
+   "caption": "Hamrin floats one forward.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Hamrin",
+   "team": "SWE"
+  },
+  {
+   "id": "l170",
+   "voice": "main",
+   "start": 859.02,
+   "end": 864.03,
    "text": "He tries to walk it through Nilton Santos. You do not walk it through Nilton Santos.",
    "caption": "He tries to walk it through Nilton Santos. You do not walk it through Nilton Santos.",
    "basis": "simulated"
   },
   {
-   "id": "l183",
+   "id": "l171",
    "voice": "second",
-   "start": 870.28,
-   "end": 873.08,
-   "text": "Borjesson is playing as a forward now. Why not?",
-   "caption": "Borjesson is playing as a forward now. Why not?",
+   "start": 864.33,
+   "end": 868.44,
+   "text": "Liedholm has his goal, and he is playing like a man who wants another.",
+   "caption": "Liedholm has his goal, and he is playing like a man who wants another.",
    "basis": "opinion"
   },
   {
-   "id": "l184",
-   "voice": "main",
-   "start": 875.2,
-   "end": 878.34,
-   "text": "Gilmar throws it, flat and quick, to Nilton Santos.",
-   "caption": "Gilmar throws it, flat and quick, to Nilton Santos.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l185",
-   "voice": "main",
-   "start": 878.64,
-   "end": 881.38,
-   "text": "Zito waits, and waits, and slips it to Vava.",
-   "caption": "Zito waits, and waits, and slips it to Vava.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l186",
-   "voice": "main",
-   "start": 881.68,
-   "end": 885.78,
-   "text": "He cannot find a way through, and Brazil turn round and start again.",
-   "caption": "He cannot find a way through, and Brazil turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l187",
+   "id": "l172",
    "voice": "second",
-   "start": 886.08,
-   "end": 889.57,
-   "text": "Brazil will keep it in the corner all night if you let them.",
-   "caption": "Brazil will keep it in the corner all night if you let them.",
+   "start": 873.97,
+   "end": 880.08,
+   "text": "To be onside you need two opponents between you and the goal line. The goalkeeper is usually one of them.",
+   "caption": "To be onside you need two opponents between you and the goal line. The goalkeeper is usually one of them.",
+   "basis": "sourced",
+   "law": "offside_two"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 883.73,
+   "end": 886.35,
+   "text": "Orlando, on the ball, inside his own half.",
+   "caption": "Orlando, on the ball, inside his own half.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l174",
+   "voice": "main",
+   "start": 886.65,
+   "end": 889.68,
+   "text": "A dummy from Didi, and Hamrin goes the wrong way.",
+   "caption": "A dummy from Didi, and Hamrin goes the wrong way.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l175",
+   "voice": "main",
+   "start": 889.98,
+   "end": 893.17,
+   "text": "Axbom stays on his feet, and that is why he wins it.",
+   "caption": "Axbom stays on his feet, and that is why he wins it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Axbom",
+   "team": "SWE"
+  },
+  {
+   "id": "l176",
+   "voice": "main",
+   "start": 896.13,
+   "end": 898.69,
+   "text": "He finds Liedholm, with his back to goal.",
+   "caption": "He finds Liedholm, with his back to goal.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l177",
+   "voice": "main",
+   "start": 898.99,
+   "end": 901.39,
+   "text": "Not this time. Zito gets back in time.",
+   "caption": "Not this time. Zito gets back in time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l178",
+   "voice": "second",
+   "start": 901.69,
+   "end": 904.61,
+   "text": "Sweden are running out of time, and they know it.",
+   "caption": "Sweden are running out of time, and they know it.",
    "basis": "opinion"
   },
   {
-   "id": "l188",
-   "voice": "main",
-   "start": 891.53,
-   "end": 895.52,
-   "text": "Parling with his back to play. He turns, and he is away from Zito.",
-   "caption": "Parling with his back to play. He turns, and he is away from Zito.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 895.82,
-   "end": 898.62,
-   "text": "Liedholm comes short, lays it off to Parling.",
-   "caption": "Liedholm comes short, lays it off to Parling.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l190",
-   "voice": "main",
-   "start": 898.92,
-   "end": 901.37,
-   "text": "Zito was there again. He is everywhere.",
-   "caption": "Zito was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l191",
+   "id": "l179",
    "voice": "second",
-   "start": 902.84,
-   "end": 905.93,
-   "text": "Every pass sideways is a few more seconds for Brazil.",
-   "caption": "Every pass sideways is a few more seconds for Brazil.",
+   "start": 906.51,
+   "end": 910.28,
+   "text": "Sweden have to throw bodies forward. What have they got to lose?",
+   "caption": "Sweden have to throw bodies forward. What have they got to lose?",
    "basis": "opinion"
   },
   {
-   "id": "l192",
+   "id": "l180",
    "voice": "main",
    "start": 911.62,
    "end": 913.62,
@@ -2002,7 +2028,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l181",
    "voice": "main",
    "start": 914.37,
    "end": 916.6,
@@ -2011,7 +2037,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l194",
+   "id": "l182",
    "voice": "second",
    "start": 916.95,
    "end": 919.86,
@@ -2020,7 +2046,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l195",
+   "id": "l183",
    "voice": "main",
    "start": 920.21,
    "end": 924.59,
@@ -2029,7 +2055,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l196",
+   "id": "l184",
    "voice": "second",
    "start": 924.94,
    "end": 928.43,
@@ -2038,178 +2064,180 @@
    "basis": "opinion"
   },
   {
-   "id": "l197",
+   "id": "l185",
    "voice": "second",
    "start": 933.97,
-   "end": 938.42,
-   "text": "Sweden opened this tournament with a win over Mexico, by three goals to nil.",
-   "caption": "Sweden opened this tournament with a win over Mexico, by three goals to nil.",
+   "end": 937.85,
+   "text": "Sweden beat West Germany in the semi-final, by three goals to one.",
+   "caption": "Sweden beat West Germany in the semi-final, by three goals to one.",
    "basis": "sourced"
   },
   {
-   "id": "l198",
+   "id": "l186",
    "voice": "second",
    "start": 941.57,
-   "end": 944.25,
-   "text": "Look at Brazil now. Everybody wants the ball.",
-   "caption": "Look at Brazil now. Everybody wants the ball.",
+   "end": 943.97,
+   "text": "Brazil are in no hurry over anything now.",
+   "caption": "Brazil are in no hurry over anything now.",
    "basis": "opinion"
   },
   {
-   "id": "l199",
+   "id": "l187",
    "voice": "main",
-   "start": 945.73,
-   "end": 948.07,
-   "text": "Didi, and he waves everybody forward.",
-   "caption": "Didi, and he waves everybody forward.",
+   "start": 944.27,
+   "end": 945.81,
+   "text": "Zito slows it all down.",
+   "caption": "Zito slows it all down.",
    "basis": "simulated"
   },
   {
-   "id": "l200",
+   "id": "l188",
    "voice": "main",
-   "start": 948.37,
-   "end": 951.11,
-   "text": "The gap was there. It is not there any more.",
-   "caption": "The gap was there. It is not there any more.",
+   "start": 946.11,
+   "end": 949.36,
+   "text": "That one is for nobody. It rolls all the way through.",
+   "caption": "That one is for nobody. It rolls all the way through.",
    "basis": "simulated"
   },
   {
-   "id": "l201",
+   "id": "l189",
+   "voice": "main",
+   "start": 951.18,
+   "end": 953.3,
+   "text": "Now Sweden build, through Hamrin.",
+   "caption": "Now Sweden build, through Hamrin.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l190",
+   "voice": "main",
+   "start": 953.6,
+   "end": 956.91,
+   "text": "Up to Simonsson, who is all on his own for the moment.",
+   "caption": "Up to Simonsson, who is all on his own for the moment.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l191",
+   "voice": "main",
+   "start": 957.21,
+   "end": 958.35,
+   "text": "Out for a throw.",
+   "caption": "Out for a throw.",
+   "basis": "simulated",
+   "skill": "throw_in"
+  },
+  {
+   "id": "l192",
    "voice": "second",
-   "start": 951.41,
-   "end": 955.18,
+   "start": 958.65,
+   "end": 963.23,
+   "text": "Djalma Santos has his sleeves up. Nothing is going past him if he can help it.",
+   "caption": "Djalma Santos has his sleeves up. Nothing is going past him if he can help it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l193",
+   "voice": "second",
+   "start": 965.65,
+   "end": 969.42,
    "text": "Ask anyone on the pitch, they all know exactly how long is left.",
    "caption": "Ask anyone on the pitch, they all know exactly how long is left.",
    "basis": "opinion"
   },
   {
+   "id": "l194",
+   "voice": "main",
+   "start": 972.44,
+   "end": 976.09,
+   "text": "Zito bends one round the corner, into the path of Garrincha.",
+   "caption": "Zito bends one round the corner, into the path of Garrincha.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Zito",
+   "team": "BRA"
+  },
+  {
+   "id": "l195",
+   "voice": "main",
+   "start": 976.39,
+   "end": 979.13,
+   "text": "The gap was there. It is not there any more.",
+   "caption": "The gap was there. It is not there any more.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l196",
+   "voice": "second",
+   "start": 979.43,
+   "end": 982.57,
+   "text": "Sweden need something special, and they need it soon.",
+   "caption": "Sweden need something special, and they need it soon.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l197",
+   "voice": "second",
+   "start": 984.67,
+   "end": 988.61,
+   "text": "The Brazilian fans are looking at their watches more than the pitch.",
+   "caption": "The Brazilian fans are looking at their watches more than the pitch.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l198",
+   "voice": "main",
+   "start": 988.91,
+   "end": 991.48,
+   "text": "Here come Sweden. Parling leads them out.",
+   "caption": "Here come Sweden. Parling leads them out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l199",
+   "voice": "main",
+   "start": 991.78,
+   "end": 994.86,
+   "text": "Zito blocks the pass, and it spins away to nobody.",
+   "caption": "Zito blocks the pass, and it spins away to nobody.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l200",
+   "voice": "main",
+   "start": 996.53,
+   "end": 999.33,
+   "text": "Didi calls for it early, and Bellini listens.",
+   "caption": "Didi calls for it early, and Bellini listens.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l201",
+   "voice": "main",
+   "start": 999.63,
+   "end": 1002.54,
+   "text": "Didi waits, and waits, and slips it to Zagallo.",
+   "caption": "Didi waits, and waits, and slips it to Zagallo.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Didi",
+   "team": "BRA"
+  },
+  {
    "id": "l202",
    "voice": "main",
-   "start": 957.79,
-   "end": 960.19,
-   "text": "Now Gustavsson fancies a walk with it.",
-   "caption": "Now Gustavsson fancies a walk with it.",
-   "basis": "simulated"
+   "start": 1002.84,
+   "end": 1005.97,
+   "text": "Well held up by Bergmark, until his friends arrive.",
+   "caption": "Well held up by Bergmark, until his friends arrive.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Bergmark",
+   "team": "SWE"
   },
   {
    "id": "l203",
-   "voice": "main",
-   "start": 960.49,
-   "end": 963.11,
-   "text": "He slides it into Gren, between the lines.",
-   "caption": "He slides it into Gren, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l204",
-   "voice": "main",
-   "start": 963.41,
-   "end": 964.9,
-   "text": "Bellini heads it away.",
-   "caption": "Bellini heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l205",
-   "voice": "second",
-   "start": 965.2,
-   "end": 967.89,
-   "text": "Every clearance is worth a goal to Brazil now.",
-   "caption": "Every clearance is worth a goal to Brazil now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l206",
-   "voice": "main",
-   "start": 970.5,
-   "end": 972.05,
-   "text": "Pele takes on Bergmark.",
-   "caption": "Pele takes on Bergmark.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l207",
-   "voice": "main",
-   "start": 972.35,
-   "end": 975.09,
-   "text": "Bergmark is strong, and he shepherds it out.",
-   "caption": "Bergmark is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l208",
-   "voice": "second",
-   "start": 975.39,
-   "end": 978.76,
-   "text": "Brazil play as if they have all afternoon to find the gap.",
-   "caption": "Brazil play as if they have all afternoon to find the gap.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l209",
-   "voice": "main",
-   "start": 980.43,
-   "end": 984.08,
-   "text": "Parling goes himself, he has a lot of grass in front of him.",
-   "caption": "Parling goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l210",
-   "voice": "main",
-   "start": 984.38,
-   "end": 987.69,
-   "text": "Good covering by Zito. That could have been a problem.",
-   "caption": "Good covering by Zito. That could have been a problem.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l211",
-   "voice": "second",
-   "start": 987.99,
-   "end": 990.84,
-   "text": "Get it into Skoglund, and get people around him.",
-   "caption": "Get it into Skoglund, and get people around him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l212",
-   "voice": "main",
-   "start": 993.39,
-   "end": 996.53,
-   "text": "A header from Nilton Santos, and it drops for Zito.",
-   "caption": "A header from Nilton Santos, and it drops for Zito.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l213",
-   "voice": "main",
-   "start": 996.83,
-   "end": 999.68,
-   "text": "Didi steps over it, and Zagallo is behind him.",
-   "caption": "Didi steps over it, and Zagallo is behind him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l214",
-   "voice": "main",
-   "start": 999.98,
-   "end": 1003.75,
-   "text": "That is gone. Zagallo throws his arms up, he wanted it sooner.",
-   "caption": "That is gone. Zagallo throws his arms up, he wanted it sooner.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l215",
-   "voice": "second",
-   "start": 1006.46,
-   "end": 1010.52,
-   "text": "Sweden are sending everybody forward. It leaves Svensson very lonely.",
-   "caption": "Sweden are sending everybody forward. It leaves Svensson very lonely.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l216",
    "voice": "main",
    "start": 1011.73,
    "end": 1013.62,
@@ -2218,7 +2246,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l217",
+   "id": "l204",
    "voice": "main",
    "start": 1014.37,
    "end": 1017.05,
@@ -2227,7 +2255,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l218",
+   "id": "l205",
    "voice": "second",
    "start": 1017.4,
    "end": 1021.63,
@@ -2236,7 +2264,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l219",
+   "id": "l206",
    "voice": "main",
    "start": 1021.98,
    "end": 1026.02,
@@ -2245,7 +2273,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l220",
+   "id": "l207",
    "voice": "second",
    "start": 1026.37,
    "end": 1030.94,
@@ -2254,82 +2282,82 @@
    "basis": "opinion"
   },
   {
-   "id": "l221",
+   "id": "l208",
    "voice": "main",
-   "start": 1032.24,
-   "end": 1034.59,
+   "start": 1032.43,
+   "end": 1034.77,
    "text": "The whistle goes, and it is all over!",
    "caption": "The whistle goes, and it is all over!",
    "basis": "sourced"
   },
   {
-   "id": "l222",
+   "id": "l209",
    "voice": "main",
-   "start": 1034.94,
-   "end": 1038.19,
+   "start": 1035.12,
+   "end": 1038.37,
    "text": "Brazil are champions of the world for the first time!",
    "caption": "Brazil are champions of the world for the first time!",
    "basis": "sourced"
   },
   {
-   "id": "l223",
+   "id": "l210",
    "voice": "second",
-   "start": 1038.54,
-   "end": 1042.14,
+   "start": 1038.72,
+   "end": 1042.32,
    "text": "And the Swedish crowd are applauding them. How could you not?",
    "caption": "And the Swedish crowd are applauding them. How could you not?",
    "basis": "opinion"
   },
   {
-   "id": "l224",
+   "id": "l211",
    "voice": "main",
-   "start": 1042.49,
-   "end": 1048.86,
+   "start": 1042.67,
+   "end": 1049.04,
    "text": "Eight years after the silence of the Maracana, Brazil have their World Cup. And football has found its king.",
    "caption": "Eight years after the silence of the Maracana, Brazil have their World Cup. And football has found its king.",
    "basis": "sourced"
   },
   {
-   "id": "l225",
+   "id": "l212",
    "voice": "main",
-   "start": 1050.01,
-   "end": 1056.16,
+   "start": 1050.19,
+   "end": 1056.34,
    "text": "The Brazilian goals. Vava, nine. Vava, thirty-two. Pele, fifty-five. Zagallo, sixty-eight. Pele, ninety.",
    "caption": "The Brazilian goals. Vava, nine. Vava, thirty-two. Pele, fifty-five. Zagallo, sixty-eight. Pele, ninety.",
    "basis": "sourced"
   },
   {
-   "id": "l226",
+   "id": "l213",
    "voice": "main",
-   "start": 1056.51,
-   "end": 1059.76,
+   "start": 1056.69,
+   "end": 1059.94,
    "text": "The Swedish goals. Liedholm, four. Simonsson, eighty.",
    "caption": "The Swedish goals. Liedholm, four. Simonsson, eighty.",
    "basis": "sourced"
   },
   {
-   "id": "l227",
+   "id": "l214",
    "voice": "main",
-   "start": 1060.11,
-   "end": 1064.55,
+   "start": 1060.29,
+   "end": 1064.73,
    "text": "Vicente Feola is the coach of the champions, and Bellini is their captain.",
    "caption": "Vicente Feola is the coach of the champions, and Bellini is their captain.",
    "basis": "sourced"
   },
   {
-   "id": "l228",
+   "id": "l215",
    "voice": "second",
-   "start": 1064.9,
-   "end": 1070.44,
+   "start": 1065.08,
+   "end": 1070.62,
    "text": "What is real? The goals, the chances, the people. The passes in between, we drew ourselves.",
    "caption": "What is real? The goals, the chances, the people. The passes in between, we drew ourselves.",
    "basis": "sourced"
   },
   {
-   "id": "l229",
+   "id": "l216",
    "voice": "main",
-   "start": 1070.79,
-   "end": 1077.39,
+   "start": 1070.97,
+   "end": 1077.57,
    "text": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
    "caption": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
    "basis": "opinion"

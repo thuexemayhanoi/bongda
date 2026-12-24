@@ -35,39 +35,33 @@ Voice 1 = main commentary, voice 2 = second voice. (~) = simulated linking play,
 
 ## First half
 
-`01:46` **1** (~) Brazil, patient. Mauro to Gilmar, and out again to Zozimo.  
-`01:50` **1** (~) Good covering by Masopust. That could have been a problem.  
-`01:54` **2** Gilmar has been a spectator for a while. That is hard as well, you go cold.  
-`02:01` **2** That sun is low, and it is no friend of the goalkeepers.  
-`02:05` **2** The Estadio Nacional. If you play here on a day like this, you tell your grandchildren.  
+`01:47` **2** You put your hand up to see the ball, and you have one hand less to catch it.  
+`01:54` **2** That sun is low, and it is no friend of the goalkeepers.  
+`01:58` **1** (~) Zito comes all the way back to get it.  
+`02:00` **1** (~) Novak makes himself big, and Brazil have to go back.  
 `02:11` **1** Scherer crosses, Masopust is free!  
 `02:14` **1** Over the bar.  
-`02:19` **1** (~) Czechoslovakia on the ball. Masopust is the one who makes them tick.  
-`02:23` **1** (~) Pospichal floats one forward.  
-`02:26` **1** (~) It fizzles out, and Czechoslovakia have to come back for it.  
+`02:19` **2** I would love to hear what Rudolf Vytlacil says to them at the break.  
+`02:24` **2** Half of defending is talking. The other half is running.  
 `02:31` **1** Garrincha to Vava, three yards out!  
 `02:34` **1** Wide! How has he missed that?  
-`02:40` **2** Nice and calm from Gilmar. A nervous goalkeeper makes a nervous defence.  
-`02:47` **1** (~) Pospichal and Garrincha both go, and Garrincha comes out with it.  
-`02:51` **1** (~) And Brazil are three against three here.  
-`02:54` **1** (~) It comes to nothing, but you can feel Brazil growing.  
+`02:39` **1** (~) It is with Masopust, wide on the right, near the line.  
+`02:43` **1** (~) Kadraba puts his body between Mauro and the ball.  
+`02:46` **1** (~) It fizzles out, and Czechoslovakia have to come back for it.  
+`02:50` **2** Kvasnak has had plenty of the ball already. That is a good sign for Czechoslovakia.  
 `03:01` **1** Zagallo crosses, Vava heads it down!  
 `03:04` **1** Schrojf has it.  
-`03:08` **1** (~) Novak reads the long ball and gets there first.  
-`03:11` **1** (~) Kadraba drifts inside and nobody goes with him.  
-`03:14` **1** (~) Zito slides across and pinches it.  
-`03:17` **2** Brazil have left one side open, and I am not sure they know.  
+`03:09` **2** It takes a while before a final starts to breathe.  
+`03:15` **2** Nice and calm from Gilmar. A nervous goalkeeper makes a nervous defence.  
 `03:22` **1** Didi puts Vava through!  
 `03:24` **1** Straight at the goalkeeper again.  
 `03:26` **2** Three chances for him already. I would not leave him alone.  
-`03:32` **1** (~) Zozimo brings it out of defence for Brazil.  
-`03:35` **1** (~) Zagallo drags Tichy out of position, and there is a hole there now.  
-`03:40` **1** (~) Tichy gets his body in the way, and that is that.  
+`03:34` **2** One good run, that is all it needs. Somebody has to make it.  
 `03:44` **2** They have met once already at this World Cup, and it finished nil nil.  
-`03:51` **1** (~) Pospichal takes one touch to stop it, and one to move it.  
-`03:55` **1** (~) Scherer has stayed out wide, and now he gets it.  
-`03:58` **1** (~) Taken off him by Zito, and Czechoslovakia are caught upfield.  
-`04:02` **2** A long ball is only a bad ball if nobody gets to it.  
+`03:52` **1** (~) Garrincha and Zito, the two of them, passing it round Pospichal.  
+`03:56` **1** (~) Zagallo asks the question. Has Novak got an answer?  
+`03:59` **1** (~) Pospichal, toe first, and away.  
+`04:02` **2** Nobody wants to make the first mistake.  
 `04:11` **1** Scherer threads it through, Masopust is running!  
 `04:14` **1** Masopust! Czechoslovakia lead the holders!  
 `04:17` **2** Watch the run, not the ball. He started deep, and nobody went with him.  
@@ -79,153 +73,148 @@ Voice 1 = main commentary, voice 2 = second voice. (~) = simulated linking play,
 `04:48` **2** There is hardly any goal to aim at from there. He sees the keeper cheat by one step, and that is enough.  
 `04:56` **2** Can we go back to the goal from Masopust for a second? A midfielder's run. He starts late, he arrives at full speed, and he passes it into the net.  
 `05:06` **1** On a clear day you can see the Andes from here. There are worse places to watch football.  
-`05:13` **1** A long free kick from Zagallo.  
+`05:12` **1** A long free kick from Zagallo.  
 `05:15` **1** Punched away by Schrojf.  
-`05:21` **1** (~) A poor pass by Czechoslovakia, and Zito says thank you.  
-`05:25` **1** (~) Inside to Didi. Outside to Vava.  
-`05:27` **1** (~) Not this time. Kvasnak gets back in time.  
-`05:32` **1** (~) Masopust drops deep to collect it.  
-`05:35` **1** (~) Now the pace goes up. Masopust, Jelinek, Masopust again.  
-`05:39` **1** (~) It is a little bit in front of Jelinek, and a little bit is enough.  
-`05:44` **2** It is all very neat. Now somebody has to be brave.  
-`05:54` **2** To get here, Brazil had to go past Chile. They did it by four goals to two.  
-`06:01` **2** You do not envy Latyshev. Every decision, half the ground disagrees.  
+`05:20` **2** There is a long way to go, and you can see that nobody wants to rush.  
+`05:27` **2** You can see it in how they pass. One goal, and everything feels different.  
+`05:34` **1** When a defender kicks it back to his goalkeeper, the goalkeeper may simply pick it up. In nineteen sixty-two, that is quite all right.  
+`05:45` **1** (~) Schrojf throws it, flat and quick, to Tichy.  
+`05:48` **1** (~) Mauro is not a man to get past twice.  
+`05:51` **2** Straight after a goal, that is when you switch off. Be careful.  
+`05:57` **1** (~) Masopust tries to turn, and Garrincha takes it away from him.  
+`06:01` **1** (~) Give and go. Garrincha gives, Amarildo goes.  
+`06:04` **1** (~) Pluskal goes up in the air for it, and gets there.  
 `06:12` **1** Zagallo, running at goal!  
 `06:14` **1** Down goes Schrojf, a very good save!  
-`06:20` **1** (~) Garrincha disguises it, and slides it to Vava.  
-`06:23` **1** (~) Czechoslovakia shut the gate, with Kvasnak the last man through it.  
-`06:28` **2** Amarildo is asking questions. Novak does not have all the answers.  
-`06:34` **2** That is a leather ball. Heading it is a brave thing to do.  
-`06:40` **2** A match like this one, Latyshev needs good legs and a thick skin.  
-`06:45` **2** Didi is walking a thin line there. One bad step and Masopust is gone.  
+`06:19` **2** In the seat of Aymore Moreira, I would be quite pleased with that shape.  
+`06:26` **2** Czechoslovakia have started on the front foot.  
+`06:34` **2** Nobody has beaten Brazil at this tournament yet.  
+`06:41` **2** I think Kadraba is one good touch away from something.  
 `06:50` **1** The corner is cleared, but only to Djalma Santos.  
 `06:54` **1** High over the bar. That one is still climbing.  
-`07:00` **1** (~) On the ball now, Novak, number four, in no hurry.  
-`07:03` **1** (~) Brazil mop it up, and Mauro walks it out.  
-`07:06` **2** Popluhar has a lovely left foot, or a very lucky one.  
-`07:14` **1** First match of this World Cup for Czechoslovakia, they beat Spain by one goal to nil.  
-`07:22` **2** That is a run for the team. Nobody passes to him, and he does it anyway.  
-`07:26` **1** (~) Mauro to Nilton Santos, no hurry at all.  
-`07:29` **1** (~) Masopust saw that coming from a long way off.  
-`07:34` **1** (~) Kadraba checks back onto his other foot.  
-`07:37` **1** (~) Well held up by Nilton Santos, until his friends arrive.  
-`07:41` **2** It is a chess match at the moment. Everyone is waiting for somebody to move.  
-`07:47` **2** You need one player who is not nervous. For Brazil it is Garrincha.  
-`07:54` **2** Nobody has beaten Brazil at this tournament yet.  
-`07:59` **2** You see how Amarildo looks over his shoulder? He knows where Popluhar is, all the time.  
+`07:01` **1** (~) Schrojf takes his time, then finds Novak.  
+`07:04` **1** (~) Nothing there for Czechoslovakia this time.  
+`07:07` **2** They are going to have to go round Brazil, because they are not going through them.  
+`07:14` **1** Before today Czechoslovakia had played five matches here, with six goals for and four against.  
+`07:22` **1** (~) Brazil win it in midfield, Didi with a good strong tackle.  
+`07:26` **1** (~) Amarildo takes on Novak.  
+`07:28` **1** (~) But Novak reads it and steps in.  
+`07:30` **2** The next goal is going to be a big one.  
+`07:35` **2** That was a pass with a message on it. The message was, run.  
+`07:38` **1** (~) Kvasnak picks it up in the centre circle.  
+`07:41` **1** (~) Didi intercepts, and now Czechoslovakia have to run the other way.  
+`07:48` **2** That is a run for the team. Nobody passes to him, and he does it anyway.  
+`07:54` **2** It began well for Brazil. Mexico, beaten by two goals to nil.  
+`08:00` **2** Pospichal wins it, gives it, and goes to win it again. That is his whole job.  
 `08:11` **1** Garrincha is inside the box, he pulls it back!  
 `08:14` **1** Schrojf gets a hand in the way.  
-`08:19` **1** (~) Back to Zito, and he tries the other side.  
-`08:22` **1** (~) Vava looks up, and there is nobody in the middle.  
-`08:26` **2** When that ball gets wet it weighs a lot more. Ask anybody who has to head it.  
-`08:33` **2** Czechoslovakia are leaving a lot of room when they lose it. That is a risk.  
+`08:19` **2** Brazil go left, right, left, like a man looking for his keys.  
+`08:23` **1** (~) Here come Brazil. Garrincha leads them out.  
+`08:26` **1** (~) He waits too long, and Popluhar closes the door.  
+`08:32` **2** You have to move the ball quicker than that at this level.  
+`08:37` **2** Schrojf is talking all the time. A good goalkeeper sees everything first.  
 `08:42` **1** Vava, one on one!  
 `08:44` **1** Schrojf kicks it away!  
 `08:46` **2** What a tournament this goalkeeper is having.  
 `08:52` **1** And now the other end, Jelinek!  
 `08:54` **1** He does not catch it properly.  
-`08:59` **2** The full back is dying to go forward. Let him go.  
-`09:02` **1** (~) Pospichal calls for it early, and Tichy listens.  
-`09:06` **1** (~) Czechoslovakia lose it, and look how fast Brazil get men around it.  
+`09:00` **1** (~) Pospichal drops deep to collect it.  
+`09:02` **1** (~) It is bouncing, it is awkward, but Scherer has it under control.  
+`09:06` **1** (~) Mauro was favourite for that, and he gets it.  
 `09:14` **1** The whistle goes for half-time. Brazil one, Czechoslovakia one.  
 `09:18` **2** Level, and the sun is getting lower. If you are a goalkeeper, that is worth thinking about.  
 `09:25` **1** The teams are back out. Second half.  
 
 ## Second half
 
-`09:31` **2** Pospichal and Didi have run past each other about a hundred times now.  
-`09:35` **1** (~) Mauro drives it along the ground to Amarildo.  
-`09:38` **1** (~) Amarildo against two. Two win.  
-`09:43` **2** Scherer has gone quiet. That worries me more than when he is loud.  
-`09:47` **1** (~) Collected by Pluskal, just outside his own area.  
-`09:50` **1** (~) Nilton Santos stays on his feet, and that is why he wins it.  
-`09:56` **2** Neither of them is giving an inch.  
-`09:59` **2** Brazil need more people in front of the ball.  
-`10:08` **1** Czechoslovakia beat Yugoslavia in the semi-final, by three goals to one.  
-`10:16` **1** (~) Garrincha, number seven, wants it, and he gets it.  
-`10:20` **1** (~) Quick feet from Zagallo, he skips past Masopust.  
-`10:23` **1** (~) Tichy has seen that one before.  
-`10:27` **1** (~) A long throw from Schrojf, and Pospichal is on to it.  
-`10:30` **1** (~) Kadraba slips just as he goes to cross it, and Brazil are out of trouble.  
-`10:35` **2** A heavy ball and heavy boots. And still they can make it talk.  
-`10:41` **2** Kvasnak is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.  
-`10:46` **1** (~) Brazil work it out from the left, Djalma Santos to Didi.  
-`10:50` **1** (~) Smothered. Kvasnak and Novak, one on each side.  
-`10:56` **1** (~) It is with Kvasnak, over on the left side.  
-`10:59` **1** (~) Zito nicks it off his toe.  
-`11:01` **2** Brazil are narrow, very narrow. Kadraba should have chalk on his boots.  
-`11:07` **1** (~) Brazil break up the play, and it is Zito who comes out with the ball.  
-`11:12` **1** (~) Zito bends one round the corner, into the path of Zagallo.  
-`11:16` **1** (~) That is where Zagallo wanted it a second ago.  
-`11:20` **2** Nilton Santos plays with his head. It saves his legs.  
-`11:28` **2** Brazil have scored eleven on the way here, and let in four.  
-`11:34` **1** (~) Garrincha tries to turn, and Masopust takes it away from him.  
-`11:38` **1** (~) A heavy touch, but Kadraba gets it back.  
-`11:41` **1** (~) It is a yard behind Kadraba, and he has to stop.  
-`11:46` **1** (~) Loose ball, and it is Garrincha who gets there.  
-`11:49` **1** (~) Brazil want it too quickly, and it comes apart.  
-`11:52` **2** Gilmar is a long way off his line. I hope he knows what he is doing.  
-`11:58` **2** Rudolf Vytlacil has one pair of eyes, and eleven men to worry about.  
-`12:03` **1** (~) Czechoslovakia squeeze up, and Popluhar wins it near the halfway line.  
-`12:07` **1** (~) Nilton Santos is strong, and he shepherds it out.  
-`12:12` **1** (~) Quick, quick, quick. Zito, Amarildo, Vava.  
-`12:15` **1** (~) Popluhar puts it out for a throw. Safety first.  
-`12:18` **2** Amarildo is pulling them all over the place, and somebody should use it.  
-`12:24` **2** Clever. He used his body before he used his foot.  
-`12:28` **1** (~) Czechoslovakia from the throw-in. Kvasnak has come over to help.  
-`12:32` **1** (~) He is crowded out. Three of them round him.  
-`12:36` **1** (~) Amarildo backs into Tichy, and keeps it.  
-`12:39` **1** (~) Almost. Kvasnak got the very end of his boot to it.  
-`12:43` **2** Simple football is the hardest football. Garrincha makes it look easy.  
-`12:48` **1** In the quarter-final it was Hungary, and Czechoslovakia won it by one goal to nil.  
-`12:56` **1** (~) Tichy is allowed to come, so he comes.  
-`12:59` **1** (~) Kvasnak, still Kvasnak, he will not let go of it.  
-`13:03` **1** (~) That one is for nobody. It rolls all the way through.  
-`13:06` **2** That was a pass with a message on it. The message was, run.  
-`13:11` **2** In the seat of Rudolf Vytlacil, I would be quite pleased with that shape.  
-`13:16` **1** (~) Zito and Didi, the two of them, passing it round Masopust.  
-`13:20` **1** (~) The pass is behind him, and the move breaks down.  
+`09:31` **1** (~) Brazil have won the second ball. It is Didi's now.  
+`09:34` **1** (~) Brazil keep coming. Garrincha again.  
+`09:37` **1** (~) Brazil want it too quickly, and it comes apart.  
+`09:40` **2** Zagallo has gone quiet. That worries me more than when he is loud.  
+`09:47` **2** Watch Kadraba when he does not have it. He never stops moving.  
+`09:53` **2** The full back is dying to go forward. Let him go.  
+`09:58` **2** You can never be offside in your own half. That is why some forwards wait right on the halfway line.  
+`10:08` **1** (~) Masopust picks up the pieces for Czechoslovakia.  
+`10:11` **1** (~) Kadraba pulls out to the left, and Djalma Santos has to follow.  
+`10:15` **1** (~) Djalma Santos gets his body in the way, and that is that.  
+`10:20` **2** No substitutes. If you are tired, you are tired.  
+`10:28` **1** To get here, Czechoslovakia had to go past Yugoslavia. They did it by three goals to one.  
+`10:36` **2** Masopust and Didi have run past each other about a hundred times now.  
+`10:42` **1** (~) Now Zozimo fancies a walk with it.  
+`10:44` **1** (~) Novak leaves a leg there, just long enough.  
+`10:47` **2** Brazil have found a rhythm here.  
+`10:51` **2** Czechoslovakia are passing it well, but they are passing it in front of Brazil, not behind them.  
+`11:00` **2** That is a brave pass. If it goes wrong, everybody blames you.  
+`11:05` **2** Czechoslovakia need more people in front of the ball.  
+`11:11` **1** (~) Czechoslovakia break up the play, and it is Kvasnak who comes out with the ball.  
+`11:16` **1** (~) Scherer goes outside, then inside, then outside again.  
+`11:20` **1** (~) Mauro has seen that one before.  
+`11:22` **2** Brazil have left one side open, and I am not sure they know.  
+`11:28` **2** To get here, Brazil had to go past Chile. They did it by four goals to two.  
+`11:36` **2** Neither of them is giving an inch.  
+`11:38` **1** (~) Kadraba closes him down, but Zozimo is out the other side.  
+`11:42` **1** (~) Too long. That runs through to the goalkeeper.  
+`11:47` **1** (~) Here is Scherer, coming in off the wing.  
+`11:50` **1** (~) Zozimo keeps showing him the outside, and in the end there is no pitch left.  
+`11:55` **2** Everybody in here has an opinion about Kadraba. Including Zozimo.  
+`12:01` **1** (~) Zozimo to Zito. Zito to Nilton Santos. Brazil are happy with that.  
+`12:05` **1** (~) That is gone. Vava throws his arms up, he wanted it sooner.  
+`12:09` **2** Aymore Moreira has one pair of eyes, and eleven men to worry about.  
+`12:15` **1** (~) Popluhar steps in front of Zagallo and takes it off him.  
+`12:19` **1** (~) Brazil win it, and now it is their turn.  
+`12:22` **2** Schrojf is a long way off his line. I hope he knows what he is doing.  
+`12:28` **1** In the quarter-final it was Hungary, and Czechoslovakia won it by one goal to nil.  
+`12:36` **2** You can teach that turn, but you cannot teach when to do it.  
+`12:40` **1** (~) A poor pass by Czechoslovakia, and Zito says thank you.  
+`12:43` **1** (~) Zagallo lets it run too far, and Tichy mops up.  
+`12:49` **1** (~) Kvasnak lets it run across him. Now he can see the whole pitch.  
+`12:53` **1** (~) He looks for Kadraba. Kadraba has gone the other way.  
+`12:57` **2** The first touch from Scherer has been lovely. It gives him a second that others do not have.  
+`13:04` **2** Good players make time. Zito has made himself a whole second.  
+`13:09` **1** (~) Zozimo finds Garrincha, between two men.  
+`13:12` **1** (~) It is a yard behind Zagallo, and he has to stop.  
+`13:15` **2** Zagallo is not getting much service. He may have to come and find it.  
 `13:25` **1** Amarildo on the left, crosses to the far post!  
 `13:29` **1** Zito with the header! Brazil lead two one!  
 `13:32` **2** Your holding midfielder, sixty yards from home, heading in at the far post. That is Brazil.  
 `13:37` **1** Zito, number four, in the sixty-ninth minute. Brazil two, Czechoslovakia one.  
 `13:42` **2** He keeps his eyes open and he goes down through the ball. A lovely header for a midfielder.  
-`13:51` **2** Czechoslovakia have to answer. Not in one minute, but they have to answer.  
-`13:57` **2** Tichy is playing as a forward now. Why not?  
-`14:01` **2** Brazil are dropping deeper and deeper. That is always a risk.  
-`14:08` **2** Brazil opened this tournament with a win over Mexico, by two goals to nil.  
-`14:16` **1** (~) Schrojf rolls it out to Tichy.  
-`14:18` **1** (~) Kadraba, a drop of the shoulder, and he is by the first man.  
-`14:22` **1** (~) Nilton Santos is not a man to get past twice.  
-`14:25` **2** Nilton Santos has his sleeves up. Nothing is going past him if he can help it.  
-`14:33` **2** Every clearance is worth a goal to Brazil now.  
-`14:38` **2** Brazil are in no hurry over anything now.  
-`14:41` **1** (~) Nilton Santos goes past Kadraba as if he is not there.  
-`14:44` **1** (~) Too close to Novak, and he does not need asking twice.  
+`13:50` **2** In the quarter-final it was England, and Brazil won it by three goals to one.  
+`13:58` **1** (~) Kvasnak looks for the gap. Is there one?  
+`14:01` **1** (~) The ball skids away from him and out of play.  
+`14:04` **2** Every clearance is worth a goal to Brazil now.  
+`14:09` **1** (~) Gilmar rolls it out to Djalma Santos.  
+`14:11` **1** (~) Didi lifts it over Pospichal, and Amarildo is after it.  
+`14:15` **1** (~) Pospichal saw that coming from a long way off.  
+`14:18` **2** Brazil will keep it in the corner all night if you let them.  
+`14:24` **2** Brazil are dropping deeper and deeper. That is always a risk.  
+`14:29` **2** Get it into Kadraba, and get people around him.  
+`14:38` **2** A good referee knows when to let it go. If a stop only helps the side that did wrong, he can play the advantage.  
+`14:48` **2** In the seat of Rudolf Vytlacil, I would want one more man in the middle.  
 `14:54` **1** Djalma Santos hangs one up, high, into that sun. Schrojf comes for it...  
 `14:59` **1** He has dropped it! Vava! Three one!  
 `15:01` **2** The sun was right in his eyes. He has been so good all tournament, and he simply lost the ball in the light.  
 `15:08` **1** Vava scores in a second final running.  
 `15:11` **1** Vava, number nineteen, in the seventy-eighth minute. Brazil three, Czechoslovakia one.  
 `15:16` **2** He follows it in. Nine times out of ten the keeper catches it. You run in for the tenth.  
-`15:28` **1** The only team to beat Czechoslovakia on the way here was Mexico, by three goals to one.  
-`15:37` **2** You can teach that turn, but you cannot teach when to do it.  
-`15:44` **2** They keep going down that side. Somebody has seen something.  
-`15:50` **2** Czechoslovakia are running out of time, and they know it.  
-`15:54` **1** (~) Now Pluskal fancies a walk with it.  
-`15:56` **1** (~) Djalma Santos heads it away.  
-`16:01` **1** (~) Gilmar throws it, flat and quick, to Zozimo.  
-`16:04` **1** (~) He finds Zagallo, with his back to goal.  
-`16:07` **1** (~) Pluskal gets a foot in. Good defending.  
-`16:11` **2** I think Jelinek is one good touch away from something.  
-`16:17` **1** (~) Pospichal picks up the pieces for Czechoslovakia.  
-`16:20` **1** (~) Zozimo keeps showing him the outside, and in the end there is no pitch left.  
-`16:25` **2** Czechoslovakia have to throw bodies forward. What have they got to lose?  
-`16:32` **1** (~) Gilmar goes long this time, looking for Amarildo.  
-`16:35` **1** (~) Novak sticks to him like chewing gum, and wins it in the end.  
-`16:39` **2** Every pass sideways is a few more seconds for Brazil.  
-`16:44` **2** Everybody in here has an opinion about Jelinek. Including Zozimo.  
-`16:50` **2** The Brazilian fans are looking at their watches more than the pitch.  
+`15:24` **2** Kvasnak against Zito. Whoever wins that one, wins the middle.  
+`15:31` **2** Czechoslovakia are running out of time, and they know it.  
+`15:38` **1** The only team to beat Czechoslovakia on the way here was Mexico, by three goals to one.  
+`15:47` **1** (~) Pospichal takes the throw himself, and gets it straight back.  
+`15:51` **1** (~) Scherer goes both ways with his body, and Mauro has to guess.  
+`15:55` **1** (~) Brazil shut the gate, with Zito the last man through it.  
+`16:02` **1** (~) Back it goes to Gilmar, and he starts the whole thing again.  
+`16:06` **1** (~) Tichy is strong, and he shepherds it out.  
+`16:08` **2** Brazil can take a few more risks now, and that makes them better.  
+`16:15` **2** Czechoslovakia need two. So they need one very quickly.  
+`16:20` **2** Czechoslovakia have to answer. Not in one minute, but they have to answer.  
+`16:25` **1** (~) Up in the air, and Kvasnak gets above Didi.  
+`16:28` **1** (~) Djalma Santos sticks to him like chewing gum, and wins it in the end.  
+`16:33` **2** The clock is the best defender Brazil have got.  
+`16:39` **1** (~) Zozimo hooks it over his shoulder to Zito.  
+`16:42` **1** (~) Zito goes himself, he has a lot of grass in front of him.  
+`16:45` **1** (~) Pospichal blocks the pass, and it spins away to nobody.  
+`16:49` **2** The Brazilian fans are looking at their watches more than the pitch.  
 `16:59` **1** The referee looks at his watch. He blows!  
 `17:01` **1** Brazil keep the World Cup! Two in a row!  
 `17:04` **2** Without Pele. Let that sink in.  

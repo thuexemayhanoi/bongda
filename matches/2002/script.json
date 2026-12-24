@@ -69,23 +69,25 @@
    "team": "BRA",
    "player": "Roque Junior",
    "number": 4,
-   "card": "yellow"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
-   "t": 195.2,
+   "t": 195.0,
+   "clock_t": 195.0,
+   "type": "background",
+   "minute": "9"
+  },
+  {
+   "t": 201.81,
    "clock_t": 195.2,
    "type": "card",
    "minute": "9",
    "team": "GER",
    "player": "Klose",
    "number": 11,
-   "card": "yellow"
-  },
-  {
-   "t": 205.0,
-   "clock_t": 205.0,
-   "type": "background",
-   "minute": "10"
+   "card": "yellow",
+   "signal": "yellow_card"
   },
   {
    "t": 225.0,
@@ -94,22 +96,23 @@
    "minute": "12"
   },
   {
+   "t": 265.0,
+   "clock_t": 265.0,
+   "type": "background",
+   "minute": "16"
+  },
+  {
    "t": 285.0,
    "clock_t": 285.0,
    "type": "chance",
    "minute": "18"
   },
   {
-   "t": 305.0,
-   "clock_t": 305.0,
-   "type": "background",
-   "minute": "20"
-  },
-  {
-   "t": 385.0,
-   "clock_t": 385.0,
-   "type": "background",
-   "minute": "28"
+   "t": 335.0,
+   "clock_t": 335.0,
+   "type": "law",
+   "law": "golden_goal",
+   "minute": "23"
   },
   {
    "t": 405.0,
@@ -118,10 +121,16 @@
    "minute": "30"
   },
   {
-   "t": 505.0,
-   "clock_t": 505.0,
+   "t": 425.0,
+   "clock_t": 425.0,
    "type": "background",
-   "minute": "40"
+   "minute": "32"
+  },
+  {
+   "t": 485.0,
+   "clock_t": 485.0,
+   "type": "background",
+   "minute": "38"
   },
   {
    "t": 525.0,
@@ -167,16 +176,33 @@
    "minute": "54"
   },
   {
+   "t": 707.56,
+   "clock_t": 707.56,
+   "type": "law",
+   "law": "assistants",
+   "minute": "57"
+  },
+  {
    "t": 737.56,
    "clock_t": 737.56,
    "type": "background",
    "minute": "60"
   },
   {
+   "t": 787.56,
+   "clock_t": 787.56,
+   "type": "background",
+   "minute": "65"
+  },
+  {
    "t": 807.56,
    "clock_t": 807.56,
    "type": "goal",
    "minute": "67",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "BRA",
    "player": "Ronaldo",
    "number": 9,
@@ -185,19 +211,21 @@
    "penalty": false,
    "own_goal": false,
    "assist": null,
+   "signal": "goal",
    "score": {
     "BRA": 1,
     "GER": 0
    }
   },
   {
-   "t": 837.56,
-   "clock_t": 837.56,
-   "type": "background",
-   "minute": "70"
+   "t": 877.56,
+   "clock_t": 877.56,
+   "type": "law",
+   "law": "penalty_keeper_side",
+   "minute": "74"
   },
   {
-   "t": 877.86,
+   "t": 884.32,
    "clock_t": 877.86,
    "type": "substitution",
    "minute": "74",
@@ -209,7 +237,8 @@
      "off": "Klose",
      "off_number": 11
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
    "t": 907.86,
@@ -224,13 +253,18 @@
      "off": "Jeremies",
      "off_number": 16
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
    "t": 927.56,
    "clock_t": 927.56,
    "type": "goal",
    "minute": "79",
+   "skill": [
+    "shot_placed"
+   ],
+   "foot": "R",
    "team": "BRA",
    "player": "Ronaldo",
    "number": 9,
@@ -239,13 +273,14 @@
    "penalty": false,
    "own_goal": false,
    "assist": "Kléberson",
+   "signal": "goal",
    "score": {
     "BRA": 2,
     "GER": 0
    }
   },
   {
-   "t": 950.23,
+   "t": 951.02,
    "clock_t": 947.56,
    "type": "background",
    "minute": "81"
@@ -263,7 +298,8 @@
      "off": "Bode",
      "off_number": 17
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
    "t": 987.86,
@@ -278,7 +314,8 @@
      "off": "Ronaldinho",
      "off_number": 11
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   },
   {
    "t": 1037.86,
@@ -293,7 +330,8 @@
      "off": "Ronaldo",
      "off_number": 9
     }
-   ]
+   ],
+   "signal": "flag_substitution"
   }
  ],
  "lines": [
@@ -515,204 +553,243 @@
   },
   {
    "id": "l025",
-   "voice": "main",
-   "start": 106.82,
-   "end": 109.61,
-   "text": "Cafu takes it from Edmilson, and off they go.",
-   "caption": "Cafu takes it from Edmilson, and off they go.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 107.61,
+   "end": 111.26,
+   "text": "You need one player who is not nervous. For Brazil it is Cafu.",
+   "caption": "You need one player who is not nervous. For Brazil it is Cafu.",
+   "basis": "opinion"
   },
   {
    "id": "l026",
    "voice": "main",
-   "start": 109.91,
-   "end": 113.11,
-   "text": "And that is the end of that. Metzelder, up and away.",
-   "caption": "And that is the end of that. Metzelder, up and away.",
-   "basis": "simulated"
+   "start": 111.56,
+   "end": 114.47,
+   "text": "A long throw from Marcos, and Cafu is on to it.",
+   "caption": "A long throw from Marcos, and Cafu is on to it.",
+   "basis": "simulated",
+   "skill": "gk_throw",
+   "player": "Marcos",
+   "team": "BRA"
   },
   {
    "id": "l027",
-   "voice": "second",
-   "start": 113.41,
-   "end": 117.46,
-   "text": "In the seat of Rudi Voller, I would be quite pleased with that shape.",
-   "caption": "In the seat of Rudi Voller, I would be quite pleased with that shape.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 114.77,
+   "end": 117.74,
+   "text": "It is a yard behind Ronaldo, and he has to stop.",
+   "caption": "It is a yard behind Ronaldo, and he has to stop.",
+   "basis": "simulated"
   },
   {
    "id": "l028",
-   "voice": "second",
-   "start": 119.39,
-   "end": 123.16,
-   "text": "Germany go left, right, left, like a man looking for his keys.",
-   "caption": "Germany go left, right, left, like a man looking for his keys.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 119.56,
+   "end": 123.04,
+   "text": "Kleberson tries to turn, and Bode takes it away from him.",
+   "caption": "Kleberson tries to turn, and Bode takes it away from him.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Bode",
+   "team": "GER"
   },
   {
    "id": "l029",
    "voice": "main",
-   "start": 125.92,
-   "end": 128.94,
-   "text": "A long throw from Kahn, and Jeremies is on to it.",
-   "caption": "A long throw from Kahn, and Jeremies is on to it.",
+   "start": 123.34,
+   "end": 127.04,
+   "text": "Brazil shut the gate, with Kleberson the last man through it.",
+   "caption": "Brazil shut the gate, with Kleberson the last man through it.",
    "basis": "simulated"
   },
   {
    "id": "l030",
-   "voice": "main",
-   "start": 129.24,
-   "end": 131.93,
-   "text": "Not this time. Kleberson gets back in time.",
-   "caption": "Not this time. Kleberson gets back in time.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 127.34,
+   "end": 132.6,
+   "text": "Germany are passing it well, but they are passing it in front of Brazil, not behind them.",
+   "caption": "Germany are passing it well, but they are passing it in front of Brazil, not behind them.",
+   "basis": "opinion"
   },
   {
    "id": "l031",
-   "voice": "second",
-   "start": 132.23,
-   "end": 135.2,
-   "text": "There is nothing like a big match under the lights.",
-   "caption": "There is nothing like a big match under the lights.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 134.29,
+   "end": 137.09,
+   "text": "Brazil start again from the back, with Lucio.",
+   "caption": "Brazil start again from the back, with Lucio.",
+   "basis": "simulated"
   },
   {
    "id": "l032",
    "voice": "main",
-   "start": 137.96,
-   "end": 140.92,
-   "text": "Brazil start again from the back, with Edmilson.",
-   "caption": "Brazil start again from the back, with Edmilson.",
-   "basis": "simulated"
+   "start": 137.39,
+   "end": 139.96,
+   "text": "Bode saw that coming from a long way off.",
+   "caption": "Bode saw that coming from a long way off.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Bode",
+   "team": "GER"
   },
   {
    "id": "l033",
-   "voice": "main",
-   "start": 141.22,
-   "end": 144.13,
-   "text": "Brazil want it too quickly, and it comes apart.",
-   "caption": "Brazil want it too quickly, and it comes apart.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 140.26,
+   "end": 143.63,
+   "text": "Brazil play as if they have all afternoon to find the gap.",
+   "caption": "Brazil play as if they have all afternoon to find the gap.",
+   "basis": "opinion"
   },
   {
    "id": "l034",
-   "voice": "second",
-   "start": 144.43,
-   "end": 148.89,
-   "text": "They talk about forwards all week. It is the German midfield doing the work.",
-   "caption": "They talk about forwards all week. It is the German midfield doing the work.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 146.62,
+   "end": 150.21,
+   "text": "Germany on the ball. Hamann is the one who makes them tick.",
+   "caption": "Germany on the ball. Hamann is the one who makes them tick.",
+   "basis": "simulated"
   },
   {
    "id": "l035",
-   "voice": "second",
-   "start": 151.88,
-   "end": 155.31,
-   "text": "Germany play as if they have all afternoon to find the gap.",
-   "caption": "Germany play as if they have all afternoon to find the gap.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 150.51,
+   "end": 154.22,
+   "text": "Schneider bends one round the corner, into the path of Klose.",
+   "caption": "Schneider bends one round the corner, into the path of Klose.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Schneider",
+   "team": "GER"
   },
   {
    "id": "l036",
-   "voice": "second",
-   "start": 157.88,
-   "end": 161.13,
-   "text": "Klose likes it to his feet. Give it to him to his feet.",
-   "caption": "Klose likes it to his feet. Give it to him to his feet.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 154.52,
+   "end": 157.82,
+   "text": "Taken off him by Cafu, and Germany are caught upfield.",
+   "caption": "Taken off him by Cafu, and Germany are caught upfield.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Cafu",
+   "team": "BRA"
   },
   {
    "id": "l037",
-   "voice": "main",
-   "start": 164.9,
-   "end": 167.98,
-   "text": "Yellow card for Roque Junior, number four, Brazil.",
-   "caption": "Yellow card for Roque Junior, number four, Brazil.",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 158.12,
+   "end": 163.26,
+   "text": "Look at Schneider before he gets it. Two looks over his shoulder. That is half the job.",
+   "caption": "Look at Schneider before he gets it. Two looks over his shoulder. That is half the job.",
+   "basis": "opinion"
   },
   {
    "id": "l038",
    "voice": "main",
-   "start": 170.24,
-   "end": 172.69,
-   "text": "Metzelder looks up, and he has options.",
-   "caption": "Metzelder looks up, and he has options.",
-   "basis": "simulated"
+   "start": 164.9,
+   "end": 170.14,
+   "text": "The referee reaches for his pocket. It is yellow, for Roque Junior, number four, Brazil.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Roque Junior, number four, Brazil.",
+   "basis": "sourced"
   },
   {
    "id": "l039",
    "voice": "main",
-   "start": 172.99,
-   "end": 175.17,
-   "text": "Germany have five men forward now.",
-   "caption": "Germany have five men forward now.",
+   "start": 174.35,
+   "end": 176.92,
+   "text": "Give and go. Cafu gives, Ronaldinho goes.",
+   "caption": "Give and go. Cafu gives, Ronaldinho goes.",
    "basis": "simulated"
   },
   {
    "id": "l040",
    "voice": "main",
-   "start": 175.47,
-   "end": 178.83,
-   "text": "He looks for Neuville. Neuville has gone the other way.",
-   "caption": "He looks for Neuville. Neuville has gone the other way.",
+   "start": 177.22,
+   "end": 180.36,
+   "text": "Ramelow shows him the line, and that is a dead end.",
+   "caption": "Ramelow shows him the line, and that is a dead end.",
    "basis": "simulated"
   },
   {
    "id": "l041",
-   "voice": "main",
-   "start": 181.55,
-   "end": 184.23,
-   "text": "It breaks to Roberto Carlos, and he is off.",
-   "caption": "It breaks to Roberto Carlos, and he is off.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 180.66,
+   "end": 184.37,
+   "text": "The floodlights, the noise, the colour. This is why you play.",
+   "caption": "The floodlights, the noise, the colour. This is why you play.",
+   "basis": "opinion"
   },
   {
    "id": "l042",
-   "voice": "main",
-   "start": 184.53,
-   "end": 187.16,
-   "text": "Wide now, to Rivaldo, and he has got room.",
-   "caption": "Wide now, to Rivaldo, and he has got room.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 186.02,
+   "end": 188.99,
+   "text": "There is nothing like a big match under the lights.",
+   "caption": "There is nothing like a big match under the lights.",
+   "basis": "opinion"
   },
   {
    "id": "l043",
-   "voice": "main",
-   "start": 187.46,
-   "end": 190.94,
-   "text": "Not quite the weight on it, and Metzelder says thank you.",
-   "caption": "Not quite the weight on it, and Metzelder says thank you.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l044",
-   "voice": "main",
-   "start": 194.9,
-   "end": 197.75,
-   "text": "Yellow card for Klose, number eleven, Germany.",
-   "caption": "Yellow card for Klose, number eleven, Germany.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l045",
    "voice": "second",
-   "start": 204.7,
-   "end": 210.36,
+   "start": 194.7,
+   "end": 200.36,
    "text": "There is a running track between the crowd and the pitch. You have to shout a little louder here.",
    "caption": "There is a running track between the crowd and the pitch. You have to shout a little louder here.",
    "basis": "sourced"
   },
   {
+   "id": "l044",
+   "voice": "main",
+   "start": 202.01,
+   "end": 205.77,
+   "text": "Klose goes into the book. Yellow card, number eleven, Germany.",
+   "caption": "Klose goes into the book. Yellow card, number eleven, Germany.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l045",
+   "voice": "main",
+   "start": 208.22,
+   "end": 210.56,
+   "text": "Ramelow looks up, and he has options.",
+   "caption": "Ramelow looks up, and he has options.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Ramelow",
+   "team": "GER"
+  },
+  {
    "id": "l046",
-   "voice": "second",
-   "start": 214.89,
-   "end": 219.46,
-   "text": "When Jeremies has it, everybody else starts to run. That tells you something.",
-   "caption": "When Jeremies has it, everybody else starts to run. That tells you something.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 210.86,
+   "end": 214.11,
+   "text": "Neuville puts his body between Edmilson and the ball.",
+   "caption": "Neuville puts his body between Edmilson and the ball.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Neuville",
+   "team": "GER"
   },
   {
    "id": "l047",
+   "voice": "main",
+   "start": 214.41,
+   "end": 217.38,
+   "text": "Germany want it too quickly, and it comes apart.",
+   "caption": "Germany want it too quickly, and it comes apart.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l048",
+   "voice": "second",
+   "start": 217.68,
+   "end": 218.88,
+   "text": "What a night for it.",
+   "caption": "What a night for it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l049",
    "voice": "main",
    "start": 224.7,
    "end": 229.94,
@@ -721,97 +798,100 @@
    "basis": "sourced"
   },
   {
-   "id": "l048",
-   "voice": "second",
-   "start": 233.5,
-   "end": 238.59,
-   "text": "Cafu is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Cafu is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l049",
-   "voice": "main",
-   "start": 238.89,
-   "end": 241.68,
-   "text": "Linke stretches, reaches it, and keeps it in.",
-   "caption": "Linke stretches, reaches it, and keeps it in.",
-   "basis": "simulated"
-  },
-  {
    "id": "l050",
-   "voice": "main",
-   "start": 241.98,
-   "end": 245.35,
-   "text": "Well held up by Roque Junior, until his friends arrive.",
-   "caption": "Well held up by Roque Junior, until his friends arrive.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 234.47,
+   "end": 238.53,
+   "text": "In the seat of Rudi Voller, I would be quite pleased with that shape.",
+   "caption": "In the seat of Rudi Voller, I would be quite pleased with that shape.",
+   "basis": "opinion"
   },
   {
    "id": "l051",
-   "voice": "second",
-   "start": 247.06,
-   "end": 250.77,
-   "text": "The floodlights, the noise, the colour. This is why you play.",
-   "caption": "The floodlights, the noise, the colour. This is why you play.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 240.48,
+   "end": 242.77,
+   "text": "Marcos rolls it out to Roque Junior.",
+   "caption": "Marcos rolls it out to Roque Junior.",
+   "basis": "simulated",
+   "skill": "gk_roll",
+   "player": "Marcos",
+   "team": "BRA"
   },
   {
    "id": "l052",
    "voice": "main",
-   "start": 253.39,
-   "end": 257.49,
-   "text": "Gilberto Silva bends one round the corner, into the path of Ronaldo.",
-   "caption": "Gilberto Silva bends one round the corner, into the path of Ronaldo.",
+   "start": 243.07,
+   "end": 245.75,
+   "text": "Cafu, still Cafu, he will not let go of it.",
+   "caption": "Cafu, still Cafu, he will not let go of it.",
    "basis": "simulated"
   },
   {
    "id": "l053",
    "voice": "main",
-   "start": 257.79,
-   "end": 260.64,
-   "text": "Frings throws a leg at it, and that is enough.",
-   "caption": "Frings throws a leg at it, and that is enough.",
-   "basis": "simulated"
+   "start": 246.05,
+   "end": 249.19,
+   "text": "Germany have it now, and Hamann is asking for calm.",
+   "caption": "Germany have it now, and Hamann is asking for calm.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Hamann",
+   "team": "GER"
   },
   {
    "id": "l054",
    "voice": "second",
-   "start": 260.94,
-   "end": 264.48,
-   "text": "Ronaldinho wants to test Ramelow early. I would do the same.",
-   "caption": "Ronaldinho wants to test Ramelow early. I would do the same.",
+   "start": 251.24,
+   "end": 255.47,
+   "text": "Neuville is pulling them all over the place, and somebody should use it.",
+   "caption": "Neuville is pulling them all over the place, and somebody should use it.",
    "basis": "opinion"
   },
   {
    "id": "l055",
-   "voice": "second",
-   "start": 266.71,
-   "end": 267.91,
-   "text": "What a night for it.",
-   "caption": "What a night for it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 255.77,
+   "end": 258.5,
+   "text": "Bode asks for it, and Linke gives it to him.",
+   "caption": "Bode asks for it, and Linke gives it to him.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Bode",
+   "team": "GER"
   },
   {
    "id": "l056",
    "voice": "main",
-   "start": 268.21,
-   "end": 271.23,
-   "text": "Roberto Carlos gives it away, straight to Frings.",
-   "caption": "Roberto Carlos gives it away, straight to Frings.",
-   "basis": "simulated"
+   "start": 258.8,
+   "end": 261.37,
+   "text": "And Gilberto Silva tracks back to win it.",
+   "caption": "And Gilberto Silva tracks back to win it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Gilberto Silva",
+   "team": "BRA"
   },
   {
    "id": "l057",
    "voice": "main",
-   "start": 271.53,
-   "end": 274.78,
-   "text": "It fizzles out, and Germany have to come back for it.",
-   "caption": "It fizzles out, and Germany have to come back for it.",
-   "basis": "simulated"
+   "start": 264.7,
+   "end": 270.62,
+   "text": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
+   "caption": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
+   "basis": "sourced"
   },
   {
    "id": "l058",
+   "voice": "second",
+   "start": 273.69,
+   "end": 277.12,
+   "text": "If you let Roberto Carlos turn, you are running backwards.",
+   "caption": "If you let Roberto Carlos turn, you are running backwards.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l059",
    "voice": "main",
    "start": 281.44,
    "end": 284.35,
@@ -820,7 +900,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l059",
+   "id": "l060",
    "voice": "main",
    "start": 284.7,
    "end": 287.21,
@@ -829,7 +909,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l060",
+   "id": "l061",
    "voice": "second",
    "start": 287.56,
    "end": 290.59,
@@ -838,201 +918,209 @@
    "basis": "opinion"
   },
   {
-   "id": "l061",
+   "id": "l062",
    "voice": "second",
-   "start": 294.32,
-   "end": 296.55,
-   "text": "Brazil have started on the front foot.",
-   "caption": "Brazil have started on the front foot.",
+   "start": 294.19,
+   "end": 298.65,
+   "text": "Brazil have width. What they do not have is somebody arriving in the middle.",
+   "caption": "Brazil have width. What they do not have is somebody arriving in the middle.",
    "basis": "opinion"
   },
   {
-   "id": "l062",
-   "voice": "main",
-   "start": 296.85,
-   "end": 299.88,
-   "text": "A flat pass from Lucio, straight through to Cafu.",
-   "caption": "A flat pass from Lucio, straight through to Cafu.",
-   "basis": "simulated"
-  },
-  {
    "id": "l063",
-   "voice": "main",
-   "start": 300.18,
-   "end": 303.94,
-   "text": "That is gone. Ronaldo throws his arms up, he wanted it sooner.",
-   "caption": "That is gone. Ronaldo throws his arms up, he wanted it sooner.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 301.74,
+   "end": 306.25,
+   "text": "Kleberson has had plenty of the ball already. That is a good sign for Brazil.",
+   "caption": "Kleberson has had plenty of the ball already. That is a good sign for Brazil.",
+   "basis": "opinion"
   },
   {
    "id": "l064",
    "voice": "main",
-   "start": 304.7,
-   "end": 309.2,
-   "text": "In the quarter-final it was England, and Brazil won it by two goals to one.",
-   "caption": "In the quarter-final it was England, and Brazil won it by two goals to one.",
-   "basis": "sourced"
+   "start": 306.55,
+   "end": 309.75,
+   "text": "Roque Junior stretches, reaches it, and keeps it in.",
+   "caption": "Roque Junior stretches, reaches it, and keeps it in.",
+   "basis": "simulated"
   },
   {
    "id": "l065",
-   "voice": "second",
-   "start": 311.43,
-   "end": 314.18,
-   "text": "Brazil defend as if every ball is the last one.",
-   "caption": "Brazil defend as if every ball is the last one.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 310.05,
+   "end": 313.24,
+   "text": "Ronaldo looks up, and there is nobody in the middle.",
+   "caption": "Ronaldo looks up, and there is nobody in the middle.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Ronaldo",
+   "team": "BRA"
   },
   {
    "id": "l066",
-   "voice": "main",
-   "start": 315.85,
-   "end": 319.49,
-   "text": "Neuville rolls his foot over it, and Edmilson does not bite.",
-   "caption": "Neuville rolls his foot over it, and Edmilson does not bite.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 314.74,
+   "end": 319.42,
+   "text": "Gilberto Silva covers for everybody. When one man steps out, he fills the hole.",
+   "caption": "Gilberto Silva covers for everybody. When one man steps out, he fills the hole.",
+   "basis": "opinion"
   },
   {
    "id": "l067",
    "voice": "main",
-   "start": 319.79,
-   "end": 322.76,
-   "text": "Turned away by Edmilson, and Brazil can breathe.",
-   "caption": "Turned away by Edmilson, and Brazil can breathe.",
+   "start": 319.72,
+   "end": 322.41,
+   "text": "Linke brings it out of defence for Germany.",
+   "caption": "Linke brings it out of defence for Germany.",
    "basis": "simulated"
   },
   {
    "id": "l068",
-   "voice": "second",
-   "start": 323.06,
-   "end": 327.92,
-   "text": "They are going to have to go round Brazil, because they are not going through them.",
-   "caption": "They are going to have to go round Brazil, because they are not going through them.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 322.71,
+   "end": 324.93,
+   "text": "But Edmilson reads it and steps in.",
+   "caption": "But Edmilson reads it and steps in.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Edmilson",
+   "team": "BRA"
   },
   {
    "id": "l069",
-   "voice": "main",
-   "start": 329.24,
-   "end": 333.29,
-   "text": "Brazil, patient. Edmilson to Marcos, and out again to Roque Junior.",
-   "caption": "Brazil, patient. Edmilson to Marcos, and out again to Roque Junior.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 326.69,
+   "end": 329.32,
+   "text": "Brazil need more people in front of the ball.",
+   "caption": "Brazil need more people in front of the ball.",
+   "basis": "opinion"
   },
   {
    "id": "l070",
    "voice": "main",
-   "start": 333.59,
-   "end": 337.86,
-   "text": "Ronaldo drags Metzelder out of position, and there is a hole there now.",
-   "caption": "Ronaldo drags Metzelder out of position, and there is a hole there now.",
-   "basis": "simulated"
+   "start": 334.7,
+   "end": 340.11,
+   "text": "The golden goal is still with us. If this goes to extra time, one goal ends it on the spot.",
+   "caption": "The golden goal is still with us. If this goes to extra time, one goal ends it on the spot.",
+   "basis": "sourced",
+   "law": "golden_goal"
   },
   {
    "id": "l071",
    "voice": "main",
-   "start": 338.16,
-   "end": 341.02,
-   "text": "Schneider saw that coming from a long way off.",
-   "caption": "Schneider saw that coming from a long way off.",
-   "basis": "simulated"
+   "start": 343.19,
+   "end": 346.55,
+   "text": "Ronaldo stops, and starts, and he is half a yard clear.",
+   "caption": "Ronaldo stops, and starts, and he is half a yard clear.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Ronaldo",
+   "team": "BRA"
   },
   {
    "id": "l072",
-   "voice": "second",
-   "start": 341.32,
-   "end": 345.95,
-   "text": "Schneider and Gilberto Silva have run past each other about a hundred times now.",
-   "caption": "Schneider and Gilberto Silva have run past each other about a hundred times now.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 346.85,
+   "end": 350.44,
+   "text": "Lovely football from Brazil, with nothing at the end of it.",
+   "caption": "Lovely football from Brazil, with nothing at the end of it.",
+   "basis": "simulated"
   },
   {
    "id": "l073",
-   "voice": "main",
-   "start": 348.75,
-   "end": 351.78,
-   "text": "Hamann calls for it early, and Metzelder listens.",
-   "caption": "Hamann calls for it early, and Metzelder listens.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 350.74,
+   "end": 354.23,
+   "text": "Ronaldo wants to test Metzelder early. I would do the same.",
+   "caption": "Ronaldo wants to test Metzelder early. I would do the same.",
+   "basis": "opinion"
   },
   {
    "id": "l074",
-   "voice": "main",
-   "start": 352.08,
-   "end": 355.16,
-   "text": "Klose drops off the front, and Schneider sees him.",
-   "caption": "Klose drops off the front, and Schneider sees him.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 356.68,
+   "end": 360.68,
+   "text": "Neuville has tried the outside. I think he will try the inside next.",
+   "caption": "Neuville has tried the outside. I think he will try the inside next.",
+   "basis": "opinion"
   },
   {
    "id": "l075",
    "voice": "main",
-   "start": 355.46,
-   "end": 357.74,
-   "text": "Roberto Carlos, toe first, and away.",
-   "caption": "Roberto Carlos, toe first, and away.",
-   "basis": "simulated"
+   "start": 362.54,
+   "end": 366.93,
+   "text": "Schneider and Roberto Carlos, shoulder to shoulder, and Schneider has it.",
+   "caption": "Schneider and Roberto Carlos, shoulder to shoulder, and Schneider has it.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Roberto Carlos",
+   "team": "BRA"
   },
   {
    "id": "l076",
-   "voice": "second",
-   "start": 358.04,
-   "end": 361.81,
-   "text": "Rudi Voller has one pair of eyes, and eleven men to worry about.",
-   "caption": "Rudi Voller has one pair of eyes, and eleven men to worry about.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 367.23,
+   "end": 370.31,
+   "text": "Up to Klose, who is all on his own for the moment.",
+   "caption": "Up to Klose, who is all on his own for the moment.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l077",
    "voice": "main",
-   "start": 364.81,
-   "end": 367.72,
-   "text": "Edmilson drives it along the ground to Rivaldo.",
-   "caption": "Edmilson drives it along the ground to Rivaldo.",
+   "start": 370.61,
+   "end": 374.77,
+   "text": "Klose and Neuville go for the same ball, and neither of them gets it.",
+   "caption": "Klose and Neuville go for the same ball, and neither of them gets it.",
    "basis": "simulated"
   },
   {
    "id": "l078",
-   "voice": "main",
-   "start": 368.02,
-   "end": 371.1,
-   "text": "Roberto Carlos clips it up to the head of Rivaldo.",
-   "caption": "Roberto Carlos clips it up to the head of Rivaldo.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 375.07,
+   "end": 377.87,
+   "text": "Metzelder is a good size for this kind of match.",
+   "caption": "Metzelder is a good size for this kind of match.",
+   "basis": "opinion"
   },
   {
    "id": "l079",
    "voice": "main",
-   "start": 371.4,
-   "end": 375.84,
-   "text": "Rivaldo is on his own in there, and three German shirts come away with it.",
-   "caption": "Rivaldo is on his own in there, and three German shirts come away with it.",
-   "basis": "simulated"
+   "start": 380.74,
+   "end": 384.1,
+   "text": "Brazil go from right to left, Roque Junior to Edmilson.",
+   "caption": "Brazil go from right to left, Roque Junior to Edmilson.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Roque Junior",
+   "team": "BRA"
   },
   {
    "id": "l080",
-   "voice": "second",
-   "start": 377.3,
-   "end": 382.5,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Kleberson working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Kleberson working.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 384.4,
+   "end": 387.99,
+   "text": "A dummy from Roberto Carlos, and Hamann goes the wrong way.",
+   "caption": "A dummy from Roberto Carlos, and Hamann goes the wrong way.",
+   "basis": "simulated"
   },
   {
    "id": "l081",
-   "voice": "second",
-   "start": 384.7,
-   "end": 389.56,
-   "text": "Germany opened this tournament with a win over Saudi Arabia, by eight goals to nil.",
-   "caption": "Germany opened this tournament with a win over Saudi Arabia, by eight goals to nil.",
-   "basis": "sourced"
+   "voice": "main",
+   "start": 388.29,
+   "end": 390.86,
+   "text": "Hamann was there again. He is everywhere.",
+   "caption": "Hamann was there again. He is everywhere.",
+   "basis": "simulated"
   },
   {
    "id": "l082",
    "voice": "second",
-   "start": 393.37,
-   "end": 398.63,
-   "text": "Germany are passing it well, but they are passing it in front of Brazil, not behind them.",
-   "caption": "Germany are passing it well, but they are passing it in front of Brazil, not behind them.",
+   "start": 393.52,
+   "end": 398.83,
+   "text": "You do not stop Klose with one man. You slow him down with one man, and stop him with two.",
+   "caption": "You do not stop Klose with one man. You slow him down with one man, and stop him with two.",
    "basis": "opinion"
   },
   {
@@ -1056,221 +1144,248 @@
   {
    "id": "l085",
    "voice": "main",
-   "start": 409.11,
-   "end": 412.14,
-   "text": "Linke goes past Ronaldinho as if he is not there.",
-   "caption": "Linke goes past Ronaldinho as if he is not there.",
+   "start": 409.6,
+   "end": 411.77,
+   "text": "One-two between Bode and Neuville.",
+   "caption": "One-two between Bode and Neuville.",
    "basis": "simulated"
   },
   {
    "id": "l086",
    "voice": "main",
-   "start": 412.44,
-   "end": 414.83,
-   "text": "Klose checks back onto his other foot.",
-   "caption": "Klose checks back onto his other foot.",
-   "basis": "simulated"
+   "start": 412.07,
+   "end": 414.92,
+   "text": "And Lucio waits, waits, and takes it from him.",
+   "caption": "And Lucio waits, waits, and takes it from him.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Lucio",
+   "team": "BRA"
   },
   {
    "id": "l087",
-   "voice": "main",
-   "start": 415.13,
-   "end": 419.24,
-   "text": "And it will not come down for Neuville. Roque Junior heads it clear.",
-   "caption": "And it will not come down for Neuville. Roque Junior heads it clear.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 415.22,
+   "end": 419.34,
+   "text": "Kahn is talking all the time. A good goalkeeper sees everything first.",
+   "caption": "Kahn is talking all the time. A good goalkeeper sees everything first.",
+   "basis": "opinion"
   },
   {
    "id": "l088",
-   "voice": "main",
-   "start": 422.33,
-   "end": 425.58,
-   "text": "Ronaldinho turns Ramelow one way, and goes the other.",
-   "caption": "Ronaldinho turns Ramelow one way, and goes the other.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 424.7,
+   "end": 429.44,
+   "text": "To get here, Germany had to go past South Korea. They did it by one goal to nil.",
+   "caption": "To get here, Germany had to go past South Korea. They did it by one goal to nil.",
+   "basis": "sourced"
   },
   {
    "id": "l089",
-   "voice": "main",
-   "start": 425.88,
-   "end": 429.69,
-   "text": "Ramelow sticks to him like chewing gum, and wins it in the end.",
-   "caption": "Ramelow sticks to him like chewing gum, and wins it in the end.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 432.49,
+   "end": 437.86,
+   "text": "The first touch from Ronaldo has been lovely. It gives him a second that others do not have.",
+   "caption": "The first touch from Ronaldo has been lovely. It gives him a second that others do not have.",
+   "basis": "opinion"
   },
   {
    "id": "l090",
-   "voice": "second",
-   "start": 429.99,
-   "end": 434.16,
-   "text": "Ronaldo is playing on the shoulder of Ramelow. Any slip, and he is in.",
-   "caption": "Ronaldo is playing on the shoulder of Ramelow. Any slip, and he is in.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 438.16,
+   "end": 441.24,
+   "text": "Brazil have won the second ball. It is Cafu's now.",
+   "caption": "Brazil have won the second ball. It is Cafu's now.",
+   "basis": "simulated"
   },
   {
    "id": "l091",
-   "voice": "second",
-   "start": 436.14,
-   "end": 439.34,
-   "text": "Metzelder has a lovely left foot, or a very lucky one.",
-   "caption": "Metzelder has a lovely left foot, or a very lucky one.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 441.54,
+   "end": 445.3,
+   "text": "Jeremies intercepts, and now Brazil have to run the other way.",
+   "caption": "Jeremies intercepts, and now Brazil have to run the other way.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Jeremies",
+   "team": "GER"
   },
   {
    "id": "l092",
    "voice": "main",
-   "start": 441.8,
-   "end": 444.77,
-   "text": "Bode asks for it, and Metzelder gives it to him.",
-   "caption": "Bode asks for it, and Metzelder gives it to him.",
+   "start": 446.75,
+   "end": 448.41,
+   "text": "Frings slows it all down.",
+   "caption": "Frings slows it all down.",
    "basis": "simulated"
   },
   {
    "id": "l093",
    "voice": "main",
-   "start": 445.07,
-   "end": 448.43,
-   "text": "Edmilson stays on his feet, and that is why he wins it.",
-   "caption": "Edmilson stays on his feet, and that is why he wins it.",
+   "start": 448.71,
+   "end": 451.45,
+   "text": "Smothered. Cafu and Lucio, one on each side.",
+   "caption": "Smothered. Cafu and Lucio, one on each side.",
    "basis": "simulated"
   },
   {
    "id": "l094",
    "voice": "second",
-   "start": 448.73,
-   "end": 452.51,
-   "text": "Neuville and Klose understand each other. You cannot coach that.",
-   "caption": "Neuville and Klose understand each other. You cannot coach that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l095",
-   "voice": "second",
-   "start": 454.82,
-   "end": 458.99,
-   "text": "Ronaldo is pulling them all over the place, and somebody should use it.",
-   "caption": "Ronaldo is pulling them all over the place, and somebody should use it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l096",
-   "voice": "main",
-   "start": 462.07,
-   "end": 464.75,
-   "text": "Brazil keep it. Lucio, Cafu, back to Lucio.",
-   "caption": "Brazil keep it. Lucio, Cafu, back to Lucio.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l097",
-   "voice": "main",
-   "start": 465.05,
-   "end": 468.81,
-   "text": "Germany shut the gate, with Schneider the last man through it.",
-   "caption": "Germany shut the gate, with Schneider the last man through it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l098",
-   "voice": "second",
-   "start": 469.11,
-   "end": 471.68,
-   "text": "Lucio is a good size for this kind of match.",
-   "caption": "Lucio is a good size for this kind of match.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l099",
-   "voice": "second",
-   "start": 473.34,
-   "end": 475.51,
-   "text": "Klose just needs one to drop for him.",
-   "caption": "Klose just needs one to drop for him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l100",
-   "voice": "second",
-   "start": 477.16,
-   "end": 479.1,
+   "start": 451.75,
+   "end": 453.7,
    "text": "Germany have found a rhythm here.",
    "caption": "Germany have found a rhythm here.",
    "basis": "opinion"
   },
   {
+   "id": "l095",
+   "voice": "main",
+   "start": 456.44,
+   "end": 459.98,
+   "text": "Neuville chases it back to Marcos, who plays it round him.",
+   "caption": "Neuville chases it back to Marcos, who plays it round him.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Neuville",
+   "team": "GER"
+  },
+  {
+   "id": "l096",
+   "voice": "main",
+   "start": 460.28,
+   "end": 464.09,
+   "text": "There is space behind Metzelder, and Ronaldinho has smelled it.",
+   "caption": "There is space behind Metzelder, and Ronaldinho has smelled it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l097",
+   "voice": "main",
+   "start": 464.39,
+   "end": 467.36,
+   "text": "Almost. Bode got the very end of his boot to it.",
+   "caption": "Almost. Bode got the very end of his boot to it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l098",
+   "voice": "second",
+   "start": 467.66,
+   "end": 471.66,
+   "text": "Everybody in here has an opinion about Ronaldo. Including Metzelder.",
+   "caption": "Everybody in here has an opinion about Ronaldo. Including Metzelder.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l099",
+   "voice": "second",
+   "start": 473.15,
+   "end": 476.01,
+   "text": "Linke and Metzelder have hardly put a foot wrong.",
+   "caption": "Linke and Metzelder have hardly put a foot wrong.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l100",
+   "voice": "second",
+   "start": 477.42,
+   "end": 481.19,
+   "text": "Neuville keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Neuville keeps drifting inside. That leaves the whole wing open.",
+   "basis": "opinion"
+  },
+  {
    "id": "l101",
    "voice": "main",
-   "start": 482.03,
-   "end": 484.94,
-   "text": "And there is Klose, number eleven, on the move.",
-   "caption": "And there is Klose, number eleven, on the move.",
-   "basis": "simulated"
+   "start": 484.7,
+   "end": 489.2,
+   "text": "In the quarter-final it was England, and Brazil won it by two goals to one.",
+   "caption": "In the quarter-final it was England, and Brazil won it by two goals to one.",
+   "basis": "sourced"
   },
   {
    "id": "l102",
    "voice": "main",
-   "start": 485.24,
-   "end": 488.09,
-   "text": "And Lucio waits, waits, and takes it from him.",
-   "caption": "And Lucio waits, waits, and takes it from him.",
-   "basis": "simulated"
+   "start": 491.89,
+   "end": 494.11,
+   "text": "Schneider drops deep to collect it.",
+   "caption": "Schneider drops deep to collect it.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Schneider",
+   "team": "GER"
   },
   {
    "id": "l103",
+   "voice": "main",
+   "start": 494.41,
+   "end": 497.21,
+   "text": "Klose drifts inside and nobody goes with him.",
+   "caption": "Klose drifts inside and nobody goes with him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l104",
+   "voice": "main",
+   "start": 497.51,
+   "end": 500.7,
+   "text": "Edmilson gets his body in the way, and that is that.",
+   "caption": "Edmilson gets his body in the way, and that is that.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l105",
    "voice": "second",
-   "start": 488.39,
-   "end": 491.99,
+   "start": 501.0,
+   "end": 504.6,
+   "text": "Good players make time. Bode has made himself a whole second.",
+   "caption": "Good players make time. Bode has made himself a whole second.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l106",
+   "voice": "second",
+   "start": 506.25,
+   "end": 509.85,
    "text": "Collina has the best view in the ground, and the hardest job.",
    "caption": "Collina has the best view in the ground, and the hardest job.",
    "basis": "opinion"
   },
   {
-   "id": "l104",
-   "voice": "second",
-   "start": 494.28,
-   "end": 497.48,
-   "text": "Roberto Carlos does not run much. He does not have to.",
-   "caption": "Roberto Carlos does not run much. He does not have to.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 497.78,
-   "end": 500.75,
-   "text": "Marcos goes long this time, looking for Rivaldo.",
-   "caption": "Marcos goes long this time, looking for Rivaldo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l106",
-   "voice": "main",
-   "start": 501.05,
-   "end": 504.01,
-   "text": "It is a yard behind Rivaldo, and he has to stop.",
-   "caption": "It is a yard behind Rivaldo, and he has to stop.",
-   "basis": "simulated"
-  },
-  {
    "id": "l107",
-   "voice": "main",
-   "start": 504.7,
-   "end": 510.62,
-   "text": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
-   "caption": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 512.94,
+   "end": 516.14,
+   "text": "Gilberto Silva does not run much. He does not have to.",
+   "caption": "Gilberto Silva does not run much. He does not have to.",
+   "basis": "opinion"
   },
   {
    "id": "l108",
-   "voice": "second",
-   "start": 513.81,
-   "end": 517.47,
-   "text": "Bode saw it. Good players see it. The very good ones play it.",
-   "caption": "Bode saw it. Good players see it. The very good ones play it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 516.44,
+   "end": 519.69,
+   "text": "Collected by Roque Junior, just outside his own area.",
+   "caption": "Collected by Roque Junior, just outside his own area.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Roque Junior",
+   "team": "BRA"
   },
   {
    "id": "l109",
+   "voice": "main",
+   "start": 519.99,
+   "end": 521.6,
+   "text": "Metzelder heads it away.",
+   "caption": "Metzelder heads it away.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Metzelder",
+   "team": "GER"
+  },
+  {
+   "id": "l110",
    "voice": "main",
    "start": 523.15,
    "end": 524.35,
@@ -1279,7 +1394,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l110",
+   "id": "l111",
    "voice": "main",
    "start": 524.7,
    "end": 525.51,
@@ -1288,34 +1403,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l111",
-   "voice": "main",
-   "start": 529.02,
-   "end": 532.04,
-   "text": "A clever little pass inside, and Klose is moving.",
-   "caption": "A clever little pass inside, and Klose is moving.",
-   "basis": "simulated"
-  },
-  {
    "id": "l112",
-   "voice": "main",
-   "start": 532.34,
-   "end": 535.59,
-   "text": "Kleberson arrives like a train, and he gets the ball.",
-   "caption": "Kleberson arrives like a train, and he gets the ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l113",
    "voice": "second",
-   "start": 535.89,
-   "end": 540.86,
-   "text": "You see how Klose looks over his shoulder? He knows where Edmilson is, all the time.",
-   "caption": "You see how Klose looks over his shoulder? He knows where Edmilson is, all the time.",
+   "start": 529.04,
+   "end": 534.69,
+   "text": "Gilberto Silva is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "caption": "Gilberto Silva is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
    "basis": "opinion"
   },
   {
-   "id": "l114",
+   "id": "l113",
    "voice": "main",
    "start": 542.01,
    "end": 544.35,
@@ -1324,7 +1421,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l115",
+   "id": "l114",
    "voice": "main",
    "start": 544.7,
    "end": 546.99,
@@ -1333,16 +1430,37 @@
    "basis": "sourced"
   },
   {
+   "id": "l115",
+   "voice": "main",
+   "start": 550.55,
+   "end": 554.08,
+   "text": "Back it goes to Kahn, and he starts the whole thing again.",
+   "caption": "Back it goes to Kahn, and he starts the whole thing again.",
+   "basis": "simulated"
+  },
+  {
    "id": "l116",
-   "voice": "second",
-   "start": 550.29,
-   "end": 555.71,
-   "text": "You do not stop Ronaldo with one man. You slow him down with one man, and stop him with two.",
-   "caption": "You do not stop Ronaldo with one man. You slow him down with one man, and stop him with two.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 554.38,
+   "end": 556.61,
+   "text": "Neuville takes it on the half turn.",
+   "caption": "Neuville takes it on the half turn.",
+   "basis": "simulated",
+   "skill": "half_turn",
+   "player": "Neuville",
+   "team": "GER"
   },
   {
    "id": "l117",
+   "voice": "main",
+   "start": 556.91,
+   "end": 559.71,
+   "text": "He waits too long, and Lucio closes the door.",
+   "caption": "He waits too long, and Lucio closes the door.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l118",
    "voice": "main",
    "start": 562.01,
    "end": 564.35,
@@ -1351,7 +1469,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l118",
+   "id": "l119",
    "voice": "main",
    "start": 564.7,
    "end": 566.7,
@@ -1360,7 +1478,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l119",
+   "id": "l120",
    "voice": "second",
    "start": 567.05,
    "end": 571.16,
@@ -1369,7 +1487,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l120",
+   "id": "l121",
    "voice": "main",
    "start": 575.0,
    "end": 578.08,
@@ -1378,7 +1496,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l121",
+   "id": "l122",
    "voice": "second",
    "start": 578.43,
    "end": 582.26,
@@ -1387,7 +1505,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l122",
+   "id": "l123",
    "voice": "main",
    "start": 583.81,
    "end": 586.61,
@@ -1396,34 +1514,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l123",
-   "voice": "main",
-   "start": 589.91,
-   "end": 593.39,
-   "text": "Rivaldo and Linke have been doing this dance for a while.",
-   "caption": "Rivaldo and Linke have been doing this dance for a while.",
-   "basis": "simulated"
-  },
-  {
    "id": "l124",
-   "voice": "main",
-   "start": 593.69,
-   "end": 598.19,
-   "text": "Linke keeps showing him the outside, and in the end there is no pitch left.",
-   "caption": "Linke keeps showing him the outside, and in the end there is no pitch left.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l125",
    "voice": "second",
-   "start": 598.49,
-   "end": 602.66,
-   "text": "The distances are too big. Cafu and Rivaldo are in different postcodes.",
-   "caption": "The distances are too big. Cafu and Rivaldo are in different postcodes.",
+   "start": 589.99,
+   "end": 592.9,
+   "text": "Metzelder plays with his head. It saves his legs.",
+   "caption": "Metzelder plays with his head. It saves his legs.",
    "basis": "opinion"
   },
   {
+   "id": "l125",
+   "voice": "main",
+   "start": 593.2,
+   "end": 596.45,
+   "text": "Marcos drops it on the toe of Roberto Carlos. Lovely.",
+   "caption": "Marcos drops it on the toe of Roberto Carlos. Lovely.",
+   "basis": "simulated"
+  },
+  {
    "id": "l126",
+   "voice": "main",
+   "start": 596.75,
+   "end": 599.89,
+   "text": "Metzelder turns it back to his goalkeeper, no fuss.",
+   "caption": "Metzelder turns it back to his goalkeeper, no fuss.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Metzelder",
+   "team": "GER"
+  },
+  {
+   "id": "l127",
    "voice": "main",
    "start": 604.68,
    "end": 606.91,
@@ -1432,7 +1553,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l127",
+   "id": "l128",
    "voice": "main",
    "start": 607.26,
    "end": 609.43,
@@ -1441,25 +1562,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l128",
-   "voice": "second",
-   "start": 612.45,
-   "end": 615.47,
-   "text": "Lucio against Neuville. I could watch that all day.",
-   "caption": "Lucio against Neuville. I could watch that all day.",
-   "basis": "opinion"
-  },
-  {
    "id": "l129",
    "voice": "second",
-   "start": 617.39,
-   "end": 621.11,
-   "text": "Good players make time. Hamann has made himself a whole second.",
-   "caption": "Good players make time. Hamann has made himself a whole second.",
+   "start": 612.82,
+   "end": 616.71,
+   "text": "Cafu and Frings have run past each other about a hundred times now.",
+   "caption": "Cafu and Frings have run past each other about a hundred times now.",
    "basis": "opinion"
   },
   {
    "id": "l130",
+   "voice": "second",
+   "start": 618.22,
+   "end": 620.97,
+   "text": "Brazil defend as if every ball is the last one.",
+   "caption": "Brazil defend as if every ball is the last one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l131",
    "voice": "main",
    "start": 623.37,
    "end": 626.91,
@@ -1468,7 +1589,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l131",
+   "id": "l132",
    "voice": "main",
    "start": 627.26,
    "end": 629.82,
@@ -1477,7 +1598,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l132",
+   "id": "l133",
    "voice": "second",
    "start": 630.17,
    "end": 632.69,
@@ -1486,43 +1607,56 @@
    "basis": "opinion"
   },
   {
-   "id": "l133",
-   "voice": "second",
-   "start": 636.54,
-   "end": 640.65,
-   "text": "When Germany lose it, count how many run back. That is the real test.",
-   "caption": "When Germany lose it, count how many run back. That is the real test.",
-   "basis": "opinion"
-  },
-  {
    "id": "l134",
    "voice": "main",
-   "start": 640.95,
-   "end": 642.73,
-   "text": "Schneider speeds it all up.",
-   "caption": "Schneider speeds it all up.",
+   "start": 636.62,
+   "end": 639.75,
+   "text": "Jeremies, number sixteen, wants it, and he gets it.",
+   "caption": "Jeremies, number sixteen, wants it, and he gets it.",
    "basis": "simulated"
   },
   {
    "id": "l135",
    "voice": "main",
-   "start": 643.03,
-   "end": 645.6,
-   "text": "Edmilson gets up early, and gets it away.",
-   "caption": "Edmilson gets up early, and gets it away.",
-   "basis": "simulated"
+   "start": 640.05,
+   "end": 643.08,
+   "text": "Jeremies disguises it, and slides it to Neuville.",
+   "caption": "Jeremies disguises it, and slides it to Neuville.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Jeremies",
+   "team": "GER"
   },
   {
    "id": "l136",
-   "voice": "second",
-   "start": 647.93,
-   "end": 651.36,
-   "text": "If you let Roberto Carlos turn, you are running backwards.",
-   "caption": "If you let Roberto Carlos turn, you are running backwards.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 643.38,
+   "end": 645.89,
+   "text": "Brazil win it, and now it is their turn.",
+   "caption": "Brazil win it, and now it is their turn.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
   },
   {
    "id": "l137",
+   "voice": "second",
+   "start": 646.19,
+   "end": 648.02,
+   "text": "Brazil do not mind this at all.",
+   "caption": "Brazil do not mind this at all.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l138",
+   "voice": "second",
+   "start": 649.76,
+   "end": 651.82,
+   "text": "Kleberson has hardly wasted a ball.",
+   "caption": "Kleberson has hardly wasted a ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l139",
    "voice": "main",
    "start": 654.96,
    "end": 656.91,
@@ -1531,7 +1665,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l138",
+   "id": "l140",
    "voice": "main",
    "start": 657.26,
    "end": 658.12,
@@ -1540,259 +1674,236 @@
    "basis": "sourced"
   },
   {
-   "id": "l139",
+   "id": "l141",
+   "voice": "main",
+   "start": 662.07,
+   "end": 665.38,
+   "text": "Ronaldinho cushions it, first time, to Gilberto Silva.",
+   "caption": "Ronaldinho cushions it, first time, to Gilberto Silva.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Ronaldinho",
+   "team": "BRA"
+  },
+  {
+   "id": "l142",
+   "voice": "main",
+   "start": 665.68,
+   "end": 670.12,
+   "text": "Rivaldo slips just as he goes to cross it, and Germany are out of trouble.",
+   "caption": "Rivaldo slips just as he goes to cross it, and Germany are out of trouble.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l143",
    "voice": "second",
-   "start": 660.83,
-   "end": 664.6,
+   "start": 670.42,
+   "end": 674.42,
+   "text": "Ronaldinho and Rivaldo understand each other. You cannot coach that.",
+   "caption": "Ronaldinho and Rivaldo understand each other. You cannot coach that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l144",
+   "voice": "second",
+   "start": 677.26,
+   "end": 682.23,
+   "text": "In the quarter-final it was the United States, and Germany won it by one goal to nil.",
+   "caption": "In the quarter-final it was the United States, and Germany won it by one goal to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l145",
+   "voice": "second",
+   "start": 684.29,
+   "end": 688.57,
+   "text": "Brazil are narrow, very narrow. Neuville should have chalk on his boots.",
+   "caption": "Brazil are narrow, very narrow. Neuville should have chalk on his boots.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l146",
+   "voice": "second",
+   "start": 691.4,
+   "end": 695.17,
    "text": "A match like this one, Collina needs good legs and a thick skin.",
    "caption": "A match like this one, Collina needs good legs and a thick skin.",
    "basis": "opinion"
   },
   {
-   "id": "l140",
-   "voice": "second",
-   "start": 666.61,
-   "end": 670.21,
-   "text": "Germany have left one side open, and I am not sure they know.",
-   "caption": "Germany have left one side open, and I am not sure they know.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l141",
-   "voice": "second",
-   "start": 677.26,
-   "end": 682.0,
-   "text": "To get here, Germany had to go past South Korea. They did it by one goal to nil.",
-   "caption": "To get here, Germany had to go past South Korea. They did it by one goal to nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l142",
-   "voice": "main",
-   "start": 685.66,
-   "end": 689.94,
-   "text": "Ronaldinho wants it in behind. Gilberto Silva gives it to him in front.",
-   "caption": "Ronaldinho wants it in behind. Gilberto Silva gives it to him in front.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 690.24,
-   "end": 693.03,
-   "text": "Linke slides, and he takes the ball, cleanly.",
-   "caption": "Linke slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l144",
-   "voice": "second",
-   "start": 693.33,
-   "end": 697.45,
-   "text": "Gilberto Silva is pointing where he wants it. He is the boss in there.",
-   "caption": "Gilberto Silva is pointing where he wants it. He is the boss in there.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l145",
-   "voice": "main",
-   "start": 700.48,
-   "end": 703.85,
-   "text": "Germany work it out from the left, Ramelow to Jeremies.",
-   "caption": "Germany work it out from the left, Ramelow to Jeremies.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l146",
-   "voice": "main",
-   "start": 704.15,
-   "end": 707.11,
-   "text": "Neuville drifts inside and nobody goes with him.",
-   "caption": "Neuville drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
    "id": "l147",
-   "voice": "main",
-   "start": 707.41,
-   "end": 710.66,
-   "text": "Neuville looks up, and there is nobody in the middle.",
-   "caption": "Neuville looks up, and there is nobody in the middle.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 697.18,
+   "end": 700.33,
+   "text": "There is a pass on there, and Frings has not seen it.",
+   "caption": "There is a pass on there, and Frings has not seen it.",
+   "basis": "opinion"
   },
   {
    "id": "l148",
-   "voice": "main",
-   "start": 713.6,
-   "end": 715.94,
-   "text": "Ronaldinho takes it on the half turn.",
-   "caption": "Ronaldinho takes it on the half turn.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 707.26,
+   "end": 713.48,
+   "text": "The men with the flags used to be called linesmen. Since nineteen ninety-six, they are assistant referees.",
+   "caption": "The men with the flags used to be called linesmen. Since nineteen ninety-six, they are assistant referees.",
+   "basis": "sourced",
+   "law": "assistants"
   },
   {
    "id": "l149",
    "voice": "main",
-   "start": 716.24,
-   "end": 718.3,
-   "text": "Ronaldinho against two. Two win.",
-   "caption": "Ronaldinho against two. Two win.",
+   "start": 717.15,
+   "end": 720.4,
+   "text": "Three passes, four passes, and Germany are moving up.",
+   "caption": "Three passes, four passes, and Germany are moving up.",
    "basis": "simulated"
   },
   {
    "id": "l150",
-   "voice": "second",
-   "start": 718.6,
-   "end": 721.51,
-   "text": "Metzelder plays with his head. It saves his legs.",
-   "caption": "Metzelder plays with his head. It saves his legs.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 720.7,
+   "end": 723.38,
+   "text": "A touch from Lucio, and the danger is over.",
+   "caption": "A touch from Lucio, and the danger is over.",
+   "basis": "simulated"
   },
   {
    "id": "l151",
    "voice": "second",
-   "start": 724.59,
-   "end": 728.13,
-   "text": "Watch Klose when he does not have it. He never stops moving.",
-   "caption": "Watch Klose when he does not have it. He never stops moving.",
+   "start": 723.68,
+   "end": 728.02,
+   "text": "Kahn has been a spectator for a while. That is hard as well, you go cold.",
+   "caption": "Kahn has been a spectator for a while. That is hard as well, you go cold.",
    "basis": "opinion"
   },
   {
    "id": "l152",
    "voice": "second",
-   "start": 731.02,
-   "end": 735.13,
-   "text": "Simple football is the hardest football. Schneider makes it look easy.",
-   "caption": "Simple football is the hardest football. Schneider makes it look easy.",
+   "start": 730.06,
+   "end": 734.05,
+   "text": "Linke has read everything so far. It is like he has seen the script.",
+   "caption": "Linke has read everything so far. It is like he has seen the script.",
    "basis": "opinion"
   },
   {
    "id": "l153",
    "voice": "main",
    "start": 737.26,
-   "end": 740.96,
-   "text": "It began well for Brazil. Turkey, beaten by two goals to one.",
-   "caption": "It began well for Brazil. Turkey, beaten by two goals to one.",
+   "end": 741.7,
+   "text": "Brazil opened this tournament with a win over Turkey, by two goals to one.",
+   "caption": "Brazil opened this tournament with a win over Turkey, by two goals to one.",
    "basis": "sourced"
   },
   {
    "id": "l154",
-   "voice": "main",
-   "start": 743.46,
-   "end": 746.37,
-   "text": "Neuville pins Edmilson, and waits for the ball.",
-   "caption": "Neuville pins Edmilson, and waits for the ball.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 745.4,
+   "end": 749.0,
+   "text": "It is funny, everybody watches the ball. Watch Cafu instead.",
+   "caption": "It is funny, everybody watches the ball. Watch Cafu instead.",
+   "basis": "opinion"
   },
   {
    "id": "l155",
    "voice": "main",
-   "start": 746.67,
-   "end": 750.14,
-   "text": "Cut out by Edmilson, who has had a very tidy game so far.",
-   "caption": "Cut out by Edmilson, who has had a very tidy game so far.",
-   "basis": "simulated"
+   "start": 749.3,
+   "end": 753.06,
+   "text": "That is a good first touch from Cafu, and it gives him a yard.",
+   "caption": "That is a good first touch from Cafu, and it gives him a yard.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Cafu",
+   "team": "BRA"
   },
   {
    "id": "l156",
-   "voice": "second",
-   "start": 750.44,
-   "end": 754.96,
-   "text": "Gilberto Silva is walking a thin line there. One bad step and Hamann is gone.",
-   "caption": "Gilberto Silva is walking a thin line there. One bad step and Hamann is gone.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 753.36,
+   "end": 756.33,
+   "text": "And that is the end of that. Linke, up and away.",
+   "caption": "And that is the end of that. Linke, up and away.",
+   "basis": "simulated"
   },
   {
    "id": "l157",
    "voice": "main",
-   "start": 756.57,
-   "end": 758.96,
-   "text": "Give and go. Cafu gives, Rivaldo goes.",
-   "caption": "Give and go. Cafu gives, Rivaldo goes.",
-   "basis": "simulated"
+   "start": 758.63,
+   "end": 762.39,
+   "text": "Germany, patient. Ramelow to Kahn, and out again to Metzelder.",
+   "caption": "Germany, patient. Ramelow to Kahn, and out again to Metzelder.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Ramelow",
+   "team": "GER"
   },
   {
    "id": "l158",
    "voice": "main",
-   "start": 759.26,
-   "end": 763.37,
-   "text": "He tries to walk it through Linke. You do not walk it through Linke.",
-   "caption": "He tries to walk it through Linke. You do not walk it through Linke.",
+   "start": 762.69,
+   "end": 765.65,
+   "text": "Neuville lets it run too far, and Lucio mops up.",
+   "caption": "Neuville lets it run too far, and Lucio mops up.",
    "basis": "simulated"
   },
   {
    "id": "l159",
    "voice": "second",
-   "start": 763.67,
-   "end": 766.58,
-   "text": "Neuville is on his own up there. He looks lonely.",
-   "caption": "Neuville is on his own up there. He looks lonely.",
+   "start": 765.95,
+   "end": 769.38,
+   "text": "Neuville likes it to his feet. Give it to him to his feet.",
+   "caption": "Neuville likes it to his feet. Give it to him to his feet.",
    "basis": "opinion"
   },
   {
    "id": "l160",
-   "voice": "second",
-   "start": 769.47,
-   "end": 773.07,
-   "text": "It is funny, everybody watches the ball. Watch Bode instead.",
-   "caption": "It is funny, everybody watches the ball. Watch Bode instead.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 771.45,
+   "end": 774.19,
+   "text": "Edmilson chests it down and plays it simple.",
+   "caption": "Edmilson chests it down and plays it simple.",
+   "basis": "simulated",
+   "skill": "chest_control",
+   "player": "Edmilson",
+   "team": "BRA"
   },
   {
    "id": "l161",
    "voice": "main",
-   "start": 775.93,
-   "end": 778.1,
-   "text": "One-two between Bode and Neuville.",
-   "caption": "One-two between Bode and Neuville.",
+   "start": 774.49,
+   "end": 777.69,
+   "text": "It fizzles out, and Brazil have to come back for it.",
+   "caption": "It fizzles out, and Brazil have to come back for it.",
    "basis": "simulated"
   },
   {
    "id": "l162",
-   "voice": "main",
-   "start": 778.4,
-   "end": 782.05,
-   "text": "Roberto Carlos blocks the pass, and it spins away to nobody.",
-   "caption": "Roberto Carlos blocks the pass, and it spins away to nobody.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 777.99,
+   "end": 781.36,
+   "text": "I like the look of Brazil when they play it forward early.",
+   "caption": "I like the look of Brazil when they play it forward early.",
+   "basis": "opinion"
   },
   {
    "id": "l163",
    "voice": "second",
-   "start": 782.35,
-   "end": 786.18,
-   "text": "Roque Junior has kept Neuville quiet up to now. That is not easy.",
-   "caption": "Roque Junior has kept Neuville quiet up to now. That is not easy.",
-   "basis": "opinion"
+   "start": 787.26,
+   "end": 792.11,
+   "text": "Germany opened this tournament with a win over Saudi Arabia, by eight goals to nil.",
+   "caption": "Germany opened this tournament with a win over Saudi Arabia, by eight goals to nil.",
+   "basis": "sourced"
   },
   {
    "id": "l164",
-   "voice": "main",
-   "start": 788.29,
-   "end": 791.48,
-   "text": "Won back by Roberto Carlos, and Brazil can go again.",
-   "caption": "Won back by Roberto Carlos, and Brazil can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l165",
-   "voice": "main",
-   "start": 791.78,
-   "end": 795.6,
-   "text": "Schneider intercepts, and now Brazil have to run the other way.",
-   "caption": "Schneider intercepts, and now Brazil have to run the other way.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l166",
    "voice": "second",
-   "start": 795.9,
-   "end": 797.78,
-   "text": "Germany do not mind this at all.",
-   "caption": "Germany do not mind this at all.",
+   "start": 795.23,
+   "end": 799.4,
+   "text": "Brazil are happy to sit and wait. It takes patience to break that down.",
+   "caption": "Brazil are happy to sit and wait. It takes patience to break that down.",
    "basis": "opinion"
   },
   {
-   "id": "l167",
+   "id": "l165",
    "voice": "main",
    "start": 804.22,
    "end": 806.91,
@@ -1801,7 +1912,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l168",
+   "id": "l166",
    "voice": "main",
    "start": 807.66,
    "end": 810.45,
@@ -1810,7 +1921,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l169",
+   "id": "l167",
    "voice": "second",
    "start": 810.8,
    "end": 815.71,
@@ -1819,7 +1930,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l170",
+   "id": "l168",
    "voice": "main",
    "start": 816.06,
    "end": 817.55,
@@ -1828,7 +1939,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l171",
+   "id": "l169",
    "voice": "main",
    "start": 817.9,
    "end": 822.4,
@@ -1837,7 +1948,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l172",
+   "id": "l170",
    "voice": "second",
    "start": 822.75,
    "end": 828.47,
@@ -1846,151 +1957,155 @@
    "basis": "opinion"
   },
   {
-   "id": "l173",
+   "id": "l171",
    "voice": "second",
-   "start": 831.78,
-   "end": 835.61,
-   "text": "Brazil have the goal, and now they can wait and hit on the break.",
-   "caption": "Brazil have the goal, and now they can wait and hit on the break.",
+   "start": 832.41,
+   "end": 834.92,
+   "text": "Germany need the ball, and Brazil know it.",
+   "caption": "Germany need the ball, and Brazil know it.",
    "basis": "opinion"
+  },
+  {
+   "id": "l172",
+   "voice": "main",
+   "start": 835.22,
+   "end": 838.7,
+   "text": "Germany have numbers back, and Metzelder starts them off.",
+   "caption": "Germany have numbers back, and Metzelder starts them off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 839.0,
+   "end": 841.46,
+   "text": "Kleberson slides across and pinches it.",
+   "caption": "Kleberson slides across and pinches it.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Kleberson",
+   "team": "BRA"
   },
   {
    "id": "l174",
    "voice": "second",
-   "start": 837.26,
-   "end": 842.23,
-   "text": "In the quarter-final it was the United States, and Germany won it by one goal to nil.",
-   "caption": "In the quarter-final it was the United States, and Germany won it by one goal to nil.",
-   "basis": "sourced"
+   "start": 844.34,
+   "end": 847.03,
+   "text": "Look at Brazil now. Everybody wants the ball.",
+   "caption": "Look at Brazil now. Everybody wants the ball.",
+   "basis": "opinion"
   },
   {
    "id": "l175",
    "voice": "main",
-   "start": 846.06,
-   "end": 850.39,
-   "text": "Germany break up the play, and it is Hamann who comes out with the ball.",
-   "caption": "Germany break up the play, and it is Hamann who comes out with the ball.",
-   "basis": "simulated"
+   "start": 847.33,
+   "end": 849.56,
+   "text": "Lucio to Edmilson, no hurry at all.",
+   "caption": "Lucio to Edmilson, no hurry at all.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Lucio",
+   "team": "BRA"
   },
   {
    "id": "l176",
    "voice": "main",
-   "start": 850.69,
-   "end": 853.65,
-   "text": "Brazil mop it up, and Roque Junior walks it out.",
-   "caption": "Brazil mop it up, and Roque Junior walks it out.",
+   "start": 849.86,
+   "end": 853.22,
+   "text": "Not quite the weight on it, and Ramelow says thank you.",
+   "caption": "Not quite the weight on it, and Ramelow says thank you.",
    "basis": "simulated"
   },
   {
    "id": "l177",
-   "voice": "second",
-   "start": 853.95,
-   "end": 858.47,
-   "text": "Roque Junior has his sleeves up. Nothing is going past him if he can help it.",
-   "caption": "Roque Junior has his sleeves up. Nothing is going past him if he can help it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 854.67,
+   "end": 857.86,
+   "text": "Neuville turns Edmilson one way, and goes the other.",
+   "caption": "Neuville turns Edmilson one way, and goes the other.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Neuville",
+   "team": "GER"
   },
   {
    "id": "l178",
    "voice": "main",
-   "start": 860.57,
-   "end": 863.59,
-   "text": "Roque Junior takes a touch and has a look around.",
-   "caption": "Roque Junior takes a touch and has a look around.",
-   "basis": "simulated"
+   "start": 858.16,
+   "end": 862.26,
+   "text": "Edmilson stays on his feet, waits for it, and then puts his foot in.",
+   "caption": "Edmilson stays on his feet, waits for it, and then puts his foot in.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Edmilson",
+   "team": "BRA"
   },
   {
    "id": "l179",
-   "voice": "main",
-   "start": 863.89,
-   "end": 867.2,
-   "text": "Ronaldo and Rivaldo, side by side, both asking for it.",
-   "caption": "Ronaldo and Rivaldo, side by side, both asking for it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 862.56,
+   "end": 866.85,
+   "text": "Edmilson has his sleeves up. Nothing is going past him if he can help it.",
+   "caption": "Edmilson has his sleeves up. Nothing is going past him if he can help it.",
+   "basis": "opinion"
   },
   {
    "id": "l180",
-   "voice": "main",
-   "start": 867.5,
-   "end": 871.54,
-   "text": "It is a little bit in front of Ronaldo, and a little bit is enough.",
-   "caption": "It is a little bit in front of Ronaldo, and a little bit is enough.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 869.29,
+   "end": 873.28,
+   "text": "Germany have to answer. Not in one minute, but they have to answer.",
+   "caption": "Germany have to answer. Not in one minute, but they have to answer.",
+   "basis": "opinion"
   },
   {
    "id": "l181",
-   "voice": "second",
-   "start": 871.84,
-   "end": 875.33,
-   "text": "One ball into the box, that is all it takes to change this.",
-   "caption": "One ball into the box, that is all it takes to change this.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 877.26,
+   "end": 882.95,
+   "text": "At a penalty, the goalkeeper may move along his line now, left or right. He may not come off it.",
+   "caption": "At a penalty, the goalkeeper may move along his line now, left or right. He may not come off it.",
+   "basis": "sourced",
+   "law": "penalty_keeper_side"
   },
   {
    "id": "l182",
    "voice": "main",
-   "start": 877.56,
-   "end": 881.54,
+   "start": 884.52,
+   "end": 888.51,
    "text": "A change for Germany. Number twenty, Bierhoff, comes on for Klose.",
    "caption": "A change for Germany. Number twenty, Bierhoff, comes on for Klose.",
    "basis": "sourced"
   },
   {
    "id": "l183",
-   "voice": "second",
-   "start": 885.16,
-   "end": 888.76,
-   "text": "Brazil are dropping deeper and deeper. That is always a risk.",
-   "caption": "Brazil are dropping deeper and deeper. That is always a risk.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 892.69,
+   "end": 896.57,
+   "text": "It is bouncing, it is awkward, but Ronaldo has it under control.",
+   "caption": "It is bouncing, it is awkward, but Ronaldo has it under control.",
+   "basis": "simulated"
   },
   {
    "id": "l184",
    "voice": "main",
-   "start": 889.06,
-   "end": 891.97,
-   "text": "A header from Ramelow, and it drops for Hamann.",
-   "caption": "A header from Ramelow, and it drops for Hamann.",
+   "start": 896.87,
+   "end": 901.08,
+   "text": "It is a little bit in front of Ronaldinho, and a little bit is enough.",
+   "caption": "It is a little bit in front of Ronaldinho, and a little bit is enough.",
    "basis": "simulated"
   },
   {
    "id": "l185",
-   "voice": "main",
-   "start": 892.27,
-   "end": 895.12,
-   "text": "That is where Bierhoff wanted it a second ago.",
-   "caption": "That is where Bierhoff wanted it a second ago.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l186",
    "voice": "second",
-   "start": 896.77,
-   "end": 900.88,
-   "text": "Give Ronaldo half a yard, and you know what happens. We have seen it.",
-   "caption": "Give Ronaldo half a yard, and you know what happens. We have seen it.",
+   "start": 901.38,
+   "end": 904.47,
+   "text": "Every pass sideways is a few more seconds for Brazil.",
+   "caption": "Every pass sideways is a few more seconds for Brazil.",
    "basis": "opinion"
   },
   {
-   "id": "l187",
-   "voice": "main",
-   "start": 901.18,
-   "end": 904.26,
-   "text": "Roque Junior, a few steps forward, and a few more.",
-   "caption": "Roque Junior, a few steps forward, and a few more.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l188",
-   "voice": "main",
-   "start": 904.56,
-   "end": 906.56,
-   "text": "Schneider nicks it off his toe.",
-   "caption": "Schneider nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l189",
+   "id": "l186",
    "voice": "main",
    "start": 907.56,
    "end": 911.77,
@@ -1999,16 +2114,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l190",
+   "id": "l187",
    "voice": "second",
-   "start": 914.51,
-   "end": 917.08,
-   "text": "Linke is playing as a forward now. Why not?",
-   "caption": "Linke is playing as a forward now. Why not?",
+   "start": 914.74,
+   "end": 918.34,
+   "text": "Brazil are dropping deeper and deeper. That is always a risk.",
+   "caption": "Brazil are dropping deeper and deeper. That is always a risk.",
    "basis": "opinion"
   },
   {
-   "id": "l191",
+   "id": "l188",
    "voice": "main",
    "start": 923.09,
    "end": 926.91,
@@ -2017,7 +2132,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l192",
+   "id": "l189",
    "voice": "main",
    "start": 927.66,
    "end": 931.02,
@@ -2026,7 +2141,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l190",
    "voice": "second",
    "start": 931.37,
    "end": 938.91,
@@ -2035,7 +2150,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l194",
+   "id": "l191",
    "voice": "main",
    "start": 939.26,
    "end": 943.76,
@@ -2044,7 +2159,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l195",
+   "id": "l192",
    "voice": "second",
    "start": 944.11,
    "end": 949.48,
@@ -2053,43 +2168,55 @@
    "basis": "opinion"
   },
   {
-   "id": "l196",
+   "id": "l193",
    "voice": "main",
-   "start": 950.43,
-   "end": 954.88,
-   "text": "To get here, Brazil had to go past Turkey. They did it by one goal to nil.",
-   "caption": "To get here, Brazil had to go past Turkey. They did it by one goal to nil.",
+   "start": 951.22,
+   "end": 954.7,
+   "text": "Brazil beat Turkey in the semi-final, by one goal to nil.",
+   "caption": "Brazil beat Turkey in the semi-final, by one goal to nil.",
    "basis": "sourced"
   },
   {
-   "id": "l197",
-   "voice": "main",
-   "start": 958.66,
-   "end": 962.25,
-   "text": "A dummy from Hamann, and Roberto Carlos goes the wrong way.",
-   "caption": "A dummy from Hamann, and Roberto Carlos goes the wrong way.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l198",
-   "voice": "main",
-   "start": 962.55,
-   "end": 966.88,
-   "text": "Neuville and Bierhoff go for the same ball, and neither of them gets it.",
-   "caption": "Neuville and Bierhoff go for the same ball, and neither of them gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l199",
+   "id": "l194",
    "voice": "second",
-   "start": 967.18,
-   "end": 971.18,
-   "text": "Germany have to answer. Not in one minute, but they have to answer.",
-   "caption": "Germany have to answer. Not in one minute, but they have to answer.",
+   "start": 958.44,
+   "end": 962.39,
+   "text": "The Brazilian fans are looking at their watches more than the pitch.",
+   "caption": "The Brazilian fans are looking at their watches more than the pitch.",
    "basis": "opinion"
   },
   {
-   "id": "l200",
+   "id": "l195",
+   "voice": "main",
+   "start": 963.96,
+   "end": 968.46,
+   "text": "Bierhoff drags Roque Junior out of position, and there is a hole there now.",
+   "caption": "Bierhoff drags Roque Junior out of position, and there is a hole there now.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l196",
+   "voice": "main",
+   "start": 968.76,
+   "end": 972.12,
+   "text": "Well held up by Roque Junior, until his friends arrive.",
+   "caption": "Well held up by Roque Junior, until his friends arrive.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Roque Junior",
+   "team": "BRA"
+  },
+  {
+   "id": "l197",
+   "voice": "second",
+   "start": 972.42,
+   "end": 976.82,
+   "text": "You can see it in how they pass. One goal, and everything feels different.",
+   "caption": "You can see it in how they pass. One goal, and everything feels different.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l198",
    "voice": "main",
    "start": 977.56,
    "end": 981.15,
@@ -2098,7 +2225,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l201",
+   "id": "l199",
    "voice": "main",
    "start": 987.56,
    "end": 991.83,
@@ -2107,88 +2234,103 @@
    "basis": "sourced"
   },
   {
+   "id": "l200",
+   "voice": "second",
+   "start": 994.84,
+   "end": 997.59,
+   "text": "The clock is the best defender Brazil have got.",
+   "caption": "The clock is the best defender Brazil have got.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l201",
+   "voice": "main",
+   "start": 999.6,
+   "end": 1002.28,
+   "text": "It breaks to Roberto Carlos, and he is off.",
+   "caption": "It breaks to Roberto Carlos, and he is off.",
+   "basis": "simulated"
+  },
+  {
    "id": "l202",
    "voice": "main",
-   "start": 994.82,
-   "end": 996.94,
-   "text": "Gilberto Silva slows it all down.",
-   "caption": "Gilberto Silva slows it all down.",
-   "basis": "simulated"
+   "start": 1002.58,
+   "end": 1005.66,
+   "text": "Roberto Carlos clips it up to the head of Ronaldo.",
+   "caption": "Roberto Carlos clips it up to the head of Ronaldo.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Roberto Carlos",
+   "team": "BRA"
   },
   {
    "id": "l203",
    "voice": "main",
-   "start": 997.24,
-   "end": 1000.66,
-   "text": "Gilberto Silva carries it at Schneider, straight at him.",
-   "caption": "Gilberto Silva carries it at Schneider, straight at him.",
-   "basis": "simulated"
+   "start": 1005.96,
+   "end": 1008.64,
+   "text": "Linke wins the header, and he wins it well.",
+   "caption": "Linke wins the header, and he wins it well.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Linke",
+   "team": "GER"
   },
   {
    "id": "l204",
-   "voice": "main",
-   "start": 1000.96,
-   "end": 1004.09,
-   "text": "Ramelow gets his body in the way, and that is that.",
-   "caption": "Ramelow gets his body in the way, and that is that.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1008.94,
+   "end": 1011.34,
+   "text": "Brazil are in no hurry over anything now.",
+   "caption": "Brazil are in no hurry over anything now.",
+   "basis": "opinion"
   },
   {
    "id": "l205",
-   "voice": "second",
-   "start": 1004.39,
-   "end": 1008.34,
-   "text": "The Brazilian fans are looking at their watches more than the pitch.",
-   "caption": "The Brazilian fans are looking at their watches more than the pitch.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1013.39,
+   "end": 1017.95,
+   "text": "Asamoah with his back to play. He turns, and he is away from Gilberto Silva.",
+   "caption": "Asamoah with his back to play. He turns, and he is away from Gilberto Silva.",
+   "basis": "simulated",
+   "skill": "half_turn",
+   "player": "Gilberto Silva",
+   "team": "BRA"
   },
   {
    "id": "l206",
-   "voice": "second",
-   "start": 1010.84,
-   "end": 1014.03,
-   "text": "Germany need something special, and they need it soon.",
-   "caption": "Germany need something special, and they need it soon.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1018.25,
+   "end": 1021.21,
+   "text": "Asamoah drags it back with his studs, and turns.",
+   "caption": "Asamoah drags it back with his studs, and turns.",
+   "basis": "simulated",
+   "skill": "drag_back",
+   "player": "Asamoah",
+   "team": "GER"
   },
   {
    "id": "l207",
    "voice": "main",
-   "start": 1016.82,
-   "end": 1019.9,
-   "text": "Asamoah switches it, all the way across the pitch.",
-   "caption": "Asamoah switches it, all the way across the pitch.",
-   "basis": "simulated"
+   "start": 1021.51,
+   "end": 1025.56,
+   "text": "Roque Junior takes no chances, and it goes back where it came from.",
+   "caption": "Roque Junior takes no chances, and it goes back where it came from.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Roque Junior",
+   "team": "BRA"
   },
   {
    "id": "l208",
-   "voice": "main",
-   "start": 1020.2,
-   "end": 1024.64,
-   "text": "Neuville slips just as he goes to cross it, and Brazil are out of trouble.",
-   "caption": "Neuville slips just as he goes to cross it, and Brazil are out of trouble.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1027.0,
+   "end": 1030.83,
+   "text": "Brazil can take a few more risks now, and that makes them better.",
+   "caption": "Brazil can take a few more risks now, and that makes them better.",
+   "basis": "opinion"
   },
   {
    "id": "l209",
-   "voice": "second",
-   "start": 1024.94,
-   "end": 1027.8,
-   "text": "Get it into Bierhoff, and get people around him.",
-   "caption": "Get it into Bierhoff, and get people around him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l210",
-   "voice": "second",
-   "start": 1029.57,
-   "end": 1032.43,
-   "text": "Germany need two. So they need one very quickly.",
-   "caption": "Germany need two. So they need one very quickly.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l211",
    "voice": "main",
    "start": 1037.56,
    "end": 1041.77,
@@ -2197,34 +2339,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l212",
+   "id": "l210",
    "voice": "second",
-   "start": 1046.19,
-   "end": 1048.59,
-   "text": "Brazil are in no hurry over anything now.",
-   "caption": "Brazil are in no hurry over anything now.",
+   "start": 1045.6,
+   "end": 1048.57,
+   "text": "Germany are running out of time, and they know it.",
+   "caption": "Germany are running out of time, and they know it.",
    "basis": "opinion"
   },
   {
-   "id": "l213",
-   "voice": "main",
-   "start": 1048.89,
-   "end": 1051.86,
-   "text": "Roque Junior chests it down and plays it simple.",
-   "caption": "Roque Junior chests it down and plays it simple.",
-   "basis": "simulated"
+   "id": "l211",
+   "voice": "second",
+   "start": 1050.57,
+   "end": 1053.42,
+   "text": "Germany need two. So they need one very quickly.",
+   "caption": "Germany need two. So they need one very quickly.",
+   "basis": "opinion"
   },
   {
-   "id": "l214",
-   "voice": "main",
-   "start": 1052.16,
-   "end": 1055.24,
-   "text": "And Ramelow says no thanks, and thumps it upfield.",
-   "caption": "And Ramelow says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l215",
+   "id": "l212",
    "voice": "main",
    "start": 1057.56,
    "end": 1060.58,
@@ -2233,7 +2366,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l216",
+   "id": "l213",
    "voice": "main",
    "start": 1060.93,
    "end": 1064.24,
@@ -2242,7 +2375,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l217",
+   "id": "l214",
    "voice": "second",
    "start": 1064.59,
    "end": 1065.84,
@@ -2251,7 +2384,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l218",
+   "id": "l215",
    "voice": "main",
    "start": 1066.19,
    "end": 1072.06,
@@ -2260,7 +2393,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l219",
+   "id": "l216",
    "voice": "main",
    "start": 1073.21,
    "end": 1077.14,
@@ -2269,7 +2402,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l220",
+   "id": "l217",
    "voice": "main",
    "start": 1077.49,
    "end": 1080.85,
@@ -2278,7 +2411,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l221",
+   "id": "l218",
    "voice": "main",
    "start": 1081.2,
    "end": 1085.82,
@@ -2287,7 +2420,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l222",
+   "id": "l219",
    "voice": "second",
    "start": 1086.17,
    "end": 1092.79,
@@ -2296,7 +2429,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l223",
+   "id": "l220",
    "voice": "main",
    "start": 1093.14,
    "end": 1096.74,
