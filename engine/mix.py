@@ -163,9 +163,9 @@ def plan(r):
     for g in big + [end]:
         en = np.maximum(en, 1.5 * np.exp(-np.clip(T - g, 0, None) / 9) * (T >= g))
     en = np.convolve(np.pad(en, 4, "edge"), np.ones(9) / 9, "valid")
-    beds = [("crowd_bed", 0.2, T, en)]
+    beds = [("crowd_bed", 0.36, T, en)]
     if y == 2010:
-        beds.append(("crowd_vuvuzela", 0.11, T, 0.6 + 0.4 * en))
+        beds.append(("crowd_vuvuzela", 0.16, T, 0.6 + 0.4 * en))
     stickball.set_match(m.f)
     if stickball.STADIUM.k.get("sky") == "rain":
         beds.append(("rain", 0.3, T, np.ones(len(T))))
@@ -223,7 +223,15 @@ def mix(year, out, a=0.0, b=None, quiet=False):
             c = np.cumsum(np.insert(duck, 0, 0.0), dtype=np.float64)
             w = int(0.16 * SR)
             du = ((c[SR + w : SR + w + n] - c[SR - w : SR - w + n]) / (2 * w)).astype(np.float32)
-            bg = bed * 1.5 * (1 - 0.62 * du)[:, None] + fx * 0.85 * (1 - 0.25 * du)[:, None]
+            # under the voice the stands step back a little, and as far as it takes to stay 9 dB below it
+            bed *= 1.5
+            k = SR // 20
+            e = np.sqrt(np.add.reduceat((bed**2).mean(1), np.arange(0, n, k)) / k + 1e-9)
+            e = np.convolve(np.pad(e, 4, "edge"), np.ones(9) / 9, "valid")
+            e = np.interp(np.arange(n), np.arange(len(e)) * k + k / 2, e)
+            most = 1.3 * 0.16 * 10 ** (-9 / 20)
+            g = np.minimum(1 - 0.42 * du, 1 - du + du * np.minimum(1, most / e)).astype(np.float32)
+            bg = bed * g[:, None] + fx * 0.85 * (1 - 0.25 * du)[:, None]
             o = bg + 1.3 * vo[:, None]
             f = np.clip(np.minimum((t - a) / 0.08, (b - t) / 0.8), 0, 1).astype(np.float32)
             h.write(np.tanh(o * 1.05) * f[:, None])

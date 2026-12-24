@@ -24,7 +24,7 @@ def frames(r):
     F, run = [], reel.sk.e.run
     # jumping for the same ball, faces close
     F.append(dict(base, cam=((0, -5.0, 1.6), (0, 0, 1.76), 1560, 2.6), ball=(0.02, -0.1, 2.95), o=big,
-                  men=[man(0, a, -0.98, 0, -0.55, emo="shout", move="header", t=0.36), man(1, b, 0.98, 0, math.pi + 0.55, emo="angry", move="header", t=0.36)]))
+                  men=[man(0, a, -0.98, 0, -0.55, emo="shout", move="header", t=0.5), man(1, b, 0.98, 0, math.pi + 0.55, emo="angry", move="header", t=0.5)]))
     # straight at the camera, the other one after him
     F.append(dict(base, cam=((0.1, -7.4, 1.35), (0.1, 0, 1.18), 2080, 2.6), ball=(-0.75, -1.35, 0.2), o=big,
                   men=[man(0, a, -0.85, -0.4, -1.35, emo="shout", pose=run(1.1, 7.5)), man(1, b, 1.15, 0.5, -1.85, emo="angry", pose=run(3.4, 7.0))]))

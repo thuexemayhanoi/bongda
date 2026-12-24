@@ -61,8 +61,8 @@ def moments(r):
     for q in r.cuts:
         t = (q["a"] + q["b"]) / 2
         f = r.frame(t)
-        K = [k for k in kinds if k in f["o"]] + [q["cam"]] + ([q["png"]] if q.get("png") else []) + (["card"] if any(m["prop"] in ("yellow", "red") for m in f["men"]) else [])
-        if any(seen.get(k, 0) < (12 if k == "big" else 6 if k == "card" else 1) for k in K if k in kinds or k == "card") or any(k not in seen for k in K):
+        K = [k for k in kinds if k in f["o"]] + [q["cam"]] + ([q["png"]] if q.get("png") else []) + (["booking"] if any(m["prop"] in ("yellow", "red") for m in f["men"]) else [])
+        if any(seen.get(k, 0) < (12 if k == "big" else 6 if k == "booking" else 1) for k in K if k in kinds or k == "booking") or any(k not in seen for k in K):
             out.append(t)
         for k in K:
             seen[k] = seen.get(k, 0) + 1
