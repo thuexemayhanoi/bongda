@@ -4,7 +4,7 @@
  "description": "England against West Germany, Wembley, London, England, 30 July 1966. The whole final, minute by minute, played by stick figures.\nGoals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.",
  "fictional": false,
  "year": 1966,
- "length_s": 1401.9,
+ "length_s": 1403.0,
  "teams": [
   "England",
   "West Germany"
@@ -13,6 +13,17 @@
   "date": "1966-07-30",
   "kick_off": "15:00",
   "venue": "Wembley",
+  "stadium": {
+   "name": "Wembley Stadium",
+   "city": "London",
+   "country": "England",
+   "opened": 1923,
+   "architects": "John William Simpson, Maxwell Ayrton",
+   "capacity": 100000,
+   "running_track": true,
+   "roof": "all-round roof from 1963; Twin Towers",
+   "source": "https://en.wikipedia.org/wiki/Wembley_Stadium_(1923)"
+  },
   "city": "London",
   "country": "England",
   "attendance": 96924,
@@ -36,49 +47,55 @@
  "periods": [
   {
    "name": "first half",
-   "start": 94.83,
-   "end": 544.83,
+   "start": 102.86,
+   "end": 552.86,
    "clock_from": 0,
    "clock_to": 45
   },
   {
    "name": "second half",
-   "start": 557.03,
-   "end": 1016.34,
+   "start": 565.18,
+   "end": 1024.06,
    "clock_from": 45,
    "clock_to": 90
   },
   {
    "name": "extra time, first half",
-   "start": 1029.65,
-   "end": 1179.65,
+   "start": 1037.37,
+   "end": 1187.37,
    "clock_from": 90,
    "clock_to": 105
   },
   {
    "name": "extra time, second half",
-   "start": 1185.84,
-   "end": 1359.1,
+   "start": 1193.55,
+   "end": 1366.62,
    "clock_from": 105,
    "clock_to": 121
   }
  ],
  "events": [
   {
-   "t": 114.83,
-   "clock_t": 114.83,
+   "t": 122.86,
+   "clock_t": 122.86,
    "type": "chance",
    "minute": "2"
   },
   {
-   "t": 174.83,
-   "clock_t": 174.83,
+   "t": 182.86,
+   "clock_t": 182.86,
    "type": "save",
    "minute": "8"
   },
   {
-   "t": 214.83,
-   "clock_t": 214.83,
+   "t": 202.86,
+   "clock_t": 202.86,
+   "type": "background",
+   "minute": "10"
+  },
+  {
+   "t": 222.86,
+   "clock_t": 222.86,
    "type": "goal",
    "minute": "12",
    "team": "FRG",
@@ -95,8 +112,8 @@
    }
   },
   {
-   "t": 274.83,
-   "clock_t": 274.83,
+   "t": 282.86,
+   "clock_t": 282.86,
    "type": "goal",
    "minute": "18",
    "team": "ENG",
@@ -113,8 +130,14 @@
    }
   },
   {
-   "t": 305.03,
-   "clock_t": 305.03,
+   "t": 302.86,
+   "clock_t": 302.86,
+   "type": "background",
+   "minute": "20"
+  },
+  {
+   "t": 313.06,
+   "clock_t": 313.06,
    "type": "card",
    "minute": "21",
    "team": "ENG",
@@ -123,44 +146,80 @@
    "card": "caution"
   },
   {
-   "t": 414.83,
-   "clock_t": 414.83,
+   "t": 372.86,
+   "clock_t": 372.86,
+   "type": "background",
+   "minute": "27"
+  },
+  {
+   "t": 422.86,
+   "clock_t": 422.86,
    "type": "save",
    "minute": "32"
   },
   {
-   "t": 474.83,
-   "clock_t": 474.83,
+   "t": 462.86,
+   "clock_t": 462.86,
+   "type": "background",
+   "minute": "36"
+  },
+  {
+   "t": 482.86,
+   "clock_t": 482.86,
    "type": "save",
    "minute": "38"
   },
   {
-   "t": 524.83,
-   "clock_t": 524.83,
+   "t": 532.86,
+   "clock_t": 532.86,
    "type": "save",
    "minute": "43"
   },
   {
-   "t": 627.03,
-   "clock_t": 627.03,
+   "t": 595.18,
+   "clock_t": 595.18,
+   "type": "background",
+   "minute": "48"
+  },
+  {
+   "t": 635.18,
+   "clock_t": 635.18,
    "type": "chance",
    "minute": "52"
   },
   {
-   "t": 757.03,
-   "clock_t": 757.03,
+   "t": 655.18,
+   "clock_t": 655.18,
+   "type": "background",
+   "minute": "54"
+  },
+  {
+   "t": 735.18,
+   "clock_t": 735.18,
+   "type": "background",
+   "minute": "62"
+  },
+  {
+   "t": 765.18,
+   "clock_t": 765.18,
    "type": "chance",
    "minute": "65"
   },
   {
-   "t": 837.03,
-   "clock_t": 837.03,
+   "t": 825.18,
+   "clock_t": 825.18,
+   "type": "background",
+   "minute": "71"
+  },
+  {
+   "t": 845.18,
+   "clock_t": 845.18,
    "type": "save",
    "minute": "73"
   },
   {
-   "t": 887.03,
-   "clock_t": 887.03,
+   "t": 895.18,
+   "clock_t": 895.18,
    "type": "goal",
    "minute": "78",
    "team": "ENG",
@@ -177,14 +236,26 @@
    }
   },
   {
-   "t": 967.03,
-   "clock_t": 967.03,
+   "t": 915.89,
+   "clock_t": 915.18,
+   "type": "background",
+   "minute": "80"
+  },
+  {
+   "t": 955.18,
+   "clock_t": 955.18,
+   "type": "background",
+   "minute": "84"
+  },
+  {
+   "t": 975.18,
+   "clock_t": 975.18,
    "type": "chance",
    "minute": "86"
   },
   {
-   "t": 997.03,
-   "clock_t": 997.03,
+   "t": 1005.18,
+   "clock_t": 1005.18,
    "type": "goal",
    "minute": "89",
    "team": "FRG",
@@ -201,22 +272,28 @@
    }
   },
   {
-   "t": 1049.65,
-   "clock_t": 1049.65,
+   "t": 1057.37,
+   "clock_t": 1057.37,
    "type": "save",
    "minute": "92",
    "minute_estimated": true
   },
   {
-   "t": 1059.65,
-   "clock_t": 1059.65,
+   "t": 1067.37,
+   "clock_t": 1067.37,
    "type": "woodwork",
    "minute": "93",
    "minute_estimated": true
   },
   {
-   "t": 1139.65,
-   "clock_t": 1139.65,
+   "t": 1117.37,
+   "clock_t": 1117.37,
+   "type": "background",
+   "minute": "98"
+  },
+  {
+   "t": 1147.37,
+   "clock_t": 1147.37,
    "type": "goal",
    "minute": "101",
    "team": "ENG",
@@ -233,20 +310,26 @@
    }
   },
   {
-   "t": 1215.84,
-   "clock_t": 1215.84,
+   "t": 1223.55,
+   "clock_t": 1223.55,
    "type": "save",
    "minute": "108"
   },
   {
-   "t": 1285.84,
-   "clock_t": 1285.84,
+   "t": 1243.55,
+   "clock_t": 1243.55,
+   "type": "background",
+   "minute": "110"
+  },
+  {
+   "t": 1293.55,
+   "clock_t": 1293.55,
    "type": "chance",
    "minute": "115"
   },
   {
-   "t": 1335.84,
-   "clock_t": 1335.84,
+   "t": 1343.55,
+   "clock_t": 1343.55,
    "type": "goal",
    "minute": "120",
    "team": "ENG",
@@ -295,2898 +378,2727 @@
    "id": "l004",
    "voice": "main",
    "start": 19.79,
-   "end": 27.3,
+   "end": 27.99,
+   "text": "Wembley, with its two white towers, has been here since nineteen twenty-three. The roof that goes all the way round is only three years old.",
+   "caption": "Wembley, with its two white towers, has been here since nineteen twenty-three. The roof that goes all the way round is only three years old.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l005",
+   "voice": "main",
+   "start": 28.34,
+   "end": 35.85,
    "text": "Kick-off is at three in the afternoon, local time. The official attendance is ninety-six thousand, nine hundred and twenty-four.",
    "caption": "Kick-off is at three in the afternoon, local time. The official attendance is ninety-six thousand, nine hundred and twenty-four.",
    "basis": "sourced"
   },
   {
-   "id": "l005",
+   "id": "l006",
    "voice": "second",
-   "start": 27.65,
-   "end": 30.62,
+   "start": 36.2,
+   "end": 39.16,
    "text": "Grey clouds, a few showers, about twenty degrees.",
    "caption": "Grey clouds, a few showers, about twenty degrees.",
    "basis": "sourced"
   },
   {
-   "id": "l006",
+   "id": "l007",
    "voice": "main",
-   "start": 30.97,
-   "end": 35.08,
+   "start": 39.51,
+   "end": 43.62,
    "text": "West Germany have Seeler, Haller, and a young man named Beckenbauer.",
    "caption": "West Germany have Seeler, Haller, and a young man named Beckenbauer.",
    "basis": "sourced"
   },
   {
-   "id": "l007",
+   "id": "l008",
    "voice": "main",
-   "start": 35.43,
-   "end": 38.62,
+   "start": 43.97,
+   "end": 47.16,
    "text": "England against West Germany. Let us meet the teams.",
    "caption": "England against West Germany. Let us meet the teams.",
    "basis": "sourced"
   },
   {
-   "id": "l008",
+   "id": "l009",
    "voice": "main",
-   "start": 38.97,
-   "end": 41.42,
+   "start": 47.51,
+   "end": 49.97,
    "text": "England first. The coach is Alf Ramsey.",
    "caption": "England first. The coach is Alf Ramsey.",
    "basis": "sourced"
   },
   {
-   "id": "l009",
+   "id": "l010",
    "voice": "main",
-   "start": 41.77,
-   "end": 43.55,
+   "start": 50.32,
+   "end": 52.09,
    "text": "In goal, number one, Banks.",
    "caption": "In goal, number one, Banks.",
    "basis": "sourced"
   },
   {
-   "id": "l010",
+   "id": "l011",
    "voice": "main",
-   "start": 43.9,
-   "end": 48.91,
+   "start": 52.44,
+   "end": 57.45,
    "text": "In defence, two, Cohen. Five, Jack Charlton. Six, the captain, Moore. Three, Wilson.",
    "caption": "In defence, two, Cohen. Five, Jack Charlton. Six, the captain, Moore. Three, Wilson.",
    "basis": "sourced"
   },
   {
-   "id": "l011",
+   "id": "l012",
    "voice": "main",
-   "start": 49.26,
-   "end": 53.93,
+   "start": 57.8,
+   "end": 62.47,
    "text": "In midfield, four, Stiles. Nine, Bobby Charlton. Seven, Ball. Sixteen, Peters.",
    "caption": "In midfield, four, Stiles. Nine, Bobby Charlton. Seven, Ball. Sixteen, Peters.",
    "basis": "sourced"
   },
   {
-   "id": "l012",
+   "id": "l013",
    "voice": "main",
-   "start": 54.28,
-   "end": 56.73,
+   "start": 62.82,
+   "end": 65.28,
    "text": "Up front, twenty-one, Hunt. Ten, Hurst.",
    "caption": "Up front, twenty-one, Hunt. Ten, Hurst.",
    "basis": "sourced"
   },
   {
-   "id": "l013",
+   "id": "l014",
    "voice": "second",
-   "start": 57.08,
-   "end": 59.37,
+   "start": 65.63,
+   "end": 67.91,
    "text": "So that is a four four two for England.",
    "caption": "So that is a four four two for England.",
    "basis": "sourced"
   },
   {
-   "id": "l014",
+   "id": "l015",
    "voice": "main",
-   "start": 59.72,
-   "end": 62.12,
+   "start": 68.26,
+   "end": 70.66,
    "text": "West Germany, coached by Helmut Schon.",
    "caption": "West Germany, coached by Helmut Schon.",
    "basis": "sourced"
   },
   {
-   "id": "l015",
+   "id": "l016",
    "voice": "main",
-   "start": 62.47,
-   "end": 64.47,
+   "start": 71.01,
+   "end": 73.01,
    "text": "In goal, number one, Tilkowski.",
    "caption": "In goal, number one, Tilkowski.",
    "basis": "sourced"
   },
   {
-   "id": "l016",
+   "id": "l017",
    "voice": "main",
-   "start": 64.82,
-   "end": 69.15,
+   "start": 73.36,
+   "end": 77.69,
    "text": "In defence, two, Hottges. Five, Schulz. Six, Weber. Three, Schnellinger.",
    "caption": "In defence, two, Hottges. Five, Schulz. Six, Weber. Three, Schnellinger.",
    "basis": "sourced"
   },
   {
-   "id": "l017",
+   "id": "l018",
    "voice": "main",
-   "start": 69.5,
-   "end": 73.32,
+   "start": 78.04,
+   "end": 81.86,
    "text": "In midfield, four, Beckenbauer. Eight, Haller. Twelve, Overath.",
    "caption": "In midfield, four, Beckenbauer. Eight, Haller. Twelve, Overath.",
    "basis": "sourced"
   },
   {
-   "id": "l018",
+   "id": "l019",
    "voice": "main",
-   "start": 73.67,
-   "end": 77.6,
+   "start": 82.21,
+   "end": 86.14,
    "text": "Up front, ten, Held. Nine, the captain, Seeler. Eleven, Emmerich.",
    "caption": "Up front, ten, Held. Nine, the captain, Seeler. Eleven, Emmerich.",
    "basis": "sourced"
   },
   {
-   "id": "l019",
+   "id": "l020",
    "voice": "second",
-   "start": 77.95,
-   "end": 80.69,
+   "start": 86.49,
+   "end": 89.23,
    "text": "So that is a four three three for West Germany.",
    "caption": "So that is a four three three for West Germany.",
    "basis": "sourced"
   },
   {
-   "id": "l020",
+   "id": "l021",
    "voice": "main",
-   "start": 81.04,
-   "end": 82.76,
+   "start": 89.58,
+   "end": 91.3,
    "text": "England are in red shirts.",
    "caption": "England are in red shirts.",
    "basis": "sourced"
   },
   {
-   "id": "l021",
+   "id": "l022",
    "voice": "main",
-   "start": 83.11,
-   "end": 85.22,
+   "start": 91.65,
+   "end": 93.77,
    "text": "West Germany are in white shirts.",
    "caption": "West Germany are in white shirts.",
    "basis": "sourced"
   },
   {
-   "id": "l022",
+   "id": "l023",
    "voice": "main",
-   "start": 85.57,
-   "end": 88.65,
+   "start": 94.12,
+   "end": 97.2,
    "text": "The referee is Gottfried Dienst, from Switzerland.",
    "caption": "The referee is Gottfried Dienst, from Switzerland.",
    "basis": "sourced"
   },
   {
-   "id": "l023",
-   "voice": "main",
-   "start": 89.0,
-   "end": 93.28,
-   "text": "The captains shake hands, the whistle goes to his lips, and here we go.",
-   "caption": "The captains shake hands, the whistle goes to his lips, and here we go.",
-   "basis": "sourced"
-  },
-  {
    "id": "l024",
    "voice": "main",
-   "start": 97.36,
-   "end": 100.32,
-   "text": "A long throw from Banks, and Stiles is on to it.",
-   "caption": "A long throw from Banks, and Stiles is on to it.",
-   "basis": "simulated"
+   "start": 97.55,
+   "end": 101.31,
+   "text": "Ninety minutes on the clock, and the first of them starts now.",
+   "caption": "Ninety minutes on the clock, and the first of them starts now.",
+   "basis": "sourced"
   },
   {
    "id": "l025",
-   "voice": "main",
-   "start": 100.62,
-   "end": 103.19,
-   "text": "Stiles plays it round the corner to Hunt.",
-   "caption": "Stiles plays it round the corner to Hunt.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 104.22,
+   "end": 108.74,
+   "text": "West Germany are happy to sit and wait. It takes patience to break that down.",
+   "caption": "West Germany are happy to sit and wait. It takes patience to break that down.",
+   "basis": "opinion"
   },
   {
    "id": "l026",
-   "voice": "main",
-   "start": 103.49,
-   "end": 106.29,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l027",
    "voice": "second",
-   "start": 106.59,
-   "end": 108.36,
-   "text": "Ball has hardly wasted a ball.",
-   "caption": "Ball has hardly wasted a ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l028",
-   "voice": "main",
-   "start": 112.06,
-   "end": 114.18,
-   "text": "Emmerich to Held, inside the box.",
-   "caption": "Emmerich to Held, inside the box.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l029",
-   "voice": "main",
-   "start": 114.53,
-   "end": 116.36,
-   "text": "A weak shot, and it is wide.",
-   "caption": "A weak shot, and it is wide.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l030",
-   "voice": "main",
-   "start": 119.05,
-   "end": 122.93,
-   "text": "West Germany on the ball. Haller is the one who makes them tick.",
-   "caption": "West Germany on the ball. Haller is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l031",
-   "voice": "main",
-   "start": 123.23,
-   "end": 125.68,
-   "text": "He runs into a crowd of English shirts.",
-   "caption": "He runs into a crowd of English shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l032",
-   "voice": "second",
-   "start": 125.98,
-   "end": 129.93,
-   "text": "Beckenbauer is pointing where he wants it. He is the boss in there.",
-   "caption": "Beckenbauer is pointing where he wants it. He is the boss in there.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l033",
-   "voice": "main",
-   "start": 132.13,
-   "end": 135.89,
-   "text": "Wilson carries it over the halfway line, and nobody stops him.",
-   "caption": "Wilson carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l034",
-   "voice": "main",
-   "start": 136.19,
-   "end": 137.91,
-   "text": "Stiles floats one forward.",
-   "caption": "Stiles floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l035",
-   "voice": "main",
-   "start": 138.21,
-   "end": 139.7,
-   "text": "Hottges heads it away.",
-   "caption": "Hottges heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l036",
-   "voice": "second",
-   "start": 140.0,
-   "end": 142.91,
-   "text": "The full back is dying to go forward. Let him go.",
-   "caption": "The full back is dying to go forward. Let him go.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l037",
-   "voice": "main",
-   "start": 144.44,
-   "end": 147.41,
-   "text": "Overath asks for it, and Schulz gives it to him.",
-   "caption": "Overath asks for it, and Schulz gives it to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l038",
-   "voice": "main",
-   "start": 147.71,
-   "end": 150.28,
-   "text": "Emmerich checks back onto his other foot.",
-   "caption": "Emmerich checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l039",
-   "voice": "main",
-   "start": 150.58,
-   "end": 153.15,
-   "text": "And Bobby Charlton tracks back to win it.",
-   "caption": "And Bobby Charlton tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l040",
-   "voice": "second",
-   "start": 153.45,
-   "end": 157.96,
-   "text": "When Overath has it, everybody else starts to run. That tells you something.",
-   "caption": "When Overath has it, everybody else starts to run. That tells you something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l041",
-   "voice": "main",
-   "start": 159.82,
-   "end": 162.68,
-   "text": "Peters to Bobby Charlton, and out to the wing.",
-   "caption": "Peters to Bobby Charlton, and out to the wing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l042",
-   "voice": "main",
-   "start": 162.98,
-   "end": 165.09,
-   "text": "Hunt holds it up, waits for help.",
-   "caption": "Hunt holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l043",
-   "voice": "main",
-   "start": 165.39,
-   "end": 168.53,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l044",
-   "voice": "main",
-   "start": 171.15,
-   "end": 174.18,
-   "text": "Stiles shoots! Tilkowski punches! Bobby Charlton!",
-   "caption": "Stiles shoots! Tilkowski punches! Bobby Charlton!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l045",
-   "voice": "main",
-   "start": 174.53,
-   "end": 175.45,
-   "text": "Saved again!",
-   "caption": "Saved again!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l046",
-   "voice": "second",
-   "start": 175.8,
-   "end": 178.37,
-   "text": "Two saves in five seconds. He is awake now.",
-   "caption": "Two saves in five seconds. He is awake now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l047",
-   "voice": "main",
-   "start": 181.96,
-   "end": 184.58,
-   "text": "Schnellinger looks up, and he has options.",
-   "caption": "Schnellinger looks up, and he has options.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l048",
-   "voice": "main",
-   "start": 184.88,
-   "end": 187.74,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l049",
-   "voice": "second",
-   "start": 188.04,
-   "end": 193.69,
-   "text": "Bobby Charlton is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Bobby Charlton is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l050",
-   "voice": "second",
-   "start": 195.77,
-   "end": 200.05,
-   "text": "Helmut Schon will be happy with that shape. It is exactly what he wanted.",
-   "caption": "Helmut Schon will be happy with that shape. It is exactly what he wanted.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l051",
-   "voice": "main",
-   "start": 200.35,
-   "end": 203.66,
-   "text": "Bobby Charlton turns on the ball, that is nicely done.",
-   "caption": "Bobby Charlton turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l052",
-   "voice": "main",
-   "start": 203.96,
-   "end": 207.1,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l053",
-   "voice": "main",
-   "start": 211.1,
-   "end": 214.18,
-   "text": "Held crosses, Wilson heads it, straight to Haller!",
-   "caption": "Held crosses, Wilson heads it, straight to Haller!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l054",
-   "voice": "main",
-   "start": 214.93,
-   "end": 217.27,
-   "text": "Haller! West Germany lead at Wembley!",
-   "caption": "Haller! West Germany lead at Wembley!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l055",
-   "voice": "second",
-   "start": 217.62,
-   "end": 221.73,
-   "text": "Ray Wilson hardly ever makes a mistake. That was one. Low past Banks.",
-   "caption": "Ray Wilson hardly ever makes a mistake. That was one. Low past Banks.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l056",
-   "voice": "main",
-   "start": 222.08,
-   "end": 226.58,
-   "text": "Haller, number eight, in the twelfth minute. England nil, West Germany one.",
-   "caption": "Haller, number eight, in the twelfth minute. England nil, West Germany one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l057",
-   "voice": "second",
-   "start": 226.93,
-   "end": 231.1,
-   "text": "One touch to settle it, and he shoots early, low towards the far side.",
-   "caption": "One touch to settle it, and he shoots early, low towards the far side.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l058",
-   "voice": "main",
-   "start": 233.82,
-   "end": 237.29,
-   "text": "Schnellinger steps in front of Hunt and takes it off him.",
-   "caption": "Schnellinger steps in front of Hunt and takes it off him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l059",
-   "voice": "main",
-   "start": 237.59,
-   "end": 240.56,
-   "text": "A lovely touch from Held, and he is facing goal.",
-   "caption": "A lovely touch from Held, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l060",
-   "voice": "main",
-   "start": 240.86,
-   "end": 244.11,
-   "text": "He waits too long, and Jack Charlton closes the door.",
-   "caption": "He waits too long, and Jack Charlton closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l061",
-   "voice": "second",
-   "start": 244.41,
-   "end": 247.95,
-   "text": "It is a dangerous score, this. One goal changes everything.",
-   "caption": "It is a dangerous score, this. One goal changes everything.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l062",
-   "voice": "second",
-   "start": 250.64,
-   "end": 253.55,
-   "text": "They are only one mistake away from a real chance.",
-   "caption": "They are only one mistake away from a real chance.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l063",
-   "voice": "main",
-   "start": 253.85,
-   "end": 256.76,
-   "text": "A throw-in to England, taken quickly by Wilson.",
-   "caption": "A throw-in to England, taken quickly by Wilson.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l064",
-   "voice": "main",
-   "start": 257.06,
-   "end": 260.2,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l065",
-   "voice": "second",
-   "start": 262.63,
-   "end": 266.51,
-   "text": "Emmerich is asking questions. Moore does not have all the answers.",
-   "caption": "Emmerich is asking questions. Moore does not have all the answers.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l066",
-   "voice": "main",
-   "start": 271.21,
-   "end": 274.18,
-   "text": "Free kick, Moore takes it quickly, over the top!",
-   "caption": "Free kick, Moore takes it quickly, over the top!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l067",
-   "voice": "main",
-   "start": 274.93,
-   "end": 277.15,
-   "text": "Hurst! A glancing header! One each!",
-   "caption": "Hurst! A glancing header! One each!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l068",
-   "voice": "second",
-   "start": 277.5,
-   "end": 283.73,
-   "text": "Bobby Moore did not even look up for long. He knew where Hurst would be. Same club, same training ground.",
-   "caption": "Bobby Moore did not even look up for long. He knew where Hurst would be. Same club, same training ground.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l069",
-   "voice": "main",
-   "start": 284.08,
-   "end": 287.73,
-   "text": "Hurst, number ten, in the eighteenth minute. It is one each.",
-   "caption": "Hurst, number ten, in the eighteenth minute. It is one each.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l070",
-   "voice": "second",
-   "start": 288.08,
-   "end": 293.85,
-   "text": "He hardly touches it. He lets the pace of the free kick do the work and just changes the direction.",
-   "caption": "He hardly touches it. He lets the pace of the free kick do the work and just changes the direction.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l071",
-   "voice": "second",
-   "start": 296.78,
-   "end": 300.83,
-   "text": "There is a long way to go, and you can see that nobody wants to rush.",
-   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l072",
-   "voice": "main",
-   "start": 304.73,
-   "end": 311.44,
-   "text": "Peters, number sixteen, has his name taken. There are no cards in nineteen sixty-six, only the referee's notebook.",
-   "caption": "Peters, number sixteen, has his name taken. There are no cards in nineteen sixty-six, only the referee's notebook.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l073",
-   "voice": "second",
-   "start": 311.79,
-   "end": 313.73,
-   "text": "A push after a tackle on Overath.",
-   "caption": "A push after a tackle on Overath.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l074",
-   "voice": "main",
-   "start": 317.31,
-   "end": 319.42,
-   "text": "Schulz to Weber, no hurry at all.",
-   "caption": "Schulz to Weber, no hurry at all.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l075",
-   "voice": "main",
-   "start": 319.72,
-   "end": 322.74,
-   "text": "Haller switches it, all the way across the pitch.",
-   "caption": "Haller switches it, all the way across the pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l076",
-   "voice": "main",
-   "start": 323.04,
-   "end": 325.61,
-   "text": "England win it, and now it is their turn.",
-   "caption": "England win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l077",
-   "voice": "second",
-   "start": 325.91,
-   "end": 330.14,
-   "text": "You want Emmerich running at people, not standing with his back to goal.",
-   "caption": "You want Emmerich running at people, not standing with his back to goal.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l078",
-   "voice": "main",
-   "start": 333.02,
-   "end": 335.93,
-   "text": "Banks takes his time, then finds Jack Charlton.",
-   "caption": "Banks takes his time, then finds Jack Charlton.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l079",
-   "voice": "main",
-   "start": 336.23,
-   "end": 340.22,
-   "text": "Now the pace goes up. Bobby Charlton, Hurst, Bobby Charlton again.",
-   "caption": "Now the pace goes up. Bobby Charlton, Hurst, Bobby Charlton again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l080",
-   "voice": "main",
-   "start": 340.52,
-   "end": 343.77,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l081",
-   "voice": "second",
-   "start": 344.07,
-   "end": 345.73,
-   "text": "It is still finely balanced.",
-   "caption": "It is still finely balanced.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l082",
-   "voice": "second",
-   "start": 348.23,
-   "end": 350.63,
-   "text": "Neither side has really taken hold of it.",
-   "caption": "Neither side has really taken hold of it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l083",
-   "voice": "main",
-   "start": 350.93,
-   "end": 354.57,
-   "text": "West Germany keep it. Hottges, Beckenbauer, back to Hottges.",
-   "caption": "West Germany keep it. Hottges, Beckenbauer, back to Hottges.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l084",
-   "voice": "main",
-   "start": 354.87,
-   "end": 357.84,
-   "text": "And Cohen says no thanks, and thumps it upfield.",
-   "caption": "And Cohen says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l085",
-   "voice": "main",
-   "start": 359.37,
-   "end": 362.39,
-   "text": "Here come England. Bobby Charlton leads them out.",
-   "caption": "Here come England. Bobby Charlton leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l086",
-   "voice": "main",
-   "start": 362.69,
-   "end": 365.49,
-   "text": "Hurst drifts inside and nobody goes with him.",
-   "caption": "Hurst drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l087",
-   "voice": "main",
-   "start": 365.79,
-   "end": 369.21,
-   "text": "Cut out by Hottges, who has had a very tidy game so far.",
-   "caption": "Cut out by Hottges, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l088",
-   "voice": "second",
-   "start": 369.51,
-   "end": 372.42,
-   "text": "Clever. He used his body before he used his foot.",
-   "caption": "Clever. He used his body before he used his foot.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l089",
-   "voice": "second",
-   "start": 374.29,
-   "end": 378.06,
-   "text": "Emmerich keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Emmerich keeps drifting inside. That leaves the whole wing open.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l090",
-   "voice": "main",
-   "start": 378.36,
-   "end": 381.84,
-   "text": "On the ball now, Schnellinger, number three, in no hurry.",
-   "caption": "On the ball now, Schnellinger, number three, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l091",
-   "voice": "main",
-   "start": 382.14,
-   "end": 384.94,
-   "text": "Moore slides, and he takes the ball, cleanly.",
-   "caption": "Moore slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l092",
-   "voice": "main",
-   "start": 387.42,
-   "end": 390.16,
-   "text": "And there is Hurst, number ten, on the move.",
-   "caption": "And there is Hurst, number ten, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l093",
-   "voice": "main",
-   "start": 390.46,
-   "end": 393.08,
-   "text": "He slides it into Hunt, between the lines.",
-   "caption": "He slides it into Hunt, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l094",
-   "voice": "main",
-   "start": 393.38,
-   "end": 396.41,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l095",
-   "voice": "second",
-   "start": 397.91,
-   "end": 402.31,
-   "text": "Nice and calm from Tilkowski. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Tilkowski. A nervous goalkeeper makes a nervous defence.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l096",
-   "voice": "second",
-   "start": 404.9,
-   "end": 408.27,
-   "text": "You have to move the ball quicker than that at this level.",
-   "caption": "You have to move the ball quicker than that at this level.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l097",
-   "voice": "main",
-   "start": 411.95,
-   "end": 414.18,
-   "text": "Cohen crosses, Hurst heads it down!",
-   "caption": "Cohen crosses, Hurst heads it down!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 414.53,
-   "end": 417.89,
-   "text": "Tilkowski saves, Ball hits it back, and Overath clears!",
-   "caption": "Tilkowski saves, Ball hits it back, and Overath clears!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l099",
-   "voice": "second",
-   "start": 421.52,
-   "end": 424.77,
-   "text": "Helmut Schon has picked this team to attack. So attack.",
-   "caption": "Helmut Schon has picked this team to attack. So attack.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l100",
-   "voice": "main",
-   "start": 426.57,
-   "end": 429.02,
-   "text": "Haller looks for the gap. Is there one?",
-   "caption": "Haller looks for the gap. Is there one?",
-   "basis": "simulated"
-  },
-  {
-   "id": "l101",
-   "voice": "main",
-   "start": 429.32,
-   "end": 432.4,
-   "text": "Held and Seeler, side by side, both asking for it.",
-   "caption": "Held and Seeler, side by side, both asking for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l102",
-   "voice": "main",
-   "start": 432.7,
-   "end": 435.95,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l103",
-   "voice": "main",
-   "start": 439.02,
-   "end": 441.53,
-   "text": "Moore, on the ball, inside his own half.",
-   "caption": "Moore, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l104",
-   "voice": "main",
-   "start": 441.83,
-   "end": 445.87,
-   "text": "Bobby Charlton goes himself, he has a lot of grass in front of him.",
-   "caption": "Bobby Charlton goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 446.17,
-   "end": 449.14,
-   "text": "Schnellinger is strong, and he shepherds it out.",
-   "caption": "Schnellinger is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l106",
-   "voice": "main",
-   "start": 451.29,
-   "end": 453.69,
-   "text": "Schnellinger plays it short to Haller.",
-   "caption": "Schnellinger plays it short to Haller.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l107",
-   "voice": "main",
-   "start": 453.99,
-   "end": 456.89,
-   "text": "Haller, still Haller, he will not let go of it.",
-   "caption": "Haller, still Haller, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 457.19,
-   "end": 460.16,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
-   "voice": "second",
-   "start": 460.46,
-   "end": 464.92,
-   "text": "Jack Charlton has read everything so far. It is like he has seen the script.",
-   "caption": "Jack Charlton has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l110",
-   "voice": "main",
-   "start": 471.38,
-   "end": 474.18,
-   "text": "Overath, left foot, from the edge of the box.",
-   "caption": "Overath, left foot, from the edge of the box.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l111",
-   "voice": "main",
-   "start": 474.53,
-   "end": 476.02,
-   "text": "Gordon Banks holds it.",
-   "caption": "Gordon Banks holds it.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l112",
-   "voice": "second",
-   "start": 478.53,
-   "end": 481.91,
-   "text": "I wonder what Alf Ramsey will tell them at the next break.",
-   "caption": "I wonder what Alf Ramsey will tell them at the next break.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l113",
-   "voice": "main",
-   "start": 482.21,
-   "end": 485.46,
-   "text": "England have it, and Bobby Charlton wants it to feet.",
-   "caption": "England have it, and Bobby Charlton wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l114",
-   "voice": "main",
-   "start": 485.76,
-   "end": 486.91,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l115",
-   "voice": "main",
-   "start": 489.22,
-   "end": 491.39,
-   "text": "One-two between Haller and Seeler.",
-   "caption": "One-two between Haller and Seeler.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l116",
-   "voice": "main",
-   "start": 491.69,
-   "end": 493.69,
-   "text": "Overath drives forward with it.",
-   "caption": "Overath drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l117",
-   "voice": "main",
-   "start": 493.99,
-   "end": 496.28,
-   "text": "Bobby Charlton nicks it off his toe.",
-   "caption": "Bobby Charlton nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l118",
-   "voice": "second",
-   "start": 498.86,
-   "end": 500.8,
-   "text": "England have found a rhythm here.",
-   "caption": "England have found a rhythm here.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l119",
-   "voice": "main",
-   "start": 503.63,
-   "end": 506.31,
-   "text": "Moore brings it out of defence for England.",
-   "caption": "Moore brings it out of defence for England.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l120",
-   "voice": "main",
-   "start": 506.61,
-   "end": 509.23,
-   "text": "Overath was there again. He is everywhere.",
-   "caption": "Overath was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l121",
-   "voice": "second",
-   "start": 509.53,
-   "end": 512.73,
-   "text": "Schnellinger against Hunt. I could watch that all day.",
-   "caption": "Schnellinger against Hunt. I could watch that all day.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l122",
-   "voice": "second",
-   "start": 514.52,
-   "end": 517.94,
-   "text": "The midfield is where this will be decided. It usually is.",
-   "caption": "The midfield is where this will be decided. It usually is.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l123",
-   "voice": "main",
-   "start": 522.86,
-   "end": 524.18,
-   "text": "Seeler, what a hit!",
-   "caption": "Seeler, what a hit!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l124",
-   "voice": "main",
-   "start": 524.53,
-   "end": 527.89,
-   "text": "Banks tips it away! That was going into the top corner!",
-   "caption": "Banks tips it away! That was going into the top corner!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l125",
-   "voice": "main",
-   "start": 531.26,
-   "end": 533.61,
-   "text": "Beckenbauer drops deep to collect it.",
-   "caption": "Beckenbauer drops deep to collect it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l126",
-   "voice": "main",
-   "start": 533.91,
-   "end": 536.36,
-   "text": "Wide now, to Held, and he has got room.",
-   "caption": "Wide now, to Held, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l127",
-   "voice": "main",
-   "start": 536.66,
-   "end": 538.72,
-   "text": "But Cohen reads it and steps in.",
-   "caption": "But Cohen reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l128",
-   "voice": "second",
-   "start": 539.02,
-   "end": 541.88,
-   "text": "The first pass forward is always the hardest one.",
-   "caption": "The first pass forward is always the hardest one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l129",
-   "voice": "main",
-   "start": 544.83,
-   "end": 548.59,
-   "text": "The whistle goes for half-time. England one, West Germany one.",
-   "caption": "The whistle goes for half-time. England one, West Germany one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l130",
-   "voice": "second",
-   "start": 548.94,
-   "end": 552.25,
-   "text": "One each. A mistake and a header. Nothing between them.",
-   "caption": "One each. A mistake and a header. Nothing between them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l131",
-   "voice": "main",
-   "start": 553.8,
-   "end": 556.08,
-   "text": "The teams are back out. Second half.",
-   "caption": "The teams are back out. Second half.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l132",
-   "voice": "main",
-   "start": 558.46,
-   "end": 560.69,
-   "text": "A simple ball from Moore into Ball.",
-   "caption": "A simple ball from Moore into Ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 560.99,
-   "end": 563.39,
-   "text": "Schulz gets a foot in. Good defending.",
-   "caption": "Schulz gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l134",
-   "voice": "second",
-   "start": 563.69,
-   "end": 567.28,
-   "text": "That is a tired pass. They all count, though, tired or not.",
-   "caption": "That is a tired pass. They all count, though, tired or not.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l135",
-   "voice": "main",
-   "start": 569.88,
-   "end": 572.96,
-   "text": "Bobby Charlton gives it away, straight to Overath.",
-   "caption": "Bobby Charlton gives it away, straight to Overath.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l136",
-   "voice": "main",
-   "start": 573.26,
-   "end": 575.14,
-   "text": "Ball over the top for Seeler.",
-   "caption": "Ball over the top for Seeler.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l137",
-   "voice": "main",
-   "start": 575.44,
-   "end": 578.41,
-   "text": "Not this time. Bobby Charlton gets back in time.",
-   "caption": "Not this time. Bobby Charlton gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l138",
-   "voice": "second",
-   "start": 578.71,
-   "end": 582.31,
-   "text": "One good run, that is all it needs. Somebody has to make it.",
-   "caption": "One good run, that is all it needs. Somebody has to make it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l139",
-   "voice": "second",
-   "start": 584.44,
-   "end": 587.92,
+   "start": 110.81,
+   "end": 114.29,
    "text": "They need one pass, just one, between those two defenders.",
    "caption": "They need one pass, just one, between those two defenders.",
    "basis": "opinion"
   },
   {
-   "id": "l140",
-   "voice": "second",
-   "start": 590.12,
-   "end": 594.35,
-   "text": "I like how Peters always knows where he is going before the ball arrives.",
-   "caption": "I like how Peters always knows where he is going before the ball arrives.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l141",
+   "id": "l027",
    "voice": "main",
-   "start": 594.65,
-   "end": 598.81,
-   "text": "Peters and Bobby Charlton, the two of them, passing it round Overath.",
-   "caption": "Peters and Bobby Charlton, the two of them, passing it round Overath.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l142",
-   "voice": "main",
-   "start": 599.11,
-   "end": 601.79,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 604.69,
-   "end": 607.26,
-   "text": "Overath picks it up in the centre circle.",
-   "caption": "Overath picks it up in the centre circle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l144",
-   "voice": "main",
-   "start": 607.56,
-   "end": 610.64,
-   "text": "A clever little pass inside, and Seeler is moving.",
-   "caption": "A clever little pass inside, and Seeler is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l145",
-   "voice": "main",
-   "start": 610.94,
-   "end": 615.39,
-   "text": "He cannot find a way through, and West Germany turn round and start again.",
-   "caption": "He cannot find a way through, and West Germany turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l146",
-   "voice": "second",
-   "start": 617.56,
-   "end": 619.9,
-   "text": "You can hear every shout from the bench.",
-   "caption": "You can hear every shout from the bench.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l147",
-   "voice": "main",
-   "start": 624.44,
-   "end": 626.38,
-   "text": "Ball crosses, Peters heads it.",
-   "caption": "Ball crosses, Peters heads it.",
+   "start": 120.09,
+   "end": 122.21,
+   "text": "Emmerich to Held, inside the box.",
+   "caption": "Emmerich to Held, inside the box.",
    "basis": "sourced"
   },
   {
-   "id": "l148",
+   "id": "l028",
    "voice": "main",
-   "start": 626.73,
-   "end": 627.26,
-   "text": "Wide.",
-   "caption": "Wide.",
+   "start": 122.56,
+   "end": 124.39,
+   "text": "A weak shot, and it is wide.",
+   "caption": "A weak shot, and it is wide.",
    "basis": "sourced"
   },
   {
-   "id": "l149",
+   "id": "l029",
    "voice": "main",
-   "start": 630.91,
-   "end": 633.08,
-   "text": "Now England build, through Peters.",
-   "caption": "Now England build, through Peters.",
+   "start": 127.27,
+   "end": 130.13,
+   "text": "Bobby Charlton to Stiles, and out to the wing.",
+   "caption": "Bobby Charlton to Stiles, and out to the wing.",
    "basis": "simulated"
   },
   {
-   "id": "l150",
+   "id": "l030",
    "voice": "main",
-   "start": 633.38,
-   "end": 636.57,
-   "text": "Back to Bobby Charlton, and he tries the other side.",
-   "caption": "Back to Bobby Charlton, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l151",
-   "voice": "main",
-   "start": 636.87,
-   "end": 640.18,
-   "text": "Hottges stays on his feet, and that is why he wins it.",
-   "caption": "Hottges stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l152",
-   "voice": "second",
-   "start": 641.6,
-   "end": 644.28,
-   "text": "I love that. Head up, no panic, right pass.",
-   "caption": "I love that. Head up, no panic, right pass.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l153",
-   "voice": "main",
-   "start": 647.2,
-   "end": 650.28,
-   "text": "Tilkowski goes long this time, looking for Seeler.",
-   "caption": "Tilkowski goes long this time, looking for Seeler.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 650.58,
-   "end": 653.71,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
-   "voice": "second",
-   "start": 654.01,
-   "end": 656.93,
-   "text": "Dienst is letting the game flow, and I like that.",
-   "caption": "Dienst is letting the game flow, and I like that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l156",
-   "voice": "main",
-   "start": 658.45,
-   "end": 661.19,
-   "text": "Loose ball, and it is Peters who gets there.",
-   "caption": "Loose ball, and it is Peters who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l157",
-   "voice": "main",
-   "start": 661.49,
-   "end": 664.8,
-   "text": "Hunt pulls out to the left, and Hottges has to follow.",
-   "caption": "Hunt pulls out to the left, and Hottges has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l158",
-   "voice": "main",
-   "start": 665.1,
-   "end": 667.95,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l159",
-   "voice": "second",
-   "start": 668.25,
-   "end": 672.65,
-   "text": "Wembley. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "Wembley. If you play here on a day like this, you tell your grandchildren.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l160",
-   "voice": "second",
-   "start": 675.0,
-   "end": 678.54,
-   "text": "They keep going down that side. Somebody has seen something.",
-   "caption": "They keep going down that side. Somebody has seen something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l161",
-   "voice": "main",
-   "start": 678.84,
-   "end": 681.98,
-   "text": "Won back by Overath, and West Germany can go again.",
-   "caption": "Won back by Overath, and West Germany can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 682.28,
-   "end": 685.08,
-   "text": "He waits too long, and Moore closes the door.",
-   "caption": "He waits too long, and Moore closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l163",
-   "voice": "main",
-   "start": 687.1,
-   "end": 691.26,
-   "text": "England win it in midfield, Bobby Charlton with a good strong tackle.",
-   "caption": "England win it in midfield, Bobby Charlton with a good strong tackle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l164",
-   "voice": "main",
-   "start": 691.56,
-   "end": 694.35,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l165",
-   "voice": "second",
-   "start": 694.65,
-   "end": 698.71,
-   "text": "Banks is shouting at his defenders. I think I know what he is saying.",
-   "caption": "Banks is shouting at his defenders. I think I know what he is saying.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l166",
-   "voice": "second",
-   "start": 701.51,
-   "end": 705.16,
-   "text": "Look at the shape of England. Two lines, very close together.",
-   "caption": "Look at the shape of England. Two lines, very close together.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l167",
-   "voice": "main",
-   "start": 705.46,
-   "end": 708.43,
-   "text": "Schnellinger chests it down and plays it simple.",
-   "caption": "Schnellinger chests it down and plays it simple.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 708.73,
-   "end": 710.11,
-   "text": "Cohen heads it away.",
-   "caption": "Cohen heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l169",
-   "voice": "second",
-   "start": 712.47,
-   "end": 716.29,
-   "text": "I would try one from distance, just to make the goalkeeper think.",
-   "caption": "I would try one from distance, just to make the goalkeeper think.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l170",
-   "voice": "main",
-   "start": 716.59,
-   "end": 719.62,
-   "text": "Peters, number sixteen, wants it, and he gets it.",
-   "caption": "Peters, number sixteen, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l171",
-   "voice": "main",
-   "start": 719.92,
-   "end": 723.05,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l172",
-   "voice": "main",
-   "start": 725.1,
-   "end": 727.1,
-   "text": "Schulz heads it down to Haller.",
-   "caption": "Schulz heads it down to Haller.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l173",
-   "voice": "main",
-   "start": 727.4,
-   "end": 729.74,
-   "text": "He finds Held, with his back to goal.",
-   "caption": "He finds Held, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l174",
-   "voice": "main",
-   "start": 730.04,
-   "end": 732.61,
-   "text": "And Bobby Charlton tracks back to win it.",
-   "caption": "And Bobby Charlton tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l175",
-   "voice": "main",
-   "start": 734.35,
-   "end": 737.21,
-   "text": "England start again from the back, with Cohen.",
-   "caption": "England start again from the back, with Cohen.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 737.51,
-   "end": 738.94,
-   "text": "Hunt takes on Schulz.",
-   "caption": "Hunt takes on Schulz.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l177",
-   "voice": "main",
-   "start": 739.24,
-   "end": 742.38,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l178",
-   "voice": "second",
-   "start": 742.68,
-   "end": 745.3,
-   "text": "That is good covering. One goes, one stays.",
-   "caption": "That is good covering. One goes, one stays.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l179",
-   "voice": "second",
-   "start": 747.24,
-   "end": 749.12,
-   "text": "England do not mind this at all.",
-   "caption": "England do not mind this at all.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l180",
-   "voice": "main",
-   "start": 754.95,
-   "end": 756.38,
-   "text": "It bounces to Peters!",
-   "caption": "It bounces to Peters!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 756.73,
-   "end": 757.71,
-   "text": "Over the bar.",
-   "caption": "Over the bar.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l182",
-   "voice": "second",
-   "start": 761.56,
-   "end": 766.02,
-   "text": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
-   "caption": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l183",
-   "voice": "main",
-   "start": 768.5,
-   "end": 771.75,
-   "text": "A throw-in to West Germany, taken quickly by Hottges.",
-   "caption": "A throw-in to West Germany, taken quickly by Hottges.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l184",
-   "voice": "main",
-   "start": 772.05,
-   "end": 775.3,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l185",
-   "voice": "second",
-   "start": 775.6,
-   "end": 778.57,
-   "text": "It is all very neat. Now somebody has to be brave.",
-   "caption": "It is all very neat. Now somebody has to be brave.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l186",
-   "voice": "main",
-   "start": 780.78,
-   "end": 782.9,
-   "text": "Wilson to Cohen, no hurry at all.",
-   "caption": "Wilson to Cohen, no hurry at all.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l187",
-   "voice": "main",
-   "start": 783.2,
-   "end": 786.16,
-   "text": "And Weber says no thanks, and thumps it upfield.",
-   "caption": "And Weber says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l188",
-   "voice": "second",
-   "start": 786.46,
-   "end": 790.75,
-   "text": "You do not envy Dienst today. Every decision, half the ground hates him.",
-   "caption": "You do not envy Dienst today. Every decision, half the ground hates him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 792.44,
-   "end": 795.98,
-   "text": "Three passes, four passes, and West Germany are moving up.",
-   "caption": "Three passes, four passes, and West Germany are moving up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l190",
-   "voice": "main",
-   "start": 796.28,
-   "end": 798.85,
-   "text": "Emmerich down the line now, at full pace.",
-   "caption": "Emmerich down the line now, at full pace.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l191",
-   "voice": "main",
-   "start": 799.15,
-   "end": 801.72,
-   "text": "England win it, and now it is their turn.",
-   "caption": "England win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l192",
-   "voice": "main",
-   "start": 803.95,
-   "end": 806.18,
-   "text": "Hurst spins away from Schnellinger.",
-   "caption": "Hurst spins away from Schnellinger.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l193",
-   "voice": "main",
-   "start": 806.48,
-   "end": 809.44,
-   "text": "Quick feet from Hunt, he skips past Beckenbauer.",
-   "caption": "Quick feet from Hunt, he skips past Beckenbauer.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l194",
-   "voice": "main",
-   "start": 809.74,
-   "end": 812.14,
-   "text": "He runs into a crowd of German shirts.",
-   "caption": "He runs into a crowd of German shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l195",
-   "voice": "main",
-   "start": 814.78,
-   "end": 817.69,
-   "text": "Seeler comes short, lays it off to Beckenbauer.",
-   "caption": "Seeler comes short, lays it off to Beckenbauer.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l196",
-   "voice": "main",
-   "start": 817.99,
-   "end": 821.07,
-   "text": "A lovely touch from Seeler, and he is facing goal.",
-   "caption": "A lovely touch from Seeler, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l197",
-   "voice": "main",
-   "start": 821.37,
-   "end": 824.74,
-   "text": "Cut out by Wilson, who has had a very tidy game so far.",
-   "caption": "Cut out by Wilson, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l198",
-   "voice": "second",
-   "start": 827.24,
-   "end": 830.04,
-   "text": "This is where the big players put their hand up.",
-   "caption": "This is where the big players put their hand up.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l199",
-   "voice": "main",
-   "start": 834.16,
-   "end": 836.38,
-   "text": "Moore swings it in, Hurst heads it!",
-   "caption": "Moore swings it in, Hurst heads it!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l200",
-   "voice": "main",
-   "start": 836.73,
-   "end": 837.88,
-   "text": "Tilkowski again.",
-   "caption": "Tilkowski again.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l201",
-   "voice": "main",
-   "start": 841.77,
-   "end": 844.45,
-   "text": "He slides it into Hurst, between the lines.",
-   "caption": "He slides it into Hurst, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l202",
-   "voice": "main",
-   "start": 844.75,
-   "end": 847.54,
-   "text": "Hurst drifts inside and nobody goes with him.",
-   "caption": "Hurst drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l203",
-   "voice": "main",
-   "start": 847.84,
-   "end": 850.75,
-   "text": "Hottges slides, and he takes the ball, cleanly.",
-   "caption": "Hottges slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l204",
-   "voice": "main",
-   "start": 853.38,
-   "end": 855.84,
-   "text": "Seeler checks back onto his other foot.",
-   "caption": "Seeler checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l205",
-   "voice": "main",
-   "start": 856.14,
-   "end": 859.1,
-   "text": "Beckenbauer plays it round the corner to Seeler.",
-   "caption": "Beckenbauer plays it round the corner to Seeler.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l206",
-   "voice": "main",
-   "start": 859.4,
-   "end": 862.37,
-   "text": "England have everybody back. There is no way in.",
-   "caption": "England have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l207",
-   "voice": "second",
-   "start": 865.36,
-   "end": 868.27,
-   "text": "Legs are heavy, and the pitch looks twice as big.",
-   "caption": "Legs are heavy, and the pitch looks twice as big.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l208",
-   "voice": "main",
-   "start": 868.57,
-   "end": 871.88,
-   "text": "Moore steps in front of Emmerich and takes it off him.",
-   "caption": "Moore steps in front of Emmerich and takes it off him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l209",
-   "voice": "main",
-   "start": 872.18,
-   "end": 875.2,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l210",
-   "voice": "second",
-   "start": 877.36,
-   "end": 880.11,
-   "text": "It is so quiet for a second, and then so loud.",
-   "caption": "It is so quiet for a second, and then so loud.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l211",
-   "voice": "main",
-   "start": 883.36,
-   "end": 886.38,
-   "text": "Hurst shoots, it spins up off a defender, Peters!",
-   "caption": "Hurst shoots, it spins up off a defender, Peters!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l212",
-   "voice": "main",
-   "start": 887.13,
-   "end": 890.9,
-   "text": "Peters! Martin Peters! Twelve minutes to go, and England lead!",
-   "caption": "Peters! Martin Peters! Twelve minutes to go, and England lead!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l213",
-   "voice": "second",
-   "start": 891.25,
-   "end": 895.02,
-   "text": "It hung in the air for an age. He kept his head down and hit it.",
-   "caption": "It hung in the air for an age. He kept his head down and hit it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l214",
-   "voice": "main",
-   "start": 895.37,
-   "end": 900.38,
-   "text": "Peters, number sixteen, in the seventy-eighth minute. England two, West Germany one.",
-   "caption": "Peters, number sixteen, in the seventy-eighth minute. England two, West Germany one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l215",
-   "voice": "second",
-   "start": 900.73,
-   "end": 906.84,
-   "text": "It is dropping, it is spinning, and he hits it just as it bounces. That is a difficult skill made easy.",
-   "caption": "It is dropping, it is spinning, and he hits it just as it bounces. That is a difficult skill made easy.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l216",
-   "voice": "main",
-   "start": 910.58,
-   "end": 913.94,
-   "text": "West Germany have it, and Beckenbauer wants it to feet.",
-   "caption": "West Germany have it, and Beckenbauer wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l217",
-   "voice": "main",
-   "start": 914.24,
-   "end": 916.87,
-   "text": "Wilson is strong, and he shepherds it out.",
-   "caption": "Wilson is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l218",
-   "voice": "second",
-   "start": 917.17,
-   "end": 920.65,
-   "text": "West Germany need something special, and they need it soon.",
-   "caption": "West Germany need something special, and they need it soon.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l219",
-   "voice": "main",
-   "start": 923.58,
-   "end": 926.04,
-   "text": "Stiles looks for the gap. Is there one?",
-   "caption": "Stiles looks for the gap. Is there one?",
-   "basis": "simulated"
-  },
-  {
-   "id": "l220",
-   "voice": "main",
-   "start": 926.34,
-   "end": 929.07,
-   "text": "And there is Hurst, number ten, on the move.",
-   "caption": "And there is Hurst, number ten, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l221",
-   "voice": "main",
-   "start": 929.37,
-   "end": 932.62,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l222",
-   "voice": "main",
-   "start": 934.83,
-   "end": 936.89,
-   "text": "One-two between Haller and Held.",
-   "caption": "One-two between Haller and Held.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l223",
-   "voice": "main",
-   "start": 937.19,
-   "end": 939.87,
-   "text": "Haller to Beckenbauer, and out to the wing.",
-   "caption": "Haller to Beckenbauer, and out to the wing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l224",
-   "voice": "main",
-   "start": 940.17,
-   "end": 943.14,
+   "start": 130.43,
+   "end": 133.39,
    "text": "Good idea. The pass was not as good as the idea.",
    "caption": "Good idea. The pass was not as good as the idea.",
    "basis": "simulated"
   },
   {
-   "id": "l225",
+   "id": "l031",
    "voice": "second",
-   "start": 945.07,
-   "end": 947.98,
-   "text": "Every clearance gets a roar from the English fans.",
-   "caption": "Every clearance gets a roar from the English fans.",
+   "start": 133.69,
+   "end": 137.35,
+   "text": "That is a brave pass. If it goes wrong, everybody blames you.",
+   "caption": "That is a brave pass. If it goes wrong, everybody blames you.",
    "basis": "opinion"
   },
   {
-   "id": "l226",
+   "id": "l032",
    "voice": "main",
-   "start": 948.28,
-   "end": 950.34,
-   "text": "Wilson plays it short to Stiles.",
-   "caption": "Wilson plays it short to Stiles.",
+   "start": 140.36,
+   "end": 143.1,
+   "text": "Hottges takes a touch and has a look around.",
+   "caption": "Hottges takes a touch and has a look around.",
    "basis": "simulated"
   },
   {
-   "id": "l227",
+   "id": "l033",
    "voice": "main",
-   "start": 950.64,
-   "end": 952.75,
-   "text": "Beckenbauer nicks it off his toe.",
-   "caption": "Beckenbauer nicks it off his toe.",
+   "start": 143.4,
+   "end": 145.74,
+   "text": "Emmerich holds it up, waits for help.",
+   "caption": "Emmerich holds it up, waits for help.",
    "basis": "simulated"
   },
   {
-   "id": "l228",
+   "id": "l034",
+   "voice": "main",
+   "start": 146.04,
+   "end": 149.46,
+   "text": "And that is the end of that. Jack Charlton, up and away.",
+   "caption": "And that is the end of that. Jack Charlton, up and away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l035",
    "voice": "second",
-   "start": 955.01,
-   "end": 958.44,
-   "text": "Somebody in that defence has done his homework on Emmerich.",
-   "caption": "Somebody in that defence has done his homework on Emmerich.",
+   "start": 149.76,
+   "end": 152.44,
+   "text": "I love that. Head up, no panic, right pass.",
+   "caption": "I love that. Head up, no panic, right pass.",
    "basis": "opinion"
   },
   {
-   "id": "l229",
+   "id": "l036",
+   "voice": "second",
+   "start": 154.1,
+   "end": 158.5,
+   "text": "Wembley. If you play here on a day like this, you tell your grandchildren.",
+   "caption": "Wembley. If you play here on a day like this, you tell your grandchildren.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l037",
    "voice": "main",
-   "start": 963.87,
-   "end": 966.38,
-   "text": "Emmerich crosses, Weber is up in attack!",
-   "caption": "Emmerich crosses, Weber is up in attack!",
+   "start": 161.37,
+   "end": 164.79,
+   "text": "Haller and Stiles both go, and Stiles comes out with it.",
+   "caption": "Haller and Stiles both go, and Stiles comes out with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l038",
+   "voice": "main",
+   "start": 165.09,
+   "end": 167.49,
+   "text": "Hurst down the line now, at full pace.",
+   "caption": "Hurst down the line now, at full pace.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l039",
+   "voice": "main",
+   "start": 167.79,
+   "end": 170.87,
+   "text": "Straight to Haller. He could not believe his luck.",
+   "caption": "Straight to Haller. He could not believe his luck.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l040",
+   "voice": "second",
+   "start": 172.29,
+   "end": 175.71,
+   "text": "Emmerich likes it to his feet. Give it to him to his feet.",
+   "caption": "Emmerich likes it to his feet. Give it to him to his feet.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l041",
+   "voice": "main",
+   "start": 179.18,
+   "end": 182.21,
+   "text": "Stiles shoots! Tilkowski punches! Bobby Charlton!",
+   "caption": "Stiles shoots! Tilkowski punches! Bobby Charlton!",
    "basis": "sourced"
   },
   {
-   "id": "l230",
+   "id": "l042",
    "voice": "main",
-   "start": 966.73,
-   "end": 971.57,
-   "text": "A header, and it is wide. Watch him, though. The big defender is staying forward.",
-   "caption": "A header, and it is wide. Watch him, though. The big defender is staying forward.",
+   "start": 182.56,
+   "end": 183.48,
+   "text": "Saved again!",
+   "caption": "Saved again!",
    "basis": "sourced"
   },
   {
-   "id": "l231",
-   "voice": "main",
-   "start": 975.61,
-   "end": 979.31,
-   "text": "Weber carries it over the halfway line, and nobody stops him.",
-   "caption": "Weber carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l232",
-   "voice": "main",
-   "start": 979.61,
-   "end": 982.29,
-   "text": "Wide now, to Emmerich, and he has got room.",
-   "caption": "Wide now, to Emmerich, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l233",
-   "voice": "main",
-   "start": 982.59,
-   "end": 985.16,
-   "text": "Stiles was there again. He is everywhere.",
-   "caption": "Stiles was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l234",
+   "id": "l043",
    "voice": "second",
-   "start": 988.09,
-   "end": 991.0,
-   "text": "Emmerich is on his own up there. He looks lonely.",
-   "caption": "Emmerich is on his own up there. He looks lonely.",
+   "start": 183.83,
+   "end": 186.4,
+   "text": "Two saves in five seconds. He is awake now.",
+   "caption": "Two saves in five seconds. He is awake now.",
    "basis": "opinion"
   },
   {
-   "id": "l235",
+   "id": "l044",
    "voice": "main",
-   "start": 993.25,
-   "end": 996.38,
-   "text": "A free kick, a real scramble, it will not come out!",
-   "caption": "A free kick, a real scramble, it will not come out!",
+   "start": 190.27,
+   "end": 193.12,
+   "text": "Overath is going to try to do this on his own.",
+   "caption": "Overath is going to try to do this on his own.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l045",
+   "voice": "main",
+   "start": 193.42,
+   "end": 196.16,
+   "text": "Ball throws a leg at it, and that is enough.",
+   "caption": "Ball throws a leg at it, and that is enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l046",
+   "voice": "second",
+   "start": 196.46,
+   "end": 199.03,
+   "text": "West Germany have started on the front foot.",
+   "caption": "West Germany have started on the front foot.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l047",
+   "voice": "second",
+   "start": 202.56,
+   "end": 206.62,
+   "text": "England and West Germany have waited until now to meet at a World Cup.",
+   "caption": "England and West Germany have waited until now to meet at a World Cup.",
    "basis": "sourced"
   },
   {
-   "id": "l236",
+   "id": "l048",
+   "voice": "second",
+   "start": 209.08,
+   "end": 211.88,
+   "text": "Weber against Hunt. I could watch that all day.",
+   "caption": "Weber against Hunt. I could watch that all day.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l049",
+   "voice": "second",
+   "start": 213.38,
+   "end": 217.04,
+   "text": "I would love to hear what Alf Ramsey says to them at the break.",
+   "caption": "I would love to hear what Alf Ramsey says to them at the break.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l050",
    "voice": "main",
-   "start": 997.13,
-   "end": 999.76,
-   "text": "Weber! In the last minute! It is two each!",
-   "caption": "Weber! In the last minute! It is two each!",
+   "start": 219.13,
+   "end": 222.21,
+   "text": "Held crosses, Wilson heads it, straight to Haller!",
+   "caption": "Held crosses, Wilson heads it, straight to Haller!",
    "basis": "sourced"
   },
   {
-   "id": "l237",
-   "voice": "second",
-   "start": 1000.11,
-   "end": 1005.42,
-   "text": "England want handball. They are not getting it. They were seconds away from the World Cup.",
-   "caption": "England want handball. They are not getting it. They were seconds away from the World Cup.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l238",
+   "id": "l051",
    "voice": "main",
-   "start": 1005.77,
-   "end": 1009.53,
-   "text": "Weber, number six, in the eighty-ninth minute. It is two each.",
-   "caption": "Weber, number six, in the eighty-ninth minute. It is two each.",
+   "start": 222.96,
+   "end": 225.3,
+   "text": "Haller! West Germany lead at Wembley!",
+   "caption": "Haller! West Germany lead at Wembley!",
    "basis": "sourced"
   },
   {
-   "id": "l239",
+   "id": "l052",
    "voice": "second",
-   "start": 1009.88,
-   "end": 1014.51,
-   "text": "He throws a leg at it. At that stage of a match, any part of the boot will do.",
-   "caption": "He throws a leg at it. At that stage of a match, any part of the boot will do.",
+   "start": 225.65,
+   "end": 229.76,
+   "text": "Ray Wilson hardly ever makes a mistake. That was one. Low past Banks.",
+   "caption": "Ray Wilson hardly ever makes a mistake. That was one. Low past Banks.",
    "basis": "opinion"
   },
   {
-   "id": "l240",
+   "id": "l053",
    "voice": "main",
-   "start": 1016.34,
-   "end": 1020.61,
-   "text": "The whistle goes. Ninety minutes are up. England two, West Germany two.",
-   "caption": "The whistle goes. Ninety minutes are up. England two, West Germany two.",
+   "start": 230.11,
+   "end": 234.61,
+   "text": "Haller, number eight, in the twelfth minute. England nil, West Germany one.",
+   "caption": "Haller, number eight, in the twelfth minute. England nil, West Germany one.",
    "basis": "sourced"
   },
   {
-   "id": "l241",
-   "voice": "main",
-   "start": 1020.96,
-   "end": 1025.12,
-   "text": "Two each after ninety minutes. We are going to extra time at Wembley.",
-   "caption": "Two each after ninety minutes. We are going to extra time at Wembley.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l242",
+   "id": "l054",
    "voice": "second",
-   "start": 1025.47,
-   "end": 1027.7,
-   "text": "England have to win it all over again.",
-   "caption": "England have to win it all over again.",
+   "start": 234.96,
+   "end": 239.13,
+   "text": "One touch to settle it, and he shoots early, low towards the far side.",
+   "caption": "One touch to settle it, and he shoots early, low towards the far side.",
    "basis": "opinion"
   },
   {
-   "id": "l243",
+   "id": "l055",
    "voice": "main",
-   "start": 1031.46,
-   "end": 1034.94,
-   "text": "Bobby Charlton switches it, all the way across the pitch.",
-   "caption": "Bobby Charlton switches it, all the way across the pitch.",
+   "start": 242.18,
+   "end": 245.03,
+   "text": "Wilson stretches, reaches it, and keeps it in.",
+   "caption": "Wilson stretches, reaches it, and keeps it in.",
    "basis": "simulated"
   },
   {
-   "id": "l244",
+   "id": "l056",
    "voice": "main",
-   "start": 1035.24,
-   "end": 1037.07,
-   "text": "Ball over the top for Hurst.",
-   "caption": "Ball over the top for Hurst.",
+   "start": 245.33,
+   "end": 248.98,
+   "text": "Hunt rolls his foot over it, and Schnellinger does not bite.",
+   "caption": "Hunt rolls his foot over it, and Schnellinger does not bite.",
    "basis": "simulated"
   },
   {
-   "id": "l245",
+   "id": "l057",
    "voice": "main",
-   "start": 1037.37,
-   "end": 1040.11,
-   "text": "Schnellinger gets a foot in. Good defending.",
-   "caption": "Schnellinger gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l246",
-   "voice": "main",
-   "start": 1046.37,
-   "end": 1049.0,
-   "text": "Alan Ball, he is still running, he shoots!",
-   "caption": "Alan Ball, he is still running, he shoots!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l247",
-   "voice": "main",
-   "start": 1049.35,
-   "end": 1050.95,
-   "text": "Tilkowski turns it over.",
-   "caption": "Tilkowski turns it over.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l248",
-   "voice": "second",
-   "start": 1051.3,
-   "end": 1054.9,
-   "text": "Where does he get the energy? His socks are round his ankles.",
-   "caption": "Where does he get the energy? His socks are round his ankles.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l249",
-   "voice": "main",
-   "start": 1057.45,
-   "end": 1059.0,
-   "text": "Ball to Bobby Charlton!",
-   "caption": "Ball to Bobby Charlton!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l250",
-   "voice": "main",
-   "start": 1059.35,
-   "end": 1060.33,
-   "text": "Off the post!",
-   "caption": "Off the post!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l251",
-   "voice": "second",
-   "start": 1064.5,
-   "end": 1067.3,
-   "text": "There are players with cramp all over the pitch.",
-   "caption": "There are players with cramp all over the pitch.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l252",
-   "voice": "main",
-   "start": 1069.95,
-   "end": 1072.8,
-   "text": "Here come West Germany. Haller leads them out.",
-   "caption": "Here come West Germany. Haller leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l253",
-   "voice": "main",
-   "start": 1073.1,
-   "end": 1075.33,
-   "text": "Beckenbauer drives forward with it.",
-   "caption": "Beckenbauer drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l254",
-   "voice": "main",
-   "start": 1075.63,
-   "end": 1079.28,
-   "text": "Jack Charlton stays on his feet, and that is why he wins it.",
-   "caption": "Jack Charlton stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l255",
-   "voice": "main",
-   "start": 1080.75,
-   "end": 1083.6,
-   "text": "England keep it. Cohen, Stiles, back to Cohen.",
-   "caption": "England keep it. Cohen, Stiles, back to Cohen.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l256",
-   "voice": "main",
-   "start": 1083.9,
-   "end": 1086.64,
-   "text": "Back to Peters, and he tries the other side.",
-   "caption": "Back to Peters, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l257",
-   "voice": "main",
-   "start": 1086.94,
-   "end": 1090.08,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l258",
-   "voice": "second",
-   "start": 1090.38,
-   "end": 1094.32,
-   "text": "Hurst is not getting much service. He may have to come and find it.",
-   "caption": "Hurst is not getting much service. He may have to come and find it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l259",
-   "voice": "main",
-   "start": 1096.35,
-   "end": 1099.04,
-   "text": "Tilkowski takes his time, then finds Weber.",
-   "caption": "Tilkowski takes his time, then finds Weber.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l260",
-   "voice": "main",
-   "start": 1099.34,
-   "end": 1102.7,
-   "text": "It comes to Held, number ten, and he has a man to beat.",
-   "caption": "It comes to Held, number ten, and he has a man to beat.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l261",
-   "voice": "main",
-   "start": 1103.0,
-   "end": 1105.8,
-   "text": "He waits too long, and Moore closes the door.",
-   "caption": "He waits too long, and Moore closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l262",
-   "voice": "main",
-   "start": 1107.63,
-   "end": 1110.03,
-   "text": "Ball picks it up in the centre circle.",
-   "caption": "Ball picks it up in the centre circle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l263",
-   "voice": "main",
-   "start": 1110.33,
-   "end": 1112.39,
-   "text": "But Weber reads it and steps in.",
-   "caption": "But Weber reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l264",
-   "voice": "second",
-   "start": 1112.69,
-   "end": 1118.0,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Beckenbauer working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Beckenbauer working.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l265",
-   "voice": "second",
-   "start": 1120.07,
-   "end": 1123.39,
-   "text": "This is not about tactics any more. This is about heart.",
-   "caption": "This is not about tactics any more. This is about heart.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l266",
-   "voice": "main",
-   "start": 1124.71,
-   "end": 1127.62,
-   "text": "Haller, still Haller, he will not let go of it.",
-   "caption": "Haller, still Haller, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l267",
-   "voice": "main",
-   "start": 1127.92,
-   "end": 1129.64,
-   "text": "Haller floats one forward.",
-   "caption": "Haller floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l268",
-   "voice": "main",
-   "start": 1129.94,
-   "end": 1132.62,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l269",
-   "voice": "main",
-   "start": 1136.2,
-   "end": 1139.0,
-   "text": "Ball, from the right! Hurst turns, he shoots!",
-   "caption": "Ball, from the right! Hurst turns, he shoots!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l270",
-   "voice": "main",
-   "start": 1139.75,
-   "end": 1142.89,
-   "text": "It hits the bar! Down it comes! Is it in? Is it in?",
-   "caption": "It hits the bar! Down it comes! Is it in? Is it in?",
-   "basis": "sourced"
-  },
-  {
-   "id": "l271",
-   "voice": "second",
-   "start": 1143.24,
-   "end": 1146.49,
-   "text": "The referee does not know. He is going to his linesman.",
-   "caption": "The referee does not know. He is going to his linesman.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l272",
-   "voice": "main",
-   "start": 1146.84,
-   "end": 1151.45,
-   "text": "The linesman says yes! The goal is given! England lead by three goals to two!",
-   "caption": "The linesman says yes! The goal is given! England lead by three goals to two!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l273",
-   "voice": "second",
-   "start": 1151.8,
-   "end": 1159.24,
-   "text": "We will still be talking about that in sixty years. And most of the pictures suggest that not all of the ball was over the line.",
-   "caption": "We will still be talking about that in sixty years. And most of the pictures suggest that not all of the ball was over the line.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l274",
-   "voice": "main",
-   "start": 1159.59,
-   "end": 1164.82,
-   "text": "Hurst, number ten, in the one hundred and first minute. England three, West Germany two.",
-   "caption": "Hurst, number ten, in the one hundred and first minute. England three, West Germany two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l275",
-   "voice": "second",
-   "start": 1165.17,
-   "end": 1170.94,
-   "text": "Control, turn, and he swings at it falling backwards. It hits the bar and it comes straight down.",
-   "caption": "Control, turn, and he swings at it falling backwards. It hits the bar and it comes straight down.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l276",
-   "voice": "second",
-   "start": 1173.88,
-   "end": 1177.54,
-   "text": "Watch the space behind Hottges. That is where I would play it.",
-   "caption": "Watch the space behind Hottges. That is where I would play it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l277",
-   "voice": "main",
-   "start": 1179.65,
-   "end": 1184.89,
-   "text": "They change ends. No rest now, just a drink and a word. England three, West Germany two.",
-   "caption": "They change ends. No rest now, just a drink and a word. England three, West Germany two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l278",
-   "voice": "main",
-   "start": 1187.29,
-   "end": 1190.25,
-   "text": "On the ball now, Moore, number six, in no hurry.",
-   "caption": "On the ball now, Moore, number six, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l279",
-   "voice": "main",
-   "start": 1190.55,
-   "end": 1192.9,
-   "text": "He finds Hunt, with his back to goal.",
-   "caption": "He finds Hunt, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l280",
-   "voice": "main",
-   "start": 1193.2,
-   "end": 1195.31,
-   "text": "And Haller tracks back to win it.",
-   "caption": "And Haller tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l281",
-   "voice": "second",
-   "start": 1195.61,
-   "end": 1198.01,
-   "text": "Whoever has something left will win this.",
-   "caption": "Whoever has something left will win this.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l282",
-   "voice": "second",
-   "start": 1200.81,
-   "end": 1204.35,
-   "text": "Socks down, shirts out. That is what extra time looks like.",
-   "caption": "Socks down, shirts out. That is what extra time looks like.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l283",
-   "voice": "main",
-   "start": 1204.65,
-   "end": 1207.28,
-   "text": "Schnellinger looks up, and he has options.",
-   "caption": "Schnellinger looks up, and he has options.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l284",
-   "voice": "main",
-   "start": 1207.58,
-   "end": 1208.73,
+   "start": 249.28,
+   "end": 250.43,
    "text": "Out for a throw.",
    "caption": "Out for a throw.",
    "basis": "simulated"
   },
   {
-   "id": "l285",
-   "voice": "main",
-   "start": 1213.3,
-   "end": 1215.19,
-   "text": "Hurst cuts in from the right!",
-   "caption": "Hurst cuts in from the right!",
-   "basis": "sourced"
+   "id": "l058",
+   "voice": "second",
+   "start": 250.73,
+   "end": 254.1,
+   "text": "West Germany look a different team with a goal in the bag.",
+   "caption": "West Germany look a different team with a goal in the bag.",
+   "basis": "opinion"
   },
   {
-   "id": "l286",
+   "id": "l059",
    "voice": "main",
-   "start": 1215.54,
-   "end": 1216.86,
-   "text": "Saved by Tilkowski.",
-   "caption": "Saved by Tilkowski.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l287",
-   "voice": "main",
-   "start": 1220.51,
-   "end": 1224.9,
-   "text": "Peters and Bobby Charlton, the two of them, passing it round Beckenbauer.",
-   "caption": "Peters and Bobby Charlton, the two of them, passing it round Beckenbauer.",
+   "start": 256.87,
+   "end": 259.78,
+   "text": "Here come West Germany. Overath leads them out.",
+   "caption": "Here come West Germany. Overath leads them out.",
    "basis": "simulated"
   },
   {
-   "id": "l288",
+   "id": "l060",
    "voice": "main",
-   "start": 1225.2,
-   "end": 1227.37,
-   "text": "Hurst holds it up, waits for help.",
-   "caption": "Hurst holds it up, waits for help.",
+   "start": 260.08,
+   "end": 263.73,
+   "text": "Overath bends one round the corner, into the path of Seeler.",
+   "caption": "Overath bends one round the corner, into the path of Seeler.",
    "basis": "simulated"
   },
   {
-   "id": "l289",
+   "id": "l061",
    "voice": "main",
-   "start": 1227.67,
-   "end": 1230.92,
+   "start": 264.03,
+   "end": 266.88,
+   "text": "Jack Charlton gets up early, and gets it away.",
+   "caption": "Jack Charlton gets up early, and gets it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l062",
+   "voice": "second",
+   "start": 269.02,
+   "end": 273.19,
+   "text": "West Germany have the goal, and now they can wait and hit on the break.",
+   "caption": "West Germany have the goal, and now they can wait and hit on the break.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l063",
+   "voice": "main",
+   "start": 279.24,
+   "end": 282.21,
+   "text": "Free kick, Moore takes it quickly, over the top!",
+   "caption": "Free kick, Moore takes it quickly, over the top!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l064",
+   "voice": "main",
+   "start": 282.96,
+   "end": 285.19,
+   "text": "Hurst! A glancing header! One each!",
+   "caption": "Hurst! A glancing header! One each!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l065",
+   "voice": "second",
+   "start": 285.54,
+   "end": 291.76,
+   "text": "Bobby Moore did not even look up for long. He knew where Hurst would be. Same club, same training ground.",
+   "caption": "Bobby Moore did not even look up for long. He knew where Hurst would be. Same club, same training ground.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l066",
+   "voice": "main",
+   "start": 292.11,
+   "end": 295.76,
+   "text": "Hurst, number ten, in the eighteenth minute. It is one each.",
+   "caption": "Hurst, number ten, in the eighteenth minute. It is one each.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l067",
+   "voice": "second",
+   "start": 296.11,
+   "end": 301.88,
+   "text": "He hardly touches it. He lets the pace of the free kick do the work and just changes the direction.",
+   "caption": "He hardly touches it. He lets the pace of the free kick do the work and just changes the direction.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l068",
+   "voice": "main",
+   "start": 303.0,
+   "end": 308.13,
+   "text": "They race greyhounds around this pitch on other nights. That is what the track is for.",
+   "caption": "They race greyhounds around this pitch on other nights. That is what the track is for.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l069",
+   "voice": "main",
+   "start": 312.76,
+   "end": 319.47,
+   "text": "Peters, number sixteen, has his name taken. There are no cards in nineteen sixty-six, only the referee's notebook.",
+   "caption": "Peters, number sixteen, has his name taken. There are no cards in nineteen sixty-six, only the referee's notebook.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l070",
+   "voice": "second",
+   "start": 319.82,
+   "end": 321.77,
+   "text": "A push after a tackle on Overath.",
+   "caption": "A push after a tackle on Overath.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l071",
+   "voice": "main",
+   "start": 324.34,
+   "end": 328.04,
+   "text": "A header from Jack Charlton, and it drops for Bobby Charlton.",
+   "caption": "A header from Jack Charlton, and it drops for Bobby Charlton.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l072",
+   "voice": "main",
+   "start": 328.34,
+   "end": 331.31,
+   "text": "Hurst hugs the line, and the ball sticks to him.",
+   "caption": "Hurst hugs the line, and the ball sticks to him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l073",
+   "voice": "main",
+   "start": 331.61,
+   "end": 334.86,
    "text": "That is over-hit, and he puts up a hand to say sorry.",
    "caption": "That is over-hit, and he puts up a hand to say sorry.",
    "basis": "simulated"
   },
   {
-   "id": "l290",
+   "id": "l074",
    "voice": "second",
-   "start": 1231.22,
-   "end": 1232.99,
-   "text": "Every sprint costs double now.",
-   "caption": "Every sprint costs double now.",
+   "start": 335.16,
+   "end": 338.59,
+   "text": "I like the look of England when they play it forward early.",
+   "caption": "I like the look of England when they play it forward early.",
    "basis": "opinion"
   },
   {
-   "id": "l291",
+   "id": "l075",
    "voice": "main",
-   "start": 1235.44,
-   "end": 1237.9,
-   "text": "A simple ball from Schulz into Overath.",
-   "caption": "A simple ball from Schulz into Overath.",
+   "start": 340.6,
+   "end": 343.79,
+   "text": "A dummy from Overath, and Peters goes the wrong way.",
+   "caption": "A dummy from Overath, and Peters goes the wrong way.",
    "basis": "simulated"
   },
   {
-   "id": "l292",
+   "id": "l076",
    "voice": "main",
-   "start": 1238.2,
-   "end": 1240.76,
-   "text": "England win it, and now it is their turn.",
-   "caption": "England win it, and now it is their turn.",
+   "start": 344.09,
+   "end": 347.8,
+   "text": "Wilson takes no chances, and it goes back where it came from.",
+   "caption": "Wilson takes no chances, and it goes back where it came from.",
    "basis": "simulated"
   },
   {
-   "id": "l293",
+   "id": "l077",
    "voice": "second",
-   "start": 1241.06,
-   "end": 1245.35,
-   "text": "West Germany are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "West Germany are leaving a lot of room when they lose it. That is a risk.",
+   "start": 348.1,
+   "end": 351.64,
+   "text": "Dienst has the best view in the ground, and the hardest job.",
+   "caption": "Dienst has the best view in the ground, and the hardest job.",
    "basis": "opinion"
   },
   {
-   "id": "l294",
+   "id": "l078",
+   "voice": "main",
+   "start": 352.95,
+   "end": 355.8,
+   "text": "Peters carries it at Overath, straight at him.",
+   "caption": "Peters carries it at Overath, straight at him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l079",
+   "voice": "main",
+   "start": 356.1,
+   "end": 359.35,
+   "text": "The defenders squeeze up, and there is nowhere to go.",
+   "caption": "The defenders squeeze up, and there is nowhere to go.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l080",
    "voice": "second",
-   "start": 1247.04,
-   "end": 1249.33,
-   "text": "Nobody wants to make the first mistake.",
-   "caption": "Nobody wants to make the first mistake.",
+   "start": 359.65,
+   "end": 364.17,
+   "text": "England have width. What they do not have is somebody arriving in the middle.",
+   "caption": "England have width. What they do not have is somebody arriving in the middle.",
    "basis": "opinion"
   },
   {
-   "id": "l295",
+   "id": "l081",
+   "voice": "second",
+   "start": 366.3,
+   "end": 370.3,
+   "text": "Seeler is not getting much service. He may have to come and find it.",
+   "caption": "Seeler is not getting much service. He may have to come and find it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l082",
+   "voice": "second",
+   "start": 372.56,
+   "end": 377.07,
+   "text": "In the quarter-final it was Argentina, and England won it by one goal to nil.",
+   "caption": "In the quarter-final it was Argentina, and England won it by one goal to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l083",
+   "voice": "second",
+   "start": 380.87,
+   "end": 384.53,
+   "text": "Look at the shape of England. Two lines, very close together.",
+   "caption": "Look at the shape of England. Two lines, very close together.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l084",
    "voice": "main",
-   "start": 1252.05,
-   "end": 1255.24,
-   "text": "Loose ball, and it is Bobby Charlton who gets there.",
-   "caption": "Loose ball, and it is Bobby Charlton who gets there.",
+   "start": 384.83,
+   "end": 387.85,
+   "text": "Beckenbauer takes it from Weber, and off they go.",
+   "caption": "Beckenbauer takes it from Weber, and off they go.",
    "basis": "simulated"
   },
   {
-   "id": "l296",
+   "id": "l085",
    "voice": "main",
-   "start": 1255.54,
-   "end": 1259.59,
-   "text": "Bobby Charlton goes himself, he has a lot of grass in front of him.",
-   "caption": "Bobby Charlton goes himself, he has a lot of grass in front of him.",
+   "start": 388.15,
+   "end": 390.61,
+   "text": "He runs into a crowd of English shirts.",
+   "caption": "He runs into a crowd of English shirts.",
    "basis": "simulated"
   },
   {
-   "id": "l297",
+   "id": "l086",
    "voice": "main",
-   "start": 1259.89,
-   "end": 1262.69,
+   "start": 393.09,
+   "end": 395.6,
+   "text": "Stiles comes all the way back to get it.",
+   "caption": "Stiles comes all the way back to get it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l087",
+   "voice": "main",
+   "start": 395.9,
+   "end": 397.73,
+   "text": "Ball over the top for Hurst.",
+   "caption": "Ball over the top for Hurst.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l088",
+   "voice": "main",
+   "start": 398.03,
+   "end": 401.51,
+   "text": "West Germany have it now, and Overath is asking for calm.",
+   "caption": "West Germany have it now, and Overath is asking for calm.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l089",
+   "voice": "second",
+   "start": 401.81,
+   "end": 405.35,
+   "text": "Hunt keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Hunt keeps drifting inside. That leaves the whole wing open.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l090",
+   "voice": "second",
+   "start": 406.85,
+   "end": 411.76,
+   "text": "They are going to have to go round England, because they are not going through them.",
+   "caption": "They are going to have to go round England, because they are not going through them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l091",
+   "voice": "second",
+   "start": 413.19,
+   "end": 417.59,
+   "text": "The distances are too big. Overath and Emmerich are in different postcodes.",
+   "caption": "The distances are too big. Overath and Emmerich are in different postcodes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l092",
+   "voice": "main",
+   "start": 419.98,
+   "end": 422.21,
+   "text": "Cohen crosses, Hurst heads it down!",
+   "caption": "Cohen crosses, Hurst heads it down!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l093",
+   "voice": "main",
+   "start": 422.56,
+   "end": 425.92,
+   "text": "Tilkowski saves, Ball hits it back, and Overath clears!",
+   "caption": "Tilkowski saves, Ball hits it back, and Overath clears!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l094",
+   "voice": "main",
+   "start": 429.28,
+   "end": 432.19,
+   "text": "Schnellinger heads it on, Haller runs after it.",
+   "caption": "Schnellinger heads it on, Haller runs after it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l095",
+   "voice": "main",
+   "start": 432.49,
+   "end": 435.28,
+   "text": "Haller disguises it, and slides it to Seeler.",
+   "caption": "Haller disguises it, and slides it to Seeler.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l096",
+   "voice": "main",
+   "start": 435.58,
+   "end": 440.54,
+   "text": "Jack Charlton keeps showing him the outside, and in the end there is no pitch left.",
+   "caption": "Jack Charlton keeps showing him the outside, and in the end there is no pitch left.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l097",
+   "voice": "second",
+   "start": 440.84,
+   "end": 444.04,
+   "text": "It looks slow from up here. It is not slow down there.",
+   "caption": "It looks slow from up here. It is not slow down there.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l098",
+   "voice": "second",
+   "start": 446.88,
+   "end": 450.48,
+   "text": "They are not leaving Hurst alone again. Two men, every time.",
+   "caption": "They are not leaving Hurst alone again. Two men, every time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l099",
+   "voice": "main",
+   "start": 451.91,
+   "end": 453.85,
+   "text": "Peters drives forward with it.",
+   "caption": "Peters drives forward with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l100",
+   "voice": "main",
+   "start": 454.15,
+   "end": 457.0,
+   "text": "It is a yard behind Hurst, and he has to stop.",
+   "caption": "It is a yard behind Hurst, and he has to stop.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l101",
+   "voice": "second",
+   "start": 457.3,
+   "end": 461.53,
+   "text": "There, see that? Haller lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Haller lets him have the ball and takes away the pass.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l102",
+   "voice": "main",
+   "start": 462.56,
+   "end": 467.68,
+   "text": "West Germany opened this tournament with a win over Switzerland, by five goals to nil.",
+   "caption": "West Germany opened this tournament with a win over Switzerland, by five goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l103",
+   "voice": "second",
+   "start": 471.72,
+   "end": 475.14,
+   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
+   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l104",
+   "voice": "main",
+   "start": 479.41,
+   "end": 482.21,
+   "text": "Overath, left foot, from the edge of the box.",
+   "caption": "Overath, left foot, from the edge of the box.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l105",
+   "voice": "main",
+   "start": 482.56,
+   "end": 484.05,
+   "text": "Gordon Banks holds it.",
+   "caption": "Gordon Banks holds it.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l106",
+   "voice": "main",
+   "start": 486.89,
+   "end": 489.58,
+   "text": "Weber, a few steps forward, and a few more.",
+   "caption": "Weber, a few steps forward, and a few more.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l107",
+   "voice": "main",
+   "start": 489.88,
+   "end": 491.88,
+   "text": "Held takes it on the half turn.",
+   "caption": "Held takes it on the half turn.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l108",
+   "voice": "main",
+   "start": 492.18,
+   "end": 495.43,
+   "text": "West Germany want it too quickly, and it comes apart.",
+   "caption": "West Germany want it too quickly, and it comes apart.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l109",
+   "voice": "second",
+   "start": 497.87,
+   "end": 502.15,
+   "text": "Wilson is more of a midfielder than a defender when England have the ball.",
+   "caption": "Wilson is more of a midfielder than a defender when England have the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l110",
+   "voice": "second",
+   "start": 503.55,
+   "end": 505.84,
+   "text": "The next goal is going to be a big one.",
+   "caption": "The next goal is going to be a big one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l111",
+   "voice": "second",
+   "start": 508.04,
+   "end": 512.73,
+   "text": "I like how Bobby Charlton always knows where he is going before the ball arrives.",
+   "caption": "I like how Bobby Charlton always knows where he is going before the ball arrives.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l112",
+   "voice": "second",
+   "start": 515.66,
+   "end": 518.57,
+   "text": "No substitutes. If you are tired, you are tired.",
+   "caption": "No substitutes. If you are tired, you are tired.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l113",
+   "voice": "second",
+   "start": 520.56,
+   "end": 523.25,
+   "text": "England need more people in front of the ball.",
+   "caption": "England need more people in front of the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l114",
+   "voice": "second",
+   "start": 525.44,
+   "end": 529.39,
+   "text": "Weber would rather be anywhere else than one against one with Hurst.",
+   "caption": "Weber would rather be anywhere else than one against one with Hurst.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l115",
+   "voice": "main",
+   "start": 530.89,
+   "end": 532.21,
+   "text": "Seeler, what a hit!",
+   "caption": "Seeler, what a hit!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l116",
+   "voice": "main",
+   "start": 532.56,
+   "end": 535.92,
+   "text": "Banks tips it away! That was going into the top corner!",
+   "caption": "Banks tips it away! That was going into the top corner!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l117",
+   "voice": "main",
+   "start": 539.09,
+   "end": 542.28,
+   "text": "Hurst has Schnellinger backing off, and backing off.",
+   "caption": "Hurst has Schnellinger backing off, and backing off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l118",
+   "voice": "main",
+   "start": 542.58,
+   "end": 545.77,
+   "text": "Schnellinger slides, and he takes the ball, cleanly.",
+   "caption": "Schnellinger slides, and he takes the ball, cleanly.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l119",
+   "voice": "second",
+   "start": 546.07,
+   "end": 548.24,
+   "text": "West Germany do not mind this at all.",
+   "caption": "West Germany do not mind this at all.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l120",
+   "voice": "main",
+   "start": 552.86,
+   "end": 555.88,
+   "text": "That is half-time. England one, West Germany one.",
+   "caption": "That is half-time. England one, West Germany one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l121",
+   "voice": "second",
+   "start": 556.23,
+   "end": 559.54,
+   "text": "One each. A mistake and a header. Nothing between them.",
+   "caption": "One each. A mistake and a header. Nothing between them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l122",
+   "voice": "main",
+   "start": 561.09,
+   "end": 564.23,
+   "text": "Here they come again. The second half is under way.",
+   "caption": "Here they come again. The second half is under way.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l123",
+   "voice": "main",
+   "start": 567.56,
+   "end": 570.47,
+   "text": "Weber reads the long ball and gets there first.",
+   "caption": "Weber reads the long ball and gets there first.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l124",
+   "voice": "main",
+   "start": 570.77,
+   "end": 573.45,
+   "text": "Seeler comes short, lays it off to Overath.",
+   "caption": "Seeler comes short, lays it off to Overath.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l125",
+   "voice": "main",
+   "start": 573.75,
+   "end": 576.32,
+   "text": "Nothing there for West Germany this time.",
+   "caption": "Nothing there for West Germany this time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l126",
+   "voice": "main",
+   "start": 578.37,
+   "end": 581.62,
+   "text": "Nicely stepped in by Cohen, and England have it back.",
+   "caption": "Nicely stepped in by Cohen, and England have it back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l127",
+   "voice": "main",
+   "start": 581.92,
+   "end": 583.98,
+   "text": "Inside to Ball. Outside to Hunt.",
+   "caption": "Inside to Ball. Outside to Hunt.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l128",
+   "voice": "main",
+   "start": 584.28,
+   "end": 587.42,
+   "text": "Hunt lets it run too far, and Schnellinger mops up.",
+   "caption": "Hunt lets it run too far, and Schnellinger mops up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l129",
+   "voice": "second",
+   "start": 587.72,
+   "end": 591.26,
+   "text": "Hurst and Hunt understand each other. You cannot coach that.",
+   "caption": "Hurst and Hunt understand each other. You cannot coach that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l130",
+   "voice": "second",
+   "start": 594.88,
+   "end": 598.99,
+   "text": "West Germany have won this trophy once before, in nineteen fifty-four.",
+   "caption": "West Germany have won this trophy once before, in nineteen fifty-four.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l131",
+   "voice": "second",
+   "start": 601.81,
+   "end": 605.58,
+   "text": "Jack Charlton has kept Seeler quiet up to now. That is not easy.",
+   "caption": "Jack Charlton has kept Seeler quiet up to now. That is not easy.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l132",
+   "voice": "main",
+   "start": 605.88,
+   "end": 608.16,
+   "text": "Weber plays it short to Beckenbauer.",
+   "caption": "Weber plays it short to Beckenbauer.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l133",
+   "voice": "main",
+   "start": 608.46,
+   "end": 611.37,
+   "text": "He looks for Held. Held has gone the other way.",
+   "caption": "He looks for Held. Held has gone the other way.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l134",
+   "voice": "main",
+   "start": 614.02,
+   "end": 617.5,
+   "text": "On the ball now, Jack Charlton, number five, in no hurry.",
+   "caption": "On the ball now, Jack Charlton, number five, in no hurry.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l135",
+   "voice": "main",
+   "start": 617.8,
+   "end": 619.23,
+   "text": "Hurst takes on Weber.",
+   "caption": "Hurst takes on Weber.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l136",
+   "voice": "main",
+   "start": 619.53,
+   "end": 621.36,
+   "text": "Haller nicks it off his toe.",
+   "caption": "Haller nicks it off his toe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l137",
+   "voice": "second",
+   "start": 621.66,
+   "end": 625.2,
+   "text": "You can teach that turn, but you cannot teach when to do it.",
+   "caption": "You can teach that turn, but you cannot teach when to do it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l138",
+   "voice": "second",
+   "start": 626.57,
+   "end": 630.29,
+   "text": "West Germany play as if they have all afternoon to find the gap.",
+   "caption": "West Germany play as if they have all afternoon to find the gap.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l139",
+   "voice": "main",
+   "start": 632.58,
+   "end": 634.53,
+   "text": "Ball crosses, Peters heads it.",
+   "caption": "Ball crosses, Peters heads it.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 634.88,
+   "end": 635.4,
+   "text": "Wide.",
+   "caption": "Wide.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l141",
+   "voice": "main",
+   "start": 639.45,
+   "end": 643.21,
+   "text": "Hurst closes him down, but Schnellinger is out the other side.",
+   "caption": "Hurst closes him down, but Schnellinger is out the other side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l142",
+   "voice": "main",
+   "start": 643.51,
+   "end": 645.68,
+   "text": "Low into Held, and he has company.",
+   "caption": "Low into Held, and he has company.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 645.98,
+   "end": 648.78,
    "text": "The ball skids away from him and out of play.",
    "caption": "The ball skids away from him and out of play.",
    "basis": "simulated"
   },
   {
-   "id": "l298",
+   "id": "l144",
    "voice": "second",
-   "start": 1262.99,
-   "end": 1265.27,
-   "text": "Some of them are running on memory now.",
-   "caption": "Some of them are running on memory now.",
+   "start": 649.08,
+   "end": 653.19,
+   "text": "They are doubling up on Seeler every time he gets it. That is respect.",
+   "caption": "They are doubling up on Seeler every time he gets it. That is respect.",
    "basis": "opinion"
   },
   {
-   "id": "l299",
-   "voice": "second",
-   "start": 1267.66,
-   "end": 1269.61,
-   "text": "It is a game of small spaces now.",
-   "caption": "It is a game of small spaces now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l300",
-   "voice": "second",
-   "start": 1272.03,
-   "end": 1273.8,
-   "text": "Every tackle gets a cheer now.",
-   "caption": "Every tackle gets a cheer now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l301",
-   "voice": "second",
-   "start": 1275.57,
-   "end": 1279.8,
-   "text": "England are happy to sit and wait. It takes patience to break that down.",
-   "caption": "England are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l302",
+   "id": "l145",
    "voice": "main",
-   "start": 1281.71,
-   "end": 1285.19,
+   "start": 654.88,
+   "end": 658.13,
+   "text": "Seven goals in five matches for England before today.",
+   "caption": "Seven goals in five matches for England before today.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l146",
+   "voice": "main",
+   "start": 662.48,
+   "end": 666.13,
+   "text": "Peters and Overath, shoulder to shoulder, and Peters has it.",
+   "caption": "Peters and Overath, shoulder to shoulder, and Peters has it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l147",
+   "voice": "main",
+   "start": 666.43,
+   "end": 669.91,
+   "text": "Taken off him by Overath, and England are caught upfield.",
+   "caption": "Taken off him by Overath, and England are caught upfield.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l148",
+   "voice": "second",
+   "start": 670.21,
+   "end": 673.52,
+   "text": "Half of defending is talking. The other half is running.",
+   "caption": "Half of defending is talking. The other half is running.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l149",
+   "voice": "second",
+   "start": 675.13,
+   "end": 678.1,
+   "text": "I think Held is one good touch away from something.",
+   "caption": "I think Held is one good touch away from something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 678.4,
+   "end": 682.22,
+   "text": "Back it goes to Tilkowski, and he starts the whole thing again.",
+   "caption": "Back it goes to Tilkowski, and he starts the whole thing again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l151",
+   "voice": "main",
+   "start": 682.52,
+   "end": 686.39,
+   "text": "It is a little bit in front of Held, and a little bit is enough.",
+   "caption": "It is a little bit in front of Held, and a little bit is enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l152",
+   "voice": "second",
+   "start": 689.07,
+   "end": 693.18,
+   "text": "In the seat of Helmut Schon, I would be quite pleased with that shape.",
+   "caption": "In the seat of Helmut Schon, I would be quite pleased with that shape.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l153",
+   "voice": "second",
+   "start": 695.58,
+   "end": 700.43,
+   "text": "You see how Hurst looks over his shoulder? He knows where Schulz is, all the time.",
+   "caption": "You see how Hurst looks over his shoulder? He knows where Schulz is, all the time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l154",
+   "voice": "second",
+   "start": 702.82,
+   "end": 706.48,
+   "text": "You start with eleven and you finish with whoever can stand up.",
+   "caption": "You start with eleven and you finish with whoever can stand up.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l155",
+   "voice": "main",
+   "start": 708.6,
+   "end": 712.36,
+   "text": "Banks looks long, thinks again, and gives it to Jack Charlton.",
+   "caption": "Banks looks long, thinks again, and gives it to Jack Charlton.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l156",
+   "voice": "main",
+   "start": 712.66,
+   "end": 716.42,
+   "text": "It comes to Hunt, number twenty-one, and he has a man to beat.",
+   "caption": "It comes to Hunt, number twenty-one, and he has a man to beat.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l157",
+   "voice": "main",
+   "start": 716.72,
+   "end": 719.46,
+   "text": "Overath saw that coming from a long way off.",
+   "caption": "Overath saw that coming from a long way off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l158",
+   "voice": "second",
+   "start": 722.54,
+   "end": 725.45,
+   "text": "Clever. He used his body before he used his foot.",
+   "caption": "Clever. He used his body before he used his foot.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 725.75,
+   "end": 728.26,
+   "text": "Haller picks it up in the centre circle.",
+   "caption": "Haller picks it up in the centre circle.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l160",
+   "voice": "main",
+   "start": 728.56,
+   "end": 731.7,
+   "text": "A yard too heavy, and the chance to attack is gone.",
+   "caption": "A yard too heavy, and the chance to attack is gone.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l161",
+   "voice": "second",
+   "start": 734.88,
+   "end": 739.68,
+   "text": "In the quarter-final it was Uruguay, and West Germany won it by four goals to nil.",
+   "caption": "In the quarter-final it was Uruguay, and West Germany won it by four goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l162",
+   "voice": "main",
+   "start": 743.6,
+   "end": 746.85,
+   "text": "Hurst stops, and starts, and he is half a yard clear.",
+   "caption": "Hurst stops, and starts, and he is half a yard clear.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l163",
+   "voice": "main",
+   "start": 747.15,
+   "end": 749.84,
+   "text": "Weber leaves a leg there, just long enough.",
+   "caption": "Weber leaves a leg there, just long enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l164",
+   "voice": "second",
+   "start": 750.14,
+   "end": 754.02,
+   "text": "Hunt and Hurst are too close together. One man can mark them both.",
+   "caption": "Hunt and Hurst are too close together. One man can mark them both.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l165",
+   "voice": "second",
+   "start": 756.26,
+   "end": 759.86,
+   "text": "England have left one side open, and I am not sure they know.",
+   "caption": "England have left one side open, and I am not sure they know.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l166",
+   "voice": "main",
+   "start": 763.1,
+   "end": 764.53,
+   "text": "It bounces to Peters!",
+   "caption": "It bounces to Peters!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l167",
+   "voice": "main",
+   "start": 764.88,
+   "end": 765.86,
+   "text": "Over the bar.",
+   "caption": "Over the bar.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l168",
+   "voice": "second",
+   "start": 768.68,
+   "end": 771.42,
+   "text": "Wilson plays with his head. It saves his legs.",
+   "caption": "Wilson plays with his head. It saves his legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l169",
+   "voice": "main",
+   "start": 772.9,
+   "end": 774.56,
+   "text": "Overath speeds it all up.",
+   "caption": "Overath speeds it all up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l170",
+   "voice": "main",
+   "start": 774.86,
+   "end": 778.11,
+   "text": "Wilson stays on his feet, and that is why he wins it.",
+   "caption": "Wilson stays on his feet, and that is why he wins it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l171",
+   "voice": "second",
+   "start": 778.41,
+   "end": 782.01,
+   "text": "Haller against Ball. Whoever wins that one, wins the middle.",
+   "caption": "Haller against Ball. Whoever wins that one, wins the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l172",
+   "voice": "second",
+   "start": 783.85,
+   "end": 787.57,
+   "text": "Hunt has gone quiet. That worries me more than when he is loud.",
+   "caption": "Hunt has gone quiet. That worries me more than when he is loud.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 789.54,
+   "end": 791.71,
+   "text": "Now England build, through Stiles.",
+   "caption": "Now England build, through Stiles.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l174",
+   "voice": "main",
+   "start": 792.01,
+   "end": 795.03,
+   "text": "Hunt and Hurst, side by side, both asking for it.",
+   "caption": "Hunt and Hurst, side by side, both asking for it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l175",
+   "voice": "main",
+   "start": 795.33,
+   "end": 798.58,
+   "text": "It bounces up off his shin, and Beckenbauer is on it.",
+   "caption": "It bounces up off his shin, and Beckenbauer is on it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l176",
+   "voice": "main",
+   "start": 800.34,
+   "end": 803.08,
+   "text": "Loose ball, and it is Haller who gets there.",
+   "caption": "Loose ball, and it is Haller who gets there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l177",
+   "voice": "main",
+   "start": 803.38,
+   "end": 806.74,
+   "text": "Emmerich goes outside, then inside, then outside again.",
+   "caption": "Emmerich goes outside, then inside, then outside again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l178",
+   "voice": "main",
+   "start": 807.04,
+   "end": 810.52,
+   "text": "England shut the gate, with Ball the last man through it.",
+   "caption": "England shut the gate, with Ball the last man through it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l179",
+   "voice": "second",
+   "start": 812.91,
+   "end": 817.42,
+   "text": "Overath wins it, gives it, and goes to win it again. That is his whole job.",
+   "caption": "Overath wins it, gives it, and goes to win it again. That is his whole job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l180",
+   "voice": "main",
+   "start": 817.72,
+   "end": 820.17,
+   "text": "It is with Ball, over on the left side.",
+   "caption": "It is with Ball, over on the left side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l181",
+   "voice": "main",
+   "start": 820.47,
+   "end": 823.72,
+   "text": "Weber makes himself big, and England have to go back.",
+   "caption": "Weber makes himself big, and England have to go back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l182",
+   "voice": "main",
+   "start": 824.88,
+   "end": 828.98,
+   "text": "Only a draw for England in their first match, nil nil, with Uruguay.",
+   "caption": "Only a draw for England in their first match, nil nil, with Uruguay.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l183",
+   "voice": "main",
+   "start": 832.32,
+   "end": 835.4,
+   "text": "Hottges brings it out of defence for West Germany.",
+   "caption": "Hottges brings it out of defence for West Germany.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l184",
+   "voice": "main",
+   "start": 835.7,
+   "end": 838.61,
+   "text": "Moore turns it back to his goalkeeper, no fuss.",
+   "caption": "Moore turns it back to his goalkeeper, no fuss.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l185",
+   "voice": "second",
+   "start": 838.91,
+   "end": 841.14,
+   "text": "West Germany have found a rhythm here.",
+   "caption": "West Germany have found a rhythm here.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l186",
+   "voice": "main",
+   "start": 842.3,
+   "end": 844.53,
+   "text": "Moore swings it in, Hurst heads it!",
+   "caption": "Moore swings it in, Hurst heads it!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l187",
+   "voice": "main",
+   "start": 844.88,
+   "end": 846.03,
+   "text": "Tilkowski again.",
+   "caption": "Tilkowski again.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l188",
+   "voice": "second",
+   "start": 849.7,
+   "end": 854.16,
+   "text": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
+   "caption": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l189",
+   "voice": "main",
+   "start": 856.93,
+   "end": 859.61,
+   "text": "Banks with a short one, and Cohen has time.",
+   "caption": "Banks with a short one, and Cohen has time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l190",
+   "voice": "main",
+   "start": 859.91,
+   "end": 864.47,
+   "text": "Hunt slips just as he goes to cross it, and West Germany are out of trouble.",
+   "caption": "Hunt slips just as he goes to cross it, and West Germany are out of trouble.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l191",
+   "voice": "second",
+   "start": 864.77,
+   "end": 866.88,
+   "text": "Now the simple things get difficult.",
+   "caption": "Now the simple things get difficult.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l192",
+   "voice": "second",
+   "start": 869.39,
+   "end": 871.62,
+   "text": "Seeler just needs one to drop for him.",
+   "caption": "Seeler just needs one to drop for him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l193",
+   "voice": "main",
+   "start": 871.92,
+   "end": 874.49,
+   "text": "Schulz, on the ball, inside his own half.",
+   "caption": "Schulz, on the ball, inside his own half.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l194",
+   "voice": "main",
+   "start": 874.79,
+   "end": 878.21,
+   "text": "Well held up by Jack Charlton, until his friends arrive.",
+   "caption": "Well held up by Jack Charlton, until his friends arrive.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l195",
+   "voice": "second",
+   "start": 880.48,
+   "end": 885.62,
+   "text": "Look how early Bobby Charlton turns his head. He has the picture before he has the ball.",
+   "caption": "Look how early Bobby Charlton turns his head. He has the picture before he has the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l196",
+   "voice": "main",
+   "start": 885.92,
+   "end": 888.72,
+   "text": "Wilson finds Bobby Charlton, between two men.",
+   "caption": "Wilson finds Bobby Charlton, between two men.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l197",
+   "voice": "main",
+   "start": 889.02,
+   "end": 890.51,
+   "text": "Hottges heads it away.",
+   "caption": "Hottges heads it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l198",
+   "voice": "main",
+   "start": 891.51,
+   "end": 894.53,
+   "text": "Hurst shoots, it spins up off a defender, Peters!",
+   "caption": "Hurst shoots, it spins up off a defender, Peters!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l199",
+   "voice": "main",
+   "start": 895.28,
+   "end": 899.04,
+   "text": "Peters! Martin Peters! Twelve minutes to go, and England lead!",
+   "caption": "Peters! Martin Peters! Twelve minutes to go, and England lead!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l200",
+   "voice": "second",
+   "start": 899.39,
+   "end": 903.16,
+   "text": "It hung in the air for an age. He kept his head down and hit it.",
+   "caption": "It hung in the air for an age. He kept his head down and hit it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l201",
+   "voice": "main",
+   "start": 903.51,
+   "end": 908.52,
+   "text": "Peters, number sixteen, in the seventy-eighth minute. England two, West Germany one.",
+   "caption": "Peters, number sixteen, in the seventy-eighth minute. England two, West Germany one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l202",
+   "voice": "second",
+   "start": 908.87,
+   "end": 914.98,
+   "text": "It is dropping, it is spinning, and he hits it just as it bounces. That is a difficult skill made easy.",
+   "caption": "It is dropping, it is spinning, and he hits it just as it bounces. That is a difficult skill made easy.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l203",
+   "voice": "second",
+   "start": 916.09,
+   "end": 921.69,
+   "text": "Before today West Germany had played five matches here, with thirteen goals for and two against.",
+   "caption": "Before today West Germany had played five matches here, with thirteen goals for and two against.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l204",
+   "voice": "main",
+   "start": 924.83,
+   "end": 928.02,
+   "text": "A long throw from Tilkowski, and Haller is on to it.",
+   "caption": "A long throw from Tilkowski, and Haller is on to it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l205",
+   "voice": "main",
+   "start": 928.32,
+   "end": 932.37,
+   "text": "Beckenbauer is running beyond Emmerich, and nobody has told Peters.",
+   "caption": "Beckenbauer is running beyond Emmerich, and nobody has told Peters.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l206",
+   "voice": "main",
+   "start": 932.67,
+   "end": 935.69,
+   "text": "Cohen gets his body in the way, and that is that.",
+   "caption": "Cohen gets his body in the way, and that is that.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l207",
+   "voice": "second",
+   "start": 935.99,
+   "end": 938.56,
+   "text": "Weber is playing as a forward now. Why not?",
+   "caption": "Weber is playing as a forward now. Why not?",
+   "basis": "opinion"
+  },
+  {
+   "id": "l208",
+   "voice": "second",
+   "start": 940.15,
+   "end": 944.04,
+   "text": "A good defender makes you do what he wants. Hottges is doing that.",
+   "caption": "A good defender makes you do what he wants. Hottges is doing that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l209",
+   "voice": "main",
+   "start": 944.34,
+   "end": 947.53,
+   "text": "Up in the air, and Bobby Charlton gets above Haller.",
+   "caption": "Up in the air, and Bobby Charlton gets above Haller.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l210",
+   "voice": "main",
+   "start": 947.83,
+   "end": 951.08,
+   "text": "West Germany have everybody back. There is no way in.",
+   "caption": "West Germany have everybody back. There is no way in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l211",
+   "voice": "main",
+   "start": 954.88,
+   "end": 959.78,
+   "text": "Portugal were the last team to try to stop England. They lost by two goals to one.",
+   "caption": "Portugal were the last team to try to stop England. They lost by two goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l212",
+   "voice": "main",
+   "start": 962.25,
+   "end": 964.47,
+   "text": "It breaks to Haller, and he is off.",
+   "caption": "It breaks to Haller, and he is off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l213",
+   "voice": "main",
+   "start": 964.77,
+   "end": 968.19,
+   "text": "Nice idea. Seeler lets it run through his legs for Held.",
+   "caption": "Nice idea. Seeler lets it run through his legs for Held.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l214",
+   "voice": "main",
+   "start": 968.49,
+   "end": 971.01,
+   "text": "Not this time. Stiles gets back in time.",
+   "caption": "Not this time. Stiles gets back in time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l215",
+   "voice": "main",
+   "start": 972.02,
+   "end": 974.53,
+   "text": "Emmerich crosses, Weber is up in attack!",
+   "caption": "Emmerich crosses, Weber is up in attack!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l216",
+   "voice": "main",
+   "start": 974.88,
+   "end": 979.72,
+   "text": "A header, and it is wide. Watch him, though. The big defender is staying forward.",
+   "caption": "A header, and it is wide. Watch him, though. The big defender is staying forward.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l217",
+   "voice": "main",
+   "start": 982.8,
+   "end": 985.14,
+   "text": "Ball, and he waves everybody forward.",
+   "caption": "Ball, and he waves everybody forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l218",
+   "voice": "main",
+   "start": 985.44,
+   "end": 988.29,
+   "text": "Hurst has stayed out wide, and now he gets it.",
+   "caption": "Hurst has stayed out wide, and now he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l219",
+   "voice": "main",
+   "start": 988.59,
+   "end": 992.87,
+   "text": "Hunt is on his own in there, and three German shirts come away with it.",
+   "caption": "Hunt is on his own in there, and three German shirts come away with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l220",
+   "voice": "second",
+   "start": 995.4,
+   "end": 998.03,
+   "text": "Get it into Held, and get people around him.",
+   "caption": "Get it into Held, and get people around him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l221",
+   "voice": "main",
+   "start": 1001.39,
+   "end": 1004.53,
+   "text": "A free kick, a real scramble, it will not come out!",
+   "caption": "A free kick, a real scramble, it will not come out!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l222",
+   "voice": "main",
+   "start": 1005.28,
+   "end": 1007.9,
+   "text": "Weber! In the last minute! It is two each!",
+   "caption": "Weber! In the last minute! It is two each!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l223",
+   "voice": "second",
+   "start": 1008.25,
+   "end": 1013.57,
+   "text": "England want handball. They are not getting it. They were seconds away from the World Cup.",
+   "caption": "England want handball. They are not getting it. They were seconds away from the World Cup.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l224",
+   "voice": "main",
+   "start": 1013.92,
+   "end": 1017.68,
+   "text": "Weber, number six, in the eighty-ninth minute. It is two each.",
+   "caption": "Weber, number six, in the eighty-ninth minute. It is two each.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l225",
+   "voice": "second",
+   "start": 1018.03,
+   "end": 1022.66,
+   "text": "He throws a leg at it. At that stage of a match, any part of the boot will do.",
+   "caption": "He throws a leg at it. At that stage of a match, any part of the boot will do.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l226",
+   "voice": "main",
+   "start": 1024.06,
+   "end": 1028.33,
+   "text": "The whistle goes. Ninety minutes are up. England two, West Germany two.",
+   "caption": "The whistle goes. Ninety minutes are up. England two, West Germany two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l227",
+   "voice": "main",
+   "start": 1028.68,
+   "end": 1032.84,
+   "text": "Two each after ninety minutes. We are going to extra time at Wembley.",
+   "caption": "Two each after ninety minutes. We are going to extra time at Wembley.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l228",
+   "voice": "second",
+   "start": 1033.19,
+   "end": 1035.42,
+   "text": "England have to win it all over again.",
+   "caption": "England have to win it all over again.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l229",
+   "voice": "second",
+   "start": 1038.57,
+   "end": 1043.83,
+   "text": "You do not stop Held with one man. You slow him down with one man, and stop him with two.",
+   "caption": "You do not stop Held with one man. You slow him down with one man, and stop him with two.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l230",
+   "voice": "main",
+   "start": 1044.13,
+   "end": 1047.83,
+   "text": "West Germany work it out from the left, Weber to Beckenbauer.",
+   "caption": "West Germany work it out from the left, Weber to Beckenbauer.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l231",
+   "voice": "main",
+   "start": 1048.13,
+   "end": 1050.7,
+   "text": "Stiles was there again. He is everywhere.",
+   "caption": "Stiles was there again. He is everywhere.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l232",
+   "voice": "main",
+   "start": 1054.09,
+   "end": 1056.72,
+   "text": "Alan Ball, he is still running, he shoots!",
+   "caption": "Alan Ball, he is still running, he shoots!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l233",
+   "voice": "main",
+   "start": 1057.07,
+   "end": 1058.67,
+   "text": "Tilkowski turns it over.",
+   "caption": "Tilkowski turns it over.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l234",
+   "voice": "second",
+   "start": 1059.02,
+   "end": 1062.62,
+   "text": "Where does he get the energy? His socks are round his ankles.",
+   "caption": "Where does he get the energy? His socks are round his ankles.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l235",
+   "voice": "main",
+   "start": 1065.17,
+   "end": 1066.72,
+   "text": "Ball to Bobby Charlton!",
+   "caption": "Ball to Bobby Charlton!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l236",
+   "voice": "main",
+   "start": 1067.07,
+   "end": 1068.04,
+   "text": "Off the post!",
+   "caption": "Off the post!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l237",
+   "voice": "main",
+   "start": 1071.37,
+   "end": 1075.42,
+   "text": "Cohen has all the time he wants, and all the pitch in front of him.",
+   "caption": "Cohen has all the time he wants, and all the pitch in front of him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l238",
+   "voice": "main",
+   "start": 1075.72,
+   "end": 1078.68,
+   "text": "A clever little pass inside, and Hunt is moving.",
+   "caption": "A clever little pass inside, and Hunt is moving.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l239",
+   "voice": "main",
+   "start": 1078.98,
+   "end": 1081.78,
+   "text": "Weber was favourite for that, and he gets it.",
+   "caption": "Weber was favourite for that, and he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l240",
+   "voice": "second",
+   "start": 1084.09,
+   "end": 1088.09,
+   "text": "Emmerich has tried the outside. I think he will try the inside next.",
+   "caption": "Emmerich has tried the outside. I think he will try the inside next.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l241",
+   "voice": "main",
+   "start": 1090.21,
+   "end": 1093.8,
+   "text": "Beckenbauer takes one touch to stop it, and one to move it.",
+   "caption": "Beckenbauer takes one touch to stop it, and one to move it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l242",
+   "voice": "main",
+   "start": 1094.1,
+   "end": 1096.84,
+   "text": "Emmerich cushions it, first time, to Haller.",
+   "caption": "Emmerich cushions it, first time, to Haller.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l243",
+   "voice": "main",
+   "start": 1097.14,
+   "end": 1101.13,
+   "text": "West Germany lose it, and look how fast England get men around it.",
+   "caption": "West Germany lose it, and look how fast England get men around it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l244",
+   "voice": "second",
+   "start": 1101.43,
+   "end": 1104.05,
+   "text": "That is good covering. One goes, one stays.",
+   "caption": "That is good covering. One goes, one stays.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l245",
+   "voice": "second",
+   "start": 1105.93,
+   "end": 1108.84,
+   "text": "Emmerich is on his own up there. He looks lonely.",
+   "caption": "Emmerich is on his own up there. He looks lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l246",
+   "voice": "second",
+   "start": 1111.89,
+   "end": 1115.38,
+   "text": "Ball is still running. I do not know where he gets it from.",
+   "caption": "Ball is still running. I do not know where he gets it from.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l247",
+   "voice": "second",
+   "start": 1117.07,
+   "end": 1121.41,
+   "text": "West Germany beat the Soviet Union in the semi-final, by two goals to one.",
+   "caption": "West Germany beat the Soviet Union in the semi-final, by two goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l248",
+   "voice": "main",
+   "start": 1124.46,
+   "end": 1127.77,
+   "text": "Bobby Charlton turns on the ball, that is nicely done.",
+   "caption": "Bobby Charlton turns on the ball, that is nicely done.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l249",
+   "voice": "main",
+   "start": 1128.07,
+   "end": 1131.09,
+   "text": "A little chip from Ball, down the side of Schulz.",
+   "caption": "A little chip from Ball, down the side of Schulz.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l250",
+   "voice": "main",
+   "start": 1131.39,
+   "end": 1135.04,
+   "text": "Lovely football from England, with nothing at the end of it.",
+   "caption": "Lovely football from England, with nothing at the end of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l251",
+   "voice": "second",
+   "start": 1135.34,
+   "end": 1139.33,
+   "text": "Give Hurst half a yard, and you know what happens. We have seen it.",
+   "caption": "Give Hurst half a yard, and you know what happens. We have seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l252",
+   "voice": "main",
+   "start": 1143.92,
+   "end": 1146.72,
+   "text": "Ball, from the right! Hurst turns, he shoots!",
+   "caption": "Ball, from the right! Hurst turns, he shoots!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l253",
+   "voice": "main",
+   "start": 1147.47,
+   "end": 1150.6,
+   "text": "It hits the bar! Down it comes! Is it in? Is it in?",
+   "caption": "It hits the bar! Down it comes! Is it in? Is it in?",
+   "basis": "sourced"
+  },
+  {
+   "id": "l254",
+   "voice": "second",
+   "start": 1150.95,
+   "end": 1154.21,
+   "text": "The referee does not know. He is going to his linesman.",
+   "caption": "The referee does not know. He is going to his linesman.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l255",
+   "voice": "main",
+   "start": 1154.56,
+   "end": 1159.17,
+   "text": "The linesman says yes! The goal is given! England lead by three goals to two!",
+   "caption": "The linesman says yes! The goal is given! England lead by three goals to two!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l256",
+   "voice": "second",
+   "start": 1159.52,
+   "end": 1166.95,
+   "text": "We will still be talking about that in sixty years. And most of the pictures suggest that not all of the ball was over the line.",
+   "caption": "We will still be talking about that in sixty years. And most of the pictures suggest that not all of the ball was over the line.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l257",
+   "voice": "main",
+   "start": 1167.3,
+   "end": 1172.54,
+   "text": "Hurst, number ten, in the one hundred and first minute. England three, West Germany two.",
+   "caption": "Hurst, number ten, in the one hundred and first minute. England three, West Germany two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l258",
+   "voice": "second",
+   "start": 1172.89,
+   "end": 1178.66,
+   "text": "Control, turn, and he swings at it falling backwards. It hits the bar and it comes straight down.",
+   "caption": "Control, turn, and he swings at it falling backwards. It hits the bar and it comes straight down.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l259",
+   "voice": "main",
+   "start": 1187.37,
+   "end": 1192.6,
+   "text": "They change ends. No rest now, just a drink and a word. England three, West Germany two.",
+   "caption": "They change ends. No rest now, just a drink and a word. England three, West Germany two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l260",
+   "voice": "main",
+   "start": 1196.53,
+   "end": 1198.47,
+   "text": "Beckenbauer slows it all down.",
+   "caption": "Beckenbauer slows it all down.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l261",
+   "voice": "main",
+   "start": 1198.77,
+   "end": 1201.62,
+   "text": "He slides it into Emmerich, between the lines.",
+   "caption": "He slides it into Emmerich, between the lines.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l262",
+   "voice": "main",
+   "start": 1201.92,
+   "end": 1205.17,
+   "text": "Emmerich looks up, and there is nobody in the middle.",
+   "caption": "Emmerich looks up, and there is nobody in the middle.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l263",
+   "voice": "second",
+   "start": 1205.47,
+   "end": 1209.01,
+   "text": "Socks down, shirts out. That is what extra time looks like.",
+   "caption": "Socks down, shirts out. That is what extra time looks like.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l264",
+   "voice": "second",
+   "start": 1210.36,
+   "end": 1212.94,
+   "text": "Moore is a good size for this kind of match.",
+   "caption": "Moore is a good size for this kind of match.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l265",
+   "voice": "second",
+   "start": 1214.32,
+   "end": 1218.1,
+   "text": "Ask anyone on the pitch, they all know exactly how long is left.",
+   "caption": "Ask anyone on the pitch, they all know exactly how long is left.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l266",
+   "voice": "main",
+   "start": 1221.02,
+   "end": 1222.9,
+   "text": "Hurst cuts in from the right!",
+   "caption": "Hurst cuts in from the right!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l267",
+   "voice": "main",
+   "start": 1223.25,
+   "end": 1224.57,
+   "text": "Saved by Tilkowski.",
+   "caption": "Saved by Tilkowski.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l268",
+   "voice": "main",
+   "start": 1228.31,
+   "end": 1231.28,
+   "text": "England keep it. Wilson, Peters, back to Wilson.",
+   "caption": "England keep it. Wilson, Peters, back to Wilson.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l269",
+   "voice": "main",
+   "start": 1231.58,
+   "end": 1233.75,
+   "text": "England have five men forward now.",
+   "caption": "England have five men forward now.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l270",
+   "voice": "main",
+   "start": 1234.05,
+   "end": 1238.27,
+   "text": "He tries to walk it through Schulz. You do not walk it through Schulz.",
+   "caption": "He tries to walk it through Schulz. You do not walk it through Schulz.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l271",
+   "voice": "second",
+   "start": 1238.57,
+   "end": 1241.94,
+   "text": "Twenty-two tired men, and one ball that never gets tired.",
+   "caption": "Twenty-two tired men, and one ball that never gets tired.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l272",
+   "voice": "main",
+   "start": 1243.25,
+   "end": 1249.17,
+   "text": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
+   "caption": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l273",
+   "voice": "main",
+   "start": 1252.29,
+   "end": 1254.86,
+   "text": "Weber drives it along the ground to Held.",
+   "caption": "Weber drives it along the ground to Held.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l274",
+   "voice": "main",
+   "start": 1255.16,
+   "end": 1258.3,
+   "text": "Now the pace goes up. Overath, Held, Overath again.",
+   "caption": "Now the pace goes up. Overath, Held, Overath again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l275",
+   "voice": "main",
+   "start": 1258.6,
+   "end": 1261.0,
+   "text": "Wilson gets a foot in. Good defending.",
+   "caption": "Wilson gets a foot in. Good defending.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l276",
+   "voice": "second",
+   "start": 1261.3,
+   "end": 1264.89,
+   "text": "That is a tired pass. They all count, though, tired or not.",
+   "caption": "That is a tired pass. They all count, though, tired or not.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l277",
+   "voice": "main",
+   "start": 1266.77,
+   "end": 1270.19,
+   "text": "England from the throw-in. Peters has come over to help.",
+   "caption": "England from the throw-in. Peters has come over to help.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l278",
+   "voice": "main",
+   "start": 1270.49,
+   "end": 1273.4,
+   "text": "Hurst drops off the front, and Peters sees him.",
+   "caption": "Hurst drops off the front, and Peters sees him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l279",
+   "voice": "main",
+   "start": 1273.7,
+   "end": 1276.15,
+   "text": "Hottges is not a man to get past twice.",
+   "caption": "Hottges is not a man to get past twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l280",
+   "voice": "main",
+   "start": 1278.17,
+   "end": 1281.19,
+   "text": "A simple ball from Schnellinger into Beckenbauer.",
+   "caption": "A simple ball from Schnellinger into Beckenbauer.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l281",
+   "voice": "main",
+   "start": 1281.49,
+   "end": 1284.35,
+   "text": "Turned away by Cohen, and England can breathe.",
+   "caption": "Turned away by Cohen, and England can breathe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l282",
+   "voice": "second",
+   "start": 1284.65,
+   "end": 1287.05,
+   "text": "Whoever has something left will win this.",
+   "caption": "Whoever has something left will win this.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l283",
+   "voice": "main",
+   "start": 1289.43,
+   "end": 1292.9,
    "text": "A Beckenbauer corner is cleared, and England break! Hunt!",
    "caption": "A Beckenbauer corner is cleared, and England break! Hunt!",
    "basis": "sourced"
   },
   {
-   "id": "l303",
+   "id": "l284",
    "voice": "main",
-   "start": 1285.54,
-   "end": 1286.74,
+   "start": 1293.25,
+   "end": 1294.46,
    "text": "Wide of the goal.",
    "caption": "Wide of the goal.",
    "basis": "sourced"
   },
   {
-   "id": "l304",
+   "id": "l285",
    "voice": "main",
-   "start": 1290.36,
-   "end": 1293.55,
-   "text": "Beckenbauer asks for it, and Schulz gives it to him.",
-   "caption": "Beckenbauer asks for it, and Schulz gives it to him.",
+   "start": 1298.22,
+   "end": 1301.58,
+   "text": "Wilson steps in front of Emmerich and takes it off him.",
+   "caption": "Wilson steps in front of Emmerich and takes it off him.",
    "basis": "simulated"
   },
   {
-   "id": "l305",
+   "id": "l286",
    "voice": "main",
-   "start": 1293.85,
-   "end": 1296.59,
-   "text": "He slides it into Seeler, between the lines.",
-   "caption": "He slides it into Seeler, between the lines.",
+   "start": 1301.88,
+   "end": 1304.17,
+   "text": "Ball threads it between two of them.",
+   "caption": "Ball threads it between two of them.",
    "basis": "simulated"
   },
   {
-   "id": "l306",
+   "id": "l287",
    "voice": "main",
-   "start": 1296.89,
-   "end": 1299.86,
-   "text": "And Moore says no thanks, and thumps it upfield.",
-   "caption": "And Moore says no thanks, and thumps it upfield.",
+   "start": 1304.47,
+   "end": 1307.66,
+   "text": "He waits too long, and Schnellinger closes the door.",
+   "caption": "He waits too long, and Schnellinger closes the door.",
    "basis": "simulated"
   },
   {
-   "id": "l307",
+   "id": "l288",
    "voice": "second",
-   "start": 1302.46,
-   "end": 1307.09,
-   "text": "The distances are too big. Bobby Charlton and Hurst are in different postcodes.",
-   "caption": "The distances are too big. Bobby Charlton and Hurst are in different postcodes.",
+   "start": 1307.96,
+   "end": 1311.44,
+   "text": "One ball into the box, that is all it takes to change this.",
+   "caption": "One ball into the box, that is all it takes to change this.",
    "basis": "opinion"
   },
   {
-   "id": "l308",
-   "voice": "main",
-   "start": 1309.84,
-   "end": 1312.35,
-   "text": "Moore, on the ball, inside his own half.",
-   "caption": "Moore, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l309",
-   "voice": "main",
-   "start": 1312.65,
-   "end": 1315.61,
-   "text": "A lovely touch from Hunt, and he is facing goal.",
-   "caption": "A lovely touch from Hunt, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l310",
-   "voice": "main",
-   "start": 1315.91,
-   "end": 1319.05,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l311",
+   "id": "l289",
    "voice": "second",
-   "start": 1319.35,
-   "end": 1322.89,
-   "text": "Hottges is talking all the time. You can see his arms going.",
-   "caption": "Hottges is talking all the time. You can see his arms going.",
+   "start": 1313.6,
+   "end": 1318.05,
+   "text": "West Germany are sending everybody forward. It leaves Tilkowski very lonely.",
+   "caption": "West Germany are sending everybody forward. It leaves Tilkowski very lonely.",
    "basis": "opinion"
   },
   {
-   "id": "l312",
+   "id": "l290",
+   "voice": "main",
+   "start": 1320.77,
+   "end": 1324.08,
+   "text": "Ball tries to turn, and Haller takes it away from him.",
+   "caption": "Ball tries to turn, and Haller takes it away from him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l291",
+   "voice": "main",
+   "start": 1324.38,
+   "end": 1326.95,
+   "text": "Moore is strong, and he shepherds it out.",
+   "caption": "Moore is strong, and he shepherds it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l292",
    "voice": "second",
-   "start": 1325.3,
-   "end": 1328.72,
-   "text": "Dienst has a word with both captains. Calm down, he says.",
-   "caption": "Dienst has a word with both captains. Calm down, he says.",
+   "start": 1327.25,
+   "end": 1331.36,
+   "text": "Moore has his sleeves up. Nothing is going past him if he can help it.",
+   "caption": "Moore has his sleeves up. Nothing is going past him if he can help it.",
    "basis": "opinion"
   },
   {
-   "id": "l313",
+   "id": "l293",
+   "voice": "second",
+   "start": 1333.9,
+   "end": 1337.1,
+   "text": "Bobby Charlton does not run much. He does not have to.",
+   "caption": "Bobby Charlton does not run much. He does not have to.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l294",
    "voice": "main",
-   "start": 1331.25,
-   "end": 1335.19,
+   "start": 1338.97,
+   "end": 1342.9,
    "text": "Moore, all alone, picks out Hurst! There are people on the pitch!",
    "caption": "Moore, all alone, picks out Hurst! There are people on the pitch!",
    "basis": "sourced"
   },
   {
-   "id": "l314",
+   "id": "l295",
    "voice": "main",
-   "start": 1335.94,
-   "end": 1339.93,
+   "start": 1343.65,
+   "end": 1347.64,
    "text": "Hurst goes on, left foot! What a way to finish! Four goals to two!",
    "caption": "Hurst goes on, left foot! What a way to finish! Four goals to two!",
    "basis": "sourced"
   },
   {
-   "id": "l315",
+   "id": "l296",
    "voice": "second",
-   "start": 1340.28,
-   "end": 1345.19,
+   "start": 1347.99,
+   "end": 1352.91,
    "text": "Top of the net! A hat-trick in a World Cup final. Nobody has ever done that before.",
    "caption": "Top of the net! A hat-trick in a World Cup final. Nobody has ever done that before.",
    "basis": "opinion"
   },
   {
-   "id": "l316",
+   "id": "l297",
    "voice": "main",
-   "start": 1345.54,
-   "end": 1350.95,
+   "start": 1353.26,
+   "end": 1358.66,
    "text": "Hurst, number ten, in the one hundred and twentieth minute. England four, West Germany two.",
    "caption": "Hurst, number ten, in the one hundred and twentieth minute. England four, West Germany two.",
    "basis": "sourced"
   },
   {
-   "id": "l317",
+   "id": "l298",
    "voice": "second",
-   "start": 1351.3,
-   "end": 1357.81,
+   "start": 1359.01,
+   "end": 1365.52,
    "text": "He is running on empty, and he hits it as hard as he can. If he misses, it goes miles away. He does not miss.",
    "caption": "He is running on empty, and he hits it as hard as he can. If he misses, it goes miles away. He does not miss.",
    "basis": "opinion"
   },
   {
-   "id": "l318",
+   "id": "l299",
    "voice": "main",
-   "start": 1359.1,
-   "end": 1361.73,
-   "text": "That is the final whistle! It is all over!",
-   "caption": "That is the final whistle! It is all over!",
+   "start": 1366.62,
+   "end": 1368.28,
+   "text": "And there is the whistle!",
+   "caption": "And there is the whistle!",
    "basis": "sourced"
   },
   {
-   "id": "l319",
+   "id": "l300",
    "voice": "main",
-   "start": 1362.08,
-   "end": 1364.31,
+   "start": 1368.63,
+   "end": 1370.86,
    "text": "England are champions of the world.",
    "caption": "England are champions of the world.",
    "basis": "sourced"
   },
   {
-   "id": "l320",
+   "id": "l301",
    "voice": "second",
-   "start": 1364.66,
-   "end": 1366.71,
+   "start": 1371.21,
+   "end": 1373.27,
    "text": "Did it cross the line? You decide.",
    "caption": "Did it cross the line? You decide.",
    "basis": "opinion"
   },
   {
-   "id": "l321",
+   "id": "l302",
    "voice": "main",
-   "start": 1367.86,
-   "end": 1374.75,
+   "start": 1374.42,
+   "end": 1381.3,
    "text": "The English goals. Hurst, eighteen. Peters, seventy-eight. Hurst, one hundred and one. Hurst, one hundred and twenty.",
    "caption": "The English goals. Hurst, eighteen. Peters, seventy-eight. Hurst, one hundred and one. Hurst, one hundred and twenty.",
    "basis": "sourced"
   },
   {
-   "id": "l322",
+   "id": "l303",
    "voice": "main",
-   "start": 1375.1,
-   "end": 1378.35,
+   "start": 1381.65,
+   "end": 1384.9,
    "text": "The German goals. Haller, twelve. Weber, eighty-nine.",
    "caption": "The German goals. Haller, twelve. Weber, eighty-nine.",
    "basis": "sourced"
   },
   {
-   "id": "l323",
+   "id": "l304",
    "voice": "main",
-   "start": 1378.7,
-   "end": 1382.86,
+   "start": 1385.25,
+   "end": 1389.41,
    "text": "Alf Ramsey is the coach of the champions, and Moore is their captain.",
    "caption": "Alf Ramsey is the coach of the champions, and Moore is their captain.",
    "basis": "sourced"
   },
   {
-   "id": "l324",
+   "id": "l305",
    "voice": "second",
-   "start": 1383.21,
-   "end": 1391.6,
-   "text": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
+   "start": 1389.76,
+   "end": 1395.02,
+   "text": "Every goal is from the match record. The passing between them is our own, stick by stick.",
+   "caption": "Every goal is from the match record. The passing between them is our own, stick by stick.",
    "basis": "sourced"
   },
   {
-   "id": "l325",
+   "id": "l306",
    "voice": "main",
-   "start": 1391.95,
-   "end": 1398.55,
-   "text": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
-   "caption": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
+   "start": 1395.37,
+   "end": 1399.64,
+   "text": "Twenty-three title matches, twenty-three stories. Choose your next one.",
+   "caption": "Twenty-three title matches, twenty-three stories. Choose your next one.",
    "basis": "opinion"
   }
  ]

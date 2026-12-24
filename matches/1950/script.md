@@ -1,6 +1,6 @@
 # Brazil vs Uruguay: 173,000 People, One Match | World Cup 1950
 
-Video 17:38 · Maracana, Rio de Janeiro, Brazil · 1950-07-16 · kick-off 15:00? · referee George Reader (England)
+Video 17:41 · Maracana, Rio de Janeiro, Brazil · 1950-07-16 · kick-off 15:00? · referee George Reader (England)
 
 Thumbnail text: **173,000 FANS**
 
@@ -11,250 +11,237 @@ Voice 1 = main commentary, voice 2 = second voice. (~) = simulated linking play,
 `00:01` **1** This is not a final. Not officially. In nineteen fifty the World Cup is decided by a group of four, and this is the last match.  
 `00:08` **2** And Brazil only need a draw. One point, in front of their own people, is enough for the title.  
 `00:14` **1** Welcome to Rio de Janeiro, Brazil, and to the Maracana. It is Sunday, the sixteenth of July, nineteen fifty.  
-`00:21` **1** We kick off in the afternoon. The official attendance is one hundred and seventy-three thousand, eight hundred and fifty.  
-`00:28` **2** Daylight, a dry pitch, and more people than you have ever seen in one place.  
-`00:33` **1** That is only the official count. Many say it is closer to two hundred thousand.  
-`00:38` **2** Nobody has come to watch a match. They have come to a coronation.  
-`00:43` **1** Brazil against Uruguay. Let us meet the teams.  
-`00:46` **1** Brazil first. The coach is Flavio Costa.  
-`00:49` **1** In goal, number one, Barbosa.  
-`00:51` **1** In defence, two, the captain, Augusto. Three, Juvenal.  
-`00:55` **1** In midfield, four, Bauer. Five, Danilo. Six, Bigode.  
-`00:58` **1** Up front, seven, Friaca. Eight, Zizinho. Nine, Ademir. Ten, Jair. Eleven, Chico.  
-`01:03` **1** Uruguay, coached by Juan Lopez.  
-`01:06` **1** In goal, number one, Maspoli.  
-`01:08` **1** In defence, two, Matias Gonzalez. Three, Tejera.  
-`01:11` **1** In midfield, four, Gambetta. Five, the captain, Varela. Six, Andrade.  
-`01:16` **1** Up front, seven, Ghiggia. Eight, Perez. Nine, Miguez. Ten, Schiaffino. Eleven, Moran.  
-`01:21` **2** So that is a two three five for Uruguay.  
-`01:24` **1** Brazil are in white shirts.  
-`01:26` **1** Uruguay are in sky blue shirts.  
-`01:28` **1** The referee is George Reader, from England.  
-`01:31` **1** The captains shake hands, the whistle goes to his lips, and here we go.  
+`00:21` **1** The Maracana opened exactly one month ago, and it is already the biggest stadium in the world.  
+`00:27` **1** We kick off in the afternoon. The official attendance is one hundred and seventy-three thousand, eight hundred and fifty.  
+`00:34` **2** Daylight, a dry pitch, and more people than you have ever seen in one place.  
+`00:39` **1** That is only the official count. Many say it is closer to two hundred thousand.  
+`00:44` **2** Nobody has come to watch a match. They have come to a coronation.  
+`00:48` **1** Brazil against Uruguay. Let us meet the teams.  
+`00:52` **1** Brazil first. The coach is Flavio Costa.  
+`00:55` **1** In goal, number one, Barbosa.  
+`00:57` **1** In defence, two, the captain, Augusto. Three, Juvenal.  
+`01:00` **1** In midfield, four, Bauer. Five, Danilo. Six, Bigode.  
+`01:04` **1** Up front, seven, Friaca. Eight, Zizinho. Nine, Ademir. Ten, Jair. Eleven, Chico.  
+`01:09` **1** Uruguay, coached by Juan Lopez.  
+`01:11` **1** In goal, number one, Maspoli.  
+`01:14` **1** In defence, two, Matias Gonzalez. Three, Tejera.  
+`01:17` **1** In midfield, four, Gambetta. Five, the captain, Varela. Six, Andrade.  
+`01:22` **1** Up front, seven, Ghiggia. Eight, Perez. Nine, Miguez. Ten, Schiaffino. Eleven, Moran.  
+`01:27` **2** So that is a two three five for Uruguay.  
+`01:30` **1** Brazil are in white shirts.  
+`01:32` **1** Uruguay are in sky blue shirts.  
+`01:34` **1** The referee is George Reader, from England.  
+`01:37` **1** No more talking. Let us play some football.  
 
 ## First half
 
-`01:39` **2** Brazil have found a rhythm here.  
-`01:43` **2** Matias Gonzalez is talking all the time. You can see his arms going.  
-`01:50` **2** The full back is dying to go forward. Let him go.  
-`01:53` **1** (~) Bigode, number six, wants it, and he gets it.  
-`01:56` **1** (~) The ball skids away from him and out of play.  
-`02:01` **2** Augusto has read everything so far. It is like he has seen the script.  
-`02:06` **1** (~) Bauer gives it away, straight to Gambetta.  
-`02:09` **1** (~) Cut out by Augusto, who has had a very tidy game so far.  
-`02:15` **1** (~) Juvenal brings it out of defence for Brazil.  
-`02:18` **1** (~) Not this time. Andrade gets back in time.  
-`02:21` **2** Zizinho is not getting much service. He may have to come and find it.  
-`02:28` **2** Augusto against Perez. I could watch that all day.  
-`02:32` **1** (~) Maspoli goes long this time, looking for Ghiggia.  
-`02:35` **1** (~) Gambetta floats one forward.  
-`02:38` **1** (~) It comes to nothing, but you can feel them growing.  
-`02:41` **2** Schiaffino keeps drifting inside. That leaves the whole wing open.  
-`02:47` **2** The distances are too big. Bigode and Friaca are in different postcodes.  
-`02:57` **1** Brazil scored seven against Sweden and six against Spain in this group. Seven and six!  
-`03:04` **1** (~) Ademir comes short, lays it off to Bigode.  
-`03:07` **1** (~) Ademir spins away from Matias Gonzalez.  
-`03:10` **1** (~) Too long. That runs through to the goalkeeper.  
-`03:15` **1** (~) Now the pace goes up. Andrade, Schiaffino, Andrade again.  
-`03:18` **1** (~) Schiaffino holds it up, waits for help.  
-`03:21` **1** (~) Juvenal heads it away.  
-`03:25` **1** (~) Augusto, on the ball, inside his own half.  
-`03:28` **1** (~) Jair checks back onto his other foot.  
-`03:31` **1** (~) The pass is behind him, and the move breaks down.  
-`03:34` **2** One good run, that is all it needs. Somebody has to make it.  
-`03:39` **2** Reader has a word with both captains. Calm down, he says.  
-`03:45` **2** Neither side has really taken hold of it.  
-`03:50` **1** (~) Uruguay keep it. Tejera, Varela, back to Tejera.  
-`03:53` **1** (~) And Danilo tracks back to win it.  
-`03:55` **2** It is still finely balanced.  
-`03:59` **1** (~) Bigode turns on the ball, that is nicely done.  
-`04:02` **1** (~) Uruguay win it, and now it is their turn.  
-`04:05` **2** There is a long way to go, and you can see that nobody wants to rush.  
-`04:12` **1** (~) A throw-in to Uruguay, taken quickly by Matias Gonzalez.  
-`04:16` **1** (~) And Augusto says no thanks, and thumps it upfield.  
-`04:19` **2** Nobody wants to make the first mistake.  
-`04:25` **2** They are doubling up on Zizinho every time he gets it. That is respect.  
-`04:29` **1** (~) Augusto heads it down to Bigode.  
-`04:31` **1** (~) A yard too heavy, and the chance to attack is gone.  
-`04:36` **1** (~) Matias Gonzalez carries it over the halfway line, and nobody stops him.  
-`04:41` **1** (~) He cannot find a way through, and Uruguay turn round and start again.  
-`04:45` **2** Maspoli is shouting at his defenders. I think I know what he is saying.  
-`04:51` **2** Uruguay are happy to sit and wait. It takes patience to break that down.  
-`04:57` **2** It is one-way traffic, this. Brazil attack, Uruguay defend, Brazil attack again. But Uruguay are not breaking.  
-`05:07` **2** Andrade is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.  
-`05:12` **1** (~) Danilo drops deep to collect it.  
-`05:15` **1** (~) Tejera slides, and he takes the ball, cleanly.  
-`05:20` **2** You want Ghiggia running at people, not standing with his back to goal.  
-`05:27` **1** (~) Won back by Andrade, and Uruguay can go again.  
-`05:30` **1** (~) He waits too long, and Augusto closes the door.  
-`05:33` **2** Look at the shape of Brazil. Two lines, very close together.  
-`05:40` **2** They are only one mistake away from a real chance.  
-`05:43` **1** (~) On the ball now, Juvenal, number three, in no hurry.  
-`05:46` **1** (~) Matias Gonzalez is strong, and he shepherds it out.  
-`05:51` **1** (~) Now Uruguay build, through Gambetta.  
-`05:54` **1** (~) Good idea. The pass was not as good as the idea.  
-`05:57` **2** It is a game of small spaces now.  
-`06:01` **2** They are going to have to go round Uruguay, because they are not going through them.  
-`06:08` **2** You learn a lot about a player when he does not have the ball. Look at Varela working.  
-`06:15` **1** (~) A simple ball from Augusto into Bigode.  
-`06:18` **1** (~) Bigode plays it round the corner to Friaca.  
-`06:21` **1** (~) Andrade nicks it off his toe.  
-`06:23` **2** Danilo has hardly wasted a ball.  
-`06:28` **1** (~) Maspoli rolls it out to Matias Gonzalez.  
-`06:30` **1** (~) He slides it into Moran, between the lines.  
-`06:33` **1** (~) Augusto stays on his feet, and that is why he wins it.  
-`06:37` **2** Brazil do not mind this at all.  
-`06:42` **2** I wonder what Flavio Costa will tell them at the next break.  
-`06:45` **1** (~) Barbosa takes his time, then finds Juvenal.  
-`06:48` **1** (~) Andrade was there again. He is everywhere.  
-`06:54` **1** (~) Gambetta asks for it, and Matias Gonzalez gives it to him.  
-`06:58` **1** (~) And there is Perez, number eight, on the move.  
-`07:01` **1** (~) Out for a throw.  
-`07:07` **2** Uruguay drew with Spain, and only just beat Sweden. On paper this should not be close.  
-`07:14` **2** They need one pass, just one, between those two defenders.  
-`07:20` **2** The Maracana. If you play here on a day like this, you tell your grandchildren.  
-`07:27` **2** They keep going down that side. Somebody has seen something.  
-`07:31` **1** (~) Brazil on the ball. Bauer is the one who makes them tick.  
-`07:35` **1** (~) The defenders squeeze up, and there is nowhere to go.  
-`07:40` **1** (~) Tejera chests it down and plays it simple.  
-`07:43` **1** (~) Gambetta switches it, all the way across the pitch.  
-`07:46` **1** (~) That is over-hit, and he puts up a hand to say sorry.  
-`07:52` **2** Friaca has gone quiet. That worries me more than when he is loud.  
-`07:56` **1** (~) Danilo and Bigode, the two of them, passing it round Andrade.  
-`08:00` **1** (~) It is cleared, but only as far as the halfway line.  
-`08:07` **1** (~) Here come Uruguay. Andrade leads them out.  
-`08:09` **1** (~) He is crowded out. Three of them round him.  
-`08:12` **2** Simple football is the hardest football. Gambetta makes it look easy.  
-`08:20` **2** When Bigode has it, everybody else starts to run. That tells you something.  
-`08:26` **1** (~) Quick feet from Jair, he skips past Gambetta.  
-`08:29` **1** (~) Wide now, to Jair, and he has got room.  
-`08:31` **1** (~) Uruguay have everybody back. There is no way in.  
-`08:37` **2** Moran is asking questions. Juvenal does not have all the answers.  
-`08:41` **1** (~) Matias Gonzalez plays it short to Gambetta.  
-`08:44` **1** (~) Juvenal gets a foot in. Good defending.  
-`08:48` **1** (~) Brazil have it, and Danilo wants it to feet.  
-`08:51` **1** (~) He finds Friaca, with his back to goal.  
-`08:54` **1** (~) But Matias Gonzalez reads it and steps in.  
-`08:58` **2** Clever. He used his body before he used his foot.  
-`09:07` **1** The whistle goes for half-time. Brazil nil, Uruguay nil.  
-`09:11` **2** Goalless. And remember, goalless is enough for Brazil.  
-`09:16` **1** The teams are back out. Second half.  
+`01:43` **1** (~) Juvenal stretches, reaches it, and keeps it in.  
+`01:46` **1** (~) Bigode switches it, all the way across the pitch.  
+`01:49` **1** (~) Tejera turns it back to his goalkeeper, no fuss.  
+`01:54` **1** (~) On the ball now, Matias Gonzalez, number two, in no hurry.  
+`01:58` **1** (~) Juvenal was favourite for that, and he gets it.  
+`02:01` **2** Uruguay have started on the front foot.  
+`02:05` **2** Tejera plays with his head. It saves his legs.  
+`02:10` **1** (~) Brazil keep it. Juvenal, Bigode, back to Juvenal.  
+`02:13` **1** (~) Brazil have five men forward now.  
+`02:16` **1** (~) Uruguay have everybody back. There is no way in.  
+`02:21` **1** (~) Uruguay squeeze up, and Matias Gonzalez wins it near the halfway line.  
+`02:25` **1** (~) Ghiggia is on his toes, waiting for this one.  
+`02:29` **1** (~) A yard too heavy, and the chance to attack is gone.  
+`02:33` **1** (~) Quick, quick, quick. Bigode, Friaca, Chico.  
+`02:36` **1** (~) Uruguay have it now, and Andrade is asking for calm.  
+`02:40` **2** I like the look of Brazil when they play it forward early.  
+`02:45` **2** Ghiggia keeps drifting inside. That leaves the whole wing open.  
+`02:49` **1** (~) Tejera, number three, on the ball for Uruguay.  
+`02:53` **1** (~) Not quite the weight on it, and Juvenal says thank you.  
+`03:01` **1** Brazil scored seven against Sweden and six against Spain in this group. Seven and six!  
+`03:10` **2** A heavy ball and heavy boots. And still they can make it talk.  
+`03:21` **2** First meeting at a World Cup for Brazil and Uruguay.  
+`03:27` **1** (~) Chico backs into Tejera, and keeps it.  
+`03:30` **1** (~) Tejera stays on his feet, and that is why he wins it.  
+`03:33` **2** One good run, that is all it needs. Somebody has to make it.  
+`03:39` **1** (~) Uruguay from the throw-in. Gambetta has come over to help.  
+`03:42` **1** (~) Andrade picks out Schiaffino, forty metres away.  
+`03:46` **1** (~) Augusto heads it away.  
+`03:47` **2** Uruguay are leaving a lot of room when they lose it. That is a risk.  
+`03:54` **1** (~) Ghiggia chases it back to Barbosa, who plays it round him.  
+`03:58` **1** (~) Chico wants it in behind. Bigode gives it to him in front.  
+`04:02` **1** (~) Gambetta saw that coming from a long way off.  
+`04:06` **1** (~) Tejera drives it along the ground to Moran.  
+`04:09` **1** (~) Around the edge of the area now, Varela to Gambetta.  
+`04:12` **1** (~) And Augusto waits, waits, and takes it from him.  
+`04:17` **1** (~) Bauer and Danilo, the two of them, passing it round Gambetta.  
+`04:21` **1** (~) Zizinho stops, and starts, and he is half a yard clear.  
+`04:24` **1** (~) Almost. Gambetta got the very end of his boot to it.  
+`04:28` **2** Neither side has really taken hold of it.  
+`04:32` **2** Maspoli is a long way off his line. I hope he knows what he is doing.  
+`04:41` **1** This stadium is not even finished yet. They built as much as they could, and then they let the people in.  
+`04:51` **1** (~) Up in the air, and Gambetta gets above Bigode.  
+`04:54` **1** (~) Miguez knocks it past Augusto, and it is a race.  
+`04:57` **1** (~) It is a yard behind Moran, and he has to stop.  
+`05:01` **2** It is one-way traffic, this. Brazil attack, Uruguay defend, Brazil attack again. But Uruguay are not breaking.  
+`05:12` **2** Brazil have found a rhythm here.  
+`05:14` **1** (~) Bigode takes it from Juvenal, and off they go.  
+`05:17` **1** (~) It comes to nothing, but you can feel Brazil growing.  
+`05:23` **1** (~) Matias Gonzalez is allowed to come, so he comes.  
+`05:26` **1** (~) Andrade floats one forward.  
+`05:28` **1** (~) Miguez lets it run too far, and Augusto mops up.  
+`05:32` **2** Nothing between them so far, on the pitch or on the board.  
+`05:36` **1** (~) Augusto heads it down to Danilo.  
+`05:39` **1** (~) Andrade nicks it off his toe.  
+`05:41` **2** There is a long way to go, and you can see that nobody wants to rush.  
+`05:47` **2** It is still finely balanced.  
+`05:52` **1** (~) It is with Varela, over on the left side.  
+`05:54` **1** (~) Andrade plays it round the corner to Moran.  
+`05:57` **1** (~) Augusto has seen that one before.  
+`06:00` **2** It looks slow from up here. It is not slow down there.  
+`06:06` **2** I cannot separate these two, and I have been trying.  
+`06:09` **1** (~) Juvenal heads it on, Bauer runs after it.  
+`06:12` **1** (~) The ball skids away from him and out of play.  
+`06:16` **2** You would not bet on this one yet. Not with your own money.  
+`06:20` **1** (~) Bigode gives it away, straight to Gambetta.  
+`06:23` **1** (~) It drops to Juvenal, and he puts his foot through it.  
+`06:29` **2** Brazil need more people in front of the ball.  
+`06:32` **1** (~) Brazil work it out from the left, Juvenal to Bigode.  
+`06:35` **1** (~) He is crowded out. Three of them round him.  
+`06:41` **2** Twenty-one goals in five matches for Brazil before today.  
+`06:48` **1** (~) It is bouncing, it is awkward, but Ghiggia has it under control.  
+`06:52` **1** (~) Good covering by Bauer. That could have been a problem.  
+`06:56` **2** Tejera is a good size for this kind of match.  
+`07:01` **2** Barbosa has been a spectator for a while. That is hard as well, you go cold.  
+`07:11` **2** Uruguay drew with Spain, and only just beat Sweden. On paper this should not be close.  
+`07:20` **1** (~) A dummy from Danilo, and Andrade goes the wrong way.  
+`07:24` **1** (~) He tries to walk it through Tejera. You do not walk it through Tejera.  
+`07:28` **2** Chico likes it to his feet. Give it to him to his feet.  
+`07:34` **1** (~) Matias Gonzalez reads the long ball and gets there first.  
+`07:38` **1** (~) Varela clips it up to the head of Ghiggia.  
+`07:41` **1** (~) Juvenal slides, and he takes the ball, cleanly.  
+`07:44` **2** That is why you play with two up there. One goes short, one goes long.  
+`07:50` **1** (~) Danilo is running beyond Zizinho, and nobody has told Varela.  
+`07:55` **1** (~) Cut out by Tejera, who has had a very tidy game so far.  
+`07:58` **2** Uruguay are narrow, very narrow. Jair should have chalk on his boots.  
+`08:04` **2** Danilo and Gambetta have run past each other about a hundred times now.  
+`08:10` **1** (~) Miguez pins Juvenal, and waits for the ball.  
+`08:13` **1** (~) It is cleared, but only as far as the halfway line.  
+`08:17` **2** Juvenal has kept Miguez quiet up to now. That is not easy.  
+`08:21` **1** First match of this World Cup for Uruguay, they beat Bolivia by eight goals to nil.  
+`08:28` **1** (~) Danilo, and he waves everybody forward.  
+`08:31` **1** (~) Straight to Varela. He could not believe his luck.  
+`08:34` **2** You start with eleven and you finish with whoever can stand up.  
+`08:40` **1** (~) Bigode and Varela both go, and Varela comes out with it.  
+`08:44` **1** (~) Smothered. Bigode and Augusto, one on each side.  
+`08:47` **2** It is all very neat. Now somebody has to be brave.  
+`08:53` **2** You do not stop Zizinho with one man. You slow him down with one man, and stop him with two.  
+`09:01` **2** You see how Chico looks over his shoulder? He knows where Tejera is, all the time.  
+`09:11` **1** And that is the first half done. Brazil nil, Uruguay nil.  
+`09:15` **2** Goalless. And remember, goalless is enough for Brazil.  
+`09:20` **1** Back we go. Forty-five minutes left, if that is enough.  
 
 ## Second half
 
-`09:20` **2** That is a tired pass. They all count, though, tired or not.  
-`09:24` **1** (~) Tejera steps in front of Chico and takes it off him.  
-`09:28` **1** (~) He runs into a crowd of Brazilian shirts.  
-`09:35` **1** Ademir finds Friaca on the right side, he shoots!  
-`09:39` **1** Friaca! Brazil lead! And the Maracana erupts!  
-`09:42` **2** Low, across the goalkeeper, two minutes into the half. Now Uruguay need two.  
-`09:47` **1** Friaca, number seven, in the forty-seventh minute. Brazil one, Uruguay nil.  
-`09:52` **2** Right foot, low, across the keeper. You always aim for the far side, because the rebound stays alive.  
-`10:00` **1** Look at the Uruguayan captain. Obdulio Varela has picked up the ball, and he is walking. Slowly. To the officials.  
-`10:07` **2** He is not in a hurry. He is arguing, he is waiting, he is letting all that noise go cold. That is a captain.  
-`10:17` **1** (~) Brazil win it in midfield, Bigode with a good strong tackle.  
-`10:21` **1** (~) Cut out by Matias Gonzalez, who has had a very tidy game so far.  
-`10:25` **2** Brazil have the goal, and now they can wait and hit on the break.  
-`10:31` **1** (~) Tejera looks up, and he has options.  
-`10:33` **1** (~) A clever little pass inside, and Schiaffino is moving.  
-`10:37` **1** (~) Too long. That runs through to the goalkeeper.  
-`10:43` **1** (~) Loose ball, and it is Bauer who gets there.  
-`10:46` **1** (~) Bauer drives forward with it.  
-`10:48` **1** (~) Tejera heads it away.  
-`10:51` **2** Andrade is pointing where he wants it. He is the boss in there.  
-`10:55` **1** (~) A long throw from Maspoli, and Andrade is on to it.  
-`10:59` **1** (~) It comes to nothing, but you can feel them growing.  
-`11:05` **2** It is a dangerous score, this. One goal changes everything.  
-`11:09` **1** (~) Brazil start again from the back, with Augusto.  
-`11:12` **1** (~) The pass is behind him, and the move breaks down.  
-`11:17` **1** (~) Tejera to Matias Gonzalez, no hurry at all.  
-`11:20` **1** (~) Brazil win it, and now it is their turn.  
-`11:23` **2** Watch the space behind Augusto. That is where I would play it.  
-`11:29` **1** (~) Bauer picks it up in the centre circle.  
-`11:32` **1** (~) Zizinho down the line now, at full pace.  
-`11:34` **1** (~) Not this time. Andrade gets back in time.  
-`11:39` **1** (~) It comes to Miguez, number nine, and he has a man to beat.  
-`11:43` **1** (~) Back to Gambetta, and he tries the other side.  
-`11:46` **1** (~) He cannot find a way through, and Uruguay turn round and start again.  
-`11:52` **1** (~) Brazil keep it. Juvenal, Danilo, back to Juvenal.  
-`11:56` **1** (~) Chico and Jair, side by side, both asking for it.  
-`11:59` **1** (~) The ball skids away from him and out of play.  
-`12:02` **2** There is a little bit of needle between Chico and Tejera. Nothing serious. Yet.  
-`12:09` **2** Good pressing. Three men, one ball, and nowhere to turn.  
-`12:13` **1** (~) Matias Gonzalez, on the ball, inside his own half.  
-`12:16` **1** (~) And Danilo tracks back to win it.  
-`12:20` **2** Brazil look a different team with a goal in the bag.  
-`12:23` **1** (~) Bigode drops deep to collect it.  
-`12:25` **1** (~) A yard too heavy, and the chance to attack is gone.  
-`12:31` **2** Uruguay are passing it well, but they are passing it in front of Brazil, not behind them.  
-`12:37` **1** (~) A throw-in to Uruguay, taken quickly by Matias Gonzalez.  
-`12:41` **1** (~) Juvenal slides, and he takes the ball, cleanly.  
-`12:45` **1** Ghiggia, past Bigode on the right! He crosses!  
-`12:49` **1** Schiaffino! First time, high into the net! It is one each!  
-`12:53` **2** Brazil are still champions with a draw. But listen. The noise has changed.  
-`12:58` **1** Schiaffino, number ten, in the sixty-sixth minute. It is one each.  
-`13:02` **2** First time, on the run, and he lifts it. The keeper is still moving across.  
-`13:09` **1** (~) Bigode, number six, wants it, and he gets it.  
-`13:12` **1** (~) Bigode looks for the gap. Is there one?  
-`13:15` **1** (~) He waits too long, and Matias Gonzalez closes the door.  
-`13:20` **2** The midfield is where this will be decided. It usually is.  
-`13:24` **1** (~) Bauer gives it away, straight to Gambetta.  
-`13:27` **1** (~) Good idea. The pass was not as good as the idea.  
-`13:32` **1** (~) Ball over the top for Ademir.  
-`13:35` **1** (~) Zizinho drifts inside and nobody goes with him.  
-`13:38` **1** (~) And Matias Gonzalez says no thanks, and thumps it upfield.  
-`13:44` **1** (~) Andrade turns on the ball, that is nicely done.  
-`13:47` **1** (~) Augusto stays on his feet, and that is why he wins it.  
-`13:51` **2** You can hear every shout from the bench.  
-`13:56` **2** I love that. Head up, no panic, right pass.  
-`14:00` **1** (~) Jair takes on Matias Gonzalez.  
-`14:02` **1** (~) A lovely touch from Friaca, and he is facing goal.  
-`14:06` **1** (~) Andrade was there again. He is everywhere.  
-`14:10` **1** (~) Matias Gonzalez heads it down to Andrade.  
-`14:13` **1** (~) Varela goes himself, he has a lot of grass in front of him.  
-`14:17` **1** (~) Danilo nicks it off his toe.  
-`14:21` **2** Do you stick or do you twist? Both coaches are thinking the same thing.  
-`14:27` **1** (~) Three passes, four passes, and Brazil are moving up.  
-`14:31` **1** (~) Danilo to Bauer, and out to the wing.  
-`14:34` **1** (~) Matias Gonzalez is strong, and he shepherds it out.  
-`14:39` **2** This is where the big players put their hand up.  
-`14:42` **1** (~) Maspoli goes long this time, looking for Perez.  
-`14:45` **1** (~) The defenders squeeze up, and there is nowhere to go.  
-`14:54` **1** Ghiggia again! Same side, he is away from Bigode! Barbosa expects the cross...  
-`14:59` **1** He shoots! Near post! Uruguay lead! Uruguay lead in the Maracana!  
-`15:03` **2** Barbosa took half a step towards the cross. Half a step. Ghiggia saw it.  
-`15:08` **1** And just listen to that. Nothing. Nearly two hundred thousand people, and nothing.  
-`15:13` **1** Ghiggia, number seven, in the seventy-ninth minute. Brazil one, Uruguay two.  
-`15:18` **2** Look at the goalkeeper's feet. He leans towards the cross, and the shot goes through the space he has just left.  
-`15:28` **2** Every tackle gets a cheer now.  
-`15:30` **1** (~) Augusto carries it over the halfway line, and nobody stops him.  
-`15:34` **1** (~) He is crowded out. Three of them round him.  
-`15:40` **1** (~) Andrade, still Andrade, he will not let go of it.  
-`15:43` **1** (~) One-two between Andrade and Miguez.  
-`15:45` **1** (~) Out for a throw.  
-`15:49` **2** The clock is the best defender Uruguay have got.  
-`15:52` **1** (~) Barbosa rolls it out to Augusto.  
-`15:55` **1** (~) That is over-hit, and he puts up a hand to say sorry.  
-`16:00` **2** Juan Lopez has picked this team to attack. So attack.  
-`16:03` **1** (~) Won back by Gambetta, and Uruguay can go again.  
-`16:06` **1** (~) Augusto gets a foot in. Good defending.  
-`16:11` **1** (~) Friaca pulls out to the left, and Tejera has to follow.  
-`16:15` **1** (~) Friaca spins away from Tejera.  
-`16:17` **1** (~) But Tejera reads it and steps in.  
-`16:21` **1** (~) Matias Gonzalez chests it down and plays it simple.  
-`16:24` **1** (~) And there is Miguez, number nine, on the move.  
-`16:28` **1** (~) He runs into a crowd of Brazilian shirts.  
-`16:30` **2** Every clearance gets a roar from the Uruguayan fans.  
-`16:35` **1** (~) Here come Brazil. Bigode leads them out.  
-`16:38` **1** (~) It is cleared, but only as far as the halfway line.  
-`16:42` **2** It is all very neat. Now somebody has to be brave.  
-`16:49` **1** The referee looks at his watch. He blows!  
-`16:52` **1** It is finished! Uruguay are champions of the world!  
-`16:55` **2** I have never heard a crowd this big make so little sound.  
-`16:59` **1** Brazil played in white that day. A few years later they changed to yellow.  
-`17:04` **2** The Uruguayans still have a word for it. Maracanazo.  
-`17:08` **1** The Brazilian goal. Friaca, forty-seven.  
-`17:11` **1** The Uruguayan goals. Schiaffino, sixty-six. Ghiggia, seventy-nine.  
-`17:15` **1** Juan Lopez is the coach of the champions, and Varela is their captain.  
-`17:20` **2** The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.  
-`17:28` **1** There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.  
+`09:26` **1** (~) Augusto hooks it over his shoulder to Danilo.  
+`09:29` **1** (~) Ademir against two. Two win.  
+`09:31` **2** This is the part of the match where your legs start asking questions.  
+`09:41` **1** Ademir finds Friaca on the right side, he shoots!  
+`09:44` **1** Friaca! Brazil lead! And the Maracana erupts!  
+`09:48` **2** Low, across the goalkeeper, two minutes into the half. Now Uruguay need two.  
+`09:52` **1** Friaca, number seven, in the forty-seventh minute. Brazil one, Uruguay nil.  
+`09:57` **2** Right foot, low, across the keeper. You always aim for the far side, because the rebound stays alive.  
+`10:05` **1** Look at the Uruguayan captain. Obdulio Varela has picked up the ball, and he is walking. Slowly. To the officials.  
+`10:12` **2** He is not in a hurry. He is arguing, he is waiting, he is letting all that noise go cold. That is a captain.  
+`10:21` **2** Uruguay have won this trophy once before, in nineteen thirty.  
+`10:27` **2** Bauer is walking a thin line there. One bad step and Varela is gone.  
+`10:32` **1** (~) Matias Gonzalez swaps it with Tejera, and looks again.  
+`10:35` **1** (~) Uruguay lose it, and look how fast Brazil get men around it.  
+`10:42` **2** Chico is not getting much service. He may have to come and find it.  
+`10:48` **2** Uruguay need the ball, and Brazil know it.  
+`10:54` **2** Uruguay have not lost their heads. That is a good sign.  
+`10:57` **1** (~) Danilo drops deep to collect it.  
+`11:00` **1** (~) Matias Gonzalez makes himself big, and Brazil have to go back.  
+`11:06` **1** (~) Gambetta comes all the way back to get it.  
+`11:09` **1** (~) Out for a throw.  
+`11:11` **2** Brazil look a different team with a goal in the bag.  
+`11:15` **2** Uruguay are still in this, all the way in it.  
+`11:20` **2** It is a dangerous lead, one goal. You do not know whether to attack or to hold on.  
+`11:26` **1** (~) Augusto, on the ball, inside his own half.  
+`11:29` **1** (~) Jair and Tejera have been doing this dance for a while.  
+`11:33` **1** (~) Tejera gets up early, and gets it away.  
+`11:35` **2** Jair just needs one to drop for him.  
+`11:40` **2** You want Schiaffino running at people, not standing with his back to goal.  
+`11:45` **1** (~) Straight out of Danilo's feet, and Andrade is up and running.  
+`11:49` **1** (~) Juvenal leaves a leg there, just long enough.  
+`11:54` **1** It began well for Brazil. Mexico, beaten by four goals to nil.  
+`12:02` **2** Give Friaca half a yard, and you know what happens. We have seen it.  
+`12:08` **1** (~) Back to Bauer, and he tries the other side.  
+`12:11` **1** (~) Chico and Friaca go for the same ball, and neither of them gets it.  
+`12:16` **2** It is a game of small spaces now.  
+`12:20` **1** (~) Uruguay again. Andrade has it.  
+`12:23` **1** (~) Low into Schiaffino, and he has company.  
+`12:25` **1** (~) And it will not come down for Schiaffino. Juvenal heads it clear.  
+`12:30` **2** Juvenal against Schiaffino. I could watch that all day.  
+`12:35` **2** No substitutes. If you are tired, you are tired.  
+`12:38` **1** (~) Juvenal has all the time he wants, and all the pitch in front of him.  
+`12:43` **1** (~) It is a little bit in front of Jair, and a little bit is enough.  
+`12:51` **1** Ghiggia, past Bigode on the right! He crosses!  
+`12:54` **1** Schiaffino! First time, high into the net! It is one each!  
+`12:58` **2** Brazil are still champions with a draw. But listen. The noise has changed.  
+`13:03` **1** Schiaffino, number ten, in the sixty-sixth minute. It is one each.  
+`13:07` **2** First time, on the run, and he lifts it. The keeper is still moving across.  
+`13:16` **1** (~) Gambetta slows it all down.  
+`13:18` **1** (~) The pass is behind him, and the move breaks down.  
+`13:21` **2** Moran is pulling them all over the place, and somebody should use it.  
+`13:28` **2** You learn a lot about a player when he does not have the ball. Look at Andrade working.  
+`13:34` **2** Before today Uruguay had played three matches here, with thirteen goals for and four against.  
+`13:42` **1** (~) Danilo to Bauer, and out to the wing.  
+`13:45` **1** (~) And Tejera says no thanks, and thumps it upfield.  
+`13:48` **2** Now we have a match all over again.  
+`13:53` **1** (~) Now Uruguay build, through Gambetta.  
+`13:56` **1** (~) Juvenal does the simple thing, and does it well.  
+`13:59` **2** Jair is on his own up there. He looks lonely.  
+`14:04` **2** This is where the big players put their hand up.  
+`14:07` **1** (~) Bauer with his back to play. He turns, and he is away from Gambetta.  
+`14:11` **1** (~) Turned away by Tejera, and Uruguay can breathe.  
+`14:16` **2** The space is on the far side. Uruguay have not looked there yet.  
+`14:20` **1** (~) Varela takes the throw himself, and gets it straight back.  
+`14:24` **1** (~) Brazil mop it up, and Juvenal walks it out.  
+`14:30` **1** (~) Bigode, number six, wants it, and he gets it.  
+`14:33` **1** (~) The defenders squeeze up, and there is nowhere to go.  
+`14:36` **2** Sometimes the best pass is the boring one.  
+`14:40` **2** Legs are heavy, and the pitch looks twice as big.  
+`14:44` **1** (~) Andrade takes one touch to stop it, and one to move it.  
+`14:47` **1** (~) And Bauer tracks back to win it.  
+`14:52` **2** You have to move the ball quicker than that at this level.  
+`14:59` **1** Ghiggia again! Same side, he is away from Bigode! Barbosa expects the cross...  
+`15:04` **1** He shoots! Near post! Uruguay lead! Uruguay lead in the Maracana!  
+`15:09` **2** Barbosa took half a step towards the cross. Half a step. Ghiggia saw it.  
+`15:13` **1** And just listen to that. Nothing. Nearly two hundred thousand people, and nothing.  
+`15:19` **1** Ghiggia, number seven, in the seventy-ninth minute. Brazil one, Uruguay two.  
+`15:24` **2** Look at the goalkeeper's feet. He leans towards the cross, and the shot goes through the space he has just left.  
+`15:32` **1** Two teams, and not one defeat between them at this World Cup.  
+`15:40` **2** That is a tired pass. They all count, though, tired or not.  
+`15:45` **2** The clock is the best defender Uruguay have got.  
+`15:50` **1** (~) Here come Brazil. Bigode leads them out.  
+`15:53` **1** (~) That is over-hit, and he puts up a hand to say sorry.  
+`15:56` **2** One goal is never enough. You know that, and they know that.  
+`16:02` **1** (~) Tejera carries it over the halfway line, and nobody stops him.  
+`16:06` **1** (~) Miguez hugs the line, and the ball sticks to him.  
+`16:09` **1** (~) Bigode blocks the pass, and it spins away to nobody.  
+`16:13` **2** Uruguay are dropping deeper and deeper. That is always a risk.  
+`16:19` **1** (~) That is a good first touch from Bigode, and it gives him a yard.  
+`16:23` **1** (~) Quick feet from Ademir, he skips past Andrade.  
+`16:26` **1** (~) He looks for Ademir. Ademir has gone the other way.  
+`16:30` **2** Friaca has his goal, and he is playing like a man who wants another.  
+`16:35` **1** (~) Now Tejera fancies a walk with it.  
+`16:38` **1** (~) Up to Schiaffino, who is all on his own for the moment.  
+`16:41` **1** (~) Taken off him by Bigode, and Uruguay are caught upfield.  
+`16:48` **2** That was a pass with a message on it. The message was, run.  
+`16:54` **1** He puts the whistle to his mouth. It is finished!  
+`16:58` **1** It is finished! Uruguay are champions of the world!  
+`17:01` **2** I have never heard a crowd this big make so little sound.  
+`17:05` **1** Brazil played in white that day. A few years later they changed to yellow.  
+`17:10` **2** The Uruguayans still have a word for it. Maracanazo.  
+`17:14` **1** The Brazilian goal. Friaca, forty-seven.  
+`17:17` **1** The Uruguayan goals. Schiaffino, sixty-six. Ghiggia, seventy-nine.  
+`17:21` **1** Juan Lopez is the coach of the champions, and Varela is their captain.  
+`17:26` **2** The goals and the chances you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.  
+`17:33` **1** If you liked this one, there are twenty-two more. See you at the next kick-off.  

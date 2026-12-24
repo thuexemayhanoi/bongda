@@ -4,7 +4,7 @@
  "description": "Brazil against Italy, Rose Bowl, Pasadena, United States, 17 July 1994. The whole final, minute by minute, played by stick figures.\nGoals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.",
  "fictional": false,
  "year": 1994,
- "length_s": 1552.4,
+ "length_s": 1558.2,
  "teams": [
   "Brazil",
   "Italy"
@@ -13,6 +13,17 @@
   "date": "1994-07-17",
   "kick_off": "12:30",
   "venue": "Rose Bowl",
+  "stadium": {
+   "name": "Rose Bowl",
+   "city": "Pasadena",
+   "country": "United States",
+   "opened": 1922,
+   "architects": "Myron Hunt",
+   "capacity": null,
+   "running_track": false,
+   "roof": "none; one open bowl, hills behind",
+   "source": "https://en.wikipedia.org/wiki/Rose_Bowl_(stadium)"
+  },
   "city": "Pasadena",
   "country": "United States",
   "attendance": 94194,
@@ -39,42 +50,42 @@
  "periods": [
   {
    "name": "first half",
-   "start": 96.75,
-   "end": 566.75,
+   "start": 105.84,
+   "end": 575.84,
    "clock_from": 0,
    "clock_to": 47
   },
   {
    "name": "second half",
-   "start": 579.02,
-   "end": 1049.02,
+   "start": 587.72,
+   "end": 1057.72,
    "clock_from": 45,
    "clock_to": 92
   },
   {
    "name": "extra time, first half",
-   "start": 1061.53,
-   "end": 1221.53,
+   "start": 1070.23,
+   "end": 1230.23,
    "clock_from": 90,
    "clock_to": 106
   },
   {
    "name": "extra time, second half",
-   "start": 1227.15,
-   "end": 1377.15,
+   "start": 1235.85,
+   "end": 1385.85,
    "clock_from": 105,
    "clock_to": 120
   },
   {
    "name": "shoot-out",
-   "start": 1377.65,
-   "end": 1507.7
+   "start": 1386.35,
+   "end": 1516.52
   }
  ],
  "events": [
   {
-   "t": 136.95,
-   "clock_t": 136.95,
+   "t": 146.04,
+   "clock_t": 146.04,
    "type": "card",
    "minute": "4",
    "team": "BRA",
@@ -83,27 +94,39 @@
    "card": "yellow"
   },
   {
-   "t": 226.75,
-   "clock_t": 226.75,
+   "t": 205.84,
+   "clock_t": 205.84,
+   "type": "background",
+   "minute": "10"
+  },
+  {
+   "t": 235.84,
+   "clock_t": 235.84,
    "type": "save",
    "minute": "13"
   },
   {
-   "t": 266.75,
-   "clock_t": 266.75,
+   "t": 275.84,
+   "clock_t": 275.84,
    "type": "chance",
    "minute": "17"
   },
   {
-   "t": 286.75,
-   "clock_t": 286.75,
+   "t": 295.84,
+   "clock_t": 295.84,
    "type": "save",
    "minute": "19",
    "minute_estimated": true
   },
   {
-   "t": 307.05,
-   "clock_t": 307.05,
+   "t": 315.84,
+   "clock_t": 315.84,
+   "type": "background",
+   "minute": "21"
+  },
+  {
+   "t": 321.81,
+   "clock_t": 316.14,
    "type": "substitution",
    "minute": "21",
    "team": "BRA",
@@ -117,14 +140,20 @@
    ]
   },
   {
-   "t": 396.75,
-   "clock_t": 396.75,
+   "t": 385.84,
+   "clock_t": 385.84,
+   "type": "background",
+   "minute": "28"
+  },
+  {
+   "t": 405.84,
+   "clock_t": 405.84,
    "type": "background",
    "minute": "30"
   },
   {
-   "t": 447.05,
-   "clock_t": 447.05,
+   "t": 456.14,
+   "clock_t": 456.14,
    "type": "substitution",
    "minute": "35",
    "team": "ITA",
@@ -138,8 +167,14 @@
    ]
   },
   {
-   "t": 506.95,
-   "clock_t": 506.95,
+   "t": 495.84,
+   "clock_t": 495.84,
+   "type": "background",
+   "minute": "39"
+  },
+  {
+   "t": 516.04,
+   "clock_t": 516.04,
    "type": "card",
    "minute": "41",
    "team": "ITA",
@@ -148,8 +183,8 @@
    "card": "yellow"
   },
   {
-   "t": 516.95,
-   "clock_t": 516.95,
+   "t": 526.04,
+   "clock_t": 526.04,
    "type": "card",
    "minute": "42",
    "team": "ITA",
@@ -158,35 +193,65 @@
    "card": "yellow"
   },
   {
-   "t": 536.75,
-   "clock_t": 536.75,
+   "t": 545.84,
+   "clock_t": 545.84,
    "type": "save",
    "minute": "44"
   },
   {
-   "t": 649.02,
-   "clock_t": 649.02,
+   "t": 617.72,
+   "clock_t": 617.72,
+   "type": "background",
+   "minute": "48"
+  },
+  {
+   "t": 657.72,
+   "clock_t": 657.72,
    "type": "chance",
    "minute": "52",
    "minute_estimated": true
   },
   {
-   "t": 749.02,
-   "clock_t": 749.02,
+   "t": 717.72,
+   "clock_t": 717.72,
+   "type": "background",
+   "minute": "58"
+  },
+  {
+   "t": 757.72,
+   "clock_t": 757.72,
    "type": "clearance",
    "minute": "62",
    "minute_estimated": true
   },
   {
-   "t": 879.02,
-   "clock_t": 879.02,
+   "t": 817.72,
+   "clock_t": 817.72,
+   "type": "background",
+   "minute": "68"
+  },
+  {
+   "t": 887.72,
+   "clock_t": 887.72,
    "type": "woodwork",
    "minute": "75",
    "minute_estimated": true
   },
   {
-   "t": 999.22,
-   "clock_t": 999.22,
+   "t": 907.72,
+   "clock_t": 907.72,
+   "type": "background",
+   "minute": "77"
+  },
+  {
+   "t": 1007.72,
+   "clock_t": 1007.72,
+   "type": "background",
+   "minute": "87"
+  },
+  {
+   "t": 1013.56,
+   "clock_t": 1007.92,
    "type": "card",
    "minute": "87",
    "team": "BRA",
@@ -195,15 +260,15 @@
    "card": "yellow"
   },
   {
-   "t": 1081.53,
-   "clock_t": 1081.53,
+   "t": 1090.23,
+   "clock_t": 1090.23,
    "type": "chance",
    "minute": "92",
    "minute_estimated": true
   },
   {
-   "t": 1111.83,
-   "clock_t": 1111.83,
+   "t": 1120.53,
+   "clock_t": 1120.53,
    "type": "substitution",
    "minute": "95",
    "team": "ITA",
@@ -217,21 +282,27 @@
    ]
   },
   {
-   "t": 1141.53,
-   "clock_t": 1141.53,
+   "t": 1130.23,
+   "clock_t": 1130.23,
+   "type": "background",
+   "minute": "96"
+  },
+  {
+   "t": 1150.23,
+   "clock_t": 1150.23,
    "type": "save",
    "minute": "98",
    "minute_estimated": true
   },
   {
-   "t": 1211.53,
-   "clock_t": 1211.53,
+   "t": 1220.23,
+   "clock_t": 1220.23,
    "type": "save",
    "minute": "105"
   },
   {
-   "t": 1237.45,
-   "clock_t": 1237.45,
+   "t": 1246.15,
+   "clock_t": 1246.15,
    "type": "substitution",
    "minute": "106",
    "team": "BRA",
@@ -245,14 +316,20 @@
    ]
   },
   {
-   "t": 1267.15,
-   "clock_t": 1267.15,
+   "t": 1255.85,
+   "clock_t": 1255.85,
+   "type": "background",
+   "minute": "107"
+  },
+  {
+   "t": 1275.85,
+   "clock_t": 1275.85,
    "type": "chance",
    "minute": "109",
    "minute_estimated": true
   },
   {
-   "t": 1396.99,
+   "t": 1405.69,
    "type": "shoot-out kick",
    "team": "ITA",
    "player": "Baresi",
@@ -265,7 +342,7 @@
    }
   },
   {
-   "t": 1412.67,
+   "t": 1422.05,
    "type": "shoot-out kick",
    "team": "BRA",
    "player": "Marcio Santos",
@@ -278,7 +355,7 @@
    }
   },
   {
-   "t": 1424.98,
+   "t": 1434.36,
    "type": "shoot-out kick",
    "team": "ITA",
    "player": "Albertini",
@@ -291,7 +368,7 @@
    }
   },
   {
-   "t": 1436.95,
+   "t": 1446.33,
    "type": "shoot-out kick",
    "team": "BRA",
    "player": "Romario",
@@ -304,7 +381,7 @@
    }
   },
   {
-   "t": 1449.37,
+   "t": 1457.96,
    "type": "shoot-out kick",
    "team": "ITA",
    "player": "Evani",
@@ -317,7 +394,7 @@
    }
   },
   {
-   "t": 1461.28,
+   "t": 1469.87,
    "type": "shoot-out kick",
    "team": "BRA",
    "player": "Branco",
@@ -330,7 +407,7 @@
    }
   },
   {
-   "t": 1473.54,
+   "t": 1482.13,
    "type": "shoot-out kick",
    "team": "ITA",
    "player": "Massaro",
@@ -343,7 +420,7 @@
    }
   },
   {
-   "t": 1484.6,
+   "t": 1493.19,
    "type": "shoot-out kick",
    "team": "BRA",
    "player": "Dunga",
@@ -356,7 +433,7 @@
    }
   },
   {
-   "t": 1498.84,
+   "t": 1507.65,
    "type": "shoot-out kick",
    "team": "ITA",
    "player": "Roberto Baggio",
@@ -401,1987 +478,1987 @@
    "id": "l004",
    "voice": "main",
    "start": 19.09,
-   "end": 26.26,
+   "end": 24.45,
+   "text": "The Rose Bowl opened in nineteen twenty-two. One big open bowl, with no roof and no shade.",
+   "caption": "The Rose Bowl opened in nineteen twenty-two. One big open bowl, with no roof and no shade.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l005",
+   "voice": "main",
+   "start": 24.8,
+   "end": 31.96,
    "text": "Kick-off is at half past twelve, local time. The official attendance is ninety-four thousand, one hundred and ninety-four.",
    "caption": "Kick-off is at half past twelve, local time. The official attendance is ninety-four thousand, one hundred and ninety-four.",
    "basis": "sourced"
   },
   {
-   "id": "l005",
+   "id": "l006",
    "voice": "second",
-   "start": 26.61,
-   "end": 29.58,
+   "start": 32.31,
+   "end": 35.28,
    "text": "Bright sun, no roof, and nowhere to hide from it.",
    "caption": "Bright sun, no roof, and nowhere to hide from it.",
    "basis": "sourced"
   },
   {
-   "id": "l006",
+   "id": "l007",
    "voice": "main",
-   "start": 29.93,
-   "end": 40.68,
+   "start": 35.63,
+   "end": 46.38,
    "text": "Brazil have Romario and Bebeto. Italy have Roberto Baggio, who has dragged them here almost alone, and he is not fully fit. And Franco Baresi starts, three weeks after a knee operation.",
    "caption": "Brazil have Romario and Bebeto. Italy have Roberto Baggio, who has dragged them here almost alone, and he is not fully fit. And Franco Baresi starts, three weeks after a knee operation.",
    "basis": "sourced"
   },
   {
-   "id": "l007",
+   "id": "l008",
    "voice": "main",
-   "start": 41.03,
-   "end": 43.77,
+   "start": 46.73,
+   "end": 49.47,
    "text": "Brazil against Italy. Let us meet the teams.",
    "caption": "Brazil against Italy. Let us meet the teams.",
    "basis": "sourced"
   },
   {
-   "id": "l008",
+   "id": "l009",
    "voice": "main",
-   "start": 44.12,
-   "end": 47.25,
+   "start": 49.82,
+   "end": 52.96,
    "text": "Brazil first. The coach is Carlos Alberto Parreira.",
    "caption": "Brazil first. The coach is Carlos Alberto Parreira.",
    "basis": "sourced"
   },
   {
-   "id": "l009",
+   "id": "l010",
    "voice": "main",
-   "start": 47.6,
-   "end": 49.55,
+   "start": 53.31,
+   "end": 55.25,
    "text": "In goal, number one, Taffarel.",
    "caption": "In goal, number one, Taffarel.",
    "basis": "sourced"
   },
   {
-   "id": "l010",
+   "id": "l011",
    "voice": "main",
-   "start": 49.9,
-   "end": 54.74,
+   "start": 55.6,
+   "end": 60.44,
    "text": "In defence, two, Jorginho. Thirteen, Aldair. Fifteen, Marcio Santos. Six, Branco.",
    "caption": "In defence, two, Jorginho. Thirteen, Aldair. Fifteen, Marcio Santos. Six, Branco.",
    "basis": "sourced"
   },
   {
-   "id": "l011",
+   "id": "l012",
    "voice": "main",
-   "start": 55.09,
-   "end": 60.5,
+   "start": 60.79,
+   "end": 66.2,
    "text": "In midfield, five, Mauro Silva. Eight, the captain, Dunga. Seventeen, Mazinho. Nine, Zinho.",
    "caption": "In midfield, five, Mauro Silva. Eight, the captain, Dunga. Seventeen, Mazinho. Nine, Zinho.",
    "basis": "sourced"
   },
   {
-   "id": "l012",
+   "id": "l013",
    "voice": "main",
-   "start": 60.85,
-   "end": 63.42,
+   "start": 66.55,
+   "end": 69.12,
    "text": "Up front, seven, Bebeto. Eleven, Romario.",
    "caption": "Up front, seven, Bebeto. Eleven, Romario.",
    "basis": "sourced"
   },
   {
-   "id": "l013",
+   "id": "l014",
    "voice": "second",
-   "start": 63.77,
-   "end": 66.0,
+   "start": 69.47,
+   "end": 71.7,
    "text": "So that is a four four two for Brazil.",
    "caption": "So that is a four four two for Brazil.",
    "basis": "sourced"
   },
   {
-   "id": "l014",
+   "id": "l015",
    "voice": "main",
-   "start": 66.35,
-   "end": 68.4,
+   "start": 72.05,
+   "end": 74.11,
    "text": "Italy, coached by Arrigo Sacchi.",
    "caption": "Italy, coached by Arrigo Sacchi.",
    "basis": "sourced"
   },
   {
-   "id": "l015",
+   "id": "l016",
    "voice": "main",
-   "start": 68.75,
-   "end": 70.7,
+   "start": 74.45,
+   "end": 76.4,
    "text": "In goal, number one, Pagliuca.",
    "caption": "In goal, number one, Pagliuca.",
    "basis": "sourced"
   },
   {
-   "id": "l016",
-   "voice": "main",
-   "start": 71.05,
-   "end": 76.06,
-   "text": "In defence, eight, Mussi. Six, the captain, Baresi. Five, Maldini. Three, Benarrivo.",
-   "caption": "In defence, eight, Mussi. Six, the captain, Baresi. Five, Maldini. Three, Benarrivo.",
-   "basis": "sourced"
-  },
-  {
    "id": "l017",
    "voice": "main",
-   "start": 76.41,
+   "start": 76.75,
    "end": 81.76,
-   "text": "In midfield, fourteen, Berti. Thirteen, Dino Baggio. Eleven, Albertini. Sixteen, Donadoni.",
-   "caption": "In midfield, fourteen, Berti. Thirteen, Dino Baggio. Eleven, Albertini. Sixteen, Donadoni.",
+   "text": "In defence, eight, Mussi. Six, the captain, Baresi. Five, Maldini. Three, Benarrivo.",
+   "caption": "In defence, eight, Mussi. Six, the captain, Baresi. Five, Maldini. Three, Benarrivo.",
    "basis": "sourced"
   },
   {
    "id": "l018",
    "voice": "main",
    "start": 82.11,
-   "end": 85.13,
+   "end": 87.46,
+   "text": "In midfield, fourteen, Berti. Thirteen, Dino Baggio. Eleven, Albertini. Sixteen, Donadoni.",
+   "caption": "In midfield, fourteen, Berti. Thirteen, Dino Baggio. Eleven, Albertini. Sixteen, Donadoni.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l019",
+   "voice": "main",
+   "start": 87.81,
+   "end": 90.84,
    "text": "Up front, ten, Roberto Baggio. Nineteen, Massaro.",
    "caption": "Up front, ten, Roberto Baggio. Nineteen, Massaro.",
    "basis": "sourced"
   },
   {
-   "id": "l019",
+   "id": "l020",
    "voice": "second",
-   "start": 85.48,
-   "end": 87.65,
+   "start": 91.19,
+   "end": 93.36,
    "text": "So that is a four four two for Italy.",
    "caption": "So that is a four four two for Italy.",
    "basis": "sourced"
   },
   {
-   "id": "l020",
-   "voice": "main",
-   "start": 88.0,
-   "end": 90.57,
-   "text": "The referee is Sandor Puhl, from Hungary.",
-   "caption": "The referee is Sandor Puhl, from Hungary.",
-   "basis": "sourced"
-  },
-  {
    "id": "l021",
    "voice": "main",
-   "start": 90.92,
-   "end": 95.2,
-   "text": "The captains shake hands, the whistle goes to his lips, and here we go.",
-   "caption": "The captains shake hands, the whistle goes to his lips, and here we go.",
+   "start": 93.71,
+   "end": 95.54,
+   "text": "Brazil are in yellow shirts.",
+   "caption": "Brazil are in yellow shirts.",
    "basis": "sourced"
   },
   {
    "id": "l022",
    "voice": "main",
-   "start": 98.71,
-   "end": 101.85,
-   "text": "Three passes, four passes, and Italy are moving up.",
-   "caption": "Three passes, four passes, and Italy are moving up.",
-   "basis": "simulated"
+   "start": 95.89,
+   "end": 97.55,
+   "text": "Italy are in blue shirts.",
+   "caption": "Italy are in blue shirts.",
+   "basis": "sourced"
   },
   {
    "id": "l023",
    "voice": "main",
-   "start": 102.15,
-   "end": 106.02,
-   "text": "Dino Baggio goes himself, he has a lot of grass in front of him.",
-   "caption": "Dino Baggio goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
+   "start": 97.9,
+   "end": 100.47,
+   "text": "The referee is Sandor Puhl, from Hungary.",
+   "caption": "The referee is Sandor Puhl, from Hungary.",
+   "basis": "sourced"
   },
   {
    "id": "l024",
    "voice": "main",
-   "start": 106.32,
-   "end": 109.01,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
+   "start": 100.82,
+   "end": 104.29,
+   "text": "He looks left, he looks right, he blows. We have started.",
+   "caption": "He looks left, he looks right, he blows. We have started.",
+   "basis": "sourced"
   },
   {
    "id": "l025",
    "voice": "main",
-   "start": 112.07,
-   "end": 115.15,
-   "text": "A clever little pass inside, and Bebeto is moving.",
-   "caption": "A clever little pass inside, and Bebeto is moving.",
+   "start": 108.06,
+   "end": 111.76,
+   "text": "Mussi carries it over the halfway line, and nobody stops him.",
+   "caption": "Mussi carries it over the halfway line, and nobody stops him.",
    "basis": "simulated"
   },
   {
    "id": "l026",
    "voice": "main",
-   "start": 115.45,
-   "end": 117.96,
-   "text": "Romario down the line now, at full pace.",
-   "caption": "Romario down the line now, at full pace.",
+   "start": 112.06,
+   "end": 116.51,
+   "text": "It is a little bit in front of Roberto Baggio, and a little bit is enough.",
+   "caption": "It is a little bit in front of Roberto Baggio, and a little bit is enough.",
    "basis": "simulated"
   },
   {
    "id": "l027",
-   "voice": "main",
-   "start": 118.26,
-   "end": 121.79,
-   "text": "Cut out by Benarrivo, who has had a very tidy game so far.",
-   "caption": "Cut out by Benarrivo, who has had a very tidy game so far.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 116.81,
+   "end": 121.2,
+   "text": "When Berti has it, everybody else starts to run. That tells you something.",
+   "caption": "When Berti has it, everybody else starts to run. That tells you something.",
+   "basis": "opinion"
   },
   {
    "id": "l028",
    "voice": "main",
-   "start": 124.57,
-   "end": 128.27,
-   "text": "Massaro and Roberto Baggio, side by side, both asking for it.",
-   "caption": "Massaro and Roberto Baggio, side by side, both asking for it.",
+   "start": 123.35,
+   "end": 126.49,
+   "text": "A clever little pass inside, and Romario is moving.",
+   "caption": "A clever little pass inside, and Romario is moving.",
    "basis": "simulated"
   },
   {
    "id": "l029",
    "voice": "main",
-   "start": 128.57,
-   "end": 131.08,
-   "text": "He finds Massaro, with his back to goal.",
-   "caption": "He finds Massaro, with his back to goal.",
+   "start": 126.79,
+   "end": 128.73,
+   "text": "One pass too many from Brazil.",
+   "caption": "One pass too many from Brazil.",
    "basis": "simulated"
   },
   {
    "id": "l030",
-   "voice": "main",
-   "start": 131.38,
-   "end": 134.52,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 129.03,
+   "end": 134.18,
+   "text": "Berti is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "caption": "Berti is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "basis": "opinion"
   },
   {
    "id": "l031",
-   "voice": "main",
-   "start": 136.65,
-   "end": 140.64,
-   "text": "Mazinho goes into the book. Yellow card, number seventeen, Brazil.",
-   "caption": "Mazinho goes into the book. Yellow card, number seventeen, Brazil.",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 136.44,
+   "end": 140.84,
+   "text": "Donadoni has had plenty of the ball already. That is a good sign for Italy.",
+   "caption": "Donadoni has had plenty of the ball already. That is a good sign for Italy.",
+   "basis": "opinion"
   },
   {
    "id": "l032",
+   "voice": "main",
+   "start": 145.74,
+   "end": 150.98,
+   "text": "The referee reaches for his pocket. It is yellow, for Mazinho, number seventeen, Brazil.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Mazinho, number seventeen, Brazil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l033",
    "voice": "second",
-   "start": 140.99,
-   "end": 143.61,
+   "start": 151.33,
+   "end": 153.96,
    "text": "A foul on Berti, and we have hardly started.",
    "caption": "A foul on Berti, and we have hardly started.",
    "basis": "sourced"
   },
   {
-   "id": "l033",
-   "voice": "main",
-   "start": 146.63,
-   "end": 148.8,
-   "text": "Taffarel rolls it out to Jorginho.",
-   "caption": "Taffarel rolls it out to Jorginho.",
-   "basis": "simulated"
-  },
-  {
    "id": "l034",
    "voice": "main",
-   "start": 149.1,
-   "end": 151.39,
-   "text": "Romario holds it up, waits for help.",
-   "caption": "Romario holds it up, waits for help.",
+   "start": 157.31,
+   "end": 160.85,
+   "text": "Italy squeeze up, and Mussi wins it near the halfway line.",
+   "caption": "Italy squeeze up, and Mussi wins it near the halfway line.",
    "basis": "simulated"
   },
   {
    "id": "l035",
    "voice": "main",
-   "start": 151.69,
-   "end": 154.54,
-   "text": "Italy have everybody back. There is no way in.",
-   "caption": "Italy have everybody back. There is no way in.",
+   "start": 161.15,
+   "end": 165.02,
+   "text": "Dino Baggio goes himself, he has a lot of grass in front of him.",
+   "caption": "Dino Baggio goes himself, he has a lot of grass in front of him.",
    "basis": "simulated"
   },
   {
    "id": "l036",
-   "voice": "second",
-   "start": 154.84,
-   "end": 157.81,
-   "text": "The heat is doing as much marking as the defenders.",
-   "caption": "The heat is doing as much marking as the defenders.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 165.32,
+   "end": 168.91,
+   "text": "Taken off him by Mauro Silva, and Italy are caught upfield.",
+   "caption": "Taken off him by Mauro Silva, and Italy are caught upfield.",
+   "basis": "simulated"
   },
   {
    "id": "l037",
-   "voice": "main",
-   "start": 160.21,
-   "end": 162.73,
-   "text": "Massaro checks back onto his other foot.",
-   "caption": "Massaro checks back onto his other foot.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 169.21,
+   "end": 171.38,
+   "text": "Italy have started on the front foot.",
+   "caption": "Italy have started on the front foot.",
+   "basis": "opinion"
   },
   {
    "id": "l038",
    "voice": "main",
-   "start": 163.03,
-   "end": 165.42,
-   "text": "Roberto Baggio spins away from Aldair.",
-   "caption": "Roberto Baggio spins away from Aldair.",
+   "start": 174.23,
+   "end": 177.82,
+   "text": "Romario pulls out to the left, and Benarrivo has to follow.",
+   "caption": "Romario pulls out to the left, and Benarrivo has to follow.",
    "basis": "simulated"
   },
   {
    "id": "l039",
    "voice": "main",
-   "start": 165.72,
-   "end": 166.87,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
+   "start": 178.12,
+   "end": 181.48,
+   "text": "It drops to Benarrivo, and he puts his foot through it.",
+   "caption": "It drops to Benarrivo, and he puts his foot through it.",
    "basis": "simulated"
   },
   {
    "id": "l040",
    "voice": "second",
-   "start": 169.14,
-   "end": 172.74,
-   "text": "It is so hot down there. Every stoppage, they run for water.",
-   "caption": "It is so hot down there. Every stoppage, they run for water.",
+   "start": 181.78,
+   "end": 185.95,
+   "text": "In the seat of Arrigo Sacchi, I would be quite pleased with that shape.",
+   "caption": "In the seat of Arrigo Sacchi, I would be quite pleased with that shape.",
    "basis": "opinion"
   },
   {
    "id": "l041",
    "voice": "main",
-   "start": 173.04,
-   "end": 175.89,
-   "text": "Brazil start again from the back, with Aldair.",
-   "caption": "Brazil start again from the back, with Aldair.",
+   "start": 188.1,
+   "end": 191.81,
+   "text": "Mazinho and Donadoni both go, and Donadoni comes out with it.",
+   "caption": "Mazinho and Donadoni both go, and Donadoni comes out with it.",
    "basis": "simulated"
   },
   {
    "id": "l042",
    "voice": "main",
-   "start": 176.19,
-   "end": 178.82,
-   "text": "Not this time. Donadoni gets back in time.",
-   "caption": "Not this time. Donadoni gets back in time.",
+   "start": 192.11,
+   "end": 195.01,
+   "text": "Still Italy. Berti to Roberto Baggio, and back.",
+   "caption": "Still Italy. Berti to Roberto Baggio, and back.",
    "basis": "simulated"
   },
   {
    "id": "l043",
    "voice": "main",
-   "start": 181.4,
-   "end": 183.68,
-   "text": "Baresi looks up, and he has options.",
-   "caption": "Baresi looks up, and he has options.",
+   "start": 195.31,
+   "end": 197.94,
+   "text": "Aldair is strong, and he shepherds it out.",
+   "caption": "Aldair is strong, and he shepherds it out.",
    "basis": "simulated"
   },
   {
    "id": "l044",
-   "voice": "main",
-   "start": 183.98,
-   "end": 187.91,
-   "text": "Now the pace goes up. Albertini, Roberto Baggio, Albertini again.",
-   "caption": "Now the pace goes up. Albertini, Roberto Baggio, Albertini again.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 199.27,
+   "end": 202.25,
+   "text": "The heat is doing as much marking as the defenders.",
+   "caption": "The heat is doing as much marking as the defenders.",
+   "basis": "opinion"
   },
   {
    "id": "l045",
-   "voice": "main",
-   "start": 188.21,
-   "end": 191.07,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 205.54,
+   "end": 211.72,
+   "text": "The last time these two met at a World Cup was in nineteen eighty-two. Italy won it by three goals to two.",
+   "caption": "The last time these two met at a World Cup was in nineteen eighty-two. Italy won it by three goals to two.",
+   "basis": "sourced"
   },
   {
    "id": "l046",
    "voice": "second",
-   "start": 194.15,
-   "end": 197.75,
-   "text": "Zinho is pointing where he wants it. He is the boss in there.",
-   "caption": "Zinho is pointing where he wants it. He is the boss in there.",
+   "start": 214.32,
+   "end": 218.83,
+   "text": "They talk about forwards all week. It is the Italian midfield doing the work.",
+   "caption": "They talk about forwards all week. It is the Italian midfield doing the work.",
    "basis": "opinion"
   },
   {
    "id": "l047",
    "voice": "main",
-   "start": 198.05,
-   "end": 200.73,
-   "text": "Brazil have it, and Zinho wants it to feet.",
-   "caption": "Brazil have it, and Zinho wants it to feet.",
+   "start": 219.13,
+   "end": 221.99,
+   "text": "Branco stretches, reaches it, and keeps it in.",
+   "caption": "Branco stretches, reaches it, and keeps it in.",
    "basis": "simulated"
   },
   {
    "id": "l048",
    "voice": "main",
-   "start": 201.03,
-   "end": 203.48,
-   "text": "Maldini gets a foot in. Good defending.",
-   "caption": "Maldini gets a foot in. Good defending.",
+   "start": 222.29,
+   "end": 224.74,
+   "text": "Italy win it, and now it is their turn.",
+   "caption": "Italy win it, and now it is their turn.",
    "basis": "simulated"
   },
   {
    "id": "l049",
    "voice": "second",
-   "start": 205.01,
-   "end": 209.47,
-   "text": "Roberto Baggio is not getting much service. He may have to come and find it.",
-   "caption": "Roberto Baggio is not getting much service. He may have to come and find it.",
+   "start": 226.65,
+   "end": 230.82,
+   "text": "Massaro is pulling them all over the place, and somebody should use it.",
+   "caption": "Massaro is pulling them all over the place, and somebody should use it.",
    "basis": "opinion"
   },
   {
    "id": "l050",
    "voice": "main",
-   "start": 209.77,
-   "end": 212.51,
-   "text": "Benarrivo, on the ball, inside his own half.",
-   "caption": "Benarrivo, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l051",
-   "voice": "main",
-   "start": 212.81,
-   "end": 215.32,
-   "text": "Dunga was there again. He is everywhere.",
-   "caption": "Dunga was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l052",
-   "voice": "second",
-   "start": 217.43,
-   "end": 219.2,
-   "text": "Italy do not mind this at all.",
-   "caption": "Italy do not mind this at all.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l053",
-   "voice": "main",
-   "start": 224.04,
-   "end": 226.1,
+   "start": 233.14,
+   "end": 235.19,
    "text": "Dunga crosses, Romario heads it!",
    "caption": "Dunga crosses, Romario heads it!",
    "basis": "sourced"
   },
   {
-   "id": "l054",
+   "id": "l051",
    "voice": "main",
-   "start": 226.45,
-   "end": 227.88,
+   "start": 235.54,
+   "end": 236.98,
    "text": "Straight at Pagliuca.",
    "caption": "Straight at Pagliuca.",
    "basis": "sourced"
   },
   {
-   "id": "l055",
+   "id": "l052",
    "voice": "main",
-   "start": 230.97,
-   "end": 234.67,
-   "text": "Brazil win it in midfield, Mazinho with a good strong tackle.",
-   "caption": "Brazil win it in midfield, Mazinho with a good strong tackle.",
+   "start": 241.09,
+   "end": 243.26,
+   "text": "It breaks to Berti, and he is off.",
+   "caption": "It breaks to Berti, and he is off.",
    "basis": "simulated"
+  },
+  {
+   "id": "l053",
+   "voice": "main",
+   "start": 243.56,
+   "end": 246.92,
+   "text": "Albertini lifts it over Zinho, and Massaro is after it.",
+   "caption": "Albertini lifts it over Zinho, and Massaro is after it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l054",
+   "voice": "main",
+   "start": 247.22,
+   "end": 249.0,
+   "text": "Zinho nicks it off his toe.",
+   "caption": "Zinho nicks it off his toe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l055",
+   "voice": "second",
+   "start": 249.3,
+   "end": 253.98,
+   "text": "It is so hot down there. You run once, and you think twice about running again.",
+   "caption": "It is so hot down there. You run once, and you think twice about running again.",
+   "basis": "opinion"
   },
   {
    "id": "l056",
    "voice": "main",
-   "start": 234.97,
-   "end": 236.97,
-   "text": "Mazinho drives forward with it.",
-   "caption": "Mazinho drives forward with it.",
+   "start": 255.51,
+   "end": 258.3,
+   "text": "Taffarel, to Marcio Santos, to Mazinho. Easy.",
+   "caption": "Taffarel, to Marcio Santos, to Mazinho. Easy.",
    "basis": "simulated"
   },
   {
    "id": "l057",
    "voice": "main",
-   "start": 237.27,
-   "end": 240.35,
-   "text": "And Maldini says no thanks, and thumps it upfield.",
-   "caption": "And Maldini says no thanks, and thumps it upfield.",
+   "start": 258.6,
+   "end": 262.19,
+   "text": "There is space behind Benarrivo, and Bebeto has smelled it.",
+   "caption": "There is space behind Benarrivo, and Bebeto has smelled it.",
    "basis": "simulated"
   },
   {
    "id": "l058",
-   "voice": "second",
-   "start": 240.65,
-   "end": 244.6,
-   "text": "Romario is asking questions. Maldini does not have all the answers.",
-   "caption": "Romario is asking questions. Maldini does not have all the answers.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 262.49,
+   "end": 265.91,
+   "text": "Benarrivo makes himself big, and Brazil have to go back.",
+   "caption": "Benarrivo makes himself big, and Brazil have to go back.",
+   "basis": "simulated"
   },
   {
    "id": "l059",
-   "voice": "main",
-   "start": 246.61,
-   "end": 250.09,
-   "text": "Dino Baggio, still Dino Baggio, he will not let go of it.",
-   "caption": "Dino Baggio, still Dino Baggio, he will not let go of it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 266.21,
+   "end": 268.67,
+   "text": "In this sun, let the ball do the running.",
+   "caption": "In this sun, let the ball do the running.",
+   "basis": "opinion"
   },
   {
    "id": "l060",
    "voice": "main",
-   "start": 250.39,
-   "end": 253.92,
-   "text": "A lovely touch from Roberto Baggio, and he is facing goal.",
-   "caption": "A lovely touch from Roberto Baggio, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l061",
-   "voice": "main",
-   "start": 254.22,
-   "end": 257.36,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l062",
-   "voice": "main",
-   "start": 264.04,
-   "end": 266.1,
+   "start": 273.14,
+   "end": 275.19,
    "text": "Romario slides in Bebeto. Shoot!",
    "caption": "Romario slides in Bebeto. Shoot!",
    "basis": "sourced"
   },
   {
-   "id": "l063",
+   "id": "l061",
    "voice": "main",
-   "start": 266.45,
-   "end": 269.41,
+   "start": 275.54,
+   "end": 278.51,
    "text": "He crosses it instead, and Maldini gets it away.",
    "caption": "He crosses it instead, and Maldini gets it away.",
    "basis": "sourced"
   },
   {
-   "id": "l064",
+   "id": "l062",
    "voice": "second",
-   "start": 269.76,
-   "end": 272.73,
+   "start": 278.86,
+   "end": 281.83,
    "text": "Too kind. In front of goal you have to be selfish.",
    "caption": "Too kind. In front of goal you have to be selfish.",
    "basis": "opinion"
   },
   {
-   "id": "l065",
+   "id": "l063",
    "voice": "second",
-   "start": 275.97,
-   "end": 280.14,
-   "text": "You do not envy Puhl today. Every decision, half the ground hates him.",
-   "caption": "You do not envy Puhl today. Every decision, half the ground hates him.",
+   "start": 285.73,
+   "end": 288.99,
+   "text": "If you let Dino Baggio turn, you are running backwards.",
+   "caption": "If you let Dino Baggio turn, you are running backwards.",
    "basis": "opinion"
   },
   {
-   "id": "l066",
+   "id": "l064",
    "voice": "main",
-   "start": 283.3,
-   "end": 286.1,
+   "start": 292.4,
+   "end": 295.19,
    "text": "Massaro! He has gone past two! He is through!",
    "caption": "Massaro! He has gone past two! He is through!",
    "basis": "sourced"
   },
   {
-   "id": "l067",
+   "id": "l065",
    "voice": "main",
-   "start": 286.45,
-   "end": 288.9,
+   "start": 295.54,
+   "end": 298.0,
    "text": "Taffarel saves! The best chance so far!",
    "caption": "Taffarel saves! The best chance so far!",
    "basis": "sourced"
   },
   {
-   "id": "l068",
+   "id": "l066",
    "voice": "second",
-   "start": 293.52,
-   "end": 297.57,
-   "text": "There is a long way to go, and you can see that nobody wants to rush.",
-   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
+   "start": 301.55,
+   "end": 303.38,
+   "text": "Brazil do not mind this at all.",
+   "caption": "Brazil do not mind this at all.",
    "basis": "opinion"
+  },
+  {
+   "id": "l067",
+   "voice": "second",
+   "start": 306.28,
+   "end": 310.45,
+   "text": "Jorginho is giving Roberto Baggio two metres. I would not give him one.",
+   "caption": "Jorginho is giving Roberto Baggio two metres. I would not give him one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l068",
+   "voice": "main",
+   "start": 315.54,
+   "end": 320.67,
+   "text": "This place is famous for college football, the American kind. Today the ball is round.",
+   "caption": "This place is famous for college football, the American kind. Today the ball is round.",
+   "basis": "sourced"
   },
   {
    "id": "l069",
-   "voice": "second",
-   "start": 299.73,
-   "end": 302.13,
-   "text": "Neither side has really taken hold of it.",
-   "caption": "Neither side has really taken hold of it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l070",
    "voice": "main",
-   "start": 306.75,
-   "end": 310.74,
+   "start": 322.01,
+   "end": 326.0,
    "text": "A change for Brazil. Number fourteen, Cafu, comes on for Jorginho.",
    "caption": "A change for Brazil. Number fourteen, Cafu, comes on for Jorginho.",
    "basis": "sourced"
   },
   {
+   "id": "l070",
+   "voice": "main",
+   "start": 329.19,
+   "end": 331.19,
+   "text": "Berti drops deep to collect it.",
+   "caption": "Berti drops deep to collect it.",
+   "basis": "simulated"
+  },
+  {
    "id": "l071",
    "voice": "main",
-   "start": 314.05,
-   "end": 316.67,
-   "text": "Zinho to Mauro Silva, and out to the wing.",
-   "caption": "Zinho to Mauro Silva, and out to the wing.",
+   "start": 331.49,
+   "end": 334.06,
+   "text": "Roberto Baggio takes it on the half turn.",
+   "caption": "Roberto Baggio takes it on the half turn.",
    "basis": "simulated"
   },
   {
    "id": "l072",
    "voice": "main",
-   "start": 316.97,
-   "end": 319.54,
-   "text": "Wide now, to Bebeto, and he has got room.",
-   "caption": "Wide now, to Bebeto, and he has got room.",
+   "start": 334.36,
+   "end": 336.64,
+   "text": "Cafu is not a man to get past twice.",
+   "caption": "Cafu is not a man to get past twice.",
    "basis": "simulated"
   },
   {
    "id": "l073",
    "voice": "main",
-   "start": 319.84,
-   "end": 322.29,
-   "text": "Italy win it, and now it is their turn.",
-   "caption": "Italy win it, and now it is their turn.",
+   "start": 339.04,
+   "end": 341.61,
+   "text": "Aldair, on the ball, inside his own half.",
+   "caption": "Aldair, on the ball, inside his own half.",
    "basis": "simulated"
   },
   {
    "id": "l074",
    "voice": "main",
-   "start": 324.48,
-   "end": 327.16,
-   "text": "Maldini chests it down and plays it simple.",
-   "caption": "Maldini chests it down and plays it simple.",
+   "start": 341.91,
+   "end": 344.43,
+   "text": "Here is Romario, coming in off the wing.",
+   "caption": "Here is Romario, coming in off the wing.",
    "basis": "simulated"
   },
   {
    "id": "l075",
    "voice": "main",
-   "start": 327.46,
-   "end": 331.28,
-   "text": "Roberto Baggio pulls out to the left, and Branco has to follow.",
-   "caption": "Roberto Baggio pulls out to the left, and Branco has to follow.",
+   "start": 344.73,
+   "end": 349.17,
+   "text": "Bebeto is on his own in there, and three Italian shirts come away with it.",
+   "caption": "Bebeto is on his own in there, and three Italian shirts come away with it.",
    "basis": "simulated"
   },
   {
    "id": "l076",
-   "voice": "main",
-   "start": 331.58,
-   "end": 334.72,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 349.47,
+   "end": 351.75,
+   "text": "All those forwards, and still nothing.",
+   "caption": "All those forwards, and still nothing.",
+   "basis": "opinion"
   },
   {
    "id": "l077",
    "voice": "second",
-   "start": 335.02,
-   "end": 336.67,
-   "text": "It is still finely balanced.",
-   "caption": "It is still finely balanced.",
+   "start": 353.05,
+   "end": 355.74,
+   "text": "Mussi and Baresi have hardly put a foot wrong.",
+   "caption": "Mussi and Baresi have hardly put a foot wrong.",
    "basis": "opinion"
   },
   {
    "id": "l078",
-   "voice": "main",
-   "start": 339.06,
-   "end": 340.89,
-   "text": "Cafu heads it down to Dunga.",
-   "caption": "Cafu heads it down to Dunga.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 357.62,
+   "end": 360.02,
+   "text": "You lose kilos in heat like this. Kilos.",
+   "caption": "You lose kilos in heat like this. Kilos.",
+   "basis": "opinion"
   },
   {
    "id": "l079",
-   "voice": "main",
-   "start": 341.19,
-   "end": 343.59,
-   "text": "Dunga looks for the gap. Is there one?",
-   "caption": "Dunga looks for the gap. Is there one?",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 362.5,
+   "end": 365.13,
+   "text": "Italy are getting closer together. It helps.",
+   "caption": "Italy are getting closer together. It helps.",
+   "basis": "opinion"
   },
   {
    "id": "l080",
    "voice": "main",
-   "start": 343.89,
-   "end": 347.14,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
+   "start": 367.96,
+   "end": 371.04,
+   "text": "Berti plays it round the corner to Roberto Baggio.",
+   "caption": "Berti plays it round the corner to Roberto Baggio.",
    "basis": "simulated"
   },
   {
    "id": "l081",
-   "voice": "second",
-   "start": 347.44,
-   "end": 351.44,
-   "text": "Simple football is the hardest football. Mazinho makes it look easy.",
-   "caption": "Simple football is the hardest football. Mazinho makes it look easy.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 371.34,
+   "end": 374.25,
+   "text": "It bounces up off his shin, and Dunga is on it.",
+   "caption": "It bounces up off his shin, and Dunga is on it.",
+   "basis": "simulated"
   },
   {
    "id": "l082",
    "voice": "second",
-   "start": 353.07,
-   "end": 355.36,
-   "text": "Nobody wants to make the first mistake.",
-   "caption": "Nobody wants to make the first mistake.",
+   "start": 374.55,
+   "end": 379.29,
+   "text": "The Rose Bowl. If you play here on a day like this, you tell your grandchildren.",
+   "caption": "The Rose Bowl. If you play here on a day like this, you tell your grandchildren.",
    "basis": "opinion"
   },
   {
    "id": "l083",
-   "voice": "main",
-   "start": 356.73,
-   "end": 359.07,
-   "text": "Dino Baggio drops deep to collect it.",
-   "caption": "Dino Baggio drops deep to collect it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 385.54,
+   "end": 390.12,
+   "text": "Sweden were the last team to try to stop Brazil. They lost by one goal to nil.",
+   "caption": "Sweden were the last team to try to stop Brazil. They lost by one goal to nil.",
+   "basis": "sourced"
   },
   {
    "id": "l084",
    "voice": "main",
-   "start": 359.37,
-   "end": 363.3,
-   "text": "It comes to Roberto Baggio, number ten, and he has a man to beat.",
-   "caption": "It comes to Roberto Baggio, number ten, and he has a man to beat.",
+   "start": 392.65,
+   "end": 395.5,
+   "text": "Taffarel drops it on the toe of Zinho. Lovely.",
+   "caption": "Taffarel drops it on the toe of Zinho. Lovely.",
    "basis": "simulated"
   },
   {
    "id": "l085",
    "voice": "main",
-   "start": 363.6,
-   "end": 366.86,
-   "text": "Marcio Santos slides, and he takes the ball, cleanly.",
-   "caption": "Marcio Santos slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l086",
-   "voice": "second",
-   "start": 369.77,
-   "end": 372.8,
-   "text": "Maldini against Bebeto. I could watch that all day.",
-   "caption": "Maldini against Bebeto. I could watch that all day.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l087",
-   "voice": "main",
-   "start": 373.1,
-   "end": 375.9,
-   "text": "Loose ball, and it is Mazinho who gets there.",
-   "caption": "Loose ball, and it is Mazinho who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l088",
-   "voice": "main",
-   "start": 376.2,
-   "end": 380.3,
-   "text": "He cannot find a way through, and Brazil turn round and start again.",
-   "caption": "He cannot find a way through, and Brazil turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l089",
-   "voice": "main",
-   "start": 382.01,
-   "end": 385.31,
-   "text": "A long throw from Pagliuca, and Albertini is on to it.",
-   "caption": "A long throw from Pagliuca, and Albertini is on to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l090",
-   "voice": "main",
-   "start": 385.61,
-   "end": 388.52,
-   "text": "Albertini plays it round the corner to Massaro.",
-   "caption": "Albertini plays it round the corner to Massaro.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l091",
-   "voice": "main",
-   "start": 388.82,
-   "end": 390.88,
-   "text": "And Zinho tracks back to win it.",
-   "caption": "And Zinho tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l092",
-   "voice": "main",
-   "start": 396.45,
-   "end": 400.49,
-   "text": "Baggio has scored five of Italy's last six goals. Think about that.",
-   "caption": "Baggio has scored five of Italy's last six goals. Think about that.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l093",
-   "voice": "main",
-   "start": 403.73,
-   "end": 405.79,
-   "text": "Now Brazil build, through Dunga.",
-   "caption": "Now Brazil build, through Dunga.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l094",
-   "voice": "main",
-   "start": 406.09,
-   "end": 408.94,
-   "text": "Bebeto drifts inside and nobody goes with him.",
-   "caption": "Bebeto drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l095",
-   "voice": "main",
-   "start": 409.24,
-   "end": 411.92,
-   "text": "Maldini is strong, and he shepherds it out.",
-   "caption": "Maldini is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l096",
-   "voice": "second",
-   "start": 413.28,
-   "end": 417.34,
-   "text": "Aldair has read everything so far. It is like he has seen the script.",
-   "caption": "Aldair has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l097",
-   "voice": "second",
-   "start": 419.35,
-   "end": 422.03,
-   "text": "I love that. Head up, no panic, right pass.",
-   "caption": "I love that. Head up, no panic, right pass.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l098",
-   "voice": "second",
-   "start": 423.59,
-   "end": 427.01,
-   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l099",
-   "voice": "main",
-   "start": 427.31,
-   "end": 429.54,
-   "text": "Maldini plays it short to Donadoni.",
-   "caption": "Maldini plays it short to Donadoni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l100",
-   "voice": "main",
-   "start": 429.84,
-   "end": 431.73,
-   "text": "Mazinho nicks it off his toe.",
-   "caption": "Mazinho nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l101",
-   "voice": "second",
-   "start": 433.87,
-   "end": 438.04,
-   "text": "You want Romario running at people, not standing with his back to goal.",
-   "caption": "You want Romario running at people, not standing with his back to goal.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l102",
-   "voice": "second",
-   "start": 440.88,
-   "end": 445.11,
-   "text": "Taffarel is shouting at his defenders. I think I know what he is saying.",
-   "caption": "Taffarel is shouting at his defenders. I think I know what he is saying.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l103",
-   "voice": "main",
-   "start": 446.75,
-   "end": 450.45,
-   "text": "A change for Italy. Number two, Apolloni, comes on for Mussi.",
-   "caption": "A change for Italy. Number two, Apolloni, comes on for Mussi.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l104",
-   "voice": "main",
-   "start": 453.95,
-   "end": 457.59,
-   "text": "On the ball now, Marcio Santos, number fifteen, in no hurry.",
-   "caption": "On the ball now, Marcio Santos, number fifteen, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 457.89,
-   "end": 460.35,
-   "text": "He runs into a crowd of Italian shirts.",
-   "caption": "He runs into a crowd of Italian shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l106",
-   "voice": "second",
-   "start": 460.65,
-   "end": 462.59,
-   "text": "It is a game of small spaces now.",
-   "caption": "It is a game of small spaces now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l107",
-   "voice": "main",
-   "start": 465.64,
-   "end": 468.55,
-   "text": "Back to Albertini, and he tries the other side.",
-   "caption": "Back to Albertini, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 468.85,
-   "end": 472.05,
-   "text": "Roberto Baggio comes short, lays it off to Donadoni.",
-   "caption": "Roberto Baggio comes short, lays it off to Donadoni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
-   "voice": "main",
-   "start": 472.35,
-   "end": 474.46,
-   "text": "But Aldair reads it and steps in.",
-   "caption": "But Aldair reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l110",
-   "voice": "main",
-   "start": 477.5,
-   "end": 480.18,
-   "text": "Branco brings it out of defence for Brazil.",
-   "caption": "Branco brings it out of defence for Brazil.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l111",
-   "voice": "main",
-   "start": 480.48,
-   "end": 483.5,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l112",
-   "voice": "second",
-   "start": 483.8,
-   "end": 486.6,
-   "text": "Puhl is letting the game flow, and I like that.",
-   "caption": "Puhl is letting the game flow, and I like that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l113",
-   "voice": "second",
-   "start": 488.85,
-   "end": 492.44,
-   "text": "That is a tired pass. They all count, though, tired or not.",
-   "caption": "That is a tired pass. They all count, though, tired or not.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l114",
-   "voice": "main",
-   "start": 492.74,
-   "end": 495.6,
-   "text": "Won back by Albertini, and Italy can go again.",
-   "caption": "Won back by Albertini, and Italy can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l115",
-   "voice": "main",
-   "start": 495.9,
-   "end": 497.22,
-   "text": "Cafu heads it away.",
-   "caption": "Cafu heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l116",
-   "voice": "second",
-   "start": 499.63,
-   "end": 503.46,
-   "text": "I would try one from distance, just to make the goalkeeper think.",
-   "caption": "I would try one from distance, just to make the goalkeeper think.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l117",
-   "voice": "main",
-   "start": 506.65,
-   "end": 511.54,
-   "text": "The referee reaches for his pocket. It is yellow, for Apolloni, number two, Italy.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Apolloni, number two, Italy.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l118",
-   "voice": "second",
-   "start": 511.89,
-   "end": 513.32,
-   "text": "He brought down Romario.",
-   "caption": "He brought down Romario.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l119",
-   "voice": "main",
-   "start": 516.65,
-   "end": 520.52,
-   "text": "Albertini goes into the book. Yellow card, number eleven, Italy.",
-   "caption": "Albertini goes into the book. Yellow card, number eleven, Italy.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l120",
-   "voice": "second",
-   "start": 520.87,
-   "end": 524.13,
-   "text": "He would not go back the full distance at the free kick.",
-   "caption": "He would not go back the full distance at the free kick.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l121",
-   "voice": "second",
-   "start": 527.04,
-   "end": 531.83,
-   "text": "There is a little bit of needle between Bebeto and Maldini. Nothing serious. Yet.",
-   "caption": "There is a little bit of needle between Bebeto and Maldini. Nothing serious. Yet.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l122",
-   "voice": "main",
-   "start": 533.02,
-   "end": 536.1,
-   "text": "Branco, the free kick. He hits these like a truck.",
-   "caption": "Branco, the free kick. He hits these like a truck.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l123",
-   "voice": "main",
-   "start": 536.45,
-   "end": 537.94,
-   "text": "Pagliuca is behind it.",
-   "caption": "Pagliuca is behind it.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l124",
-   "voice": "main",
-   "start": 542.15,
-   "end": 545.91,
-   "text": "Aldair carries it over the halfway line, and nobody stops him.",
-   "caption": "Aldair carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l125",
-   "voice": "main",
-   "start": 546.21,
-   "end": 548.16,
-   "text": "Ball over the top for Romario.",
-   "caption": "Ball over the top for Romario.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l126",
-   "voice": "main",
-   "start": 548.46,
-   "end": 551.71,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l127",
-   "voice": "second",
-   "start": 552.01,
-   "end": 555.89,
-   "text": "Carlos Alberto Parreira has picked this team to attack. So attack.",
-   "caption": "Carlos Alberto Parreira has picked this team to attack. So attack.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l128",
-   "voice": "second",
-   "start": 558.47,
-   "end": 561.9,
-   "text": "The midfield is where this will be decided. It usually is.",
-   "caption": "The midfield is where this will be decided. It usually is.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l129",
-   "voice": "main",
-   "start": 566.75,
-   "end": 570.05,
-   "text": "The whistle goes for half-time. Brazil nil, Italy nil.",
-   "caption": "The whistle goes for half-time. Brazil nil, Italy nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l130",
-   "voice": "second",
-   "start": 570.4,
-   "end": 574.23,
-   "text": "No goals, and the shade is the most popular place in the stadium.",
-   "caption": "No goals, and the shade is the most popular place in the stadium.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l131",
-   "voice": "main",
-   "start": 575.78,
-   "end": 578.07,
-   "text": "The teams are back out. Second half.",
-   "caption": "The teams are back out. Second half.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l132",
-   "voice": "main",
-   "start": 580.42,
-   "end": 583.1,
-   "text": "Pagliuca takes his time, then finds Baresi.",
-   "caption": "Pagliuca takes his time, then finds Baresi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 583.4,
-   "end": 587.05,
-   "text": "Marcio Santos stays on his feet, and that is why he wins it.",
-   "caption": "Marcio Santos stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l134",
-   "voice": "second",
-   "start": 587.35,
-   "end": 589.12,
-   "text": "Every tackle gets a cheer now.",
-   "caption": "Every tackle gets a cheer now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l135",
-   "voice": "main",
-   "start": 592.22,
-   "end": 595.07,
-   "text": "A simple ball from Marcio Santos into Mazinho.",
-   "caption": "A simple ball from Marcio Santos into Mazinho.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l136",
-   "voice": "main",
-   "start": 595.37,
-   "end": 598.16,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l137",
-   "voice": "second",
-   "start": 598.46,
-   "end": 603.44,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Berti working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Berti working.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l138",
-   "voice": "main",
-   "start": 606.2,
-   "end": 608.6,
-   "text": "One-two between Albertini and Massaro.",
-   "caption": "One-two between Albertini and Massaro.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l139",
-   "voice": "main",
-   "start": 608.9,
-   "end": 612.04,
-   "text": "And there is Massaro, number nineteen, on the move.",
-   "caption": "And there is Massaro, number nineteen, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l140",
-   "voice": "main",
-   "start": 612.34,
-   "end": 615.19,
-   "text": "He waits too long, and Aldair closes the door.",
-   "caption": "He waits too long, and Aldair closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l141",
-   "voice": "second",
-   "start": 617.44,
-   "end": 620.92,
-   "text": "They need one pass, just one, between those two defenders.",
-   "caption": "They need one pass, just one, between those two defenders.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l142",
-   "voice": "main",
-   "start": 622.65,
-   "end": 625.1,
-   "text": "Here come Brazil. Dunga leads them out.",
-   "caption": "Here come Brazil. Dunga leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 625.4,
-   "end": 627.06,
-   "text": "Romario takes on Maldini.",
-   "caption": "Romario takes on Maldini.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l144",
-   "voice": "main",
-   "start": 627.36,
-   "end": 630.33,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l145",
-   "voice": "second",
-   "start": 630.63,
-   "end": 632.51,
-   "text": "Brazil have found a rhythm here.",
-   "caption": "Brazil have found a rhythm here.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l146",
-   "voice": "second",
-   "start": 634.43,
-   "end": 639.69,
-   "text": "Mazinho is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Mazinho is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l147",
-   "voice": "second",
-   "start": 641.65,
-   "end": 645.99,
-   "text": "Nice and calm from Pagliuca. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Pagliuca. A nervous goalkeeper makes a nervous defence.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l148",
-   "voice": "main",
-   "start": 646.93,
-   "end": 648.37,
-   "text": "Cafu fires it across!",
-   "caption": "Cafu fires it across!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l149",
-   "voice": "main",
-   "start": 648.72,
-   "end": 652.25,
-   "text": "All the way across the face of the goal, and nobody there.",
-   "caption": "All the way across the face of the goal, and nobody there.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l150",
-   "voice": "main",
-   "start": 656.04,
-   "end": 659.51,
-   "text": "Pagliuca goes long this time, looking for Roberto Baggio.",
-   "caption": "Pagliuca goes long this time, looking for Roberto Baggio.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l151",
-   "voice": "main",
-   "start": 659.81,
-   "end": 662.5,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l152",
-   "voice": "second",
-   "start": 662.8,
-   "end": 666.97,
-   "text": "They are doubling up on Massaro every time he gets it. That is respect.",
-   "caption": "They are doubling up on Massaro every time he gets it. That is respect.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l153",
-   "voice": "second",
-   "start": 668.58,
-   "end": 673.38,
-   "text": "They are going to have to go round Italy, because they are not going through them.",
-   "caption": "They are going to have to go round Italy, because they are not going through them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 675.72,
-   "end": 679.88,
-   "text": "Mazinho and Mauro Silva, the two of them, passing it round Albertini.",
-   "caption": "Mazinho and Mauro Silva, the two of them, passing it round Albertini.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 680.18,
-   "end": 682.92,
-   "text": "He slides it into Bebeto, between the lines.",
-   "caption": "He slides it into Bebeto, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l156",
-   "voice": "main",
-   "start": 683.22,
-   "end": 686.35,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l157",
-   "voice": "main",
-   "start": 688.06,
-   "end": 691.31,
-   "text": "Italy keep it. Maldini, Dino Baggio, back to Maldini.",
-   "caption": "Italy keep it. Maldini, Dino Baggio, back to Maldini.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l158",
-   "voice": "main",
-   "start": 691.61,
-   "end": 693.61,
-   "text": "Dino Baggio floats one forward.",
-   "caption": "Dino Baggio floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l159",
-   "voice": "main",
-   "start": 693.91,
-   "end": 697.33,
-   "text": "And Marcio Santos says no thanks, and thumps it upfield.",
-   "caption": "And Marcio Santos says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l160",
-   "voice": "second",
-   "start": 698.89,
-   "end": 702.14,
-   "text": "Roberto Baggio is on his own up there. He looks lonely.",
-   "caption": "Roberto Baggio is on his own up there. He looks lonely.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l161",
-   "voice": "main",
-   "start": 702.44,
-   "end": 705.3,
-   "text": "Dunga, number eight, wants it, and he gets it.",
-   "caption": "Dunga, number eight, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 705.6,
-   "end": 708.05,
-   "text": "Maldini gets a foot in. Good defending.",
-   "caption": "Maldini gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l163",
-   "voice": "main",
-   "start": 709.91,
-   "end": 712.7,
-   "text": "Quick feet from Massaro, he skips past Dunga.",
-   "caption": "Quick feet from Massaro, he skips past Dunga.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l164",
-   "voice": "main",
-   "start": 713.0,
-   "end": 716.31,
-   "text": "Dino Baggio switches it, all the way across the pitch.",
-   "caption": "Dino Baggio switches it, all the way across the pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l165",
-   "voice": "main",
-   "start": 716.61,
-   "end": 719.52,
-   "text": "Brazil have everybody back. There is no way in.",
-   "caption": "Brazil have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l166",
-   "voice": "main",
-   "start": 721.99,
-   "end": 725.47,
-   "text": "Brazil on the ball. Zinho is the one who makes them tick.",
-   "caption": "Brazil on the ball. Zinho is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l167",
-   "voice": "main",
-   "start": 725.77,
-   "end": 728.22,
-   "text": "He finds Bebeto, with his back to goal.",
-   "caption": "He finds Bebeto, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 728.52,
-   "end": 732.06,
-   "text": "Cut out by Benarrivo, who has had a very tidy game so far.",
-   "caption": "Cut out by Benarrivo, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l169",
-   "voice": "second",
-   "start": 734.75,
-   "end": 738.06,
-   "text": "Puhl has a word with both captains. Calm down, he says.",
-   "caption": "Puhl has a word with both captains. Calm down, he says.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l170",
-   "voice": "main",
-   "start": 738.36,
-   "end": 741.32,
-   "text": "A throw-in to Italy, taken quickly by Benarrivo.",
-   "caption": "A throw-in to Italy, taken quickly by Benarrivo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l171",
-   "voice": "main",
-   "start": 741.62,
-   "end": 744.19,
-   "text": "Not this time. Mazinho gets back in time.",
-   "caption": "Not this time. Mazinho gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l172",
-   "voice": "main",
-   "start": 746.2,
-   "end": 748.37,
-   "text": "Roberto Baggio is running at them!",
-   "caption": "Roberto Baggio is running at them!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l173",
-   "voice": "main",
-   "start": 748.72,
-   "end": 751.46,
-   "text": "Marcio Santos gets a foot in! Superb tackle!",
-   "caption": "Marcio Santos gets a foot in! Superb tackle!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l174",
-   "voice": "second",
-   "start": 754.11,
-   "end": 756.05,
-   "text": "Mazinho has hardly wasted a ball.",
-   "caption": "Mazinho has hardly wasted a ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l175",
-   "voice": "main",
-   "start": 756.35,
-   "end": 759.09,
-   "text": "Dunga asks for it, and Cafu gives it to him.",
-   "caption": "Dunga asks for it, and Cafu gives it to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 759.39,
-   "end": 762.53,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l177",
-   "voice": "main",
-   "start": 764.17,
-   "end": 767.19,
-   "text": "Albertini turns on the ball, that is nicely done.",
-   "caption": "Albertini turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l178",
-   "voice": "main",
-   "start": 767.49,
-   "end": 769.77,
-   "text": "Massaro holds it up, waits for help.",
-   "caption": "Massaro holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l179",
-   "voice": "main",
-   "start": 770.07,
-   "end": 772.59,
-   "text": "Zinho was there again. He is everywhere.",
-   "caption": "Zinho was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l180",
-   "voice": "main",
-   "start": 775.47,
-   "end": 778.27,
-   "text": "Albertini gives it away, straight to Mazinho.",
-   "caption": "Albertini gives it away, straight to Mazinho.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 778.57,
-   "end": 781.42,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l182",
-   "voice": "second",
-   "start": 781.72,
-   "end": 786.06,
-   "text": "Arrigo Sacchi will be happy with that shape. It is exactly what he wanted.",
-   "caption": "Arrigo Sacchi will be happy with that shape. It is exactly what he wanted.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l183",
-   "voice": "main",
-   "start": 787.44,
-   "end": 790.8,
-   "text": "Maldini steps in front of Romario and takes it off him.",
-   "caption": "Maldini steps in front of Romario and takes it off him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l184",
-   "voice": "main",
-   "start": 791.1,
-   "end": 794.92,
-   "text": "Roberto Baggio pulls out to the left, and Branco has to follow.",
-   "caption": "Roberto Baggio pulls out to the left, and Branco has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l185",
-   "voice": "main",
-   "start": 795.22,
-   "end": 796.37,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l186",
-   "voice": "second",
-   "start": 796.67,
-   "end": 799.64,
-   "text": "It is all very neat. Now somebody has to be brave.",
-   "caption": "It is all very neat. Now somebody has to be brave.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l187",
-   "voice": "main",
-   "start": 801.5,
-   "end": 803.96,
-   "text": "Cafu to Marcio Santos, no hurry at all.",
-   "caption": "Cafu to Marcio Santos, no hurry at all.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l188",
-   "voice": "main",
-   "start": 804.26,
-   "end": 807.05,
-   "text": "Zinho, still Zinho, he will not let go of it.",
-   "caption": "Zinho, still Zinho, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 807.35,
-   "end": 810.6,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l190",
-   "voice": "second",
-   "start": 810.9,
-   "end": 815.13,
-   "text": "The distances are too big. Zinho and Romario are in different postcodes.",
-   "caption": "The distances are too big. Zinho and Romario are in different postcodes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l191",
-   "voice": "main",
-   "start": 817.16,
-   "end": 819.96,
-   "text": "Dino Baggio picks it up in the centre circle.",
-   "caption": "Dino Baggio picks it up in the centre circle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l192",
-   "voice": "main",
-   "start": 820.26,
-   "end": 822.77,
-   "text": "Massaro checks back onto his other foot.",
-   "caption": "Massaro checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l193",
-   "voice": "main",
-   "start": 823.07,
-   "end": 827.12,
-   "text": "He cannot find a way through, and Italy turn round and start again.",
-   "caption": "He cannot find a way through, and Italy turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l194",
-   "voice": "main",
-   "start": 828.96,
-   "end": 830.96,
-   "text": "Zinho drops deep to collect it.",
-   "caption": "Zinho drops deep to collect it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l195",
-   "voice": "main",
-   "start": 831.26,
-   "end": 834.39,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l196",
-   "voice": "second",
-   "start": 834.69,
-   "end": 838.58,
-   "text": "Romario has gone quiet. That worries me more than when he is loud.",
-   "caption": "Romario has gone quiet. That worries me more than when he is loud.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l197",
-   "voice": "main",
-   "start": 840.87,
-   "end": 843.89,
-   "text": "Wide now, to Roberto Baggio, and he has got room.",
-   "caption": "Wide now, to Roberto Baggio, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l198",
-   "voice": "main",
-   "start": 844.19,
-   "end": 847.1,
-   "text": "Roberto Baggio down the line now, at full pace.",
-   "caption": "Roberto Baggio down the line now, at full pace.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l199",
-   "voice": "main",
-   "start": 847.4,
-   "end": 849.46,
-   "text": "And Zinho tracks back to win it.",
-   "caption": "And Zinho tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l200",
-   "voice": "main",
-   "start": 851.54,
-   "end": 854.0,
-   "text": "Cafu, on the ball, inside his own half.",
-   "caption": "Cafu, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l201",
-   "voice": "main",
-   "start": 854.3,
-   "end": 858.17,
-   "text": "Mauro Silva goes himself, he has a lot of grass in front of him.",
-   "caption": "Mauro Silva goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l202",
-   "voice": "main",
-   "start": 858.47,
-   "end": 861.44,
-   "text": "Apolloni slides, and he takes the ball, cleanly.",
-   "caption": "Apolloni slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l203",
-   "voice": "second",
-   "start": 861.74,
-   "end": 864.65,
-   "text": "Legs are heavy, and the pitch looks twice as big.",
-   "caption": "Legs are heavy, and the pitch looks twice as big.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l204",
-   "voice": "second",
-   "start": 867.67,
-   "end": 870.53,
-   "text": "Nobody wants to be the man who makes the mistake.",
-   "caption": "Nobody wants to be the man who makes the mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l205",
-   "voice": "main",
-   "start": 876.25,
-   "end": 878.37,
-   "text": "Mauro Silva, from a long way out!",
-   "caption": "Mauro Silva, from a long way out!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l206",
-   "voice": "main",
-   "start": 878.72,
-   "end": 881.8,
-   "text": "Through his hands! Onto the post! And back to him!",
-   "caption": "Through his hands! Onto the post! And back to him!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l207",
-   "voice": "second",
-   "start": 882.15,
-   "end": 886.83,
-   "text": "Pagliuca is kissing the post! He is actually kissing it! I would buy it dinner.",
-   "caption": "Pagliuca is kissing the post! He is actually kissing it! I would buy it dinner.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l208",
-   "voice": "main",
-   "start": 889.9,
-   "end": 892.59,
-   "text": "Loose ball, and it is Berti who gets there.",
-   "caption": "Loose ball, and it is Berti who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l209",
-   "voice": "main",
-   "start": 892.89,
-   "end": 896.65,
-   "text": "Now the pace goes up. Dino Baggio, Massaro, Dino Baggio again.",
-   "caption": "Now the pace goes up. Dino Baggio, Massaro, Dino Baggio again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l210",
-   "voice": "main",
-   "start": 896.95,
-   "end": 898.84,
-   "text": "Mazinho nicks it off his toe.",
-   "caption": "Mazinho nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l211",
-   "voice": "second",
-   "start": 899.14,
-   "end": 902.51,
-   "text": "You have to move the ball quicker than that at this level.",
-   "caption": "You have to move the ball quicker than that at this level.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l212",
-   "voice": "main",
-   "start": 905.5,
-   "end": 908.92,
-   "text": "A long throw from Taffarel, and Mauro Silva is on to it.",
-   "caption": "A long throw from Taffarel, and Mauro Silva is on to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l213",
-   "voice": "main",
-   "start": 909.22,
-   "end": 911.91,
-   "text": "Maldini is strong, and he shepherds it out.",
-   "caption": "Maldini is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l214",
-   "voice": "second",
-   "start": 912.21,
-   "end": 916.72,
-   "text": "I like how Mauro Silva always knows where he is going before the ball arrives.",
-   "caption": "I like how Mauro Silva always knows where he is going before the ball arrives.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l215",
-   "voice": "main",
-   "start": 919.45,
-   "end": 921.62,
-   "text": "Pagliuca rolls it out to Apolloni.",
-   "caption": "Pagliuca rolls it out to Apolloni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l216",
-   "voice": "main",
-   "start": 921.92,
-   "end": 924.95,
-   "text": "Back to Dino Baggio, and he tries the other side.",
-   "caption": "Back to Dino Baggio, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l217",
-   "voice": "main",
-   "start": 925.25,
-   "end": 927.82,
-   "text": "He runs into a crowd of Brazilian shirts.",
-   "caption": "He runs into a crowd of Brazilian shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l218",
-   "voice": "main",
-   "start": 930.61,
-   "end": 934.2,
+   "start": 395.8,
+   "end": 399.39,
    "text": "It comes to Bebeto, number seven, and he has a man to beat.",
    "caption": "It comes to Bebeto, number seven, and he has a man to beat.",
    "basis": "simulated"
   },
   {
+   "id": "l086",
+   "voice": "main",
+   "start": 399.69,
+   "end": 402.88,
+   "text": "Well held up by Benarrivo, until his friends arrive.",
+   "caption": "Well held up by Benarrivo, until his friends arrive.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l087",
+   "voice": "main",
+   "start": 405.54,
+   "end": 409.59,
+   "text": "Baggio has scored five of Italy's last six goals. Think about that.",
+   "caption": "Baggio has scored five of Italy's last six goals. Think about that.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l088",
+   "voice": "main",
+   "start": 412.63,
+   "end": 415.54,
+   "text": "Albertini carries it at Dunga, straight at him.",
+   "caption": "Albertini carries it at Dunga, straight at him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l089",
+   "voice": "main",
+   "start": 415.84,
+   "end": 419.09,
+   "text": "Cut out by Cafu, who has had a very tidy game so far.",
+   "caption": "Cut out by Cafu, who has had a very tidy game so far.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l090",
+   "voice": "second",
+   "start": 419.39,
+   "end": 423.5,
+   "text": "Pagliuca is a long way off his line. I hope he knows what he is doing.",
+   "caption": "Pagliuca is a long way off his line. I hope he knows what he is doing.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l091",
+   "voice": "second",
+   "start": 424.81,
+   "end": 428.64,
+   "text": "I would try one from distance, just to make the goalkeeper think.",
+   "caption": "I would try one from distance, just to make the goalkeeper think.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l092",
+   "voice": "main",
+   "start": 430.82,
+   "end": 433.27,
+   "text": "Zinho comes all the way back to get it.",
+   "caption": "Zinho comes all the way back to get it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l093",
+   "voice": "main",
+   "start": 433.57,
+   "end": 436.65,
+   "text": "And that is the end of that. Maldini, up and away.",
+   "caption": "And that is the end of that. Maldini, up and away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l094",
+   "voice": "second",
+   "start": 436.95,
+   "end": 441.07,
+   "text": "It is not that they are playing badly. The defenders are playing well.",
+   "caption": "It is not that they are playing badly. The defenders are playing well.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l095",
+   "voice": "second",
+   "start": 442.77,
+   "end": 445.52,
+   "text": "Brazil defend as if every ball is the last one.",
+   "caption": "Brazil defend as if every ball is the last one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l096",
+   "voice": "second",
+   "start": 447.62,
+   "end": 451.51,
+   "text": "You need one player who is not nervous. For Italy it is Albertini.",
+   "caption": "You need one player who is not nervous. For Italy it is Albertini.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l097",
+   "voice": "main",
+   "start": 455.84,
+   "end": 459.55,
+   "text": "A change for Italy. Number two, Apolloni, comes on for Mussi.",
+   "caption": "A change for Italy. Number two, Apolloni, comes on for Mussi.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l098",
+   "voice": "main",
+   "start": 463.04,
+   "end": 467.54,
+   "text": "Roberto Baggio leaves it for Massaro. They did not even look at each other.",
+   "caption": "Roberto Baggio leaves it for Massaro. They did not even look at each other.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l099",
+   "voice": "main",
+   "start": 467.84,
+   "end": 470.58,
+   "text": "Cafu slides, and he takes the ball, cleanly.",
+   "caption": "Cafu slides, and he takes the ball, cleanly.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l100",
+   "voice": "second",
+   "start": 470.88,
+   "end": 474.88,
+   "text": "When Italy lose it, count how many run back. That is the real test.",
+   "caption": "When Italy lose it, count how many run back. That is the real test.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l101",
+   "voice": "second",
+   "start": 477.97,
+   "end": 482.48,
+   "text": "There, see that? Dino Baggio lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Dino Baggio lets him have the ball and takes away the pass.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l102",
+   "voice": "main",
+   "start": 485.52,
+   "end": 488.32,
+   "text": "Dunga turns on the ball, that is nicely done.",
+   "caption": "Dunga turns on the ball, that is nicely done.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l103",
+   "voice": "main",
+   "start": 488.62,
+   "end": 491.36,
+   "text": "Quick, quick, quick. Dunga, Bebeto, Romario.",
+   "caption": "Quick, quick, quick. Dunga, Bebeto, Romario.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l104",
+   "voice": "main",
+   "start": 491.66,
+   "end": 493.2,
+   "text": "Apolloni heads it away.",
+   "caption": "Apolloni heads it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l105",
+   "voice": "main",
+   "start": 495.54,
+   "end": 502.09,
+   "text": "Italy lost their first match here, to the Republic of Ireland, by one goal to nil. And look where they are now.",
+   "caption": "Italy lost their first match here, to the Republic of Ireland, by one goal to nil. And look where they are now.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l106",
+   "voice": "second",
+   "start": 505.22,
+   "end": 508.02,
+   "text": "Bebeto is on his own up there. He looks lonely.",
+   "caption": "Bebeto is on his own up there. He looks lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l107",
+   "voice": "main",
+   "start": 508.32,
+   "end": 511.63,
+   "text": "A long throw from Pagliuca, and Albertini is on to it.",
+   "caption": "A long throw from Pagliuca, and Albertini is on to it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l108",
+   "voice": "main",
+   "start": 511.93,
+   "end": 515.12,
+   "text": "That is where Roberto Baggio wanted it a second ago.",
+   "caption": "That is where Roberto Baggio wanted it a second ago.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l109",
+   "voice": "main",
+   "start": 515.74,
+   "end": 520.64,
+   "text": "The referee reaches for his pocket. It is yellow, for Apolloni, number two, Italy.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Apolloni, number two, Italy.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l110",
+   "voice": "second",
+   "start": 520.99,
+   "end": 522.42,
+   "text": "He brought down Romario.",
+   "caption": "He brought down Romario.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l111",
+   "voice": "main",
+   "start": 525.74,
+   "end": 528.71,
+   "text": "Yellow card for Albertini, number eleven, Italy.",
+   "caption": "Yellow card for Albertini, number eleven, Italy.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l112",
+   "voice": "second",
+   "start": 529.06,
+   "end": 532.32,
+   "text": "He would not go back the full distance at the free kick.",
+   "caption": "He would not go back the full distance at the free kick.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l113",
+   "voice": "second",
+   "start": 535.38,
+   "end": 538.92,
+   "text": "Look at the shape of Italy. Two lines, very close together.",
+   "caption": "Look at the shape of Italy. Two lines, very close together.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l114",
+   "voice": "main",
+   "start": 542.11,
+   "end": 545.19,
+   "text": "Branco, the free kick. He hits these like a truck.",
+   "caption": "Branco, the free kick. He hits these like a truck.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l115",
+   "voice": "main",
+   "start": 545.54,
+   "end": 547.03,
+   "text": "Pagliuca is behind it.",
+   "caption": "Pagliuca is behind it.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l116",
+   "voice": "second",
+   "start": 549.77,
+   "end": 554.4,
+   "text": "Albertini wins it, gives it, and goes to win it again. That is his whole job.",
+   "caption": "Albertini wins it, gives it, and goes to win it again. That is his whole job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l117",
+   "voice": "main",
+   "start": 554.7,
+   "end": 558.0,
+   "text": "Italy drop off, so Marcio Santos can bring it forward.",
+   "caption": "Italy drop off, so Marcio Santos can bring it forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l118",
+   "voice": "main",
+   "start": 558.3,
+   "end": 561.5,
+   "text": "Romario looks up, and there is nobody in the middle.",
+   "caption": "Romario looks up, and there is nobody in the middle.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l119",
+   "voice": "main",
+   "start": 564.21,
+   "end": 567.58,
+   "text": "Massaro stops, and starts, and he is half a yard clear.",
+   "caption": "Massaro stops, and starts, and he is half a yard clear.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l120",
+   "voice": "main",
+   "start": 567.88,
+   "end": 570.33,
+   "text": "Branco gets up early, and gets it away.",
+   "caption": "Branco gets up early, and gets it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l121",
+   "voice": "second",
+   "start": 570.63,
+   "end": 574.46,
+   "text": "A good defender makes you do what he wants. Branco is doing that.",
+   "caption": "A good defender makes you do what he wants. Branco is doing that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l122",
+   "voice": "main",
+   "start": 575.84,
+   "end": 579.15,
+   "text": "Half-time. A chance to breathe. Brazil nil, Italy nil.",
+   "caption": "Half-time. A chance to breathe. Brazil nil, Italy nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l123",
+   "voice": "second",
+   "start": 579.5,
+   "end": 583.33,
+   "text": "No goals, and the shade is the most popular place in the stadium.",
+   "caption": "No goals, and the shade is the most popular place in the stadium.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l124",
+   "voice": "main",
+   "start": 584.88,
+   "end": 586.77,
+   "text": "Everybody ready? Second half.",
+   "caption": "Everybody ready? Second half.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l125",
+   "voice": "main",
+   "start": 589.23,
+   "end": 591.91,
+   "text": "Marcio Santos looks up, and he has options.",
+   "caption": "Marcio Santos looks up, and he has options.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l126",
+   "voice": "main",
+   "start": 592.21,
+   "end": 595.69,
+   "text": "Brazil pull them left, and then hit it right, to Romario.",
+   "caption": "Brazil pull them left, and then hit it right, to Romario.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l127",
+   "voice": "main",
+   "start": 595.99,
+   "end": 599.41,
+   "text": "Not quite the weight on it, and Apolloni says thank you.",
+   "caption": "Not quite the weight on it, and Apolloni says thank you.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l128",
+   "voice": "second",
+   "start": 599.71,
+   "end": 603.88,
+   "text": "They are doubling up on Romario every time he gets it. That is respect.",
+   "caption": "They are doubling up on Romario every time he gets it. That is respect.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l129",
+   "voice": "main",
+   "start": 605.74,
+   "end": 608.53,
+   "text": "Benarrivo brings it out of defence for Italy.",
+   "caption": "Benarrivo brings it out of defence for Italy.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l130",
+   "voice": "main",
+   "start": 608.83,
+   "end": 610.72,
+   "text": "Mazinho, toe first, and away.",
+   "caption": "Mazinho, toe first, and away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l131",
+   "voice": "second",
+   "start": 611.02,
+   "end": 614.96,
+   "text": "Albertini saw it. Good players see it. The very good ones play it.",
+   "caption": "Albertini saw it. Good players see it. The very good ones play it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l132",
+   "voice": "second",
+   "start": 617.42,
+   "end": 622.04,
+   "text": "First match of this World Cup for Brazil, they beat Russia by two goals to nil.",
+   "caption": "First match of this World Cup for Brazil, they beat Russia by two goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l133",
+   "voice": "second",
+   "start": 626.45,
+   "end": 631.37,
+   "text": "You see how Bebeto looks over his shoulder? He knows where Baresi is, all the time.",
+   "caption": "You see how Bebeto looks over his shoulder? He knows where Baresi is, all the time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l134",
+   "voice": "main",
+   "start": 633.44,
+   "end": 636.35,
+   "text": "Cafu hooks it over his shoulder to Mauro Silva.",
+   "caption": "Cafu hooks it over his shoulder to Mauro Silva.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l135",
+   "voice": "main",
+   "start": 636.65,
+   "end": 639.73,
+   "text": "And Benarrivo waits, waits, and takes it from him.",
+   "caption": "And Benarrivo waits, waits, and takes it from him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l136",
+   "voice": "second",
+   "start": 640.03,
+   "end": 644.26,
+   "text": "Simple football is the hardest football. Mauro Silva makes it look easy.",
+   "caption": "Simple football is the hardest football. Mauro Silva makes it look easy.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l137",
+   "voice": "second",
+   "start": 646.98,
+   "end": 651.27,
+   "text": "Apolloni is more of a midfielder than a defender when Italy have the ball.",
+   "caption": "Apolloni is more of a midfielder than a defender when Italy have the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l138",
+   "voice": "main",
+   "start": 655.63,
+   "end": 657.07,
+   "text": "Cafu fires it across!",
+   "caption": "Cafu fires it across!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l139",
+   "voice": "main",
+   "start": 657.42,
+   "end": 660.95,
+   "text": "All the way across the face of the goal, and nobody there.",
+   "caption": "All the way across the face of the goal, and nobody there.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 663.78,
+   "end": 668.17,
+   "text": "Italy break up the play, and it is Albertini who comes out with the ball.",
+   "caption": "Italy break up the play, and it is Albertini who comes out with the ball.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l141",
+   "voice": "main",
+   "start": 668.47,
+   "end": 671.6,
+   "text": "Straight to Mazinho. He could not believe his luck.",
+   "caption": "Straight to Mazinho. He could not believe his luck.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l142",
+   "voice": "second",
+   "start": 671.9,
+   "end": 674.93,
+   "text": "Aldair against Massaro. I could watch that all day.",
+   "caption": "Aldair against Massaro. I could watch that all day.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 677.56,
+   "end": 680.52,
+   "text": "Up in the air, and Zinho gets above Dino Baggio.",
+   "caption": "Up in the air, and Zinho gets above Dino Baggio.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l144",
+   "voice": "main",
+   "start": 680.82,
+   "end": 683.45,
+   "text": "Zinho picks out Bebeto, forty metres away.",
+   "caption": "Zinho picks out Bebeto, forty metres away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 683.75,
+   "end": 687.68,
+   "text": "Dino Baggio intercepts, and now Brazil have to run the other way.",
+   "caption": "Dino Baggio intercepts, and now Brazil have to run the other way.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l146",
+   "voice": "second",
+   "start": 687.98,
+   "end": 692.21,
+   "text": "Benarrivo would rather be anywhere else than one against one with Bebeto.",
+   "caption": "Benarrivo would rather be anywhere else than one against one with Bebeto.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l147",
+   "voice": "second",
+   "start": 693.82,
+   "end": 697.7,
+   "text": "Italy are leaving a lot of room when they lose it. That is a risk.",
+   "caption": "Italy are leaving a lot of room when they lose it. That is a risk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l148",
+   "voice": "second",
+   "start": 699.44,
+   "end": 702.58,
+   "text": "I think Massaro is one good touch away from something.",
+   "caption": "I think Massaro is one good touch away from something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l149",
+   "voice": "main",
+   "start": 702.88,
+   "end": 706.7,
+   "text": "Italy, patient. Maldini to Pagliuca, and out again to Apolloni.",
+   "caption": "Italy, patient. Maldini to Pagliuca, and out again to Apolloni.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 707.0,
+   "end": 709.17,
+   "text": "And Mazinho tracks back to win it.",
+   "caption": "And Mazinho tracks back to win it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l151",
+   "voice": "second",
+   "start": 710.93,
+   "end": 714.99,
+   "text": "Mazinho against Dino Baggio. Whoever wins that one, wins the middle.",
+   "caption": "Mazinho against Dino Baggio. Whoever wins that one, wins the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l152",
+   "voice": "main",
+   "start": 717.42,
+   "end": 720.89,
+   "text": "Italy have scored eight on the way here, and let in five.",
+   "caption": "Italy have scored eight on the way here, and let in five.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l153",
+   "voice": "main",
+   "start": 724.72,
+   "end": 726.49,
+   "text": "Mazinho floats one forward.",
+   "caption": "Mazinho floats one forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l154",
+   "voice": "main",
+   "start": 726.79,
+   "end": 729.59,
+   "text": "Maldini leaves a leg there, just long enough.",
+   "caption": "Maldini leaves a leg there, just long enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l155",
+   "voice": "second",
+   "start": 729.89,
+   "end": 734.06,
+   "text": "Donadoni and Mazinho have run past each other about a hundred times now.",
+   "caption": "Donadoni and Mazinho have run past each other about a hundred times now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l156",
+   "voice": "main",
+   "start": 735.42,
+   "end": 737.93,
+   "text": "Massaro down the line now, at full pace.",
+   "caption": "Massaro down the line now, at full pace.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l157",
+   "voice": "main",
+   "start": 738.23,
+   "end": 742.33,
+   "text": "And it will not come down for Roberto Baggio. Branco heads it clear.",
+   "caption": "And it will not come down for Roberto Baggio. Branco heads it clear.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l158",
+   "voice": "second",
+   "start": 742.63,
+   "end": 745.66,
+   "text": "Dino Baggio does not run much. He does not have to.",
+   "caption": "Dino Baggio does not run much. He does not have to.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l159",
+   "voice": "second",
+   "start": 747.14,
+   "end": 751.6,
+   "text": "Brazil have width. What they do not have is somebody arriving in the middle.",
+   "caption": "Brazil have width. What they do not have is somebody arriving in the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l160",
+   "voice": "main",
+   "start": 754.89,
+   "end": 757.07,
+   "text": "Roberto Baggio is running at them!",
+   "caption": "Roberto Baggio is running at them!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l161",
+   "voice": "main",
+   "start": 757.42,
+   "end": 760.16,
+   "text": "Marcio Santos gets a foot in! Superb tackle!",
+   "caption": "Marcio Santos gets a foot in! Superb tackle!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l162",
+   "voice": "second",
+   "start": 764.49,
+   "end": 769.63,
+   "text": "Brazil are passing it well, but they are passing it in front of Italy, not behind them.",
+   "caption": "Brazil are passing it well, but they are passing it in front of Italy, not behind them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l163",
+   "voice": "second",
+   "start": 771.1,
+   "end": 775.67,
+   "text": "Taffarel has been a spectator for a while. That is hard as well, you go cold.",
+   "caption": "Taffarel has been a spectator for a while. That is hard as well, you go cold.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l164",
+   "voice": "main",
+   "start": 777.7,
+   "end": 780.15,
+   "text": "Branco is allowed to come, so he comes.",
+   "caption": "Branco is allowed to come, so he comes.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l165",
+   "voice": "main",
+   "start": 780.45,
+   "end": 783.02,
+   "text": "Bebeto waits for Mauro Silva to catch up.",
+   "caption": "Bebeto waits for Mauro Silva to catch up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l166",
+   "voice": "main",
+   "start": 783.32,
+   "end": 786.8,
+   "text": "Dino Baggio blocks the pass, and it spins away to nobody.",
+   "caption": "Dino Baggio blocks the pass, and it spins away to nobody.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l167",
+   "voice": "second",
+   "start": 789.65,
+   "end": 791.48,
+   "text": "Berti has hardly wasted a ball.",
+   "caption": "Berti has hardly wasted a ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l168",
+   "voice": "second",
+   "start": 794.53,
+   "end": 798.3,
+   "text": "Donadoni is pointing where he wants it. He is the boss in there.",
+   "caption": "Donadoni is pointing where he wants it. He is the boss in there.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l169",
+   "voice": "main",
+   "start": 800.48,
+   "end": 803.73,
+   "text": "Baresi steps in front of Bebeto and takes it off him.",
+   "caption": "Baresi steps in front of Bebeto and takes it off him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l170",
+   "voice": "main",
+   "start": 804.03,
+   "end": 806.43,
+   "text": "One-two between Albertini and Massaro.",
+   "caption": "One-two between Albertini and Massaro.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l171",
+   "voice": "main",
+   "start": 806.73,
+   "end": 810.49,
+   "text": "Aldair sticks to him like chewing gum, and wins it in the end.",
+   "caption": "Aldair sticks to him like chewing gum, and wins it in the end.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l172",
+   "voice": "second",
+   "start": 817.42,
+   "end": 820.22,
+   "text": "Nobody has beaten Brazil at this tournament yet.",
+   "caption": "Nobody has beaten Brazil at this tournament yet.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 822.81,
+   "end": 825.66,
+   "text": "Mazinho disguises it, and slides it to Bebeto.",
+   "caption": "Mazinho disguises it, and slides it to Bebeto.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l174",
+   "voice": "main",
+   "start": 825.96,
+   "end": 828.75,
+   "text": "Not this time. Dino Baggio gets back in time.",
+   "caption": "Not this time. Dino Baggio gets back in time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l175",
+   "voice": "second",
+   "start": 829.05,
+   "end": 832.76,
+   "text": "Brazil go left, right, left, like a man looking for his keys.",
+   "caption": "Brazil go left, right, left, like a man looking for his keys.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l176",
+   "voice": "main",
+   "start": 834.36,
+   "end": 837.27,
+   "text": "Quick feet from Massaro, he skips past Mazinho.",
+   "caption": "Quick feet from Massaro, he skips past Mazinho.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l177",
+   "voice": "main",
+   "start": 837.57,
+   "end": 840.48,
+   "text": "Branco does the simple thing, and does it well.",
+   "caption": "Branco does the simple thing, and does it well.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l178",
+   "voice": "second",
+   "start": 840.78,
+   "end": 844.38,
+   "text": "A match like this one, Puhl needs good legs and a thick skin.",
+   "caption": "A match like this one, Puhl needs good legs and a thick skin.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l179",
+   "voice": "main",
+   "start": 847.22,
+   "end": 850.47,
+   "text": "Brazil have numbers back, and Branco starts them off.",
+   "caption": "Brazil have numbers back, and Branco starts them off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l180",
+   "voice": "main",
+   "start": 850.77,
+   "end": 853.74,
+   "text": "Romario cushions it, first time, to Mauro Silva.",
+   "caption": "Romario cushions it, first time, to Mauro Silva.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l181",
+   "voice": "main",
+   "start": 854.04,
+   "end": 857.63,
+   "text": "Italy shut the gate, with Donadoni the last man through it.",
+   "caption": "Italy shut the gate, with Donadoni the last man through it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l182",
+   "voice": "second",
+   "start": 857.93,
+   "end": 861.29,
+   "text": "It only needs one. One bounce, one slip, one good idea.",
+   "caption": "It only needs one. One bounce, one slip, one good idea.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l183",
+   "voice": "second",
+   "start": 863.35,
+   "end": 867.23,
+   "text": "Dino Baggio is still running. I do not know where he gets it from.",
+   "caption": "Dino Baggio is still running. I do not know where he gets it from.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l184",
+   "voice": "main",
+   "start": 867.53,
+   "end": 871.12,
+   "text": "Bebeto closes him down, but Apolloni is out the other side.",
+   "caption": "Bebeto closes him down, but Apolloni is out the other side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l185",
+   "voice": "main",
+   "start": 871.42,
+   "end": 874.16,
+   "text": "A touch from Aldair, and the danger is over.",
+   "caption": "A touch from Aldair, and the danger is over.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l186",
+   "voice": "second",
+   "start": 876.2,
+   "end": 878.71,
+   "text": "If you have a trick left, now is the time.",
+   "caption": "If you have a trick left, now is the time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l187",
+   "voice": "main",
+   "start": 884.95,
+   "end": 887.07,
+   "text": "Mauro Silva, from a long way out!",
+   "caption": "Mauro Silva, from a long way out!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l188",
+   "voice": "main",
+   "start": 887.42,
+   "end": 890.5,
+   "text": "Through his hands! Onto the post! And back to him!",
+   "caption": "Through his hands! Onto the post! And back to him!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l189",
+   "voice": "second",
+   "start": 890.85,
+   "end": 895.53,
+   "text": "Pagliuca is kissing the post! He is actually kissing it! I would buy it dinner.",
+   "caption": "Pagliuca is kissing the post! He is actually kissing it! I would buy it dinner.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l190",
+   "voice": "second",
+   "start": 899.35,
+   "end": 903.47,
+   "text": "Taffarel has kept them out up to now. He will be counting the minutes.",
+   "caption": "Taffarel has kept them out up to now. He will be counting the minutes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l191",
+   "voice": "main",
+   "start": 907.42,
+   "end": 911.97,
+   "text": "To get here, Italy had to go past Bulgaria. They did it by two goals to one.",
+   "caption": "To get here, Italy had to go past Bulgaria. They did it by two goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l192",
+   "voice": "second",
+   "start": 914.52,
+   "end": 917.89,
+   "text": "Do you stick or do you twist? I would not like to choose.",
+   "caption": "Do you stick or do you twist? I would not like to choose.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l193",
+   "voice": "main",
+   "start": 920.5,
+   "end": 922.56,
+   "text": "Taffarel rolls it out to Aldair.",
+   "caption": "Taffarel rolls it out to Aldair.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l194",
+   "voice": "main",
+   "start": 922.86,
+   "end": 925.54,
+   "text": "Mauro Silva threads it between two of them.",
+   "caption": "Mauro Silva threads it between two of them.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l195",
+   "voice": "main",
+   "start": 925.84,
+   "end": 929.03,
+   "text": "Smothered. Donadoni and Benarrivo, one on each side.",
+   "caption": "Smothered. Donadoni and Benarrivo, one on each side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l196",
+   "voice": "second",
+   "start": 929.33,
+   "end": 932.71,
+   "text": "Brazil play as if they have all afternoon to find the gap.",
+   "caption": "Brazil play as if they have all afternoon to find the gap.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l197",
+   "voice": "main",
+   "start": 935.67,
+   "end": 939.72,
+   "text": "Nice idea. Massaro lets it run through his legs for Roberto Baggio.",
+   "caption": "Nice idea. Massaro lets it run through his legs for Roberto Baggio.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l198",
+   "voice": "main",
+   "start": 940.02,
+   "end": 943.78,
+   "text": "Roberto Baggio lets it run too far, and Marcio Santos mops up.",
+   "caption": "Roberto Baggio lets it run too far, and Marcio Santos mops up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l199",
+   "voice": "second",
+   "start": 944.08,
+   "end": 946.48,
+   "text": "You can feel it. One goal wins this now.",
+   "caption": "You can feel it. One goal wins this now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l200",
+   "voice": "second",
+   "start": 947.78,
+   "end": 951.61,
+   "text": "You do not envy Puhl. Every decision, half the ground disagrees.",
+   "caption": "You do not envy Puhl. Every decision, half the ground disagrees.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l201",
+   "voice": "main",
+   "start": 954.11,
+   "end": 956.28,
+   "text": "Aldair to Branco, no hurry at all.",
+   "caption": "Aldair to Branco, no hurry at all.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l202",
+   "voice": "main",
+   "start": 956.58,
+   "end": 959.49,
+   "text": "Bebeto has stayed out wide, and now he gets it.",
+   "caption": "Bebeto has stayed out wide, and now he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l203",
+   "voice": "main",
+   "start": 959.79,
+   "end": 962.92,
+   "text": "Maldini gets his body in the way, and that is that.",
+   "caption": "Maldini gets his body in the way, and that is that.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l204",
+   "voice": "main",
+   "start": 965.27,
+   "end": 967.95,
+   "text": "Loose ball, and it is Berti who gets there.",
+   "caption": "Loose ball, and it is Berti who gets there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l205",
+   "voice": "main",
+   "start": 968.25,
+   "end": 970.48,
+   "text": "Zinho slides across and pinches it.",
+   "caption": "Zinho slides across and pinches it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l206",
+   "voice": "second",
+   "start": 970.78,
+   "end": 975.35,
+   "text": "Roberto Baggio and Massaro are too close together. One man can mark them both.",
+   "caption": "Roberto Baggio and Massaro are too close together. One man can mark them both.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l207",
+   "voice": "main",
+   "start": 977.07,
+   "end": 978.62,
+   "text": "Dunga speeds it all up.",
+   "caption": "Dunga speeds it all up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l208",
+   "voice": "main",
+   "start": 978.92,
+   "end": 981.83,
+   "text": "Dunga steps over it, and Romario is behind him.",
+   "caption": "Dunga steps over it, and Romario is behind him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l209",
+   "voice": "main",
+   "start": 982.13,
+   "end": 986.8,
+   "text": "Apolloni keeps showing him the outside, and in the end there is no pitch left.",
+   "caption": "Apolloni keeps showing him the outside, and in the end there is no pitch left.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l210",
+   "voice": "second",
+   "start": 987.1,
+   "end": 991.21,
+   "text": "Donadoni is walking a thin line there. One bad step and Zinho is gone.",
+   "caption": "Donadoni is walking a thin line there. One bad step and Zinho is gone.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l211",
+   "voice": "main",
+   "start": 993.99,
+   "end": 996.45,
+   "text": "Berti picks it up in the centre circle.",
+   "caption": "Berti picks it up in the centre circle.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l212",
+   "voice": "main",
+   "start": 996.75,
+   "end": 1000.8,
+   "text": "He cannot find a way through, and Italy turn round and start again.",
+   "caption": "He cannot find a way through, and Italy turn round and start again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l213",
+   "voice": "second",
+   "start": 1001.1,
+   "end": 1002.92,
+   "text": "Italy have found a rhythm here.",
+   "caption": "Italy have found a rhythm here.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l214",
+   "voice": "second",
+   "start": 1007.42,
+   "end": 1012.39,
+   "text": "In the quarter-final it was the Netherlands, and Brazil won it by three goals to two.",
+   "caption": "In the quarter-final it was the Netherlands, and Brazil won it by three goals to two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l215",
+   "voice": "main",
+   "start": 1013.76,
+   "end": 1017.53,
+   "text": "Cafu goes into the book. Yellow card, number fourteen, Brazil.",
+   "caption": "Cafu goes into the book. Yellow card, number fourteen, Brazil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l216",
+   "voice": "main",
+   "start": 1020.74,
+   "end": 1022.85,
+   "text": "Brazil again. Mauro Silva has it.",
+   "caption": "Brazil again. Mauro Silva has it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l217",
+   "voice": "main",
+   "start": 1023.15,
+   "end": 1026.4,
+   "text": "Brazil have got Italy running towards their own goal.",
+   "caption": "Brazil have got Italy running towards their own goal.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l218",
+   "voice": "main",
+   "start": 1026.7,
+   "end": 1029.95,
+   "text": "Almost. Albertini got the very end of his boot to it.",
+   "caption": "Almost. Albertini got the very end of his boot to it.",
+   "basis": "simulated"
+  },
+  {
    "id": "l219",
    "voice": "main",
-   "start": 934.5,
-   "end": 937.12,
-   "text": "Zinho plays it round the corner to Bebeto.",
-   "caption": "Zinho plays it round the corner to Bebeto.",
+   "start": 1031.93,
+   "end": 1034.67,
+   "text": "Maldini, number five, on the ball for Italy.",
+   "caption": "Maldini, number five, on the ball for Italy.",
    "basis": "simulated"
   },
   {
    "id": "l220",
    "voice": "main",
-   "start": 937.42,
-   "end": 939.88,
-   "text": "Italy win it, and now it is their turn.",
-   "caption": "Italy win it, and now it is their turn.",
+   "start": 1034.97,
+   "end": 1037.88,
+   "text": "And Cafu says no thanks, and thumps it upfield.",
+   "caption": "And Cafu says no thanks, and thumps it upfield.",
    "basis": "simulated"
   },
   {
    "id": "l221",
-   "voice": "main",
-   "start": 941.26,
-   "end": 943.54,
-   "text": "Baresi looks up, and he has options.",
-   "caption": "Baresi looks up, and he has options.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1038.18,
+   "end": 1042.35,
+   "text": "Brazil are happy to sit and wait. It takes patience to break that down.",
+   "caption": "Brazil are happy to sit and wait. It takes patience to break that down.",
+   "basis": "opinion"
   },
   {
    "id": "l222",
    "voice": "main",
-   "start": 943.84,
-   "end": 946.98,
-   "text": "A lovely touch from Massaro, and he is facing goal.",
-   "caption": "A lovely touch from Massaro, and he is facing goal.",
+   "start": 1043.7,
+   "end": 1046.95,
+   "text": "Taffarel throws it, flat and quick, to Marcio Santos.",
+   "caption": "Taffarel throws it, flat and quick, to Marcio Santos.",
    "basis": "simulated"
   },
   {
    "id": "l223",
    "voice": "main",
-   "start": 947.28,
-   "end": 949.79,
-   "text": "But Marcio Santos reads it and steps in.",
-   "caption": "But Marcio Santos reads it and steps in.",
+   "start": 1047.25,
+   "end": 1050.67,
+   "text": "Too close to Maldini, and he does not need asking twice.",
+   "caption": "Too close to Maldini, and he does not need asking twice.",
    "basis": "simulated"
   },
   {
    "id": "l224",
    "voice": "second",
-   "start": 950.09,
-   "end": 952.89,
+   "start": 1050.97,
+   "end": 1053.77,
    "text": "This is where the big players put their hand up.",
    "caption": "This is where the big players put their hand up.",
    "basis": "opinion"
@@ -2389,1252 +2466,1009 @@
   {
    "id": "l225",
    "voice": "main",
-   "start": 955.07,
-   "end": 957.75,
-   "text": "Aldair brings it out of defence for Brazil.",
-   "caption": "Aldair brings it out of defence for Brazil.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l226",
-   "voice": "main",
-   "start": 958.05,
-   "end": 960.06,
-   "text": "Romario spins away from Baresi.",
-   "caption": "Romario spins away from Baresi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l227",
-   "voice": "main",
-   "start": 960.36,
-   "end": 961.79,
-   "text": "Baresi heads it away.",
-   "caption": "Baresi heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l228",
-   "voice": "main",
-   "start": 964.13,
-   "end": 966.48,
-   "text": "Benarrivo plays it short to Donadoni.",
-   "caption": "Benarrivo plays it short to Donadoni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l229",
-   "voice": "main",
-   "start": 966.78,
-   "end": 969.8,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l230",
-   "voice": "second",
-   "start": 970.1,
-   "end": 972.44,
-   "text": "You can hear every shout from the bench.",
-   "caption": "You can hear every shout from the bench.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l231",
-   "voice": "main",
-   "start": 974.16,
-   "end": 978.32,
-   "text": "Marcio Santos carries it over the halfway line, and nobody stops him.",
-   "caption": "Marcio Santos carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l232",
-   "voice": "main",
-   "start": 978.62,
-   "end": 981.87,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l233",
-   "voice": "second",
-   "start": 982.17,
-   "end": 986.29,
-   "text": "I wonder what Carlos Alberto Parreira will tell them at the next break.",
-   "caption": "I wonder what Carlos Alberto Parreira will tell them at the next break.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l234",
-   "voice": "main",
-   "start": 988.38,
-   "end": 991.18,
-   "text": "Won back by Donadoni, and Italy can go again.",
-   "caption": "Won back by Donadoni, and Italy can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l235",
-   "voice": "main",
-   "start": 991.48,
-   "end": 995.02,
-   "text": "A clever little pass inside, and Roberto Baggio is moving.",
-   "caption": "A clever little pass inside, and Roberto Baggio is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l236",
-   "voice": "main",
-   "start": 998.92,
-   "end": 1003.93,
-   "text": "The referee reaches for his pocket. It is yellow, for Cafu, number fourteen, Brazil.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Cafu, number fourteen, Brazil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l237",
-   "voice": "second",
-   "start": 1007.93,
-   "end": 1012.67,
-   "text": "The Rose Bowl. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "The Rose Bowl. If you play here on a day like this, you tell your grandchildren.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l238",
-   "voice": "second",
-   "start": 1014.04,
-   "end": 1018.2,
-   "text": "Puhl is close to the play every time. He has good legs, for a referee.",
-   "caption": "Puhl is close to the play every time. He has good legs, for a referee.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l239",
-   "voice": "main",
-   "start": 1018.5,
-   "end": 1021.75,
-   "text": "Brazil start again from the back, with Marcio Santos.",
-   "caption": "Brazil start again from the back, with Marcio Santos.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l240",
-   "voice": "main",
-   "start": 1022.05,
-   "end": 1025.42,
-   "text": "Apolloni stays on his feet, and that is why he wins it.",
-   "caption": "Apolloni stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l241",
-   "voice": "main",
-   "start": 1028.13,
-   "end": 1030.99,
-   "text": "Massaro comes short, lays it off to Albertini.",
-   "caption": "Massaro comes short, lays it off to Albertini.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l242",
-   "voice": "main",
-   "start": 1031.29,
-   "end": 1034.42,
-   "text": "And there is Massaro, number nineteen, on the move.",
-   "caption": "And there is Massaro, number nineteen, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l243",
-   "voice": "main",
-   "start": 1034.72,
-   "end": 1037.52,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l244",
-   "voice": "second",
-   "start": 1039.98,
-   "end": 1043.92,
-   "text": "Brazil are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "Brazil are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l245",
-   "voice": "main",
-   "start": 1049.02,
-   "end": 1052.83,
+   "start": 1057.72,
+   "end": 1061.53,
    "text": "The whistle goes. Ninety minutes are up. Brazil nil, Italy nil.",
    "caption": "The whistle goes. Ninety minutes are up. Brazil nil, Italy nil.",
    "basis": "sourced"
   },
   {
-   "id": "l246",
+   "id": "l226",
    "voice": "main",
-   "start": 1053.18,
-   "end": 1056.83,
+   "start": 1061.88,
+   "end": 1065.53,
    "text": "No goals in ninety minutes. We go to extra time in the heat.",
    "caption": "No goals in ninety minutes. We go to extra time in the heat.",
    "basis": "sourced"
   },
   {
-   "id": "l247",
+   "id": "l227",
    "voice": "second",
-   "start": 1057.18,
-   "end": 1059.58,
+   "start": 1065.88,
+   "end": 1068.28,
    "text": "Look at the socks. Everybody's are down.",
    "caption": "Look at the socks. Everybody's are down.",
    "basis": "opinion"
   },
   {
-   "id": "l248",
+   "id": "l228",
+   "voice": "main",
+   "start": 1071.45,
+   "end": 1073.74,
+   "text": "Baresi heads it down to Dino Baggio.",
+   "caption": "Baresi heads it down to Dino Baggio.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l229",
+   "voice": "main",
+   "start": 1074.04,
+   "end": 1076.04,
+   "text": "But Cafu reads it and steps in.",
+   "caption": "But Cafu reads it and steps in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l230",
    "voice": "second",
-   "start": 1064.36,
-   "end": 1067.95,
-   "text": "One good run, that is all it needs. Somebody has to make it.",
-   "caption": "One good run, that is all it needs. Somebody has to make it.",
+   "start": 1076.34,
+   "end": 1081.76,
+   "text": "You do not stop Massaro with one man. You slow him down with one man, and stop him with two.",
+   "caption": "You do not stop Massaro with one man. You slow him down with one man, and stop him with two.",
    "basis": "opinion"
   },
   {
-   "id": "l249",
+   "id": "l231",
    "voice": "main",
-   "start": 1068.25,
-   "end": 1070.65,
-   "text": "Now Brazil build, through Mauro Silva.",
-   "caption": "Now Brazil build, through Mauro Silva.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l250",
-   "voice": "main",
-   "start": 1070.95,
-   "end": 1073.98,
-   "text": "He waits too long, and Benarrivo closes the door.",
-   "caption": "He waits too long, and Benarrivo closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l251",
-   "voice": "main",
-   "start": 1076.61,
-   "end": 1080.88,
+   "start": 1085.31,
+   "end": 1089.58,
    "text": "Pagliuca comes for a cross and he is nowhere! Bebeto looks for Romario!",
    "caption": "Pagliuca comes for a cross and he is nowhere! Bebeto looks for Romario!",
    "basis": "sourced"
   },
   {
-   "id": "l252",
+   "id": "l232",
    "voice": "main",
-   "start": 1081.23,
-   "end": 1082.55,
+   "start": 1089.93,
+   "end": 1091.25,
    "text": "He cannot find him!",
    "caption": "He cannot find him!",
    "basis": "sourced"
   },
   {
-   "id": "l253",
+   "id": "l233",
+   "voice": "main",
+   "start": 1093.54,
+   "end": 1096.28,
+   "text": "Mauro Silva to Mazinho, and out to the wing.",
+   "caption": "Mauro Silva to Mazinho, and out to the wing.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l234",
+   "voice": "main",
+   "start": 1096.58,
+   "end": 1099.26,
+   "text": "Italy mop it up, and Apolloni walks it out.",
+   "caption": "Italy mop it up, and Apolloni walks it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l235",
    "voice": "second",
-   "start": 1086.27,
-   "end": 1089.58,
-   "text": "This is not about tactics any more. This is about heart.",
-   "caption": "This is not about tactics any more. This is about heart.",
+   "start": 1099.56,
+   "end": 1103.73,
+   "text": "Italy are narrow, very narrow. Romario should have chalk on his boots.",
+   "caption": "Italy are narrow, very narrow. Romario should have chalk on his boots.",
    "basis": "opinion"
   },
   {
-   "id": "l254",
+   "id": "l236",
    "voice": "main",
-   "start": 1091.71,
-   "end": 1094.5,
-   "text": "Italy have it, and Donadoni wants it to feet.",
-   "caption": "Italy have it, and Donadoni wants it to feet.",
+   "start": 1105.48,
+   "end": 1109.3,
+   "text": "Dino Baggio takes the throw himself, and gets it straight back.",
+   "caption": "Dino Baggio takes the throw himself, and gets it straight back.",
    "basis": "simulated"
   },
   {
-   "id": "l255",
+   "id": "l237",
    "voice": "main",
-   "start": 1094.8,
-   "end": 1097.54,
-   "text": "One-two between Donadoni and Roberto Baggio.",
-   "caption": "One-two between Donadoni and Roberto Baggio.",
+   "start": 1109.6,
+   "end": 1111.83,
+   "text": "Dino Baggio drives forward with it.",
+   "caption": "Dino Baggio drives forward with it.",
    "basis": "simulated"
   },
   {
-   "id": "l256",
+   "id": "l238",
    "voice": "main",
-   "start": 1097.84,
-   "end": 1100.81,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
+   "start": 1112.13,
+   "end": 1114.3,
+   "text": "Nothing there for Italy this time.",
+   "caption": "Nothing there for Italy this time.",
    "basis": "simulated"
   },
   {
-   "id": "l257",
+   "id": "l239",
    "voice": "second",
-   "start": 1101.11,
-   "end": 1104.65,
-   "text": "Socks down, shirts out. That is what extra time looks like.",
-   "caption": "Socks down, shirts out. That is what extra time looks like.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l258",
-   "voice": "main",
-   "start": 1111.53,
-   "end": 1115.75,
-   "text": "A change for Italy. Number seventeen, Evani, comes on for Dino Baggio.",
-   "caption": "A change for Italy. Number seventeen, Evani, comes on for Dino Baggio.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l259",
-   "voice": "main",
-   "start": 1119.59,
-   "end": 1123.53,
-   "text": "Brazil win it in midfield, Mauro Silva with a good strong tackle.",
-   "caption": "Brazil win it in midfield, Mauro Silva with a good strong tackle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l260",
-   "voice": "main",
-   "start": 1123.83,
-   "end": 1127.02,
-   "text": "Three passes, four passes, and Brazil are moving up.",
-   "caption": "Three passes, four passes, and Brazil are moving up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l261",
-   "voice": "main",
-   "start": 1127.32,
-   "end": 1130.0,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l262",
-   "voice": "second",
-   "start": 1130.3,
-   "end": 1134.81,
-   "text": "When Mazinho has it, everybody else starts to run. That tells you something.",
-   "caption": "When Mazinho has it, everybody else starts to run. That tells you something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l263",
-   "voice": "main",
-   "start": 1138.37,
-   "end": 1140.88,
-   "text": "Baggio, he finds half a yard! He shoots!",
-   "caption": "Baggio, he finds half a yard! He shoots!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l264",
-   "voice": "main",
-   "start": 1141.23,
-   "end": 1144.82,
-   "text": "Taffarel tips it over! That is as close as Italy have come!",
-   "caption": "Taffarel tips it over! That is as close as Italy have come!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l265",
-   "voice": "second",
-   "start": 1145.17,
-   "end": 1148.03,
-   "text": "One leg, really. Imagine what he does with two.",
-   "caption": "One leg, really. Imagine what he does with two.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l266",
-   "voice": "main",
-   "start": 1151.39,
-   "end": 1154.35,
-   "text": "Italy keep it. Baresi, Donadoni, back to Baresi.",
-   "caption": "Italy keep it. Baresi, Donadoni, back to Baresi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l267",
-   "voice": "main",
-   "start": 1154.65,
-   "end": 1157.34,
-   "text": "Donadoni to Albertini, and out to the wing.",
-   "caption": "Donadoni to Albertini, and out to the wing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l268",
-   "voice": "main",
-   "start": 1157.64,
-   "end": 1160.03,
-   "text": "Branco gets a foot in. Good defending.",
-   "caption": "Branco gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l269",
-   "voice": "second",
-   "start": 1160.33,
-   "end": 1163.13,
-   "text": "There are players with cramp all over the pitch.",
-   "caption": "There are players with cramp all over the pitch.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l270",
-   "voice": "main",
-   "start": 1164.67,
-   "end": 1167.75,
-   "text": "Taffarel takes his time, then finds Marcio Santos.",
-   "caption": "Taffarel takes his time, then finds Marcio Santos.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l271",
-   "voice": "main",
-   "start": 1168.05,
-   "end": 1170.05,
-   "text": "Mazinho drives forward with it.",
-   "caption": "Mazinho drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l272",
-   "voice": "main",
-   "start": 1170.35,
-   "end": 1173.49,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l273",
-   "voice": "main",
-   "start": 1175.94,
-   "end": 1179.65,
-   "text": "Roberto Baggio and Massaro, side by side, both asking for it.",
-   "caption": "Roberto Baggio and Massaro, side by side, both asking for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l274",
-   "voice": "main",
-   "start": 1179.95,
-   "end": 1181.55,
-   "text": "Massaro takes on Branco.",
-   "caption": "Massaro takes on Branco.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l275",
-   "voice": "main",
-   "start": 1181.85,
-   "end": 1184.3,
-   "text": "Not this time. Dunga gets back in time.",
-   "caption": "Not this time. Dunga gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l276",
-   "voice": "main",
-   "start": 1185.61,
-   "end": 1188.92,
-   "text": "On the ball now, Aldair, number thirteen, in no hurry.",
-   "caption": "On the ball now, Aldair, number thirteen, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l277",
-   "voice": "main",
-   "start": 1189.22,
-   "end": 1192.36,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l278",
-   "voice": "second",
-   "start": 1192.66,
-   "end": 1194.43,
-   "text": "Every sprint costs double now.",
-   "caption": "Every sprint costs double now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l279",
-   "voice": "main",
-   "start": 1197.48,
-   "end": 1199.14,
-   "text": "Evani floats one forward.",
-   "caption": "Evani floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l280",
-   "voice": "main",
-   "start": 1199.44,
-   "end": 1202.35,
-   "text": "Massaro drifts inside and nobody goes with him.",
-   "caption": "Massaro drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l281",
-   "voice": "main",
-   "start": 1202.65,
-   "end": 1205.5,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l282",
-   "voice": "main",
-   "start": 1209.39,
-   "end": 1210.88,
-   "text": "Zinho, inside the box!",
-   "caption": "Zinho, inside the box!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l283",
-   "voice": "main",
-   "start": 1211.23,
-   "end": 1213.0,
-   "text": "Pagliuca, at his near post!",
-   "caption": "Pagliuca, at his near post!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l284",
-   "voice": "main",
-   "start": 1221.53,
-   "end": 1226.2,
-   "text": "They change ends. No rest now, just a drink and a word. Brazil nil, Italy nil.",
-   "caption": "They change ends. No rest now, just a drink and a word. Brazil nil, Italy nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l285",
-   "voice": "second",
-   "start": 1229.98,
-   "end": 1233.3,
-   "text": "Somebody in that defence has done his homework on Bebeto.",
-   "caption": "Somebody in that defence has done his homework on Bebeto.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l286",
-   "voice": "main",
-   "start": 1237.15,
-   "end": 1241.88,
-   "text": "A change for Brazil at the break. Number twenty-one, Viola, comes on for Zinho.",
-   "caption": "A change for Brazil at the break. Number twenty-one, Viola, comes on for Zinho.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l287",
-   "voice": "second",
-   "start": 1244.25,
-   "end": 1247.1,
-   "text": "The first pass forward is always the hardest one.",
-   "caption": "The first pass forward is always the hardest one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l288",
-   "voice": "main",
-   "start": 1249.97,
-   "end": 1252.31,
-   "text": "Marcio Santos heads it down to Dunga.",
-   "caption": "Marcio Santos heads it down to Dunga.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l289",
-   "voice": "main",
-   "start": 1252.61,
-   "end": 1255.92,
-   "text": "Mauro Silva switches it, all the way across the pitch.",
-   "caption": "Mauro Silva switches it, all the way across the pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l290",
-   "voice": "main",
-   "start": 1256.22,
-   "end": 1257.37,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l291",
-   "voice": "main",
-   "start": 1262.29,
-   "end": 1266.5,
-   "text": "Cafu goes past his man on the right, across the six-yard box, Romario!",
-   "caption": "Cafu goes past his man on the right, across the six-yard box, Romario!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l292",
-   "voice": "main",
-   "start": 1266.85,
-   "end": 1268.57,
-   "text": "He has missed! From there!",
-   "caption": "He has missed! From there!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l293",
-   "voice": "second",
-   "start": 1268.92,
-   "end": 1271.26,
-   "text": "I have seen him score that in his sleep.",
-   "caption": "I have seen him score that in his sleep.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l294",
-   "voice": "main",
-   "start": 1274.66,
-   "end": 1277.06,
-   "text": "Here come Italy. Evani leads them out.",
-   "caption": "Here come Italy. Evani leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l295",
-   "voice": "main",
-   "start": 1277.36,
-   "end": 1281.07,
-   "text": "Donadoni goes himself, he has a lot of grass in front of him.",
-   "caption": "Donadoni goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l296",
-   "voice": "main",
-   "start": 1281.37,
-   "end": 1284.22,
-   "text": "Branco slides, and he takes the ball, cleanly.",
-   "caption": "Branco slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l297",
-   "voice": "second",
-   "start": 1285.95,
-   "end": 1291.09,
-   "text": "Brazil are passing it well, but they are passing it in front of Italy, not behind them.",
-   "caption": "Brazil are passing it well, but they are passing it in front of Italy, not behind them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l298",
-   "voice": "main",
-   "start": 1293.33,
-   "end": 1295.61,
-   "text": "Romario holds it up, waits for help.",
-   "caption": "Romario holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l299",
-   "voice": "main",
-   "start": 1295.91,
-   "end": 1298.65,
-   "text": "He slides it into Bebeto, between the lines.",
-   "caption": "He slides it into Bebeto, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l300",
-   "voice": "main",
-   "start": 1298.95,
-   "end": 1301.63,
-   "text": "Donadoni was there again. He is everywhere.",
-   "caption": "Donadoni was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l301",
-   "voice": "second",
-   "start": 1303.13,
-   "end": 1306.04,
-   "text": "They are only one mistake away from a real chance.",
-   "caption": "They are only one mistake away from a real chance.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l302",
-   "voice": "main",
-   "start": 1306.34,
-   "end": 1309.48,
-   "text": "Albertini, number eleven, wants it, and he gets it.",
-   "caption": "Albertini, number eleven, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l303",
-   "voice": "main",
-   "start": 1309.78,
-   "end": 1312.92,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l304",
-   "voice": "main",
-   "start": 1315.88,
-   "end": 1318.73,
-   "text": "A simple ball from Marcio Santos into Mazinho.",
-   "caption": "A simple ball from Marcio Santos into Mazinho.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l305",
-   "voice": "main",
-   "start": 1319.03,
-   "end": 1322.28,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l306",
-   "voice": "second",
-   "start": 1322.58,
-   "end": 1324.98,
-   "text": "Whoever has something left will win this.",
-   "caption": "Whoever has something left will win this.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l307",
-   "voice": "main",
-   "start": 1327.53,
-   "end": 1330.33,
-   "text": "Evani, still Evani, he will not let go of it.",
-   "caption": "Evani, still Evani, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l308",
-   "voice": "main",
-   "start": 1330.63,
-   "end": 1333.03,
-   "text": "Evani looks for the gap. Is there one?",
-   "caption": "Evani looks for the gap. Is there one?",
-   "basis": "simulated"
-  },
-  {
-   "id": "l309",
-   "voice": "main",
-   "start": 1333.33,
-   "end": 1337.09,
-   "text": "Cut out by Marcio Santos, who has had a very tidy game so far.",
-   "caption": "Cut out by Marcio Santos, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l310",
-   "voice": "main",
-   "start": 1339.33,
-   "end": 1342.13,
-   "text": "Loose ball, and it is Mazinho who gets there.",
-   "caption": "Loose ball, and it is Mazinho who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l311",
-   "voice": "main",
-   "start": 1342.43,
-   "end": 1344.88,
-   "text": "He runs into a crowd of Italian shirts.",
-   "caption": "He runs into a crowd of Italian shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l312",
-   "voice": "second",
-   "start": 1345.18,
-   "end": 1347.47,
+   "start": 1114.6,
+   "end": 1116.89,
    "text": "Some of them are running on memory now.",
    "caption": "Some of them are running on memory now.",
    "basis": "opinion"
   },
   {
-   "id": "l313",
+   "id": "l240",
+   "voice": "main",
+   "start": 1120.23,
+   "end": 1124.45,
+   "text": "A change for Italy. Number seventeen, Evani, comes on for Dino Baggio.",
+   "caption": "A change for Italy. Number seventeen, Evani, comes on for Dino Baggio.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l241",
+   "voice": "main",
+   "start": 1129.93,
+   "end": 1134.26,
+   "text": "In the quarter-final it was Spain, and Italy won it by two goals to one.",
+   "caption": "In the quarter-final it was Spain, and Italy won it by two goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l242",
    "voice": "second",
-   "start": 1350.36,
-   "end": 1353.96,
-   "text": "Look at the shape of Brazil. Two lines, very close together.",
-   "caption": "Look at the shape of Brazil. Two lines, very close together.",
+   "start": 1138.62,
+   "end": 1142.0,
+   "text": "Somebody on each side is already thinking about a penalty.",
+   "caption": "Somebody on each side is already thinking about a penalty.",
    "basis": "opinion"
   },
   {
-   "id": "l314",
+   "id": "l243",
    "voice": "main",
-   "start": 1355.7,
-   "end": 1357.93,
-   "text": "Albertini drops deep to collect it.",
-   "caption": "Albertini drops deep to collect it.",
-   "basis": "simulated"
+   "start": 1147.07,
+   "end": 1149.58,
+   "text": "Baggio, he finds half a yard! He shoots!",
+   "caption": "Baggio, he finds half a yard! He shoots!",
+   "basis": "sourced"
   },
   {
-   "id": "l315",
+   "id": "l244",
    "voice": "main",
-   "start": 1358.23,
-   "end": 1360.11,
-   "text": "Mazinho nicks it off his toe.",
-   "caption": "Mazinho nicks it off his toe.",
-   "basis": "simulated"
+   "start": 1149.93,
+   "end": 1153.52,
+   "text": "Taffarel tips it over! That is as close as Italy have come!",
+   "caption": "Taffarel tips it over! That is as close as Italy have come!",
+   "basis": "sourced"
   },
   {
-   "id": "l316",
+   "id": "l245",
    "voice": "second",
-   "start": 1360.41,
-   "end": 1363.9,
-   "text": "Branco is talking all the time. You can see his arms going.",
-   "caption": "Branco is talking all the time. You can see his arms going.",
+   "start": 1153.87,
+   "end": 1156.72,
+   "text": "One leg, really. Imagine what he does with two.",
+   "caption": "One leg, really. Imagine what he does with two.",
    "basis": "opinion"
   },
   {
-   "id": "l317",
+   "id": "l246",
    "voice": "main",
-   "start": 1365.47,
-   "end": 1368.89,
-   "text": "Bebeto pulls out to the left, and Maldini has to follow.",
-   "caption": "Bebeto pulls out to the left, and Maldini has to follow.",
+   "start": 1160.18,
+   "end": 1164.0,
+   "text": "Zinho and Mazinho, the two of them, passing it round Albertini.",
+   "caption": "Zinho and Mazinho, the two of them, passing it round Albertini.",
    "basis": "simulated"
   },
   {
-   "id": "l318",
+   "id": "l247",
    "voice": "main",
-   "start": 1369.19,
-   "end": 1372.27,
-   "text": "A lovely touch from Bebeto, and he is facing goal.",
-   "caption": "A lovely touch from Bebeto, and he is facing goal.",
+   "start": 1164.3,
+   "end": 1167.38,
+   "text": "Mazinho switches it, all the way across the pitch.",
+   "caption": "Mazinho switches it, all the way across the pitch.",
    "basis": "simulated"
   },
   {
-   "id": "l319",
+   "id": "l248",
    "voice": "main",
-   "start": 1372.57,
-   "end": 1374.86,
-   "text": "And Albertini tracks back to win it.",
-   "caption": "And Albertini tracks back to win it.",
+   "start": 1167.68,
+   "end": 1170.53,
+   "text": "Italy have everybody back. There is no way in.",
+   "caption": "Italy have everybody back. There is no way in.",
    "basis": "simulated"
   },
   {
-   "id": "l320",
+   "id": "l249",
+   "voice": "second",
+   "start": 1170.83,
+   "end": 1172.6,
+   "text": "Every sprint costs double now.",
+   "caption": "Every sprint costs double now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l250",
    "voice": "main",
-   "start": 1377.65,
-   "end": 1384.76,
+   "start": 1174.14,
+   "end": 1176.99,
+   "text": "Italy start again from the back, with Maldini.",
+   "caption": "Italy start again from the back, with Maldini.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l251",
+   "voice": "main",
+   "start": 1177.29,
+   "end": 1180.65,
+   "text": "Marcio Santos turns it back to his goalkeeper, no fuss.",
+   "caption": "Marcio Santos turns it back to his goalkeeper, no fuss.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l252",
+   "voice": "second",
+   "start": 1180.95,
+   "end": 1184.21,
+   "text": "There is a pass on there, and Donadoni has not seen it.",
+   "caption": "There is a pass on there, and Donadoni has not seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l253",
+   "voice": "main",
+   "start": 1185.66,
+   "end": 1189.65,
+   "text": "Roberto Baggio chases it back to Taffarel, who plays it round him.",
+   "caption": "Roberto Baggio chases it back to Taffarel, who plays it round him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l254",
+   "voice": "main",
+   "start": 1189.95,
+   "end": 1193.43,
+   "text": "Mauro Silva, still Mauro Silva, he will not let go of it.",
+   "caption": "Mauro Silva, still Mauro Silva, he will not let go of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l255",
+   "voice": "main",
+   "start": 1193.73,
+   "end": 1198.06,
+   "text": "Romario slips just as he goes to cross it, and Italy are out of trouble.",
+   "caption": "Romario slips just as he goes to cross it, and Italy are out of trouble.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l256",
+   "voice": "second",
+   "start": 1198.36,
+   "end": 1200.93,
+   "text": "At this stage every leg on that pitch hurts.",
+   "caption": "At this stage every leg on that pitch hurts.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l257",
+   "voice": "main",
+   "start": 1202.67,
+   "end": 1206.21,
+   "text": "Roberto Baggio takes three men with him, and still has it.",
+   "caption": "Roberto Baggio takes three men with him, and still has it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l258",
+   "voice": "main",
+   "start": 1206.51,
+   "end": 1208.79,
+   "text": "Cafu gets a foot in. Good defending.",
+   "caption": "Cafu gets a foot in. Good defending.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l259",
+   "voice": "second",
+   "start": 1209.09,
+   "end": 1213.04,
+   "text": "You do not run to the ball in extra time. You hope it comes to you.",
+   "caption": "You do not run to the ball in extra time. You hope it comes to you.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l260",
+   "voice": "main",
+   "start": 1218.09,
+   "end": 1219.58,
+   "text": "Zinho, inside the box!",
+   "caption": "Zinho, inside the box!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l261",
+   "voice": "main",
+   "start": 1219.93,
+   "end": 1221.7,
+   "text": "Pagliuca, at his near post!",
+   "caption": "Pagliuca, at his near post!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l262",
+   "voice": "second",
+   "start": 1224.53,
+   "end": 1227.33,
+   "text": "You can see penalties from here, if you squint.",
+   "caption": "You can see penalties from here, if you squint.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l263",
+   "voice": "main",
+   "start": 1230.23,
+   "end": 1234.9,
+   "text": "They change ends. No rest now, just a drink and a word. Brazil nil, Italy nil.",
+   "caption": "They change ends. No rest now, just a drink and a word. Brazil nil, Italy nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l264",
+   "voice": "second",
+   "start": 1238.37,
+   "end": 1242.54,
+   "text": "You want Romario running at people, not standing with his back to goal.",
+   "caption": "You want Romario running at people, not standing with his back to goal.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l265",
+   "voice": "main",
+   "start": 1245.85,
+   "end": 1250.58,
+   "text": "A change for Brazil at the break. Number twenty-one, Viola, comes on for Zinho.",
+   "caption": "A change for Brazil at the break. Number twenty-one, Viola, comes on for Zinho.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l266",
+   "voice": "second",
+   "start": 1255.55,
+   "end": 1259.09,
+   "text": "Brazil have scored eleven on the way here, and let in three.",
+   "caption": "Brazil have scored eleven on the way here, and let in three.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l267",
+   "voice": "second",
+   "start": 1261.82,
+   "end": 1265.3,
+   "text": "Italy have left one side open, and I am not sure they know.",
+   "caption": "Italy have left one side open, and I am not sure they know.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l268",
+   "voice": "main",
+   "start": 1270.98,
+   "end": 1275.2,
+   "text": "Cafu goes past his man on the right, across the six-yard box, Romario!",
+   "caption": "Cafu goes past his man on the right, across the six-yard box, Romario!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l269",
+   "voice": "main",
+   "start": 1275.55,
+   "end": 1277.27,
+   "text": "He has missed! From there!",
+   "caption": "He has missed! From there!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l270",
+   "voice": "second",
+   "start": 1277.62,
+   "end": 1279.96,
+   "text": "I have seen him score that in his sleep.",
+   "caption": "I have seen him score that in his sleep.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l271",
+   "voice": "second",
+   "start": 1283.6,
+   "end": 1286.63,
+   "text": "Marcio Santos is a good size for this kind of match.",
+   "caption": "Marcio Santos is a good size for this kind of match.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l272",
+   "voice": "main",
+   "start": 1286.93,
+   "end": 1291.03,
+   "text": "Branco has all the time he wants, and all the pitch in front of him.",
+   "caption": "Branco has all the time he wants, and all the pitch in front of him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l273",
+   "voice": "main",
+   "start": 1291.33,
+   "end": 1295.66,
+   "text": "He tries to walk it through Maldini. You do not walk it through Maldini.",
+   "caption": "He tries to walk it through Maldini. You do not walk it through Maldini.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l274",
+   "voice": "second",
+   "start": 1297.17,
+   "end": 1300.54,
+   "text": "Massaro likes it to his feet. Give it to him to his feet.",
+   "caption": "Massaro likes it to his feet. Give it to him to his feet.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l275",
+   "voice": "second",
+   "start": 1302.66,
+   "end": 1306.03,
+   "text": "Twenty-two tired men, and one ball that never gets tired.",
+   "caption": "Twenty-two tired men, and one ball that never gets tired.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l276",
+   "voice": "second",
+   "start": 1307.53,
+   "end": 1312.15,
+   "text": "Look how early Evani turns his head. He has the picture before he has the ball.",
+   "caption": "Look how early Evani turns his head. He has the picture before he has the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l277",
+   "voice": "second",
+   "start": 1314.11,
+   "end": 1317.42,
+   "text": "This is not about tactics any more. This is about heart.",
+   "caption": "This is not about tactics any more. This is about heart.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l278",
+   "voice": "main",
+   "start": 1319.03,
+   "end": 1321.89,
+   "text": "Italy have it, and Albertini wants it to feet.",
+   "caption": "Italy have it, and Albertini wants it to feet.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l279",
+   "voice": "main",
+   "start": 1322.19,
+   "end": 1326.06,
+   "text": "It is bouncing, it is awkward, but Massaro has it under control.",
+   "caption": "It is bouncing, it is awkward, but Massaro has it under control.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l280",
+   "voice": "main",
+   "start": 1326.36,
+   "end": 1329.1,
+   "text": "Aldair wins the header, and he wins it well.",
+   "caption": "Aldair wins the header, and he wins it well.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l281",
+   "voice": "second",
+   "start": 1329.4,
+   "end": 1331.97,
+   "text": "Italy need more people in front of the ball.",
+   "caption": "Italy need more people in front of the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l282",
+   "voice": "main",
+   "start": 1333.99,
+   "end": 1336.67,
+   "text": "Won back by Dunga, and Brazil can go again.",
+   "caption": "Won back by Dunga, and Brazil can go again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l283",
+   "voice": "main",
+   "start": 1336.97,
+   "end": 1339.77,
+   "text": "Romario is on his toes, waiting for this one.",
+   "caption": "Romario is on his toes, waiting for this one.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l284",
+   "voice": "main",
+   "start": 1340.07,
+   "end": 1343.66,
+   "text": "Lovely football from Brazil, with nothing at the end of it.",
+   "caption": "Lovely football from Brazil, with nothing at the end of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l285",
+   "voice": "main",
+   "start": 1346.18,
+   "end": 1348.58,
+   "text": "Massaro backs into Cafu, and keeps it.",
+   "caption": "Massaro backs into Cafu, and keeps it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l286",
+   "voice": "main",
+   "start": 1348.88,
+   "end": 1351.9,
+   "text": "Viola arrives like a train, and he gets the ball.",
+   "caption": "Viola arrives like a train, and he gets the ball.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l287",
+   "voice": "second",
+   "start": 1352.2,
+   "end": 1355.74,
+   "text": "Socks down, shirts out. That is what extra time looks like.",
+   "caption": "Socks down, shirts out. That is what extra time looks like.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l288",
+   "voice": "second",
+   "start": 1357.67,
+   "end": 1362.02,
+   "text": "Nice and calm from Taffarel. A nervous goalkeeper makes a nervous defence.",
+   "caption": "Nice and calm from Taffarel. A nervous goalkeeper makes a nervous defence.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l289",
+   "voice": "main",
+   "start": 1363.84,
+   "end": 1366.69,
+   "text": "Viola asks for it, and Aldair gives it to him.",
+   "caption": "Viola asks for it, and Aldair gives it to him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l290",
+   "voice": "main",
+   "start": 1366.99,
+   "end": 1369.56,
+   "text": "Bebeto comes short, lays it off to Viola.",
+   "caption": "Bebeto comes short, lays it off to Viola.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l291",
+   "voice": "main",
+   "start": 1369.86,
+   "end": 1373.0,
+   "text": "Italy have it now, and Donadoni is asking for calm.",
+   "caption": "Italy have it now, and Donadoni is asking for calm.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l292",
+   "voice": "second",
+   "start": 1375.83,
+   "end": 1380.74,
+   "text": "Roberto Baggio is playing on the shoulder of Marcio Santos. Any slip, and he is in.",
+   "caption": "Roberto Baggio is playing on the shoulder of Marcio Santos. Any slip, and he is in.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l293",
+   "voice": "main",
+   "start": 1386.35,
+   "end": 1393.46,
    "text": "It is over after one hundred and twenty minutes, and it is still level. Brazil nil, Italy nil. We are going to penalties.",
    "caption": "It is over after one hundred and twenty minutes, and it is still level. Brazil nil, Italy nil. We are going to penalties.",
    "basis": "sourced"
   },
   {
-   "id": "l321",
+   "id": "l294",
    "voice": "second",
-   "start": 1385.11,
-   "end": 1390.99,
+   "start": 1393.81,
+   "end": 1399.69,
    "text": "Five each. No defenders, no team-mates, nobody to pass to. Just you, the ball and the goalkeeper.",
    "caption": "Five each. No defenders, no team-mates, nobody to pass to. Just you, the ball and the goalkeeper.",
    "basis": "opinion"
   },
   {
-   "id": "l322",
+   "id": "l295",
    "voice": "main",
-   "start": 1392.14,
-   "end": 1395.39,
+   "start": 1400.84,
+   "end": 1404.09,
    "text": "Italy first. Baresi is first. It is a very long walk.",
    "caption": "Italy first. Baresi is first. It is a very long walk.",
    "basis": "sourced"
   },
   {
-   "id": "l323",
+   "id": "l296",
    "voice": "main",
-   "start": 1396.99,
-   "end": 1399.56,
+   "start": 1405.69,
+   "end": 1408.26,
    "text": "Over the bar! He has put it over the bar!",
    "caption": "Over the bar! He has put it over the bar!",
    "basis": "sourced"
   },
   {
-   "id": "l324",
+   "id": "l297",
    "voice": "second",
-   "start": 1399.91,
-   "end": 1405.34,
+   "start": 1408.61,
+   "end": 1414.04,
    "text": "Three weeks after an operation, he has run for two hours. And now this. He is on his knees.",
    "caption": "Three weeks after an operation, he has run for two hours. And now this. He is on his knees.",
    "basis": "opinion"
   },
   {
-   "id": "l325",
+   "id": "l298",
    "voice": "main",
-   "start": 1405.69,
-   "end": 1407.29,
+   "start": 1414.39,
+   "end": 1415.99,
    "text": "Still nobody has scored.",
    "caption": "Still nobody has scored.",
    "basis": "sourced"
   },
   {
-   "id": "l326",
+   "id": "l299",
    "voice": "main",
-   "start": 1408.44,
-   "end": 1411.07,
-   "text": "Brazil. Marcio Santos takes a deep breath.",
-   "caption": "Brazil. Marcio Santos takes a deep breath.",
+   "start": 1417.14,
+   "end": 1420.45,
+   "text": "Brazil. Marcio Santos next. No hiding place out there.",
+   "caption": "Brazil. Marcio Santos next. No hiding place out there.",
    "basis": "sourced"
   },
   {
-   "id": "l327",
+   "id": "l300",
    "voice": "main",
-   "start": 1412.67,
-   "end": 1414.16,
+   "start": 1422.05,
+   "end": 1423.54,
    "text": "Saved! Pagliuca saves!",
    "caption": "Saved! Pagliuca saves!",
    "basis": "sourced"
   },
   {
-   "id": "l328",
+   "id": "l301",
    "voice": "second",
-   "start": 1414.51,
-   "end": 1418.85,
+   "start": 1423.89,
+   "end": 1428.23,
    "text": "Low to the right, and Pagliuca went the right way. Nobody has scored yet!",
    "caption": "Low to the right, and Pagliuca went the right way. Nobody has scored yet!",
    "basis": "opinion"
   },
   {
-   "id": "l329",
+   "id": "l302",
    "voice": "main",
-   "start": 1419.2,
-   "end": 1420.8,
+   "start": 1428.58,
+   "end": 1430.18,
    "text": "Still nobody has scored.",
    "caption": "Still nobody has scored.",
    "basis": "sourced"
   },
   {
-   "id": "l330",
+   "id": "l303",
    "voice": "main",
-   "start": 1421.95,
-   "end": 1423.38,
+   "start": 1431.33,
+   "end": 1432.76,
    "text": "Italy. Now Albertini.",
    "caption": "Italy. Now Albertini.",
    "basis": "sourced"
   },
   {
-   "id": "l331",
+   "id": "l304",
    "voice": "main",
-   "start": 1424.98,
-   "end": 1426.7,
+   "start": 1434.36,
+   "end": 1436.08,
    "text": "Scores! No doubt about it!",
    "caption": "Scores! No doubt about it!",
    "basis": "sourced"
   },
   {
-   "id": "l332",
+   "id": "l305",
    "voice": "second",
-   "start": 1427.05,
-   "end": 1429.9,
+   "start": 1436.43,
+   "end": 1439.29,
    "text": "Top corner. That is the answer after two misses.",
    "caption": "Top corner. That is the answer after two misses.",
    "basis": "opinion"
   },
   {
-   "id": "l333",
+   "id": "l306",
    "voice": "main",
-   "start": 1430.25,
-   "end": 1431.74,
+   "start": 1439.64,
+   "end": 1441.12,
    "text": "Brazil nil, Italy one.",
    "caption": "Brazil nil, Italy one.",
    "basis": "sourced"
   },
   {
-   "id": "l334",
+   "id": "l307",
    "voice": "main",
-   "start": 1432.89,
-   "end": 1435.35,
+   "start": 1442.27,
+   "end": 1444.73,
    "text": "Brazil. Here is Romario, number eleven.",
    "caption": "Brazil. Here is Romario, number eleven.",
    "basis": "sourced"
   },
   {
-   "id": "l335",
+   "id": "l308",
    "voice": "main",
-   "start": 1436.95,
-   "end": 1439.18,
-   "text": "Goal! The goalkeeper had no chance!",
-   "caption": "Goal! The goalkeeper had no chance!",
+   "start": 1446.33,
+   "end": 1447.76,
+   "text": "Goal! Another one in!",
+   "caption": "Goal! Another one in!",
    "basis": "sourced"
   },
   {
-   "id": "l336",
+   "id": "l309",
    "voice": "second",
-   "start": 1439.53,
-   "end": 1442.61,
+   "start": 1448.11,
+   "end": 1451.2,
    "text": "It touched the post on the way in. He will not care.",
    "caption": "It touched the post on the way in. He will not care.",
    "basis": "opinion"
   },
   {
-   "id": "l337",
+   "id": "l310",
    "voice": "main",
-   "start": 1442.96,
-   "end": 1443.71,
+   "start": 1451.55,
+   "end": 1452.3,
    "text": "One each.",
    "caption": "One each.",
    "basis": "sourced"
   },
   {
-   "id": "l338",
+   "id": "l311",
    "voice": "main",
-   "start": 1444.86,
-   "end": 1447.77,
+   "start": 1453.45,
+   "end": 1456.36,
    "text": "Italy. The next man is Evani, number seventeen.",
    "caption": "Italy. The next man is Evani, number seventeen.",
    "basis": "sourced"
   },
   {
-   "id": "l339",
+   "id": "l312",
    "voice": "main",
-   "start": 1449.37,
-   "end": 1450.24,
+   "start": 1457.96,
+   "end": 1458.82,
    "text": "In it goes!",
    "caption": "In it goes!",
    "basis": "sourced"
   },
   {
-   "id": "l340",
+   "id": "l313",
    "voice": "second",
-   "start": 1450.59,
-   "end": 1453.61,
+   "start": 1459.17,
+   "end": 1462.2,
    "text": "High and in the middle, while the goalkeeper dived.",
    "caption": "High and in the middle, while the goalkeeper dived.",
    "basis": "opinion"
   },
   {
-   "id": "l341",
+   "id": "l314",
    "voice": "main",
-   "start": 1453.96,
-   "end": 1455.45,
+   "start": 1462.55,
+   "end": 1464.04,
    "text": "Brazil one, Italy two.",
    "caption": "Brazil one, Italy two.",
    "basis": "sourced"
   },
   {
-   "id": "l342",
+   "id": "l315",
    "voice": "main",
-   "start": 1456.6,
-   "end": 1459.68,
+   "start": 1465.19,
+   "end": 1468.27,
    "text": "Brazil. Branco puts the ball down, and steps back.",
    "caption": "Brazil. Branco puts the ball down, and steps back.",
    "basis": "sourced"
   },
   {
-   "id": "l343",
+   "id": "l316",
    "voice": "main",
-   "start": 1461.28,
-   "end": 1463.0,
+   "start": 1469.87,
+   "end": 1471.59,
    "text": "In! He makes it look easy!",
    "caption": "In! He makes it look easy!",
    "basis": "sourced"
   },
   {
-   "id": "l344",
+   "id": "l317",
    "voice": "second",
-   "start": 1463.35,
-   "end": 1466.95,
+   "start": 1471.94,
+   "end": 1475.54,
    "text": "Bottom left corner. He did not try to break the net for once.",
    "caption": "Bottom left corner. He did not try to break the net for once.",
    "basis": "opinion"
   },
   {
-   "id": "l345",
+   "id": "l318",
    "voice": "main",
-   "start": 1467.3,
-   "end": 1468.05,
+   "start": 1475.89,
+   "end": 1476.64,
    "text": "Two each.",
    "caption": "Two each.",
    "basis": "sourced"
   },
   {
-   "id": "l346",
+   "id": "l319",
    "voice": "main",
-   "start": 1469.2,
-   "end": 1471.94,
+   "start": 1477.79,
+   "end": 1480.53,
    "text": "Italy. Massaro is next. Listen to the noise.",
    "caption": "Italy. Massaro is next. Listen to the noise.",
    "basis": "sourced"
   },
   {
-   "id": "l347",
+   "id": "l320",
    "voice": "main",
-   "start": 1473.54,
-   "end": 1475.03,
+   "start": 1482.13,
+   "end": 1483.62,
    "text": "Saved! Taffarel saves!",
    "caption": "Saved! Taffarel saves!",
    "basis": "sourced"
   },
   {
-   "id": "l348",
+   "id": "l321",
    "voice": "second",
-   "start": 1475.38,
-   "end": 1478.69,
+   "start": 1483.97,
+   "end": 1487.28,
    "text": "Down to his left, two hands on it. That is a huge save.",
    "caption": "Down to his left, two hands on it. That is a huge save.",
    "basis": "opinion"
   },
   {
-   "id": "l349",
+   "id": "l322",
    "voice": "main",
-   "start": 1479.04,
-   "end": 1479.79,
+   "start": 1487.63,
+   "end": 1488.38,
    "text": "Two each.",
    "caption": "Two each.",
    "basis": "sourced"
   },
   {
-   "id": "l350",
+   "id": "l323",
    "voice": "main",
-   "start": 1480.94,
-   "end": 1483.0,
+   "start": 1489.53,
+   "end": 1491.59,
    "text": "Brazil. Dunga. Everything stops.",
    "caption": "Brazil. Dunga. Everything stops.",
    "basis": "sourced"
   },
   {
-   "id": "l351",
+   "id": "l324",
    "voice": "main",
-   "start": 1484.6,
-   "end": 1486.43,
+   "start": 1493.19,
+   "end": 1495.02,
    "text": "That is a very good penalty!",
    "caption": "That is a very good penalty!",
    "basis": "sourced"
   },
   {
-   "id": "l352",
+   "id": "l325",
    "voice": "second",
-   "start": 1486.78,
-   "end": 1490.26,
+   "start": 1495.37,
+   "end": 1498.85,
    "text": "The captain, into the bottom corner. Now Italy must score.",
    "caption": "The captain, into the bottom corner. Now Italy must score.",
    "basis": "opinion"
   },
   {
-   "id": "l353",
+   "id": "l326",
    "voice": "main",
-   "start": 1490.61,
-   "end": 1492.22,
+   "start": 1499.2,
+   "end": 1500.8,
    "text": "Brazil three, Italy two.",
    "caption": "Brazil three, Italy two.",
    "basis": "sourced"
   },
   {
-   "id": "l354",
+   "id": "l327",
    "voice": "main",
-   "start": 1493.37,
-   "end": 1497.24,
-   "text": "Italy. It is Roberto Baggio. He does not look at the goalkeeper.",
-   "caption": "Italy. It is Roberto Baggio. He does not look at the goalkeeper.",
+   "start": 1501.95,
+   "end": 1506.05,
+   "text": "Italy. It is Roberto Baggio. The whole ground is holding its breath.",
+   "caption": "Italy. It is Roberto Baggio. The whole ground is holding its breath.",
    "basis": "sourced"
   },
   {
-   "id": "l355",
+   "id": "l328",
    "voice": "main",
-   "start": 1498.84,
-   "end": 1502.38,
+   "start": 1507.65,
+   "end": 1511.19,
    "text": "Over the bar! Over the bar! Brazil have won the World Cup!",
    "caption": "Over the bar! Over the bar! Brazil have won the World Cup!",
    "basis": "sourced"
   },
   {
-   "id": "l356",
+   "id": "l329",
    "voice": "second",
-   "start": 1502.73,
-   "end": 1507.35,
+   "start": 1511.54,
+   "end": 1516.17,
    "text": "It is still going up. He is looking at the spot. I do not want to look at him.",
    "caption": "It is still going up. He is looking at the spot. I do not want to look at him.",
    "basis": "opinion"
   },
   {
-   "id": "l357",
+   "id": "l330",
    "voice": "main",
-   "start": 1507.7,
-   "end": 1513.45,
+   "start": 1516.52,
+   "end": 1522.26,
    "text": "Brazil are champions of the world for the fourth time. The first final ever settled by penalties.",
    "caption": "Brazil are champions of the world for the fourth time. The first final ever settled by penalties.",
    "basis": "sourced"
   },
   {
-   "id": "l358",
+   "id": "l331",
    "voice": "second",
-   "start": 1513.8,
-   "end": 1518.49,
+   "start": 1522.61,
+   "end": 1527.3,
    "text": "And one man stands on the spot with his hands on his hips, looking at the grass.",
    "caption": "And one man stands on the spot with his hands on his hips, looking at the grass.",
    "basis": "opinion"
   },
   {
-   "id": "l359",
+   "id": "l332",
    "voice": "main",
-   "start": 1518.84,
-   "end": 1523.56,
+   "start": 1527.65,
+   "end": 1532.38,
    "text": "Without Roberto Baggio, Italy would not have been here. Remember that part too.",
    "caption": "Without Roberto Baggio, Italy would not have been here. Remember that part too.",
    "basis": "sourced"
   },
   {
-   "id": "l360",
+   "id": "l333",
    "voice": "main",
-   "start": 1524.71,
-   "end": 1528.14,
+   "start": 1533.53,
+   "end": 1536.95,
    "text": "In the referee's notebook, four yellow cards and no red.",
    "caption": "In the referee's notebook, four yellow cards and no red.",
    "basis": "sourced"
   },
   {
-   "id": "l361",
+   "id": "l334",
    "voice": "main",
-   "start": 1528.49,
-   "end": 1533.38,
+   "start": 1537.3,
+   "end": 1542.2,
    "text": "Carlos Alberto Parreira is the coach of the champions, and Dunga is their captain.",
    "caption": "Carlos Alberto Parreira is the coach of the champions, and Dunga is their captain.",
    "basis": "sourced"
   },
   {
-   "id": "l362",
+   "id": "l335",
    "voice": "second",
-   "start": 1533.73,
-   "end": 1542.13,
-   "text": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
+   "start": 1542.55,
+   "end": 1549.52,
+   "text": "Every goal, every card and every change is from the match record. The passing between them is our own, stick by stick.",
+   "caption": "Every goal, every card and every change is from the match record. The passing between them is our own, stick by stick.",
    "basis": "sourced"
   },
   {
-   "id": "l363",
+   "id": "l336",
    "voice": "main",
-   "start": 1542.48,
-   "end": 1549.08,
-   "text": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
-   "caption": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
+   "start": 1549.87,
+   "end": 1554.88,
+   "text": "Tell us which of the twenty-three you want to see again. And thank you for watching.",
+   "caption": "Tell us which of the twenty-three you want to see again. And thank you for watching.",
    "basis": "opinion"
   }
  ]

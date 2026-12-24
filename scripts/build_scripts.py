@@ -7,13 +7,16 @@ Clock: one match minute lasts ten seconds of video. Every line carries a basis:
   simulated  linking play between recorded moments (ordinary passes and tackles only)
 Rules: nothing about the result, the score or the cards is said before it happens; no commentator is ever named.
 """
-import collections, datetime, json, os, random, re, sys, unicodedata
+import collections, datetime, itertools, json, os, random, re, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
 import finals_research as R, stories_a, stories_b, match_extra as X, phrases as P
 
 FIN = json.load(open(f"{ROOT}/data/finals.json", encoding="utf8")); FIN = {m["year"]: m for m in (FIN if isinstance(FIN, list) else FIN["matches"])}
 LINEUPS = {int(k): v for k, v in json.load(open(f"{ROOT}/data/lineups.json")).items()}
 S = {**stories_a.S, **stories_b.S}
+ROAD = json.load(open(f"{ROOT}/data/road.json", encoding="utf8"))
+STADIUM = {int(k): v for k, v in json.load(open(f"{ROOT}/data/stadiums.json", encoding="utf8")).items()}
+SAME = 4  # a line without a name in it is used in this many videos at most
 USED = collections.Counter()
 
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
@@ -77,7 +80,7 @@ class Match:
     def __init__(s, y):
         s.y, s.m, s.rng = y, FIN[y], random.Random(y)
         s.t = sorted(LINEUPS[y], key=lambda t: t["team"]); s.name = {t["code"]: t["team"] for t in s.t}; s.code = {v: k for k, v in s.name.items()}
-        s.lines, s.events, s.periods, s.used, s.last_used = [], [], [], set(), {}
+        s.lines, s.events, s.periods, s.used = [], [], [], set()
         s.score = {t["code"]: 0 for t in s.t}; s.num = {(t["code"], p["name"]): p["number"] for t in s.t for p in t["starters"] + t["subs"]}
         s.cards = X.CARDS.get(y, []); s.now = 1.0; s.country = "West Germany" if y == 1974 else s.m["country"]; v = asc(s.m["venue"].split(",")[0]); s.stad = ("" if v in ("Soccer City", "Wembley", "MetLife Stadium") else "the ") + v; s.ref = R.BASIC[y][2].partition(" (")[0].split()[-1]; s.phase = ""; s.poss = s.rng.randrange(2); s.late = []
 
@@ -107,31 +110,43 @@ class Match:
         od = r.choice(b["D"]); mk = X.MARK.get(s.y, {})
         for star in (f, f2):
             if mk.get(star) in b["D"] + b["M"]: od = mk[star]
-        O = s.t[1 - s.poss]["team"]; return dict(T=s.t[s.poss]["team"], O=O, OA=ADJ[O], gk=a["gk"], d=d, d2=d2, m=m, m2=m2, f=f, f2=f2, od=od, om=r.choice([p for p in b["M"] if p != od] or b["M"]), of=r.choice(b["F"]), ref=s.ref, stad=cap(s.stad), coT=s.coach(s.poss), coO=s.coach(1 - s.poss), **{"n" + k: (f", number {num(n)}," if (n := s.num.get((s.t[s.poss]["code"], v))) else ",") for k, v in dict(d=d, m=m, f=f, f2=f2).items()})
+        O = s.t[1 - s.poss]["team"]; return dict(T=s.t[s.poss]["team"], O=O, OA=ADJ[O], gk=a["gk"], d=d, d2=d2, m=m, m2=m2, f=f, f2=f2, od=od, om=r.choice([p for p in b["M"] if p != od] or b["M"]), of=r.choice(b["F"]), ref=s.ref, stad=cap(s.stad), coT=s.coach(s.poss), coO=s.coach(1 - s.poss), **{"n" + k: (f", number {num(n)}," if (n := s.num.get((s.t[s.poss]["code"], v))) else ",") for k, v in dict(d=d, d2=d2, m=m, f=f, f2=f2).items()})
     def coach(s, i): return s.t[i]["coach"].split(" (")[0].split(" / ")[0]
-    def pick(s, bank, sl):
-        o = [t for t in bank if t not in s.used] or [t for t in bank if s.now - s.last_used.get(t, -999) > 420]
+    def cond(s, tag, sl, minute):
+        """Does the state of the match allow this line? The tags are explained in phrases.py."""
+        a, b = s.t[s.poss]["code"], s.t[1 - s.poss]["code"]; x, z = s.score[a], s.score[b]; goals = [e for e in s.events if e["type"] == "goal"]
+        done = {e["player"] for e in goals if not e["own_goal"]}; on = {p["name"] for t in s.t for p in t["starters"]}
+        return {"nil": not goals, "level": x == z, "lead": x != z, "one": abs(x - z) == 1, "two+": abs(x - z) > 1, "fresh": bool(goals) and s.now - goals[-1]["t"] < 80,
+                "early": minute <= 30, "on": minute > 20, "mid": 20 < minute <= 70, "late": minute > 70, "open": minute < 60 or (x >= z and minute < 90),
+                "T_ok": x >= z, "O_ok": z >= x, "T_up": x > z, "O_up": z > x, "T_dn": x < z, "O_dn": z < x, "T_clean": not z, "O_clean": not x,
+                "f_dry": sl["f"] not in done, "f2_dry": sl["f2"] not in done, "f_scored": sl["f"] in done, "f2_scored": sl["f2"] in done, "f_long": sl["f"] in on and minute >= 25,
+                "break": s.phase == "first" and minute < 45, "leather": s.m["ball"] == "leather", "nosub": s.y < 1970, "busy": len(s.cards) >= 5, "not50": s.y != 1950, "pens": s.y >= 1982}[tag]
+    def pick(s, bank, sl, minute):
+        """The least used line that fits this moment of the match and has not been heard in this video."""
+        o = []
+        for t in bank:
+            c, _, body = t.rpartition("| "); lim = 99 if "{" in body else SAME
+            if t not in s.used and USED[t] < lim and all(s.cond(k, sl, minute) for k in c.split("&") if c): o.append((t, body))
         if not o: return None
-        lo = min(USED[t] for t in o); t = s.rng.choice([t for t in o if USED[t] <= lo + 1]); s.used.add(t); USED[t] += 1; s.last_used[t] = s.now
-        return t.format(**sl)
+        lo = min(USED[t] for t, _ in o); t, body = s.rng.choice([q for q in o if USED[q[0]] <= lo + 1]); s.used.add(t); USED[t] += 1
+        return body.format(**sl)
+    def fixed(s, key, **k):
+        bank = P.FIX_OLD[key] if key in P.FIX_OLD and s.y < 1970 else P.FIX[key]; t = min(bank, key=lambda x: USED[x]); USED[t] += 1; return t.format(**k)
 
     def linking(s, minute, room):
         """One spell of ordinary play that fits in `room` seconds, or nothing."""
         sl = s.slots(max(1, minute)); r = s.rng; a, b = s.t[0]["code"], s.t[1]["code"]; lead = s.score[a] - s.score[b]
         sl["L"], sl["B"] = (s.name[a], s.name[b]) if lead > 0 else (s.name[b], s.name[a]); sl["LA"] = ADJ[sl["L"]]
-        kinds = [["S", "M", "E", "R"], ["S", "E", "R"], ["M", "M", "E"], ["R"], ["S", "M", "E"], ["R", "S", "E"]]; r.shuffle(kinds)
+        kinds = [["S", "M", "E", "R"], ["S", "E", "R"], ["M", "E", "R"], ["R"], ["S", "M", "E"], ["R", "S", "E"], ["R"]]; r.shuffle(kinds)
         for ks in kinds:
             if room < {4: 13, 3: 9.5, 1: 5}[len(ks)]: continue
             out = []
             for k in ks:
                 if k == "R":
-                    pool = P.REM
-                    if r.random() < .5:
-                        ctx = ("extra" if s.phase == "extra" else "level_late" if not lead and minute > 70 else "level_early" if not lead and minute > 12 else "lead_late" if lead and minute > 70 else "lead_early" if lead else None)
-                        ex = (P.CTX[ctx] if ctx else []) + [t for k2 in MOOD.get(s.y, []) for t in P.CTX[k2]]
-                        pool = [t for t in ex if t not in s.used] or P.REM
-                    t = s.pick(pool, sl); out.append(("s", t, "opinion"))
-                else: out.append(("m", s.pick({"S": P.START, "M": P.MID, "E": P.END}[k], sl), "simulated"))
+                    ctx = "extra" if s.phase == "extra" else "level_late" if not lead and minute > 70 else "level_early" if not lead and minute > 12 else "lead_late" if lead and minute > 70 else "lead_early" if lead else None
+                    ex = (P.CTX[ctx] if ctx else []) + [t for k2 in MOOD.get(s.y, []) for t in P.CTX[k2]]
+                    t = (r.random() < .35 and s.pick(ex, sl, minute)) or s.pick(P.REM, sl, minute); out.append(("s", t, "opinion"))
+                else: out.append(("m", s.pick({"S": P.START, "M": P.MID, "E": P.END}[k], sl, minute), "simulated"))
                 if out[-1][1] is None: out.pop()
             if out and s.length(out, .3) + .3 <= room:
                 if "E" in ks: s.poss = 1 - s.poss
@@ -199,6 +214,7 @@ class Match:
         y, m = s.y, s.m; a, b = s.t; r = R.BASIC[y]; d = datetime.date.fromisoformat(m["date"])
         s.block([(v, t, "sourced") for v, t in X.REPLACE_PRE.get(y, S[y]["pre"])[:2]])
         s.say("m", f"Welcome to {m['city']}, {s.country}, and to {s.stad}. It is {d:%A}, the {ordinal(d.day)} of {d:%B}, {year_words(y)}.".replace("the the", "the"), "sourced")
+        s.say("m", STADIUM[y]["say"][0], "sourced")
         k = CLOCK.get(r[0]); s.say("m", (f"Kick-off is at {k}, local time. " if k else f"Kick-off is at {KICK[y]}, local time. " if y == 1962 else "We kick off in the afternoon. ") + f"The official attendance is {num(r[1])}.", "sourced")
         s.say("s", WEATHER[y], "sourced"); s.block([(v, t, "sourced") for v, t in X.REPLACE_PRE.get(y, S[y]["pre"])[2:] + [l for e in X.EXTRA[y] if e[0] == 0 for l in e[3]]])
         s.say("m", f"{a['team']} against {b['team']}. Let us meet the teams.", "sourced")
@@ -213,12 +229,12 @@ class Match:
                 ps = xi[at:at + n]; at += n
                 s.say("m", f"{l}, " + (". ".join(cap(one(p)) if j else one(p) for j, p in enumerate(ps)) if ps[0]["number"] else ", ".join(one(p).rstrip(",") for p in ps[:-1]) + (", and " if n > 1 and ps[-2].get("captain") else " and " if n > 1 else "") + one(ps[-1]).rstrip(",")) + ".", "sourced")
             if (y, c) not in ASSUMED and re.fullmatch(r"[\d-]+", t["formation"]): s.say("s", f"So that is a {' '.join(num(int(n)) for n in t['formation'].split('-'))} for {t['team']}.", "sourced")
-        if m["kit_status"] in ("sourced", "partial"):
+        if m["kit_status"] in ("sourced", "traditional"):
             for t in s.t:
                 kt = m["kits"]["winner" if t["team"] == m["winner"] else "runner_up"]
                 sh = (f"{colour(kt['shirt'])} and {colour(kt['shirt2'])} {'checks' if kt['pattern'] == 'checks' else 'stripes'}" if kt.get("pattern") in ("stripes", "checks") else colour(kt["shirt"]) + " shirts")
                 s.say("m", f"{t['team']} are in {sh}.", "sourced")
-        nm, _, na = r[2].partition(" ("); s.say("m", f"The referee is {nm}, from {na.rstrip(')')}.", "sourced"); s.say("m", "The captains shake hands, the whistle goes to his lips, and here we go.", "sourced"); s.now += .6
+        nm, _, na = r[2].partition(" ("); s.say("m", f"The referee is {nm}, from {na.rstrip(')')}.", "sourced"); s.say("m", s.fixed("kick"), "sourced"); s.now += .6
 
     def when(s, mi, add): return f"{ordinal(mi)} minute" + (" plus stoppage time" if add else "")
 
@@ -238,6 +254,7 @@ class Match:
             out.append(k)
         for mi, lines in X.FACTS.get(y, []): out.append(dict(m=mi, per=mi, pri=2, lead=[], body=[(v, t, "sourced") for v, t in lines], event=dict(type="background", minute=str(mi))))
         assert gi == len(s.m["goals"]), y
+        s.place(out, s.road())
         first = True
         for mi, c, p, col, why in s.cards:
             base, _, ad = mi.partition("+"); base = int(base); ev = dict(type="card", minute=mi, team=c, player=p, number=s.num.get((c, p)), card=col)
@@ -262,6 +279,57 @@ class Match:
                                 event=dict(type="substitution", minute=mi, team=t["code"], changes=[dict(on=p["name"], on_number=p["number"], off=p["for"], off_number=s.num.get((t["code"], p["for"]))) for p in ps])))
         return out
 
+    def road(s):
+        """Recorded facts for the quiet spells: how both teams got here and when they met before (data/road.json)."""
+        y, r = s.y, s.rng; R_ = ROAD[str(y)]; told = " ".join(t for v, t in X.REPLACE_PRE.get(y, S[y]["pre"]) + [l for _, ls in X.FACTS.get(y, []) for l in ls] + [l for e in S[y]["ev"] + X.EXTRA[y] for l in e[3]] + S[y]["ht"])
+        sc = lambda a, b: f"{nil(max(a, b))} {nil(min(a, b))}" if a != b else ("nil nil" if not a else f"{num(a)} each"); new = lambda m: m["opp"] not in told; out = []
+        by = lambda a, b: f"by {num(max(a, b))} goal{'s' * (max(a, b) > 1)} to {nil(min(a, b))}"; semi = y not in (1950, 1974, 1978); quarter = semi and y not in (1930, 1982); one = lambda *a: r.choice(a)
+        for t in [q["team"] for q in s.t]:
+            g = [dict(m, opp=re.sub(r"^(United States|Republic of Ireland)$", r"the \1", m["opp"])) for m in R_["road"][t]]; f, l = g[0], g[-1]; mine = []
+            semi_told = any("semi-final" in q and (t in q or "Both" in q) for q in re.split(r"[.!?]", told))
+            if new(f):
+                k = by(f["us"], f["them"])
+                mine.append(one(f"{t} opened this tournament with a win over {f['opp']}, {k}.", f"First match of this World Cup for {t}, they beat {f['opp']} {k}.", f"It began well for {t}. {cap(f['opp'])}, beaten {k}.") if f["us"] > f["them"] else
+                            one(f"{t} lost their first match here, to {f['opp']}, {k}. And look where they are now.", f"It is easy to forget that {f['opp']} beat {t} in the first match, {k}.") if f["us"] < f["them"] else
+                            one(f"{t} started this tournament with a draw, {sc(f['us'], f['them'])}, against {f['opp']}.", f"Only a draw for {t} in their first match, {sc(f['us'], f['them'])}, with {f['opp']}."))
+            if new(l) and l is not f and not semi_told:
+                k = by(l["us"], l["them"]); w = "the semi-final" if semi else "their last match"
+                mine.append(one(f"{t} beat {l['opp']} in {w}, {k}.", f"To get here, {t} had to go past {l['opp']}. They did it {k}.", f"{cap(l['opp'])} were the last team to try to stop {t}. They lost {k}.") if l["us"] > l["them"] else
+                            f"{t} needed penalties to beat {l['opp']} in the semi-final. It was {sc(l['us'], l['them'])} after extra time." if semi else f"{t} drew their last match, {sc(l['us'], l['them'])}, with {l['opp']}.")
+            if quarter and "quarter-final" not in told and new(g[-2]) and g[-2]["us"] > g[-2]["them"] and g[-2]["opp"] != l["opp"]: mine.append(f"In the quarter-final it was {g[-2]['opp']}, and {t} won it {by(g[-2]['us'], g[-2]['them'])}.")
+            u, z = sum(m["us"] for m in g), sum(m["them"] for m in g); n = len(g); lost = [m for m in g if m["us"] < m["them"]]
+            if "let in" not in told: mine.append(one(f"{cap(num(u))} goals in {num(n)} matches for {t} before today.", f"{t} have scored {num(u)} on the way here, and let in {num(z)}.", f"Before today {t} had played {num(n)} matches here, with {num(u)} goals for and {num(z)} against."))
+            if all(m["us"] > m["them"] for m in g): mine.append(f"{t} have won every match they have played at this World Cup.")
+            elif not lost: mine.append(f"Nobody has beaten {t} at this tournament yet.")
+            elif len(lost) == 1 and new(lost[0]) and lost[0] is not f: mine.append(f"The only team to beat {t} on the way here was {lost[0]['opp']}, {by(lost[0]['us'], lost[0]['them'])}.")
+            both_ok = all(m["us"] >= m["them"] for q in R_["road"].values() for m in q)
+            if both_ok:
+                mine = [q for q in mine if not q.startswith(("Nobody has beaten", f"{t} have won every"))]
+                if t == s.t[0]["team"]: mine.insert(0, one("Neither of these two has lost a match at this tournament. After today, that changes for one of them.", "Two teams, and not one defeat between them at this World Cup.") if y != 1950 else "Two teams, and not one defeat between them at this World Cup.")
+            r.shuffle(mine); out.append(mine[:5 if s.m["extra_time"] else 4])
+        met = [m for m in R_["met"] if m["year"] != y]; both = []; a, b = [q["team"] for q in s.t]; ga, gb = a.replace("West ", ""), b.replace("West ", "")
+        same = [m for m in R_["road"][a] if m["opp"] == b]; said = re.search(r"\bmet\b|rematch", told)
+        if same and not said: both.append(f"They have met once already at this World Cup, and it finished {sc(same[0]['us'], same[0]['them'])}.")
+        elif met and not same and not said:
+            m = met[-1]; p, q = m["score"][ga], m["score"][gb]; W = "West " if 1950 <= m["year"] <= 1990 else ""; nm = lambda n: W + n if n == "Germany" else n
+            both.append(f"The last time these two met at a World Cup was in {year_words(m['year'])}. " + (f"{nm(ga if p > q else gb)} won it {by(p, q)}." if p != q else f"It finished {sc(p, q)}."))
+        elif not met and not same and y > 1930 and not said: both.append(one("These two have never met at a World Cup before today.", f"First meeting at a World Cup for {a} and {b}.", f"{a} and {b} have waited until now to meet at a World Cup."))
+        old = [q for q in FIN.values() if q["year"] < y]
+        for t in (a, b):
+            k = [q["year"] for q in old if t.replace("West ", "") in (q["winner"].replace("West ", ""), q["runner_up"].replace("West ", ""))]; w = [q["year"] for q in old if q["winner"].replace("West ", "") == t.replace("West ", "")]
+            if w and not re.search(r"world titles|World Cups|holders|won it|won this", told): both.append(f"{t} have won this trophy {'once before, in' if len(w) == 1 else ('twice' if len(w) == 2 else num(len(w)) + ' times') + ' before, most recently in'} {year_words(w[-1])}.")
+            elif k and not w and y - k[-1] > 4 and "lost" not in told: both.append(f"{t} have been this close before, in {year_words(k[-1])}, and it got away from them.")
+        q = [x for p in itertools.zip_longest(both, STADIUM[y]["say"][1:], *out) for x in p if x]
+        return [(("s", "m")[i % 2], x) for i, x in enumerate(q)]
+    def place(s, out, facts):
+        """Spread the facts over the quiet minutes, away from everything that is on record."""
+        busy = [k["m"] for k in out]; hi = 112 if s.m["extra_time"] else 86; free = [m for m in range(5, hi) if m not in (44, 45, 46, 47, 89, 90, 91, 104, 105, 106) and all(abs(m - b) >= 1.6 for b in busy)]
+        for i, (v, x) in enumerate(facts):
+            want = 5 + (hi - 6) * (i + .5) / len(facts)
+            if not free: break
+            m = min(free, key=lambda q: abs(q - want)); free = [q for q in free if abs(q - m) >= 3]
+            out.append(dict(m=m, per=m, pri=2, lead=[], body=[(v, x, "sourced")], event=dict(type="background", minute=str(m))))
+
     def tally(s):
         a, c = [t["code"] for t in s.t]; x, z = s.score[a], s.score[c]
         return f"{s.name[a]} {nil(x)}, {s.name[c]} {nil(z)}" if x != z or not x else f"{s.name[a]} {num(x)}, {s.name[c]} {num(z)}"
@@ -273,8 +341,8 @@ class Match:
             top = max([b["m"] for b in period(lo, hi)] + [0]); return max(hi + base, int(top) + 1)
         base = 0 if y < 1974 else 1 if y < 1994 else 2
         s.play("first half", 0, length(0, 45, base), period(0, 45))
-        s.say("m", f"The whistle goes for half-time. {s.tally()}.", "sourced"); s.block([(v, t, "opinion") for v, t in st["ht"]]); s.now += 1.2
-        s.say("m", "The teams are back out. Second half.", "sourced")
+        s.say("m", s.fixed("half", tally=s.tally()), "sourced"); s.block([(v, t, "opinion") for v, t in st["ht"]]); s.now += 1.2
+        s.say("m", s.fixed("back"), "sourced")
         s.play("second half", 45, length(46, 90, base), period(46, 90))
         et = s.m["extra_time"]
         if et:
@@ -283,9 +351,9 @@ class Match:
             s.say("m", f"They change ends. No rest now, just a drink and a word. {s.tally()}.", "sourced")
             s.play("extra time, second half", 105, length(106, 120, 0), period(106, 120))
         else:
-            s.say("m", "The referee looks at his watch. He blows!", "sourced"); s.block([(v, t, "opinion" if v == "s" else "sourced") for v, t in st["ft"]])
+            s.say("m", s.fixed("end"), "sourced"); s.block([(v, t, "opinion" if v == "s" else "sourced") for v, t in st["ft"]])
         if y in R.PENS: s.shootout()
-        elif et: s.say("m", "That is the final whistle! It is all over!", "sourced")
+        elif et: s.say("m", s.fixed("end"), "sourced")
         s.block([(v, t, "opinion" if v == "s" else "sourced") for v, t in st["end"]]); s.summary()
         return s.export()
 
@@ -295,8 +363,8 @@ class Match:
         s.say("s", "Five each. No defenders, no team-mates, nobody to pass to. Just you, the ball and the goalkeeper.", "opinion")
         kicks = R.PENS[y][1]; full = {"ITA": "Italy", "BRA": "Brazil", "FRA": "France", "ARG": "Argentina"}; sc = collections.Counter(); taken = collections.Counter(); gk = {}
         for i, t in enumerate(s.t): gk[t["code"]] = s.pitch(i, 120)["gk"]
-        walk = ["{p} is first. It is a very long walk.", "Now {p}.", "{p} puts the ball down, and steps back.", "It is {p}. He does not look at the goalkeeper.", "Here is {p}, number {n}.", "{p} is next. Listen to the noise.", "{p} takes a deep breath.", "The next man is {p}, number {n}.", "{p}. Everything stops."]
-        good = ["Scores! No doubt about it!", "In! He makes it look easy!", "He puts it away!", "Goal! The goalkeeper had no chance!", "Yes! Straight in!", "He scores, and he hardly smiles!", "In it goes!", "That is a very good penalty!"]
+        walk = ["{p} is first. It is a very long walk.", "Now {p}.", "{p} puts the ball down, and steps back.", "It is {p}. The whole ground is holding its breath.", "Here is {p}, number {n}.", "{p} is next. Listen to the noise.", "{p} next. No hiding place out there.", "The next man is {p}, number {n}.", "{p}. Everything stops."]
+        good = ["Scores! No doubt about it!", "In! He makes it look easy!", "He puts it away!", "Goal! Another one in!", "Yes! He scores!", "It is in the net!", "In it goes!", "That is a very good penalty!"]
         after = {("ITA", "Baresi"): "Three weeks after an operation, he has run for two hours. And now this. He is on his knees.", ("BRA", "Marcio Santos"): "Low to the right, and Pagliuca went the right way. Nobody has scored yet!",
                  ("ITA", "Albertini"): "Top corner. That is the answer after two misses.", ("BRA", "Romario"): "It touched the post on the way in. He will not care.", ("ITA", "Evani"): "High and in the middle, while the goalkeeper dived.",
                  ("BRA", "Branco"): "Bottom left corner. He did not try to break the net for once.", ("ITA", "Massaro"): "Down to his left, two hands on it. That is a huge save.", ("BRA", "Dunga"): "The captain, into the bottom corner. Now Italy must score.",
@@ -329,8 +397,8 @@ class Match:
             yel = sum("yellow" in c for c in cols) + (y == 2022); red = sum("red" in c for c in cols)
             s.say("m", f"In the referee's notebook, {num(yel)} yellow card{'s' * (yel != 1)}" + (f" and {num(red)} red" if red else " and no red") + ".", "sourced")
         w = next(t for t in s.t if t["team"] == s.m["winner"]); s.say("m", f"{w['coach'].split(' (')[0]} is the coach of the champions, and {next(p['name'] for p in w['starters'] if p.get('captain'))} is their captain.", "sourced")
-        s.say("s", "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.", "sourced")
-        s.say("m", "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.", "opinion"); s.now += 3
+        s.say("s", s.fixed("note"), "sourced")
+        s.say("m", s.fixed("out"), "opinion"); s.now += 3
 
     def export(s):
         y, m, r = s.y, s.m, R.BASIC[s.y]; a, c = s.t; title, thumb = X.TITLES[y]; tot = round(s.now, 1)
@@ -338,7 +406,7 @@ class Match:
         desc = (f"{a['team']} against {c['team']}, {asc(m['venue'])}, {m['city']}, {s.country}, {datetime.date.fromisoformat(m['date']):%d %B %Y}. The whole final, minute by minute, played by stick figures.\n"
                 "Goals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.")
         return dict(title=title, thumbnail_text=thumb, description=desc, fictional=False, year=y, length_s=tot, teams=[a["team"], c["team"]],
-            info=dict(date=m["date"], kick_off=r[0], venue=m["venue"], city=m["city"], country=s.country, attendance=r[1], referee=r[2], conditions=r[3], caution=r[7], coaches={t["code"]: t["coach"] for t in s.t}, sources=r[8]),
+            info=dict(date=m["date"], kick_off=r[0], venue=m["venue"], stadium={k: v for k, v in STADIUM[y].items() if k != "say"}, city=m["city"], country=s.country, attendance=r[1], referee=r[2], conditions=r[3], caution=r[7], coaches={t["code"]: t["coach"] for t in s.t}, sources=r[8]),
             result_after_match=dict(score=s.score, penalties=getattr(s, "pens", None), winner=m["winner"]), periods=s.periods, events=s.events, lines=s.lines)
 
 

@@ -4,7 +4,7 @@
  "description": "Argentina against Germany, Maracana, Rio de Janeiro, Brazil, 13 July 2014. The whole final, minute by minute, played by stick figures.\nGoals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.",
  "fictional": false,
  "year": 2014,
- "length_s": 1441.3,
+ "length_s": 1442.6,
  "teams": [
   "Argentina",
   "Germany"
@@ -13,6 +13,17 @@
   "date": "2014-07-13",
   "kick_off": "16:00",
   "venue": "Maracana",
+  "stadium": {
+   "name": "Maracana",
+   "city": "Rio de Janeiro",
+   "country": "Brazil",
+   "opened": 1950,
+   "architects": "Waldir Ramos, Raphael Galvao and others",
+   "capacity": null,
+   "running_track": false,
+   "roof": "white membrane ring roof, new for 2014",
+   "source": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+  },
   "city": "Rio de Janeiro",
   "country": "Brazil",
   "attendance": 74738,
@@ -36,62 +47,74 @@
  "periods": [
   {
    "name": "first half",
-   "start": 98.08,
-   "end": 568.08,
+   "start": 102.53,
+   "end": 572.53,
    "clock_from": 0,
    "clock_to": 47
   },
   {
    "name": "second half",
-   "start": 580.23,
-   "end": 1050.23,
+   "start": 584.8,
+   "end": 1054.8,
    "clock_from": 45,
    "clock_to": 92
   },
   {
    "name": "extra time, first half",
-   "start": 1059.32,
-   "end": 1209.32,
+   "start": 1063.88,
+   "end": 1213.88,
    "clock_from": 90,
    "clock_to": 105
   },
   {
    "name": "extra time, second half",
-   "start": 1215.22,
-   "end": 1395.22,
+   "start": 1219.79,
+   "end": 1399.79,
    "clock_from": 105,
    "clock_to": 123
   }
  ],
  "events": [
   {
-   "t": 138.08,
-   "clock_t": 138.08,
+   "t": 142.53,
+   "clock_t": 142.53,
    "type": "chance",
    "minute": "4"
   },
   {
-   "t": 188.08,
-   "clock_t": 188.08,
+   "t": 192.53,
+   "clock_t": 192.53,
    "type": "chance",
    "minute": "9"
   },
   {
-   "t": 268.08,
-   "clock_t": 268.08,
+   "t": 212.53,
+   "clock_t": 212.53,
+   "type": "background",
+   "minute": "11"
+  },
+  {
+   "t": 272.53,
+   "clock_t": 272.53,
    "type": "injury",
    "minute": "17",
    "minute_estimated": true
   },
   {
-   "t": 308.08,
-   "clock_t": 308.08,
+   "t": 312.53,
+   "clock_t": 312.53,
    "type": "chance",
    "minute": "21"
   },
   {
-   "t": 388.28,
-   "clock_t": 388.28,
+   "t": 332.53,
+   "clock_t": 332.53,
+   "type": "background",
+   "minute": "23"
+  },
+  {
+   "t": 392.73,
+   "clock_t": 392.73,
    "type": "card",
    "minute": "29",
    "team": "GER",
@@ -100,14 +123,14 @@
    "card": "yellow"
   },
   {
-   "t": 398.08,
-   "clock_t": 398.08,
+   "t": 402.53,
+   "clock_t": 402.53,
    "type": "disallowed",
    "minute": "30"
   },
   {
-   "t": 418.38,
-   "clock_t": 418.38,
+   "t": 422.83,
+   "clock_t": 422.83,
    "type": "substitution",
    "minute": "32",
    "team": "GER",
@@ -121,8 +144,14 @@
    ]
   },
   {
-   "t": 438.28,
-   "clock_t": 438.28,
+   "t": 442.53,
+   "clock_t": 442.53,
+   "type": "background",
+   "minute": "34"
+  },
+  {
+   "t": 447.63,
+   "clock_t": 442.73,
    "type": "card",
    "minute": "34",
    "team": "GER",
@@ -131,26 +160,26 @@
    "card": "yellow"
   },
   {
-   "t": 468.08,
-   "clock_t": 468.08,
+   "t": 472.53,
+   "clock_t": 472.53,
    "type": "save",
    "minute": "37"
   },
   {
-   "t": 498.08,
-   "clock_t": 498.08,
+   "t": 502.53,
+   "clock_t": 502.53,
    "type": "clearance",
    "minute": "40"
   },
   {
-   "t": 558.08,
-   "clock_t": 558.08,
+   "t": 562.53,
+   "clock_t": 562.53,
    "type": "woodwork",
    "minute": "45+1"
   },
   {
-   "t": 590.53,
-   "clock_t": 590.53,
+   "t": 595.1,
+   "clock_t": 595.1,
    "type": "substitution",
    "minute": "46",
    "team": "ARG",
@@ -164,26 +193,38 @@
    ]
   },
   {
-   "t": 600.23,
-   "clock_t": 600.23,
+   "t": 604.8,
+   "clock_t": 604.8,
    "type": "chance",
    "minute": "47"
   },
   {
-   "t": 690.23,
-   "clock_t": 690.23,
+   "t": 624.8,
+   "clock_t": 624.8,
+   "type": "background",
+   "minute": "49"
+  },
+  {
+   "t": 694.8,
+   "clock_t": 694.8,
    "type": "collision",
    "minute": "56"
   },
   {
-   "t": 720.23,
-   "clock_t": 720.23,
+   "t": 724.8,
+   "clock_t": 724.8,
    "type": "save",
    "minute": "59"
   },
   {
-   "t": 770.43,
-   "clock_t": 770.43,
+   "t": 744.8,
+   "clock_t": 744.8,
+   "type": "background",
+   "minute": "61"
+  },
+  {
+   "t": 775.0,
+   "clock_t": 775.0,
    "type": "card",
    "minute": "64",
    "team": "ARG",
@@ -192,8 +233,8 @@
    "card": "yellow"
   },
   {
-   "t": 780.43,
-   "clock_t": 780.43,
+   "t": 785.0,
+   "clock_t": 785.0,
    "type": "card",
    "minute": "65",
    "team": "ARG",
@@ -202,20 +243,26 @@
    "card": "yellow"
   },
   {
-   "t": 840.23,
-   "clock_t": 840.23,
+   "t": 824.8,
+   "clock_t": 824.8,
+   "type": "background",
+   "minute": "69"
+  },
+  {
+   "t": 844.8,
+   "clock_t": 844.8,
    "type": "chance",
    "minute": "71"
   },
   {
-   "t": 880.23,
-   "clock_t": 880.23,
+   "t": 884.8,
+   "clock_t": 884.8,
    "type": "chance",
    "minute": "75"
   },
   {
-   "t": 910.53,
-   "clock_t": 910.53,
+   "t": 915.1,
+   "clock_t": 915.1,
    "type": "substitution",
    "minute": "78",
    "team": "ARG",
@@ -229,14 +276,20 @@
    ]
   },
   {
-   "t": 950.23,
-   "clock_t": 950.23,
+   "t": 934.8,
+   "clock_t": 934.8,
+   "type": "background",
+   "minute": "80"
+  },
+  {
+   "t": 954.8,
+   "clock_t": 954.8,
    "type": "chance",
    "minute": "82"
   },
   {
-   "t": 990.53,
-   "clock_t": 990.53,
+   "t": 995.1,
+   "clock_t": 995.1,
    "type": "substitution",
    "minute": "86",
    "team": "ARG",
@@ -250,8 +303,8 @@
    ]
   },
   {
-   "t": 1010.53,
-   "clock_t": 1010.53,
+   "t": 1015.1,
+   "clock_t": 1015.1,
    "type": "substitution",
    "minute": "88",
    "team": "GER",
@@ -265,20 +318,32 @@
    ]
   },
   {
-   "t": 1069.32,
-   "clock_t": 1069.32,
+   "t": 1073.88,
+   "clock_t": 1073.88,
    "type": "save",
    "minute": "91"
   },
   {
-   "t": 1129.32,
-   "clock_t": 1129.32,
+   "t": 1093.88,
+   "clock_t": 1093.88,
+   "type": "background",
+   "minute": "93"
+  },
+  {
+   "t": 1133.88,
+   "clock_t": 1133.88,
    "type": "chance",
    "minute": "97"
   },
   {
-   "t": 1295.22,
-   "clock_t": 1295.22,
+   "t": 1239.79,
+   "clock_t": 1239.79,
+   "type": "background",
+   "minute": "107"
+  },
+  {
+   "t": 1299.79,
+   "clock_t": 1299.79,
    "type": "goal",
    "minute": "113",
    "team": "GER",
@@ -295,14 +360,14 @@
    }
   },
   {
-   "t": 1324.98,
-   "clock_t": 1315.22,
+   "t": 1329.03,
+   "clock_t": 1319.79,
    "type": "chance",
    "minute": "115"
   },
   {
-   "t": 1365.52,
-   "clock_t": 1365.52,
+   "t": 1370.09,
+   "clock_t": 1370.09,
    "type": "substitution",
    "minute": "120",
    "team": "GER",
@@ -316,8 +381,8 @@
    ]
   },
   {
-   "t": 1385.22,
-   "clock_t": 1385.22,
+   "t": 1389.79,
+   "clock_t": 1389.79,
    "type": "free kick",
    "minute": "120+2",
    "minute_estimated": true
@@ -355,385 +420,385 @@
    "id": "l004",
    "voice": "main",
    "start": 21.72,
-   "end": 29.4,
+   "end": 27.41,
+   "text": "The old concrete roof is gone. The new one is a white membrane, and it covers almost every seat.",
+   "caption": "The old concrete roof is gone. The new one is a white membrane, and it covers almost every seat.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l005",
+   "voice": "main",
+   "start": 27.76,
+   "end": 35.44,
    "text": "Kick-off is at four in the afternoon, local time. The official attendance is seventy-four thousand, seven hundred and thirty-eight.",
    "caption": "Kick-off is at four in the afternoon, local time. The official attendance is seventy-four thousand, seven hundred and thirty-eight.",
    "basis": "sourced"
   },
   {
-   "id": "l005",
+   "id": "l006",
    "voice": "second",
-   "start": 29.75,
-   "end": 32.21,
+   "start": 35.79,
+   "end": 38.25,
    "text": "Fair weather, about twenty-three degrees.",
    "caption": "Fair weather, about twenty-three degrees.",
    "basis": "sourced"
   },
   {
-   "id": "l006",
+   "id": "l007",
    "voice": "main",
-   "start": 32.56,
-   "end": 35.81,
+   "start": 38.6,
+   "end": 41.85,
    "text": "This is the third time these two have met in a final.",
    "caption": "This is the third time these two have met in a final.",
    "basis": "sourced"
   },
   {
-   "id": "l007",
+   "id": "l008",
    "voice": "main",
-   "start": 36.16,
-   "end": 39.18,
+   "start": 42.2,
+   "end": 45.22,
    "text": "Argentina against Germany. Let us meet the teams.",
    "caption": "Argentina against Germany. Let us meet the teams.",
    "basis": "sourced"
   },
   {
-   "id": "l008",
+   "id": "l009",
    "voice": "main",
-   "start": 39.53,
-   "end": 42.5,
+   "start": 45.57,
+   "end": 48.54,
    "text": "Argentina first. The coach is Alejandro Sabella.",
    "caption": "Argentina first. The coach is Alejandro Sabella.",
    "basis": "sourced"
   },
   {
-   "id": "l009",
+   "id": "l010",
    "voice": "main",
-   "start": 42.85,
-   "end": 44.68,
+   "start": 48.89,
+   "end": 50.72,
    "text": "In goal, number one, Romero.",
    "caption": "In goal, number one, Romero.",
    "basis": "sourced"
   },
   {
-   "id": "l010",
+   "id": "l011",
    "voice": "main",
-   "start": 45.03,
-   "end": 49.53,
+   "start": 51.07,
+   "end": 55.57,
    "text": "In defence, four, Zabaleta. Fifteen, Demichelis. Two, Garay. Sixteen, Rojo.",
    "caption": "In defence, four, Zabaleta. Fifteen, Demichelis. Two, Garay. Sixteen, Rojo.",
    "basis": "sourced"
   },
   {
-   "id": "l011",
+   "id": "l012",
    "voice": "main",
-   "start": 49.88,
-   "end": 53.58,
+   "start": 55.92,
+   "end": 59.62,
    "text": "In midfield, six, Biglia. Fourteen, Mascherano. Eight, Perez.",
    "caption": "In midfield, six, Biglia. Fourteen, Mascherano. Eight, Perez.",
    "basis": "sourced"
   },
   {
-   "id": "l012",
+   "id": "l013",
    "voice": "main",
-   "start": 53.93,
-   "end": 58.15,
+   "start": 59.97,
+   "end": 64.19,
    "text": "Up front, ten, the captain, Messi. Nine, Higuain. Twenty-two, Lavezzi.",
    "caption": "Up front, ten, the captain, Messi. Nine, Higuain. Twenty-two, Lavezzi.",
    "basis": "sourced"
   },
   {
-   "id": "l013",
+   "id": "l014",
    "voice": "second",
-   "start": 58.5,
-   "end": 61.07,
+   "start": 64.54,
+   "end": 67.11,
    "text": "So that is a four three three for Argentina.",
    "caption": "So that is a four three three for Argentina.",
    "basis": "sourced"
   },
   {
-   "id": "l014",
+   "id": "l015",
    "voice": "main",
-   "start": 61.42,
-   "end": 63.48,
+   "start": 67.46,
+   "end": 69.52,
    "text": "Germany, coached by Joachim Low.",
    "caption": "Germany, coached by Joachim Low.",
    "basis": "sourced"
   },
   {
-   "id": "l015",
+   "id": "l016",
    "voice": "main",
-   "start": 63.83,
-   "end": 65.6,
+   "start": 69.87,
+   "end": 71.64,
    "text": "In goal, number one, Neuer.",
    "caption": "In goal, number one, Neuer.",
    "basis": "sourced"
   },
   {
-   "id": "l016",
+   "id": "l017",
    "voice": "main",
-   "start": 65.95,
-   "end": 71.07,
+   "start": 71.99,
+   "end": 77.12,
    "text": "In defence, sixteen, the captain, Lahm. Twenty, Boateng. Five, Hummels. Four, Howedes.",
    "caption": "In defence, sixteen, the captain, Lahm. Twenty, Boateng. Five, Hummels. Four, Howedes.",
    "basis": "sourced"
   },
   {
-   "id": "l017",
+   "id": "l018",
    "voice": "main",
-   "start": 71.42,
-   "end": 74.9,
+   "start": 77.47,
+   "end": 80.94,
    "text": "In midfield, twenty-three, Kramer. Seven, Schweinsteiger.",
    "caption": "In midfield, twenty-three, Kramer. Seven, Schweinsteiger.",
    "basis": "sourced"
   },
   {
-   "id": "l018",
+   "id": "l019",
    "voice": "main",
-   "start": 75.25,
-   "end": 79.41,
+   "start": 81.29,
+   "end": 85.45,
    "text": "Ahead of them, thirteen, Thomas Muller. Eighteen, Kroos. Eight, Ozil.",
    "caption": "Ahead of them, thirteen, Thomas Muller. Eighteen, Kroos. Eight, Ozil.",
    "basis": "sourced"
   },
   {
-   "id": "l019",
+   "id": "l020",
    "voice": "main",
-   "start": 79.76,
-   "end": 81.59,
+   "start": 85.8,
+   "end": 87.63,
    "text": "And up front, eleven, Klose.",
    "caption": "And up front, eleven, Klose.",
    "basis": "sourced"
   },
   {
-   "id": "l020",
+   "id": "l021",
    "voice": "second",
-   "start": 81.94,
-   "end": 84.51,
+   "start": 87.98,
+   "end": 90.56,
    "text": "So that is a four two three one for Germany.",
    "caption": "So that is a four two three one for Germany.",
    "basis": "sourced"
   },
   {
-   "id": "l021",
+   "id": "l022",
    "voice": "main",
-   "start": 84.86,
-   "end": 86.75,
+   "start": 90.91,
+   "end": 92.79,
    "text": "Argentina are in navy shirts.",
    "caption": "Argentina are in navy shirts.",
    "basis": "sourced"
   },
   {
-   "id": "l022",
+   "id": "l023",
    "voice": "main",
-   "start": 87.1,
-   "end": 88.93,
+   "start": 93.14,
+   "end": 94.97,
    "text": "Germany are in white shirts.",
    "caption": "Germany are in white shirts.",
    "basis": "sourced"
   },
   {
-   "id": "l023",
+   "id": "l024",
    "voice": "main",
-   "start": 89.28,
-   "end": 91.91,
+   "start": 95.32,
+   "end": 97.95,
    "text": "The referee is Nicola Rizzoli, from Italy.",
    "caption": "The referee is Nicola Rizzoli, from Italy.",
    "basis": "sourced"
   },
   {
-   "id": "l024",
-   "voice": "main",
-   "start": 92.26,
-   "end": 96.53,
-   "text": "The captains shake hands, the whistle goes to his lips, and here we go.",
-   "caption": "The captains shake hands, the whistle goes to his lips, and here we go.",
-   "basis": "sourced"
-  },
-  {
    "id": "l025",
    "voice": "main",
-   "start": 100.97,
-   "end": 102.92,
-   "text": "Kramer drives forward with it.",
-   "caption": "Kramer drives forward with it.",
-   "basis": "simulated"
+   "start": 98.3,
+   "end": 100.98,
+   "text": "No more talking. Let us play some football.",
+   "caption": "No more talking. Let us play some football.",
+   "basis": "sourced"
   },
   {
    "id": "l026",
    "voice": "main",
-   "start": 103.22,
-   "end": 106.07,
-   "text": "Schweinsteiger to Kramer, and out to the wing.",
-   "caption": "Schweinsteiger to Kramer, and out to the wing.",
+   "start": 105.48,
+   "end": 109.36,
+   "text": "That is a good first touch from Kramer, and it gives him a yard.",
+   "caption": "That is a good first touch from Kramer, and it gives him a yard.",
    "basis": "simulated"
   },
   {
    "id": "l027",
    "voice": "main",
-   "start": 106.37,
-   "end": 109.51,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
+   "start": 109.66,
+   "end": 112.63,
+   "text": "A clever little pass inside, and Ozil is moving.",
+   "caption": "A clever little pass inside, and Ozil is moving.",
    "basis": "simulated"
   },
   {
    "id": "l028",
-   "voice": "second",
-   "start": 111.06,
-   "end": 113.68,
-   "text": "That is good covering. One goes, one stays.",
-   "caption": "That is good covering. One goes, one stays.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 112.93,
+   "end": 115.72,
+   "text": "It is a yard behind Ozil, and he has to stop.",
+   "caption": "It is a yard behind Ozil, and he has to stop.",
+   "basis": "simulated"
   },
   {
    "id": "l029",
    "voice": "second",
-   "start": 116.49,
-   "end": 120.03,
-   "text": "They keep going down that side. Somebody has seen something.",
-   "caption": "They keep going down that side. Somebody has seen something.",
+   "start": 116.02,
+   "end": 118.93,
+   "text": "Lahm has a lovely left foot, or a very lucky one.",
+   "caption": "Lahm has a lovely left foot, or a very lucky one.",
    "basis": "opinion"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 121.45,
-   "end": 123.96,
-   "text": "Demichelis looks up, and he has options.",
-   "caption": "Demichelis looks up, and he has options.",
+   "start": 120.76,
+   "end": 124.86,
+   "text": "Argentina, patient. Zabaleta to Romero, and out again to Demichelis.",
+   "caption": "Argentina, patient. Zabaleta to Romero, and out again to Demichelis.",
    "basis": "simulated"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 124.26,
-   "end": 127.12,
-   "text": "Quick feet from Higuain, he skips past Kramer.",
-   "caption": "Quick feet from Higuain, he skips past Kramer.",
+   "start": 125.16,
+   "end": 128.24,
+   "text": "Higuain hugs the line, and the ball sticks to him.",
+   "caption": "Higuain hugs the line, and the ball sticks to him.",
    "basis": "simulated"
   },
   {
    "id": "l032",
    "voice": "main",
-   "start": 127.42,
-   "end": 130.67,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
+   "start": 128.54,
+   "end": 131.96,
+   "text": "It comes to nothing, but you can feel Argentina growing.",
+   "caption": "It comes to nothing, but you can feel Argentina growing.",
    "basis": "simulated"
   },
   {
    "id": "l033",
+   "voice": "second",
+   "start": 134.3,
+   "end": 138.36,
+   "text": "Kroos is pulling them all over the place, and somebody should use it.",
+   "caption": "Kroos is pulling them all over the place, and somebody should use it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l034",
    "voice": "main",
-   "start": 135.09,
-   "end": 137.43,
+   "start": 139.54,
+   "end": 141.88,
    "text": "Argentina break, Zabaleta to Higuain!",
    "caption": "Argentina break, Zabaleta to Higuain!",
    "basis": "sourced"
   },
   {
-   "id": "l034",
+   "id": "l035",
    "voice": "main",
-   "start": 137.78,
-   "end": 139.44,
+   "start": 142.23,
+   "end": 143.89,
    "text": "Across the goal and wide.",
    "caption": "Across the goal and wide.",
    "basis": "sourced"
   },
   {
-   "id": "l035",
-   "voice": "main",
-   "start": 141.98,
-   "end": 143.93,
-   "text": "Neuer rolls it out to Howedes.",
-   "caption": "Neuer rolls it out to Howedes.",
-   "basis": "simulated"
-  },
-  {
    "id": "l036",
    "voice": "main",
-   "start": 144.23,
-   "end": 148.27,
-   "text": "Schweinsteiger goes himself, he has a lot of grass in front of him.",
-   "caption": "Schweinsteiger goes himself, he has a lot of grass in front of him.",
+   "start": 148.3,
+   "end": 150.36,
+   "text": "Now Lahm fancies a walk with it.",
+   "caption": "Now Lahm fancies a walk with it.",
    "basis": "simulated"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 148.57,
-   "end": 151.65,
-   "text": "Demichelis slides, and he takes the ball, cleanly.",
-   "caption": "Demichelis slides, and he takes the ball, cleanly.",
+   "start": 150.66,
+   "end": 153.11,
+   "text": "Wide now, to Ozil, and he has got room.",
+   "caption": "Wide now, to Ozil, and he has got room.",
    "basis": "simulated"
   },
   {
    "id": "l038",
-   "voice": "second",
-   "start": 151.95,
-   "end": 154.92,
-   "text": "Rizzoli is letting the game flow, and I like that.",
-   "caption": "Rizzoli is letting the game flow, and I like that.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 153.41,
+   "end": 155.36,
+   "text": "Rojo has seen that one before.",
+   "caption": "Rojo has seen that one before.",
+   "basis": "simulated"
   },
   {
    "id": "l039",
    "voice": "main",
-   "start": 157.61,
-   "end": 160.13,
-   "text": "Wide now, to Messi, and he has got room.",
-   "caption": "Wide now, to Messi, and he has got room.",
+   "start": 157.15,
+   "end": 159.38,
+   "text": "Garay looks up, and he has options.",
+   "caption": "Garay looks up, and he has options.",
    "basis": "simulated"
   },
   {
    "id": "l040",
    "voice": "main",
-   "start": 160.43,
-   "end": 162.82,
-   "text": "Messi down the line now, at full pace.",
-   "caption": "Messi down the line now, at full pace.",
+   "start": 159.68,
+   "end": 162.53,
+   "text": "Higuain lets it run too far, and Lahm mops up.",
+   "caption": "Higuain lets it run too far, and Lahm mops up.",
    "basis": "simulated"
   },
   {
    "id": "l041",
-   "voice": "main",
-   "start": 163.12,
-   "end": 166.43,
-   "text": "Howedes stays on his feet, and that is why he wins it.",
-   "caption": "Howedes stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 162.83,
+   "end": 166.54,
+   "text": "Everybody in here has an opinion about Lavezzi. Including Lahm.",
+   "caption": "Everybody in here has an opinion about Lavezzi. Including Lahm.",
+   "basis": "opinion"
   },
   {
    "id": "l042",
-   "voice": "main",
-   "start": 168.19,
-   "end": 171.16,
-   "text": "Germany start again from the back, with Boateng.",
-   "caption": "Germany start again from the back, with Boateng.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 169.54,
+   "end": 173.71,
+   "text": "The distances are too big. Kramer and Kroos are in different postcodes.",
+   "caption": "The distances are too big. Kramer and Kroos are in different postcodes.",
+   "basis": "opinion"
   },
   {
    "id": "l043",
-   "voice": "main",
-   "start": 171.46,
-   "end": 174.26,
-   "text": "And there is Ozil, number eight, on the move.",
-   "caption": "And there is Ozil, number eight, on the move.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 175.03,
+   "end": 178.98,
+   "text": "Simple football is the hardest football. Kramer makes it look easy.",
+   "caption": "Simple football is the hardest football. Kramer makes it look easy.",
+   "basis": "opinion"
   },
   {
    "id": "l044",
    "voice": "main",
-   "start": 174.56,
-   "end": 177.35,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
+   "start": 179.28,
+   "end": 182.64,
+   "text": "Perez tries to turn, and Kramer takes it away from him.",
+   "caption": "Perez tries to turn, and Kramer takes it away from him.",
    "basis": "simulated"
   },
   {
    "id": "l045",
-   "voice": "second",
-   "start": 177.65,
-   "end": 181.48,
-   "text": "Watch the space behind Demichelis. That is where I would play it.",
-   "caption": "Watch the space behind Demichelis. That is where I would play it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 182.94,
+   "end": 185.91,
+   "text": "Germany want it too quickly, and it comes apart.",
+   "caption": "Germany want it too quickly, and it comes apart.",
+   "basis": "simulated"
   },
   {
    "id": "l046",
    "voice": "main",
-   "start": 184.35,
-   "end": 187.43,
+   "start": 188.8,
+   "end": 191.88,
    "text": "Messi leaves Hummels behind! He is at the by-line!",
    "caption": "Messi leaves Hummels behind! He is at the by-line!",
    "basis": "sourced"
@@ -741,2548 +806,2287 @@
   {
    "id": "l047",
    "voice": "main",
-   "start": 187.78,
-   "end": 189.84,
+   "start": 192.23,
+   "end": 194.29,
    "text": "Schweinsteiger gets there first.",
    "caption": "Schweinsteiger gets there first.",
    "basis": "sourced"
   },
   {
    "id": "l048",
-   "voice": "second",
-   "start": 192.62,
-   "end": 197.01,
-   "text": "When Perez has it, everybody else starts to run. That tells you something.",
-   "caption": "When Perez has it, everybody else starts to run. That tells you something.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 197.08,
+   "end": 200.67,
+   "text": "Higuain wants it in behind. Perez gives it to him in front.",
+   "caption": "Higuain wants it in behind. Perez gives it to him in front.",
+   "basis": "simulated"
   },
   {
    "id": "l049",
    "voice": "main",
-   "start": 197.31,
-   "end": 200.28,
-   "text": "Romero goes long this time, looking for Higuain.",
-   "caption": "Romero goes long this time, looking for Higuain.",
+   "start": 200.97,
+   "end": 203.82,
+   "text": "Howedes puts it out for a throw. Safety first.",
+   "caption": "Howedes puts it out for a throw. Safety first.",
    "basis": "simulated"
   },
   {
    "id": "l050",
-   "voice": "main",
-   "start": 200.58,
-   "end": 203.66,
-   "text": "And Hummels says no thanks, and thumps it upfield.",
-   "caption": "And Hummels says no thanks, and thumps it upfield.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 204.12,
+   "end": 209.04,
+   "text": "Look how early Mascherano turns his head. He has the picture before he has the ball.",
+   "caption": "Look how early Mascherano turns his head. He has the picture before he has the ball.",
+   "basis": "opinion"
   },
   {
    "id": "l051",
    "voice": "second",
-   "start": 205.23,
-   "end": 210.48,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Mascherano working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Mascherano working.",
-   "basis": "opinion"
+   "start": 212.23,
+   "end": 217.95,
+   "text": "The Maracana had the deciding match in nineteen fifty. Sixty-four years later, here we are again.",
+   "caption": "The Maracana had the deciding match in nineteen fifty. Sixty-four years later, here we are again.",
+   "basis": "sourced"
   },
   {
    "id": "l052",
    "voice": "second",
-   "start": 212.33,
-   "end": 214.67,
-   "text": "You can hear every shout from the bench.",
-   "caption": "You can hear every shout from the bench.",
+   "start": 221.14,
+   "end": 225.54,
+   "text": "Neuer has been a spectator for a while. That is hard as well, you go cold.",
+   "caption": "Neuer has been a spectator for a while. That is hard as well, you go cold.",
    "basis": "opinion"
   },
   {
    "id": "l053",
    "voice": "main",
-   "start": 216.35,
-   "end": 219.03,
-   "text": "Boateng chests it down and plays it simple.",
-   "caption": "Boateng chests it down and plays it simple.",
+   "start": 225.84,
+   "end": 229.2,
+   "text": "Schweinsteiger, number seven, wants it, and he gets it.",
+   "caption": "Schweinsteiger, number seven, wants it, and he gets it.",
    "basis": "simulated"
   },
   {
    "id": "l054",
    "voice": "main",
-   "start": 219.33,
-   "end": 222.81,
-   "text": "Thomas Muller and Ozil, side by side, both asking for it.",
-   "caption": "Thomas Muller and Ozil, side by side, both asking for it.",
+   "start": 229.5,
+   "end": 233.43,
+   "text": "Argentina shut the gate, with Mascherano the last man through it.",
+   "caption": "Argentina shut the gate, with Mascherano the last man through it.",
    "basis": "simulated"
   },
   {
    "id": "l055",
-   "voice": "main",
-   "start": 223.11,
-   "end": 226.19,
-   "text": "Argentina have everybody back. There is no way in.",
-   "caption": "Argentina have everybody back. There is no way in.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 235.11,
+   "end": 239.28,
+   "text": "You need one player who is not nervous. For Argentina it is Mascherano.",
+   "caption": "You need one player who is not nervous. For Argentina it is Mascherano.",
+   "basis": "opinion"
   },
   {
    "id": "l056",
-   "voice": "second",
-   "start": 228.52,
-   "end": 232.58,
-   "text": "There is a long way to go, and you can see that nobody wants to rush.",
-   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 239.58,
+   "end": 242.38,
+   "text": "Romero takes his time, then finds Demichelis.",
+   "caption": "Romero takes his time, then finds Demichelis.",
+   "basis": "simulated"
   },
   {
    "id": "l057",
    "voice": "main",
-   "start": 234.92,
-   "end": 237.89,
-   "text": "A long throw from Romero, and Perez is on to it.",
-   "caption": "A long throw from Romero, and Perez is on to it.",
+   "start": 242.68,
+   "end": 245.76,
+   "text": "Well held up by Boateng, until his friends arrive.",
+   "caption": "Well held up by Boateng, until his friends arrive.",
    "basis": "simulated"
   },
   {
    "id": "l058",
    "voice": "main",
-   "start": 238.19,
-   "end": 240.59,
-   "text": "He runs into a crowd of German shirts.",
-   "caption": "He runs into a crowd of German shirts.",
+   "start": 247.27,
+   "end": 251.71,
+   "text": "Schweinsteiger and Perez, shoulder to shoulder, and Schweinsteiger has it.",
+   "caption": "Schweinsteiger and Perez, shoulder to shoulder, and Schweinsteiger has it.",
    "basis": "simulated"
   },
   {
    "id": "l059",
-   "voice": "second",
-   "start": 240.89,
-   "end": 245.0,
-   "text": "Boateng has read everything so far. It is like he has seen the script.",
-   "caption": "Boateng has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 252.01,
+   "end": 255.49,
+   "text": "Ozil, a drop of the shoulder, and he is by the first man.",
+   "caption": "Ozil, a drop of the shoulder, and he is by the first man.",
+   "basis": "simulated"
   },
   {
    "id": "l060",
    "voice": "main",
-   "start": 247.09,
-   "end": 250.35,
-   "text": "Won back by Schweinsteiger, and Germany can go again.",
-   "caption": "Won back by Schweinsteiger, and Germany can go again.",
+   "start": 255.79,
+   "end": 259.72,
+   "text": "Demichelis takes no chances, and it goes back where it came from.",
+   "caption": "Demichelis takes no chances, and it goes back where it came from.",
    "basis": "simulated"
   },
   {
    "id": "l061",
-   "voice": "main",
-   "start": 250.65,
-   "end": 253.67,
-   "text": "Kramer switches it, all the way across the pitch.",
-   "caption": "Kramer switches it, all the way across the pitch.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 260.02,
+   "end": 265.28,
+   "text": "You do not stop Ozil with one man. You slow him down with one man, and stop him with two.",
+   "caption": "You do not stop Ozil with one man. You slow him down with one man, and stop him with two.",
+   "basis": "opinion"
   },
   {
    "id": "l062",
    "voice": "main",
-   "start": 253.97,
-   "end": 256.99,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l063",
-   "voice": "second",
-   "start": 257.29,
-   "end": 260.2,
-   "text": "Clever. He used his body before he used his foot.",
-   "caption": "Clever. He used his body before he used his foot.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l064",
-   "voice": "main",
-   "start": 264.97,
-   "end": 267.43,
+   "start": 269.43,
+   "end": 271.88,
    "text": "Kramer and Garay, that is a nasty bang.",
    "caption": "Kramer and Garay, that is a nasty bang.",
    "basis": "sourced"
   },
   {
-   "id": "l065",
+   "id": "l063",
    "voice": "main",
-   "start": 267.78,
-   "end": 271.82,
+   "start": 272.23,
+   "end": 276.28,
    "text": "Kramer is down. It was the shoulder, right on the side of the head.",
    "caption": "Kramer is down. It was the shoulder, right on the side of the head.",
    "basis": "sourced"
   },
   {
-   "id": "l066",
+   "id": "l064",
    "voice": "second",
-   "start": 272.17,
-   "end": 276.4,
+   "start": 276.63,
+   "end": 280.85,
    "text": "He is getting up, but he does not look right. That needs a proper look.",
    "caption": "He is getting up, but he does not look right. That needs a proper look.",
    "basis": "opinion"
   },
   {
+   "id": "l065",
+   "voice": "second",
+   "start": 284.13,
+   "end": 288.07,
+   "text": "Lavezzi is asking questions. Howedes does not have all the answers.",
+   "caption": "Lavezzi is asking questions. Howedes does not have all the answers.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l066",
+   "voice": "second",
+   "start": 289.77,
+   "end": 293.37,
+   "text": "Rizzoli has the best view in the ground, and the hardest job.",
+   "caption": "Rizzoli has the best view in the ground, and the hardest job.",
+   "basis": "opinion"
+  },
+  {
    "id": "l067",
    "voice": "main",
-   "start": 279.41,
-   "end": 283.22,
-   "text": "Argentina win it in midfield, Biglia with a good strong tackle.",
-   "caption": "Argentina win it in midfield, Biglia with a good strong tackle.",
+   "start": 293.67,
+   "end": 296.52,
+   "text": "Argentina have it, and Perez wants it to feet.",
+   "caption": "Argentina have it, and Perez wants it to feet.",
    "basis": "simulated"
   },
   {
    "id": "l068",
    "voice": "main",
-   "start": 283.52,
-   "end": 285.92,
-   "text": "Perez looks for the gap. Is there one?",
-   "caption": "Perez looks for the gap. Is there one?",
+   "start": 296.82,
+   "end": 300.87,
+   "text": "It is a little bit in front of Higuain, and a little bit is enough.",
+   "caption": "It is a little bit in front of Higuain, and a little bit is enough.",
    "basis": "simulated"
   },
   {
    "id": "l069",
-   "voice": "main",
-   "start": 286.22,
-   "end": 288.79,
-   "text": "Germany win it, and now it is their turn.",
-   "caption": "Germany win it, and now it is their turn.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 302.77,
+   "end": 306.82,
+   "text": "Zabaleta would rather be anywhere else than one against one with Ozil.",
+   "caption": "Zabaleta would rather be anywhere else than one against one with Ozil.",
+   "basis": "opinion"
   },
   {
    "id": "l070",
    "voice": "main",
-   "start": 291.3,
-   "end": 295.12,
-   "text": "Schweinsteiger, still Schweinsteiger, he will not let go of it.",
-   "caption": "Schweinsteiger, still Schweinsteiger, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l071",
-   "voice": "main",
-   "start": 295.42,
-   "end": 298.44,
-   "text": "Schweinsteiger plays it round the corner to Ozil.",
-   "caption": "Schweinsteiger plays it round the corner to Ozil.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l072",
-   "voice": "main",
-   "start": 298.74,
-   "end": 301.19,
-   "text": "Not this time. Perez gets back in time.",
-   "caption": "Not this time. Perez gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l073",
-   "voice": "main",
-   "start": 303.95,
-   "end": 307.43,
+   "start": 308.4,
+   "end": 311.88,
    "text": "Kroos, oh, what has he done? He has headed it to Higuain!",
    "caption": "Kroos, oh, what has he done? He has headed it to Higuain!",
    "basis": "sourced"
   },
   {
-   "id": "l074",
+   "id": "l071",
    "voice": "main",
-   "start": 307.78,
-   "end": 310.69,
+   "start": 312.23,
+   "end": 315.14,
    "text": "Higuain is all alone! Wide! He has put it wide!",
    "caption": "Higuain is all alone! Wide! He has put it wide!",
    "basis": "sourced"
   },
   {
-   "id": "l075",
+   "id": "l072",
    "voice": "second",
-   "start": 311.04,
-   "end": 314.7,
+   "start": 315.49,
+   "end": 319.15,
    "text": "You wait your whole life for a chance like that. He rushed it.",
    "caption": "You wait your whole life for a chance like that. He rushed it.",
    "basis": "opinion"
   },
   {
-   "id": "l076",
+   "id": "l073",
    "voice": "second",
-   "start": 318.11,
-   "end": 322.45,
-   "text": "Rizzoli is close to the play every time. He has good legs, for a referee.",
-   "caption": "Rizzoli is close to the play every time. He has good legs, for a referee.",
+   "start": 322.07,
+   "end": 326.24,
+   "text": "Zabaleta has read everything so far. It is like he has seen the script.",
+   "caption": "Zabaleta has read everything so far. It is like he has seen the script.",
    "basis": "opinion"
+  },
+  {
+   "id": "l074",
+   "voice": "main",
+   "start": 332.23,
+   "end": 338.15,
+   "text": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
+   "caption": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l075",
+   "voice": "main",
+   "start": 341.01,
+   "end": 343.35,
+   "text": "Kroos backs into Garay, and keeps it.",
+   "caption": "Kroos backs into Garay, and keeps it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l076",
+   "voice": "main",
+   "start": 343.65,
+   "end": 347.81,
+   "text": "He cannot find a way through, and Germany turn round and start again.",
+   "caption": "He cannot find a way through, and Germany turn round and start again.",
+   "basis": "simulated"
   },
   {
    "id": "l077",
    "voice": "second",
-   "start": 325.11,
-   "end": 328.03,
-   "text": "The full back is dying to go forward. Let him go.",
-   "caption": "The full back is dying to go forward. Let him go.",
+   "start": 348.11,
+   "end": 351.19,
+   "text": "Ozil wants to test Garay early. I would do the same.",
+   "caption": "Ozil wants to test Garay early. I would do the same.",
    "basis": "opinion"
   },
   {
    "id": "l078",
-   "voice": "second",
-   "start": 330.02,
-   "end": 331.68,
-   "text": "It is still finely balanced.",
-   "caption": "It is still finely balanced.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 353.91,
+   "end": 356.26,
+   "text": "Perez threads it between two of them.",
+   "caption": "Perez threads it between two of them.",
+   "basis": "simulated"
   },
   {
    "id": "l079",
    "voice": "main",
-   "start": 331.98,
-   "end": 334.83,
-   "text": "Biglia turns on the ball, that is nicely done.",
-   "caption": "Biglia turns on the ball, that is nicely done.",
+   "start": 356.56,
+   "end": 358.05,
+   "text": "Boateng heads it away.",
+   "caption": "Boateng heads it away.",
    "basis": "simulated"
   },
   {
    "id": "l080",
-   "voice": "main",
-   "start": 335.13,
-   "end": 339.41,
-   "text": "He cannot find a way through, and Argentina turn round and start again.",
-   "caption": "He cannot find a way through, and Argentina turn round and start again.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 358.35,
+   "end": 362.4,
+   "text": "I would love to hear what Alejandro Sabella says to them at the break.",
+   "caption": "I would love to hear what Alejandro Sabella says to them at the break.",
+   "basis": "opinion"
   },
   {
    "id": "l081",
-   "voice": "main",
-   "start": 341.26,
-   "end": 344.05,
-   "text": "Boateng brings it out of defence for Germany.",
-   "caption": "Boateng brings it out of defence for Germany.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 365.32,
+   "end": 368.23,
+   "text": "Argentina defend as if every ball is the last one.",
+   "caption": "Argentina defend as if every ball is the last one.",
+   "basis": "opinion"
   },
   {
    "id": "l082",
    "voice": "main",
-   "start": 344.35,
-   "end": 347.49,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
+   "start": 369.96,
+   "end": 372.47,
+   "text": "Kramer comes all the way back to get it.",
+   "caption": "Kramer comes all the way back to get it.",
    "basis": "simulated"
   },
   {
    "id": "l083",
-   "voice": "second",
-   "start": 347.79,
-   "end": 350.19,
-   "text": "Neither side has really taken hold of it.",
-   "caption": "Neither side has really taken hold of it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 372.77,
+   "end": 375.4,
+   "text": "Kramer picks out Klose, forty metres away.",
+   "caption": "Kramer picks out Klose, forty metres away.",
+   "basis": "simulated"
   },
   {
    "id": "l084",
    "voice": "main",
-   "start": 352.56,
-   "end": 355.02,
-   "text": "Perez picks it up in the centre circle.",
-   "caption": "Perez picks it up in the centre circle.",
+   "start": 375.7,
+   "end": 379.29,
+   "text": "That is gone. Ozil throws his arms up, he wanted it sooner.",
+   "caption": "That is gone. Ozil throws his arms up, he wanted it sooner.",
    "basis": "simulated"
   },
   {
    "id": "l085",
    "voice": "main",
-   "start": 355.32,
-   "end": 358.23,
-   "text": "Higuain drifts inside and nobody goes with him.",
-   "caption": "Higuain drifts inside and nobody goes with him.",
+   "start": 381.11,
+   "end": 383.33,
+   "text": "Garay finds Perez, between two men.",
+   "caption": "Garay finds Perez, between two men.",
    "basis": "simulated"
   },
   {
    "id": "l086",
    "voice": "main",
-   "start": 358.53,
-   "end": 360.64,
-   "text": "And Kramer tracks back to win it.",
-   "caption": "And Kramer tracks back to win it.",
+   "start": 383.63,
+   "end": 385.58,
+   "text": "Mascherano floats one forward.",
+   "caption": "Mascherano floats one forward.",
    "basis": "simulated"
   },
   {
    "id": "l087",
    "voice": "main",
-   "start": 363.46,
-   "end": 366.82,
-   "text": "Schweinsteiger, number seven, wants it, and he gets it.",
-   "caption": "Schweinsteiger, number seven, wants it, and he gets it.",
+   "start": 385.88,
+   "end": 388.79,
+   "text": "And that is the end of that. Lahm, up and away.",
+   "caption": "And that is the end of that. Lahm, up and away.",
    "basis": "simulated"
   },
   {
    "id": "l088",
    "voice": "main",
-   "start": 367.12,
-   "end": 371.11,
-   "text": "Now the pace goes up. Schweinsteiger, Kroos, Schweinsteiger again.",
-   "caption": "Now the pace goes up. Schweinsteiger, Kroos, Schweinsteiger again.",
-   "basis": "simulated"
+   "start": 392.43,
+   "end": 396.65,
+   "text": "Schweinsteiger goes into the book. Yellow card, number seven, Germany.",
+   "caption": "Schweinsteiger goes into the book. Yellow card, number seven, Germany.",
+   "basis": "sourced"
   },
   {
    "id": "l089",
    "voice": "main",
-   "start": 371.41,
-   "end": 374.49,
-   "text": "He waits too long, and Demichelis closes the door.",
-   "caption": "He waits too long, and Demichelis closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l090",
-   "voice": "main",
-   "start": 377.54,
-   "end": 380.28,
-   "text": "Back to Biglia, and he tries the other side.",
-   "caption": "Back to Biglia, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l091",
-   "voice": "main",
-   "start": 380.58,
-   "end": 383.09,
-   "text": "He finds Higuain, with his back to goal.",
-   "caption": "He finds Higuain, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l092",
-   "voice": "main",
-   "start": 383.39,
-   "end": 384.88,
-   "text": "Hummels heads it away.",
-   "caption": "Hummels heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l093",
-   "voice": "main",
-   "start": 387.98,
-   "end": 393.44,
-   "text": "The referee reaches for his pocket. It is yellow, for Schweinsteiger, number seven, Germany.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Schweinsteiger, number seven, Germany.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l094",
-   "voice": "main",
-   "start": 395.77,
-   "end": 397.43,
+   "start": 400.22,
+   "end": 401.88,
    "text": "Lavezzi crosses, Higuain!",
    "caption": "Lavezzi crosses, Higuain!",
    "basis": "sourced"
   },
   {
-   "id": "l095",
+   "id": "l090",
    "voice": "main",
-   "start": 397.78,
-   "end": 400.63,
+   "start": 402.23,
+   "end": 405.08,
    "text": "He has scored! No, he has not, the flag is up.",
    "caption": "He has scored! No, he has not, the flag is up.",
    "basis": "sourced"
   },
   {
-   "id": "l096",
+   "id": "l091",
    "voice": "second",
-   "start": 400.98,
-   "end": 404.46,
+   "start": 405.43,
+   "end": 408.92,
    "text": "He was half way through celebrating. Offside, and clearly.",
    "caption": "He was half way through celebrating. Offside, and clearly.",
    "basis": "opinion"
   },
   {
-   "id": "l097",
+   "id": "l092",
    "voice": "second",
-   "start": 407.5,
-   "end": 410.59,
-   "text": "Demichelis against Ozil. I could watch that all day.",
-   "caption": "Demichelis against Ozil. I could watch that all day.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l098",
-   "voice": "second",
-   "start": 412.77,
-   "end": 417.34,
-   "text": "There is a little bit of needle between Kroos and Rojo. Nothing serious. Yet.",
-   "caption": "There is a little bit of needle between Kroos and Rojo. Nothing serious. Yet.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l099",
-   "voice": "main",
-   "start": 418.08,
-   "end": 422.01,
-   "text": "A change for Germany. Number nine, Schurrle, comes on for Kramer.",
-   "caption": "A change for Germany. Number nine, Schurrle, comes on for Kramer.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l100",
-   "voice": "main",
-   "start": 424.7,
-   "end": 426.99,
-   "text": "Now Germany build, through Schurrle.",
-   "caption": "Now Germany build, through Schurrle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l101",
-   "voice": "main",
-   "start": 427.29,
-   "end": 430.42,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l102",
-   "voice": "second",
-   "start": 430.72,
-   "end": 435.41,
-   "text": "The Maracana. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "The Maracana. If you play here on a day like this, you tell your grandchildren.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l103",
-   "voice": "main",
-   "start": 437.98,
-   "end": 441.74,
-   "text": "Howedes goes into the book. Yellow card, number four, Germany.",
-   "caption": "Howedes goes into the book. Yellow card, number four, Germany.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l104",
-   "voice": "second",
-   "start": 442.09,
-   "end": 446.26,
-   "text": "Studs on the shins of Zabaleta. He is fortunate that it is only yellow.",
-   "caption": "Studs on the shins of Zabaleta. He is fortunate that it is only yellow.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 449.78,
-   "end": 451.67,
-   "text": "Higuain spins away from Lahm.",
-   "caption": "Higuain spins away from Lahm.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l106",
-   "voice": "main",
-   "start": 451.97,
-   "end": 455.28,
-   "text": "Higuain pulls out to the left, and Lahm has to follow.",
-   "caption": "Higuain pulls out to the left, and Lahm has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l107",
-   "voice": "main",
-   "start": 455.58,
-   "end": 458.6,
-   "text": "Schweinsteiger was there again. He is everywhere.",
-   "caption": "Schweinsteiger was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 465.03,
-   "end": 467.43,
-   "text": "Muller lays it back, Schurrle hits it!",
-   "caption": "Muller lays it back, Schurrle hits it!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l109",
-   "voice": "main",
-   "start": 467.78,
-   "end": 469.38,
-   "text": "Romero, at full stretch!",
-   "caption": "Romero, at full stretch!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l110",
-   "voice": "second",
-   "start": 473.03,
-   "end": 477.08,
-   "text": "Thomas Muller keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Thomas Muller keeps drifting inside. That leaves the whole wing open.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l111",
-   "voice": "main",
-   "start": 477.38,
-   "end": 480.75,
-   "text": "Boateng steps in front of Lavezzi and takes it off him.",
-   "caption": "Boateng steps in front of Lavezzi and takes it off him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l112",
-   "voice": "main",
-   "start": 481.05,
-   "end": 483.05,
-   "text": "But Rojo reads it and steps in.",
-   "caption": "But Rojo reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l113",
-   "voice": "second",
-   "start": 484.46,
-   "end": 487.83,
-   "text": "Lahm is talking all the time. You can see his arms going.",
-   "caption": "Lahm is talking all the time. You can see his arms going.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l114",
-   "voice": "second",
-   "start": 489.22,
-   "end": 493.39,
-   "text": "They are doubling up on Lavezzi every time he gets it. That is respect.",
-   "caption": "They are doubling up on Lavezzi every time he gets it. That is respect.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l115",
-   "voice": "main",
-   "start": 494.52,
-   "end": 497.43,
-   "text": "Messi dances into the box, past the goalkeeper!",
-   "caption": "Messi dances into the box, past the goalkeeper!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l116",
-   "voice": "main",
-   "start": 497.78,
-   "end": 500.63,
-   "text": "Boateng clears it! Right in front of the line!",
-   "caption": "Boateng clears it! Right in front of the line!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l117",
-   "voice": "second",
-   "start": 503.29,
-   "end": 508.2,
-   "text": "They are going to have to go round Germany, because they are not going through them.",
-   "caption": "They are going to have to go round Germany, because they are not going through them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l118",
-   "voice": "main",
-   "start": 508.5,
-   "end": 510.79,
-   "text": "Mascherano drops deep to collect it.",
-   "caption": "Mascherano drops deep to collect it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l119",
-   "voice": "main",
-   "start": 511.09,
-   "end": 514.05,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l120",
-   "voice": "main",
-   "start": 516.35,
-   "end": 520.05,
-   "text": "It comes to Kroos, number eighteen, and he has a man to beat.",
-   "caption": "It comes to Kroos, number eighteen, and he has a man to beat.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l121",
-   "voice": "main",
-   "start": 520.35,
-   "end": 522.75,
-   "text": "Kroos checks back onto his other foot.",
-   "caption": "Kroos checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l122",
-   "voice": "main",
-   "start": 523.05,
-   "end": 525.33,
-   "text": "Rojo gets a foot in. Good defending.",
-   "caption": "Rojo gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l123",
-   "voice": "main",
-   "start": 528.24,
-   "end": 531.09,
-   "text": "Argentina keep it. Rojo, Biglia, back to Rojo.",
-   "caption": "Argentina keep it. Rojo, Biglia, back to Rojo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l124",
-   "voice": "main",
-   "start": 531.39,
-   "end": 534.25,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l125",
-   "voice": "second",
-   "start": 534.55,
-   "end": 538.72,
-   "text": "The distances are too big. Biglia and Messi are in different postcodes.",
-   "caption": "The distances are too big. Biglia and Messi are in different postcodes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l126",
-   "voice": "main",
-   "start": 541.15,
-   "end": 543.37,
-   "text": "Howedes plays it short to Schurrle.",
-   "caption": "Howedes plays it short to Schurrle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l127",
-   "voice": "main",
-   "start": 543.67,
-   "end": 546.36,
-   "text": "One-two between Schurrle and Thomas Muller.",
-   "caption": "One-two between Schurrle and Thomas Muller.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l128",
-   "voice": "main",
-   "start": 546.66,
-   "end": 549.4,
-   "text": "Zabaleta is strong, and he shepherds it out.",
-   "caption": "Zabaleta is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l129",
-   "voice": "main",
-   "start": 554.52,
-   "end": 557.43,
-   "text": "Last act of the half, a German corner, Howedes!",
-   "caption": "Last act of the half, a German corner, Howedes!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l130",
-   "voice": "main",
-   "start": 557.78,
-   "end": 560.06,
-   "text": "Off the post! He was all by himself!",
-   "caption": "Off the post! He was all by himself!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l131",
-   "voice": "second",
-   "start": 560.41,
-   "end": 564.01,
-   "text": "A free header, five metres out. Argentina got away with one.",
-   "caption": "A free header, five metres out. Argentina got away with one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l132",
-   "voice": "main",
-   "start": 568.08,
-   "end": 571.67,
-   "text": "The whistle goes for half-time. Argentina nil, Germany nil.",
-   "caption": "The whistle goes for half-time. Argentina nil, Germany nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l133",
-   "voice": "second",
-   "start": 572.02,
-   "end": 575.45,
-   "text": "No goals, but Argentina have had the best of the openings.",
-   "caption": "No goals, but Argentina have had the best of the openings.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l134",
-   "voice": "main",
-   "start": 577.0,
-   "end": 579.28,
-   "text": "The teams are back out. Second half.",
-   "caption": "The teams are back out. Second half.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l135",
-   "voice": "second",
-   "start": 582.41,
-   "end": 585.83,
-   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l136",
-   "voice": "main",
-   "start": 590.23,
-   "end": 595.07,
-   "text": "A change for Argentina at half-time. Number twenty, Aguero, comes on for Lavezzi.",
-   "caption": "A change for Argentina at half-time. Number twenty, Aguero, comes on for Lavezzi.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l137",
-   "voice": "main",
-   "start": 597.01,
-   "end": 599.58,
-   "text": "Messi is through on the left! This is it!",
-   "caption": "Messi is through on the left! This is it!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l138",
-   "voice": "main",
-   "start": 599.93,
-   "end": 601.65,
-   "text": "Across the goal, and wide!",
-   "caption": "Across the goal, and wide!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l139",
-   "voice": "second",
-   "start": 602.0,
-   "end": 606.0,
-   "text": "He scores that nineteen times out of twenty. That was the twentieth.",
-   "caption": "He scores that nineteen times out of twenty. That was the twentieth.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l140",
-   "voice": "second",
-   "start": 608.47,
-   "end": 611.15,
-   "text": "Ozil is on his own up there. He looks lonely.",
-   "caption": "Ozil is on his own up there. He looks lonely.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l141",
-   "voice": "main",
-   "start": 611.45,
-   "end": 614.7,
-   "text": "Schweinsteiger gives it away, straight to Mascherano.",
-   "caption": "Schweinsteiger gives it away, straight to Mascherano.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l142",
-   "voice": "main",
-   "start": 615.0,
-   "end": 617.28,
-   "text": "Schweinsteiger nicks it off his toe.",
-   "caption": "Schweinsteiger nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 619.01,
-   "end": 621.92,
-   "text": "Germany have it, and Schurrle wants it to feet.",
-   "caption": "Germany have it, and Schurrle wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l144",
-   "voice": "main",
-   "start": 622.22,
-   "end": 625.24,
-   "text": "A clever little pass inside, and Kroos is moving.",
-   "caption": "A clever little pass inside, and Kroos is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l145",
-   "voice": "main",
-   "start": 625.54,
-   "end": 628.22,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l146",
-   "voice": "second",
-   "start": 628.52,
-   "end": 632.58,
-   "text": "You want Kroos running at people, not standing with his back to goal.",
-   "caption": "You want Kroos running at people, not standing with his back to goal.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l147",
-   "voice": "main",
-   "start": 634.35,
-   "end": 638.0,
-   "text": "Argentina on the ball. Perez is the one who makes them tick.",
-   "caption": "Argentina on the ball. Perez is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l148",
-   "voice": "main",
-   "start": 638.3,
-   "end": 641.44,
-   "text": "A lovely touch from Higuain, and he is facing goal.",
-   "caption": "A lovely touch from Higuain, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l149",
-   "voice": "main",
-   "start": 641.74,
-   "end": 644.99,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l150",
-   "voice": "second",
-   "start": 645.29,
-   "end": 648.88,
-   "text": "One good run, that is all it needs. Somebody has to make it.",
-   "caption": "One good run, that is all it needs. Somebody has to make it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l151",
-   "voice": "main",
-   "start": 650.19,
-   "end": 653.62,
-   "text": "Schweinsteiger asks for it, and Boateng gives it to him.",
-   "caption": "Schweinsteiger asks for it, and Boateng gives it to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l152",
-   "voice": "main",
-   "start": 653.92,
-   "end": 656.09,
-   "text": "Schweinsteiger floats one forward.",
-   "caption": "Schweinsteiger floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l153",
-   "voice": "main",
-   "start": 656.39,
-   "end": 657.54,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 658.91,
-   "end": 662.56,
-   "text": "Rojo carries it over the halfway line, and nobody stops him.",
-   "caption": "Rojo carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 662.86,
-   "end": 666.28,
-   "text": "Cut out by Hummels, who has had a very tidy game so far.",
-   "caption": "Cut out by Hummels, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l156",
-   "voice": "second",
-   "start": 666.58,
-   "end": 670.01,
-   "text": "The midfield is where this will be decided. It usually is.",
-   "caption": "The midfield is where this will be decided. It usually is.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l157",
-   "voice": "second",
-   "start": 672.47,
-   "end": 676.65,
+   "start": 411.52,
+   "end": 415.69,
    "text": "Nice and calm from Neuer. A nervous goalkeeper makes a nervous defence.",
    "caption": "Nice and calm from Neuer. A nervous goalkeeper makes a nervous defence.",
    "basis": "opinion"
   },
   {
-   "id": "l158",
+   "id": "l093",
    "voice": "main",
-   "start": 676.95,
-   "end": 679.51,
-   "text": "Neuer takes his time, then finds Hummels.",
-   "caption": "Neuer takes his time, then finds Hummels.",
+   "start": 422.53,
+   "end": 426.46,
+   "text": "A change for Germany. Number nine, Schurrle, comes on for Kramer.",
+   "caption": "A change for Germany. Number nine, Schurrle, comes on for Kramer.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l094",
+   "voice": "main",
+   "start": 430.22,
+   "end": 433.19,
+   "text": "Collected by Hummels, just outside his own area.",
+   "caption": "Collected by Hummels, just outside his own area.",
    "basis": "simulated"
   },
   {
-   "id": "l159",
+   "id": "l095",
    "voice": "main",
-   "start": 679.81,
-   "end": 682.89,
-   "text": "Argentina have everybody back. There is no way in.",
-   "caption": "Argentina have everybody back. There is no way in.",
+   "start": 433.49,
+   "end": 435.26,
+   "text": "Perez, toe first, and away.",
+   "caption": "Perez, toe first, and away.",
    "basis": "simulated"
   },
   {
-   "id": "l160",
+   "id": "l096",
+   "voice": "second",
+   "start": 435.56,
+   "end": 440.53,
+   "text": "You see how Kroos looks over his shoulder? He knows where Zabaleta is, all the time.",
+   "caption": "You see how Kroos looks over his shoulder? He knows where Zabaleta is, all the time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l097",
+   "voice": "second",
+   "start": 442.23,
+   "end": 445.95,
+   "text": "Germany have scored seventeen on the way here, and let in four.",
+   "caption": "Germany have scored seventeen on the way here, and let in four.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l098",
    "voice": "main",
-   "start": 686.9,
-   "end": 689.58,
+   "start": 447.83,
+   "end": 450.68,
+   "text": "Yellow card for Howedes, number four, Germany.",
+   "caption": "Yellow card for Howedes, number four, Germany.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l099",
+   "voice": "second",
+   "start": 451.03,
+   "end": 455.21,
+   "text": "Studs on the shins of Zabaleta. He is fortunate that it is only yellow.",
+   "caption": "Studs on the shins of Zabaleta. He is fortunate that it is only yellow.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l100",
+   "voice": "main",
+   "start": 458.0,
+   "end": 460.28,
+   "text": "Argentina have five men forward now.",
+   "caption": "Argentina have five men forward now.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l101",
+   "voice": "main",
+   "start": 460.58,
+   "end": 463.95,
+   "text": "It fizzles out, and Argentina have to come back for it.",
+   "caption": "It fizzles out, and Argentina have to come back for it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l102",
+   "voice": "second",
+   "start": 464.25,
+   "end": 468.47,
+   "text": "Germany are happy to sit and wait. It takes patience to break that down.",
+   "caption": "Germany are happy to sit and wait. It takes patience to break that down.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l103",
+   "voice": "main",
+   "start": 469.48,
+   "end": 471.88,
+   "text": "Muller lays it back, Schurrle hits it!",
+   "caption": "Muller lays it back, Schurrle hits it!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l104",
+   "voice": "main",
+   "start": 472.23,
+   "end": 473.83,
+   "text": "Romero, at full stretch!",
+   "caption": "Romero, at full stretch!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l105",
+   "voice": "main",
+   "start": 477.9,
+   "end": 480.7,
+   "text": "Lahm goes past Higuain as if he is not there.",
+   "caption": "Lahm goes past Higuain as if he is not there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l106",
+   "voice": "main",
+   "start": 481.0,
+   "end": 483.05,
+   "text": "Mascherano nicks it off his toe.",
+   "caption": "Mascherano nicks it off his toe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l107",
+   "voice": "second",
+   "start": 483.35,
+   "end": 486.04,
+   "text": "Germany need more people in front of the ball.",
+   "caption": "Germany need more people in front of the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l108",
+   "voice": "second",
+   "start": 488.05,
+   "end": 492.11,
+   "text": "They are doubling up on Messi every time he gets it. That is respect.",
+   "caption": "They are doubling up on Messi every time he gets it. That is respect.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l109",
+   "voice": "second",
+   "start": 493.65,
+   "end": 496.62,
+   "text": "Hummels has got two jobs there, and only two legs.",
+   "caption": "Hummels has got two jobs there, and only two legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l110",
+   "voice": "main",
+   "start": 498.97,
+   "end": 501.88,
+   "text": "Messi dances into the box, past the goalkeeper!",
+   "caption": "Messi dances into the box, past the goalkeeper!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l111",
+   "voice": "main",
+   "start": 502.23,
+   "end": 505.08,
+   "text": "Boateng clears it! Right in front of the line!",
+   "caption": "Boateng clears it! Right in front of the line!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l112",
+   "voice": "main",
+   "start": 507.47,
+   "end": 511.07,
+   "text": "Ozil closes him down, but Demichelis is out the other side.",
+   "caption": "Ozil closes him down, but Demichelis is out the other side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l113",
+   "voice": "main",
+   "start": 511.37,
+   "end": 514.5,
+   "text": "Schweinsteiger saw that coming from a long way off.",
+   "caption": "Schweinsteiger saw that coming from a long way off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l114",
+   "voice": "second",
+   "start": 514.8,
+   "end": 519.43,
+   "text": "Demichelis is more of a midfielder than a defender when Argentina have the ball.",
+   "caption": "Demichelis is more of a midfielder than a defender when Argentina have the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l115",
+   "voice": "main",
+   "start": 522.31,
+   "end": 525.1,
+   "text": "Ozil has stayed out wide, and now he gets it.",
+   "caption": "Ozil has stayed out wide, and now he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l116",
+   "voice": "main",
+   "start": 525.4,
+   "end": 528.77,
+   "text": "Taken off him by Perez, and Germany are caught upfield.",
+   "caption": "Taken off him by Perez, and Germany are caught upfield.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l117",
+   "voice": "second",
+   "start": 529.07,
+   "end": 533.01,
+   "text": "Klose is not getting much service. He may have to come and find it.",
+   "caption": "Klose is not getting much service. He may have to come and find it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l118",
+   "voice": "main",
+   "start": 534.78,
+   "end": 536.78,
+   "text": "Perez drops deep to collect it.",
+   "caption": "Perez drops deep to collect it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l119",
+   "voice": "main",
+   "start": 537.08,
+   "end": 540.95,
+   "text": "Good covering by Schweinsteiger. That could have been a problem.",
+   "caption": "Good covering by Schweinsteiger. That could have been a problem.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l120",
+   "voice": "second",
+   "start": 541.25,
+   "end": 545.08,
+   "text": "Lavezzi and Higuain understand each other. You cannot coach that.",
+   "caption": "Lavezzi and Higuain understand each other. You cannot coach that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l121",
+   "voice": "main",
+   "start": 547.62,
+   "end": 551.27,
+   "text": "Biglia and Schurrle both go, and Schurrle comes out with it.",
+   "caption": "Biglia and Schurrle both go, and Schurrle comes out with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l122",
+   "voice": "main",
+   "start": 551.57,
+   "end": 554.08,
+   "text": "Rojo is strong, and he shepherds it out.",
+   "caption": "Rojo is strong, and he shepherds it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l123",
+   "voice": "second",
+   "start": 554.38,
+   "end": 558.32,
+   "text": "Neuer is a long way off his line. I hope he knows what he is doing.",
+   "caption": "Neuer is a long way off his line. I hope he knows what he is doing.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l124",
+   "voice": "main",
+   "start": 558.97,
+   "end": 561.88,
+   "text": "Last act of the half, a German corner, Howedes!",
+   "caption": "Last act of the half, a German corner, Howedes!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l125",
+   "voice": "main",
+   "start": 562.23,
+   "end": 564.52,
+   "text": "Off the post! He was all by himself!",
+   "caption": "Off the post! He was all by himself!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l126",
+   "voice": "second",
+   "start": 564.87,
+   "end": 568.46,
+   "text": "A free header, five metres out. Argentina got away with one.",
+   "caption": "A free header, five metres out. Argentina got away with one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l127",
+   "voice": "main",
+   "start": 572.53,
+   "end": 575.38,
+   "text": "That is half-time. Argentina nil, Germany nil.",
+   "caption": "That is half-time. Argentina nil, Germany nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l128",
+   "voice": "second",
+   "start": 575.73,
+   "end": 579.16,
+   "text": "No goals, but Argentina have had the best of the openings.",
+   "caption": "No goals, but Argentina have had the best of the openings.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l129",
+   "voice": "main",
+   "start": 580.71,
+   "end": 583.85,
+   "text": "Here they come again. The second half is under way.",
+   "caption": "Here they come again. The second half is under way.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l130",
+   "voice": "second",
+   "start": 587.11,
+   "end": 591.51,
+   "text": "When Perez has it, everybody else starts to run. That tells you something.",
+   "caption": "When Perez has it, everybody else starts to run. That tells you something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l131",
+   "voice": "main",
+   "start": 594.8,
+   "end": 599.64,
+   "text": "A change for Argentina at half-time. Number twenty, Aguero, comes on for Lavezzi.",
+   "caption": "A change for Argentina at half-time. Number twenty, Aguero, comes on for Lavezzi.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l132",
+   "voice": "main",
+   "start": 601.58,
+   "end": 604.15,
+   "text": "Messi is through on the left! This is it!",
+   "caption": "Messi is through on the left! This is it!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l133",
+   "voice": "main",
+   "start": 604.5,
+   "end": 606.22,
+   "text": "Across the goal, and wide!",
+   "caption": "Across the goal, and wide!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l134",
+   "voice": "second",
+   "start": 606.57,
+   "end": 610.57,
+   "text": "He scores that nineteen times out of twenty. That was the twentieth.",
+   "caption": "He scores that nineteen times out of twenty. That was the twentieth.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l135",
+   "voice": "main",
+   "start": 613.55,
+   "end": 615.89,
+   "text": "Romero, to Rojo, to Mascherano. Easy.",
+   "caption": "Romero, to Rojo, to Mascherano. Easy.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l136",
+   "voice": "main",
+   "start": 616.19,
+   "end": 618.19,
+   "text": "Higuain flicks it on for Messi.",
+   "caption": "Higuain flicks it on for Messi.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l137",
+   "voice": "main",
+   "start": 618.49,
+   "end": 620.6,
+   "text": "One pass too many from Argentina.",
+   "caption": "One pass too many from Argentina.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l138",
+   "voice": "main",
+   "start": 624.5,
+   "end": 628.26,
+   "text": "Argentina have scored eight on the way here, and let in three.",
+   "caption": "Argentina have scored eight on the way here, and let in three.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l139",
+   "voice": "second",
+   "start": 630.73,
+   "end": 634.16,
+   "text": "I like the look of Germany when they play it forward early.",
+   "caption": "I like the look of Germany when they play it forward early.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 634.46,
+   "end": 638.1,
+   "text": "Schurrle takes the throw himself, and gets it straight back.",
+   "caption": "Schurrle takes the throw himself, and gets it straight back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l141",
+   "voice": "main",
+   "start": 638.4,
+   "end": 641.26,
+   "text": "Zabaleta wins the header, and he wins it well.",
+   "caption": "Zabaleta wins the header, and he wins it well.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l142",
+   "voice": "main",
+   "start": 643.21,
+   "end": 646.07,
+   "text": "Zabaleta, a few steps forward, and a few more.",
+   "caption": "Zabaleta, a few steps forward, and a few more.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 646.37,
+   "end": 649.5,
+   "text": "Mascherano waits, and waits, and slips it to Messi.",
+   "caption": "Mascherano waits, and waits, and slips it to Messi.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l144",
+   "voice": "main",
+   "start": 649.8,
+   "end": 652.71,
+   "text": "Howedes was favourite for that, and he gets it.",
+   "caption": "Howedes was favourite for that, and he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l145",
+   "voice": "second",
+   "start": 654.4,
+   "end": 658.69,
+   "text": "Argentina are narrow, very narrow. Klose should have chalk on his boots.",
+   "caption": "Argentina are narrow, very narrow. Klose should have chalk on his boots.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l146",
+   "voice": "main",
+   "start": 658.99,
+   "end": 663.03,
+   "text": "Lahm to Schurrle. Schurrle to Hummels. Germany are happy with that.",
+   "caption": "Lahm to Schurrle. Schurrle to Hummels. Germany are happy with that.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l147",
+   "voice": "main",
+   "start": 663.33,
+   "end": 666.19,
+   "text": "Garay does the simple thing, and does it well.",
+   "caption": "Garay does the simple thing, and does it well.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l148",
+   "voice": "second",
+   "start": 668.18,
+   "end": 672.52,
+   "text": "There, see that? Schurrle lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Schurrle lets him have the ball and takes away the pass.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l149",
+   "voice": "main",
+   "start": 674.72,
+   "end": 678.08,
+   "text": "Kroos chases it back to Romero, who plays it round him.",
+   "caption": "Kroos chases it back to Romero, who plays it round him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 678.38,
+   "end": 681.29,
+   "text": "And there is Higuain, number nine, on the move.",
+   "caption": "And there is Higuain, number nine, on the move.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l151",
+   "voice": "main",
+   "start": 681.59,
+   "end": 685.01,
+   "text": "Cut out by Hummels, who has had a very tidy game so far.",
+   "caption": "Cut out by Hummels, who has had a very tidy game so far.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l152",
+   "voice": "second",
+   "start": 685.31,
+   "end": 688.06,
+   "text": "Kroos is on his own up there. He looks lonely.",
+   "caption": "Kroos is on his own up there. He looks lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l153",
+   "voice": "main",
+   "start": 691.47,
+   "end": 694.15,
    "text": "A long ball, Neuer comes, Higuain is there!",
    "caption": "A long ball, Neuer comes, Higuain is there!",
    "basis": "sourced"
   },
   {
-   "id": "l161",
+   "id": "l154",
    "voice": "main",
-   "start": 689.93,
-   "end": 694.09,
+   "start": 694.5,
+   "end": 698.66,
    "text": "That is a huge collision! Neuer punched it clear and cleaned him out!",
    "caption": "That is a huge collision! Neuer punched it clear and cleaned him out!",
    "basis": "sourced"
   },
   {
-   "id": "l162",
+   "id": "l155",
    "voice": "second",
-   "start": 694.44,
-   "end": 699.3,
+   "start": 699.01,
+   "end": 703.86,
    "text": "No penalty. In fact the free kick went the other way. Argentina cannot believe it.",
    "caption": "No penalty. In fact the free kick went the other way. Argentina cannot believe it.",
    "basis": "opinion"
   },
   {
-   "id": "l163",
-   "voice": "main",
-   "start": 702.71,
-   "end": 704.26,
-   "text": "Messi takes on Boateng.",
-   "caption": "Messi takes on Boateng.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l164",
-   "voice": "main",
-   "start": 704.56,
-   "end": 707.24,
-   "text": "He slides it into Messi, between the lines.",
-   "caption": "He slides it into Messi, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l165",
-   "voice": "main",
-   "start": 707.54,
-   "end": 710.79,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l166",
+   "id": "l156",
    "voice": "second",
-   "start": 712.28,
-   "end": 716.85,
-   "text": "Alejandro Sabella will be happy with that shape. It is exactly what he wanted.",
-   "caption": "Alejandro Sabella will be happy with that shape. It is exactly what he wanted.",
+   "start": 706.46,
+   "end": 710.06,
+   "text": "Kroos keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Kroos keeps drifting inside. That leaves the whole wing open.",
    "basis": "opinion"
   },
   {
-   "id": "l167",
+   "id": "l157",
    "voice": "main",
-   "start": 718.43,
-   "end": 719.58,
+   "start": 710.36,
+   "end": 713.38,
+   "text": "Here come Germany. Schweinsteiger leads them out.",
+   "caption": "Here come Germany. Schweinsteiger leads them out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l158",
+   "voice": "main",
+   "start": 713.68,
+   "end": 717.62,
+   "text": "And it will not come down for Thomas Muller. Rojo heads it clear.",
+   "caption": "And it will not come down for Thomas Muller. Rojo heads it clear.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 723.0,
+   "end": 724.15,
    "text": "Klose, a header.",
    "caption": "Klose, a header.",
    "basis": "sourced"
   },
   {
-   "id": "l168",
+   "id": "l160",
    "voice": "main",
-   "start": 719.93,
-   "end": 721.93,
+   "start": 724.5,
+   "end": 726.5,
    "text": "No power in it. Romero catches.",
    "caption": "No power in it. Romero catches.",
    "basis": "sourced"
   },
   {
-   "id": "l169",
-   "voice": "second",
-   "start": 724.08,
-   "end": 727.68,
-   "text": "That is a tired pass. They all count, though, tired or not.",
-   "caption": "That is a tired pass. They all count, though, tired or not.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l170",
+   "id": "l161",
    "voice": "main",
-   "start": 727.98,
-   "end": 730.72,
-   "text": "A simple ball from Lahm into Schweinsteiger.",
-   "caption": "A simple ball from Lahm into Schweinsteiger.",
+   "start": 729.99,
+   "end": 732.5,
+   "text": "Biglia picks it up in the centre circle.",
+   "caption": "Biglia picks it up in the centre circle.",
    "basis": "simulated"
   },
   {
-   "id": "l171",
+   "id": "l162",
    "voice": "main",
-   "start": 731.02,
-   "end": 734.15,
-   "text": "And Zabaleta says no thanks, and thumps it upfield.",
-   "caption": "And Zabaleta says no thanks, and thumps it upfield.",
+   "start": 732.8,
+   "end": 735.2,
+   "text": "Nothing there for Argentina this time.",
+   "caption": "Nothing there for Argentina this time.",
    "basis": "simulated"
   },
   {
-   "id": "l172",
-   "voice": "main",
-   "start": 737.25,
-   "end": 739.14,
-   "text": "Rojo heads it down to Biglia.",
-   "caption": "Rojo heads it down to Biglia.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l173",
-   "voice": "main",
-   "start": 739.44,
-   "end": 742.06,
-   "text": "Not this time. Schurrle gets back in time.",
-   "caption": "Not this time. Schurrle gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l174",
+   "id": "l163",
    "voice": "second",
-   "start": 742.36,
-   "end": 744.25,
-   "text": "Germany do not mind this at all.",
-   "caption": "Germany do not mind this at all.",
+   "start": 735.5,
+   "end": 739.16,
+   "text": "Look at the shape of Germany. Two lines, very close together.",
+   "caption": "Look at the shape of Germany. Two lines, very close together.",
    "basis": "opinion"
   },
   {
-   "id": "l175",
+   "id": "l164",
    "voice": "second",
-   "start": 747.0,
-   "end": 752.2,
-   "text": "Biglia is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Biglia is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l176",
-   "voice": "second",
-   "start": 753.96,
-   "end": 759.39,
-   "text": "Germany are passing it well, but they are passing it in front of Argentina, not behind them.",
-   "caption": "Germany are passing it well, but they are passing it in front of Argentina, not behind them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l177",
-   "voice": "second",
-   "start": 761.03,
-   "end": 764.8,
-   "text": "Look at the shape of Argentina. Two lines, very close together.",
-   "caption": "Look at the shape of Argentina. Two lines, very close together.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l178",
-   "voice": "main",
-   "start": 770.13,
-   "end": 773.5,
-   "text": "Yellow card for Mascherano, number fourteen, Argentina.",
-   "caption": "Yellow card for Mascherano, number fourteen, Argentina.",
+   "start": 744.5,
+   "end": 748.84,
+   "text": "In the quarter-final it was France, and Germany won it by one goal to nil.",
+   "caption": "In the quarter-final it was France, and Germany won it by one goal to nil.",
    "basis": "sourced"
   },
   {
-   "id": "l179",
+   "id": "l165",
    "voice": "second",
-   "start": 773.85,
-   "end": 776.82,
+   "start": 751.68,
+   "end": 755.73,
+   "text": "You want Kroos running at people, not standing with his back to goal.",
+   "caption": "You want Kroos running at people, not standing with his back to goal.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l166",
+   "voice": "second",
+   "start": 758.42,
+   "end": 762.2,
+   "text": "Demichelis is giving Klose two metres. I would not give him one.",
+   "caption": "Demichelis is giving Klose two metres. I would not give him one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l167",
+   "voice": "main",
+   "start": 762.5,
+   "end": 765.18,
+   "text": "It breaks to Schweinsteiger, and he is off.",
+   "caption": "It breaks to Schweinsteiger, and he is off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 765.48,
+   "end": 768.05,
+   "text": "He runs into a crowd of Argentine shirts.",
+   "caption": "He runs into a crowd of Argentine shirts.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l169",
+   "voice": "main",
+   "start": 774.7,
+   "end": 780.22,
+   "text": "The referee reaches for his pocket. It is yellow, for Mascherano, number fourteen, Argentina.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Mascherano, number fourteen, Argentina.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l170",
+   "voice": "second",
+   "start": 780.57,
+   "end": 783.54,
    "text": "He lost the ball to Klose, and he pulled him back.",
    "caption": "He lost the ball to Klose, and he pulled him back.",
    "basis": "sourced"
   },
   {
-   "id": "l180",
+   "id": "l171",
    "voice": "main",
-   "start": 780.13,
-   "end": 784.07,
-   "text": "Aguero goes into the book. Yellow card, number twenty, Argentina.",
-   "caption": "Aguero goes into the book. Yellow card, number twenty, Argentina.",
+   "start": 785.05,
+   "end": 790.24,
+   "text": "The referee reaches for his pocket. It is yellow, for Aguero, number twenty, Argentina.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Aguero, number twenty, Argentina.",
    "basis": "sourced"
   },
   {
-   "id": "l181",
+   "id": "l172",
    "voice": "second",
-   "start": 784.42,
-   "end": 788.24,
+   "start": 790.59,
+   "end": 794.41,
    "text": "Two for Argentina in two minutes. This one was on Schweinsteiger.",
    "caption": "Two for Argentina in two minutes. This one was on Schweinsteiger.",
    "basis": "sourced"
   },
   {
-   "id": "l182",
+   "id": "l173",
    "voice": "main",
-   "start": 791.0,
-   "end": 794.25,
-   "text": "Three passes, four passes, and Germany are moving up.",
-   "caption": "Three passes, four passes, and Germany are moving up.",
+   "start": 798.02,
+   "end": 801.21,
+   "text": "Argentina work it out from the left, Garay to Perez.",
+   "caption": "Argentina work it out from the left, Garay to Perez.",
    "basis": "simulated"
   },
   {
-   "id": "l183",
+   "id": "l174",
    "voice": "main",
-   "start": 794.55,
-   "end": 796.38,
-   "text": "Ball over the top for Kroos.",
-   "caption": "Ball over the top for Kroos.",
+   "start": 801.51,
+   "end": 804.76,
+   "text": "Messi stops, and starts, and he is half a yard clear.",
+   "caption": "Messi stops, and starts, and he is half a yard clear.",
    "basis": "simulated"
   },
   {
-   "id": "l184",
+   "id": "l175",
    "voice": "main",
-   "start": 796.68,
-   "end": 799.25,
-   "text": "He runs into a crowd of Argentine shirts.",
-   "caption": "He runs into a crowd of Argentine shirts.",
+   "start": 805.06,
+   "end": 808.37,
+   "text": "Howedes stays on his feet, and that is why he wins it.",
+   "caption": "Howedes stays on his feet, and that is why he wins it.",
    "basis": "simulated"
   },
   {
-   "id": "l185",
-   "voice": "main",
-   "start": 800.86,
-   "end": 803.48,
-   "text": "Here come Argentina. Perez leads them out.",
-   "caption": "Here come Argentina. Perez leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l186",
-   "voice": "main",
-   "start": 803.78,
-   "end": 805.95,
-   "text": "Messi holds it up, waits for help.",
-   "caption": "Messi holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l187",
-   "voice": "main",
-   "start": 806.25,
-   "end": 809.05,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l188",
+   "id": "l176",
    "voice": "second",
-   "start": 809.35,
-   "end": 812.72,
-   "text": "You have to move the ball quicker than that at this level.",
-   "caption": "You have to move the ball quicker than that at this level.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l189",
-   "voice": "second",
-   "start": 815.34,
-   "end": 819.8,
-   "text": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
-   "caption": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l190",
-   "voice": "main",
-   "start": 820.1,
-   "end": 822.39,
-   "text": "Hummels to Boateng, no hurry at all.",
-   "caption": "Hummels to Boateng, no hurry at all.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l191",
-   "voice": "main",
-   "start": 822.69,
-   "end": 826.05,
-   "text": "Zabaleta stays on his feet, and that is why he wins it.",
-   "caption": "Zabaleta stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l192",
-   "voice": "second",
-   "start": 828.16,
-   "end": 832.04,
-   "text": "Aguero is asking questions. Boateng does not have all the answers.",
-   "caption": "Aguero is asking questions. Boateng does not have all the answers.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l193",
-   "voice": "main",
-   "start": 836.79,
-   "end": 839.58,
-   "text": "Lovely football from Germany, Schurrle is in!",
-   "caption": "Lovely football from Germany, Schurrle is in!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l194",
-   "voice": "main",
-   "start": 839.93,
-   "end": 841.37,
-   "text": "He cannot control it.",
-   "caption": "He cannot control it.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l195",
-   "voice": "main",
-   "start": 844.81,
-   "end": 847.44,
-   "text": "Aguero comes short, lays it off to Biglia.",
-   "caption": "Aguero comes short, lays it off to Biglia.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l196",
-   "voice": "main",
-   "start": 847.74,
-   "end": 850.99,
-   "text": "Aguero and Higuain, side by side, both asking for it.",
-   "caption": "Aguero and Higuain, side by side, both asking for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l197",
-   "voice": "main",
-   "start": 851.29,
-   "end": 854.31,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l198",
-   "voice": "second",
-   "start": 857.0,
-   "end": 859.86,
-   "text": "Nobody wants to be the man who makes the mistake.",
-   "caption": "Nobody wants to be the man who makes the mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l199",
-   "voice": "second",
-   "start": 862.45,
-   "end": 864.85,
-   "text": "You can feel it. One goal wins this now.",
-   "caption": "You can feel it. One goal wins this now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l200",
-   "voice": "second",
-   "start": 867.5,
-   "end": 870.69,
-   "text": "Joachim Low has picked this team to attack. So attack.",
-   "caption": "Joachim Low has picked this team to attack. So attack.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l201",
-   "voice": "main",
-   "start": 876.05,
-   "end": 879.58,
-   "text": "Messi, across the edge of the box, left foot, he bends it!",
-   "caption": "Messi, across the edge of the box, left foot, he bends it!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l202",
-   "voice": "main",
-   "start": 879.93,
-   "end": 882.33,
-   "text": "Wide. We have all seen that one go in.",
-   "caption": "Wide. We have all seen that one go in.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l203",
-   "voice": "main",
-   "start": 885.94,
-   "end": 888.57,
-   "text": "Hummels, on the ball, inside his own half.",
-   "caption": "Hummels, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l204",
-   "voice": "main",
-   "start": 888.87,
-   "end": 891.38,
-   "text": "Wide now, to Kroos, and he has got room.",
-   "caption": "Wide now, to Kroos, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l205",
-   "voice": "main",
-   "start": 891.68,
-   "end": 894.36,
-   "text": "Argentina win it, and now it is their turn.",
-   "caption": "Argentina win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l206",
-   "voice": "main",
-   "start": 897.13,
-   "end": 899.98,
-   "text": "Quick feet from Messi, he skips past Schurrle.",
-   "caption": "Quick feet from Messi, he skips past Schurrle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l207",
-   "voice": "main",
-   "start": 900.28,
-   "end": 902.91,
-   "text": "Biglia plays it round the corner to Messi.",
-   "caption": "Biglia plays it round the corner to Messi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l208",
-   "voice": "main",
-   "start": 903.21,
-   "end": 907.48,
-   "text": "He cannot find a way through, and Argentina turn round and start again.",
-   "caption": "He cannot find a way through, and Argentina turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l209",
-   "voice": "main",
-   "start": 910.23,
-   "end": 914.51,
-   "text": "A change for Argentina. Number eighteen, Palacio, comes on for Higuain.",
-   "caption": "A change for Argentina. Number eighteen, Palacio, comes on for Higuain.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l210",
-   "voice": "second",
-   "start": 916.88,
-   "end": 921.06,
-   "text": "Do you stick or do you twist? Both coaches are thinking the same thing.",
-   "caption": "Do you stick or do you twist? Both coaches are thinking the same thing.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l211",
-   "voice": "main",
-   "start": 923.52,
-   "end": 926.72,
-   "text": "Loose ball, and it is Schweinsteiger who gets there.",
-   "caption": "Loose ball, and it is Schweinsteiger who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l212",
-   "voice": "main",
-   "start": 927.02,
-   "end": 930.21,
-   "text": "Back to Schweinsteiger, and he tries the other side.",
-   "caption": "Back to Schweinsteiger, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l213",
-   "voice": "main",
-   "start": 930.51,
-   "end": 933.02,
-   "text": "Perez was there again. He is everywhere.",
-   "caption": "Perez was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l214",
-   "voice": "second",
-   "start": 934.57,
-   "end": 937.31,
-   "text": "It is so quiet for a second, and then so loud.",
-   "caption": "It is so quiet for a second, and then so loud.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l215",
-   "voice": "main",
-   "start": 937.61,
-   "end": 940.8,
-   "text": "On the ball now, Zabaleta, number four, in no hurry.",
-   "caption": "On the ball now, Zabaleta, number four, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l216",
-   "voice": "main",
-   "start": 941.1,
-   "end": 944.01,
-   "text": "He waits too long, and Howedes closes the door.",
-   "caption": "He waits too long, and Howedes closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l217",
-   "voice": "main",
-   "start": 947.98,
-   "end": 949.58,
-   "text": "Ozil lays it off, Kroos!",
-   "caption": "Ozil lays it off, Kroos!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l218",
-   "voice": "main",
-   "start": 949.93,
-   "end": 950.91,
-   "text": "Dragged wide.",
-   "caption": "Dragged wide.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l219",
-   "voice": "main",
-   "start": 953.34,
-   "end": 956.13,
-   "text": "A throw-in to Germany, taken quickly by Lahm.",
-   "caption": "A throw-in to Germany, taken quickly by Lahm.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l220",
-   "voice": "main",
-   "start": 956.43,
-   "end": 958.49,
-   "text": "And Perez tracks back to win it.",
-   "caption": "And Perez tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l221",
-   "voice": "second",
-   "start": 958.79,
-   "end": 961.7,
-   "text": "Legs are heavy, and the pitch looks twice as big.",
-   "caption": "Legs are heavy, and the pitch looks twice as big.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l222",
-   "voice": "main",
-   "start": 964.69,
-   "end": 966.58,
-   "text": "Rojo plays it short to Perez.",
-   "caption": "Rojo plays it short to Perez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l223",
-   "voice": "main",
-   "start": 966.88,
-   "end": 968.37,
-   "text": "Howedes heads it away.",
-   "caption": "Howedes heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l224",
-   "voice": "second",
-   "start": 968.67,
-   "end": 973.01,
-   "text": "You do not envy Rizzoli today. Every decision, half the ground hates him.",
-   "caption": "You do not envy Rizzoli today. Every decision, half the ground hates him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l225",
-   "voice": "main",
-   "start": 975.57,
-   "end": 978.93,
-   "text": "Schweinsteiger, number seven, wants it, and he gets it.",
-   "caption": "Schweinsteiger, number seven, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l226",
-   "voice": "main",
-   "start": 979.23,
-   "end": 983.22,
-   "text": "Now the pace goes up. Schweinsteiger, Kroos, Schweinsteiger again.",
-   "caption": "Now the pace goes up. Schweinsteiger, Kroos, Schweinsteiger again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l227",
-   "voice": "main",
-   "start": 983.52,
-   "end": 986.03,
-   "text": "Zabaleta gets a foot in. Good defending.",
-   "caption": "Zabaleta gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l228",
-   "voice": "second",
-   "start": 986.33,
-   "end": 989.13,
-   "text": "This is where the big players put their hand up.",
-   "caption": "This is where the big players put their hand up.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l229",
-   "voice": "main",
-   "start": 990.23,
-   "end": 993.99,
-   "text": "A change for Argentina. Number five, Gago, comes on for Perez.",
-   "caption": "A change for Argentina. Number five, Gago, comes on for Perez.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l230",
-   "voice": "second",
-   "start": 997.42,
-   "end": 1001.53,
-   "text": "Argentina are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "Argentina are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l231",
-   "voice": "main",
-   "start": 1001.83,
-   "end": 1004.8,
-   "text": "Argentina start again from the back, with Garay.",
-   "caption": "Argentina start again from the back, with Garay.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l232",
-   "voice": "main",
-   "start": 1005.1,
-   "end": 1008.23,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l233",
-   "voice": "main",
-   "start": 1010.23,
-   "end": 1014.17,
-   "text": "A change for Germany. Number nineteen, Gotze, comes on for Klose.",
-   "caption": "A change for Germany. Number nineteen, Gotze, comes on for Klose.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l234",
-   "voice": "second",
-   "start": 1018.11,
-   "end": 1019.88,
-   "text": "Every tackle gets a cheer now.",
-   "caption": "Every tackle gets a cheer now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l235",
-   "voice": "main",
-   "start": 1022.04,
-   "end": 1025.29,
-   "text": "Hummels steps in front of Messi and takes it off him.",
-   "caption": "Hummels steps in front of Messi and takes it off him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l236",
-   "voice": "main",
-   "start": 1025.59,
-   "end": 1028.67,
-   "text": "Demichelis slides, and he takes the ball, cleanly.",
-   "caption": "Demichelis slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l237",
-   "voice": "second",
-   "start": 1028.97,
-   "end": 1033.31,
-   "text": "Argentina are happy to sit and wait. It takes patience to break that down.",
-   "caption": "Argentina are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l238",
-   "voice": "second",
-   "start": 1035.2,
-   "end": 1038.68,
-   "text": "They need one pass, just one, between those two defenders.",
-   "caption": "They need one pass, just one, between those two defenders.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l239",
-   "voice": "second",
-   "start": 1040.56,
-   "end": 1044.39,
-   "text": "Aguero has gone quiet. That worries me more than when he is loud.",
-   "caption": "Aguero has gone quiet. That worries me more than when he is loud.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l240",
-   "voice": "main",
-   "start": 1050.23,
-   "end": 1054.34,
-   "text": "The whistle goes. Ninety minutes are up. Argentina nil, Germany nil.",
-   "caption": "The whistle goes. Ninety minutes are up. Argentina nil, Germany nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l241",
-   "voice": "main",
-   "start": 1054.69,
-   "end": 1057.37,
-   "text": "We cannot separate them. Extra time in Rio.",
-   "caption": "We cannot separate them. Extra time in Rio.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l242",
-   "voice": "second",
-   "start": 1061.42,
-   "end": 1064.1,
-   "text": "I love that. Head up, no panic, right pass.",
-   "caption": "I love that. Head up, no panic, right pass.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l243",
-   "voice": "main",
-   "start": 1066.5,
-   "end": 1068.67,
-   "text": "Gotze finds Schurrle, point blank!",
-   "caption": "Gotze finds Schurrle, point blank!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l244",
-   "voice": "main",
-   "start": 1069.02,
-   "end": 1072.27,
-   "text": "Romero beats it away! Thirty seconds into extra time!",
-   "caption": "Romero beats it away! Thirty seconds into extra time!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l245",
-   "voice": "main",
-   "start": 1075.59,
-   "end": 1079.3,
-   "text": "Argentina win it in midfield, Gago with a good strong tackle.",
-   "caption": "Argentina win it in midfield, Gago with a good strong tackle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l246",
-   "voice": "main",
-   "start": 1079.6,
-   "end": 1082.51,
-   "text": "Gago switches it, all the way across the pitch.",
-   "caption": "Gago switches it, all the way across the pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l247",
-   "voice": "main",
-   "start": 1082.81,
-   "end": 1086.06,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l248",
-   "voice": "second",
-   "start": 1086.36,
-   "end": 1088.42,
-   "text": "Argentina have found a rhythm here.",
-   "caption": "Argentina have found a rhythm here.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l249",
-   "voice": "main",
-   "start": 1090.39,
-   "end": 1092.74,
-   "text": "Hummels looks up, and he has options.",
-   "caption": "Hummels looks up, and he has options.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l250",
-   "voice": "main",
-   "start": 1093.04,
-   "end": 1094.18,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l251",
-   "voice": "second",
-   "start": 1094.48,
-   "end": 1096.48,
+   "start": 809.86,
+   "end": 811.86,
    "text": "Schurrle has hardly wasted a ball.",
    "caption": "Schurrle has hardly wasted a ball.",
    "basis": "opinion"
   },
   {
-   "id": "l252",
+   "id": "l177",
    "voice": "main",
-   "start": 1099.2,
-   "end": 1101.71,
-   "text": "Now Argentina build, through Mascherano.",
-   "caption": "Now Argentina build, through Mascherano.",
+   "start": 813.5,
+   "end": 816.07,
+   "text": "Neuer throws it, flat and quick, to Lahm.",
+   "caption": "Neuer throws it, flat and quick, to Lahm.",
    "basis": "simulated"
   },
   {
-   "id": "l253",
+   "id": "l178",
    "voice": "main",
-   "start": 1102.01,
-   "end": 1103.84,
-   "text": "Gago drives forward with it.",
-   "caption": "Gago drives forward with it.",
+   "start": 816.37,
+   "end": 819.0,
+   "text": "Schurrle clips it up to the head of Kroos.",
+   "caption": "Schurrle clips it up to the head of Kroos.",
    "basis": "simulated"
   },
   {
-   "id": "l254",
+   "id": "l179",
    "voice": "main",
-   "start": 1104.14,
-   "end": 1107.1,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
+   "start": 819.3,
+   "end": 822.09,
+   "text": "And Rojo waits, waits, and takes it from him.",
+   "caption": "And Rojo waits, waits, and takes it from him.",
    "basis": "simulated"
   },
   {
-   "id": "l255",
-   "voice": "second",
-   "start": 1107.4,
-   "end": 1110.26,
-   "text": "The first pass forward is always the hardest one.",
-   "caption": "The first pass forward is always the hardest one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l256",
+   "id": "l180",
    "voice": "main",
-   "start": 1113.33,
-   "end": 1115.95,
-   "text": "Lahm brings it out of defence for Germany.",
-   "caption": "Lahm brings it out of defence for Germany.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l257",
-   "voice": "main",
-   "start": 1116.25,
-   "end": 1119.28,
-   "text": "A clever little pass inside, and Gotze is moving.",
-   "caption": "A clever little pass inside, and Gotze is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l258",
-   "voice": "main",
-   "start": 1119.58,
-   "end": 1122.43,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l259",
-   "voice": "main",
-   "start": 1125.59,
-   "end": 1128.67,
-   "text": "Palacio, on his chest, only Neuer in front of him!",
-   "caption": "Palacio, on his chest, only Neuer in front of him!",
+   "start": 824.5,
+   "end": 829.11,
+   "text": "In the quarter-final it was Belgium, and Argentina won it by one goal to nil.",
+   "caption": "In the quarter-final it was Belgium, and Argentina won it by one goal to nil.",
    "basis": "sourced"
   },
   {
-   "id": "l260",
+   "id": "l181",
+   "voice": "second",
+   "start": 831.87,
+   "end": 834.72,
+   "text": "Argentina are getting closer together. It helps.",
+   "caption": "Argentina are getting closer together. It helps.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l182",
    "voice": "main",
-   "start": 1129.02,
-   "end": 1130.96,
-   "text": "He lifts it! Wide of the post!",
-   "caption": "He lifts it! Wide of the post!",
+   "start": 841.35,
+   "end": 844.15,
+   "text": "Lovely football from Germany, Schurrle is in!",
+   "caption": "Lovely football from Germany, Schurrle is in!",
    "basis": "sourced"
   },
   {
-   "id": "l261",
-   "voice": "second",
-   "start": 1131.31,
-   "end": 1137.42,
-   "text": "It is there, on the floor, and he went over the top. Three huge chances, and nothing to show for them.",
-   "caption": "It is there, on the floor, and he went over the top. Three huge chances, and nothing to show for them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l262",
+   "id": "l183",
    "voice": "main",
-   "start": 1141.34,
-   "end": 1144.25,
-   "text": "Won back by Biglia, and Argentina can go again.",
-   "caption": "Won back by Biglia, and Argentina can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l263",
-   "voice": "main",
-   "start": 1144.55,
-   "end": 1146.21,
-   "text": "Palacio takes on Howedes.",
-   "caption": "Palacio takes on Howedes.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l264",
-   "voice": "main",
-   "start": 1146.51,
-   "end": 1149.93,
-   "text": "Cut out by Howedes, who has had a very tidy game so far.",
-   "caption": "Cut out by Howedes, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l265",
-   "voice": "main",
-   "start": 1152.28,
-   "end": 1155.07,
-   "text": "Neuer goes long this time, looking for Gotze.",
-   "caption": "Neuer goes long this time, looking for Gotze.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l266",
-   "voice": "main",
-   "start": 1155.37,
-   "end": 1158.51,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l267",
-   "voice": "second",
-   "start": 1158.81,
-   "end": 1162.64,
-   "text": "I would try one from distance, just to make the goalkeeper think.",
-   "caption": "I would try one from distance, just to make the goalkeeper think.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l268",
-   "voice": "main",
-   "start": 1164.55,
-   "end": 1167.29,
-   "text": "Gago turns on the ball, that is nicely done.",
-   "caption": "Gago turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l269",
-   "voice": "main",
-   "start": 1167.59,
-   "end": 1170.11,
-   "text": "He finds Palacio, with his back to goal.",
-   "caption": "He finds Palacio, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l270",
-   "voice": "main",
-   "start": 1170.41,
-   "end": 1173.66,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l271",
-   "voice": "second",
-   "start": 1173.96,
-   "end": 1177.44,
-   "text": "Rizzoli has a word with both captains. Calm down, he says.",
-   "caption": "Rizzoli has a word with both captains. Calm down, he says.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l272",
-   "voice": "second",
-   "start": 1180.09,
-   "end": 1182.37,
-   "text": "Nobody wants to make the first mistake.",
-   "caption": "Nobody wants to make the first mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l273",
-   "voice": "main",
-   "start": 1182.67,
-   "end": 1185.92,
-   "text": "Germany have it, and Schweinsteiger wants it to feet.",
-   "caption": "Germany have it, and Schweinsteiger wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l274",
-   "voice": "main",
-   "start": 1186.22,
-   "end": 1188.22,
-   "text": "But Rojo reads it and steps in.",
-   "caption": "But Rojo reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l275",
-   "voice": "main",
-   "start": 1189.54,
-   "end": 1193.48,
-   "text": "Argentina on the ball. Mascherano is the one who makes them tick.",
-   "caption": "Argentina on the ball. Mascherano is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l276",
-   "voice": "main",
-   "start": 1193.78,
-   "end": 1196.68,
-   "text": "Biglia, still Biglia, he will not let go of it.",
-   "caption": "Biglia, still Biglia, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l277",
-   "voice": "main",
-   "start": 1196.98,
-   "end": 1199.5,
-   "text": "Lahm is strong, and he shepherds it out.",
-   "caption": "Lahm is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l278",
-   "voice": "second",
-   "start": 1199.8,
-   "end": 1202.08,
-   "text": "Some of them are running on memory now.",
-   "caption": "Some of them are running on memory now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l279",
-   "voice": "main",
-   "start": 1209.32,
-   "end": 1214.27,
-   "text": "They change ends. No rest now, just a drink and a word. Argentina nil, Germany nil.",
-   "caption": "They change ends. No rest now, just a drink and a word. Argentina nil, Germany nil.",
+   "start": 844.5,
+   "end": 845.93,
+   "text": "He cannot control it.",
+   "caption": "He cannot control it.",
    "basis": "sourced"
   },
   {
-   "id": "l280",
-   "voice": "main",
-   "start": 1216.75,
-   "end": 1220.79,
-   "text": "Schweinsteiger goes himself, he has a lot of grass in front of him.",
-   "caption": "Schweinsteiger goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l281",
-   "voice": "main",
-   "start": 1221.09,
-   "end": 1222.92,
-   "text": "Ball over the top for Gotze.",
-   "caption": "Ball over the top for Gotze.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l282",
-   "voice": "main",
-   "start": 1223.22,
-   "end": 1226.13,
-   "text": "And Rojo says no thanks, and thumps it upfield.",
-   "caption": "And Rojo says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l283",
-   "voice": "main",
-   "start": 1228.81,
-   "end": 1231.09,
-   "text": "A simple ball from Rojo into Biglia.",
-   "caption": "A simple ball from Rojo into Biglia.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l284",
-   "voice": "main",
-   "start": 1231.39,
-   "end": 1234.19,
-   "text": "He slides it into Palacio, between the lines.",
-   "caption": "He slides it into Palacio, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l285",
-   "voice": "main",
-   "start": 1234.49,
-   "end": 1237.46,
-   "text": "Germany have everybody back. There is no way in.",
-   "caption": "Germany have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l286",
+   "id": "l184",
    "voice": "second",
-   "start": 1240.08,
-   "end": 1243.51,
-   "text": "I wonder what Joachim Low will tell them at the next break.",
-   "caption": "I wonder what Joachim Low will tell them at the next break.",
+   "start": 848.28,
+   "end": 851.19,
+   "text": "Legs are heavy, and the pitch looks twice as big.",
+   "caption": "Legs are heavy, and the pitch looks twice as big.",
    "basis": "opinion"
   },
   {
-   "id": "l287",
+   "id": "l185",
    "voice": "second",
-   "start": 1246.38,
-   "end": 1249.3,
-   "text": "They are only one mistake away from a real chance.",
-   "caption": "They are only one mistake away from a real chance.",
+   "start": 853.89,
+   "end": 856.69,
+   "text": "Whoever scores next may not have to score again.",
+   "caption": "Whoever scores next may not have to score again.",
    "basis": "opinion"
   },
   {
-   "id": "l288",
+   "id": "l186",
    "voice": "second",
-   "start": 1250.8,
-   "end": 1253.6,
-   "text": "There are players with cramp all over the pitch.",
-   "caption": "There are players with cramp all over the pitch.",
+   "start": 858.75,
+   "end": 862.11,
+   "text": "It only needs one. One bounce, one slip, one good idea.",
+   "caption": "It only needs one. One bounce, one slip, one good idea.",
    "basis": "opinion"
   },
   {
-   "id": "l289",
-   "voice": "main",
-   "start": 1253.9,
-   "end": 1257.09,
-   "text": "Germany keep it. Boateng, Schurrle, back to Boateng.",
-   "caption": "Germany keep it. Boateng, Schurrle, back to Boateng.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l290",
-   "voice": "main",
-   "start": 1257.39,
-   "end": 1260.19,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l291",
-   "voice": "main",
-   "start": 1263.14,
-   "end": 1266.5,
-   "text": "Three passes, four passes, and Argentina are moving up.",
-   "caption": "Three passes, four passes, and Argentina are moving up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l292",
-   "voice": "main",
-   "start": 1266.8,
-   "end": 1268.8,
-   "text": "One-two between Gago and Messi.",
-   "caption": "One-two between Gago and Messi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l293",
-   "voice": "main",
-   "start": 1269.1,
-   "end": 1272.24,
-   "text": "Lahm stays on his feet, and that is why he wins it.",
-   "caption": "Lahm stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l294",
-   "voice": "main",
-   "start": 1275.3,
-   "end": 1277.42,
-   "text": "Lahm to Howedes, no hurry at all.",
-   "caption": "Lahm to Howedes, no hurry at all.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l295",
-   "voice": "main",
-   "start": 1277.72,
-   "end": 1280.46,
-   "text": "Ozil drifts inside and nobody goes with him.",
-   "caption": "Ozil drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l296",
-   "voice": "main",
-   "start": 1280.76,
-   "end": 1283.32,
-   "text": "He runs into a crowd of Argentine shirts.",
-   "caption": "He runs into a crowd of Argentine shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l297",
+   "id": "l187",
    "voice": "second",
-   "start": 1283.62,
-   "end": 1287.16,
-   "text": "Socks down, shirts out. That is what extra time looks like.",
-   "caption": "Socks down, shirts out. That is what extra time looks like.",
+   "start": 864.54,
+   "end": 868.36,
+   "text": "Mascherano is still running. I do not know where he gets it from.",
+   "caption": "Mascherano is still running. I do not know where he gets it from.",
    "basis": "opinion"
   },
   {
-   "id": "l298",
+   "id": "l188",
+   "voice": "second",
+   "start": 870.86,
+   "end": 874.86,
+   "text": "Romero has kept them out up to now. He will be counting the minutes.",
+   "caption": "Romero has kept them out up to now. He will be counting the minutes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l189",
    "voice": "main",
-   "start": 1290.64,
-   "end": 1294.57,
-   "text": "Schurrle, on the left, past one! He crosses. Gotze, on his chest!",
-   "caption": "Schurrle, on the left, past one! He crosses. Gotze, on his chest!",
+   "start": 880.61,
+   "end": 884.15,
+   "text": "Messi, across the edge of the box, left foot, he bends it!",
+   "caption": "Messi, across the edge of the box, left foot, he bends it!",
    "basis": "sourced"
   },
   {
-   "id": "l299",
+   "id": "l190",
    "voice": "main",
-   "start": 1295.32,
-   "end": 1298.46,
-   "text": "Gotze! Left foot! Germany lead the World Cup final!",
-   "caption": "Gotze! Left foot! Germany lead the World Cup final!",
+   "start": 884.5,
+   "end": 886.9,
+   "text": "Wide. We have all seen that one go in.",
+   "caption": "Wide. We have all seen that one go in.",
    "basis": "sourced"
   },
   {
-   "id": "l300",
+   "id": "l191",
    "voice": "second",
-   "start": 1298.81,
-   "end": 1305.38,
-   "text": "Chest, volley, across the goalkeeper, all in one movement. He came on two minutes from the end of normal time.",
-   "caption": "Chest, volley, across the goalkeeper, all in one movement. He came on two minutes from the end of normal time.",
+   "start": 890.02,
+   "end": 893.39,
+   "text": "Do you stick or do you twist? I would not like to choose.",
+   "caption": "Do you stick or do you twist? I would not like to choose.",
    "basis": "opinion"
   },
   {
-   "id": "l301",
+   "id": "l192",
    "voice": "main",
-   "start": 1305.73,
-   "end": 1309.2,
-   "text": "One substitute to another, and they may have just won it.",
-   "caption": "One substitute to another, and they may have just won it.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l302",
-   "voice": "main",
-   "start": 1309.55,
-   "end": 1315.08,
-   "text": "Gotze, number nineteen, in the one hundred and thirteenth minute. Argentina nil, Germany one.",
-   "caption": "Gotze, number nineteen, in the one hundred and thirteenth minute. Argentina nil, Germany one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l303",
-   "voice": "second",
-   "start": 1315.43,
-   "end": 1321.88,
-   "text": "Chest first, and look how softly it drops. Then the left foot, before it hits the ground, across the keeper.",
-   "caption": "Chest first, and look how softly it drops. Then the left foot, before it hits the ground, across the keeper.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l304",
-   "voice": "main",
-   "start": 1323.4,
-   "end": 1324.83,
-   "text": "Muller goes past two!",
-   "caption": "Muller goes past two!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l305",
-   "voice": "main",
-   "start": 1325.18,
-   "end": 1326.84,
-   "text": "Across the goal and wide.",
-   "caption": "Across the goal and wide.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l306",
-   "voice": "second",
-   "start": 1330.12,
-   "end": 1332.06,
-   "text": "It is a game of small spaces now.",
-   "caption": "It is a game of small spaces now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l307",
-   "voice": "main",
-   "start": 1332.36,
-   "end": 1334.42,
-   "text": "Biglia drops deep to collect it.",
-   "caption": "Biglia drops deep to collect it.",
+   "start": 893.69,
+   "end": 895.24,
+   "text": "Perez speeds it all up.",
+   "caption": "Perez speeds it all up.",
    "basis": "simulated"
   },
   {
-   "id": "l308",
+   "id": "l193",
    "voice": "main",
-   "start": 1334.72,
-   "end": 1338.99,
-   "text": "He cannot find a way through, and Argentina turn round and start again.",
-   "caption": "He cannot find a way through, and Argentina turn round and start again.",
+   "start": 895.54,
+   "end": 897.31,
+   "text": "Messi against two. Two win.",
+   "caption": "Messi against two. Two win.",
    "basis": "simulated"
   },
   {
-   "id": "l309",
+   "id": "l194",
    "voice": "second",
-   "start": 1340.35,
-   "end": 1342.75,
-   "text": "Whoever has something left will win this.",
-   "caption": "Whoever has something left will win this.",
+   "start": 899.61,
+   "end": 903.67,
+   "text": "A good defender makes you do what he wants. Demichelis is doing that.",
+   "caption": "A good defender makes you do what he wants. Demichelis is doing that.",
    "basis": "opinion"
   },
   {
-   "id": "l310",
+   "id": "l195",
    "voice": "main",
-   "start": 1343.05,
-   "end": 1346.47,
-   "text": "A long throw from Neuer, and Schweinsteiger is on to it.",
-   "caption": "A long throw from Neuer, and Schweinsteiger is on to it.",
+   "start": 903.97,
+   "end": 906.82,
+   "text": "Howedes, number four, on the ball for Germany.",
+   "caption": "Howedes, number four, on the ball for Germany.",
    "basis": "simulated"
   },
   {
-   "id": "l311",
+   "id": "l196",
    "voice": "main",
-   "start": 1346.77,
-   "end": 1349.51,
+   "start": 907.12,
+   "end": 910.37,
+   "text": "And Demichelis says no thanks, and thumps it upfield.",
+   "caption": "And Demichelis says no thanks, and thumps it upfield.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l197",
+   "voice": "main",
+   "start": 914.8,
+   "end": 919.07,
+   "text": "A change for Argentina. Number eighteen, Palacio, comes on for Higuain.",
+   "caption": "A change for Argentina. Number eighteen, Palacio, comes on for Higuain.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l198",
+   "voice": "main",
+   "start": 922.32,
+   "end": 925.06,
+   "text": "A simple ball from Zabaleta into Mascherano.",
+   "caption": "A simple ball from Zabaleta into Mascherano.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l199",
+   "voice": "main",
+   "start": 925.36,
+   "end": 928.05,
+   "text": "Mascherano looks for the gap. Is there one?",
+   "caption": "Mascherano looks for the gap. Is there one?",
+   "basis": "simulated"
+  },
+  {
+   "id": "l200",
+   "voice": "main",
+   "start": 928.35,
+   "end": 930.69,
+   "text": "Lahm gets up early, and gets it away.",
+   "caption": "Lahm gets up early, and gets it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l201",
+   "voice": "second",
+   "start": 934.5,
+   "end": 938.38,
+   "text": "It began well for Germany. Portugal, beaten by four goals to nil.",
+   "caption": "It began well for Germany. Portugal, beaten by four goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l202",
+   "voice": "second",
+   "start": 940.64,
+   "end": 943.03,
+   "text": "You can feel it. One goal wins this now.",
+   "caption": "You can feel it. One goal wins this now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l203",
+   "voice": "second",
+   "start": 946.05,
+   "end": 950.67,
+   "text": "They talk about forwards all week. It is the Argentine midfield doing the work.",
+   "caption": "They talk about forwards all week. It is the Argentine midfield doing the work.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l204",
+   "voice": "main",
+   "start": 952.55,
+   "end": 954.15,
+   "text": "Ozil lays it off, Kroos!",
+   "caption": "Ozil lays it off, Kroos!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l205",
+   "voice": "main",
+   "start": 954.5,
+   "end": 955.48,
+   "text": "Dragged wide.",
+   "caption": "Dragged wide.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l206",
+   "voice": "second",
+   "start": 958.02,
+   "end": 961.27,
+   "text": "Klose likes it to his feet. Give it to him to his feet.",
+   "caption": "Klose likes it to his feet. Give it to him to his feet.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l207",
+   "voice": "main",
+   "start": 961.57,
+   "end": 966.02,
+   "text": "Schurrle and Schweinsteiger, the two of them, passing it round Mascherano.",
+   "caption": "Schurrle and Schweinsteiger, the two of them, passing it round Mascherano.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l208",
+   "voice": "main",
+   "start": 966.32,
+   "end": 969.06,
    "text": "Not this time. Mascherano gets back in time.",
    "caption": "Not this time. Mascherano gets back in time.",
    "basis": "simulated"
   },
   {
-   "id": "l312",
+   "id": "l209",
    "voice": "main",
-   "start": 1352.2,
-   "end": 1354.6,
-   "text": "Gago picks it up in the centre circle.",
-   "caption": "Gago picks it up in the centre circle.",
+   "start": 971.51,
+   "end": 974.13,
+   "text": "Rojo takes it down on his thigh. No panic.",
+   "caption": "Rojo takes it down on his thigh. No panic.",
    "basis": "simulated"
   },
   {
-   "id": "l313",
+   "id": "l210",
    "voice": "main",
-   "start": 1354.9,
-   "end": 1357.98,
-   "text": "A lovely touch from Aguero, and he is facing goal.",
-   "caption": "A lovely touch from Aguero, and he is facing goal.",
+   "start": 974.43,
+   "end": 977.17,
+   "text": "Germany mop it up, and Hummels walks it out.",
+   "caption": "Germany mop it up, and Hummels walks it out.",
    "basis": "simulated"
   },
   {
-   "id": "l314",
-   "voice": "main",
-   "start": 1358.28,
-   "end": 1360.22,
-   "text": "Schurrle nicks it off his toe.",
-   "caption": "Schurrle nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l315",
+   "id": "l211",
    "voice": "second",
-   "start": 1360.52,
-   "end": 1364.06,
-   "text": "Gago is pointing where he wants it. He is the boss in there.",
-   "caption": "Gago is pointing where he wants it. He is the boss in there.",
+   "start": 977.47,
+   "end": 981.41,
+   "text": "Good players make time. Mascherano has made himself a whole second.",
+   "caption": "Good players make time. Mascherano has made himself a whole second.",
    "basis": "opinion"
   },
   {
-   "id": "l316",
+   "id": "l212",
+   "voice": "second",
+   "start": 984.41,
+   "end": 988.76,
+   "text": "I like how Schurrle always knows where he is going before the ball arrives.",
+   "caption": "I like how Schurrle always knows where he is going before the ball arrives.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l213",
    "voice": "main",
-   "start": 1365.22,
-   "end": 1369.49,
+   "start": 994.8,
+   "end": 998.56,
+   "text": "A change for Argentina. Number five, Gago, comes on for Perez.",
+   "caption": "A change for Argentina. Number five, Gago, comes on for Perez.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l214",
+   "voice": "second",
+   "start": 1001.63,
+   "end": 1005.06,
+   "text": "Germany play as if they have all afternoon to find the gap.",
+   "caption": "Germany play as if they have all afternoon to find the gap.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l215",
+   "voice": "second",
+   "start": 1007.6,
+   "end": 1011.09,
+   "text": "I think Thomas Muller is one good touch away from something.",
+   "caption": "I think Thomas Muller is one good touch away from something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l216",
+   "voice": "main",
+   "start": 1014.8,
+   "end": 1018.73,
+   "text": "A change for Germany. Number nineteen, Gotze, comes on for Klose.",
+   "caption": "A change for Germany. Number nineteen, Gotze, comes on for Klose.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l217",
+   "voice": "main",
+   "start": 1022.15,
+   "end": 1024.26,
+   "text": "Howedes to Lahm, no hurry at all.",
+   "caption": "Howedes to Lahm, no hurry at all.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l218",
+   "voice": "main",
+   "start": 1024.56,
+   "end": 1027.58,
+   "text": "Gotze comes short, lays it off to Schweinsteiger.",
+   "caption": "Gotze comes short, lays it off to Schweinsteiger.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l219",
+   "voice": "main",
+   "start": 1027.88,
+   "end": 1029.89,
+   "text": "But Rojo reads it and steps in.",
+   "caption": "But Rojo reads it and steps in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l220",
+   "voice": "second",
+   "start": 1030.19,
+   "end": 1033.04,
+   "text": "Schurrle does not run much. He does not have to.",
+   "caption": "Schurrle does not run much. He does not have to.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l221",
+   "voice": "main",
+   "start": 1035.58,
+   "end": 1039.62,
+   "text": "Argentina squeeze up, and Demichelis wins it near the halfway line.",
+   "caption": "Argentina squeeze up, and Demichelis wins it near the halfway line.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l222",
+   "voice": "main",
+   "start": 1039.92,
+   "end": 1041.75,
+   "text": "Ball over the top for Messi.",
+   "caption": "Ball over the top for Messi.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l223",
+   "voice": "main",
+   "start": 1042.05,
+   "end": 1045.13,
+   "text": "It bounces up off his shin, and Schurrle is on it.",
+   "caption": "It bounces up off his shin, and Schurrle is on it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l224",
+   "voice": "second",
+   "start": 1045.43,
+   "end": 1048.8,
+   "text": "Hummels has kept Messi quiet up to now. That is not easy.",
+   "caption": "Hummels has kept Messi quiet up to now. That is not easy.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l225",
+   "voice": "main",
+   "start": 1054.8,
+   "end": 1058.9,
+   "text": "The whistle goes. Ninety minutes are up. Argentina nil, Germany nil.",
+   "caption": "The whistle goes. Ninety minutes are up. Argentina nil, Germany nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l226",
+   "voice": "main",
+   "start": 1059.25,
+   "end": 1061.93,
+   "text": "We cannot separate them. Extra time in Rio.",
+   "caption": "We cannot separate them. Extra time in Rio.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l227",
+   "voice": "second",
+   "start": 1065.7,
+   "end": 1070.1,
+   "text": "In the seat of Alejandro Sabella, I would be quite pleased with that shape.",
+   "caption": "In the seat of Alejandro Sabella, I would be quite pleased with that shape.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l228",
+   "voice": "main",
+   "start": 1071.06,
+   "end": 1073.23,
+   "text": "Gotze finds Schurrle, point blank!",
+   "caption": "Gotze finds Schurrle, point blank!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l229",
+   "voice": "main",
+   "start": 1073.58,
+   "end": 1076.83,
+   "text": "Romero beats it away! Thirty seconds into extra time!",
+   "caption": "Romero beats it away! Thirty seconds into extra time!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l230",
+   "voice": "second",
+   "start": 1080.36,
+   "end": 1084.47,
+   "text": "Kroos is playing on the shoulder of Zabaleta. Any slip, and he is in.",
+   "caption": "Kroos is playing on the shoulder of Zabaleta. Any slip, and he is in.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l231",
+   "voice": "second",
+   "start": 1085.98,
+   "end": 1091.01,
+   "text": "They are going to have to go round Argentina, because they are not going through them.",
+   "caption": "They are going to have to go round Argentina, because they are not going through them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l232",
+   "voice": "main",
+   "start": 1093.58,
+   "end": 1098.37,
+   "text": "It began well for Argentina. Bosnia and Herzegovina, beaten by two goals to one.",
+   "caption": "It began well for Argentina. Bosnia and Herzegovina, beaten by two goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l233",
+   "voice": "main",
+   "start": 1101.16,
+   "end": 1104.87,
+   "text": "A flat pass from Hummels, straight through to Schweinsteiger.",
+   "caption": "A flat pass from Hummels, straight through to Schweinsteiger.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l234",
+   "voice": "main",
+   "start": 1105.17,
+   "end": 1108.14,
+   "text": "Almost. Gago got the very end of his boot to it.",
+   "caption": "Almost. Gago got the very end of his boot to it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l235",
+   "voice": "second",
+   "start": 1108.44,
+   "end": 1112.21,
+   "text": "Kroos has gone quiet. That worries me more than when he is loud.",
+   "caption": "Kroos has gone quiet. That worries me more than when he is loud.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l236",
+   "voice": "main",
+   "start": 1115.11,
+   "end": 1118.31,
+   "text": "Demichelis reads the long ball and gets there first.",
+   "caption": "Demichelis reads the long ball and gets there first.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l237",
+   "voice": "main",
+   "start": 1118.61,
+   "end": 1121.29,
+   "text": "And Argentina are three against three here.",
+   "caption": "And Argentina are three against three here.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l238",
+   "voice": "main",
+   "start": 1121.59,
+   "end": 1124.84,
+   "text": "He looks for Palacio. Palacio has gone the other way.",
+   "caption": "He looks for Palacio. Palacio has gone the other way.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l239",
+   "voice": "second",
+   "start": 1125.14,
+   "end": 1128.8,
+   "text": "Watch the space behind Howedes. That is where I would play it.",
+   "caption": "Watch the space behind Howedes. That is where I would play it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l240",
+   "voice": "main",
+   "start": 1130.15,
+   "end": 1133.23,
+   "text": "Palacio, on his chest, only Neuer in front of him!",
+   "caption": "Palacio, on his chest, only Neuer in front of him!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l241",
+   "voice": "main",
+   "start": 1133.58,
+   "end": 1135.53,
+   "text": "He lifts it! Wide of the post!",
+   "caption": "He lifts it! Wide of the post!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l242",
+   "voice": "second",
+   "start": 1135.88,
+   "end": 1141.99,
+   "text": "It is there, on the floor, and he went over the top. Three huge chances, and nothing to show for them.",
+   "caption": "It is there, on the floor, and he went over the top. Three huge chances, and nothing to show for them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l243",
+   "voice": "second",
+   "start": 1144.86,
+   "end": 1148.63,
+   "text": "Joachim Low has one pair of eyes, and eleven men to worry about.",
+   "caption": "Joachim Low has one pair of eyes, and eleven men to worry about.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l244",
+   "voice": "main",
+   "start": 1148.93,
+   "end": 1151.67,
+   "text": "Howedes takes a touch and has a look around.",
+   "caption": "Howedes takes a touch and has a look around.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l245",
+   "voice": "main",
+   "start": 1151.97,
+   "end": 1155.11,
+   "text": "Argentina have it now, and Gago is asking for calm.",
+   "caption": "Argentina have it now, and Gago is asking for calm.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l246",
+   "voice": "main",
+   "start": 1158.09,
+   "end": 1161.46,
+   "text": "Romero looks long, thinks again, and gives it to Garay.",
+   "caption": "Romero looks long, thinks again, and gives it to Garay.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l247",
+   "voice": "main",
+   "start": 1161.76,
+   "end": 1164.38,
+   "text": "Lahm leaves a leg there, just long enough.",
+   "caption": "Lahm leaves a leg there, just long enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l248",
+   "voice": "second",
+   "start": 1164.68,
+   "end": 1168.68,
+   "text": "Aguero and Messi are too close together. One man can mark them both.",
+   "caption": "Aguero and Messi are too close together. One man can mark them both.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l249",
+   "voice": "main",
+   "start": 1170.17,
+   "end": 1173.25,
+   "text": "A long throw from Neuer, and Schurrle is on to it.",
+   "caption": "A long throw from Neuer, and Schurrle is on to it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l250",
+   "voice": "main",
+   "start": 1173.55,
+   "end": 1176.4,
+   "text": "A touch from Zabaleta, and the danger is over.",
+   "caption": "A touch from Zabaleta, and the danger is over.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l251",
+   "voice": "second",
+   "start": 1176.7,
+   "end": 1180.82,
+   "text": "When Germany lose it, count how many run back. That is the real test.",
+   "caption": "When Germany lose it, count how many run back. That is the real test.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l252",
+   "voice": "second",
+   "start": 1182.12,
+   "end": 1184.18,
+   "text": "Argentina have found a rhythm here.",
+   "caption": "Argentina have found a rhythm here.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l253",
+   "voice": "main",
+   "start": 1186.52,
+   "end": 1190.85,
+   "text": "Straight out of Schweinsteiger's feet, and Mascherano is up and running.",
+   "caption": "Straight out of Schweinsteiger's feet, and Mascherano is up and running.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l254",
+   "voice": "main",
+   "start": 1191.15,
+   "end": 1194.68,
+   "text": "Gago bends one round the corner, into the path of Palacio.",
+   "caption": "Gago bends one round the corner, into the path of Palacio.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l255",
+   "voice": "main",
+   "start": 1194.98,
+   "end": 1199.09,
+   "text": "Palacio and Messi go for the same ball, and neither of them gets it.",
+   "caption": "Palacio and Messi go for the same ball, and neither of them gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l256",
+   "voice": "second",
+   "start": 1199.39,
+   "end": 1202.47,
+   "text": "Boateng against Palacio. I could watch that all day.",
+   "caption": "Boateng against Palacio. I could watch that all day.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l257",
+   "voice": "second",
+   "start": 1204.93,
+   "end": 1208.3,
+   "text": "Somebody on each side is already thinking about a penalty.",
+   "caption": "Somebody on each side is already thinking about a penalty.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l258",
+   "voice": "main",
+   "start": 1213.88,
+   "end": 1218.84,
+   "text": "They change ends. No rest now, just a drink and a word. Argentina nil, Germany nil.",
+   "caption": "They change ends. No rest now, just a drink and a word. Argentina nil, Germany nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l259",
+   "voice": "main",
+   "start": 1222.35,
+   "end": 1225.77,
+   "text": "Schurrle takes one touch to stop it, and one to move it.",
+   "caption": "Schurrle takes one touch to stop it, and one to move it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l260",
+   "voice": "main",
+   "start": 1226.07,
+   "end": 1230.12,
+   "text": "Schweinsteiger goes himself, he has a lot of grass in front of him.",
+   "caption": "Schweinsteiger goes himself, he has a lot of grass in front of him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l261",
+   "voice": "main",
+   "start": 1230.42,
+   "end": 1234.06,
+   "text": "Lovely football from Germany, with nothing at the end of it.",
+   "caption": "Lovely football from Germany, with nothing at the end of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l262",
+   "voice": "second",
+   "start": 1239.49,
+   "end": 1245.43,
+   "text": "Argentina needed penalties to beat the Netherlands in the semi-final. It was nil nil after extra time.",
+   "caption": "Argentina needed penalties to beat the Netherlands in the semi-final. It was nil nil after extra time.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l263",
+   "voice": "main",
+   "start": 1249.95,
+   "end": 1252.46,
+   "text": "Now Argentina build, through Mascherano.",
+   "caption": "Now Argentina build, through Mascherano.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l264",
+   "voice": "main",
+   "start": 1252.76,
+   "end": 1255.5,
+   "text": "That is where Aguero wanted it a second ago.",
+   "caption": "That is where Aguero wanted it a second ago.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l265",
+   "voice": "second",
+   "start": 1255.8,
+   "end": 1258.6,
+   "text": "You can see penalties from here, if you squint.",
+   "caption": "You can see penalties from here, if you squint.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l266",
+   "voice": "second",
+   "start": 1261.19,
+   "end": 1264.91,
+   "text": "Argentina have left one side open, and I am not sure they know.",
+   "caption": "Argentina have left one side open, and I am not sure they know.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l267",
+   "voice": "main",
+   "start": 1265.21,
+   "end": 1268.57,
+   "text": "Germany have numbers back, and Boateng starts them off.",
+   "caption": "Germany have numbers back, and Boateng starts them off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l268",
+   "voice": "main",
+   "start": 1268.87,
+   "end": 1273.37,
+   "text": "Garay keeps showing him the outside, and in the end there is no pitch left.",
+   "caption": "Garay keeps showing him the outside, and in the end there is no pitch left.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l269",
+   "voice": "main",
+   "start": 1275.05,
+   "end": 1278.3,
+   "text": "Quick feet from Aguero, he skips past Schweinsteiger.",
+   "caption": "Quick feet from Aguero, he skips past Schweinsteiger.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l270",
+   "voice": "main",
+   "start": 1278.6,
+   "end": 1281.57,
+   "text": "Lahm gets his body in the way, and that is that.",
+   "caption": "Lahm gets his body in the way, and that is that.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l271",
+   "voice": "second",
+   "start": 1281.87,
+   "end": 1285.63,
+   "text": "Biglia saw it. Good players see it. The very good ones play it.",
+   "caption": "Biglia saw it. Good players see it. The very good ones play it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l272",
+   "voice": "second",
+   "start": 1287.49,
+   "end": 1291.27,
+   "text": "A match like this one, Rizzoli needs good legs and a thick skin.",
+   "caption": "A match like this one, Rizzoli needs good legs and a thick skin.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l273",
+   "voice": "main",
+   "start": 1295.21,
+   "end": 1299.14,
+   "text": "Schurrle, on the left, past one! He crosses. Gotze, on his chest!",
+   "caption": "Schurrle, on the left, past one! He crosses. Gotze, on his chest!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l274",
+   "voice": "main",
+   "start": 1299.89,
+   "end": 1303.02,
+   "text": "Gotze! Left foot! Germany lead the World Cup final!",
+   "caption": "Gotze! Left foot! Germany lead the World Cup final!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l275",
+   "voice": "second",
+   "start": 1303.37,
+   "end": 1309.94,
+   "text": "Chest, volley, across the goalkeeper, all in one movement. He came on two minutes from the end of normal time.",
+   "caption": "Chest, volley, across the goalkeeper, all in one movement. He came on two minutes from the end of normal time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l276",
+   "voice": "main",
+   "start": 1310.29,
+   "end": 1313.77,
+   "text": "One substitute to another, and they may have just won it.",
+   "caption": "One substitute to another, and they may have just won it.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l277",
+   "voice": "main",
+   "start": 1314.12,
+   "end": 1319.64,
+   "text": "Gotze, number nineteen, in the one hundred and thirteenth minute. Argentina nil, Germany one.",
+   "caption": "Gotze, number nineteen, in the one hundred and thirteenth minute. Argentina nil, Germany one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l278",
+   "voice": "second",
+   "start": 1319.99,
+   "end": 1326.44,
+   "text": "Chest first, and look how softly it drops. Then the left foot, before it hits the ground, across the keeper.",
+   "caption": "Chest first, and look how softly it drops. Then the left foot, before it hits the ground, across the keeper.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l279",
+   "voice": "main",
+   "start": 1327.45,
+   "end": 1328.88,
+   "text": "Muller goes past two!",
+   "caption": "Muller goes past two!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l280",
+   "voice": "main",
+   "start": 1329.23,
+   "end": 1330.89,
+   "text": "Across the goal and wide.",
+   "caption": "Across the goal and wide.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l281",
+   "voice": "second",
+   "start": 1335.26,
+   "end": 1338.01,
+   "text": "Look at Germany now. Everybody wants the ball.",
+   "caption": "Look at Germany now. Everybody wants the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l282",
+   "voice": "second",
+   "start": 1339.51,
+   "end": 1342.65,
+   "text": "Every pass sideways is a few more seconds for Germany.",
+   "caption": "Every pass sideways is a few more seconds for Germany.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l283",
+   "voice": "main",
+   "start": 1342.95,
+   "end": 1346.26,
+   "text": "It is with Schurrle, wide on the right, near the line.",
+   "caption": "It is with Schurrle, wide on the right, near the line.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l284",
+   "voice": "main",
+   "start": 1346.56,
+   "end": 1351.23,
+   "text": "He tries to walk it through Demichelis. You do not walk it through Demichelis.",
+   "caption": "He tries to walk it through Demichelis. You do not walk it through Demichelis.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l285",
+   "voice": "main",
+   "start": 1353.21,
+   "end": 1356.91,
+   "text": "Biglia is running beyond Messi, and nobody has told Schurrle.",
+   "caption": "Biglia is running beyond Messi, and nobody has told Schurrle.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l286",
+   "voice": "main",
+   "start": 1357.21,
+   "end": 1360.18,
+   "text": "Turned away by Boateng, and Germany can breathe.",
+   "caption": "Turned away by Boateng, and Germany can breathe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l287",
+   "voice": "second",
+   "start": 1360.48,
+   "end": 1364.82,
+   "text": "In the seat of Alejandro Sabella, I would want one more man in the middle.",
+   "caption": "In the seat of Alejandro Sabella, I would want one more man in the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l288",
+   "voice": "main",
+   "start": 1369.79,
+   "end": 1374.06,
    "text": "A change for Germany. Number seventeen, Mertesacker, comes on for Ozil.",
    "caption": "A change for Germany. Number seventeen, Mertesacker, comes on for Ozil.",
    "basis": "sourced"
   },
   {
-   "id": "l317",
+   "id": "l289",
    "voice": "second",
-   "start": 1372.95,
-   "end": 1374.72,
-   "text": "Every sprint costs double now.",
-   "caption": "Every sprint costs double now.",
+   "start": 1376.33,
+   "end": 1379.93,
+   "text": "They are not leaving Gotze alone again. Two men, every time.",
+   "caption": "They are not leaving Gotze alone again. Two men, every time.",
    "basis": "opinion"
   },
   {
-   "id": "l318",
-   "voice": "second",
-   "start": 1376.05,
-   "end": 1379.02,
-   "text": "It is all very neat. Now somebody has to be brave.",
-   "caption": "It is all very neat. Now somebody has to be brave.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l319",
+   "id": "l290",
    "voice": "main",
-   "start": 1381.09,
-   "end": 1384.57,
+   "start": 1385.66,
+   "end": 1389.14,
    "text": "The last kick of the night. A free kick, and it is Messi.",
    "caption": "The last kick of the night. A free kick, and it is Messi.",
    "basis": "sourced"
   },
   {
-   "id": "l320",
+   "id": "l291",
    "voice": "main",
-   "start": 1384.92,
-   "end": 1386.07,
+   "start": 1389.49,
+   "end": 1390.64,
    "text": "Over. Well over.",
    "caption": "Over. Well over.",
    "basis": "sourced"
   },
   {
-   "id": "l321",
+   "id": "l292",
    "voice": "second",
-   "start": 1386.42,
-   "end": 1388.88,
+   "start": 1390.99,
+   "end": 1393.44,
    "text": "He looks at the sky. That was his chance.",
    "caption": "He looks at the sky. That was his chance.",
    "basis": "opinion"
   },
   {
-   "id": "l322",
+   "id": "l293",
    "voice": "main",
-   "start": 1395.22,
-   "end": 1397.85,
-   "text": "That is the final whistle! It is all over!",
-   "caption": "That is the final whistle! It is all over!",
+   "start": 1399.79,
+   "end": 1402.13,
+   "text": "The whistle goes, and it is all over!",
+   "caption": "The whistle goes, and it is all over!",
    "basis": "sourced"
   },
   {
-   "id": "l323",
+   "id": "l294",
    "voice": "main",
-   "start": 1398.2,
-   "end": 1404.4,
+   "start": 1402.48,
+   "end": 1408.68,
    "text": "Germany are champions of the world for the fourth time, and the first as one country since reunification.",
    "caption": "Germany are champions of the world for the fourth time, and the first as one country since reunification.",
    "basis": "sourced"
   },
   {
-   "id": "l324",
+   "id": "l295",
    "voice": "second",
-   "start": 1404.75,
-   "end": 1409.84,
+   "start": 1409.03,
+   "end": 1414.12,
    "text": "And Messi walks past the trophy without touching it. Hold that thought for eight years.",
    "caption": "And Messi walks past the trophy without touching it. Hold that thought for eight years.",
    "basis": "opinion"
   },
   {
-   "id": "l325",
+   "id": "l296",
    "voice": "main",
-   "start": 1410.99,
-   "end": 1414.01,
+   "start": 1415.27,
+   "end": 1418.29,
    "text": "The German goal. Gotze, one hundred and thirteen.",
    "caption": "The German goal. Gotze, one hundred and thirteen.",
    "basis": "sourced"
   },
   {
-   "id": "l326",
+   "id": "l297",
    "voice": "main",
-   "start": 1414.36,
-   "end": 1417.78,
+   "start": 1418.64,
+   "end": 1422.06,
    "text": "In the referee's notebook, four yellow cards and no red.",
    "caption": "In the referee's notebook, four yellow cards and no red.",
    "basis": "sourced"
   },
   {
-   "id": "l327",
+   "id": "l298",
    "voice": "main",
-   "start": 1418.13,
-   "end": 1422.29,
+   "start": 1422.41,
+   "end": 1426.57,
    "text": "Joachim Low is the coach of the champions, and Lahm is their captain.",
    "caption": "Joachim Low is the coach of the champions, and Lahm is their captain.",
    "basis": "sourced"
   },
   {
-   "id": "l328",
+   "id": "l299",
    "voice": "second",
-   "start": 1422.64,
-   "end": 1431.04,
-   "text": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
+   "start": 1426.92,
+   "end": 1433.89,
+   "text": "Every goal, every card and every change is from the match record. The passing between them is our own, stick by stick.",
+   "caption": "Every goal, every card and every change is from the match record. The passing between them is our own, stick by stick.",
    "basis": "sourced"
   },
   {
-   "id": "l329",
+   "id": "l300",
    "voice": "main",
-   "start": 1431.39,
-   "end": 1437.99,
-   "text": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
-   "caption": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
+   "start": 1434.24,
+   "end": 1439.25,
+   "text": "Tell us which of the twenty-three you want to see again. And thank you for watching.",
+   "caption": "Tell us which of the twenty-three you want to see again. And thank you for watching.",
    "basis": "opinion"
   }
  ]

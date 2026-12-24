@@ -4,7 +4,7 @@
  "description": "Brazil against Uruguay, Maracana, Rio de Janeiro, Brazil, 16 July 1950. The whole final, minute by minute, played by stick figures.\nGoals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.",
  "fictional": false,
  "year": 1950,
- "length_s": 1058.9,
+ "length_s": 1061.5,
  "teams": [
   "Brazil",
   "Uruguay"
@@ -13,6 +13,17 @@
   "date": "1950-07-16",
   "kick_off": "15:00?",
   "venue": "Maracana",
+  "stadium": {
+   "name": "Maracana",
+   "city": "Rio de Janeiro",
+   "country": "Brazil",
+   "opened": 1950,
+   "architects": "Waldir Ramos, Raphael Galvao and others",
+   "capacity": null,
+   "running_track": false,
+   "roof": "concrete ring roof over part of the upper tier",
+   "source": "https://en.wikipedia.org/wiki/Maracan%C3%A3_Stadium"
+  },
   "city": "Rio de Janeiro",
   "country": "Brazil",
   "attendance": 173850,
@@ -36,42 +47,66 @@
  "periods": [
   {
    "name": "first half",
-   "start": 97.55,
-   "end": 547.55,
+   "start": 101.88,
+   "end": 551.88,
    "clock_from": 0,
    "clock_to": 45
   },
   {
    "name": "second half",
-   "start": 559.36,
-   "end": 1009.36,
+   "start": 564.83,
+   "end": 1014.83,
    "clock_from": 45,
    "clock_to": 90
   }
  ],
  "events": [
   {
-   "t": 177.55,
-   "clock_t": 177.55,
+   "t": 181.88,
+   "clock_t": 181.88,
    "type": "background",
    "minute": "8"
   },
   {
-   "t": 297.55,
-   "clock_t": 297.55,
+   "t": 201.88,
+   "clock_t": 201.88,
+   "type": "background",
+   "minute": "10"
+  },
+  {
+   "t": 281.88,
+   "clock_t": 281.88,
+   "type": "background",
+   "minute": "18"
+  },
+  {
+   "t": 301.88,
+   "clock_t": 301.88,
    "type": "story",
    "minute": "20",
    "minute_estimated": true
   },
   {
-   "t": 427.55,
-   "clock_t": 427.55,
+   "t": 401.88,
+   "clock_t": 401.88,
+   "type": "background",
+   "minute": "30"
+  },
+  {
+   "t": 431.88,
+   "clock_t": 431.88,
    "type": "background",
    "minute": "33"
   },
   {
-   "t": 579.36,
-   "clock_t": 579.36,
+   "t": 501.88,
+   "clock_t": 501.88,
+   "type": "background",
+   "minute": "40"
+  },
+  {
+   "t": 584.83,
+   "clock_t": 584.83,
    "type": "goal",
    "minute": "47",
    "team": "BRA",
@@ -88,14 +123,26 @@
    }
   },
   {
-   "t": 600.14,
-   "clock_t": 589.36,
+   "t": 605.53,
+   "clock_t": 594.83,
    "type": "story",
    "minute": "48"
   },
   {
-   "t": 769.36,
-   "clock_t": 769.36,
+   "t": 620.98,
+   "clock_t": 614.83,
+   "type": "background",
+   "minute": "50"
+  },
+  {
+   "t": 714.83,
+   "clock_t": 714.83,
+   "type": "background",
+   "minute": "60"
+  },
+  {
+   "t": 774.83,
+   "clock_t": 774.83,
    "type": "goal",
    "minute": "66",
    "team": "URU",
@@ -112,8 +159,14 @@
    }
   },
   {
-   "t": 899.36,
-   "clock_t": 899.36,
+   "t": 814.83,
+   "clock_t": 814.83,
+   "type": "background",
+   "minute": "70"
+  },
+  {
+   "t": 904.83,
+   "clock_t": 904.83,
    "type": "goal",
    "minute": "79",
    "team": "URU",
@@ -128,6 +181,12 @@
     "BRA": 1,
     "URU": 2
    }
+  },
+  {
+   "t": 932.12,
+   "clock_t": 924.83,
+   "type": "background",
+   "minute": "81"
   }
  ],
  "lines": [
@@ -162,2169 +221,2052 @@
    "id": "l004",
    "voice": "main",
    "start": 21.47,
-   "end": 28.59,
+   "end": 27.05,
+   "text": "The Maracana opened exactly one month ago, and it is already the biggest stadium in the world.",
+   "caption": "The Maracana opened exactly one month ago, and it is already the biggest stadium in the world.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l005",
+   "voice": "main",
+   "start": 27.4,
+   "end": 34.52,
    "text": "We kick off in the afternoon. The official attendance is one hundred and seventy-three thousand, eight hundred and fifty.",
    "caption": "We kick off in the afternoon. The official attendance is one hundred and seventy-three thousand, eight hundred and fifty.",
    "basis": "sourced"
   },
   {
-   "id": "l005",
+   "id": "l006",
    "voice": "second",
-   "start": 28.94,
-   "end": 33.45,
+   "start": 34.87,
+   "end": 39.38,
    "text": "Daylight, a dry pitch, and more people than you have ever seen in one place.",
    "caption": "Daylight, a dry pitch, and more people than you have ever seen in one place.",
    "basis": "sourced"
   },
   {
-   "id": "l006",
+   "id": "l007",
    "voice": "main",
-   "start": 33.8,
-   "end": 38.53,
+   "start": 39.73,
+   "end": 44.46,
    "text": "That is only the official count. Many say it is closer to two hundred thousand.",
    "caption": "That is only the official count. Many say it is closer to two hundred thousand.",
    "basis": "sourced"
   },
   {
-   "id": "l007",
+   "id": "l008",
    "voice": "second",
-   "start": 38.88,
-   "end": 42.71,
+   "start": 44.81,
+   "end": 48.63,
    "text": "Nobody has come to watch a match. They have come to a coronation.",
    "caption": "Nobody has come to watch a match. They have come to a coronation.",
    "basis": "sourced"
   },
   {
-   "id": "l008",
+   "id": "l009",
    "voice": "main",
-   "start": 43.06,
-   "end": 45.91,
+   "start": 48.98,
+   "end": 51.84,
    "text": "Brazil against Uruguay. Let us meet the teams.",
    "caption": "Brazil against Uruguay. Let us meet the teams.",
    "basis": "sourced"
   },
   {
-   "id": "l009",
+   "id": "l010",
    "voice": "main",
-   "start": 46.26,
-   "end": 48.77,
+   "start": 52.19,
+   "end": 54.7,
    "text": "Brazil first. The coach is Flavio Costa.",
    "caption": "Brazil first. The coach is Flavio Costa.",
    "basis": "sourced"
   },
   {
-   "id": "l010",
+   "id": "l011",
    "voice": "main",
-   "start": 49.12,
-   "end": 51.01,
+   "start": 55.05,
+   "end": 56.94,
    "text": "In goal, number one, Barbosa.",
    "caption": "In goal, number one, Barbosa.",
    "basis": "sourced"
   },
   {
-   "id": "l011",
+   "id": "l012",
    "voice": "main",
-   "start": 51.36,
-   "end": 54.66,
+   "start": 57.29,
+   "end": 60.59,
    "text": "In defence, two, the captain, Augusto. Three, Juvenal.",
    "caption": "In defence, two, the captain, Augusto. Three, Juvenal.",
    "basis": "sourced"
   },
   {
-   "id": "l012",
+   "id": "l013",
    "voice": "main",
-   "start": 55.01,
-   "end": 58.21,
+   "start": 60.94,
+   "end": 64.14,
    "text": "In midfield, four, Bauer. Five, Danilo. Six, Bigode.",
    "caption": "In midfield, four, Bauer. Five, Danilo. Six, Bigode.",
    "basis": "sourced"
   },
   {
-   "id": "l013",
+   "id": "l014",
    "voice": "main",
-   "start": 58.56,
-   "end": 63.34,
+   "start": 64.49,
+   "end": 69.27,
    "text": "Up front, seven, Friaca. Eight, Zizinho. Nine, Ademir. Ten, Jair. Eleven, Chico.",
    "caption": "Up front, seven, Friaca. Eight, Zizinho. Nine, Ademir. Ten, Jair. Eleven, Chico.",
    "basis": "sourced"
   },
   {
-   "id": "l014",
+   "id": "l015",
    "voice": "main",
-   "start": 63.69,
-   "end": 65.69,
+   "start": 69.62,
+   "end": 71.62,
    "text": "Uruguay, coached by Juan Lopez.",
    "caption": "Uruguay, coached by Juan Lopez.",
    "basis": "sourced"
   },
   {
-   "id": "l015",
+   "id": "l016",
    "voice": "main",
-   "start": 66.04,
-   "end": 67.93,
+   "start": 71.97,
+   "end": 73.86,
    "text": "In goal, number one, Maspoli.",
    "caption": "In goal, number one, Maspoli.",
    "basis": "sourced"
   },
   {
-   "id": "l016",
+   "id": "l017",
    "voice": "main",
-   "start": 68.28,
-   "end": 71.25,
+   "start": 74.21,
+   "end": 77.18,
    "text": "In defence, two, Matias Gonzalez. Three, Tejera.",
    "caption": "In defence, two, Matias Gonzalez. Three, Tejera.",
    "basis": "sourced"
   },
   {
-   "id": "l017",
+   "id": "l018",
    "voice": "main",
-   "start": 71.6,
-   "end": 75.76,
+   "start": 77.53,
+   "end": 81.68,
    "text": "In midfield, four, Gambetta. Five, the captain, Varela. Six, Andrade.",
    "caption": "In midfield, four, Gambetta. Five, the captain, Varela. Six, Andrade.",
    "basis": "sourced"
   },
   {
-   "id": "l018",
+   "id": "l019",
    "voice": "main",
-   "start": 76.11,
-   "end": 81.17,
+   "start": 82.03,
+   "end": 87.1,
    "text": "Up front, seven, Ghiggia. Eight, Perez. Nine, Miguez. Ten, Schiaffino. Eleven, Moran.",
    "caption": "Up front, seven, Ghiggia. Eight, Perez. Nine, Miguez. Ten, Schiaffino. Eleven, Moran.",
    "basis": "sourced"
   },
   {
-   "id": "l019",
+   "id": "l020",
    "voice": "second",
-   "start": 81.52,
-   "end": 83.87,
+   "start": 87.45,
+   "end": 89.8,
    "text": "So that is a two three five for Uruguay.",
    "caption": "So that is a two three five for Uruguay.",
    "basis": "sourced"
   },
   {
-   "id": "l020",
+   "id": "l021",
    "voice": "main",
-   "start": 84.22,
-   "end": 85.99,
+   "start": 90.15,
+   "end": 91.92,
    "text": "Brazil are in white shirts.",
    "caption": "Brazil are in white shirts.",
    "basis": "sourced"
   },
   {
-   "id": "l021",
+   "id": "l022",
    "voice": "main",
-   "start": 86.34,
-   "end": 88.34,
+   "start": 92.27,
+   "end": 94.27,
    "text": "Uruguay are in sky blue shirts.",
    "caption": "Uruguay are in sky blue shirts.",
    "basis": "sourced"
   },
   {
-   "id": "l022",
+   "id": "l023",
    "voice": "main",
-   "start": 88.69,
-   "end": 91.37,
+   "start": 94.62,
+   "end": 97.3,
    "text": "The referee is George Reader, from England.",
    "caption": "The referee is George Reader, from England.",
    "basis": "sourced"
   },
   {
-   "id": "l023",
+   "id": "l024",
    "voice": "main",
-   "start": 91.72,
-   "end": 96.0,
-   "text": "The captains shake hands, the whistle goes to his lips, and here we go.",
-   "caption": "The captains shake hands, the whistle goes to his lips, and here we go.",
+   "start": 97.65,
+   "end": 100.33,
+   "text": "No more talking. Let us play some football.",
+   "caption": "No more talking. Let us play some football.",
    "basis": "sourced"
   },
   {
-   "id": "l024",
-   "voice": "second",
-   "start": 99.84,
-   "end": 101.72,
-   "text": "Brazil have found a rhythm here.",
-   "caption": "Brazil have found a rhythm here.",
-   "basis": "opinion"
-  },
-  {
    "id": "l025",
-   "voice": "second",
-   "start": 103.35,
-   "end": 107.35,
-   "text": "Matias Gonzalez is talking all the time. You can see his arms going.",
-   "caption": "Matias Gonzalez is talking all the time. You can see his arms going.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 103.3,
+   "end": 106.21,
+   "text": "Juvenal stretches, reaches it, and keeps it in.",
+   "caption": "Juvenal stretches, reaches it, and keeps it in.",
+   "basis": "simulated"
   },
   {
    "id": "l026",
-   "voice": "second",
-   "start": 110.03,
-   "end": 112.94,
-   "text": "The full back is dying to go forward. Let him go.",
-   "caption": "The full back is dying to go forward. Let him go.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 106.51,
+   "end": 109.53,
+   "text": "Bigode switches it, all the way across the pitch.",
+   "caption": "Bigode switches it, all the way across the pitch.",
+   "basis": "simulated"
   },
   {
    "id": "l027",
    "voice": "main",
-   "start": 113.24,
-   "end": 116.04,
-   "text": "Bigode, number six, wants it, and he gets it.",
-   "caption": "Bigode, number six, wants it, and he gets it.",
+   "start": 109.83,
+   "end": 112.8,
+   "text": "Tejera turns it back to his goalkeeper, no fuss.",
+   "caption": "Tejera turns it back to his goalkeeper, no fuss.",
    "basis": "simulated"
   },
   {
    "id": "l028",
    "voice": "main",
-   "start": 116.34,
-   "end": 119.13,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
+   "start": 114.4,
+   "end": 117.93,
+   "text": "On the ball now, Matias Gonzalez, number two, in no hurry.",
+   "caption": "On the ball now, Matias Gonzalez, number two, in no hurry.",
    "basis": "simulated"
   },
   {
    "id": "l029",
-   "voice": "second",
-   "start": 121.87,
-   "end": 125.98,
-   "text": "Augusto has read everything so far. It is like he has seen the script.",
-   "caption": "Augusto has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 118.23,
+   "end": 121.14,
+   "text": "Juvenal was favourite for that, and he gets it.",
+   "caption": "Juvenal was favourite for that, and he gets it.",
+   "basis": "simulated"
   },
   {
    "id": "l030",
-   "voice": "main",
-   "start": 126.28,
-   "end": 128.91,
-   "text": "Bauer gives it away, straight to Gambetta.",
-   "caption": "Bauer gives it away, straight to Gambetta.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 121.44,
+   "end": 123.73,
+   "text": "Uruguay have started on the front foot.",
+   "caption": "Uruguay have started on the front foot.",
+   "basis": "opinion"
   },
   {
    "id": "l031",
-   "voice": "main",
-   "start": 129.21,
-   "end": 132.63,
-   "text": "Cut out by Augusto, who has had a very tidy game so far.",
-   "caption": "Cut out by Augusto, who has had a very tidy game so far.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 125.13,
+   "end": 127.87,
+   "text": "Tejera plays with his head. It saves his legs.",
+   "caption": "Tejera plays with his head. It saves his legs.",
+   "basis": "opinion"
   },
   {
    "id": "l032",
    "voice": "main",
-   "start": 135.4,
-   "end": 138.13,
-   "text": "Juvenal brings it out of defence for Brazil.",
-   "caption": "Juvenal brings it out of defence for Brazil.",
+   "start": 130.29,
+   "end": 133.32,
+   "text": "Brazil keep it. Juvenal, Bigode, back to Juvenal.",
+   "caption": "Brazil keep it. Juvenal, Bigode, back to Juvenal.",
    "basis": "simulated"
   },
   {
    "id": "l033",
    "voice": "main",
-   "start": 138.43,
-   "end": 141.0,
-   "text": "Not this time. Andrade gets back in time.",
-   "caption": "Not this time. Andrade gets back in time.",
+   "start": 133.62,
+   "end": 135.73,
+   "text": "Brazil have five men forward now.",
+   "caption": "Brazil have five men forward now.",
    "basis": "simulated"
   },
   {
    "id": "l034",
-   "voice": "second",
-   "start": 141.3,
-   "end": 145.36,
-   "text": "Zizinho is not getting much service. He may have to come and find it.",
-   "caption": "Zizinho is not getting much service. He may have to come and find it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l035",
-   "voice": "second",
-   "start": 148.12,
-   "end": 151.09,
-   "text": "Augusto against Perez. I could watch that all day.",
-   "caption": "Augusto against Perez. I could watch that all day.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l036",
    "voice": "main",
-   "start": 152.58,
-   "end": 155.6,
-   "text": "Maspoli goes long this time, looking for Ghiggia.",
-   "caption": "Maspoli goes long this time, looking for Ghiggia.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l037",
-   "voice": "main",
-   "start": 155.9,
-   "end": 157.73,
-   "text": "Gambetta floats one forward.",
-   "caption": "Gambetta floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l038",
-   "voice": "main",
-   "start": 158.03,
-   "end": 161.17,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l039",
-   "voice": "second",
-   "start": 161.47,
-   "end": 165.35,
-   "text": "Schiaffino keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Schiaffino keeps drifting inside. That leaves the whole wing open.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l040",
-   "voice": "second",
-   "start": 167.94,
-   "end": 172.17,
-   "text": "The distances are too big. Bigode and Friaca are in different postcodes.",
-   "caption": "The distances are too big. Bigode and Friaca are in different postcodes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l041",
-   "voice": "main",
-   "start": 177.25,
-   "end": 182.37,
-   "text": "Brazil scored seven against Sweden and six against Spain in this group. Seven and six!",
-   "caption": "Brazil scored seven against Sweden and six against Spain in this group. Seven and six!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l042",
-   "voice": "main",
-   "start": 184.76,
-   "end": 187.38,
-   "text": "Ademir comes short, lays it off to Bigode.",
-   "caption": "Ademir comes short, lays it off to Bigode.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l043",
-   "voice": "main",
-   "start": 187.68,
-   "end": 190.14,
-   "text": "Ademir spins away from Matias Gonzalez.",
-   "caption": "Ademir spins away from Matias Gonzalez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l044",
-   "voice": "main",
-   "start": 190.44,
-   "end": 193.29,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l045",
-   "voice": "main",
-   "start": 195.06,
-   "end": 198.54,
-   "text": "Now the pace goes up. Andrade, Schiaffino, Andrade again.",
-   "caption": "Now the pace goes up. Andrade, Schiaffino, Andrade again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l046",
-   "voice": "main",
-   "start": 198.84,
-   "end": 201.3,
-   "text": "Schiaffino holds it up, waits for help.",
-   "caption": "Schiaffino holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l047",
-   "voice": "main",
-   "start": 201.6,
-   "end": 203.09,
-   "text": "Juvenal heads it away.",
-   "caption": "Juvenal heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l048",
-   "voice": "main",
-   "start": 205.6,
-   "end": 208.22,
-   "text": "Augusto, on the ball, inside his own half.",
-   "caption": "Augusto, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l049",
-   "voice": "main",
-   "start": 208.52,
-   "end": 210.86,
-   "text": "Jair checks back onto his other foot.",
-   "caption": "Jair checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l050",
-   "voice": "main",
-   "start": 211.16,
-   "end": 214.19,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l051",
-   "voice": "second",
-   "start": 214.49,
-   "end": 218.08,
-   "text": "One good run, that is all it needs. Somebody has to make it.",
-   "caption": "One good run, that is all it needs. Somebody has to make it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l052",
-   "voice": "second",
-   "start": 219.96,
-   "end": 223.39,
-   "text": "Reader has a word with both captains. Calm down, he says.",
-   "caption": "Reader has a word with both captains. Calm down, he says.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l053",
-   "voice": "second",
-   "start": 225.18,
-   "end": 227.58,
-   "text": "Neither side has really taken hold of it.",
-   "caption": "Neither side has really taken hold of it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l054",
-   "voice": "main",
-   "start": 230.19,
-   "end": 233.16,
-   "text": "Uruguay keep it. Tejera, Varela, back to Tejera.",
-   "caption": "Uruguay keep it. Tejera, Varela, back to Tejera.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l055",
-   "voice": "main",
-   "start": 233.46,
-   "end": 235.57,
-   "text": "And Danilo tracks back to win it.",
-   "caption": "And Danilo tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l056",
-   "voice": "second",
-   "start": 235.87,
-   "end": 237.53,
-   "text": "It is still finely balanced.",
-   "caption": "It is still finely balanced.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l057",
-   "voice": "main",
-   "start": 239.81,
-   "end": 242.67,
-   "text": "Bigode turns on the ball, that is nicely done.",
-   "caption": "Bigode turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l058",
-   "voice": "main",
-   "start": 242.97,
-   "end": 245.54,
-   "text": "Uruguay win it, and now it is their turn.",
-   "caption": "Uruguay win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l059",
-   "voice": "second",
-   "start": 245.84,
-   "end": 249.89,
-   "text": "There is a long way to go, and you can see that nobody wants to rush.",
-   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l060",
-   "voice": "main",
-   "start": 252.77,
-   "end": 256.19,
-   "text": "A throw-in to Uruguay, taken quickly by Matias Gonzalez.",
-   "caption": "A throw-in to Uruguay, taken quickly by Matias Gonzalez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l061",
-   "voice": "main",
-   "start": 256.49,
-   "end": 259.57,
-   "text": "And Augusto says no thanks, and thumps it upfield.",
-   "caption": "And Augusto says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l062",
-   "voice": "second",
-   "start": 259.87,
-   "end": 262.15,
-   "text": "Nobody wants to make the first mistake.",
-   "caption": "Nobody wants to make the first mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l063",
-   "voice": "second",
-   "start": 265.01,
-   "end": 269.19,
-   "text": "They are doubling up on Zizinho every time he gets it. That is respect.",
-   "caption": "They are doubling up on Zizinho every time he gets it. That is respect.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l064",
-   "voice": "main",
-   "start": 269.49,
-   "end": 271.54,
-   "text": "Augusto heads it down to Bigode.",
-   "caption": "Augusto heads it down to Bigode.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l065",
-   "voice": "main",
-   "start": 271.84,
-   "end": 274.98,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l066",
-   "voice": "main",
-   "start": 276.59,
-   "end": 280.86,
-   "text": "Matias Gonzalez carries it over the halfway line, and nobody stops him.",
-   "caption": "Matias Gonzalez carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l067",
-   "voice": "main",
-   "start": 281.16,
-   "end": 285.32,
-   "text": "He cannot find a way through, and Uruguay turn round and start again.",
-   "caption": "He cannot find a way through, and Uruguay turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l068",
-   "voice": "second",
-   "start": 285.62,
-   "end": 289.79,
-   "text": "Maspoli is shouting at his defenders. I think I know what he is saying.",
-   "caption": "Maspoli is shouting at his defenders. I think I know what he is saying.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l069",
-   "voice": "second",
-   "start": 291.28,
-   "end": 295.51,
-   "text": "Uruguay are happy to sit and wait. It takes patience to break that down.",
-   "caption": "Uruguay are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l070",
-   "voice": "second",
-   "start": 297.25,
-   "end": 303.87,
-   "text": "It is one-way traffic, this. Brazil attack, Uruguay defend, Brazil attack again. But Uruguay are not breaking.",
-   "caption": "It is one-way traffic, this. Brazil attack, Uruguay defend, Brazil attack again. But Uruguay are not breaking.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l071",
-   "voice": "second",
-   "start": 307.13,
-   "end": 312.38,
-   "text": "Andrade is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Andrade is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l072",
-   "voice": "main",
-   "start": 312.68,
-   "end": 314.74,
-   "text": "Danilo drops deep to collect it.",
-   "caption": "Danilo drops deep to collect it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l073",
-   "voice": "main",
-   "start": 315.04,
-   "end": 317.89,
-   "text": "Tejera slides, and he takes the ball, cleanly.",
-   "caption": "Tejera slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l074",
-   "voice": "second",
-   "start": 320.54,
-   "end": 324.71,
-   "text": "You want Ghiggia running at people, not standing with his back to goal.",
-   "caption": "You want Ghiggia running at people, not standing with his back to goal.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l075",
-   "voice": "main",
-   "start": 327.33,
-   "end": 330.18,
-   "text": "Won back by Andrade, and Uruguay can go again.",
-   "caption": "Won back by Andrade, and Uruguay can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l076",
-   "voice": "main",
-   "start": 330.48,
-   "end": 333.39,
-   "text": "He waits too long, and Augusto closes the door.",
-   "caption": "He waits too long, and Augusto closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l077",
-   "voice": "second",
-   "start": 333.69,
-   "end": 337.29,
-   "text": "Look at the shape of Brazil. Two lines, very close together.",
-   "caption": "Look at the shape of Brazil. Two lines, very close together.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l078",
-   "voice": "second",
-   "start": 340.21,
-   "end": 343.13,
-   "text": "They are only one mistake away from a real chance.",
-   "caption": "They are only one mistake away from a real chance.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l079",
-   "voice": "main",
-   "start": 343.43,
-   "end": 346.62,
-   "text": "On the ball now, Juvenal, number three, in no hurry.",
-   "caption": "On the ball now, Juvenal, number three, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l080",
-   "voice": "main",
-   "start": 346.92,
-   "end": 350.06,
-   "text": "Matias Gonzalez is strong, and he shepherds it out.",
-   "caption": "Matias Gonzalez is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l081",
-   "voice": "main",
-   "start": 351.74,
-   "end": 354.02,
-   "text": "Now Uruguay build, through Gambetta.",
-   "caption": "Now Uruguay build, through Gambetta.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l082",
-   "voice": "main",
-   "start": 354.32,
-   "end": 357.29,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l083",
-   "voice": "second",
-   "start": 357.59,
-   "end": 359.53,
-   "text": "It is a game of small spaces now.",
-   "caption": "It is a game of small spaces now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l084",
-   "voice": "second",
-   "start": 361.44,
-   "end": 366.35,
-   "text": "They are going to have to go round Uruguay, because they are not going through them.",
-   "caption": "They are going to have to go round Uruguay, because they are not going through them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l085",
-   "voice": "second",
-   "start": 368.02,
-   "end": 373.05,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Varela working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Varela working.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l086",
-   "voice": "main",
-   "start": 375.81,
-   "end": 378.26,
-   "text": "A simple ball from Augusto into Bigode.",
-   "caption": "A simple ball from Augusto into Bigode.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l087",
-   "voice": "main",
-   "start": 378.56,
-   "end": 381.24,
-   "text": "Bigode plays it round the corner to Friaca.",
-   "caption": "Bigode plays it round the corner to Friaca.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l088",
-   "voice": "main",
-   "start": 381.54,
-   "end": 383.43,
-   "text": "Andrade nicks it off his toe.",
-   "caption": "Andrade nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l089",
-   "voice": "second",
-   "start": 383.73,
-   "end": 385.62,
-   "text": "Danilo has hardly wasted a ball.",
-   "caption": "Danilo has hardly wasted a ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l090",
-   "voice": "main",
-   "start": 388.0,
-   "end": 390.51,
-   "text": "Maspoli rolls it out to Matias Gonzalez.",
-   "caption": "Maspoli rolls it out to Matias Gonzalez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l091",
-   "voice": "main",
-   "start": 390.81,
-   "end": 393.49,
-   "text": "He slides it into Moran, between the lines.",
-   "caption": "He slides it into Moran, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l092",
-   "voice": "main",
-   "start": 393.79,
-   "end": 397.1,
-   "text": "Augusto stays on his feet, and that is why he wins it.",
-   "caption": "Augusto stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l093",
-   "voice": "second",
-   "start": 397.4,
-   "end": 399.22,
-   "text": "Brazil do not mind this at all.",
-   "caption": "Brazil do not mind this at all.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l094",
-   "voice": "second",
-   "start": 402.17,
-   "end": 405.66,
-   "text": "I wonder what Flavio Costa will tell them at the next break.",
-   "caption": "I wonder what Flavio Costa will tell them at the next break.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l095",
-   "voice": "main",
-   "start": 405.96,
-   "end": 408.64,
-   "text": "Barbosa takes his time, then finds Juvenal.",
-   "caption": "Barbosa takes his time, then finds Juvenal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l096",
-   "voice": "main",
-   "start": 408.94,
-   "end": 411.56,
-   "text": "Andrade was there again. He is everywhere.",
-   "caption": "Andrade was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l097",
-   "voice": "main",
-   "start": 414.45,
-   "end": 417.99,
-   "text": "Gambetta asks for it, and Matias Gonzalez gives it to him.",
-   "caption": "Gambetta asks for it, and Matias Gonzalez gives it to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 418.29,
-   "end": 421.14,
-   "text": "And there is Perez, number eight, on the move.",
-   "caption": "And there is Perez, number eight, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l099",
-   "voice": "main",
-   "start": 421.44,
-   "end": 422.59,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l100",
-   "voice": "second",
-   "start": 427.25,
-   "end": 432.33,
-   "text": "Uruguay drew with Spain, and only just beat Sweden. On paper this should not be close.",
-   "caption": "Uruguay drew with Spain, and only just beat Sweden. On paper this should not be close.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l101",
-   "voice": "second",
-   "start": 434.72,
-   "end": 438.2,
-   "text": "They need one pass, just one, between those two defenders.",
-   "caption": "They need one pass, just one, between those two defenders.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l102",
-   "voice": "second",
-   "start": 440.42,
-   "end": 445.1,
-   "text": "The Maracana. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "The Maracana. If you play here on a day like this, you tell your grandchildren.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l103",
-   "voice": "second",
-   "start": 447.8,
-   "end": 451.34,
-   "text": "They keep going down that side. Somebody has seen something.",
-   "caption": "They keep going down that side. Somebody has seen something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l104",
-   "voice": "main",
-   "start": 451.64,
-   "end": 455.12,
-   "text": "Brazil on the ball. Bauer is the one who makes them tick.",
-   "caption": "Brazil on the ball. Bauer is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 455.42,
-   "end": 458.67,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l106",
-   "voice": "main",
-   "start": 460.18,
-   "end": 462.81,
-   "text": "Tejera chests it down and plays it simple.",
-   "caption": "Tejera chests it down and plays it simple.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l107",
-   "voice": "main",
-   "start": 463.11,
-   "end": 466.25,
-   "text": "Gambetta switches it, all the way across the pitch.",
-   "caption": "Gambetta switches it, all the way across the pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 466.55,
-   "end": 469.8,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
-   "voice": "second",
-   "start": 472.82,
-   "end": 476.65,
-   "text": "Friaca has gone quiet. That worries me more than when he is loud.",
-   "caption": "Friaca has gone quiet. That worries me more than when he is loud.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l110",
-   "voice": "main",
-   "start": 476.95,
-   "end": 480.65,
-   "text": "Danilo and Bigode, the two of them, passing it round Andrade.",
-   "caption": "Danilo and Bigode, the two of them, passing it round Andrade.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l111",
-   "voice": "main",
-   "start": 480.95,
-   "end": 484.09,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l112",
-   "voice": "main",
-   "start": 487.06,
-   "end": 489.69,
-   "text": "Here come Uruguay. Andrade leads them out.",
-   "caption": "Here come Uruguay. Andrade leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l113",
-   "voice": "main",
-   "start": 489.99,
-   "end": 492.67,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l114",
-   "voice": "second",
-   "start": 492.97,
-   "end": 497.03,
-   "text": "Simple football is the hardest football. Gambetta makes it look easy.",
-   "caption": "Simple football is the hardest football. Gambetta makes it look easy.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l115",
-   "voice": "second",
-   "start": 500.0,
-   "end": 504.45,
-   "text": "When Bigode has it, everybody else starts to run. That tells you something.",
-   "caption": "When Bigode has it, everybody else starts to run. That tells you something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l116",
-   "voice": "main",
-   "start": 506.09,
-   "end": 508.89,
-   "text": "Quick feet from Jair, he skips past Gambetta.",
-   "caption": "Quick feet from Jair, he skips past Gambetta.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l117",
-   "voice": "main",
-   "start": 509.19,
-   "end": 511.64,
-   "text": "Wide now, to Jair, and he has got room.",
-   "caption": "Wide now, to Jair, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l118",
-   "voice": "main",
-   "start": 511.94,
-   "end": 514.91,
+   "start": 136.03,
+   "end": 139.0,
    "text": "Uruguay have everybody back. There is no way in.",
    "caption": "Uruguay have everybody back. There is no way in.",
    "basis": "simulated"
   },
   {
-   "id": "l119",
-   "voice": "second",
-   "start": 517.74,
-   "end": 521.57,
-   "text": "Moran is asking questions. Juvenal does not have all the answers.",
-   "caption": "Moran is asking questions. Juvenal does not have all the answers.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l120",
+   "id": "l035",
    "voice": "main",
-   "start": 521.87,
-   "end": 524.55,
-   "text": "Matias Gonzalez plays it short to Gambetta.",
-   "caption": "Matias Gonzalez plays it short to Gambetta.",
+   "start": 141.47,
+   "end": 145.69,
+   "text": "Uruguay squeeze up, and Matias Gonzalez wins it near the halfway line.",
+   "caption": "Uruguay squeeze up, and Matias Gonzalez wins it near the halfway line.",
    "basis": "simulated"
   },
   {
-   "id": "l121",
+   "id": "l036",
    "voice": "main",
-   "start": 524.85,
-   "end": 527.3,
-   "text": "Juvenal gets a foot in. Good defending.",
-   "caption": "Juvenal gets a foot in. Good defending.",
+   "start": 145.99,
+   "end": 148.78,
+   "text": "Ghiggia is on his toes, waiting for this one.",
+   "caption": "Ghiggia is on his toes, waiting for this one.",
    "basis": "simulated"
   },
   {
-   "id": "l122",
+   "id": "l037",
    "voice": "main",
-   "start": 528.65,
-   "end": 531.39,
-   "text": "Brazil have it, and Danilo wants it to feet.",
-   "caption": "Brazil have it, and Danilo wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l123",
-   "voice": "main",
-   "start": 531.69,
-   "end": 534.15,
-   "text": "He finds Friaca, with his back to goal.",
-   "caption": "He finds Friaca, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l124",
-   "voice": "main",
-   "start": 534.45,
-   "end": 537.07,
-   "text": "But Matias Gonzalez reads it and steps in.",
-   "caption": "But Matias Gonzalez reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l125",
-   "voice": "second",
-   "start": 538.52,
-   "end": 541.43,
-   "text": "Clever. He used his body before he used his foot.",
-   "caption": "Clever. He used his body before he used his foot.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l126",
-   "voice": "main",
-   "start": 547.55,
-   "end": 550.97,
-   "text": "The whistle goes for half-time. Brazil nil, Uruguay nil.",
-   "caption": "The whistle goes for half-time. Brazil nil, Uruguay nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l127",
-   "voice": "second",
-   "start": 551.32,
-   "end": 554.57,
-   "text": "Goalless. And remember, goalless is enough for Brazil.",
-   "caption": "Goalless. And remember, goalless is enough for Brazil.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l128",
-   "voice": "main",
-   "start": 556.12,
-   "end": 558.41,
-   "text": "The teams are back out. Second half.",
-   "caption": "The teams are back out. Second half.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l129",
-   "voice": "second",
-   "start": 560.73,
-   "end": 564.32,
-   "text": "That is a tired pass. They all count, though, tired or not.",
-   "caption": "That is a tired pass. They all count, though, tired or not.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l130",
-   "voice": "main",
-   "start": 564.62,
-   "end": 567.82,
-   "text": "Tejera steps in front of Chico and takes it off him.",
-   "caption": "Tejera steps in front of Chico and takes it off him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l131",
-   "voice": "main",
-   "start": 568.12,
-   "end": 570.69,
-   "text": "He runs into a crowd of Brazilian shirts.",
-   "caption": "He runs into a crowd of Brazilian shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l132",
-   "voice": "main",
-   "start": 575.68,
-   "end": 578.71,
-   "text": "Ademir finds Friaca on the right side, he shoots!",
-   "caption": "Ademir finds Friaca on the right side, he shoots!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 579.46,
-   "end": 582.25,
-   "text": "Friaca! Brazil lead! And the Maracana erupts!",
-   "caption": "Friaca! Brazil lead! And the Maracana erupts!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l134",
-   "voice": "second",
-   "start": 582.6,
-   "end": 587.17,
-   "text": "Low, across the goalkeeper, two minutes into the half. Now Uruguay need two.",
-   "caption": "Low, across the goalkeeper, two minutes into the half. Now Uruguay need two.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l135",
-   "voice": "main",
-   "start": 587.52,
-   "end": 592.02,
-   "text": "Friaca, number seven, in the forty-seventh minute. Brazil one, Uruguay nil.",
-   "caption": "Friaca, number seven, in the forty-seventh minute. Brazil one, Uruguay nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l136",
-   "voice": "second",
-   "start": 592.37,
-   "end": 598.42,
-   "text": "Right foot, low, across the keeper. You always aim for the far side, because the rebound stays alive.",
-   "caption": "Right foot, low, across the keeper. You always aim for the far side, because the rebound stays alive.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l137",
-   "voice": "main",
-   "start": 600.34,
-   "end": 607.06,
-   "text": "Look at the Uruguayan captain. Obdulio Varela has picked up the ball, and he is walking. Slowly. To the officials.",
-   "caption": "Look at the Uruguayan captain. Obdulio Varela has picked up the ball, and he is walking. Slowly. To the officials.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l138",
-   "voice": "second",
-   "start": 607.41,
-   "end": 613.86,
-   "text": "He is not in a hurry. He is arguing, he is waiting, he is letting all that noise go cold. That is a captain.",
-   "caption": "He is not in a hurry. He is arguing, he is waiting, he is letting all that noise go cold. That is a captain.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l139",
-   "voice": "main",
-   "start": 617.51,
-   "end": 621.16,
-   "text": "Brazil win it in midfield, Bigode with a good strong tackle.",
-   "caption": "Brazil win it in midfield, Bigode with a good strong tackle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l140",
-   "voice": "main",
-   "start": 621.46,
-   "end": 625.33,
-   "text": "Cut out by Matias Gonzalez, who has had a very tidy game so far.",
-   "caption": "Cut out by Matias Gonzalez, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l141",
-   "voice": "second",
-   "start": 625.63,
-   "end": 629.46,
-   "text": "Brazil have the goal, and now they can wait and hit on the break.",
-   "caption": "Brazil have the goal, and now they can wait and hit on the break.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l142",
-   "voice": "main",
-   "start": 631.03,
-   "end": 633.31,
-   "text": "Tejera looks up, and he has options.",
-   "caption": "Tejera looks up, and he has options.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 633.61,
-   "end": 636.92,
-   "text": "A clever little pass inside, and Schiaffino is moving.",
-   "caption": "A clever little pass inside, and Schiaffino is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l144",
-   "voice": "main",
-   "start": 637.22,
-   "end": 640.07,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l145",
-   "voice": "main",
-   "start": 643.13,
-   "end": 645.81,
-   "text": "Loose ball, and it is Bauer who gets there.",
-   "caption": "Loose ball, and it is Bauer who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l146",
-   "voice": "main",
-   "start": 646.11,
-   "end": 648.0,
-   "text": "Bauer drives forward with it.",
-   "caption": "Bauer drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l147",
-   "voice": "main",
-   "start": 648.3,
-   "end": 649.73,
-   "text": "Tejera heads it away.",
-   "caption": "Tejera heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l148",
-   "voice": "second",
-   "start": 651.94,
-   "end": 655.66,
-   "text": "Andrade is pointing where he wants it. He is the boss in there.",
-   "caption": "Andrade is pointing where he wants it. He is the boss in there.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l149",
-   "voice": "main",
-   "start": 655.96,
-   "end": 659.09,
-   "text": "A long throw from Maspoli, and Andrade is on to it.",
-   "caption": "A long throw from Maspoli, and Andrade is on to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l150",
-   "voice": "main",
-   "start": 659.39,
-   "end": 662.53,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l151",
-   "voice": "second",
-   "start": 665.59,
-   "end": 669.13,
-   "text": "It is a dangerous score, this. One goal changes everything.",
-   "caption": "It is a dangerous score, this. One goal changes everything.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l152",
-   "voice": "main",
-   "start": 669.43,
-   "end": 672.34,
-   "text": "Brazil start again from the back, with Augusto.",
-   "caption": "Brazil start again from the back, with Augusto.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l153",
-   "voice": "main",
-   "start": 672.64,
-   "end": 675.67,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 677.63,
-   "end": 680.31,
-   "text": "Tejera to Matias Gonzalez, no hurry at all.",
-   "caption": "Tejera to Matias Gonzalez, no hurry at all.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 680.61,
-   "end": 683.12,
-   "text": "Brazil win it, and now it is their turn.",
-   "caption": "Brazil win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l156",
-   "voice": "second",
-   "start": 683.42,
-   "end": 687.08,
-   "text": "Watch the space behind Augusto. That is where I would play it.",
-   "caption": "Watch the space behind Augusto. That is where I would play it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l157",
-   "voice": "main",
-   "start": 689.28,
-   "end": 691.74,
-   "text": "Bauer picks it up in the centre circle.",
-   "caption": "Bauer picks it up in the centre circle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l158",
-   "voice": "main",
-   "start": 692.04,
-   "end": 694.55,
-   "text": "Zizinho down the line now, at full pace.",
-   "caption": "Zizinho down the line now, at full pace.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l159",
-   "voice": "main",
-   "start": 694.85,
-   "end": 697.42,
-   "text": "Not this time. Andrade gets back in time.",
-   "caption": "Not this time. Andrade gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l160",
-   "voice": "main",
-   "start": 699.69,
-   "end": 703.22,
-   "text": "It comes to Miguez, number nine, and he has a man to beat.",
-   "caption": "It comes to Miguez, number nine, and he has a man to beat.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l161",
-   "voice": "main",
-   "start": 703.52,
-   "end": 706.38,
-   "text": "Back to Gambetta, and he tries the other side.",
-   "caption": "Back to Gambetta, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 706.68,
-   "end": 710.84,
-   "text": "He cannot find a way through, and Uruguay turn round and start again.",
-   "caption": "He cannot find a way through, and Uruguay turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l163",
-   "voice": "main",
-   "start": 712.96,
-   "end": 715.98,
-   "text": "Brazil keep it. Juvenal, Danilo, back to Juvenal.",
-   "caption": "Brazil keep it. Juvenal, Danilo, back to Juvenal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l164",
-   "voice": "main",
-   "start": 716.28,
-   "end": 719.31,
-   "text": "Chico and Jair, side by side, both asking for it.",
-   "caption": "Chico and Jair, side by side, both asking for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l165",
-   "voice": "main",
-   "start": 719.61,
-   "end": 722.4,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l166",
-   "voice": "second",
-   "start": 722.7,
-   "end": 727.39,
-   "text": "There is a little bit of needle between Chico and Tejera. Nothing serious. Yet.",
-   "caption": "There is a little bit of needle between Chico and Tejera. Nothing serious. Yet.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l167",
-   "voice": "second",
-   "start": 729.55,
-   "end": 732.97,
-   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 733.27,
-   "end": 736.35,
-   "text": "Matias Gonzalez, on the ball, inside his own half.",
-   "caption": "Matias Gonzalez, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l169",
-   "voice": "main",
-   "start": 736.65,
-   "end": 738.77,
-   "text": "And Danilo tracks back to win it.",
-   "caption": "And Danilo tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l170",
-   "voice": "second",
-   "start": 740.25,
-   "end": 743.28,
-   "text": "Brazil look a different team with a goal in the bag.",
-   "caption": "Brazil look a different team with a goal in the bag.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l171",
-   "voice": "main",
-   "start": 743.58,
-   "end": 745.64,
-   "text": "Bigode drops deep to collect it.",
-   "caption": "Bigode drops deep to collect it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l172",
-   "voice": "main",
-   "start": 745.94,
-   "end": 749.08,
+   "start": 149.08,
+   "end": 152.22,
    "text": "A yard too heavy, and the chance to attack is gone.",
    "caption": "A yard too heavy, and the chance to attack is gone.",
    "basis": "simulated"
   },
   {
-   "id": "l173",
+   "id": "l038",
+   "voice": "main",
+   "start": 153.65,
+   "end": 156.34,
+   "text": "Quick, quick, quick. Bigode, Friaca, Chico.",
+   "caption": "Quick, quick, quick. Bigode, Friaca, Chico.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l039",
+   "voice": "main",
+   "start": 156.64,
+   "end": 159.83,
+   "text": "Uruguay have it now, and Andrade is asking for calm.",
+   "caption": "Uruguay have it now, and Andrade is asking for calm.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l040",
    "voice": "second",
-   "start": 751.78,
-   "end": 757.03,
-   "text": "Uruguay are passing it well, but they are passing it in front of Brazil, not behind them.",
-   "caption": "Uruguay are passing it well, but they are passing it in front of Brazil, not behind them.",
+   "start": 160.13,
+   "end": 163.5,
+   "text": "I like the look of Brazil when they play it forward early.",
+   "caption": "I like the look of Brazil when they play it forward early.",
    "basis": "opinion"
   },
   {
-   "id": "l174",
+   "id": "l041",
+   "voice": "second",
+   "start": 165.94,
+   "end": 169.65,
+   "text": "Ghiggia keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Ghiggia keeps drifting inside. That leaves the whole wing open.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l042",
    "voice": "main",
-   "start": 757.33,
-   "end": 760.75,
-   "text": "A throw-in to Uruguay, taken quickly by Matias Gonzalez.",
-   "caption": "A throw-in to Uruguay, taken quickly by Matias Gonzalez.",
+   "start": 169.95,
+   "end": 172.8,
+   "text": "Tejera, number three, on the ball for Uruguay.",
+   "caption": "Tejera, number three, on the ball for Uruguay.",
    "basis": "simulated"
   },
   {
-   "id": "l175",
+   "id": "l043",
    "voice": "main",
-   "start": 761.05,
-   "end": 763.96,
-   "text": "Juvenal slides, and he takes the ball, cleanly.",
-   "caption": "Juvenal slides, and he takes the ball, cleanly.",
+   "start": 173.1,
+   "end": 176.47,
+   "text": "Not quite the weight on it, and Juvenal says thank you.",
+   "caption": "Not quite the weight on it, and Juvenal says thank you.",
    "basis": "simulated"
   },
   {
-   "id": "l176",
+   "id": "l044",
    "voice": "main",
-   "start": 765.85,
-   "end": 768.71,
-   "text": "Ghiggia, past Bigode on the right! He crosses!",
-   "caption": "Ghiggia, past Bigode on the right! He crosses!",
+   "start": 181.58,
+   "end": 186.71,
+   "text": "Brazil scored seven against Sweden and six against Spain in this group. Seven and six!",
+   "caption": "Brazil scored seven against Sweden and six against Spain in this group. Seven and six!",
    "basis": "sourced"
   },
   {
-   "id": "l177",
-   "voice": "main",
-   "start": 769.46,
-   "end": 772.99,
-   "text": "Schiaffino! First time, high into the net! It is one each!",
-   "caption": "Schiaffino! First time, high into the net! It is one each!",
+   "id": "l045",
+   "voice": "second",
+   "start": 190.67,
+   "end": 194.33,
+   "text": "A heavy ball and heavy boots. And still they can make it talk.",
+   "caption": "A heavy ball and heavy boots. And still they can make it talk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l046",
+   "voice": "second",
+   "start": 201.58,
+   "end": 204.61,
+   "text": "First meeting at a World Cup for Brazil and Uruguay.",
+   "caption": "First meeting at a World Cup for Brazil and Uruguay.",
    "basis": "sourced"
   },
   {
-   "id": "l178",
+   "id": "l047",
+   "voice": "main",
+   "start": 207.4,
+   "end": 209.79,
+   "text": "Chico backs into Tejera, and keeps it.",
+   "caption": "Chico backs into Tejera, and keeps it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l048",
+   "voice": "main",
+   "start": 210.09,
+   "end": 213.34,
+   "text": "Tejera stays on his feet, and that is why he wins it.",
+   "caption": "Tejera stays on his feet, and that is why he wins it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l049",
    "voice": "second",
-   "start": 773.34,
-   "end": 777.74,
-   "text": "Brazil are still champions with a draw. But listen. The noise has changed.",
-   "caption": "Brazil are still champions with a draw. But listen. The noise has changed.",
+   "start": 213.64,
+   "end": 217.24,
+   "text": "One good run, that is all it needs. Somebody has to make it.",
+   "caption": "One good run, that is all it needs. Somebody has to make it.",
    "basis": "opinion"
   },
   {
-   "id": "l179",
+   "id": "l050",
    "voice": "main",
-   "start": 778.09,
-   "end": 782.08,
-   "text": "Schiaffino, number ten, in the sixty-sixth minute. It is one each.",
-   "caption": "Schiaffino, number ten, in the sixty-sixth minute. It is one each.",
+   "start": 219.03,
+   "end": 222.56,
+   "text": "Uruguay from the throw-in. Gambetta has come over to help.",
+   "caption": "Uruguay from the throw-in. Gambetta has come over to help.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l051",
+   "voice": "main",
+   "start": 222.86,
+   "end": 225.83,
+   "text": "Andrade picks out Schiaffino, forty metres away.",
+   "caption": "Andrade picks out Schiaffino, forty metres away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l052",
+   "voice": "main",
+   "start": 226.13,
+   "end": 227.62,
+   "text": "Augusto heads it away.",
+   "caption": "Augusto heads it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l053",
+   "voice": "second",
+   "start": 227.92,
+   "end": 231.92,
+   "text": "Uruguay are leaving a lot of room when they lose it. That is a risk.",
+   "caption": "Uruguay are leaving a lot of room when they lose it. That is a risk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l054",
+   "voice": "main",
+   "start": 234.38,
+   "end": 237.91,
+   "text": "Ghiggia chases it back to Barbosa, who plays it round him.",
+   "caption": "Ghiggia chases it back to Barbosa, who plays it round him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l055",
+   "voice": "main",
+   "start": 238.21,
+   "end": 241.75,
+   "text": "Chico wants it in behind. Bigode gives it to him in front.",
+   "caption": "Chico wants it in behind. Bigode gives it to him in front.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l056",
+   "voice": "main",
+   "start": 242.05,
+   "end": 244.84,
+   "text": "Gambetta saw that coming from a long way off.",
+   "caption": "Gambetta saw that coming from a long way off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l057",
+   "voice": "main",
+   "start": 246.36,
+   "end": 249.04,
+   "text": "Tejera drives it along the ground to Moran.",
+   "caption": "Tejera drives it along the ground to Moran.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l058",
+   "voice": "main",
+   "start": 249.34,
+   "end": 252.54,
+   "text": "Around the edge of the area now, Varela to Gambetta.",
+   "caption": "Around the edge of the area now, Varela to Gambetta.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l059",
+   "voice": "main",
+   "start": 252.84,
+   "end": 255.8,
+   "text": "And Augusto waits, waits, and takes it from him.",
+   "caption": "And Augusto waits, waits, and takes it from him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l060",
+   "voice": "main",
+   "start": 257.2,
+   "end": 260.91,
+   "text": "Bauer and Danilo, the two of them, passing it round Gambetta.",
+   "caption": "Bauer and Danilo, the two of them, passing it round Gambetta.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l061",
+   "voice": "main",
+   "start": 261.21,
+   "end": 264.57,
+   "text": "Zizinho stops, and starts, and he is half a yard clear.",
+   "caption": "Zizinho stops, and starts, and he is half a yard clear.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l062",
+   "voice": "main",
+   "start": 264.87,
+   "end": 268.07,
+   "text": "Almost. Gambetta got the very end of his boot to it.",
+   "caption": "Almost. Gambetta got the very end of his boot to it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l063",
+   "voice": "second",
+   "start": 268.37,
+   "end": 270.77,
+   "text": "Neither side has really taken hold of it.",
+   "caption": "Neither side has really taken hold of it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l064",
+   "voice": "second",
+   "start": 272.59,
+   "end": 276.65,
+   "text": "Maspoli is a long way off his line. I hope he knows what he is doing.",
+   "caption": "Maspoli is a long way off his line. I hope he knows what he is doing.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l065",
+   "voice": "main",
+   "start": 281.58,
+   "end": 287.79,
+   "text": "This stadium is not even finished yet. They built as much as they could, and then they let the people in.",
+   "caption": "This stadium is not even finished yet. They built as much as they could, and then they let the people in.",
    "basis": "sourced"
   },
   {
-   "id": "l180",
+   "id": "l066",
+   "voice": "main",
+   "start": 291.39,
+   "end": 294.24,
+   "text": "Up in the air, and Gambetta gets above Bigode.",
+   "caption": "Up in the air, and Gambetta gets above Bigode.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l067",
+   "voice": "main",
+   "start": 294.54,
+   "end": 297.51,
+   "text": "Miguez knocks it past Augusto, and it is a race.",
+   "caption": "Miguez knocks it past Augusto, and it is a race.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l068",
+   "voice": "main",
+   "start": 297.81,
+   "end": 300.66,
+   "text": "It is a yard behind Moran, and he has to stop.",
+   "caption": "It is a yard behind Moran, and he has to stop.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l069",
    "voice": "second",
-   "start": 782.43,
-   "end": 786.94,
-   "text": "First time, on the run, and he lifts it. The keeper is still moving across.",
-   "caption": "First time, on the run, and he lifts it. The keeper is still moving across.",
+   "start": 301.58,
+   "end": 308.21,
+   "text": "It is one-way traffic, this. Brazil attack, Uruguay defend, Brazil attack again. But Uruguay are not breaking.",
+   "caption": "It is one-way traffic, this. Brazil attack, Uruguay defend, Brazil attack again. But Uruguay are not breaking.",
    "basis": "opinion"
   },
   {
-   "id": "l181",
-   "voice": "main",
-   "start": 789.26,
-   "end": 792.06,
-   "text": "Bigode, number six, wants it, and he gets it.",
-   "caption": "Bigode, number six, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l182",
-   "voice": "main",
-   "start": 792.36,
-   "end": 794.81,
-   "text": "Bigode looks for the gap. Is there one?",
-   "caption": "Bigode looks for the gap. Is there one?",
-   "basis": "simulated"
-  },
-  {
-   "id": "l183",
-   "voice": "main",
-   "start": 795.11,
-   "end": 798.48,
-   "text": "He waits too long, and Matias Gonzalez closes the door.",
-   "caption": "He waits too long, and Matias Gonzalez closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l184",
+   "id": "l070",
    "voice": "second",
-   "start": 800.62,
-   "end": 804.05,
-   "text": "The midfield is where this will be decided. It usually is.",
-   "caption": "The midfield is where this will be decided. It usually is.",
+   "start": 312.39,
+   "end": 314.28,
+   "text": "Brazil have found a rhythm here.",
+   "caption": "Brazil have found a rhythm here.",
    "basis": "opinion"
   },
   {
-   "id": "l185",
+   "id": "l071",
    "voice": "main",
-   "start": 804.35,
-   "end": 806.97,
-   "text": "Bauer gives it away, straight to Gambetta.",
-   "caption": "Bauer gives it away, straight to Gambetta.",
+   "start": 314.58,
+   "end": 317.43,
+   "text": "Bigode takes it from Juvenal, and off they go.",
+   "caption": "Bigode takes it from Juvenal, and off they go.",
    "basis": "simulated"
   },
   {
-   "id": "l186",
+   "id": "l072",
    "voice": "main",
-   "start": 807.27,
-   "end": 810.24,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
+   "start": 317.73,
+   "end": 320.98,
+   "text": "It comes to nothing, but you can feel Brazil growing.",
+   "caption": "It comes to nothing, but you can feel Brazil growing.",
    "basis": "simulated"
   },
   {
-   "id": "l187",
+   "id": "l073",
    "voice": "main",
-   "start": 812.89,
-   "end": 814.77,
-   "text": "Ball over the top for Ademir.",
-   "caption": "Ball over the top for Ademir.",
+   "start": 323.55,
+   "end": 326.51,
+   "text": "Matias Gonzalez is allowed to come, so he comes.",
+   "caption": "Matias Gonzalez is allowed to come, so he comes.",
    "basis": "simulated"
   },
   {
-   "id": "l188",
+   "id": "l074",
    "voice": "main",
-   "start": 815.07,
-   "end": 817.98,
-   "text": "Zizinho drifts inside and nobody goes with him.",
-   "caption": "Zizinho drifts inside and nobody goes with him.",
+   "start": 326.81,
+   "end": 328.59,
+   "text": "Andrade floats one forward.",
+   "caption": "Andrade floats one forward.",
    "basis": "simulated"
   },
   {
-   "id": "l189",
+   "id": "l075",
    "voice": "main",
-   "start": 818.28,
-   "end": 821.82,
-   "text": "And Matias Gonzalez says no thanks, and thumps it upfield.",
-   "caption": "And Matias Gonzalez says no thanks, and thumps it upfield.",
+   "start": 328.89,
+   "end": 331.85,
+   "text": "Miguez lets it run too far, and Augusto mops up.",
+   "caption": "Miguez lets it run too far, and Augusto mops up.",
    "basis": "simulated"
   },
   {
-   "id": "l190",
-   "voice": "main",
-   "start": 824.47,
-   "end": 827.37,
-   "text": "Andrade turns on the ball, that is nicely done.",
-   "caption": "Andrade turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l191",
-   "voice": "main",
-   "start": 827.67,
-   "end": 830.98,
-   "text": "Augusto stays on his feet, and that is why he wins it.",
-   "caption": "Augusto stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l192",
+   "id": "l076",
    "voice": "second",
-   "start": 831.28,
-   "end": 833.63,
-   "text": "You can hear every shout from the bench.",
-   "caption": "You can hear every shout from the bench.",
+   "start": 332.15,
+   "end": 335.58,
+   "text": "Nothing between them so far, on the pitch or on the board.",
+   "caption": "Nothing between them so far, on the pitch or on the board.",
    "basis": "opinion"
   },
   {
-   "id": "l193",
+   "id": "l077",
+   "voice": "main",
+   "start": 336.93,
+   "end": 338.99,
+   "text": "Augusto heads it down to Danilo.",
+   "caption": "Augusto heads it down to Danilo.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l078",
+   "voice": "main",
+   "start": 339.29,
+   "end": 341.17,
+   "text": "Andrade nicks it off his toe.",
+   "caption": "Andrade nicks it off his toe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l079",
    "voice": "second",
-   "start": 836.67,
-   "end": 839.35,
-   "text": "I love that. Head up, no panic, right pass.",
-   "caption": "I love that. Head up, no panic, right pass.",
+   "start": 341.47,
+   "end": 345.53,
+   "text": "There is a long way to go, and you can see that nobody wants to rush.",
+   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
    "basis": "opinion"
   },
   {
-   "id": "l194",
-   "voice": "main",
-   "start": 840.66,
-   "end": 842.61,
-   "text": "Jair takes on Matias Gonzalez.",
-   "caption": "Jair takes on Matias Gonzalez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l195",
-   "voice": "main",
-   "start": 842.91,
-   "end": 845.99,
-   "text": "A lovely touch from Friaca, and he is facing goal.",
-   "caption": "A lovely touch from Friaca, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l196",
-   "voice": "main",
-   "start": 846.29,
-   "end": 848.91,
-   "text": "Andrade was there again. He is everywhere.",
-   "caption": "Andrade was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l197",
-   "voice": "main",
-   "start": 850.46,
-   "end": 853.03,
-   "text": "Matias Gonzalez heads it down to Andrade.",
-   "caption": "Matias Gonzalez heads it down to Andrade.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l198",
-   "voice": "main",
-   "start": 853.33,
-   "end": 856.92,
-   "text": "Varela goes himself, he has a lot of grass in front of him.",
-   "caption": "Varela goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l199",
-   "voice": "main",
-   "start": 857.22,
-   "end": 859.05,
-   "text": "Danilo nicks it off his toe.",
-   "caption": "Danilo nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l200",
+   "id": "l080",
    "voice": "second",
-   "start": 861.56,
-   "end": 865.73,
-   "text": "Do you stick or do you twist? Both coaches are thinking the same thing.",
-   "caption": "Do you stick or do you twist? Both coaches are thinking the same thing.",
+   "start": 347.81,
+   "end": 349.47,
+   "text": "It is still finely balanced.",
+   "caption": "It is still finely balanced.",
    "basis": "opinion"
   },
   {
-   "id": "l201",
+   "id": "l081",
    "voice": "main",
-   "start": 867.88,
-   "end": 871.08,
-   "text": "Three passes, four passes, and Brazil are moving up.",
-   "caption": "Three passes, four passes, and Brazil are moving up.",
+   "start": 352.09,
+   "end": 354.66,
+   "text": "It is with Varela, over on the left side.",
+   "caption": "It is with Varela, over on the left side.",
    "basis": "simulated"
   },
   {
-   "id": "l202",
+   "id": "l082",
    "voice": "main",
-   "start": 871.38,
-   "end": 873.72,
-   "text": "Danilo to Bauer, and out to the wing.",
-   "caption": "Danilo to Bauer, and out to the wing.",
+   "start": 354.96,
+   "end": 357.64,
+   "text": "Andrade plays it round the corner to Moran.",
+   "caption": "Andrade plays it round the corner to Moran.",
    "basis": "simulated"
   },
   {
-   "id": "l203",
+   "id": "l083",
    "voice": "main",
-   "start": 874.02,
-   "end": 877.16,
-   "text": "Matias Gonzalez is strong, and he shepherds it out.",
-   "caption": "Matias Gonzalez is strong, and he shepherds it out.",
+   "start": 357.94,
+   "end": 360.06,
+   "text": "Augusto has seen that one before.",
+   "caption": "Augusto has seen that one before.",
    "basis": "simulated"
   },
   {
-   "id": "l204",
+   "id": "l084",
    "voice": "second",
-   "start": 879.48,
-   "end": 882.28,
-   "text": "This is where the big players put their hand up.",
-   "caption": "This is where the big players put their hand up.",
+   "start": 360.36,
+   "end": 363.55,
+   "text": "It looks slow from up here. It is not slow down there.",
+   "caption": "It looks slow from up here. It is not slow down there.",
    "basis": "opinion"
   },
   {
-   "id": "l205",
-   "voice": "main",
-   "start": 882.58,
-   "end": 885.49,
-   "text": "Maspoli goes long this time, looking for Perez.",
-   "caption": "Maspoli goes long this time, looking for Perez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l206",
-   "voice": "main",
-   "start": 885.79,
-   "end": 889.04,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l207",
-   "voice": "main",
-   "start": 894.04,
-   "end": 898.71,
-   "text": "Ghiggia again! Same side, he is away from Bigode! Barbosa expects the cross...",
-   "caption": "Ghiggia again! Same side, he is away from Bigode! Barbosa expects the cross...",
-   "basis": "sourced"
-  },
-  {
-   "id": "l208",
-   "voice": "main",
-   "start": 899.46,
-   "end": 903.39,
-   "text": "He shoots! Near post! Uruguay lead! Uruguay lead in the Maracana!",
-   "caption": "He shoots! Near post! Uruguay lead! Uruguay lead in the Maracana!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l209",
+   "id": "l085",
    "voice": "second",
-   "start": 903.74,
-   "end": 908.02,
-   "text": "Barbosa took half a step towards the cross. Half a step. Ghiggia saw it.",
-   "caption": "Barbosa took half a step towards the cross. Half a step. Ghiggia saw it.",
+   "start": 366.16,
+   "end": 369.25,
+   "text": "I cannot separate these two, and I have been trying.",
+   "caption": "I cannot separate these two, and I have been trying.",
    "basis": "opinion"
   },
   {
-   "id": "l210",
+   "id": "l086",
    "voice": "main",
-   "start": 908.37,
-   "end": 913.27,
-   "text": "And just listen to that. Nothing. Nearly two hundred thousand people, and nothing.",
-   "caption": "And just listen to that. Nothing. Nearly two hundred thousand people, and nothing.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l211",
-   "voice": "main",
-   "start": 913.62,
-   "end": 918.18,
-   "text": "Ghiggia, number seven, in the seventy-ninth minute. Brazil one, Uruguay two.",
-   "caption": "Ghiggia, number seven, in the seventy-ninth minute. Brazil one, Uruguay two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l212",
-   "voice": "second",
-   "start": 918.53,
-   "end": 925.1,
-   "text": "Look at the goalkeeper's feet. He leans towards the cross, and the shot goes through the space he has just left.",
-   "caption": "Look at the goalkeeper's feet. He leans towards the cross, and the shot goes through the space he has just left.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l213",
-   "voice": "second",
-   "start": 928.11,
-   "end": 929.88,
-   "text": "Every tackle gets a cheer now.",
-   "caption": "Every tackle gets a cheer now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l214",
-   "voice": "main",
-   "start": 930.18,
-   "end": 934.0,
-   "text": "Augusto carries it over the halfway line, and nobody stops him.",
-   "caption": "Augusto carries it over the halfway line, and nobody stops him.",
+   "start": 369.55,
+   "end": 372.12,
+   "text": "Juvenal heads it on, Bauer runs after it.",
+   "caption": "Juvenal heads it on, Bauer runs after it.",
    "basis": "simulated"
   },
   {
-   "id": "l215",
+   "id": "l087",
    "voice": "main",
-   "start": 934.3,
-   "end": 936.98,
+   "start": 372.42,
+   "end": 375.21,
+   "text": "The ball skids away from him and out of play.",
+   "caption": "The ball skids away from him and out of play.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l088",
+   "voice": "second",
+   "start": 376.89,
+   "end": 380.38,
+   "text": "You would not bet on this one yet. Not with your own money.",
+   "caption": "You would not bet on this one yet. Not with your own money.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l089",
+   "voice": "main",
+   "start": 380.68,
+   "end": 383.36,
+   "text": "Bigode gives it away, straight to Gambetta.",
+   "caption": "Bigode gives it away, straight to Gambetta.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l090",
+   "voice": "main",
+   "start": 383.66,
+   "end": 386.91,
+   "text": "It drops to Juvenal, and he puts his foot through it.",
+   "caption": "It drops to Juvenal, and he puts his foot through it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l091",
+   "voice": "second",
+   "start": 389.18,
+   "end": 391.81,
+   "text": "Brazil need more people in front of the ball.",
+   "caption": "Brazil need more people in front of the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l092",
+   "voice": "main",
+   "start": 392.11,
+   "end": 395.3,
+   "text": "Brazil work it out from the left, Juvenal to Bigode.",
+   "caption": "Brazil work it out from the left, Juvenal to Bigode.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l093",
+   "voice": "main",
+   "start": 395.6,
+   "end": 398.28,
    "text": "He is crowded out. Three of them round him.",
    "caption": "He is crowded out. Three of them round him.",
    "basis": "simulated"
   },
   {
-   "id": "l216",
-   "voice": "main",
-   "start": 940.02,
-   "end": 943.04,
-   "text": "Andrade, still Andrade, he will not let go of it.",
-   "caption": "Andrade, still Andrade, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l217",
-   "voice": "main",
-   "start": 943.34,
-   "end": 945.57,
-   "text": "One-two between Andrade and Miguez.",
-   "caption": "One-two between Andrade and Miguez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l218",
-   "voice": "main",
-   "start": 945.87,
-   "end": 947.02,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l219",
+   "id": "l094",
    "voice": "second",
-   "start": 949.6,
-   "end": 952.4,
-   "text": "The clock is the best defender Uruguay have got.",
-   "caption": "The clock is the best defender Uruguay have got.",
+   "start": 401.58,
+   "end": 404.9,
+   "text": "Twenty-one goals in five matches for Brazil before today.",
+   "caption": "Twenty-one goals in five matches for Brazil before today.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l095",
+   "voice": "main",
+   "start": 408.73,
+   "end": 412.6,
+   "text": "It is bouncing, it is awkward, but Ghiggia has it under control.",
+   "caption": "It is bouncing, it is awkward, but Ghiggia has it under control.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l096",
+   "voice": "main",
+   "start": 412.9,
+   "end": 416.27,
+   "text": "Good covering by Bauer. That could have been a problem.",
+   "caption": "Good covering by Bauer. That could have been a problem.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l097",
+   "voice": "second",
+   "start": 416.57,
+   "end": 419.2,
+   "text": "Tejera is a good size for this kind of match.",
+   "caption": "Tejera is a good size for this kind of match.",
    "basis": "opinion"
   },
   {
-   "id": "l220",
-   "voice": "main",
-   "start": 952.7,
-   "end": 954.76,
-   "text": "Barbosa rolls it out to Augusto.",
-   "caption": "Barbosa rolls it out to Augusto.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l221",
-   "voice": "main",
-   "start": 955.06,
-   "end": 958.31,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l222",
+   "id": "l098",
    "voice": "second",
-   "start": 960.24,
-   "end": 963.39,
-   "text": "Juan Lopez has picked this team to attack. So attack.",
-   "caption": "Juan Lopez has picked this team to attack. So attack.",
+   "start": 421.74,
+   "end": 426.25,
+   "text": "Barbosa has been a spectator for a while. That is hard as well, you go cold.",
+   "caption": "Barbosa has been a spectator for a while. That is hard as well, you go cold.",
    "basis": "opinion"
   },
   {
-   "id": "l223",
-   "voice": "main",
-   "start": 963.69,
-   "end": 966.6,
-   "text": "Won back by Gambetta, and Uruguay can go again.",
-   "caption": "Won back by Gambetta, and Uruguay can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l224",
-   "voice": "main",
-   "start": 966.9,
-   "end": 969.35,
-   "text": "Augusto gets a foot in. Good defending.",
-   "caption": "Augusto gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l225",
-   "voice": "main",
-   "start": 971.6,
-   "end": 974.96,
-   "text": "Friaca pulls out to the left, and Tejera has to follow.",
-   "caption": "Friaca pulls out to the left, and Tejera has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l226",
-   "voice": "main",
-   "start": 975.26,
-   "end": 977.21,
-   "text": "Friaca spins away from Tejera.",
-   "caption": "Friaca spins away from Tejera.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l227",
-   "voice": "main",
-   "start": 977.51,
-   "end": 979.62,
-   "text": "But Tejera reads it and steps in.",
-   "caption": "But Tejera reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l228",
-   "voice": "main",
-   "start": 981.45,
-   "end": 984.59,
-   "text": "Matias Gonzalez chests it down and plays it simple.",
-   "caption": "Matias Gonzalez chests it down and plays it simple.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l229",
-   "voice": "main",
-   "start": 984.89,
-   "end": 987.74,
-   "text": "And there is Miguez, number nine, on the move.",
-   "caption": "And there is Miguez, number nine, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l230",
-   "voice": "main",
-   "start": 988.04,
-   "end": 990.61,
-   "text": "He runs into a crowd of Brazilian shirts.",
-   "caption": "He runs into a crowd of Brazilian shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l231",
+   "id": "l099",
    "voice": "second",
-   "start": 990.91,
-   "end": 993.94,
-   "text": "Every clearance gets a roar from the Uruguayan fans.",
-   "caption": "Every clearance gets a roar from the Uruguayan fans.",
+   "start": 431.58,
+   "end": 436.67,
+   "text": "Uruguay drew with Spain, and only just beat Sweden. On paper this should not be close.",
+   "caption": "Uruguay drew with Spain, and only just beat Sweden. On paper this should not be close.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l100",
+   "voice": "main",
+   "start": 440.78,
+   "end": 443.98,
+   "text": "A dummy from Danilo, and Andrade goes the wrong way.",
+   "caption": "A dummy from Danilo, and Andrade goes the wrong way.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l101",
+   "voice": "main",
+   "start": 444.28,
+   "end": 448.49,
+   "text": "He tries to walk it through Tejera. You do not walk it through Tejera.",
+   "caption": "He tries to walk it through Tejera. You do not walk it through Tejera.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l102",
+   "voice": "second",
+   "start": 448.79,
+   "end": 452.05,
+   "text": "Chico likes it to his feet. Give it to him to his feet.",
+   "caption": "Chico likes it to his feet. Give it to him to his feet.",
    "basis": "opinion"
   },
   {
-   "id": "l232",
+   "id": "l103",
    "voice": "main",
-   "start": 995.83,
-   "end": 998.35,
-   "text": "Here come Brazil. Bigode leads them out.",
-   "caption": "Here come Brazil. Bigode leads them out.",
+   "start": 454.32,
+   "end": 457.8,
+   "text": "Matias Gonzalez reads the long ball and gets there first.",
+   "caption": "Matias Gonzalez reads the long ball and gets there first.",
    "basis": "simulated"
   },
   {
-   "id": "l233",
+   "id": "l104",
    "voice": "main",
-   "start": 998.65,
-   "end": 1001.78,
+   "start": 458.1,
+   "end": 460.73,
+   "text": "Varela clips it up to the head of Ghiggia.",
+   "caption": "Varela clips it up to the head of Ghiggia.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l105",
+   "voice": "main",
+   "start": 461.03,
+   "end": 463.94,
+   "text": "Juvenal slides, and he takes the ball, cleanly.",
+   "caption": "Juvenal slides, and he takes the ball, cleanly.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l106",
+   "voice": "second",
+   "start": 464.24,
+   "end": 468.4,
+   "text": "That is why you play with two up there. One goes short, one goes long.",
+   "caption": "That is why you play with two up there. One goes short, one goes long.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l107",
+   "voice": "main",
+   "start": 470.99,
+   "end": 474.7,
+   "text": "Danilo is running beyond Zizinho, and nobody has told Varela.",
+   "caption": "Danilo is running beyond Zizinho, and nobody has told Varela.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l108",
+   "voice": "main",
+   "start": 475.0,
+   "end": 478.36,
+   "text": "Cut out by Tejera, who has had a very tidy game so far.",
+   "caption": "Cut out by Tejera, who has had a very tidy game so far.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l109",
+   "voice": "second",
+   "start": 478.66,
+   "end": 482.77,
+   "text": "Uruguay are narrow, very narrow. Jair should have chalk on his boots.",
+   "caption": "Uruguay are narrow, very narrow. Jair should have chalk on his boots.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l110",
+   "voice": "second",
+   "start": 484.42,
+   "end": 488.53,
+   "text": "Danilo and Gambetta have run past each other about a hundred times now.",
+   "caption": "Danilo and Gambetta have run past each other about a hundred times now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l111",
+   "voice": "main",
+   "start": 490.78,
+   "end": 493.52,
+   "text": "Miguez pins Juvenal, and waits for the ball.",
+   "caption": "Miguez pins Juvenal, and waits for the ball.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l112",
+   "voice": "main",
+   "start": 493.82,
+   "end": 496.96,
    "text": "It is cleared, but only as far as the halfway line.",
    "caption": "It is cleared, but only as far as the halfway line.",
    "basis": "simulated"
   },
   {
-   "id": "l234",
+   "id": "l113",
    "voice": "second",
-   "start": 1002.08,
-   "end": 1005.05,
+   "start": 497.26,
+   "end": 500.69,
+   "text": "Juvenal has kept Miguez quiet up to now. That is not easy.",
+   "caption": "Juvenal has kept Miguez quiet up to now. That is not easy.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l114",
+   "voice": "main",
+   "start": 501.58,
+   "end": 506.54,
+   "text": "First match of this World Cup for Uruguay, they beat Bolivia by eight goals to nil.",
+   "caption": "First match of this World Cup for Uruguay, they beat Bolivia by eight goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l115",
+   "voice": "main",
+   "start": 508.83,
+   "end": 511.29,
+   "text": "Danilo, and he waves everybody forward.",
+   "caption": "Danilo, and he waves everybody forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l116",
+   "voice": "main",
+   "start": 511.59,
+   "end": 514.67,
+   "text": "Straight to Varela. He could not believe his luck.",
+   "caption": "Straight to Varela. He could not believe his luck.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l117",
+   "voice": "second",
+   "start": 514.97,
+   "end": 518.63,
+   "text": "You start with eleven and you finish with whoever can stand up.",
+   "caption": "You start with eleven and you finish with whoever can stand up.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l118",
+   "voice": "main",
+   "start": 520.7,
+   "end": 524.12,
+   "text": "Bigode and Varela both go, and Varela comes out with it.",
+   "caption": "Bigode and Varela both go, and Varela comes out with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l119",
+   "voice": "main",
+   "start": 524.42,
+   "end": 527.39,
+   "text": "Smothered. Bigode and Augusto, one on each side.",
+   "caption": "Smothered. Bigode and Augusto, one on each side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l120",
+   "voice": "second",
+   "start": 527.69,
+   "end": 530.66,
    "text": "It is all very neat. Now somebody has to be brave.",
    "caption": "It is all very neat. Now somebody has to be brave.",
    "basis": "opinion"
   },
   {
-   "id": "l235",
+   "id": "l121",
+   "voice": "second",
+   "start": 533.63,
+   "end": 539.05,
+   "text": "You do not stop Zizinho with one man. You slow him down with one man, and stop him with two.",
+   "caption": "You do not stop Zizinho with one man. You slow him down with one man, and stop him with two.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l122",
+   "voice": "second",
+   "start": 541.07,
+   "end": 545.92,
+   "text": "You see how Chico looks over his shoulder? He knows where Tejera is, all the time.",
+   "caption": "You see how Chico looks over his shoulder? He knows where Tejera is, all the time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l123",
    "voice": "main",
-   "start": 1009.36,
-   "end": 1011.92,
-   "text": "The referee looks at his watch. He blows!",
-   "caption": "The referee looks at his watch. He blows!",
+   "start": 551.88,
+   "end": 555.36,
+   "text": "And that is the first half done. Brazil nil, Uruguay nil.",
+   "caption": "And that is the first half done. Brazil nil, Uruguay nil.",
    "basis": "sourced"
   },
   {
-   "id": "l236",
+   "id": "l124",
+   "voice": "second",
+   "start": 555.71,
+   "end": 558.97,
+   "text": "Goalless. And remember, goalless is enough for Brazil.",
+   "caption": "Goalless. And remember, goalless is enough for Brazil.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l125",
    "voice": "main",
-   "start": 1012.27,
-   "end": 1015.41,
+   "start": 560.52,
+   "end": 563.88,
+   "text": "Back we go. Forty-five minutes left, if that is enough.",
+   "caption": "Back we go. Forty-five minutes left, if that is enough.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l126",
+   "voice": "main",
+   "start": 566.15,
+   "end": 568.95,
+   "text": "Augusto hooks it over his shoulder to Danilo.",
+   "caption": "Augusto hooks it over his shoulder to Danilo.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l127",
+   "voice": "main",
+   "start": 569.25,
+   "end": 571.08,
+   "text": "Ademir against two. Two win.",
+   "caption": "Ademir against two. Two win.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l128",
+   "voice": "second",
+   "start": 571.38,
+   "end": 575.38,
+   "text": "This is the part of the match where your legs start asking questions.",
+   "caption": "This is the part of the match where your legs start asking questions.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l129",
+   "voice": "main",
+   "start": 581.16,
+   "end": 584.18,
+   "text": "Ademir finds Friaca on the right side, he shoots!",
+   "caption": "Ademir finds Friaca on the right side, he shoots!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l130",
+   "voice": "main",
+   "start": 584.93,
+   "end": 587.73,
+   "text": "Friaca! Brazil lead! And the Maracana erupts!",
+   "caption": "Friaca! Brazil lead! And the Maracana erupts!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l131",
+   "voice": "second",
+   "start": 588.08,
+   "end": 592.64,
+   "text": "Low, across the goalkeeper, two minutes into the half. Now Uruguay need two.",
+   "caption": "Low, across the goalkeeper, two minutes into the half. Now Uruguay need two.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l132",
+   "voice": "main",
+   "start": 592.99,
+   "end": 597.49,
+   "text": "Friaca, number seven, in the forty-seventh minute. Brazil one, Uruguay nil.",
+   "caption": "Friaca, number seven, in the forty-seventh minute. Brazil one, Uruguay nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l133",
+   "voice": "second",
+   "start": 597.84,
+   "end": 603.9,
+   "text": "Right foot, low, across the keeper. You always aim for the far side, because the rebound stays alive.",
+   "caption": "Right foot, low, across the keeper. You always aim for the far side, because the rebound stays alive.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l134",
+   "voice": "main",
+   "start": 605.73,
+   "end": 612.45,
+   "text": "Look at the Uruguayan captain. Obdulio Varela has picked up the ball, and he is walking. Slowly. To the officials.",
+   "caption": "Look at the Uruguayan captain. Obdulio Varela has picked up the ball, and he is walking. Slowly. To the officials.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l135",
+   "voice": "second",
+   "start": 612.8,
+   "end": 619.25,
+   "text": "He is not in a hurry. He is arguing, he is waiting, he is letting all that noise go cold. That is a captain.",
+   "caption": "He is not in a hurry. He is arguing, he is waiting, he is letting all that noise go cold. That is a captain.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l136",
+   "voice": "second",
+   "start": 621.18,
+   "end": 624.78,
+   "text": "Uruguay have won this trophy once before, in nineteen thirty.",
+   "caption": "Uruguay have won this trophy once before, in nineteen thirty.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l137",
+   "voice": "second",
+   "start": 627.87,
+   "end": 631.87,
+   "text": "Bauer is walking a thin line there. One bad step and Varela is gone.",
+   "caption": "Bauer is walking a thin line there. One bad step and Varela is gone.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l138",
+   "voice": "main",
+   "start": 632.17,
+   "end": 635.48,
+   "text": "Matias Gonzalez swaps it with Tejera, and looks again.",
+   "caption": "Matias Gonzalez swaps it with Tejera, and looks again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l139",
+   "voice": "main",
+   "start": 635.78,
+   "end": 639.43,
+   "text": "Uruguay lose it, and look how fast Brazil get men around it.",
+   "caption": "Uruguay lose it, and look how fast Brazil get men around it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l140",
+   "voice": "second",
+   "start": 642.4,
+   "end": 646.34,
+   "text": "Chico is not getting much service. He may have to come and find it.",
+   "caption": "Chico is not getting much service. He may have to come and find it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l141",
+   "voice": "second",
+   "start": 648.85,
+   "end": 651.36,
+   "text": "Uruguay need the ball, and Brazil know it.",
+   "caption": "Uruguay need the ball, and Brazil know it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l142",
+   "voice": "second",
+   "start": 654.35,
+   "end": 657.61,
+   "text": "Uruguay have not lost their heads. That is a good sign.",
+   "caption": "Uruguay have not lost their heads. That is a good sign.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 657.91,
+   "end": 659.96,
+   "text": "Danilo drops deep to collect it.",
+   "caption": "Danilo drops deep to collect it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l144",
+   "voice": "main",
+   "start": 660.26,
+   "end": 664.03,
+   "text": "Matias Gonzalez makes himself big, and Brazil have to go back.",
+   "caption": "Matias Gonzalez makes himself big, and Brazil have to go back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 666.83,
+   "end": 669.46,
+   "text": "Gambetta comes all the way back to get it.",
+   "caption": "Gambetta comes all the way back to get it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l146",
+   "voice": "main",
+   "start": 669.76,
+   "end": 670.91,
+   "text": "Out for a throw.",
+   "caption": "Out for a throw.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l147",
+   "voice": "second",
+   "start": 671.21,
+   "end": 674.24,
+   "text": "Brazil look a different team with a goal in the bag.",
+   "caption": "Brazil look a different team with a goal in the bag.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l148",
+   "voice": "second",
+   "start": 675.99,
+   "end": 678.67,
+   "text": "Uruguay are still in this, all the way in it.",
+   "caption": "Uruguay are still in this, all the way in it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l149",
+   "voice": "second",
+   "start": 680.3,
+   "end": 685.15,
+   "text": "It is a dangerous lead, one goal. You do not know whether to attack or to hold on.",
+   "caption": "It is a dangerous lead, one goal. You do not know whether to attack or to hold on.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 686.53,
+   "end": 689.15,
+   "text": "Augusto, on the ball, inside his own half.",
+   "caption": "Augusto, on the ball, inside his own half.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l151",
+   "voice": "main",
+   "start": 689.45,
+   "end": 692.82,
+   "text": "Jair and Tejera have been doing this dance for a while.",
+   "caption": "Jair and Tejera have been doing this dance for a while.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l152",
+   "voice": "main",
+   "start": 693.12,
+   "end": 695.57,
+   "text": "Tejera gets up early, and gets it away.",
+   "caption": "Tejera gets up early, and gets it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l153",
+   "voice": "second",
+   "start": 695.87,
+   "end": 697.99,
+   "text": "Jair just needs one to drop for him.",
+   "caption": "Jair just needs one to drop for him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l154",
+   "voice": "second",
+   "start": 700.51,
+   "end": 704.85,
+   "text": "You want Schiaffino running at people, not standing with his back to goal.",
+   "caption": "You want Schiaffino running at people, not standing with his back to goal.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l155",
+   "voice": "main",
+   "start": 705.15,
+   "end": 708.86,
+   "text": "Straight out of Danilo's feet, and Andrade is up and running.",
+   "caption": "Straight out of Danilo's feet, and Andrade is up and running.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l156",
+   "voice": "main",
+   "start": 709.16,
+   "end": 711.95,
+   "text": "Juvenal leaves a leg there, just long enough.",
+   "caption": "Juvenal leaves a leg there, just long enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l157",
+   "voice": "main",
+   "start": 714.53,
+   "end": 718.29,
+   "text": "It began well for Brazil. Mexico, beaten by four goals to nil.",
+   "caption": "It began well for Brazil. Mexico, beaten by four goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l158",
+   "voice": "second",
+   "start": 722.72,
+   "end": 726.78,
+   "text": "Give Friaca half a yard, and you know what happens. We have seen it.",
+   "caption": "Give Friaca half a yard, and you know what happens. We have seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 728.89,
+   "end": 731.57,
+   "text": "Back to Bauer, and he tries the other side.",
+   "caption": "Back to Bauer, and he tries the other side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l160",
+   "voice": "main",
+   "start": 731.87,
+   "end": 735.92,
+   "text": "Chico and Friaca go for the same ball, and neither of them gets it.",
+   "caption": "Chico and Friaca go for the same ball, and neither of them gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l161",
+   "voice": "second",
+   "start": 736.22,
+   "end": 738.16,
+   "text": "It is a game of small spaces now.",
+   "caption": "It is a game of small spaces now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l162",
+   "voice": "main",
+   "start": 740.79,
+   "end": 742.73,
+   "text": "Uruguay again. Andrade has it.",
+   "caption": "Uruguay again. Andrade has it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l163",
+   "voice": "main",
+   "start": 743.03,
+   "end": 745.54,
+   "text": "Low into Schiaffino, and he has company.",
+   "caption": "Low into Schiaffino, and he has company.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l164",
+   "voice": "main",
+   "start": 745.84,
+   "end": 749.78,
+   "text": "And it will not come down for Schiaffino. Juvenal heads it clear.",
+   "caption": "And it will not come down for Schiaffino. Juvenal heads it clear.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l165",
+   "voice": "second",
+   "start": 750.08,
+   "end": 753.33,
+   "text": "Juvenal against Schiaffino. I could watch that all day.",
+   "caption": "Juvenal against Schiaffino. I could watch that all day.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l166",
+   "voice": "second",
+   "start": 755.47,
+   "end": 758.38,
+   "text": "No substitutes. If you are tired, you are tired.",
+   "caption": "No substitutes. If you are tired, you are tired.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l167",
+   "voice": "main",
+   "start": 758.68,
+   "end": 762.84,
+   "text": "Juvenal has all the time he wants, and all the pitch in front of him.",
+   "caption": "Juvenal has all the time he wants, and all the pitch in front of him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 763.14,
+   "end": 767.02,
+   "text": "It is a little bit in front of Jair, and a little bit is enough.",
+   "caption": "It is a little bit in front of Jair, and a little bit is enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l169",
+   "voice": "main",
+   "start": 771.33,
+   "end": 774.18,
+   "text": "Ghiggia, past Bigode on the right! He crosses!",
+   "caption": "Ghiggia, past Bigode on the right! He crosses!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l170",
+   "voice": "main",
+   "start": 774.93,
+   "end": 778.46,
+   "text": "Schiaffino! First time, high into the net! It is one each!",
+   "caption": "Schiaffino! First time, high into the net! It is one each!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l171",
+   "voice": "second",
+   "start": 778.81,
+   "end": 783.21,
+   "text": "Brazil are still champions with a draw. But listen. The noise has changed.",
+   "caption": "Brazil are still champions with a draw. But listen. The noise has changed.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l172",
+   "voice": "main",
+   "start": 783.56,
+   "end": 787.55,
+   "text": "Schiaffino, number ten, in the sixty-sixth minute. It is one each.",
+   "caption": "Schiaffino, number ten, in the sixty-sixth minute. It is one each.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l173",
+   "voice": "second",
+   "start": 787.9,
+   "end": 792.41,
+   "text": "First time, on the run, and he lifts it. The keeper is still moving across.",
+   "caption": "First time, on the run, and he lifts it. The keeper is still moving across.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l174",
+   "voice": "main",
+   "start": 796.46,
+   "end": 798.24,
+   "text": "Gambetta slows it all down.",
+   "caption": "Gambetta slows it all down.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l175",
+   "voice": "main",
+   "start": 798.54,
+   "end": 801.56,
+   "text": "The pass is behind him, and the move breaks down.",
+   "caption": "The pass is behind him, and the move breaks down.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l176",
+   "voice": "second",
+   "start": 801.86,
+   "end": 805.92,
+   "text": "Moran is pulling them all over the place, and somebody should use it.",
+   "caption": "Moran is pulling them all over the place, and somebody should use it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l177",
+   "voice": "second",
+   "start": 808.72,
+   "end": 813.81,
+   "text": "You learn a lot about a player when he does not have the ball. Look at Andrade working.",
+   "caption": "You learn a lot about a player when he does not have the ball. Look at Andrade working.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l178",
+   "voice": "second",
+   "start": 814.53,
+   "end": 819.96,
+   "text": "Before today Uruguay had played three matches here, with thirteen goals for and four against.",
+   "caption": "Before today Uruguay had played three matches here, with thirteen goals for and four against.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l179",
+   "voice": "main",
+   "start": 822.72,
+   "end": 825.06,
+   "text": "Danilo to Bauer, and out to the wing.",
+   "caption": "Danilo to Bauer, and out to the wing.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l180",
+   "voice": "main",
+   "start": 825.36,
+   "end": 828.38,
+   "text": "And Tejera says no thanks, and thumps it upfield.",
+   "caption": "And Tejera says no thanks, and thumps it upfield.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l181",
+   "voice": "second",
+   "start": 828.68,
+   "end": 830.74,
+   "text": "Now we have a match all over again.",
+   "caption": "Now we have a match all over again.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l182",
+   "voice": "main",
+   "start": 833.65,
+   "end": 835.93,
+   "text": "Now Uruguay build, through Gambetta.",
+   "caption": "Now Uruguay build, through Gambetta.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l183",
+   "voice": "main",
+   "start": 836.23,
+   "end": 839.2,
+   "text": "Juvenal does the simple thing, and does it well.",
+   "caption": "Juvenal does the simple thing, and does it well.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l184",
+   "voice": "second",
+   "start": 839.5,
+   "end": 842.19,
+   "text": "Jair is on his own up there. He looks lonely.",
+   "caption": "Jair is on his own up there. He looks lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l185",
+   "voice": "second",
+   "start": 844.46,
+   "end": 847.26,
+   "text": "This is where the big players put their hand up.",
+   "caption": "This is where the big players put their hand up.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l186",
+   "voice": "main",
+   "start": 847.56,
+   "end": 851.67,
+   "text": "Bauer with his back to play. He turns, and he is away from Gambetta.",
+   "caption": "Bauer with his back to play. He turns, and he is away from Gambetta.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l187",
+   "voice": "main",
+   "start": 851.97,
+   "end": 854.88,
+   "text": "Turned away by Tejera, and Uruguay can breathe.",
+   "caption": "Turned away by Tejera, and Uruguay can breathe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l188",
+   "voice": "second",
+   "start": 856.66,
+   "end": 860.43,
+   "text": "The space is on the far side. Uruguay have not looked there yet.",
+   "caption": "The space is on the far side. Uruguay have not looked there yet.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l189",
+   "voice": "main",
+   "start": 860.73,
+   "end": 864.26,
+   "text": "Varela takes the throw himself, and gets it straight back.",
+   "caption": "Varela takes the throw himself, and gets it straight back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l190",
+   "voice": "main",
+   "start": 864.56,
+   "end": 867.25,
+   "text": "Brazil mop it up, and Juvenal walks it out.",
+   "caption": "Brazil mop it up, and Juvenal walks it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l191",
+   "voice": "main",
+   "start": 870.27,
+   "end": 873.06,
+   "text": "Bigode, number six, wants it, and he gets it.",
+   "caption": "Bigode, number six, wants it, and he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l192",
+   "voice": "main",
+   "start": 873.36,
+   "end": 876.61,
+   "text": "The defenders squeeze up, and there is nowhere to go.",
+   "caption": "The defenders squeeze up, and there is nowhere to go.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l193",
+   "voice": "second",
+   "start": 876.91,
+   "end": 879.37,
+   "text": "Sometimes the best pass is the boring one.",
+   "caption": "Sometimes the best pass is the boring one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l194",
+   "voice": "second",
+   "start": 880.89,
+   "end": 883.81,
+   "text": "Legs are heavy, and the pitch looks twice as big.",
+   "caption": "Legs are heavy, and the pitch looks twice as big.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l195",
+   "voice": "main",
+   "start": 884.11,
+   "end": 887.47,
+   "text": "Andrade takes one touch to stop it, and one to move it.",
+   "caption": "Andrade takes one touch to stop it, and one to move it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l196",
+   "voice": "main",
+   "start": 887.77,
+   "end": 889.83,
+   "text": "And Bauer tracks back to win it.",
+   "caption": "And Bauer tracks back to win it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l197",
+   "voice": "second",
+   "start": 892.0,
+   "end": 895.38,
+   "text": "You have to move the ball quicker than that at this level.",
+   "caption": "You have to move the ball quicker than that at this level.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l198",
+   "voice": "main",
+   "start": 899.51,
+   "end": 904.18,
+   "text": "Ghiggia again! Same side, he is away from Bigode! Barbosa expects the cross...",
+   "caption": "Ghiggia again! Same side, he is away from Bigode! Barbosa expects the cross...",
+   "basis": "sourced"
+  },
+  {
+   "id": "l199",
+   "voice": "main",
+   "start": 904.93,
+   "end": 908.86,
+   "text": "He shoots! Near post! Uruguay lead! Uruguay lead in the Maracana!",
+   "caption": "He shoots! Near post! Uruguay lead! Uruguay lead in the Maracana!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l200",
+   "voice": "second",
+   "start": 909.21,
+   "end": 913.5,
+   "text": "Barbosa took half a step towards the cross. Half a step. Ghiggia saw it.",
+   "caption": "Barbosa took half a step towards the cross. Half a step. Ghiggia saw it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l201",
+   "voice": "main",
+   "start": 913.85,
+   "end": 918.74,
+   "text": "And just listen to that. Nothing. Nearly two hundred thousand people, and nothing.",
+   "caption": "And just listen to that. Nothing. Nearly two hundred thousand people, and nothing.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l202",
+   "voice": "main",
+   "start": 919.09,
+   "end": 923.65,
+   "text": "Ghiggia, number seven, in the seventy-ninth minute. Brazil one, Uruguay two.",
+   "caption": "Ghiggia, number seven, in the seventy-ninth minute. Brazil one, Uruguay two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l203",
+   "voice": "second",
+   "start": 924.0,
+   "end": 930.57,
+   "text": "Look at the goalkeeper's feet. He leans towards the cross, and the shot goes through the space he has just left.",
+   "caption": "Look at the goalkeeper's feet. He leans towards the cross, and the shot goes through the space he has just left.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l204",
+   "voice": "main",
+   "start": 932.32,
+   "end": 936.03,
+   "text": "Two teams, and not one defeat between them at this World Cup.",
+   "caption": "Two teams, and not one defeat between them at this World Cup.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l205",
+   "voice": "second",
+   "start": 940.04,
+   "end": 943.64,
+   "text": "That is a tired pass. They all count, though, tired or not.",
+   "caption": "That is a tired pass. They all count, though, tired or not.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l206",
+   "voice": "second",
+   "start": 945.21,
+   "end": 948.01,
+   "text": "The clock is the best defender Uruguay have got.",
+   "caption": "The clock is the best defender Uruguay have got.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l207",
+   "voice": "main",
+   "start": 950.51,
+   "end": 953.02,
+   "text": "Here come Brazil. Bigode leads them out.",
+   "caption": "Here come Brazil. Bigode leads them out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l208",
+   "voice": "main",
+   "start": 953.32,
+   "end": 956.58,
+   "text": "That is over-hit, and he puts up a hand to say sorry.",
+   "caption": "That is over-hit, and he puts up a hand to say sorry.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l209",
+   "voice": "second",
+   "start": 956.88,
+   "end": 960.47,
+   "text": "One goal is never enough. You know that, and they know that.",
+   "caption": "One goal is never enough. You know that, and they know that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l210",
+   "voice": "main",
+   "start": 962.3,
+   "end": 966.06,
+   "text": "Tejera carries it over the halfway line, and nobody stops him.",
+   "caption": "Tejera carries it over the halfway line, and nobody stops him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l211",
+   "voice": "main",
+   "start": 966.36,
+   "end": 969.38,
+   "text": "Miguez hugs the line, and the ball sticks to him.",
+   "caption": "Miguez hugs the line, and the ball sticks to him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l212",
+   "voice": "main",
+   "start": 969.68,
+   "end": 972.87,
+   "text": "Bigode blocks the pass, and it spins away to nobody.",
+   "caption": "Bigode blocks the pass, and it spins away to nobody.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l213",
+   "voice": "second",
+   "start": 973.17,
+   "end": 976.83,
+   "text": "Uruguay are dropping deeper and deeper. That is always a risk.",
+   "caption": "Uruguay are dropping deeper and deeper. That is always a risk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l214",
+   "voice": "main",
+   "start": 979.67,
+   "end": 983.54,
+   "text": "That is a good first touch from Bigode, and it gives him a yard.",
+   "caption": "That is a good first touch from Bigode, and it gives him a yard.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l215",
+   "voice": "main",
+   "start": 983.84,
+   "end": 986.69,
+   "text": "Quick feet from Ademir, he skips past Andrade.",
+   "caption": "Quick feet from Ademir, he skips past Andrade.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l216",
+   "voice": "main",
+   "start": 986.99,
+   "end": 990.13,
+   "text": "He looks for Ademir. Ademir has gone the other way.",
+   "caption": "He looks for Ademir. Ademir has gone the other way.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l217",
+   "voice": "second",
+   "start": 990.43,
+   "end": 994.43,
+   "text": "Friaca has his goal, and he is playing like a man who wants another.",
+   "caption": "Friaca has his goal, and he is playing like a man who wants another.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l218",
+   "voice": "main",
+   "start": 995.85,
+   "end": 998.02,
+   "text": "Now Tejera fancies a walk with it.",
+   "caption": "Now Tejera fancies a walk with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l219",
+   "voice": "main",
+   "start": 998.32,
+   "end": 1001.68,
+   "text": "Up to Schiaffino, who is all on his own for the moment.",
+   "caption": "Up to Schiaffino, who is all on his own for the moment.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l220",
+   "voice": "main",
+   "start": 1001.98,
+   "end": 1005.41,
+   "text": "Taken off him by Bigode, and Uruguay are caught upfield.",
+   "caption": "Taken off him by Bigode, and Uruguay are caught upfield.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l221",
+   "voice": "second",
+   "start": 1008.35,
+   "end": 1011.89,
+   "text": "That was a pass with a message on it. The message was, run.",
+   "caption": "That was a pass with a message on it. The message was, run.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l222",
+   "voice": "main",
+   "start": 1014.83,
+   "end": 1017.85,
+   "text": "He puts the whistle to his mouth. It is finished!",
+   "caption": "He puts the whistle to his mouth. It is finished!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l223",
+   "voice": "main",
+   "start": 1018.2,
+   "end": 1021.34,
    "text": "It is finished! Uruguay are champions of the world!",
    "caption": "It is finished! Uruguay are champions of the world!",
    "basis": "sourced"
   },
   {
-   "id": "l237",
+   "id": "l224",
    "voice": "second",
-   "start": 1015.76,
-   "end": 1019.08,
+   "start": 1021.69,
+   "end": 1025.01,
    "text": "I have never heard a crowd this big make so little sound.",
    "caption": "I have never heard a crowd this big make so little sound.",
    "basis": "opinion"
   },
   {
-   "id": "l238",
+   "id": "l225",
    "voice": "main",
-   "start": 1019.43,
-   "end": 1023.87,
+   "start": 1025.36,
+   "end": 1029.8,
    "text": "Brazil played in white that day. A few years later they changed to yellow.",
    "caption": "Brazil played in white that day. A few years later they changed to yellow.",
    "basis": "sourced"
   },
   {
-   "id": "l239",
+   "id": "l226",
    "voice": "second",
-   "start": 1024.22,
-   "end": 1027.3,
+   "start": 1030.15,
+   "end": 1033.23,
    "text": "The Uruguayans still have a word for it. Maracanazo.",
    "caption": "The Uruguayans still have a word for it. Maracanazo.",
    "basis": "opinion"
   },
   {
-   "id": "l240",
+   "id": "l227",
    "voice": "main",
-   "start": 1028.45,
-   "end": 1030.97,
+   "start": 1034.38,
+   "end": 1036.9,
    "text": "The Brazilian goal. Friaca, forty-seven.",
    "caption": "The Brazilian goal. Friaca, forty-seven.",
    "basis": "sourced"
   },
   {
-   "id": "l241",
+   "id": "l228",
    "voice": "main",
-   "start": 1031.32,
-   "end": 1035.3,
+   "start": 1037.25,
+   "end": 1041.23,
    "text": "The Uruguayan goals. Schiaffino, sixty-six. Ghiggia, seventy-nine.",
    "caption": "The Uruguayan goals. Schiaffino, sixty-six. Ghiggia, seventy-nine.",
    "basis": "sourced"
   },
   {
-   "id": "l242",
+   "id": "l229",
    "voice": "main",
-   "start": 1035.65,
-   "end": 1039.87,
+   "start": 1041.58,
+   "end": 1045.8,
    "text": "Juan Lopez is the coach of the champions, and Varela is their captain.",
    "caption": "Juan Lopez is the coach of the champions, and Varela is their captain.",
    "basis": "sourced"
   },
   {
-   "id": "l243",
+   "id": "l230",
    "voice": "second",
-   "start": 1040.22,
-   "end": 1048.62,
-   "text": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
+   "start": 1046.15,
+   "end": 1053.06,
+   "text": "The goals and the chances you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
+   "caption": "The goals and the chances you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
    "basis": "sourced"
   },
   {
-   "id": "l244",
+   "id": "l231",
    "voice": "main",
-   "start": 1048.97,
-   "end": 1055.57,
-   "text": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
-   "caption": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
+   "start": 1053.41,
+   "end": 1058.14,
+   "text": "If you liked this one, there are twenty-two more. See you at the next kick-off.",
+   "caption": "If you liked this one, there are twenty-two more. See you at the next kick-off.",
    "basis": "opinion"
   }
  ]

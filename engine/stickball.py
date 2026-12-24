@@ -173,7 +173,7 @@ SIDES = {  # local (along, depth, height) -> world; half length of the stand
     "right": (lambda a, d, z: (60 + d, -a, z), 45),
     "left": (lambda a, d, z: (-60 - d, a, z), 45),
 }
-AWAY_SHARE = 0.3  # share of the ground given to side B
+STADIUM = None  # see set_stadium
 
 
 def stand(side):
@@ -195,6 +195,12 @@ FANS = {k: stand(k) for k in SIDES}
 
 def sky(c, cam, mode):
     g = C.LinearGradient(0, 0, 0, H * 0.62)
+    if STADIUM and STADIUM.k.get("sky") == "rain":
+        g.add_color_stop_rgb(0, 0.46, 0.51, 0.57)
+        g.add_color_stop_rgb(1, 0.76, 0.79, 0.81)
+        c.set_source(g)
+        c.paint()
+        return
     st = (
         [(0, 0.05, 0.07, 0.2), (0.55, 0.2, 0.18, 0.42), (1, 0.86, 0.44, 0.35)]
         if mode == "night"
@@ -215,7 +221,139 @@ def crowd_cols(t):
     return [m, lt, w if lum(w) > 0.12 else (0.9, 0.9, 0.92), dk]
 
 
+def fans(c, cam, F, mode, energy, soft=False):
+    "spectators; F rows: x, y, z, row, home side?, three random numbers"
+    uv, z = cam.P(F[:, :3])
+    s = cam.f / np.maximum(z, 0.1)
+    ok = (z > 1) & (uv[:, 0] > -60) & (uv[:, 0] < W + 60) & (uv[:, 1] > -80) & (uv[:, 1] < H + 80)
+    cols = crowd_cols("A")
+    colb = crowd_cols("B")
+    dim = 0.8 if mode == "night" else 1
+    for r in np.unique(F[ok, 3])[::-1]:
+        ii = np.nonzero(ok & (F[:, 3] == r))[0]
+        if not len(ii):
+            continue
+        zz = s[ii].mean() * 1.15
+        pal = {}
+        for i in ii:
+            pal.setdefault((int(F[i, 4]), int(F[i, 5] * 3.99)), []).append(i)
+        hop = lambda i: zz * 0.32 * energy * max(0, math.sin(F[i, 6] * 6.28 + TM * (7 + 2 * F[i, 5])))
+        c.set_line_width(max(1, zz * 0.42))
+        for (h, k), L in pal.items():
+            col = (cols if h else colb)[k]
+            c.set_source_rgb(*[v * dim for v in col])
+            for i in L:
+                x, y = uv[i]
+                y -= hop(i)
+                c.move_to(x, y - zz * 0.28)
+                c.line_to(x, y + zz * 0.45)
+            c.stroke()
+        # sleeves in a darker shade of the shirt colours
+        c.set_line_width(max(0.8, zz * (0.13 if soft else 0.1)))
+        c.set_source_rgb(*[v * dim * 0.62 for v in (cols if F[ii[0], 4] else colb)[0]])
+        for i in ii:
+            x, y = uv[i]
+            y -= hop(i)
+            up = F[i, 7] < 0.25 + 0.7 * energy
+            for sd in (-1, 1):
+                c.move_to(x + sd * zz * 0.18, y - zz * 0.28)
+                if up:
+                    c.line_to(x + sd * zz * (0.36 + 0.1 * F[i, 5]), y - zz * 0.62)
+                    c.line_to(x + sd * zz * (0.25 + 0.25 * F[i, 6]), y - zz * 1.12)
+                else:
+                    c.line_to(x + sd * zz * 0.32, y + zz * 0.05)
+                    c.line_to(x + sd * zz * 0.12, y + zz * 0.2)
+        c.stroke()
+        c.set_source_rgb(1 * dim, 0.93 * dim, 0.82 * dim)
+        for i in ii:
+            x, y = uv[i]
+            y -= hop(i)
+            c.new_sub_path()
+            c.arc(x, y - zz * 0.66, zz * (0.21 if soft else 0.23), 0, 6.29)
+        if zz > 14 and not soft:
+            c.fill_preserve()
+            c.set_source_rgb(*INK)
+            c.set_line_width(zz * 0.055)
+            c.stroke()
+        else:
+            c.fill()
+        # caps and scarves in team colours on part of the crowd
+        for h in (0, 1):
+            L = [i for i in ii if F[i, 4] == h and F[i, 6] < 0.42]
+            if not L:
+                continue
+            c.set_source_rgb(*[v * dim for v in (cols if h else colb)[int(F[L[0], 3]) % 2]])
+            for i in L:
+                x, y = uv[i]
+                y -= hop(i)
+                c.new_sub_path()
+                c.arc(x, y - zz * 0.68, zz * 0.24, math.pi * 1.02, math.pi * 1.98)
+                c.close_path()
+            c.fill()
+        if zz > 20 and not soft:  # faces
+            c.set_source_rgb(*INK)
+            for i in ii:
+                x, y = uv[i]
+                y -= hop(i)
+                for sd in (-1, 1):
+                    c.new_sub_path()
+                    c.arc(x + sd * zz * 0.08, y - zz * 0.7, zz * 0.025, 0, 6.29)
+            c.fill()
+            for i in ii:
+                x, y = uv[i]
+                y -= hop(i)
+                c.new_sub_path()
+                c.arc(x, y - zz * 0.6, zz * (0.05 + 0.05 * energy), 0, 6.29 if energy > 0.5 else 3.14)
+            c.fill()
+
+
+def flags(c, cam, mode, FL):
+    "waving flags: x, y, height of the pole foot, colour, phase"
+    for x, y, z0, col, ph in FL:
+        if np.linalg.norm(np.array([x, y, z0]) - cam.p) < 14:
+            continue
+        side = abs(x) < 58
+        N = 12
+        top = []
+        bot = []
+        for i in range(N + 1):
+            k = i / N * 4.2
+            w = 0.35 * math.sin(k * 1.7 + ph * 2 - TM * 6) * (i / N)
+            a = (x + k, y, z0 + 4.4 + w) if side else (x, y - k, z0 + 4.4 + w)
+            top.append(a)
+            bot.append((a[0], a[1], a[2] - 2.5))
+        p = cam.poly(top + bot[::-1])
+        fill(c, p, [v * (0.88 if mode == "night" else 1) for v in col])
+        q, z = cam.P([(x, y, z0), (x, y, z0 + 4.5)])
+        if z.min() > 1:
+            line(c, q[0], q[1], max(1.2, cam.f / z[0] * 0.09), INK)
+
+
+def set_stadium(year=None, share=0.5):
+    "the real ground of that year's match (engine/stadium.py); None = the plain ground of the demo"
+    global STADIUM
+    from . import stadium
+
+    STADIUM = stadium.build(year, share) if year else None
+
+
+def set_match(f):
+    """Kits, country names, ball and ground of one entry of data/finals.json.
+    Side A is the first country in the alphabet, never the winner, so no picture gives the result away."""
+    global NAMES, BALL
+    w = {f["winner"]: "winner", f["runner_up"]: "runner_up"}
+    a, b = sorted(w)
+    n = f["shirt_numbers"]
+    set_teams({**f["kits"][w[a]], "numbers": n}, {**f["kits"][w[b]], "numbers": n}, year=f["year"])
+    NAMES = (a.upper(), b.upper())
+    BALL = f["ball"]
+    set_stadium(f["year"], 0.85 if a.endswith(f["country"]) else 0.15 if b.endswith(f["country"]) else 0.5)
+    return a, b
+
+
 def stands(c, cam, mode, energy, soft=False):
+    if STADIUM:
+        return STADIUM.inside(c, cam, mode, energy, soft)
     dk = (0.12, 0.12, 0.2) if mode == "night" else (0.45, 0.48, 0.56)
     sd = [k for k in SIDES if k != "near" or cam.p[1] > -40]
     sd.sort(key=lambda k: -abs((np.array(SIDES[k][0](0, 0, 0)) - cam.p) @ cam.d))
@@ -235,89 +373,7 @@ def stands(c, cam, mode, energy, soft=False):
                 cam.poly([q(x0, 71, 20), q(x1, 71, 20), q(x1, 72, 34), q(x0, 72, 34)]),
                 (0.09, 0.09, 0.16) if mode == "night" else (0.62, 0.66, 0.74),
             )
-        F = FANS[side]
-        uv, z = cam.P(F[:, :3])
-        s = cam.f / np.maximum(z, 0.1)
-        ok = (z > 1) & (uv[:, 0] > -60) & (uv[:, 0] < W + 60) & (uv[:, 1] > -80) & (uv[:, 1] < H + 80)
-        cols = crowd_cols("A")
-        colb = crowd_cols("B")
-        dim = 0.8 if mode == "night" else 1
-        for r in range(29, -1, -1):
-            ii = np.nonzero(ok & (F[:, 3] == r))[0]
-            if not len(ii):
-                continue
-            zz = s[ii].mean() * 1.15
-            pal = {}
-            for i in ii:
-                pal.setdefault((int(F[i, 4]), int(F[i, 5] * 3.99)), []).append(i)
-            hop = lambda i: zz * 0.32 * energy * max(0, math.sin(F[i, 6] * 6.28 + TM * (7 + 2 * F[i, 5])))
-            c.set_line_width(max(1, zz * 0.42))
-            for (h, k), L in pal.items():
-                col = (cols if h else colb)[k]
-                c.set_source_rgb(*[v * dim for v in col])
-                for i in L:
-                    x, y = uv[i]
-                    y -= hop(i)
-                    c.move_to(x, y - zz * 0.28)
-                    c.line_to(x, y + zz * 0.45)
-                c.stroke()
-            # sleeves in a darker shade of the shirt colours
-            c.set_line_width(max(0.8, zz * (0.13 if soft else 0.1)))
-            c.set_source_rgb(*[v * dim * 0.62 for v in (cols if F[ii[0], 4] else colb)[0]])
-            for i in ii:
-                x, y = uv[i]
-                y -= hop(i)
-                up = F[i, 7] < 0.25 + 0.7 * energy
-                for sd in (-1, 1):
-                    c.move_to(x + sd * zz * 0.18, y - zz * 0.28)
-                    if up:
-                        c.line_to(x + sd * zz * (0.36 + 0.1 * F[i, 5]), y - zz * 0.62)
-                        c.line_to(x + sd * zz * (0.25 + 0.25 * F[i, 6]), y - zz * 1.12)
-                    else:
-                        c.line_to(x + sd * zz * 0.32, y + zz * 0.05)
-                        c.line_to(x + sd * zz * 0.12, y + zz * 0.2)
-            c.stroke()
-            c.set_source_rgb(1 * dim, 0.93 * dim, 0.82 * dim)
-            for i in ii:
-                x, y = uv[i]
-                y -= hop(i)
-                c.new_sub_path()
-                c.arc(x, y - zz * 0.66, zz * (0.21 if soft else 0.23), 0, 6.29)
-            if zz > 14 and not soft:
-                c.fill_preserve()
-                c.set_source_rgb(*INK)
-                c.set_line_width(zz * 0.055)
-                c.stroke()
-            else:
-                c.fill()
-            # caps and scarves in team colours on part of the crowd
-            for h in (0, 1):
-                L = [i for i in ii if F[i, 4] == h and F[i, 6] < 0.42]
-                if not L:
-                    continue
-                c.set_source_rgb(*[v * dim for v in (cols if h else colb)[int(F[L[0], 3]) % 2]])
-                for i in L:
-                    x, y = uv[i]
-                    y -= hop(i)
-                    c.new_sub_path()
-                    c.arc(x, y - zz * 0.68, zz * 0.24, math.pi * 1.02, math.pi * 1.98)
-                    c.close_path()
-                c.fill()
-            if zz > 20 and not soft:  # faces
-                c.set_source_rgb(*INK)
-                for i in ii:
-                    x, y = uv[i]
-                    y -= hop(i)
-                    for sd in (-1, 1):
-                        c.new_sub_path()
-                        c.arc(x + sd * zz * 0.08, y - zz * 0.7, zz * 0.025, 0, 6.29)
-                c.fill()
-                for i in ii:
-                    x, y = uv[i]
-                    y -= hop(i)
-                    c.new_sub_path()
-                    c.arc(x, y - zz * 0.6, zz * (0.05 + 0.05 * energy), 0, 6.29 if energy > 0.5 else 3.14)
-                c.fill()
+        fans(c, cam, FANS[side], mode, energy, soft)
     # flags
     ca, cb = TEAM["A"]["sh"], TEAM["B"]["sh"]
     FL = [
@@ -336,24 +392,7 @@ def stands(c, cam, mode, energy, soft=False):
     ]
     if cam.p[1] > -40:
         FL += [(-10, -52, 9, ca, 0.2), (20, -47, 6, ca, 1.3), (-44, -50, 8, cb, 0.9)]
-    for x, y, z0, col, ph in FL:
-        if np.linalg.norm(np.array([x, y, z0]) - cam.p) < 14:
-            continue
-        side = abs(x) < 58
-        N = 12
-        top = []
-        bot = []
-        for i in range(N + 1):
-            k = i / N * 4.2
-            w = 0.35 * math.sin(k * 1.7 + ph * 2 - TM * 6) * (i / N)
-            a = (x + k, y, z0 + 4.4 + w) if side else (x, y - k, z0 + 4.4 + w)
-            top.append(a)
-            bot.append((a[0], a[1], a[2] - 2.5))
-        p = cam.poly(top + bot[::-1])
-        fill(c, p, [v * (0.88 if mode == "night" else 1) for v in col])
-        q, z = cam.P([(x, y, z0), (x, y, z0 + 4.5)])
-        if z.min() > 1:
-            line(c, q[0], q[1], max(1.2, cam.f / z[0] * 0.09), INK)
+    flags(c, cam, mode, FL)
     if mode == "night" and ERA >= 1970:
         for x, lamp in [(x, 1) for x in range(-60, 72, 11)] + [(x, -1) for x in range(-60, 72, 11)]:
             if lamp < 0 and cam.p[1] < -40:
@@ -1029,6 +1068,8 @@ def shot(
     img = arr(s)
     grass(img, cam)
     s.mark_dirty()
+    if STADIUM:
+        STADIUM.cast(c, cam)
     goal(c, cam, hit, end=1)
     goal(c, cam, hit, end=-1)
     for p in players:
@@ -1075,13 +1116,15 @@ def shot(
             c.translate(x, y)
             c.rotate(ph + conf_t * 2.5)
             c.rectangle(-k, -k * 0.4 * math.cos(ph + conf_t * 7), 2 * k, k * 0.8 * math.cos(ph + conf_t * 7))
-            c.set_source_rgb(*[TEAM["A"]["sh"], WHITE, YELLOW][i % 3])
+            c.set_source_rgb(*[TEAM[confetti if confetti in TEAM else "A"]["sh"], WHITE, YELLOW][i % 3])  # confetti="B" for side B
             c.fill()
             c.restore()
     img = arr(s)
     b = cv2.GaussianBlur(cv2.resize(cv2.subtract(img, 205), (W // 4, H // 4)), (0, 0), 9)
     img[:] = cv2.add(img, cv2.resize(b, (W, H)) * (2 if mode == "night" else 0))
     s.mark_dirty()
+    if STADIUM:
+        STADIUM.rain(c)
     if hud:
         score(c, *hud)
     if big:
@@ -1109,4 +1152,4 @@ def shot(
     s.flush()
     if out:
         cv2.imwrite(out, arr(s)[..., :3], [cv2.IMWRITE_JPEG_QUALITY, 93])
-    return arr(s)
+    return arr(s).copy()  # the picture must outlive its surface

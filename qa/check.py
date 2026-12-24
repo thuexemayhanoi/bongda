@@ -1,5 +1,5 @@
 """Measured checks that must pass before any video is made.  python3 qa/check.py [--speech]"""
-import glob, json, os, re, subprocess, sys
+import collections, glob, json, os, re, sys
 import numpy as np
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -30,7 +30,9 @@ ok("goals after 90 only with extra time", all(f["extra_time"] or max([g["minute"
 # kits: the two teams, keepers and referee must be told apart (shirt, shorts and pattern together)
 low = []
 for f in FIN:
-    e.set_teams(f["kits"]["winner"], f["kits"]["runner_up"], year=f["year"])
+    a, b = e.set_match(f)
+    if [a, b] != sorted((f["winner"], f["runner_up"])) or list(e.NAMES) != [a.upper(), b.upper()]:
+        ok(f"{f['year']} country names", False, str(e.NAMES))
     mix = lambda k: tuple((a + b) / 2 for a, b in zip(k["sh"], k["sh2"])) if k["pat"] != "solid" else k["sh"]
     T = e.TEAM
     d = e.dist(mix(T["A"]), mix(T["B"])) + 0.5 * e.dist(T["A"]["so"], T["B"]["so"])
@@ -42,7 +44,15 @@ for f in FIN:
 ok("both teams told apart", not low, f"weak: {low}" if low else "")
 ok("keepers stand out from outfield players", not any("keeper" in b for b in bad))
 n = sum(f["kit_status"] == "sourced" for f in FIN)
-print(f"INFO both kits with a text source for that match: {n}/23; still to confirm on photos: {[f['year'] for f in FIN if f['kit_status'] != 'sourced']}")
+ok("country names on the scoreboard, in alphabetical order", not any("country names" in b for b in bad))
+ok("every kit is sourced for that match or the country's traditional kit", all(f["kit_status"] in ("sourced", "traditional") for f in FIN), f"{n} sourced, {23 - n} traditional")
+
+# stadiums: facts with a source, a drawing of its own, lines in the script
+from engine import stadium
+
+ST = json.load(open(f"{ROOT}/data/stadiums.json", encoding="utf8"))
+weak = [f["year"] for f in FIN if not (q := ST.get(str(f["year"]))) or not q["source"].startswith("https://") or not q["opened"] or len(q["say"]) < 2 or f["year"] not in stadium.Y or e.STADIUM is None]
+ok("23 stadiums with a source, a drawing and lines", not weak and len(ST) == len(stadium.Y) == 23, str(weak) if weak else "")
 
 # scripts never say who the commentator is
 ok("scripts carry no commentator name", not sum(check_script.check(p) for p in [f"{ROOT}/demo/script.json"] + glob.glob(f"{ROOT}/matches/*/script.json")))
@@ -71,6 +81,31 @@ for f in FIN:
         if t["coach"].split(" (")[0].split(" / ")[0] not in text: weak.append((y, "coach"))
     if d["info"]["referee"].split(" (")[0] not in text: weak.append((y, "referee"))
 ok("scripts match the scores, minutes, players, coaches and referees; 15 to 30 minutes long", not weak, str(weak) if weak else "")
+
+# the lines themselves
+ACTION = re.compile(r"\b(shots?|shoots?|saves?|saved|corner kick|fouls?|fouled|yellow|red card|booked|penalty|offside|scores?|scored)\b", re.I)
+SAID = re.compile(r"\b(he|she|they) (says?|said|tells?|told|shouts?|shouted)\b", re.I)
+EARLY = re.compile(r"first mistake|first goal|break the deadlock|still goalless", re.I)
+weak, use, total = [], collections.defaultdict(set), collections.Counter()
+for f in FIN:
+    y = f["year"]; d = json.load(open(f"{ROOT}/matches/{y}/script.json", encoding="utf8")); L = d["lines"]
+    first = min(x["t"] for x in d["events"] if x["type"] in ("goal", "shoot-out kick")) if f["goals"] else 1e9
+    kick, seen = d["periods"][0]["start"], collections.Counter(l["text"] for l in L)
+    text = " ".join(l["text"] for l in L)
+    if not all(s in text for s in ST[str(y)]["say"]): weak.append((y, "stadium line missing"))
+    for t, k in seen.items():
+        if k > 1 and len(t.split()) > 5: weak.append((y, "said twice", t))
+        use[t].add(y)
+    for l in L:
+        total[l["basis"]] += 1
+        if l["basis"] == "simulated" and ACTION.search(l["text"]): weak.append((y, "action in a simulated line", l["text"]))
+        if l["basis"] != "sourced" and SAID.search(l["text"]): weak.append((y, "invented words", l["text"]))
+        if l["basis"] != "sourced" and l["start"] > first and EARLY.search(l["text"]): weak.append((y, "too late for this line", l["text"]))
+ok("lines fit the moment, nothing invented, stadium lines spoken", not weak, str(weak[:8]) if weak else "")
+top = max(use.items(), key=lambda q: len(q[1]))
+ok("no line is shared by more than 7 videos", len(top[1]) <= 7, f"most: {len(top[1])} x {top[0]!r}")
+share = total["simulated"] / sum(total.values())
+ok("simulated passing stays under 45% of the lines", share < 0.45, f"{share:.0%} of {sum(total.values())}")
 
 # sounds
 import soundfile as sf

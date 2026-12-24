@@ -1,6 +1,6 @@
 # Argentina vs West Germany: The Angriest Final Ever | World Cup 1990
 
-Video 17:50 · Stadio Olimpico, Rome, Italy · 1990-07-08 · kick-off 20:00 · referee Edgardo Codesal (Mexico)
+Video 17:56 · Stadio Olimpico, Rome, Italy · 1990-07-08 · kick-off 20:00 · referee Edgardo Codesal (Mexico)
 
 Thumbnail text: **ANGRIEST FINAL**
 
@@ -11,246 +11,225 @@ Voice 1 = main commentary, voice 2 = second voice. (~) = simulated linking play,
 `00:01` **1** The same two teams as four years ago. A rematch, in Rome.  
 `00:04` **2** But this Argentina side is patched up. Players suspended, Caniggia among them, players hurting, and Maradona on a bad ankle.  
 `00:12` **1** Welcome to Rome, Italy, and to the Stadio Olimpico. It is Sunday, the eighth of July, nineteen ninety.  
-`00:18` **1** Kick-off is at eight in the evening, local time. The official attendance is seventy-three thousand, six hundred and three.  
-`00:26` **2** The floodlights are on, and the noise is already fierce.  
-`00:30` **1** Franz Beckenbauer won it as captain. Today he can win it as coach.  
-`00:34` **1** Argentina against West Germany. Let us meet the teams.  
-`00:38` **1** Argentina first. The coach is Carlos Bilardo.  
-`00:41` **1** In goal, number twelve, Goycochea.  
-`00:43` **1** In defence, nineteen, Ruggeri. Twenty, Simon. Eighteen, Serrizuela. Seventeen, Sensini.  
-`00:49` **1** In midfield, thirteen, Lorenzo. Four, Basualdo. Twenty-one, Troglio. Seven, Burruchaga.  
-`00:54` **1** Up front, ten, the captain, Maradona. Nine, Dezotti.  
-`00:58` **1** West Germany, coached by Franz Beckenbauer.  
-`01:01` **1** In goal, number one, Illgner.  
-`01:03` **1** In defence, fourteen, Berthold. Four, Kohler. Five, Augenthaler.  
-`01:07` **1** In midfield, six, Buchwald. Three, Brehme. Seven, Littbarski. Eight, Hassler. Ten, the captain, Matthaus.  
-`01:14` **1** Up front, nine, Voller. Eighteen, Klinsmann.  
-`01:17` **2** So that is a three five two for West Germany.  
-`01:20` **1** The referee is Edgardo Codesal, from Mexico.  
-`01:23` **1** The captains shake hands, the whistle goes to his lips, and here we go.  
+`00:18` **1** The Olimpico has been almost rebuilt for this, with a brand new white roof all the way round.  
+`00:24` **1** Kick-off is at eight in the evening, local time. The official attendance is seventy-three thousand, six hundred and three.  
+`00:32` **2** The floodlights are on, and the noise is already fierce.  
+`00:35` **1** Franz Beckenbauer won it as captain. Today he can win it as coach.  
+`00:40` **1** Argentina against West Germany. Let us meet the teams.  
+`00:43` **1** Argentina first. The coach is Carlos Bilardo.  
+`00:47` **1** In goal, number twelve, Goycochea.  
+`00:49` **1** In defence, nineteen, Ruggeri. Twenty, Simon. Eighteen, Serrizuela. Seventeen, Sensini.  
+`00:55` **1** In midfield, thirteen, Lorenzo. Four, Basualdo. Twenty-one, Troglio. Seven, Burruchaga.  
+`01:00` **1** Up front, ten, the captain, Maradona. Nine, Dezotti.  
+`01:04` **1** West Germany, coached by Franz Beckenbauer.  
+`01:07` **1** In goal, number one, Illgner.  
+`01:09` **1** In defence, fourteen, Berthold. Four, Kohler. Five, Augenthaler.  
+`01:13` **1** In midfield, six, Buchwald. Three, Brehme. Seven, Littbarski. Eight, Hassler. Ten, the captain, Matthaus.  
+`01:20` **1** Up front, nine, Voller. Eighteen, Klinsmann.  
+`01:23` **2** So that is a three five two for West Germany.  
+`01:26` **1** Argentina are in blue shirts.  
+`01:28` **1** West Germany are in white shirts.  
+`01:31` **1** The referee is Edgardo Codesal, from Mexico.  
+`01:34` **1** This is it, then. They are under way.  
 
 ## First half
 
-`01:30` **1** (~) Serrizuela, on the ball, inside his own half.  
-`01:33` **1** (~) One-two between Lorenzo and Maradona.  
-`01:36` **1** (~) The defenders squeeze up, and there is nowhere to go.  
-`01:39` **2** West Germany are happy to sit and wait. It takes patience to break that down.  
-`01:46` **1** (~) Won back by Buchwald, and West Germany can go again.  
-`01:50` **1** (~) Cut out by Serrizuela, who has had a very tidy game so far.  
-`01:54` **2** What a night for it.  
-`01:56` **1** Brehme swings it in, Voller stretches!  
-`01:59` **1** Off his toe, and wide.  
-`02:04` **1** (~) Burruchaga drops deep to collect it.  
-`02:07` **1** (~) Dezotti and Maradona, side by side, both asking for it.  
-`02:10` **1** (~) Buchwald heads it away.  
-`02:19` **1** Dezotti goes into the book. Yellow card, number nine, Argentina.  
-`02:23` **2** That is a very early one. He will have to be careful.  
-`02:30` **1** (~) A long throw from Illgner, and Littbarski is on to it.  
-`02:33` **1** (~) He cannot find a way through, and West Germany turn round and start again.  
-`02:38` **2** The floodlights, the noise, the colour. This is why you play.  
-`02:47` **1** Voller, a header.  
-`02:49` **1** Too high.  
-`02:52` **2** I like how Lorenzo always knows where he is going before the ball arrives.  
-`02:58` **1** (~) He finds Dezotti, with his back to goal.  
-`03:00` **1** (~) Now the pace goes up. Burruchaga, Dezotti, Burruchaga again.  
-`03:04` **1** (~) It is cleared, but only as far as the halfway line.  
-`03:09` **2** The midfield is where this will be decided. It usually is.  
-`03:14` **2** The full back is dying to go forward. Let him go.  
-`03:20` **2** Codesal has a word with both captains. Calm down, he says.  
-`03:27` **1** Littbarski curls one.  
-`03:29` **1** Just past the post.  
-`03:33` **1** (~) Kohler plays it short to Buchwald.  
-`03:35` **1** (~) Simon stays on his feet, and that is why he wins it.  
-`03:39` **2** Buchwald is pointing where he wants it. He is the boss in there.  
-`03:45` **1** (~) Argentina keep it. Ruggeri, Burruchaga, back to Ruggeri.  
-`03:48` **1** (~) He runs into a crowd of German shirts.  
-`03:51` **2** Brehme is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.  
-`03:58` **2** Neither side has really taken hold of it.  
-`04:02` **2** There is a long way to go, and you can see that nobody wants to rush.  
-`04:06` **1** (~) Kohler looks up, and he has options.  
-`04:09` **1** (~) Burruchaga was there again. He is everywhere.  
-`04:13` **1** (~) Now Argentina build, through Troglio.  
-`04:16` **1** (~) Wide now, to Dezotti, and he has got room.  
-`04:19` **1** (~) Buchwald gets a foot in. Good defending.  
-`04:26` **1** Voller goes down in the area!  
-`04:29` **1** Play on, says the referee.  
-`04:33` **1** (~) Littbarski to Brehme, and out to the wing.  
-`04:36` **1** (~) Brehme goes himself, he has a lot of grass in front of him.  
-`04:40` **1** (~) Argentina have everybody back. There is no way in.  
-`04:45` **2** Klinsmann is on his own up there. He looks lonely.  
-`04:50` **2** It is still finely balanced.  
-`04:54` **1** (~) Simon chests it down and plays it simple.  
-`04:57` **1** (~) And Littbarski tracks back to win it.  
-`05:00` **2** Argentina have found a rhythm here.  
-`05:03` **1** (~) West Germany have it, and Brehme wants it to feet.  
-`05:07` **1** (~) And Serrizuela says no thanks, and thumps it upfield.  
-`05:10` **2** You want Voller running at people, not standing with his back to goal.  
-`05:16` **1** Matthaus crosses, Voller again!  
-`05:19` **1** And again he heads it wide.  
-`05:24` **1** (~) Goycochea rolls it out to Serrizuela.  
-`05:27` **1** (~) A lovely touch from Dezotti, and he is facing goal.  
-`05:30` **1** (~) Buchwald is strong, and he shepherds it out.  
-`05:36` **1** (~) A simple ball from Augenthaler into Brehme.  
-`05:39` **1** (~) Matthaus switches it, all the way across the pitch.  
-`05:42` **1** (~) That is over-hit, and he puts up a hand to say sorry.  
-`05:48` **2** That is a tired pass. They all count, though, tired or not.  
-`05:51` **1** (~) Burruchaga picks it up in the centre circle.  
-`05:54` **1** (~) Out for a throw.  
-`05:58` **1** (~) Littbarski asks for it, and Kohler gives it to him.  
-`06:01` **1** (~) Three passes, four passes, and West Germany are moving up.  
-`06:05` **1** (~) He is crowded out. Three of them round him.  
-`06:09` **1** (~) Loose ball, and it is Lorenzo who gets there.  
-`06:12` **1** (~) Maradona spins away from Buchwald.  
-`06:15` **1** (~) Too long. That runs through to the goalkeeper.  
-`06:18` **2** You learn a lot about a player when he does not have the ball. Look at Littbarski working.  
-`06:29` **1** Argentina have come through two penalty shoot-outs to get here. They would not mind a third.  
-`06:37` **2** I love that. Head up, no panic, right pass.  
-`06:40` **1** (~) Hassler, number eight, wants it, and he gets it.  
-`06:43` **1** (~) Not this time. Troglio gets back in time.  
-`06:48` **1** (~) Sensini heads it down to Lorenzo.  
-`06:51` **1** (~) Dezotti checks back onto his other foot.  
-`06:54` **1** (~) Littbarski nicks it off his toe.  
-`06:58` **2** Every tackle gets a cheer now.  
-`07:01` **1** (~) Kohler to Berthold, no hurry at all.  
-`07:04` **1** (~) Voller holds it up, waits for help.  
-`07:06` **1** (~) The pass is behind him, and the move breaks down.  
-`07:10` **2** They are going to have to go round Argentina, because they are not going through them.  
-`07:16` **1** (~) It comes to Dezotti, number nine, and he has a man to beat.  
-`07:20` **1** (~) Dezotti down the line now, at full pace.  
-`07:23` **1** (~) He waits too long, and Buchwald closes the door.  
-`07:29` **2** Illgner is shouting at his defenders. I think I know what he is saying.  
-`07:36` **2** Nobody wants to make the first mistake.  
-`07:44` **1** A free kick for Argentina, and it is Maradona. The whole stadium leans forward.  
-`07:49` **1** Up over the wall, and it does not come down.  
-`07:52` **2** That is the first time we have really seen him.  
-`07:58` **2** Franz Beckenbauer has picked this team to attack. So attack.  
-`08:02` **1** (~) A throw-in to West Germany, taken quickly by Berthold.  
-`08:05` **1** (~) A yard too heavy, and the chance to attack is gone.  
-`08:10` **1** (~) He slides it into Dezotti, between the lines.  
-`08:14` **1** (~) Maradona comes short, lays it off to Lorenzo.  
-`08:17` **1** (~) Good idea. The pass was not as good as the idea.  
-`08:23` **2** That is good covering. One goes, one stays.  
-`08:27` **1** (~) Kohler steps in front of Dezotti and takes it off him.  
-`08:30` **1** (~) And there is Klinsmann, number eighteen, on the move.  
-`08:34` **1** (~) Argentina win it, and now it is their turn.  
-`08:37` **2** You do not envy Codesal today. Every decision, half the ground hates him.  
-`08:43` **1** (~) Goycochea takes his time, then finds Ruggeri.  
-`08:46` **1** (~) Dezotti takes on Buchwald.  
-`08:48` **1** (~) It comes to nothing, but you can feel them growing.  
-`08:53` **2** Klinsmann is asking questions. Simon does not have all the answers.  
-`08:57` **1** (~) West Germany on the ball. Buchwald is the one who makes them tick.  
-`09:01` **1** (~) But Simon reads it and steps in.  
-`09:09` **1** The whistle goes for half-time. Argentina nil, West Germany nil.  
-`09:13` **2** No goals. Argentina are defending for their lives, and they are happy with that.  
-`09:19` **1** The teams are back out. Second half.  
+`01:40` **2** There is nothing like a big match under the lights.  
+`01:45` **2** What a night for it.  
+`01:46` **1** (~) Back it goes to Goycochea, and he starts the whole thing again.  
+`01:51` **1** (~) That is where Dezotti wanted it a second ago.  
+`01:56` **2** Klinsmann likes it to his feet. Give it to him to his feet.  
+`02:05` **1** Brehme swings it in, Voller stretches!  
+`02:07` **1** Off his toe, and wide.  
+`02:13` **2** The floodlights, the noise, the colour. This is why you play.  
+`02:19` **2** The midfield is where this will be decided. It usually is.  
+`02:27` **1** The referee reaches for his pocket. It is yellow, for Dezotti, number nine, Argentina.  
+`02:33` **2** That is a very early one. He will have to be careful.  
+`02:40` **1** (~) Illgner looks long, thinks again, and gives it to Berthold.  
+`02:44` **1** (~) A dummy from Littbarski, and Lorenzo goes the wrong way.  
+`02:48` **1** (~) One pass too many from West Germany.  
+`02:50` **2** Sensini would rather be anywhere else than one against one with Klinsmann.  
+`02:56` **1** Voller, a header.  
+`02:57` **1** Too high.  
+`03:01` **1** (~) Sensini, number seventeen, on the ball for Argentina.  
+`03:05` **1** (~) Ball over the top for Maradona.  
+`03:07` **1** (~) Straight to Hassler. He could not believe his luck.  
+`03:12` **2** Look at the shape of Argentina. Two lines, very close together.  
+`03:17` **2** That roof hangs on eighty-eight steel cables. I think it weighs more on the budget than on the walls.  
+`03:26` **2** Klinsmann wants to test Ruggeri early. I would do the same.  
+`03:35` **1** Littbarski curls one.  
+`03:37` **1** Just past the post.  
+`03:42` **1** (~) Dezotti loses it, and Augenthaler is there to tidy up.  
+`03:46` **1** (~) Voller, a drop of the shoulder, and he is by the first man.  
+`03:50` **1** (~) Turned away by Serrizuela, and Argentina can breathe.  
+`03:56` **1** (~) Sensini to Burruchaga. Burruchaga to Simon. Argentina are happy with that.  
+`04:01` **1** (~) Lorenzo, on the outside, and Dezotti has gone inside to make the room.  
+`04:05` **1** (~) A touch from Buchwald, and the danger is over.  
+`04:08` **2** In the seat of Franz Beckenbauer, I would be quite pleased with that shape.  
+`04:14` **1** (~) Berthold finds Brehme, between two men.  
+`04:17` **1** (~) Up to Voller, who is all on his own for the moment.  
+`04:21` **1** (~) It drops to Sensini, and he puts his foot through it.  
+`04:24` **2** Both sides are still finding out how fast the other one is.  
+`04:29` **2** You need one player who is not nervous. For Argentina it is Troglio.  
+`04:35` **1** Voller goes down in the area!  
+`04:37` **1** Play on, says the referee.  
+`04:43` **2** Lorenzo has had plenty of the ball already. That is a good sign for Argentina.  
+`04:48` **1** (~) Lorenzo turns on the ball, that is nicely done.  
+`04:51` **1** (~) It comes to nothing, but you can feel Argentina growing.  
+`04:57` **1** Argentina needed penalties to beat Italy in the semi-final. It was one each after extra time.  
+`05:05` **2** I would try one from distance, just to make the goalkeeper think.  
+`05:11` **1** (~) Berthold plays it short to Littbarski.  
+`05:14` **1** (~) West Germany have five men forward now.  
+`05:17` **1** (~) He tries to walk it through Simon. You do not walk it through Simon.  
+`05:25` **1** Matthaus crosses, Voller again!  
+`05:27` **1** And again he heads it wide.  
+`05:31` **1** (~) Now Serrizuela fancies a walk with it.  
+`05:34` **1** (~) Burruchaga looks for the gap. Is there one?  
+`05:37` **1** (~) Buchwald has seen that one before.  
+`05:39` **2** Serrizuela and Sensini have hardly put a foot wrong.  
+`05:44` **2** All those forwards, and still nothing.  
+`05:49` **1** (~) Lorenzo and Littbarski both go, and Littbarski comes out with it.  
+`05:53` **1** (~) Brehme plays it round the corner to Klinsmann.  
+`05:56` **1** (~) Argentina have it now, and Lorenzo is asking for calm.  
+`06:01` **1** (~) Serrizuela drives it along the ground to Dezotti.  
+`06:04` **1** (~) Argentina have got West Germany running towards their own goal.  
+`06:08` **1** (~) Buchwald gets his body in the way, and that is that.  
+`06:17` **2** West Germany needed penalties to beat England in the semi-final. It was one each after extra time.  
+`06:27` **2** It takes a while before a final starts to breathe.  
+`06:31` **2** Argentina defend as if every ball is the last one.  
+`06:37` **1** Argentina have come through two penalty shoot-outs to get here. They would not mind a third.  
+`06:46` **2** The longer it stays like this, the heavier the ball gets.  
+`06:51` **2** One good run, that is all it needs. Somebody has to make it.  
+`06:57` **2** There is a bit of needle in this one. You can hear the tackles.  
+`07:03` **2** I would not like to be on the end of some of these tackles.  
+`07:08` **2** It is not that they are playing badly. The defenders are playing well.  
+`07:14` **1** (~) West Germany keep it. Berthold, Buchwald, back to Berthold.  
+`07:18` **1** (~) Three passes, four passes, and West Germany are moving up.  
+`07:22` **1** (~) He cannot find a way through, and West Germany turn round and start again.  
+`07:27` **2** Ruggeri has got two jobs there, and only two legs.  
+`07:32` **2** Argentina have found a rhythm here.  
+`07:37` **2** Buchwald has kept Dezotti quiet up to now. That is not easy.  
+`07:40` **1** (~) Nicely stepped in by Serrizuela, and Argentina have it back.  
+`07:44` **1** (~) Buchwald keeps showing him the outside, and in the end there is no pitch left.  
+`07:52` **1** A free kick for Argentina, and it is Maradona. The whole stadium leans forward.  
+`07:57` **1** Up over the wall, and it does not come down.  
+`08:00` **2** That is the first time we have really seen him.  
+`08:06` **2** Voller and Klinsmann are too close together. One man can mark them both.  
+`08:17` **1** Five goals in six matches for Argentina before today.  
+`08:25` **2** The defenders are winning so far. I say that as a compliment.  
+`08:31` **2** Voller is asking questions. Serrizuela does not have all the answers.  
+`08:35` **1** (~) On the ball now, Berthold, number fourteen, in no hurry.  
+`08:39` **1** (~) Basualdo, toe first, and away.  
+`08:43` **1** (~) Around the edge of the area now, Troglio to Basualdo.  
+`08:47` **1** (~) Buchwald leaves a leg there, just long enough.  
+`08:50` **2** Buchwald against Dezotti. I could watch that all day.  
+`08:55` **2** You want Klinsmann running at people, not standing with his back to goal.  
+`09:01` **1** (~) He slides it into Klinsmann, between the lines.  
+`09:04` **1** (~) Basualdo saw that coming from a long way off.  
+`09:07` **2** Augenthaler is a good size for this kind of match.  
+`09:12` **2** You do not envy Codesal. Every decision, half the ground disagrees.  
+`09:18` **1** That is half-time. Argentina nil, West Germany nil.  
+`09:21` **2** No goals. Argentina are defending for their lives, and they are happy with that.  
+`09:27` **1** Here they come again. The second half is under way.  
 
 ## Second half
 
-`09:25` **2** West Germany do not mind this at all.  
-`09:33` **1** A change for Argentina at half-time. Number fifteen, Monzon, comes on for Ruggeri.  
-`09:40` **2** Simple football is the hardest football. Burruchaga makes it look easy.  
-`09:49` **1** Littbarski goes past one, two, three! He shoots!  
-`09:52` **1** Just wide! What a run!  
-`09:58` **2** Watch the space behind Buchwald. That is where I would play it.  
-`10:04` **1** (~) Sensini brings it out of defence for Argentina.  
-`10:07` **1** (~) Lorenzo looks for the gap. Is there one?  
-`10:10` **1** (~) Buchwald slides, and he takes the ball, cleanly.  
-`10:13` **2** You can hear every shout from the bench.  
-`10:19` **2** Klinsmann keeps drifting inside. That leaves the whole wing open.  
-`10:25` **2** The distances are too big. Matthaus and Voller are in different postcodes.  
-`10:33` **1** Yellow card for Voller, number nine, West Germany.  
-`10:43` **1** A change for Argentina. Number six, Calderon, comes on for Burruchaga.  
-`10:50` **2** It is all very neat. Now somebody has to be brave.  
-`10:53` **1** (~) West Germany win it in midfield, Littbarski with a good strong tackle.  
-`10:58` **1** (~) He cannot find a way through, and West Germany turn round and start again.  
-`11:04` **1** (~) Basualdo, still Basualdo, he will not let go of it.  
-`11:07` **1** (~) Quick feet from Dezotti, he skips past Hassler.  
-`11:10` **1** (~) Buchwald stays on his feet, and that is why he wins it.  
-`11:17` **2** Codesal is close to the play every time. He has good legs, for a referee.  
-`11:29` **1** Augenthaler goes round the goalkeeper, he is down!  
-`11:32` **1** No penalty! The Germans cannot believe it!  
-`11:35` **2** Goycochea got him. I am sure he got him.  
-`11:40` **1** (~) On the ball now, Kohler, number four, in no hurry.  
-`11:44` **1** (~) Matthaus plays it round the corner to Voller.  
-`11:47` **1** (~) The defenders squeeze up, and there is nowhere to go.  
-`11:50` **2** I wonder what Franz Beckenbauer will tell them at the next break.  
-`11:56` **1** (~) Lorenzo floats one forward.  
-`11:58` **1** (~) Basualdo drives forward with it.  
-`12:00` **1** (~) Buchwald gets a foot in. Good defending.  
-`12:04` **1** (~) Brehme and Littbarski, the two of them, passing it round Lorenzo.  
-`12:09` **1** (~) Voller pulls out to the left, and Simon has to follow.  
-`12:12` **1** (~) Argentina have everybody back. There is no way in.  
-`12:16` **2** The first pass forward is always the hardest one.  
-`12:20` **1** (~) Monzon carries it over the halfway line, and nobody stops him.  
-`12:24` **1** (~) Back to Lorenzo, and he tries the other side.  
-`12:27` **1** (~) And Brehme tracks back to win it.  
-`12:31` **2** Somebody in that defence has done his homework on Voller.  
-`12:39` **1** Klinsmann is away, and he is caught by Monzon!  
-`12:42` **1** The red card! Pedro Monzon is off!  
-`12:45` **2** That has never happened before. Nobody has been sent off in a World Cup final until now. Klinsmann made the most of it, but the foot was high.  
-`12:56` **1** (~) A clever little pass inside, and Voller is moving.  
-`13:00` **1** (~) Ball over the top for Voller.  
-`13:02` **1** (~) Cut out by Serrizuela, who has had a very tidy game so far.  
-`13:08` **2** They keep going down that side. Somebody has seen something.  
-`13:13` **1** (~) Calderon turns on the ball, that is nicely done.  
-`13:16` **1** (~) He is crowded out. Three of them round him.  
-`13:19` **2** Argentina are passing it well, but they are passing it in front of West Germany, not behind them.  
-`13:27` **1** (~) Wide now, to Klinsmann, and he has got room.  
-`13:30` **1** (~) Buchwald to Hassler, and out to the wing.  
-`13:32` **1** (~) And Serrizuela says no thanks, and thumps it upfield.  
-`13:38` **1** (~) Here come Argentina. Lorenzo leads them out.  
-`13:42` **1** (~) He runs into a crowd of German shirts.  
-`13:44` **2** Look at the shape of West Germany. Two lines, very close together.  
-`13:51` **1** (~) Klinsmann spins away from Simon.  
-`13:54` **1** (~) He finds Klinsmann, with his back to goal.  
-`13:56` **1** (~) Too long. That runs through to the goalkeeper.  
-`14:03` **1** A change for West Germany. Number two, Reuter, comes on for Berthold.  
-`14:10` **2** Clever. He used his body before he used his foot.  
-`14:15` **1** (~) Littbarski gives it away, straight to Basualdo.  
-`14:18` **1** (~) Dezotti and Maradona, side by side, both asking for it.  
-`14:22` **1** (~) Littbarski nicks it off his toe.  
-`14:26` **1** (~) Illgner goes long this time, looking for Klinsmann.  
-`14:29` **1** (~) Simon heads it away.  
-`14:31` **2** West Germany are leaving a lot of room when they lose it. That is a risk.  
-`14:37` **1** (~) Now the pace goes up. Basualdo, Maradona, Basualdo again.  
-`14:41` **1** (~) Troglio switches it, all the way across the pitch.  
-`14:44` **1** (~) Buchwald is strong, and he shepherds it out.  
-`14:50` **1** Calderon is down in the other box!  
-`14:52` **1** Nothing again. Now it is Argentina who are screaming.  
-`14:59` **1** (~) Kohler heads it down to Matthaus.  
-`15:01` **1** (~) It is cleared, but only as far as the halfway line.  
-`15:05` **2** You can feel it. One goal wins this now.  
-`15:10` **2** Buchwald is talking all the time. You can see his arms going.  
-`15:16` **2** When Troglio has it, everybody else starts to run. That tells you something.  
-`15:23` **2** Nobody wants to be the man who makes the mistake.  
-`15:26` **1** (~) Troglio picks it up in the centre circle.  
-`15:29` **1** (~) He waits too long, and Buchwald closes the door.  
-`15:34` **2** One good run, that is all it needs. Somebody has to make it.  
-`15:38` **1** (~) West Germany have it, and Brehme wants it to feet.  
-`15:42` **1** (~) Good idea. The pass was not as good as the idea.  
-`15:47` **2** They are only one mistake away from a real chance.  
-`15:53` **1** Yellow card for Troglio, number twenty-one, Argentina.  
-`15:56` **2** He is arguing about the penalty.  
-`16:00` **1** Voller goes down in the box! Penalty! Argentina are furious! Brehme will take it.  
-`16:05` **1** He scores! Low, right in the corner! West Germany lead with five minutes left!  
-`16:10` **2** Goycochea guessed right. He has saved penalties all through this tournament. He could not reach that one.  
-`16:16` **1** Brehme, number three, in the eighty-fifth minute. Argentina nil, West Germany one.  
-`16:22` **2** Right foot, low, right in the side netting. Even if the keeper goes the right way, he runs out of arm.  
-`16:30` **1** Now there is trouble, Dezotti has hold of Kohler!  
-`16:33` **1** Another red! Argentina are down to nine!  
-`16:36` **2** It has all boiled over. This is not going to win any beauty contests.  
-`16:42` **1** Yellow card for Maradona, number ten, Argentina.  
-`16:45` **2** He has told the referee what he thinks, and it has cost him.  
-`16:52` **1** (~) Calderon drops deep to collect it.  
-`16:55` **1** (~) He slides it into Calderon, between the lines.  
-`16:58` **1** (~) The ball skids away from him and out of play.  
-`17:03` **1** The referee looks at his watch. He blows!  
-`17:06` **1** West Germany are champions of the world!  
-`17:08` **2** And look at Maradona. He is in tears.  
-`17:11` **1** Beckenbauer walks across the grass on his own. Champion as a player, champion as a coach.  
-`17:17` **2** It was not pretty. It was history.  
-`17:20` **1** The German goal. Brehme, eighty-five.  
-`17:23` **1** In the referee's notebook, four yellow cards and two red.  
-`17:26` **1** Franz Beckenbauer is the coach of the champions, and Matthaus is their captain.  
-`17:31` **2** The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.  
-`17:40` **1** There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.  
+`09:34` **2** Maradona is not getting much service. He may have to come and find it.  
+`09:41` **1** A change for Argentina at half-time. Number fifteen, Monzon, comes on for Ruggeri.  
+`09:49` **2** Dezotti has gone quiet. That worries me more than when he is loud.  
+`09:58` **1** Littbarski goes past one, two, three! He shoots!  
+`10:01` **1** Just wide! What a run!  
+`10:07` **1** (~) Dezotti spins away from Buchwald.  
+`10:09` **1** (~) Buchwald gets a foot in. Good defending.  
+`10:12` **2** Buchwald has read everything so far. It is like he has seen the script.  
+`10:21` **2** Fourteen goals in six matches for West Germany before today.  
+`10:28` **1** (~) Collected by Augenthaler, just outside his own area.  
+`10:32` **1** (~) A heavy touch, but Klinsmann gets it back.  
+`10:35` **1** (~) Klinsmann is on his own in there, and three Argentine shirts come away with it.  
+`10:41` **1** Yellow card for Voller, number nine, West Germany.  
+`10:51` **1** A change for Argentina. Number six, Calderon, comes on for Burruchaga.  
+`10:59` **2** The distances are too big. Basualdo and Dezotti are in different postcodes.  
+`11:04` **1** (~) Basualdo and Hassler, shoulder to shoulder, and Basualdo has it.  
+`11:08` **1** (~) Not quite the weight on it, and Buchwald says thank you.  
+`11:13` **2** Argentina are happy to sit and wait. It takes patience to break that down.  
+`11:20` **2** Simple football is the hardest football. Matthaus makes it look easy.  
+`11:25` **2** West Germany are leaving a lot of room when they lose it. That is a risk.  
+`11:32` **2** A match like this one, Codesal needs good legs and a thick skin.  
+`11:38` **1** Augenthaler goes round the goalkeeper, he is down!  
+`11:41` **1** No penalty! The Germans cannot believe it!  
+`11:44` **2** Goycochea got him. I am sure he got him.  
+`11:49` **1** (~) Klinsmann holds it up, waits for help.  
+`11:52` **1** (~) It is a yard behind Klinsmann, and he has to stop.  
+`11:56` **2** Argentina have left one side open, and I am not sure they know.  
+`12:01` **1** It is easy to forget that Cameroon beat Argentina in the first match, by one goal to nil.  
+`12:09` **2** Troglio is pointing where he wants it. He is the boss in there.  
+`12:14` **1** (~) Goycochea goes long this time, looking for Dezotti.  
+`12:18` **1** (~) Low into Dezotti, and he has company.  
+`12:20` **1** (~) Argentina lose it, and look how fast West Germany get men around it.  
+`12:25` **2** Calderon has hardly wasted a ball.  
+`12:28` **1** (~) West Germany win it in midfield, Buchwald with a good strong tackle.  
+`12:33` **1** (~) Klinsmann pins Sensini, and waits for the ball.  
+`12:36` **1** (~) Lovely football from West Germany, with nothing at the end of it.  
+`12:40` **2** Sensini plays with his head. It saves his legs.  
+`12:48` **1** Klinsmann is away, and he is caught by Monzon!  
+`12:51` **1** The red card! Pedro Monzon is off!  
+`12:54` **2** That has never happened before. Nobody has been sent off in a World Cup final until now. Klinsmann made the most of it, but the foot was high.  
+`13:06` **1** (~) It is with Basualdo, wide on the right, near the line.  
+`13:10` **1** (~) Dezotti and Maradona, side by side, both asking for it.  
+`13:13` **1** (~) Buchwald wins the header, and he wins it well.  
+`13:19` **2** Everybody in here has an opinion about Voller. Including Sensini.  
+`13:23` **1** (~) Hassler takes one touch to stop it, and one to move it.  
+`13:27` **1** (~) Calderon slides across and pinches it.  
+`13:32` **2** Hassler and Troglio have run past each other about a hundred times now.  
+`13:41` **2** In the quarter-final it was Czechoslovakia, and West Germany won it by one goal to nil.  
+`13:49` **1** (~) Maradona hugs the line, and the ball sticks to him.  
+`13:52` **1** (~) Almost. Hassler got the very end of his boot to it.  
+`13:56` **2** It only needs one. One bounce, one slip, one good idea.  
+`14:02` **1** (~) Here come West Germany. Hassler leads them out.  
+`14:05` **1** (~) But Serrizuela reads it and steps in.  
+`14:08` **2** Nobody wants to be the man who makes the mistake.  
+`14:11` **1** A change for West Germany. Number two, Reuter, comes on for Berthold.  
+`14:19` **2** If you have a trick left, now is the time.  
+`14:22` **1** (~) Littbarski gives it away, straight to Lorenzo.  
+`14:25` **1** (~) He waits too long, and Buchwald closes the door.  
+`14:31` **2** The space is on the far side. West Germany have not looked there yet.  
+`14:38` **1** (~) And West Germany are three against three here.  
+`14:41` **1** (~) Argentina shut the gate, with Calderon the last man through it.  
+`14:45` **2** Whoever scores next may not have to score again.  
+`14:51` **2** When Argentina lose it, count how many run back. That is the real test.  
+`14:59` **1** Calderon is down in the other box!  
+`15:01` **1** Nothing again. Now it is Argentina who are screaming.  
+`15:07` **1** (~) Sensini, a few steps forward, and a few more.  
+`15:11` **1** (~) Inside to Lorenzo. Outside to Maradona.  
+`15:13` **1** (~) Buchwald turns it back to his goalkeeper, no fuss.  
+`15:17` **2** Dezotti just needs one to drop for him.  
+`15:21` **1** West Germany opened this tournament with a win over Yugoslavia, by four goals to one.  
+`15:29` **2** Hassler is still running. I do not know where he gets it from.  
+`15:35` **2** Littbarski does not run much. He does not have to.  
+`15:41` **1** (~) West Germany from the throw-in. Littbarski has come over to help.  
+`15:45` **1** (~) Cut out by Simon, who has had a very tidy game so far.  
+`15:49` **2** West Germany have width. What they do not have is somebody arriving in the middle.  
+`15:56` **2** Littbarski is walking a thin line there. One bad step and Calderon is gone.  
+`16:01` **1** The referee reaches for his pocket. It is yellow, for Troglio, number twenty-one, Argentina.  
+`16:07` **2** He is arguing about the penalty.  
+`16:11` **1** Voller goes down in the box! Penalty! Argentina are furious! Brehme will take it.  
+`16:16` **1** He scores! Low, right in the corner! West Germany lead with five minutes left!  
+`16:21` **2** Goycochea guessed right. He has saved penalties all through this tournament. He could not reach that one.  
+`16:27` **1** Brehme, number three, in the eighty-fifth minute. Argentina nil, West Germany one.  
+`16:33` **2** Right foot, low, right in the side netting. Even if the keeper goes the right way, he runs out of arm.  
+`16:41` **1** Now there is trouble, Dezotti has hold of Kohler!  
+`16:44` **1** Another red! Argentina are down to nine!  
+`16:47` **2** It has all boiled over. This is not going to win any beauty contests.  
+`16:52` **1** The referee reaches for his pocket. It is yellow, for Maradona, number ten, Argentina.  
+`16:57` **2** He has told the referee what he thinks, and it has cost him.  
+`17:04` **2** Argentina are running out of time, and they know it.  
+`17:11` **1** And there is the whistle!  
+`17:13` **1** West Germany are champions of the world!  
+`17:16` **2** And look at Maradona. He is in tears.  
+`17:19` **1** Beckenbauer walks across the grass on his own. Champion as a player, champion as a coach.  
+`17:25` **2** It was not pretty. It was history.  
+`17:28` **1** The German goal. Brehme, eighty-five.  
+`17:30` **1** In the referee's notebook, four yellow cards and two red.  
+`17:34` **1** Franz Beckenbauer is the coach of the champions, and Matthaus is their captain.  
+`17:39` **2** The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.  
+`17:48` **1** If you liked this one, there are twenty-two more. See you at the next kick-off.  

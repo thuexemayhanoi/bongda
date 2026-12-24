@@ -62,7 +62,11 @@ rows = [[str(y), i + 1, c, p, "Scored" if ok else "Missed", det] for y in R.PENS
 sheet("Shoot-outs", ["Year", "Kick", "Team", "Player", "Result", "Detail"], rows, [7, 7, 8, 22, 10, 60])
 kit = lambda k: " / ".join(k[x] for x in ("shirt", "shorts", "socks")) + (f" ({k['pattern']} with {k['shirt2']})" if k.get("pattern") else "")
 rows = [[str(m["year"]), m["winner"], kit(m["kits"]["winner"]), m["runner_up"], kit(m["kits"]["runner_up"]), m["kit_status"], m["kit_source"]] for m in F]
-sheet("Kits", ["Year", "Winner", "Shirt / shorts / socks", "Runner-up", "Shirt / shorts / socks ", "Status", "Source"], rows, [7, 16, 46, 16, 46, 10, 70], "sourced = both kits confirmed in text for this match; partial = some items confirmed; check = still needs a match photo before filming."); kr = (4, 3 + len(rows))
+sheet("Kits", ["Year", "Winner", "Shirt / shorts / socks", "Runner-up", "Shirt / shorts / socks ", "Status", "Source"], rows, [7, 16, 46, 16, 46, 10, 70], "sourced = both kits confirmed in text for this match; traditional = the country's traditional kit is used (channel owner's decision)."); kr = (4, 3 + len(rows))
+ST = J("data/stadiums.json")
+rows = [[y, q["name"], q["city"], q["country"], q["opened"], q.get("architects"), q.get("capacity"), "Yes" if q.get("running_track") else "No", q.get("roof"), " ".join(q["say"]), q["source"]] for y, q in ST.items()]
+ws, a, z = sheet("Stadiums", ["Year", "Stadium", "City", "Country", "Opened", "Architects", "Capacity", "Running track", "Roof", "Lines in the script", "Source"], rows, [7, 28, 22, 16, 9, 34, 12, 10, 34, 80, 60], "Drawings: qa/stadiums/<year>.jpg. Simplified shapes, not to scale.", ("Architects", "Roof", "Lines in the script"))
+for r in range(a, z + 1): ws.cell(r, 7).number_format = "#,##0"
 res = [r for r in csv.DictReader(open(os.path.join(sys.argv[1], "results.csv"), encoding="utf8")) if r["tournament"] == "FIFA World Cup"]
 rows = [[r["date"][:4], r["date"], r["home_team"], int(r["home_score"]), int(r["away_score"]), r["away_team"], r["city"], r["country"], "Title match" if any(m["date"] == r["date"] and {m["winner"].replace("West ", ""), m["runner_up"].replace("West ", "")} == {r["home_team"], r["away_team"]} for m in F) else None] for r in res]
 ws, a, z = sheet("All World Cup matches", ["Year", "Date", "Team A", "A", "B", "Team B", "City", "Country", "Title match"], rows, [7, 12, 22, 5, 5, 22, 22, 20, 12], "Scores after extra time, shoot-outs not included. West Germany is listed as Germany. Source: martj42/international_results (CC0)."); al = (a, z)
@@ -77,12 +81,12 @@ items = [("Title matches (22 finals + the 1950 decider)", f"=COUNTA(Finals!A{fin
  ("Decided on penalties", f"=COUNTA(Finals!Q{fin[0]}:Q{fin[1]})", None, "Sheet Shoot-outs"), ("Goals in title matches", f"=SUM(Finals!L{fin[0]}:M{fin[1]})", None, "Shoot-out kicks not counted"),
  ("Goals listed one by one (must be equal)", f"=COUNTA(Goals!A{gol[0]}:A{gol[1]})", None, "Sheet Goals"), ("Yellow cards", f'=COUNTIF(Cards!F{car[0]}:F{car[1]},"*ellow*")', None, "Second yellows included"), ("Players sent off", f'=COUNTIF(Cards!F{car[0]}:F{car[1]},"*red*")', None, "Sheet Cards"),
  ("All World Cup matches", f"=COUNTA('All World Cup matches'!A{al[0]}:A{al[1]})", "#,##0", "Every match of every edition"), ("Scripts written", f"=COUNTA('Titles and scripts'!A{tit[0]}:A{tit[1]})", None, "matches/<year>/script.md"), ("Total script length (hours:minutes)", f"=SUM('Titles and scripts'!F{tit[0]}:F{tit[1]})", "[h]:mm", "All 23 videos"),
- ("Shortest script", f"=MIN('Titles and scripts'!F{tit[0]}:F{tit[1]})", "[mm]:ss", ""), ("Longest script", f"=MAX('Titles and scripts'!F{tit[0]}:F{tit[1]})", "[mm]:ss", ""), ("Kits still to confirm on a match photo", f'=COUNTIF(Kits!F{kr[0]}:F{kr[1]},"check")+COUNTIF(Kits!F{kr[0]}:F{kr[1]},"partial")', None, "Sheet Kits, status check or partial")]
+ ("Shortest script", f"=MIN('Titles and scripts'!F{tit[0]}:F{tit[1]})", "[mm]:ss", ""), ("Longest script", f"=MAX('Titles and scripts'!F{tit[0]}:F{tit[1]})", "[mm]:ss", ""), ("Matches drawn with traditional kits", f'=COUNTIF(Kits!F{kr[0]}:F{kr[1]},"traditional")', None, "Sheet Kits, status traditional")]
 for i, (n, f, nf, d) in enumerate(items, 5):
     for c, v in zip("BCD", (n, f, d)): ov[f"{c}{i}"] = v; ov[f"{c}{i}"].font = Font(name=A, size=11, bold=c == "C"); ov[f"{c}{i}"].border = Border(bottom=thin)
     ov[f"C{i}"].alignment = Alignment(horizontal="right"); ov[f"D{i}"].font = Font(name=A, size=10, color="555555")
     if nf: ov[f"C{i}"].number_format = nf
 notes = ["The data follows the match records in the Sources sheet. The passing between recorded moments is simulated and marked in the scripts.", "Where two sources differ by a minute, the script uses the dataset minute. Differences are noted in the Caution column.",
- "Minutes marked estimated: the record gives only the half or the order of events.", "Before filming a match, confirm any kit that is not sourced with a photo of that match."]
+ "Minutes marked estimated: the record gives only the half or the order of events.", "Kits without a source for the match itself use the country's traditional kit."]
 for i, n in enumerate(notes, 5 + len(items) + 1): ov[f"B{i}"] = n; ov[f"B{i}"].font = Font(name=A, size=10); ov.merge_cells(f"B{i}:D{i}"); ov[f"B{i}"].alignment = Alignment(wrap_text=True)
 wb.save(f"{ROOT}/data/world_cup_finals.xlsx"); print("saved")

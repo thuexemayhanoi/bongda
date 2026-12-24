@@ -1,6 +1,6 @@
 # Brazil vs Italy: Romario Meets Baggio in the Heat | World Cup Final 1994
 
-Video 25:52 · Rose Bowl, Pasadena, United States · 1994-07-17 · kick-off 12:30 · referee Sandor Puhl (Hungary)
+Video 25:58 · Rose Bowl, Pasadena, United States · 1994-07-17 · kick-off 12:30 · referee Sandor Puhl (Hungary)
 
 Thumbnail text: **CALIFORNIA HEAT**
 
@@ -11,378 +11,351 @@ Voice 1 = main commentary, voice 2 = second voice. (~) = simulated linking play,
 `00:01` **1** Two countries, three World Cups each. One of them leaves with a fourth.  
 `00:05` **2** It is midday in California, in the middle of July. This will be decided by legs as much as by feet.  
 `00:11` **1** Welcome to Pasadena, United States, and to the Rose Bowl. It is Sunday, the seventeenth of July, nineteen ninety-four.  
-`00:19` **1** Kick-off is at half past twelve, local time. The official attendance is ninety-four thousand, one hundred and ninety-four.  
-`00:26` **2** Bright sun, no roof, and nowhere to hide from it.  
-`00:29` **1** Brazil have Romario and Bebeto. Italy have Roberto Baggio, who has dragged them here almost alone, and he is not fully fit. And Franco Baresi starts, three weeks after a knee operation.  
-`00:41` **1** Brazil against Italy. Let us meet the teams.  
-`00:44` **1** Brazil first. The coach is Carlos Alberto Parreira.  
-`00:47` **1** In goal, number one, Taffarel.  
-`00:49` **1** In defence, two, Jorginho. Thirteen, Aldair. Fifteen, Marcio Santos. Six, Branco.  
-`00:55` **1** In midfield, five, Mauro Silva. Eight, the captain, Dunga. Seventeen, Mazinho. Nine, Zinho.  
-`01:00` **1** Up front, seven, Bebeto. Eleven, Romario.  
-`01:03` **2** So that is a four four two for Brazil.  
-`01:06` **1** Italy, coached by Arrigo Sacchi.  
-`01:08` **1** In goal, number one, Pagliuca.  
-`01:11` **1** In defence, eight, Mussi. Six, the captain, Baresi. Five, Maldini. Three, Benarrivo.  
-`01:16` **1** In midfield, fourteen, Berti. Thirteen, Dino Baggio. Eleven, Albertini. Sixteen, Donadoni.  
-`01:22` **1** Up front, ten, Roberto Baggio. Nineteen, Massaro.  
-`01:25` **2** So that is a four four two for Italy.  
-`01:28` **1** The referee is Sandor Puhl, from Hungary.  
-`01:30` **1** The captains shake hands, the whistle goes to his lips, and here we go.  
+`00:19` **1** The Rose Bowl opened in nineteen twenty-two. One big open bowl, with no roof and no shade.  
+`00:24` **1** Kick-off is at half past twelve, local time. The official attendance is ninety-four thousand, one hundred and ninety-four.  
+`00:32` **2** Bright sun, no roof, and nowhere to hide from it.  
+`00:35` **1** Brazil have Romario and Bebeto. Italy have Roberto Baggio, who has dragged them here almost alone, and he is not fully fit. And Franco Baresi starts, three weeks after a knee operation.  
+`00:46` **1** Brazil against Italy. Let us meet the teams.  
+`00:49` **1** Brazil first. The coach is Carlos Alberto Parreira.  
+`00:53` **1** In goal, number one, Taffarel.  
+`00:55` **1** In defence, two, Jorginho. Thirteen, Aldair. Fifteen, Marcio Santos. Six, Branco.  
+`01:00` **1** In midfield, five, Mauro Silva. Eight, the captain, Dunga. Seventeen, Mazinho. Nine, Zinho.  
+`01:06` **1** Up front, seven, Bebeto. Eleven, Romario.  
+`01:09` **2** So that is a four four two for Brazil.  
+`01:12` **1** Italy, coached by Arrigo Sacchi.  
+`01:14` **1** In goal, number one, Pagliuca.  
+`01:16` **1** In defence, eight, Mussi. Six, the captain, Baresi. Five, Maldini. Three, Benarrivo.  
+`01:22` **1** In midfield, fourteen, Berti. Thirteen, Dino Baggio. Eleven, Albertini. Sixteen, Donadoni.  
+`01:27` **1** Up front, ten, Roberto Baggio. Nineteen, Massaro.  
+`01:31` **2** So that is a four four two for Italy.  
+`01:33` **1** Brazil are in yellow shirts.  
+`01:35` **1** Italy are in blue shirts.  
+`01:37` **1** The referee is Sandor Puhl, from Hungary.  
+`01:40` **1** He looks left, he looks right, he blows. We have started.  
 
 ## First half
 
-`01:38` **1** (~) Three passes, four passes, and Italy are moving up.  
-`01:42` **1** (~) Dino Baggio goes himself, he has a lot of grass in front of him.  
-`01:46` **1** (~) He is crowded out. Three of them round him.  
-`01:52` **1** (~) A clever little pass inside, and Bebeto is moving.  
-`01:55` **1** (~) Romario down the line now, at full pace.  
-`01:58` **1** (~) Cut out by Benarrivo, who has had a very tidy game so far.  
-`02:04` **1** (~) Massaro and Roberto Baggio, side by side, both asking for it.  
-`02:08` **1** (~) He finds Massaro, with his back to goal.  
-`02:11` **1** (~) A yard too heavy, and the chance to attack is gone.  
-`02:16` **1** Mazinho goes into the book. Yellow card, number seventeen, Brazil.  
-`02:20` **2** A foul on Berti, and we have hardly started.  
-`02:26` **1** (~) Taffarel rolls it out to Jorginho.  
-`02:29` **1** (~) Romario holds it up, waits for help.  
-`02:31` **1** (~) Italy have everybody back. There is no way in.  
-`02:34` **2** The heat is doing as much marking as the defenders.  
-`02:40` **1** (~) Massaro checks back onto his other foot.  
-`02:43` **1** (~) Roberto Baggio spins away from Aldair.  
-`02:45` **1** (~) Out for a throw.  
-`02:49` **2** It is so hot down there. Every stoppage, they run for water.  
-`02:53` **1** (~) Brazil start again from the back, with Aldair.  
-`02:56` **1** (~) Not this time. Donadoni gets back in time.  
-`03:01` **1** (~) Baresi looks up, and he has options.  
-`03:03` **1** (~) Now the pace goes up. Albertini, Roberto Baggio, Albertini again.  
-`03:08` **1** (~) Too long. That runs through to the goalkeeper.  
-`03:14` **2** Zinho is pointing where he wants it. He is the boss in there.  
-`03:18` **1** (~) Brazil have it, and Zinho wants it to feet.  
-`03:21` **1** (~) Maldini gets a foot in. Good defending.  
-`03:25` **2** Roberto Baggio is not getting much service. He may have to come and find it.  
-`03:29` **1** (~) Benarrivo, on the ball, inside his own half.  
-`03:32` **1** (~) Dunga was there again. He is everywhere.  
-`03:37` **2** Italy do not mind this at all.  
-`03:44` **1** Dunga crosses, Romario heads it!  
-`03:46` **1** Straight at Pagliuca.  
-`03:50` **1** (~) Brazil win it in midfield, Mazinho with a good strong tackle.  
-`03:54` **1** (~) Mazinho drives forward with it.  
-`03:57` **1** (~) And Maldini says no thanks, and thumps it upfield.  
-`04:00` **2** Romario is asking questions. Maldini does not have all the answers.  
-`04:06` **1** (~) Dino Baggio, still Dino Baggio, he will not let go of it.  
-`04:10` **1** (~) A lovely touch from Roberto Baggio, and he is facing goal.  
-`04:14` **1** (~) It comes to nothing, but you can feel them growing.  
-`04:24` **1** Romario slides in Bebeto. Shoot!  
-`04:26` **1** He crosses it instead, and Maldini gets it away.  
-`04:29` **2** Too kind. In front of goal you have to be selfish.  
-`04:35` **2** You do not envy Puhl today. Every decision, half the ground hates him.  
-`04:43` **1** Massaro! He has gone past two! He is through!  
-`04:46` **1** Taffarel saves! The best chance so far!  
-`04:53` **2** There is a long way to go, and you can see that nobody wants to rush.  
-`04:59` **2** Neither side has really taken hold of it.  
-`05:06` **1** A change for Brazil. Number fourteen, Cafu, comes on for Jorginho.  
-`05:14` **1** (~) Zinho to Mauro Silva, and out to the wing.  
-`05:16` **1** (~) Wide now, to Bebeto, and he has got room.  
-`05:19` **1** (~) Italy win it, and now it is their turn.  
-`05:24` **1** (~) Maldini chests it down and plays it simple.  
-`05:27` **1** (~) Roberto Baggio pulls out to the left, and Branco has to follow.  
-`05:31` **1** (~) It is cleared, but only as far as the halfway line.  
-`05:35` **2** It is still finely balanced.  
-`05:39` **1** (~) Cafu heads it down to Dunga.  
-`05:41` **1** (~) Dunga looks for the gap. Is there one?  
-`05:43` **1** (~) The defenders squeeze up, and there is nowhere to go.  
-`05:47` **2** Simple football is the hardest football. Mazinho makes it look easy.  
-`05:53` **2** Nobody wants to make the first mistake.  
-`05:56` **1** (~) Dino Baggio drops deep to collect it.  
-`05:59` **1** (~) It comes to Roberto Baggio, number ten, and he has a man to beat.  
-`06:03` **1** (~) Marcio Santos slides, and he takes the ball, cleanly.  
-`06:09` **2** Maldini against Bebeto. I could watch that all day.  
-`06:13` **1** (~) Loose ball, and it is Mazinho who gets there.  
-`06:16` **1** (~) He cannot find a way through, and Brazil turn round and start again.  
-`06:22` **1** (~) A long throw from Pagliuca, and Albertini is on to it.  
-`06:25` **1** (~) Albertini plays it round the corner to Massaro.  
-`06:28` **1** (~) And Zinho tracks back to win it.  
-`06:36` **1** Baggio has scored five of Italy's last six goals. Think about that.  
-`06:43` **1** (~) Now Brazil build, through Dunga.  
-`06:46` **1** (~) Bebeto drifts inside and nobody goes with him.  
-`06:49` **1** (~) Maldini is strong, and he shepherds it out.  
-`06:53` **2** Aldair has read everything so far. It is like he has seen the script.  
-`06:59` **2** I love that. Head up, no panic, right pass.  
-`07:03` **2** Good pressing. Three men, one ball, and nowhere to turn.  
-`07:07` **1** (~) Maldini plays it short to Donadoni.  
-`07:09` **1** (~) Mazinho nicks it off his toe.  
-`07:13` **2** You want Romario running at people, not standing with his back to goal.  
-`07:20` **2** Taffarel is shouting at his defenders. I think I know what he is saying.  
-`07:26` **1** A change for Italy. Number two, Apolloni, comes on for Mussi.  
-`07:33` **1** (~) On the ball now, Marcio Santos, number fifteen, in no hurry.  
-`07:37` **1** (~) He runs into a crowd of Italian shirts.  
-`07:40` **2** It is a game of small spaces now.  
-`07:45` **1** (~) Back to Albertini, and he tries the other side.  
-`07:48` **1** (~) Roberto Baggio comes short, lays it off to Donadoni.  
-`07:52` **1** (~) But Aldair reads it and steps in.  
-`07:57` **1** (~) Branco brings it out of defence for Brazil.  
-`08:00` **1** (~) The pass is behind him, and the move breaks down.  
-`08:03` **2** Puhl is letting the game flow, and I like that.  
-`08:08` **2** That is a tired pass. They all count, though, tired or not.  
-`08:12` **1** (~) Won back by Albertini, and Italy can go again.  
-`08:15` **1** (~) Cafu heads it away.  
-`08:19` **2** I would try one from distance, just to make the goalkeeper think.  
-`08:26` **1** The referee reaches for his pocket. It is yellow, for Apolloni, number two, Italy.  
-`08:31` **2** He brought down Romario.  
-`08:36` **1** Albertini goes into the book. Yellow card, number eleven, Italy.  
-`08:40` **2** He would not go back the full distance at the free kick.  
-`08:47` **2** There is a little bit of needle between Bebeto and Maldini. Nothing serious. Yet.  
-`08:53` **1** Branco, the free kick. He hits these like a truck.  
-`08:56` **1** Pagliuca is behind it.  
-`09:02` **1** (~) Aldair carries it over the halfway line, and nobody stops him.  
-`09:06` **1** (~) Ball over the top for Romario.  
-`09:08` **1** (~) That is over-hit, and he puts up a hand to say sorry.  
-`09:12` **2** Carlos Alberto Parreira has picked this team to attack. So attack.  
-`09:18` **2** The midfield is where this will be decided. It usually is.  
-`09:26` **1** The whistle goes for half-time. Brazil nil, Italy nil.  
-`09:30` **2** No goals, and the shade is the most popular place in the stadium.  
-`09:35` **1** The teams are back out. Second half.  
+`01:48` **1** (~) Mussi carries it over the halfway line, and nobody stops him.  
+`01:52` **1** (~) It is a little bit in front of Roberto Baggio, and a little bit is enough.  
+`01:56` **2** When Berti has it, everybody else starts to run. That tells you something.  
+`02:03` **1** (~) A clever little pass inside, and Romario is moving.  
+`02:06` **1** (~) One pass too many from Brazil.  
+`02:09` **2** Berti is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.  
+`02:16` **2** Donadoni has had plenty of the ball already. That is a good sign for Italy.  
+`02:25` **1** The referee reaches for his pocket. It is yellow, for Mazinho, number seventeen, Brazil.  
+`02:31` **2** A foul on Berti, and we have hardly started.  
+`02:37` **1** (~) Italy squeeze up, and Mussi wins it near the halfway line.  
+`02:41` **1** (~) Dino Baggio goes himself, he has a lot of grass in front of him.  
+`02:45` **1** (~) Taken off him by Mauro Silva, and Italy are caught upfield.  
+`02:49` **2** Italy have started on the front foot.  
+`02:54` **1** (~) Romario pulls out to the left, and Benarrivo has to follow.  
+`02:58` **1** (~) It drops to Benarrivo, and he puts his foot through it.  
+`03:01` **2** In the seat of Arrigo Sacchi, I would be quite pleased with that shape.  
+`03:08` **1** (~) Mazinho and Donadoni both go, and Donadoni comes out with it.  
+`03:12` **1** (~) Still Italy. Berti to Roberto Baggio, and back.  
+`03:15` **1** (~) Aldair is strong, and he shepherds it out.  
+`03:19` **2** The heat is doing as much marking as the defenders.  
+`03:25` **2** The last time these two met at a World Cup was in nineteen eighty-two. Italy won it by three goals to two.  
+`03:34` **2** They talk about forwards all week. It is the Italian midfield doing the work.  
+`03:39` **1** (~) Branco stretches, reaches it, and keeps it in.  
+`03:42` **1** (~) Italy win it, and now it is their turn.  
+`03:46` **2** Massaro is pulling them all over the place, and somebody should use it.  
+`03:53` **1** Dunga crosses, Romario heads it!  
+`03:55` **1** Straight at Pagliuca.  
+`04:01` **1** (~) It breaks to Berti, and he is off.  
+`04:03` **1** (~) Albertini lifts it over Zinho, and Massaro is after it.  
+`04:07` **1** (~) Zinho nicks it off his toe.  
+`04:09` **2** It is so hot down there. You run once, and you think twice about running again.  
+`04:15` **1** (~) Taffarel, to Marcio Santos, to Mazinho. Easy.  
+`04:18` **1** (~) There is space behind Benarrivo, and Bebeto has smelled it.  
+`04:22` **1** (~) Benarrivo makes himself big, and Brazil have to go back.  
+`04:26` **2** In this sun, let the ball do the running.  
+`04:33` **1** Romario slides in Bebeto. Shoot!  
+`04:35` **1** He crosses it instead, and Maldini gets it away.  
+`04:38` **2** Too kind. In front of goal you have to be selfish.  
+`04:45` **2** If you let Dino Baggio turn, you are running backwards.  
+`04:52` **1** Massaro! He has gone past two! He is through!  
+`04:55` **1** Taffarel saves! The best chance so far!  
+`05:01` **2** Brazil do not mind this at all.  
+`05:06` **2** Jorginho is giving Roberto Baggio two metres. I would not give him one.  
+`05:15` **1** This place is famous for college football, the American kind. Today the ball is round.  
+`05:22` **1** A change for Brazil. Number fourteen, Cafu, comes on for Jorginho.  
+`05:29` **1** (~) Berti drops deep to collect it.  
+`05:31` **1** (~) Roberto Baggio takes it on the half turn.  
+`05:34` **1** (~) Cafu is not a man to get past twice.  
+`05:39` **1** (~) Aldair, on the ball, inside his own half.  
+`05:41` **1** (~) Here is Romario, coming in off the wing.  
+`05:44` **1** (~) Bebeto is on his own in there, and three Italian shirts come away with it.  
+`05:49` **2** All those forwards, and still nothing.  
+`05:53` **2** Mussi and Baresi have hardly put a foot wrong.  
+`05:57` **2** You lose kilos in heat like this. Kilos.  
+`06:02` **2** Italy are getting closer together. It helps.  
+`06:07` **1** (~) Berti plays it round the corner to Roberto Baggio.  
+`06:11` **1** (~) It bounces up off his shin, and Dunga is on it.  
+`06:14` **2** The Rose Bowl. If you play here on a day like this, you tell your grandchildren.  
+`06:25` **2** Sweden were the last team to try to stop Brazil. They lost by one goal to nil.  
+`06:32` **1** (~) Taffarel drops it on the toe of Zinho. Lovely.  
+`06:35` **1** (~) It comes to Bebeto, number seven, and he has a man to beat.  
+`06:39` **1** (~) Well held up by Benarrivo, until his friends arrive.  
+`06:45` **1** Baggio has scored five of Italy's last six goals. Think about that.  
+`06:52` **1** (~) Albertini carries it at Dunga, straight at him.  
+`06:55` **1** (~) Cut out by Cafu, who has had a very tidy game so far.  
+`06:59` **2** Pagliuca is a long way off his line. I hope he knows what he is doing.  
+`07:04` **2** I would try one from distance, just to make the goalkeeper think.  
+`07:10` **1** (~) Zinho comes all the way back to get it.  
+`07:13` **1** (~) And that is the end of that. Maldini, up and away.  
+`07:16` **2** It is not that they are playing badly. The defenders are playing well.  
+`07:22` **2** Brazil defend as if every ball is the last one.  
+`07:27` **2** You need one player who is not nervous. For Italy it is Albertini.  
+`07:35` **1** A change for Italy. Number two, Apolloni, comes on for Mussi.  
+`07:43` **1** (~) Roberto Baggio leaves it for Massaro. They did not even look at each other.  
+`07:47` **1** (~) Cafu slides, and he takes the ball, cleanly.  
+`07:50` **2** When Italy lose it, count how many run back. That is the real test.  
+`07:57` **2** There, see that? Dino Baggio lets him have the ball and takes away the pass.  
+`08:05` **1** (~) Dunga turns on the ball, that is nicely done.  
+`08:08` **1** (~) Quick, quick, quick. Dunga, Bebeto, Romario.  
+`08:11` **1** (~) Apolloni heads it away.  
+`08:15` **1** Italy lost their first match here, to the Republic of Ireland, by one goal to nil. And look where they are now.  
+`08:25` **2** Bebeto is on his own up there. He looks lonely.  
+`08:28` **1** (~) A long throw from Pagliuca, and Albertini is on to it.  
+`08:31` **1** (~) That is where Roberto Baggio wanted it a second ago.  
+`08:35` **1** The referee reaches for his pocket. It is yellow, for Apolloni, number two, Italy.  
+`08:40` **2** He brought down Romario.  
+`08:45` **1** Yellow card for Albertini, number eleven, Italy.  
+`08:49` **2** He would not go back the full distance at the free kick.  
+`08:55` **2** Look at the shape of Italy. Two lines, very close together.  
+`09:02` **1** Branco, the free kick. He hits these like a truck.  
+`09:05` **1** Pagliuca is behind it.  
+`09:09` **2** Albertini wins it, gives it, and goes to win it again. That is his whole job.  
+`09:14` **1** (~) Italy drop off, so Marcio Santos can bring it forward.  
+`09:18` **1** (~) Romario looks up, and there is nobody in the middle.  
+`09:24` **1** (~) Massaro stops, and starts, and he is half a yard clear.  
+`09:27` **1** (~) Branco gets up early, and gets it away.  
+`09:30` **2** A good defender makes you do what he wants. Branco is doing that.  
+`09:35` **1** Half-time. A chance to breathe. Brazil nil, Italy nil.  
+`09:39` **2** No goals, and the shade is the most popular place in the stadium.  
+`09:44` **1** Everybody ready? Second half.  
 
 ## Second half
 
-`09:40` **1** (~) Pagliuca takes his time, then finds Baresi.  
-`09:43` **1** (~) Marcio Santos stays on his feet, and that is why he wins it.  
-`09:47` **2** Every tackle gets a cheer now.  
-`09:52` **1** (~) A simple ball from Marcio Santos into Mazinho.  
-`09:55` **1** (~) The ball skids away from him and out of play.  
-`09:58` **2** You learn a lot about a player when he does not have the ball. Look at Berti working.  
-`10:06` **1** (~) One-two between Albertini and Massaro.  
-`10:08` **1** (~) And there is Massaro, number nineteen, on the move.  
-`10:12` **1** (~) He waits too long, and Aldair closes the door.  
-`10:17` **2** They need one pass, just one, between those two defenders.  
-`10:22` **1** (~) Here come Brazil. Dunga leads them out.  
-`10:25` **1** (~) Romario takes on Maldini.  
-`10:27` **1** (~) Good idea. The pass was not as good as the idea.  
-`10:30` **2** Brazil have found a rhythm here.  
-`10:34` **2** Mazinho is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.  
-`10:41` **2** Nice and calm from Pagliuca. A nervous goalkeeper makes a nervous defence.  
-`10:46` **1** Cafu fires it across!  
-`10:48` **1** All the way across the face of the goal, and nobody there.  
-`10:56` **1** (~) Pagliuca goes long this time, looking for Roberto Baggio.  
-`10:59` **1** (~) He is crowded out. Three of them round him.  
-`11:02` **2** They are doubling up on Massaro every time he gets it. That is respect.  
-`11:08` **2** They are going to have to go round Italy, because they are not going through them.  
-`11:15` **1** (~) Mazinho and Mauro Silva, the two of them, passing it round Albertini.  
-`11:20` **1** (~) He slides it into Bebeto, between the lines.  
-`11:23` **1** (~) It comes to nothing, but you can feel them growing.  
-`11:28` **1** (~) Italy keep it. Maldini, Dino Baggio, back to Maldini.  
-`11:31` **1** (~) Dino Baggio floats one forward.  
-`11:33` **1** (~) And Marcio Santos says no thanks, and thumps it upfield.  
-`11:38` **2** Roberto Baggio is on his own up there. He looks lonely.  
-`11:42` **1** (~) Dunga, number eight, wants it, and he gets it.  
-`11:45` **1** (~) Maldini gets a foot in. Good defending.  
-`11:49` **1** (~) Quick feet from Massaro, he skips past Dunga.  
-`11:53` **1** (~) Dino Baggio switches it, all the way across the pitch.  
-`11:56` **1** (~) Brazil have everybody back. There is no way in.  
-`12:01` **1** (~) Brazil on the ball. Zinho is the one who makes them tick.  
-`12:05` **1** (~) He finds Bebeto, with his back to goal.  
-`12:08` **1** (~) Cut out by Benarrivo, who has had a very tidy game so far.  
-`12:14` **2** Puhl has a word with both captains. Calm down, he says.  
-`12:18` **1** (~) A throw-in to Italy, taken quickly by Benarrivo.  
-`12:21` **1** (~) Not this time. Mazinho gets back in time.  
-`12:26` **1** Roberto Baggio is running at them!  
-`12:28` **1** Marcio Santos gets a foot in! Superb tackle!  
-`12:34` **2** Mazinho has hardly wasted a ball.  
-`12:36` **1** (~) Dunga asks for it, and Cafu gives it to him.  
-`12:39` **1** (~) A yard too heavy, and the chance to attack is gone.  
-`12:44` **1** (~) Albertini turns on the ball, that is nicely done.  
-`12:47` **1** (~) Massaro holds it up, waits for help.  
-`12:50` **1** (~) Zinho was there again. He is everywhere.  
-`12:55` **1** (~) Albertini gives it away, straight to Mazinho.  
-`12:58` **1** (~) Too long. That runs through to the goalkeeper.  
-`13:01` **2** Arrigo Sacchi will be happy with that shape. It is exactly what he wanted.  
-`13:07` **1** (~) Maldini steps in front of Romario and takes it off him.  
-`13:11` **1** (~) Roberto Baggio pulls out to the left, and Branco has to follow.  
-`13:15` **1** (~) Out for a throw.  
-`13:16` **2** It is all very neat. Now somebody has to be brave.  
-`13:21` **1** (~) Cafu to Marcio Santos, no hurry at all.  
-`13:24` **1** (~) Zinho, still Zinho, he will not let go of it.  
-`13:27` **1** (~) The defenders squeeze up, and there is nowhere to go.  
-`13:30` **2** The distances are too big. Zinho and Romario are in different postcodes.  
-`13:37` **1** (~) Dino Baggio picks it up in the centre circle.  
-`13:40` **1** (~) Massaro checks back onto his other foot.  
-`13:43` **1** (~) He cannot find a way through, and Italy turn round and start again.  
-`13:48` **1** (~) Zinho drops deep to collect it.  
-`13:51` **1** (~) It is cleared, but only as far as the halfway line.  
-`13:54` **2** Romario has gone quiet. That worries me more than when he is loud.  
-`14:00` **1** (~) Wide now, to Roberto Baggio, and he has got room.  
-`14:04` **1** (~) Roberto Baggio down the line now, at full pace.  
-`14:07` **1** (~) And Zinho tracks back to win it.  
-`14:11` **1** (~) Cafu, on the ball, inside his own half.  
-`14:14` **1** (~) Mauro Silva goes himself, he has a lot of grass in front of him.  
-`14:18` **1** (~) Apolloni slides, and he takes the ball, cleanly.  
-`14:21` **2** Legs are heavy, and the pitch looks twice as big.  
-`14:27` **2** Nobody wants to be the man who makes the mistake.  
-`14:36` **1** Mauro Silva, from a long way out!  
-`14:38` **1** Through his hands! Onto the post! And back to him!  
-`14:42` **2** Pagliuca is kissing the post! He is actually kissing it! I would buy it dinner.  
-`14:49` **1** (~) Loose ball, and it is Berti who gets there.  
-`14:52` **1** (~) Now the pace goes up. Dino Baggio, Massaro, Dino Baggio again.  
-`14:56` **1** (~) Mazinho nicks it off his toe.  
-`14:59` **2** You have to move the ball quicker than that at this level.  
-`15:05` **1** (~) A long throw from Taffarel, and Mauro Silva is on to it.  
-`15:09` **1** (~) Maldini is strong, and he shepherds it out.  
-`15:12` **2** I like how Mauro Silva always knows where he is going before the ball arrives.  
-`15:19` **1** (~) Pagliuca rolls it out to Apolloni.  
-`15:21` **1** (~) Back to Dino Baggio, and he tries the other side.  
-`15:25` **1** (~) He runs into a crowd of Brazilian shirts.  
-`15:30` **1** (~) It comes to Bebeto, number seven, and he has a man to beat.  
-`15:34` **1** (~) Zinho plays it round the corner to Bebeto.  
-`15:37` **1** (~) Italy win it, and now it is their turn.  
-`15:41` **1** (~) Baresi looks up, and he has options.  
-`15:43` **1** (~) A lovely touch from Massaro, and he is facing goal.  
-`15:47` **1** (~) But Marcio Santos reads it and steps in.  
-`15:50` **2** This is where the big players put their hand up.  
-`15:55` **1** (~) Aldair brings it out of defence for Brazil.  
-`15:58` **1** (~) Romario spins away from Baresi.  
-`16:00` **1** (~) Baresi heads it away.  
-`16:04` **1** (~) Benarrivo plays it short to Donadoni.  
-`16:06` **1** (~) The pass is behind him, and the move breaks down.  
-`16:10` **2** You can hear every shout from the bench.  
-`16:14` **1** (~) Marcio Santos carries it over the halfway line, and nobody stops him.  
-`16:18` **1** (~) That is over-hit, and he puts up a hand to say sorry.  
-`16:22` **2** I wonder what Carlos Alberto Parreira will tell them at the next break.  
-`16:28` **1** (~) Won back by Donadoni, and Italy can go again.  
-`16:31` **1** (~) A clever little pass inside, and Roberto Baggio is moving.  
-`16:38` **1** The referee reaches for his pocket. It is yellow, for Cafu, number fourteen, Brazil.  
-`16:47` **2** The Rose Bowl. If you play here on a day like this, you tell your grandchildren.  
-`16:54` **2** Puhl is close to the play every time. He has good legs, for a referee.  
-`16:58` **1** (~) Brazil start again from the back, with Marcio Santos.  
-`17:02` **1** (~) Apolloni stays on his feet, and that is why he wins it.  
-`17:08` **1** (~) Massaro comes short, lays it off to Albertini.  
-`17:11` **1** (~) And there is Massaro, number nineteen, on the move.  
-`17:14` **1** (~) The ball skids away from him and out of play.  
-`17:19` **2** Brazil are leaving a lot of room when they lose it. That is a risk.  
-`17:29` **1** The whistle goes. Ninety minutes are up. Brazil nil, Italy nil.  
-`17:33` **1** No goals in ninety minutes. We go to extra time in the heat.  
-`17:37` **2** Look at the socks. Everybody's are down.  
+`09:49` **1** (~) Marcio Santos looks up, and he has options.  
+`09:52` **1** (~) Brazil pull them left, and then hit it right, to Romario.  
+`09:55` **1** (~) Not quite the weight on it, and Apolloni says thank you.  
+`09:59` **2** They are doubling up on Romario every time he gets it. That is respect.  
+`10:05` **1** (~) Benarrivo brings it out of defence for Italy.  
+`10:08` **1** (~) Mazinho, toe first, and away.  
+`10:11` **2** Albertini saw it. Good players see it. The very good ones play it.  
+`10:17` **2** First match of this World Cup for Brazil, they beat Russia by two goals to nil.  
+`10:26` **2** You see how Bebeto looks over his shoulder? He knows where Baresi is, all the time.  
+`10:33` **1** (~) Cafu hooks it over his shoulder to Mauro Silva.  
+`10:36` **1** (~) And Benarrivo waits, waits, and takes it from him.  
+`10:40` **2** Simple football is the hardest football. Mauro Silva makes it look easy.  
+`10:46` **2** Apolloni is more of a midfielder than a defender when Italy have the ball.  
+`10:55` **1** Cafu fires it across!  
+`10:57` **1** All the way across the face of the goal, and nobody there.  
+`11:03` **1** (~) Italy break up the play, and it is Albertini who comes out with the ball.  
+`11:08` **1** (~) Straight to Mazinho. He could not believe his luck.  
+`11:11` **2** Aldair against Massaro. I could watch that all day.  
+`11:17` **1** (~) Up in the air, and Zinho gets above Dino Baggio.  
+`11:20` **1** (~) Zinho picks out Bebeto, forty metres away.  
+`11:23` **1** (~) Dino Baggio intercepts, and now Brazil have to run the other way.  
+`11:27` **2** Benarrivo would rather be anywhere else than one against one with Bebeto.  
+`11:33` **2** Italy are leaving a lot of room when they lose it. That is a risk.  
+`11:39` **2** I think Massaro is one good touch away from something.  
+`11:42` **1** (~) Italy, patient. Maldini to Pagliuca, and out again to Apolloni.  
+`11:47` **1** (~) And Mazinho tracks back to win it.  
+`11:50` **2** Mazinho against Dino Baggio. Whoever wins that one, wins the middle.  
+`11:57` **1** Italy have scored eight on the way here, and let in five.  
+`12:04` **1** (~) Mazinho floats one forward.  
+`12:06` **1** (~) Maldini leaves a leg there, just long enough.  
+`12:09` **2** Donadoni and Mazinho have run past each other about a hundred times now.  
+`12:15` **1** (~) Massaro down the line now, at full pace.  
+`12:18` **1** (~) And it will not come down for Roberto Baggio. Branco heads it clear.  
+`12:22` **2** Dino Baggio does not run much. He does not have to.  
+`12:27` **2** Brazil have width. What they do not have is somebody arriving in the middle.  
+`12:34` **1** Roberto Baggio is running at them!  
+`12:37` **1** Marcio Santos gets a foot in! Superb tackle!  
+`12:44` **2** Brazil are passing it well, but they are passing it in front of Italy, not behind them.  
+`12:51` **2** Taffarel has been a spectator for a while. That is hard as well, you go cold.  
+`12:57` **1** (~) Branco is allowed to come, so he comes.  
+`13:00` **1** (~) Bebeto waits for Mauro Silva to catch up.  
+`13:03` **1** (~) Dino Baggio blocks the pass, and it spins away to nobody.  
+`13:09` **2** Berti has hardly wasted a ball.  
+`13:14` **2** Donadoni is pointing where he wants it. He is the boss in there.  
+`13:20` **1** (~) Baresi steps in front of Bebeto and takes it off him.  
+`13:24` **1** (~) One-two between Albertini and Massaro.  
+`13:26` **1** (~) Aldair sticks to him like chewing gum, and wins it in the end.  
+`13:37` **2** Nobody has beaten Brazil at this tournament yet.  
+`13:42` **1** (~) Mazinho disguises it, and slides it to Bebeto.  
+`13:45` **1** (~) Not this time. Dino Baggio gets back in time.  
+`13:49` **2** Brazil go left, right, left, like a man looking for his keys.  
+`13:54` **1** (~) Quick feet from Massaro, he skips past Mazinho.  
+`13:57` **1** (~) Branco does the simple thing, and does it well.  
+`14:00` **2** A match like this one, Puhl needs good legs and a thick skin.  
+`14:07` **1** (~) Brazil have numbers back, and Branco starts them off.  
+`14:10` **1** (~) Romario cushions it, first time, to Mauro Silva.  
+`14:14` **1** (~) Italy shut the gate, with Donadoni the last man through it.  
+`14:17` **2** It only needs one. One bounce, one slip, one good idea.  
+`14:23` **2** Dino Baggio is still running. I do not know where he gets it from.  
+`14:27` **1** (~) Bebeto closes him down, but Apolloni is out the other side.  
+`14:31` **1** (~) A touch from Aldair, and the danger is over.  
+`14:36` **2** If you have a trick left, now is the time.  
+`14:44` **1** Mauro Silva, from a long way out!  
+`14:47` **1** Through his hands! Onto the post! And back to him!  
+`14:50` **2** Pagliuca is kissing the post! He is actually kissing it! I would buy it dinner.  
+`14:59` **2** Taffarel has kept them out up to now. He will be counting the minutes.  
+`15:07` **1** To get here, Italy had to go past Bulgaria. They did it by two goals to one.  
+`15:14` **2** Do you stick or do you twist? I would not like to choose.  
+`15:20` **1** (~) Taffarel rolls it out to Aldair.  
+`15:22` **1** (~) Mauro Silva threads it between two of them.  
+`15:25` **1** (~) Smothered. Donadoni and Benarrivo, one on each side.  
+`15:29` **2** Brazil play as if they have all afternoon to find the gap.  
+`15:35` **1** (~) Nice idea. Massaro lets it run through his legs for Roberto Baggio.  
+`15:40` **1** (~) Roberto Baggio lets it run too far, and Marcio Santos mops up.  
+`15:44` **2** You can feel it. One goal wins this now.  
+`15:47` **2** You do not envy Puhl. Every decision, half the ground disagrees.  
+`15:54` **1** (~) Aldair to Branco, no hurry at all.  
+`15:56` **1** (~) Bebeto has stayed out wide, and now he gets it.  
+`15:59` **1** (~) Maldini gets his body in the way, and that is that.  
+`16:05` **1** (~) Loose ball, and it is Berti who gets there.  
+`16:08` **1** (~) Zinho slides across and pinches it.  
+`16:10` **2** Roberto Baggio and Massaro are too close together. One man can mark them both.  
+`16:17` **1** (~) Dunga speeds it all up.  
+`16:18` **1** (~) Dunga steps over it, and Romario is behind him.  
+`16:22` **1** (~) Apolloni keeps showing him the outside, and in the end there is no pitch left.  
+`16:27` **2** Donadoni is walking a thin line there. One bad step and Zinho is gone.  
+`16:33` **1** (~) Berti picks it up in the centre circle.  
+`16:36` **1** (~) He cannot find a way through, and Italy turn round and start again.  
+`16:41` **2** Italy have found a rhythm here.  
+`16:47` **2** In the quarter-final it was the Netherlands, and Brazil won it by three goals to two.  
+`16:53` **1** Cafu goes into the book. Yellow card, number fourteen, Brazil.  
+`17:00` **1** (~) Brazil again. Mauro Silva has it.  
+`17:03` **1** (~) Brazil have got Italy running towards their own goal.  
+`17:06` **1** (~) Almost. Albertini got the very end of his boot to it.  
+`17:11` **1** (~) Maldini, number five, on the ball for Italy.  
+`17:14` **1** (~) And Cafu says no thanks, and thumps it upfield.  
+`17:18` **2** Brazil are happy to sit and wait. It takes patience to break that down.  
+`17:23` **1** (~) Taffarel throws it, flat and quick, to Marcio Santos.  
+`17:27` **1** (~) Too close to Maldini, and he does not need asking twice.  
+`17:30` **2** This is where the big players put their hand up.  
+`17:37` **1** The whistle goes. Ninety minutes are up. Brazil nil, Italy nil.  
+`17:41` **1** No goals in ninety minutes. We go to extra time in the heat.  
+`17:45` **2** Look at the socks. Everybody's are down.  
 
 ## Extra time, first half
 
-`17:44` **2** One good run, that is all it needs. Somebody has to make it.  
-`17:48` **1** (~) Now Brazil build, through Mauro Silva.  
-`17:50` **1** (~) He waits too long, and Benarrivo closes the door.  
-`17:56` **1** Pagliuca comes for a cross and he is nowhere! Bebeto looks for Romario!  
-`18:01` **1** He cannot find him!  
-`18:06` **2** This is not about tactics any more. This is about heart.  
-`18:11` **1** (~) Italy have it, and Donadoni wants it to feet.  
-`18:14` **1** (~) One-two between Donadoni and Roberto Baggio.  
-`18:17` **1** (~) Good idea. The pass was not as good as the idea.  
-`18:21` **2** Socks down, shirts out. That is what extra time looks like.  
-`18:31` **1** A change for Italy. Number seventeen, Evani, comes on for Dino Baggio.  
-`18:39` **1** (~) Brazil win it in midfield, Mauro Silva with a good strong tackle.  
-`18:43` **1** (~) Three passes, four passes, and Brazil are moving up.  
-`18:47` **1** (~) He is crowded out. Three of them round him.  
-`18:50` **2** When Mazinho has it, everybody else starts to run. That tells you something.  
-`18:58` **1** Baggio, he finds half a yard! He shoots!  
-`19:01` **1** Taffarel tips it over! That is as close as Italy have come!  
-`19:05` **2** One leg, really. Imagine what he does with two.  
-`19:11` **1** (~) Italy keep it. Baresi, Donadoni, back to Baresi.  
-`19:14` **1** (~) Donadoni to Albertini, and out to the wing.  
-`19:17` **1** (~) Branco gets a foot in. Good defending.  
-`19:20` **2** There are players with cramp all over the pitch.  
-`19:24` **1** (~) Taffarel takes his time, then finds Marcio Santos.  
-`19:28` **1** (~) Mazinho drives forward with it.  
-`19:30` **1** (~) It comes to nothing, but you can feel them growing.  
-`19:35` **1** (~) Roberto Baggio and Massaro, side by side, both asking for it.  
-`19:39` **1** (~) Massaro takes on Branco.  
-`19:41` **1** (~) Not this time. Dunga gets back in time.  
-`19:45` **1** (~) On the ball now, Aldair, number thirteen, in no hurry.  
-`19:49` **1** (~) A yard too heavy, and the chance to attack is gone.  
-`19:52` **2** Every sprint costs double now.  
-`19:57` **1** (~) Evani floats one forward.  
-`19:59` **1** (~) Massaro drifts inside and nobody goes with him.  
-`20:02` **1** (~) Too long. That runs through to the goalkeeper.  
-`20:09` **1** Zinho, inside the box!  
-`20:11` **1** Pagliuca, at his near post!  
-`20:21` **1** They change ends. No rest now, just a drink and a word. Brazil nil, Italy nil.  
+`17:51` **1** (~) Baresi heads it down to Dino Baggio.  
+`17:54` **1** (~) But Cafu reads it and steps in.  
+`17:56` **2** You do not stop Massaro with one man. You slow him down with one man, and stop him with two.  
+`18:05` **1** Pagliuca comes for a cross and he is nowhere! Bebeto looks for Romario!  
+`18:09` **1** He cannot find him!  
+`18:13` **1** (~) Mauro Silva to Mazinho, and out to the wing.  
+`18:16` **1** (~) Italy mop it up, and Apolloni walks it out.  
+`18:19` **2** Italy are narrow, very narrow. Romario should have chalk on his boots.  
+`18:25` **1** (~) Dino Baggio takes the throw himself, and gets it straight back.  
+`18:29` **1** (~) Dino Baggio drives forward with it.  
+`18:32` **1** (~) Nothing there for Italy this time.  
+`18:34` **2** Some of them are running on memory now.  
+`18:40` **1** A change for Italy. Number seventeen, Evani, comes on for Dino Baggio.  
+`18:49` **1** In the quarter-final it was Spain, and Italy won it by two goals to one.  
+`18:58` **2** Somebody on each side is already thinking about a penalty.  
+`19:07` **1** Baggio, he finds half a yard! He shoots!  
+`19:09` **1** Taffarel tips it over! That is as close as Italy have come!  
+`19:13` **2** One leg, really. Imagine what he does with two.  
+`19:20` **1** (~) Zinho and Mazinho, the two of them, passing it round Albertini.  
+`19:24` **1** (~) Mazinho switches it, all the way across the pitch.  
+`19:27` **1** (~) Italy have everybody back. There is no way in.  
+`19:30` **2** Every sprint costs double now.  
+`19:34` **1** (~) Italy start again from the back, with Maldini.  
+`19:37` **1** (~) Marcio Santos turns it back to his goalkeeper, no fuss.  
+`19:40` **2** There is a pass on there, and Donadoni has not seen it.  
+`19:45` **1** (~) Roberto Baggio chases it back to Taffarel, who plays it round him.  
+`19:49` **1** (~) Mauro Silva, still Mauro Silva, he will not let go of it.  
+`19:53` **1** (~) Romario slips just as he goes to cross it, and Italy are out of trouble.  
+`19:58` **2** At this stage every leg on that pitch hurts.  
+`20:02` **1** (~) Roberto Baggio takes three men with him, and still has it.  
+`20:06` **1** (~) Cafu gets a foot in. Good defending.  
+`20:09` **2** You do not run to the ball in extra time. You hope it comes to you.  
+`20:18` **1** Zinho, inside the box!  
+`20:19` **1** Pagliuca, at his near post!  
+`20:24` **2** You can see penalties from here, if you squint.  
+`20:30` **1** They change ends. No rest now, just a drink and a word. Brazil nil, Italy nil.  
 
 ## Extra time, second half
 
-`20:29` **2** Somebody in that defence has done his homework on Bebeto.  
-`20:37` **1** A change for Brazil at the break. Number twenty-one, Viola, comes on for Zinho.  
-`20:44` **2** The first pass forward is always the hardest one.  
-`20:49` **1** (~) Marcio Santos heads it down to Dunga.  
-`20:52` **1** (~) Mauro Silva switches it, all the way across the pitch.  
-`20:56` **1** (~) Out for a throw.  
-`21:02` **1** Cafu goes past his man on the right, across the six-yard box, Romario!  
-`21:06` **1** He has missed! From there!  
-`21:08` **2** I have seen him score that in his sleep.  
-`21:14` **1** (~) Here come Italy. Evani leads them out.  
-`21:17` **1** (~) Donadoni goes himself, he has a lot of grass in front of him.  
-`21:21` **1** (~) Branco slides, and he takes the ball, cleanly.  
-`21:25` **2** Brazil are passing it well, but they are passing it in front of Italy, not behind them.  
-`21:33` **1** (~) Romario holds it up, waits for help.  
-`21:35` **1** (~) He slides it into Bebeto, between the lines.  
-`21:38` **1** (~) Donadoni was there again. He is everywhere.  
-`21:43` **2** They are only one mistake away from a real chance.  
-`21:46` **1** (~) Albertini, number eleven, wants it, and he gets it.  
-`21:49` **1** (~) It is cleared, but only as far as the halfway line.  
-`21:55` **1** (~) A simple ball from Marcio Santos into Mazinho.  
-`21:59` **1** (~) The defenders squeeze up, and there is nowhere to go.  
-`22:02` **2** Whoever has something left will win this.  
-`22:07` **1** (~) Evani, still Evani, he will not let go of it.  
-`22:10` **1** (~) Evani looks for the gap. Is there one?  
-`22:13` **1** (~) Cut out by Marcio Santos, who has had a very tidy game so far.  
-`22:19` **1** (~) Loose ball, and it is Mazinho who gets there.  
-`22:22` **1** (~) He runs into a crowd of Italian shirts.  
-`22:25` **2** Some of them are running on memory now.  
-`22:30` **2** Look at the shape of Brazil. Two lines, very close together.  
-`22:35` **1** (~) Albertini drops deep to collect it.  
-`22:38` **1** (~) Mazinho nicks it off his toe.  
-`22:40` **2** Branco is talking all the time. You can see his arms going.  
-`22:45` **1** (~) Bebeto pulls out to the left, and Maldini has to follow.  
-`22:49` **1** (~) A lovely touch from Bebeto, and he is facing goal.  
-`22:52` **1** (~) And Albertini tracks back to win it.  
+`20:38` **2** You want Romario running at people, not standing with his back to goal.  
+`20:45` **1** A change for Brazil at the break. Number twenty-one, Viola, comes on for Zinho.  
+`20:55` **2** Brazil have scored eleven on the way here, and let in three.  
+`21:01` **2** Italy have left one side open, and I am not sure they know.  
+`21:10` **1** Cafu goes past his man on the right, across the six-yard box, Romario!  
+`21:15` **1** He has missed! From there!  
+`21:17` **2** I have seen him score that in his sleep.  
+`21:23` **2** Marcio Santos is a good size for this kind of match.  
+`21:26` **1** (~) Branco has all the time he wants, and all the pitch in front of him.  
+`21:31` **1** (~) He tries to walk it through Maldini. You do not walk it through Maldini.  
+`21:37` **2** Massaro likes it to his feet. Give it to him to his feet.  
+`21:42` **2** Twenty-two tired men, and one ball that never gets tired.  
+`21:47` **2** Look how early Evani turns his head. He has the picture before he has the ball.  
+`21:54` **2** This is not about tactics any more. This is about heart.  
+`21:59` **1** (~) Italy have it, and Albertini wants it to feet.  
+`22:02` **1** (~) It is bouncing, it is awkward, but Massaro has it under control.  
+`22:06` **1** (~) Aldair wins the header, and he wins it well.  
+`22:09` **2** Italy need more people in front of the ball.  
+`22:13` **1** (~) Won back by Dunga, and Brazil can go again.  
+`22:16` **1** (~) Romario is on his toes, waiting for this one.  
+`22:20` **1** (~) Lovely football from Brazil, with nothing at the end of it.  
+`22:26` **1** (~) Massaro backs into Cafu, and keeps it.  
+`22:28` **1** (~) Viola arrives like a train, and he gets the ball.  
+`22:32` **2** Socks down, shirts out. That is what extra time looks like.  
+`22:37` **2** Nice and calm from Taffarel. A nervous goalkeeper makes a nervous defence.  
+`22:43` **1** (~) Viola asks for it, and Aldair gives it to him.  
+`22:46` **1** (~) Bebeto comes short, lays it off to Viola.  
+`22:49` **1** (~) Italy have it now, and Donadoni is asking for calm.  
+`22:55` **2** Roberto Baggio is playing on the shoulder of Marcio Santos. Any slip, and he is in.  
 
 ## Shoot-out
 
-`22:57` **1** It is over after one hundred and twenty minutes, and it is still level. Brazil nil, Italy nil. We are going to penalties.  
-`23:05` **2** Five each. No defenders, no team-mates, nobody to pass to. Just you, the ball and the goalkeeper.  
-`23:12` **1** Italy first. Baresi is first. It is a very long walk.  
-`23:16` **1** Over the bar! He has put it over the bar!  
-`23:19` **2** Three weeks after an operation, he has run for two hours. And now this. He is on his knees.  
-`23:25` **1** Still nobody has scored.  
-`23:28` **1** Brazil. Marcio Santos takes a deep breath.  
-`23:32` **1** Saved! Pagliuca saves!  
-`23:34` **2** Low to the right, and Pagliuca went the right way. Nobody has scored yet!  
-`23:39` **1** Still nobody has scored.  
-`23:41` **1** Italy. Now Albertini.  
-`23:44` **1** Scores! No doubt about it!  
-`23:47` **2** Top corner. That is the answer after two misses.  
-`23:50` **1** Brazil nil, Italy one.  
-`23:52` **1** Brazil. Here is Romario, number eleven.  
-`23:56` **1** Goal! The goalkeeper had no chance!  
-`23:59` **2** It touched the post on the way in. He will not care.  
-`24:02` **1** One each.  
-`24:04` **1** Italy. The next man is Evani, number seventeen.  
-`24:09` **1** In it goes!  
-`24:10` **2** High and in the middle, while the goalkeeper dived.  
-`24:13` **1** Brazil one, Italy two.  
-`24:16` **1** Brazil. Branco puts the ball down, and steps back.  
-`24:21` **1** In! He makes it look easy!  
-`24:23` **2** Bottom left corner. He did not try to break the net for once.  
-`24:27` **1** Two each.  
-`24:29` **1** Italy. Massaro is next. Listen to the noise.  
-`24:33` **1** Saved! Taffarel saves!  
-`24:35` **2** Down to his left, two hands on it. That is a huge save.  
-`24:39` **1** Two each.  
-`24:40` **1** Brazil. Dunga. Everything stops.  
-`24:44` **1** That is a very good penalty!  
-`24:46` **2** The captain, into the bottom corner. Now Italy must score.  
-`24:50` **1** Brazil three, Italy two.  
-`24:53` **1** Italy. It is Roberto Baggio. He does not look at the goalkeeper.  
-`24:58` **1** Over the bar! Over the bar! Brazil have won the World Cup!  
-`25:02` **2** It is still going up. He is looking at the spot. I do not want to look at him.  
-`25:07` **1** Brazil are champions of the world for the fourth time. The first final ever settled by penalties.  
-`25:13` **2** And one man stands on the spot with his hands on his hips, looking at the grass.  
-`25:18` **1** Without Roberto Baggio, Italy would not have been here. Remember that part too.  
-`25:24` **1** In the referee's notebook, four yellow cards and no red.  
-`25:28` **1** Carlos Alberto Parreira is the coach of the champions, and Dunga is their captain.  
-`25:33` **2** The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.  
-`25:42` **1** There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.  
+`23:06` **1** It is over after one hundred and twenty minutes, and it is still level. Brazil nil, Italy nil. We are going to penalties.  
+`23:13` **2** Five each. No defenders, no team-mates, nobody to pass to. Just you, the ball and the goalkeeper.  
+`23:20` **1** Italy first. Baresi is first. It is a very long walk.  
+`23:25` **1** Over the bar! He has put it over the bar!  
+`23:28` **2** Three weeks after an operation, he has run for two hours. And now this. He is on his knees.  
+`23:34` **1** Still nobody has scored.  
+`23:37` **1** Brazil. Marcio Santos next. No hiding place out there.  
+`23:42` **1** Saved! Pagliuca saves!  
+`23:43` **2** Low to the right, and Pagliuca went the right way. Nobody has scored yet!  
+`23:48` **1** Still nobody has scored.  
+`23:51` **1** Italy. Now Albertini.  
+`23:54` **1** Scores! No doubt about it!  
+`23:56` **2** Top corner. That is the answer after two misses.  
+`23:59` **1** Brazil nil, Italy one.  
+`24:02` **1** Brazil. Here is Romario, number eleven.  
+`24:06` **1** Goal! Another one in!  
+`24:08` **2** It touched the post on the way in. He will not care.  
+`24:11` **1** One each.  
+`24:13` **1** Italy. The next man is Evani, number seventeen.  
+`24:17` **1** In it goes!  
+`24:19` **2** High and in the middle, while the goalkeeper dived.  
+`24:22` **1** Brazil one, Italy two.  
+`24:25` **1** Brazil. Branco puts the ball down, and steps back.  
+`24:29` **1** In! He makes it look easy!  
+`24:31` **2** Bottom left corner. He did not try to break the net for once.  
+`24:35` **1** Two each.  
+`24:37` **1** Italy. Massaro is next. Listen to the noise.  
+`24:42` **1** Saved! Taffarel saves!  
+`24:43` **2** Down to his left, two hands on it. That is a huge save.  
+`24:47` **1** Two each.  
+`24:49` **1** Brazil. Dunga. Everything stops.  
+`24:53` **1** That is a very good penalty!  
+`24:55` **2** The captain, into the bottom corner. Now Italy must score.  
+`24:59` **1** Brazil three, Italy two.  
+`25:01` **1** Italy. It is Roberto Baggio. The whole ground is holding its breath.  
+`25:07` **1** Over the bar! Over the bar! Brazil have won the World Cup!  
+`25:11` **2** It is still going up. He is looking at the spot. I do not want to look at him.  
+`25:16` **1** Brazil are champions of the world for the fourth time. The first final ever settled by penalties.  
+`25:22` **2** And one man stands on the spot with his hands on his hips, looking at the grass.  
+`25:27` **1** Without Roberto Baggio, Italy would not have been here. Remember that part too.  
+`25:33` **1** In the referee's notebook, four yellow cards and no red.  
+`25:37` **1** Carlos Alberto Parreira is the coach of the champions, and Dunga is their captain.  
+`25:42` **2** Every goal, every card and every change is from the match record. The passing between them is our own, stick by stick.  
+`25:49` **1** Tell us which of the twenty-three you want to see again. And thank you for watching.  

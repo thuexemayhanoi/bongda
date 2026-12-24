@@ -4,7 +4,7 @@
  "description": "Brazil against France, Stade de France, Saint-Denis, France, 12 July 1998. The whole final, minute by minute, played by stick figures.\nGoals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.",
  "fictional": false,
  "year": 1998,
- "length_s": 1143.1,
+ "length_s": 1151.2,
  "teams": [
   "Brazil",
   "France"
@@ -13,6 +13,17 @@
   "date": "1998-07-12",
   "kick_off": "21:00",
   "venue": "Stade de France",
+  "stadium": {
+   "name": "Stade de France",
+   "city": "Saint-Denis",
+   "country": "France",
+   "opened": 1998,
+   "architects": null,
+   "capacity": 80000,
+   "running_track": false,
+   "roof": "huge elliptical disc roof; hidden track",
+   "source": "https://en.wikipedia.org/wiki/Stade_de_France"
+  },
   "city": "Saint-Denis",
   "country": "France",
   "attendance": 80000,
@@ -36,53 +47,71 @@
  "periods": [
   {
    "name": "first half",
-   "start": 98.38,
-   "end": 580.06,
+   "start": 108.39,
+   "end": 589.5,
    "clock_from": 0,
    "clock_to": 47
   },
   {
    "name": "second half",
-   "start": 591.92,
-   "end": 1093.15,
+   "start": 602.5,
+   "end": 1103.83,
    "clock_from": 45,
    "clock_to": 94
   }
  ],
  "events": [
   {
-   "t": 108.38,
-   "clock_t": 108.38,
+   "t": 118.39,
+   "clock_t": 118.39,
    "type": "chance",
    "minute": "1"
   },
   {
-   "t": 138.38,
-   "clock_t": 138.38,
+   "t": 148.39,
+   "clock_t": 148.39,
    "type": "save",
    "minute": "4"
   },
   {
-   "t": 168.38,
-   "clock_t": 168.38,
+   "t": 178.39,
+   "clock_t": 178.39,
    "type": "chance",
    "minute": "7"
   },
   {
-   "t": 318.38,
-   "clock_t": 318.38,
+   "t": 198.39,
+   "clock_t": 198.39,
+   "type": "background",
+   "minute": "9"
+  },
+  {
+   "t": 268.39,
+   "clock_t": 268.39,
+   "type": "background",
+   "minute": "16"
+  },
+  {
+   "t": 328.39,
+   "clock_t": 328.39,
    "type": "save",
    "minute": "22"
   },
   {
-   "t": 328.38,
-   "clock_t": 328.38,
+   "t": 338.39,
+   "clock_t": 338.39,
    "type": "save",
    "minute": "23"
   },
   {
-   "t": 368.38,
-   "clock_t": 368.38,
+   "t": 358.39,
+   "clock_t": 358.39,
+   "type": "background",
+   "minute": "25"
+  },
+  {
+   "t": 378.39,
+   "clock_t": 378.39,
    "type": "goal",
    "minute": "27",
    "team": "FRA",
@@ -99,14 +128,20 @@
    }
   },
   {
-   "t": 408.38,
-   "clock_t": 408.38,
+   "t": 398.39,
+   "clock_t": 398.39,
+   "type": "background",
+   "minute": "29"
+  },
+  {
+   "t": 418.39,
+   "clock_t": 418.39,
    "type": "collision",
    "minute": "31"
   },
   {
-   "t": 428.58,
-   "clock_t": 428.58,
+   "t": 438.59,
+   "clock_t": 438.59,
    "type": "card",
    "minute": "33",
    "team": "BRA",
@@ -115,8 +150,14 @@
    "card": "yellow"
   },
   {
-   "t": 488.58,
-   "clock_t": 488.58,
+   "t": 488.39,
+   "clock_t": 488.39,
+   "type": "background",
+   "minute": "38"
+  },
+  {
+   "t": 498.59,
+   "clock_t": 498.59,
    "type": "card",
    "minute": "39",
    "team": "FRA",
@@ -125,14 +166,14 @@
    "card": "yellow"
   },
   {
-   "t": 528.38,
-   "clock_t": 528.38,
+   "t": 538.39,
+   "clock_t": 538.39,
    "type": "save",
    "minute": "43"
   },
   {
-   "t": 558.38,
-   "clock_t": 558.38,
+   "t": 568.39,
+   "clock_t": 568.39,
    "type": "goal",
    "minute": "45+1",
    "team": "FRA",
@@ -149,8 +190,8 @@
    }
   },
   {
-   "t": 602.22,
-   "clock_t": 602.22,
+   "t": 612.8,
+   "clock_t": 612.8,
    "type": "substitution",
    "minute": "46",
    "team": "BRA",
@@ -164,8 +205,14 @@
    ]
   },
   {
-   "t": 622.12,
-   "clock_t": 622.12,
+   "t": 632.5,
+   "clock_t": 632.5,
+   "type": "background",
+   "minute": "48"
+  },
+  {
+   "t": 637.59,
+   "clock_t": 632.7,
    "type": "card",
    "minute": "48",
    "team": "FRA",
@@ -174,20 +221,26 @@
    "card": "yellow"
   },
   {
-   "t": 661.92,
-   "clock_t": 661.92,
+   "t": 672.5,
+   "clock_t": 672.5,
    "type": "appeal",
    "minute": "52"
   },
   {
-   "t": 701.92,
-   "clock_t": 701.92,
+   "t": 692.5,
+   "clock_t": 692.5,
+   "type": "background",
+   "minute": "54"
+  },
+  {
+   "t": 712.5,
+   "clock_t": 712.5,
    "type": "save",
    "minute": "56"
   },
   {
-   "t": 710.42,
-   "clock_t": 702.12,
+   "t": 721.26,
+   "clock_t": 712.7,
    "type": "card",
    "minute": "56",
    "team": "FRA",
@@ -196,8 +249,8 @@
    "card": "yellow"
   },
   {
-   "t": 716.1,
-   "clock_t": 712.22,
+   "t": 727.64,
+   "clock_t": 722.8,
    "type": "substitution",
    "minute": "57",
    "team": "FRA",
@@ -211,14 +264,26 @@
    ]
   },
   {
-   "t": 771.92,
-   "clock_t": 771.92,
+   "t": 752.5,
+   "clock_t": 752.5,
+   "type": "background",
+   "minute": "60"
+  },
+  {
+   "t": 782.5,
+   "clock_t": 782.5,
    "type": "chance",
    "minute": "63"
   },
   {
-   "t": 802.22,
-   "clock_t": 802.22,
+   "t": 812.5,
+   "clock_t": 812.5,
+   "type": "background",
+   "minute": "66"
+  },
+  {
+   "t": 816.72,
+   "clock_t": 812.8,
    "type": "substitution",
    "minute": "66",
    "team": "FRA",
@@ -232,8 +297,8 @@
    ]
   },
   {
-   "t": 821.92,
-   "clock_t": 821.92,
+   "t": 832.5,
+   "clock_t": 832.5,
    "type": "card",
    "minute": "68",
    "team": "FRA",
@@ -242,8 +307,8 @@
    "card": "second yellow, red"
   },
   {
-   "t": 872.22,
-   "clock_t": 872.22,
+   "t": 882.8,
+   "clock_t": 882.8,
    "type": "substitution",
    "minute": "73",
    "team": "BRA",
@@ -257,8 +322,14 @@
    ]
   },
   {
-   "t": 882.22,
-   "clock_t": 882.22,
+   "t": 892.5,
+   "clock_t": 892.5,
+   "type": "background",
+   "minute": "74"
+  },
+  {
+   "t": 897.82,
+   "clock_t": 892.8,
    "type": "substitution",
    "minute": "74",
    "team": "FRA",
@@ -272,20 +343,26 @@
    ]
   },
   {
-   "t": 961.92,
-   "clock_t": 961.92,
+   "t": 952.5,
+   "clock_t": 952.5,
+   "type": "background",
+   "minute": "80"
+  },
+  {
+   "t": 972.5,
+   "clock_t": 972.5,
    "type": "chance",
    "minute": "82"
   },
   {
-   "t": 1051.92,
-   "clock_t": 1051.92,
+   "t": 1062.5,
+   "clock_t": 1062.5,
    "type": "woodwork",
    "minute": "90+1"
   },
   {
-   "t": 1071.92,
-   "clock_t": 1071.92,
+   "t": 1082.5,
+   "clock_t": 1082.5,
    "type": "goal",
    "minute": "90+3",
    "team": "FRA",
@@ -334,2311 +411,2077 @@
    "id": "l004",
    "voice": "main",
    "start": 23.48,
-   "end": 28.89,
+   "end": 29.4,
+   "text": "The Stade de France opened in January. That roof is one giant ring, and from here it seems to float.",
+   "caption": "The Stade de France opened in January. That roof is one giant ring, and from here it seems to float.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l005",
+   "voice": "main",
+   "start": 29.75,
+   "end": 35.16,
    "text": "Kick-off is at nine in the evening, local time. The official attendance is eighty thousand.",
    "caption": "Kick-off is at nine in the evening, local time. The official attendance is eighty thousand.",
    "basis": "sourced"
   },
   {
-   "id": "l005",
+   "id": "l006",
    "voice": "second",
-   "start": 29.24,
-   "end": 32.89,
+   "start": 35.51,
+   "end": 39.16,
    "text": "It is still light now, and it will be dark by the second half.",
    "caption": "It is still light now, and it will be dark by the second half.",
    "basis": "sourced"
   },
   {
-   "id": "l006",
+   "id": "l007",
    "voice": "main",
-   "start": 33.24,
-   "end": 40.98,
+   "start": 39.51,
+   "end": 47.25,
    "text": "France have never been in a final. They have the crowd, they have the best defence in the tournament, and they have Zinedine Zidane.",
    "caption": "France have never been in a final. They have the crowd, they have the best defence in the tournament, and they have Zinedine Zidane.",
    "basis": "sourced"
   },
   {
-   "id": "l007",
+   "id": "l008",
    "voice": "main",
-   "start": 41.33,
-   "end": 44.13,
+   "start": 47.6,
+   "end": 50.4,
    "text": "Brazil against France. Let us meet the teams.",
    "caption": "Brazil against France. Let us meet the teams.",
    "basis": "sourced"
   },
   {
-   "id": "l008",
+   "id": "l009",
    "voice": "main",
-   "start": 44.48,
-   "end": 47.05,
+   "start": 50.75,
+   "end": 53.32,
    "text": "Brazil first. The coach is Mario Zagallo.",
    "caption": "Brazil first. The coach is Mario Zagallo.",
    "basis": "sourced"
   },
   {
-   "id": "l009",
+   "id": "l010",
    "voice": "main",
-   "start": 47.4,
-   "end": 49.34,
+   "start": 53.67,
+   "end": 55.61,
    "text": "In goal, number one, Taffarel.",
    "caption": "In goal, number one, Taffarel.",
    "basis": "sourced"
   },
   {
-   "id": "l010",
+   "id": "l011",
    "voice": "main",
-   "start": 49.69,
-   "end": 54.42,
+   "start": 55.96,
+   "end": 60.69,
    "text": "In defence, two, Cafu. Four, Junior Baiano. Three, Aldair. Six, Roberto Carlos.",
    "caption": "In defence, two, Cafu. Four, Junior Baiano. Three, Aldair. Six, Roberto Carlos.",
    "basis": "sourced"
   },
   {
-   "id": "l011",
+   "id": "l012",
    "voice": "main",
-   "start": 54.77,
-   "end": 60.35,
+   "start": 61.04,
+   "end": 66.62,
    "text": "In midfield, five, Cesar Sampaio. Eight, the captain, Dunga. Eighteen, Leonardo. Ten, Rivaldo.",
    "caption": "In midfield, five, Cesar Sampaio. Eight, the captain, Dunga. Eighteen, Leonardo. Ten, Rivaldo.",
    "basis": "sourced"
   },
   {
-   "id": "l012",
+   "id": "l013",
    "voice": "main",
-   "start": 60.7,
-   "end": 63.21,
+   "start": 66.97,
+   "end": 69.48,
    "text": "Up front, twenty, Bebeto. Nine, Ronaldo.",
    "caption": "Up front, twenty, Bebeto. Nine, Ronaldo.",
    "basis": "sourced"
   },
   {
-   "id": "l013",
+   "id": "l014",
    "voice": "second",
-   "start": 63.56,
-   "end": 65.79,
+   "start": 69.83,
+   "end": 72.06,
    "text": "So that is a four four two for Brazil.",
    "caption": "So that is a four four two for Brazil.",
    "basis": "sourced"
   },
   {
-   "id": "l014",
+   "id": "l015",
    "voice": "main",
-   "start": 66.14,
-   "end": 68.19,
+   "start": 72.41,
+   "end": 74.46,
    "text": "France, coached by Aime Jacquet.",
    "caption": "France, coached by Aime Jacquet.",
    "basis": "sourced"
   },
   {
-   "id": "l015",
+   "id": "l016",
    "voice": "main",
-   "start": 68.54,
-   "end": 70.66,
+   "start": 74.81,
+   "end": 76.93,
    "text": "In goal, number sixteen, Barthez.",
    "caption": "In goal, number sixteen, Barthez.",
    "basis": "sourced"
   },
   {
-   "id": "l016",
+   "id": "l017",
    "voice": "main",
-   "start": 71.01,
-   "end": 75.85,
+   "start": 77.28,
+   "end": 82.12,
    "text": "In defence, fifteen, Thuram. Eighteen, Leboeuf. Eight, Desailly. Three, Lizarazu.",
    "caption": "In defence, fifteen, Thuram. Eighteen, Leboeuf. Eight, Desailly. Three, Lizarazu.",
    "basis": "sourced"
   },
   {
-   "id": "l017",
+   "id": "l018",
    "voice": "main",
-   "start": 76.2,
-   "end": 81.04,
+   "start": 82.47,
+   "end": 87.31,
    "text": "In midfield, nineteen, Karembeu. Seven, the captain, Deschamps. Seventeen, Petit.",
    "caption": "In midfield, nineteen, Karembeu. Seven, the captain, Deschamps. Seventeen, Petit.",
    "basis": "sourced"
   },
   {
-   "id": "l018",
+   "id": "l019",
    "voice": "main",
-   "start": 81.39,
-   "end": 84.07,
+   "start": 87.66,
+   "end": 90.34,
    "text": "Ahead of them, ten, Zidane. Six, Djorkaeff.",
    "caption": "Ahead of them, ten, Zidane. Six, Djorkaeff.",
    "basis": "sourced"
   },
   {
-   "id": "l019",
+   "id": "l020",
    "voice": "main",
-   "start": 84.42,
-   "end": 86.37,
+   "start": 90.69,
+   "end": 92.64,
    "text": "And up front, nine, Guivarc'h.",
    "caption": "And up front, nine, Guivarc'h.",
    "basis": "sourced"
   },
   {
-   "id": "l020",
+   "id": "l021",
    "voice": "second",
-   "start": 86.72,
-   "end": 89.23,
+   "start": 92.99,
+   "end": 95.5,
    "text": "So that is a four three two one for France.",
    "caption": "So that is a four three two one for France.",
    "basis": "sourced"
   },
   {
-   "id": "l021",
+   "id": "l022",
    "voice": "main",
-   "start": 89.58,
-   "end": 92.21,
+   "start": 95.85,
+   "end": 97.68,
+   "text": "Brazil are in yellow shirts.",
+   "caption": "Brazil are in yellow shirts.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l023",
+   "voice": "main",
+   "start": 98.03,
+   "end": 99.75,
+   "text": "France are in blue shirts.",
+   "caption": "France are in blue shirts.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l024",
+   "voice": "main",
+   "start": 100.1,
+   "end": 102.72,
    "text": "The referee is Said Belqola, from Morocco.",
    "caption": "The referee is Said Belqola, from Morocco.",
    "basis": "sourced"
   },
   {
-   "id": "l022",
+   "id": "l025",
    "voice": "main",
-   "start": 92.56,
-   "end": 96.83,
-   "text": "The captains shake hands, the whistle goes to his lips, and here we go.",
-   "caption": "The captains shake hands, the whistle goes to his lips, and here we go.",
+   "start": 103.07,
+   "end": 106.84,
+   "text": "Ninety minutes on the clock, and the first of them starts now.",
+   "caption": "Ninety minutes on the clock, and the first of them starts now.",
    "basis": "sourced"
   },
   {
-   "id": "l023",
+   "id": "l026",
    "voice": "second",
-   "start": 99.76,
-   "end": 100.96,
-   "text": "What a night for it.",
-   "caption": "What a night for it.",
+   "start": 109.94,
+   "end": 112.92,
+   "text": "There is nothing like a big match under the lights.",
+   "caption": "There is nothing like a big match under the lights.",
    "basis": "opinion"
   },
   {
-   "id": "l024",
+   "id": "l027",
    "voice": "main",
-   "start": 105.9,
-   "end": 107.73,
+   "start": 115.91,
+   "end": 117.74,
    "text": "Guivarc'h, an overhead kick!",
    "caption": "Guivarc'h, an overhead kick!",
    "basis": "sourced"
   },
   {
-   "id": "l025",
+   "id": "l028",
    "voice": "main",
-   "start": 108.08,
-   "end": 110.93,
+   "start": 118.09,
+   "end": 120.94,
    "text": "Onto the roof of the net! What a way to start!",
    "caption": "Onto the roof of the net! What a way to start!",
    "basis": "sourced"
   },
   {
-   "id": "l026",
-   "voice": "main",
-   "start": 115.03,
-   "end": 117.89,
-   "text": "Won back by Leonardo, and Brazil can go again.",
-   "caption": "Won back by Leonardo, and Brazil can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l027",
-   "voice": "main",
-   "start": 118.19,
-   "end": 120.7,
-   "text": "France win it, and now it is their turn.",
-   "caption": "France win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l028",
-   "voice": "second",
-   "start": 121.0,
-   "end": 124.71,
-   "text": "The floodlights, the noise, the colour. This is why you play.",
-   "caption": "The floodlights, the noise, the colour. This is why you play.",
-   "basis": "opinion"
-  },
-  {
    "id": "l029",
    "voice": "second",
-   "start": 127.01,
-   "end": 132.38,
-   "text": "There is a little bit of needle between Djorkaeff and Roberto Carlos. Nothing serious. Yet.",
-   "caption": "There is a little bit of needle between Djorkaeff and Roberto Carlos. Nothing serious. Yet.",
+   "start": 124.71,
+   "end": 128.48,
+   "text": "Bebeto and Ronaldo understand each other. You cannot coach that.",
+   "caption": "Bebeto and Ronaldo understand each other. You cannot coach that.",
    "basis": "opinion"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 135.1,
+   "start": 130.53,
+   "end": 134.46,
+   "text": "Straight out of Deschamps's feet, and Leonardo is up and running.",
+   "caption": "Straight out of Deschamps's feet, and Leonardo is up and running.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l031",
+   "voice": "main",
+   "start": 134.76,
    "end": 137.73,
+   "text": "Desailly was favourite for that, and he gets it.",
+   "caption": "Desailly was favourite for that, and he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l032",
+   "voice": "second",
+   "start": 138.03,
+   "end": 141.74,
+   "text": "The floodlights, the noise, the colour. This is why you play.",
+   "caption": "The floodlights, the noise, the colour. This is why you play.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l033",
+   "voice": "main",
+   "start": 145.11,
+   "end": 147.74,
    "text": "Zidane slides it to Guivarc'h, one on one!",
    "caption": "Zidane slides it to Guivarc'h, one on one!",
    "basis": "sourced"
   },
   {
-   "id": "l031",
+   "id": "l034",
    "voice": "main",
-   "start": 138.08,
-   "end": 139.17,
+   "start": 148.09,
+   "end": 149.18,
    "text": "Taffarel saves!",
    "caption": "Taffarel saves!",
    "basis": "sourced"
   },
   {
-   "id": "l032",
-   "voice": "second",
-   "start": 143.09,
-   "end": 145.03,
-   "text": "It is a game of small spaces now.",
-   "caption": "It is a game of small spaces now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l033",
-   "voice": "second",
-   "start": 147.54,
-   "end": 150.96,
-   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l034",
-   "voice": "main",
-   "start": 151.26,
-   "end": 154.51,
-   "text": "A long throw from Barthez, and Deschamps is on to it.",
-   "caption": "A long throw from Barthez, and Deschamps is on to it.",
-   "basis": "simulated"
-  },
-  {
    "id": "l035",
-   "voice": "main",
-   "start": 154.81,
-   "end": 157.72,
-   "text": "And Cafu says no thanks, and thumps it upfield.",
-   "caption": "And Cafu says no thanks, and thumps it upfield.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 152.2,
+   "end": 155.57,
+   "text": "I like the look of France when they play it forward early.",
+   "caption": "I like the look of France when they play it forward early.",
+   "basis": "opinion"
   },
   {
    "id": "l036",
-   "voice": "second",
-   "start": 160.04,
-   "end": 164.5,
-   "text": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
-   "caption": "It is a chess match at the moment. Everyone is waiting for somebody to move.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 158.21,
+   "end": 161.8,
+   "text": "Barthez looks long, thinks again, and gives it to Lizarazu.",
+   "caption": "Barthez looks long, thinks again, and gives it to Lizarazu.",
+   "basis": "simulated"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 165.1,
-   "end": 167.73,
-   "text": "Zidane's free kick, Djorkaeff is unmarked!",
-   "caption": "Zidane's free kick, Djorkaeff is unmarked!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l038",
-   "voice": "main",
-   "start": 168.08,
-   "end": 170.36,
-   "text": "Over the bar. That should be a goal.",
-   "caption": "Over the bar. That should be a goal.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l039",
-   "voice": "second",
-   "start": 174.0,
-   "end": 178.35,
-   "text": "Nice and calm from Taffarel. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Taffarel. A nervous goalkeeper makes a nervous defence.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l040",
-   "voice": "main",
-   "start": 178.65,
-   "end": 182.12,
-   "text": "On the ball now, Roberto Carlos, number six, in no hurry.",
-   "caption": "On the ball now, Roberto Carlos, number six, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l041",
-   "voice": "main",
-   "start": 182.42,
-   "end": 185.33,
-   "text": "France have everybody back. There is no way in.",
-   "caption": "France have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l042",
-   "voice": "second",
-   "start": 188.36,
-   "end": 192.02,
-   "text": "Zidane keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Zidane keeps drifting inside. That leaves the whole wing open.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l043",
-   "voice": "main",
-   "start": 192.32,
-   "end": 195.11,
-   "text": "Desailly brings it out of defence for France.",
-   "caption": "Desailly brings it out of defence for France.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l044",
-   "voice": "main",
-   "start": 195.41,
-   "end": 198.55,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l045",
-   "voice": "main",
-   "start": 201.35,
-   "end": 203.98,
-   "text": "Dunga plays it round the corner to Bebeto.",
-   "caption": "Dunga plays it round the corner to Bebeto.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l046",
-   "voice": "main",
-   "start": 204.28,
-   "end": 206.91,
-   "text": "Ronaldo comes short, lays it off to Dunga.",
-   "caption": "Ronaldo comes short, lays it off to Dunga.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l047",
-   "voice": "main",
-   "start": 207.21,
-   "end": 210.46,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l048",
-   "voice": "main",
-   "start": 212.48,
-   "end": 215.11,
-   "text": "Thuram chests it down and plays it simple.",
-   "caption": "Thuram chests it down and plays it simple.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l049",
-   "voice": "main",
-   "start": 215.41,
-   "end": 218.32,
-   "text": "Back to Deschamps, and he tries the other side.",
-   "caption": "Back to Deschamps, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l050",
-   "voice": "main",
-   "start": 218.62,
-   "end": 221.47,
-   "text": "Aldair slides, and he takes the ball, cleanly.",
-   "caption": "Aldair slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l051",
-   "voice": "second",
-   "start": 221.77,
-   "end": 224.91,
-   "text": "Aldair against Djorkaeff. I could watch that all day.",
-   "caption": "Aldair against Djorkaeff. I could watch that all day.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l052",
-   "voice": "main",
-   "start": 226.91,
-   "end": 229.48,
-   "text": "Rivaldo picks it up in the centre circle.",
-   "caption": "Rivaldo picks it up in the centre circle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l053",
-   "voice": "main",
-   "start": 229.78,
-   "end": 230.93,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l054",
-   "voice": "second",
-   "start": 231.23,
-   "end": 234.71,
-   "text": "They need one pass, just one, between those two defenders.",
-   "caption": "They need one pass, just one, between those two defenders.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l055",
-   "voice": "main",
-   "start": 237.01,
-   "end": 240.89,
-   "text": "Desailly carries it over the halfway line, and nobody stops him.",
-   "caption": "Desailly carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l056",
-   "voice": "main",
-   "start": 241.19,
-   "end": 243.87,
-   "text": "Karembeu to Deschamps, and out to the wing.",
-   "caption": "Karembeu to Deschamps, and out to the wing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l057",
-   "voice": "main",
-   "start": 244.17,
-   "end": 246.06,
-   "text": "Rivaldo nicks it off his toe.",
-   "caption": "Rivaldo nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l058",
-   "voice": "main",
-   "start": 248.46,
-   "end": 250.52,
-   "text": "Taffarel rolls it out to Aldair.",
-   "caption": "Taffarel rolls it out to Aldair.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l059",
-   "voice": "main",
-   "start": 250.82,
-   "end": 254.18,
-   "text": "Desailly stays on his feet, and that is why he wins it.",
-   "caption": "Desailly stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l060",
-   "voice": "second",
-   "start": 254.48,
-   "end": 258.31,
-   "text": "Bebeto has gone quiet. That worries me more than when he is loud.",
-   "caption": "Bebeto has gone quiet. That worries me more than when he is loud.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l061",
-   "voice": "second",
-   "start": 260.96,
-   "end": 265.13,
-   "text": "Brazil are happy to sit and wait. It takes patience to break that down.",
-   "caption": "Brazil are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l062",
-   "voice": "main",
-   "start": 265.43,
-   "end": 268.56,
-   "text": "Cesar Sampaio gives it away, straight to Deschamps.",
-   "caption": "Cesar Sampaio gives it away, straight to Deschamps.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l063",
-   "voice": "main",
-   "start": 268.86,
-   "end": 271.94,
-   "text": "Roberto Carlos is strong, and he shepherds it out.",
-   "caption": "Roberto Carlos is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l064",
-   "voice": "second",
-   "start": 274.75,
-   "end": 277.04,
-   "text": "Nobody wants to make the first mistake.",
-   "caption": "Nobody wants to make the first mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l065",
-   "voice": "main",
-   "start": 277.34,
-   "end": 280.53,
-   "text": "A simple ball from Junior Baiano into Cesar Sampaio.",
-   "caption": "A simple ball from Junior Baiano into Cesar Sampaio.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l066",
-   "voice": "main",
-   "start": 280.83,
-   "end": 283.97,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l067",
-   "voice": "main",
-   "start": 286.5,
-   "end": 289.69,
+   "start": 162.1,
+   "end": 165.29,
    "text": "Three passes, four passes, and France are moving up.",
    "caption": "Three passes, four passes, and France are moving up.",
    "basis": "simulated"
   },
   {
-   "id": "l068",
+   "id": "l038",
    "voice": "main",
-   "start": 289.99,
-   "end": 292.73,
-   "text": "Wide now, to Guivarc'h, and he has got room.",
-   "caption": "Wide now, to Guivarc'h, and he has got room.",
+   "start": 165.59,
+   "end": 168.5,
+   "text": "Aldair does the simple thing, and does it well.",
+   "caption": "Aldair does the simple thing, and does it well.",
    "basis": "simulated"
   },
   {
-   "id": "l069",
+   "id": "l039",
    "voice": "main",
-   "start": 293.03,
-   "end": 295.66,
-   "text": "Rivaldo was there again. He is everywhere.",
-   "caption": "Rivaldo was there again. He is everywhere.",
-   "basis": "simulated"
+   "start": 175.11,
+   "end": 177.74,
+   "text": "Zidane's free kick, Djorkaeff is unmarked!",
+   "caption": "Zidane's free kick, Djorkaeff is unmarked!",
+   "basis": "sourced"
   },
   {
-   "id": "l070",
+   "id": "l040",
+   "voice": "main",
+   "start": 178.09,
+   "end": 180.37,
+   "text": "Over the bar. That should be a goal.",
+   "caption": "Over the bar. That should be a goal.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l041",
    "voice": "second",
-   "start": 297.58,
-   "end": 301.63,
-   "text": "There is a long way to go, and you can see that nobody wants to rush.",
-   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
+   "start": 183.38,
+   "end": 184.58,
+   "text": "What a night for it.",
+   "caption": "What a night for it.",
    "basis": "opinion"
   },
   {
-   "id": "l071",
+   "id": "l042",
    "voice": "main",
-   "start": 301.93,
-   "end": 304.67,
-   "text": "Roberto Carlos looks up, and he has options.",
-   "caption": "Roberto Carlos looks up, and he has options.",
+   "start": 184.88,
+   "end": 189.1,
+   "text": "Roberto Carlos carries it over the halfway line, and nobody stops him.",
+   "caption": "Roberto Carlos carries it over the halfway line, and nobody stops him.",
    "basis": "simulated"
   },
   {
-   "id": "l072",
+   "id": "l043",
    "voice": "main",
-   "start": 304.97,
-   "end": 307.99,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
+   "start": 189.4,
+   "end": 191.8,
+   "text": "He runs into a crowd of French shirts.",
+   "caption": "He runs into a crowd of French shirts.",
    "basis": "simulated"
   },
   {
-   "id": "l073",
+   "id": "l044",
    "voice": "second",
-   "start": 309.85,
-   "end": 312.53,
-   "text": "I love that. Head up, no panic, right pass.",
-   "caption": "I love that. Head up, no panic, right pass.",
+   "start": 198.09,
+   "end": 203.46,
+   "text": "The last time these two met at a World Cup was in nineteen eighty-six. It finished one each.",
+   "caption": "The last time these two met at a World Cup was in nineteen eighty-six. It finished one each.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l045",
+   "voice": "second",
+   "start": 206.93,
+   "end": 210.58,
+   "text": "It is funny, everybody watches the ball. Watch Petit instead.",
+   "caption": "It is funny, everybody watches the ball. Watch Petit instead.",
    "basis": "opinion"
   },
   {
-   "id": "l074",
+   "id": "l046",
    "voice": "main",
-   "start": 314.88,
-   "end": 317.73,
+   "start": 212.58,
+   "end": 216.34,
+   "text": "France, patient. Lizarazu to Barthez, and out again to Thuram.",
+   "caption": "France, patient. Lizarazu to Barthez, and out again to Thuram.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l047",
+   "voice": "main",
+   "start": 216.64,
+   "end": 220.12,
+   "text": "Petit takes it on the run, and does not break his stride.",
+   "caption": "Petit takes it on the run, and does not break his stride.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l048",
+   "voice": "main",
+   "start": 220.42,
+   "end": 224.29,
+   "text": "That is gone. Djorkaeff throws his arms up, he wanted it sooner.",
+   "caption": "That is gone. Djorkaeff throws his arms up, he wanted it sooner.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l049",
+   "voice": "second",
+   "start": 224.59,
+   "end": 228.36,
+   "text": "I would love to hear what Aime Jacquet says to them at the break.",
+   "caption": "I would love to hear what Aime Jacquet says to them at the break.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l050",
+   "voice": "second",
+   "start": 230.36,
+   "end": 235.44,
+   "text": "The Stade de France. If you play here on a day like this, you tell your grandchildren.",
+   "caption": "The Stade de France. If you play here on a day like this, you tell your grandchildren.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l051",
+   "voice": "main",
+   "start": 237.75,
+   "end": 241.45,
+   "text": "Djorkaeff chases it back to Taffarel, who plays it round him.",
+   "caption": "Djorkaeff chases it back to Taffarel, who plays it round him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l052",
+   "voice": "main",
+   "start": 241.75,
+   "end": 244.21,
+   "text": "He finds Bebeto, with his back to goal.",
+   "caption": "He finds Bebeto, with his back to goal.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l053",
+   "voice": "main",
+   "start": 244.51,
+   "end": 248.1,
+   "text": "Good covering by Deschamps. That could have been a problem.",
+   "caption": "Good covering by Deschamps. That could have been a problem.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l054",
+   "voice": "second",
+   "start": 250.17,
+   "end": 254.4,
+   "text": "Everybody in here has an opinion about Zidane. Including Roberto Carlos.",
+   "caption": "Everybody in here has an opinion about Zidane. Including Roberto Carlos.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l055",
+   "voice": "main",
+   "start": 254.7,
+   "end": 257.27,
+   "text": "A simple ball from Leboeuf into Karembeu.",
+   "caption": "A simple ball from Leboeuf into Karembeu.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l056",
+   "voice": "main",
+   "start": 257.57,
+   "end": 261.27,
+   "text": "Roberto Carlos stays on his feet, and that is why he wins it.",
+   "caption": "Roberto Carlos stays on his feet, and that is why he wins it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l057",
+   "voice": "main",
+   "start": 268.09,
+   "end": 275.43,
+   "text": "The roof weighs thirteen thousand tons. And the lower stand can slide back, because there is a running track hiding under it.",
+   "caption": "The roof weighs thirteen thousand tons. And the lower stand can slide back, because there is a running track hiding under it.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l058",
+   "voice": "second",
+   "start": 279.0,
+   "end": 283.29,
+   "text": "Dunga has had plenty of the ball already. That is a good sign for Brazil.",
+   "caption": "Dunga has had plenty of the ball already. That is a good sign for Brazil.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l059",
+   "voice": "main",
+   "start": 283.59,
+   "end": 286.67,
+   "text": "Brazil work it out from the left, Aldair to Dunga.",
+   "caption": "Brazil work it out from the left, Aldair to Dunga.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l060",
+   "voice": "main",
+   "start": 286.97,
+   "end": 289.25,
+   "text": "And Deschamps tracks back to win it.",
+   "caption": "And Deschamps tracks back to win it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l061",
+   "voice": "second",
+   "start": 290.78,
+   "end": 294.84,
+   "text": "Barthez is a long way off his line. I hope he knows what he is doing.",
+   "caption": "Barthez is a long way off his line. I hope he knows what he is doing.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l062",
+   "voice": "main",
+   "start": 296.66,
+   "end": 298.94,
+   "text": "Guivarc'h takes it on the half turn.",
+   "caption": "Guivarc'h takes it on the half turn.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l063",
+   "voice": "main",
+   "start": 299.24,
+   "end": 301.75,
+   "text": "Cafu is strong, and he shepherds it out.",
+   "caption": "Cafu is strong, and he shepherds it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l064",
+   "voice": "second",
+   "start": 302.05,
+   "end": 304.28,
+   "text": "France have started on the front foot.",
+   "caption": "France have started on the front foot.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l065",
+   "voice": "second",
+   "start": 307.26,
+   "end": 310.97,
+   "text": "Lizarazu is giving Bebeto two metres. I would not give him one.",
+   "caption": "Lizarazu is giving Bebeto two metres. I would not give him one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l066",
+   "voice": "second",
+   "start": 314.06,
+   "end": 317.72,
+   "text": "Good players make time. Dunga has made himself a whole second.",
+   "caption": "Good players make time. Dunga has made himself a whole second.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l067",
+   "voice": "main",
+   "start": 324.88,
+   "end": 327.74,
    "text": "Ronaldo is running, down the left, he crosses!",
    "caption": "Ronaldo is running, down the left, he crosses!",
    "basis": "sourced"
   },
   {
-   "id": "l075",
+   "id": "l068",
    "voice": "main",
-   "start": 318.08,
-   "end": 322.07,
+   "start": 328.09,
+   "end": 332.07,
    "text": "Barthez nearly drops it into his own net! He grabs it on the line!",
    "caption": "Barthez nearly drops it into his own net! He grabs it on the line!",
    "basis": "sourced"
   },
   {
-   "id": "l076",
+   "id": "l069",
    "voice": "main",
-   "start": 325.45,
-   "end": 327.73,
+   "start": 335.45,
+   "end": 337.74,
    "text": "Leonardo's corner, Sampaio heads it!",
    "caption": "Leonardo's corner, Sampaio heads it!",
    "basis": "sourced"
   },
   {
-   "id": "l077",
+   "id": "l070",
    "voice": "main",
-   "start": 328.08,
-   "end": 329.46,
+   "start": 338.09,
+   "end": 339.46,
    "text": "Straight at Barthez.",
    "caption": "Straight at Barthez.",
    "basis": "sourced"
   },
   {
-   "id": "l078",
+   "id": "l071",
    "voice": "main",
-   "start": 331.77,
-   "end": 334.85,
-   "text": "France keep it. Thuram, Deschamps, back to Thuram.",
-   "caption": "France keep it. Thuram, Deschamps, back to Thuram.",
+   "start": 342.99,
+   "end": 346.41,
+   "text": "Bebeto pulls out to the left, and Leboeuf has to follow.",
+   "caption": "Bebeto pulls out to the left, and Leboeuf has to follow.",
    "basis": "simulated"
   },
   {
-   "id": "l079",
+   "id": "l072",
    "voice": "main",
-   "start": 335.15,
-   "end": 337.66,
-   "text": "But Junior Baiano reads it and steps in.",
-   "caption": "But Junior Baiano reads it and steps in.",
+   "start": 346.71,
+   "end": 349.96,
+   "text": "It comes to nothing, but you can feel Brazil growing.",
+   "caption": "It comes to nothing, but you can feel Brazil growing.",
    "basis": "simulated"
   },
   {
-   "id": "l080",
+   "id": "l073",
    "voice": "second",
-   "start": 337.96,
-   "end": 340.36,
-   "text": "Neither side has really taken hold of it.",
-   "caption": "Neither side has really taken hold of it.",
+   "start": 350.26,
+   "end": 354.2,
+   "text": "Ronaldo has tried the outside. I think he will try the inside next.",
+   "caption": "Ronaldo has tried the outside. I think he will try the inside next.",
    "basis": "opinion"
   },
   {
-   "id": "l081",
-   "voice": "main",
-   "start": 342.77,
-   "end": 345.74,
-   "text": "Junior Baiano, on the ball, inside his own half.",
-   "caption": "Junior Baiano, on the ball, inside his own half.",
-   "basis": "simulated"
+   "id": "l074",
+   "voice": "second",
+   "start": 358.09,
+   "end": 361.74,
+   "text": "Brazil have scored fourteen on the way here, and let in seven.",
+   "caption": "Brazil have scored fourteen on the way here, and let in seven.",
+   "basis": "sourced"
   },
   {
-   "id": "l082",
-   "voice": "main",
-   "start": 346.04,
-   "end": 349.01,
-   "text": "And there is Bebeto, number twenty, on the move.",
-   "caption": "And there is Bebeto, number twenty, on the move.",
-   "basis": "simulated"
+   "id": "l075",
+   "voice": "second",
+   "start": 364.24,
+   "end": 369.56,
+   "text": "Leonardo is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "caption": "Leonardo is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "basis": "opinion"
   },
   {
-   "id": "l083",
+   "id": "l076",
    "voice": "main",
-   "start": 349.31,
-   "end": 353.41,
-   "text": "He cannot find a way through, and Brazil turn round and start again.",
-   "caption": "He cannot find a way through, and Brazil turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l084",
-   "voice": "main",
-   "start": 354.93,
-   "end": 357.16,
-   "text": "Desailly heads it down to Karembeu.",
-   "caption": "Desailly heads it down to Karembeu.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l085",
-   "voice": "main",
-   "start": 357.46,
-   "end": 360.08,
-   "text": "He finds Djorkaeff, with his back to goal.",
-   "caption": "He finds Djorkaeff, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l086",
-   "voice": "main",
-   "start": 360.38,
-   "end": 363.07,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l087",
-   "voice": "main",
-   "start": 364.99,
-   "end": 367.73,
+   "start": 375.0,
+   "end": 377.74,
    "text": "Petit, the corner from the right, near post!",
    "caption": "Petit, the corner from the right, near post!",
    "basis": "sourced"
   },
   {
-   "id": "l088",
+   "id": "l077",
    "voice": "main",
-   "start": 368.48,
-   "end": 370.71,
+   "start": 378.49,
+   "end": 380.71,
    "text": "Zidane! With his head! France lead!",
    "caption": "Zidane! With his head! France lead!",
    "basis": "sourced"
   },
   {
-   "id": "l089",
+   "id": "l078",
    "voice": "second",
-   "start": 371.06,
-   "end": 375.8,
+   "start": 381.06,
+   "end": 385.8,
    "text": "He does not score with his head. Everybody knows that. Well, nobody marked him.",
    "caption": "He does not score with his head. Everybody knows that. Well, nobody marked him.",
    "basis": "opinion"
   },
   {
-   "id": "l090",
+   "id": "l079",
    "voice": "main",
-   "start": 376.15,
-   "end": 380.53,
+   "start": 386.15,
+   "end": 390.54,
    "text": "Zidane, number ten, in the twenty-seventh minute. Brazil nil, France one.",
    "caption": "Zidane, number ten, in the twenty-seventh minute. Brazil nil, France one.",
    "basis": "sourced"
   },
   {
-   "id": "l091",
+   "id": "l080",
    "voice": "second",
-   "start": 380.88,
-   "end": 386.37,
+   "start": 390.89,
+   "end": 396.37,
    "text": "Run, jump, neck. He meets the inswinging ball at its highest point and lets nobody near him.",
    "caption": "Run, jump, neck. He meets the inswinging ball at its highest point and lets nobody near him.",
    "basis": "opinion"
   },
   {
-   "id": "l092",
+   "id": "l081",
+   "voice": "main",
+   "start": 398.09,
+   "end": 402.99,
+   "text": "France opened this tournament with a win over South Africa, by three goals to nil.",
+   "caption": "France opened this tournament with a win over South Africa, by three goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l082",
    "voice": "second",
-   "start": 390.02,
-   "end": 393.22,
-   "text": "Brazil have not lost their heads. That is a good sign.",
-   "caption": "Brazil have not lost their heads. That is a good sign.",
+   "start": 406.02,
+   "end": 408.7,
+   "text": "Look at France now. Everybody wants the ball.",
+   "caption": "Look at France now. Everybody wants the ball.",
    "basis": "opinion"
   },
   {
-   "id": "l093",
+   "id": "l083",
    "voice": "main",
-   "start": 393.52,
-   "end": 397.46,
-   "text": "Brazil on the ball. Cesar Sampaio is the one who makes them tick.",
-   "caption": "Brazil on the ball. Cesar Sampaio is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l094",
-   "voice": "main",
-   "start": 397.76,
-   "end": 399.25,
-   "text": "Leboeuf heads it away.",
-   "caption": "Leboeuf heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l095",
-   "voice": "main",
-   "start": 404.65,
-   "end": 407.73,
+   "start": 414.66,
+   "end": 417.74,
    "text": "A long ball for Ronaldo, Barthez comes flying out!",
    "caption": "A long ball for Ronaldo, Barthez comes flying out!",
    "basis": "sourced"
   },
   {
-   "id": "l096",
+   "id": "l084",
    "voice": "main",
-   "start": 408.08,
-   "end": 411.33,
+   "start": 418.09,
+   "end": 421.34,
    "text": "Oh, that is a heavy collision. Both of them are down.",
    "caption": "Oh, that is a heavy collision. Both of them are down.",
    "basis": "sourced"
   },
   {
-   "id": "l097",
+   "id": "l085",
    "voice": "second",
-   "start": 411.68,
-   "end": 416.08,
+   "start": 421.69,
+   "end": 426.08,
    "text": "The French players look worried for him. Everyone does. He gets up slowly.",
    "caption": "The French players look worried for him. Everyone does. He gets up slowly.",
    "basis": "opinion"
   },
   {
-   "id": "l098",
+   "id": "l086",
    "voice": "second",
-   "start": 419.06,
-   "end": 422.54,
-   "text": "Belqola has a word with both captains. Calm down, he says.",
-   "caption": "Belqola has a word with both captains. Calm down, he says.",
+   "start": 429.9,
+   "end": 433.9,
+   "text": "Roberto Carlos has kept Djorkaeff quiet up to now. That is not easy.",
+   "caption": "Roberto Carlos has kept Djorkaeff quiet up to now. That is not easy.",
    "basis": "opinion"
   },
   {
-   "id": "l099",
+   "id": "l087",
    "voice": "main",
-   "start": 428.28,
-   "end": 431.42,
+   "start": 438.29,
+   "end": 441.42,
    "text": "Yellow card for Junior Baiano, number four, Brazil.",
    "caption": "Yellow card for Junior Baiano, number four, Brazil.",
    "basis": "sourced"
   },
   {
-   "id": "l100",
+   "id": "l088",
    "voice": "second",
-   "start": 431.77,
-   "end": 432.97,
+   "start": 441.77,
+   "end": 442.97,
    "text": "A foul on Djorkaeff.",
    "caption": "A foul on Djorkaeff.",
    "basis": "sourced"
   },
   {
-   "id": "l101",
-   "voice": "main",
-   "start": 436.29,
-   "end": 439.99,
-   "text": "Petit and Deschamps, the two of them, passing it round Dunga.",
-   "caption": "Petit and Deschamps, the two of them, passing it round Dunga.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l102",
-   "voice": "main",
-   "start": 440.29,
-   "end": 442.64,
-   "text": "Zidane spins away from Junior Baiano.",
-   "caption": "Zidane spins away from Junior Baiano.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l103",
-   "voice": "main",
-   "start": 442.94,
-   "end": 445.5,
-   "text": "He runs into a crowd of Brazilian shirts.",
-   "caption": "He runs into a crowd of Brazilian shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l104",
+   "id": "l089",
    "voice": "second",
-   "start": 445.8,
-   "end": 449.63,
-   "text": "France have the goal, and now they can wait and hit on the break.",
-   "caption": "France have the goal, and now they can wait and hit on the break.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 452.06,
-   "end": 454.63,
-   "text": "Here come Brazil. Rivaldo leads them out.",
-   "caption": "Here come Brazil. Rivaldo leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l106",
-   "voice": "main",
-   "start": 454.93,
-   "end": 458.52,
-   "text": "It comes to Ronaldo, number nine, and he has a man to beat.",
-   "caption": "It comes to Ronaldo, number nine, and he has a man to beat.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l107",
-   "voice": "main",
-   "start": 458.82,
-   "end": 461.96,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "second",
-   "start": 462.26,
-   "end": 465.86,
+   "start": 445.17,
+   "end": 448.77,
    "text": "How do Brazil react? The next ten minutes will tell us a lot.",
    "caption": "How do Brazil react? The next ten minutes will tell us a lot.",
    "basis": "opinion"
   },
   {
-   "id": "l109",
+   "id": "l090",
    "voice": "main",
-   "start": 468.7,
-   "end": 471.78,
-   "text": "Petit, number seventeen, wants it, and he gets it.",
-   "caption": "Petit, number seventeen, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l110",
-   "voice": "main",
-   "start": 472.08,
-   "end": 475.1,
-   "text": "Djorkaeff drifts inside and nobody goes with him.",
-   "caption": "Djorkaeff drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l111",
-   "voice": "main",
-   "start": 475.4,
-   "end": 477.63,
-   "text": "And Leonardo tracks back to win it.",
-   "caption": "And Leonardo tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l112",
-   "voice": "second",
-   "start": 479.79,
-   "end": 482.7,
-   "text": "The full back is dying to go forward. Let him go.",
-   "caption": "The full back is dying to go forward. Let him go.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l113",
-   "voice": "main",
-   "start": 488.28,
-   "end": 492.16,
-   "text": "Deschamps goes into the book. Yellow card, number seven, France.",
-   "caption": "Deschamps goes into the book. Yellow card, number seven, France.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l114",
-   "voice": "second",
-   "start": 492.51,
-   "end": 493.88,
-   "text": "He dived in on Rivaldo.",
-   "caption": "He dived in on Rivaldo.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l115",
-   "voice": "main",
-   "start": 497.75,
-   "end": 500.43,
-   "text": "Taffarel takes his time, then finds Aldair.",
-   "caption": "Taffarel takes his time, then finds Aldair.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l116",
-   "voice": "main",
-   "start": 500.73,
-   "end": 503.87,
-   "text": "A clever little pass inside, and Ronaldo is moving.",
-   "caption": "A clever little pass inside, and Ronaldo is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l117",
-   "voice": "main",
-   "start": 504.17,
-   "end": 506.57,
-   "text": "Thuram gets a foot in. Good defending.",
-   "caption": "Thuram gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l118",
-   "voice": "second",
-   "start": 506.87,
-   "end": 510.41,
-   "text": "It is a dangerous score, this. One goal changes everything.",
-   "caption": "It is a dangerous score, this. One goal changes everything.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l119",
-   "voice": "main",
-   "start": 511.93,
-   "end": 514.21,
-   "text": "One-two between Petit and Guivarc'h.",
-   "caption": "One-two between Petit and Guivarc'h.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l120",
-   "voice": "main",
-   "start": 514.51,
-   "end": 516.63,
-   "text": "Deschamps drives forward with it.",
-   "caption": "Deschamps drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l121",
-   "voice": "main",
-   "start": 516.93,
-   "end": 519.38,
-   "text": "Not this time. Dunga gets back in time.",
-   "caption": "Not this time. Dunga gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l122",
-   "voice": "main",
-   "start": 524.88,
-   "end": 527.73,
-   "text": "A long ball, Guivarc'h is clean through again!",
-   "caption": "A long ball, Guivarc'h is clean through again!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l123",
-   "voice": "main",
-   "start": 528.08,
-   "end": 530.02,
-   "text": "Taffarel again, with his body!",
-   "caption": "Taffarel again, with his body!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l124",
-   "voice": "second",
-   "start": 530.37,
-   "end": 533.52,
-   "text": "He is getting the chances. He just cannot put one in.",
-   "caption": "He is getting the chances. He just cannot put one in.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l125",
-   "voice": "second",
-   "start": 537.39,
-   "end": 540.42,
-   "text": "France look a different team with a goal in the bag.",
-   "caption": "France look a different team with a goal in the bag.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l126",
-   "voice": "main",
-   "start": 540.72,
-   "end": 544.43,
-   "text": "Brazil win it in midfield, Rivaldo with a good strong tackle.",
-   "caption": "Brazil win it in midfield, Rivaldo with a good strong tackle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l127",
-   "voice": "main",
-   "start": 544.73,
-   "end": 547.98,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l128",
-   "voice": "main",
-   "start": 554.93,
-   "end": 557.73,
-   "text": "Another corner, from the left now, Djorkaeff!",
-   "caption": "Another corner, from the left now, Djorkaeff!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l129",
-   "voice": "main",
-   "start": 558.48,
-   "end": 561.16,
-   "text": "Zidane again! With his head again! Two nil!",
-   "caption": "Zidane again! With his head again! Two nil!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l130",
-   "voice": "second",
-   "start": 561.51,
-   "end": 565.91,
-   "text": "The other side, the same run, the same man! Brazil have watched it twice!",
-   "caption": "The other side, the same run, the same man! Brazil have watched it twice!",
-   "basis": "opinion"
-  },
-  {
-   "id": "l131",
-   "voice": "main",
-   "start": 566.26,
-   "end": 571.55,
-   "text": "Zidane, number ten, in the forty-fifth minute plus stoppage time. Brazil nil, France two.",
-   "caption": "Zidane, number ten, in the forty-fifth minute plus stoppage time. Brazil nil, France two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l132",
-   "voice": "second",
-   "start": 571.9,
-   "end": 578.13,
-   "text": "Again he attacks the front of the box, and this time he heads it down, through a pair of legs on the line.",
-   "caption": "Again he attacks the front of the box, and this time he heads it down, through a pair of legs on the line.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 580.06,
-   "end": 583.42,
-   "text": "The whistle goes for half-time. Brazil nil, France two.",
-   "caption": "The whistle goes for half-time. Brazil nil, France two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l134",
-   "voice": "second",
-   "start": 583.77,
-   "end": 587.14,
-   "text": "Two corners, two headers. It is so simple that it hurts.",
-   "caption": "Two corners, two headers. It is so simple that it hurts.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l135",
-   "voice": "main",
-   "start": 588.69,
-   "end": 590.97,
-   "text": "The teams are back out. Second half.",
-   "caption": "The teams are back out. Second half.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l136",
-   "voice": "second",
-   "start": 594.6,
-   "end": 598.43,
-   "text": "I would try one from distance, just to make the goalkeeper think.",
-   "caption": "I would try one from distance, just to make the goalkeeper think.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l137",
-   "voice": "main",
-   "start": 601.92,
-   "end": 606.88,
-   "text": "A change for Brazil at half-time. Number nineteen, Denilson, comes on for Leonardo.",
-   "caption": "A change for Brazil at half-time. Number nineteen, Denilson, comes on for Leonardo.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l138",
-   "voice": "second",
-   "start": 609.58,
-   "end": 613.92,
-   "text": "Mario Zagallo will be happy with that shape. It is exactly what he wanted.",
-   "caption": "Mario Zagallo will be happy with that shape. It is exactly what he wanted.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l139",
-   "voice": "main",
-   "start": 614.22,
-   "end": 617.02,
-   "text": "Petit turns on the ball, that is nicely done.",
-   "caption": "Petit turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l140",
-   "voice": "main",
-   "start": 617.32,
-   "end": 620.11,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l141",
-   "voice": "main",
-   "start": 621.82,
-   "end": 626.89,
-   "text": "The referee reaches for his pocket. It is yellow, for Desailly, number eight, France.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Desailly, number eight, France.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l142",
-   "voice": "second",
-   "start": 627.24,
-   "end": 631.06,
-   "text": "He did not like the free kick, and he said so. Silly one, that.",
-   "caption": "He did not like the free kick, and he said so. Silly one, that.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 633.79,
-   "end": 636.53,
-   "text": "A throw-in to Brazil, taken quickly by Cafu.",
-   "caption": "A throw-in to Brazil, taken quickly by Cafu.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l144",
-   "voice": "main",
-   "start": 636.83,
-   "end": 639.23,
-   "text": "Dunga looks for the gap. Is there one?",
-   "caption": "Dunga looks for the gap. Is there one?",
-   "basis": "simulated"
-  },
-  {
-   "id": "l145",
-   "voice": "main",
-   "start": 639.53,
-   "end": 642.89,
-   "text": "Cut out by Thuram, who has had a very tidy game so far.",
-   "caption": "Cut out by Thuram, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l146",
-   "voice": "second",
-   "start": 645.1,
-   "end": 648.47,
-   "text": "You have to move the ball quicker than that at this level.",
-   "caption": "You have to move the ball quicker than that at this level.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l147",
-   "voice": "main",
-   "start": 648.77,
-   "end": 650.78,
-   "text": "Thuram plays it short to Petit.",
-   "caption": "Thuram plays it short to Petit.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l148",
-   "voice": "main",
-   "start": 651.08,
-   "end": 654.38,
-   "text": "He waits too long, and Roberto Carlos closes the door.",
-   "caption": "He waits too long, and Roberto Carlos closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l149",
-   "voice": "main",
-   "start": 659.56,
-   "end": 661.27,
-   "text": "Denilson falls in the box!",
-   "caption": "Denilson falls in the box!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l150",
-   "voice": "main",
-   "start": 661.62,
-   "end": 663.57,
-   "text": "No penalty, says Said Belqola.",
-   "caption": "No penalty, says Said Belqola.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l151",
-   "voice": "main",
-   "start": 666.62,
-   "end": 668.79,
-   "text": "Now Brazil build, through Rivaldo.",
-   "caption": "Now Brazil build, through Rivaldo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l152",
-   "voice": "main",
-   "start": 669.09,
-   "end": 670.86,
-   "text": "Rivaldo floats one forward.",
-   "caption": "Rivaldo floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l153",
-   "voice": "main",
-   "start": 671.16,
-   "end": 674.13,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l154",
-   "voice": "second",
-   "start": 674.43,
-   "end": 676.31,
-   "text": "Brazil have found a rhythm here.",
-   "caption": "Brazil have found a rhythm here.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 678.11,
-   "end": 680.4,
-   "text": "Thuram to Lizarazu, no hurry at all.",
-   "caption": "Thuram to Lizarazu, no hurry at all.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l156",
-   "voice": "main",
-   "start": 680.7,
-   "end": 682.76,
-   "text": "Ball over the top for Djorkaeff.",
-   "caption": "Ball over the top for Djorkaeff.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l157",
-   "voice": "main",
-   "start": 683.06,
-   "end": 685.91,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l158",
-   "voice": "main",
-   "start": 687.9,
-   "end": 690.41,
-   "text": "Ronaldo down the line now, at full pace.",
-   "caption": "Ronaldo down the line now, at full pace.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l159",
-   "voice": "main",
-   "start": 690.71,
-   "end": 693.22,
-   "text": "Ronaldo checks back onto his other foot.",
-   "caption": "Ronaldo checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l160",
-   "voice": "main",
-   "start": 693.52,
-   "end": 696.43,
-   "text": "Leboeuf slides, and he takes the ball, cleanly.",
-   "caption": "Leboeuf slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l161",
-   "voice": "main",
-   "start": 698.65,
-   "end": 701.27,
-   "text": "Roberto Carlos crosses, Ronaldo, close in!",
-   "caption": "Roberto Carlos crosses, Ronaldo, close in!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 701.62,
-   "end": 703.96,
-   "text": "Barthez holds it! Right in the chest!",
-   "caption": "Barthez holds it! Right in the chest!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l163",
-   "voice": "second",
-   "start": 704.31,
-   "end": 709.57,
-   "text": "Four years, that boy has waited for a ball like that. Tonight he has nothing in his legs.",
-   "caption": "Four years, that boy has waited for a ball like that. Tonight he has nothing in his legs.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l164",
-   "voice": "main",
-   "start": 710.62,
-   "end": 713.7,
-   "text": "Yellow card for Karembeu, number nineteen, France.",
-   "caption": "Yellow card for Karembeu, number nineteen, France.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l165",
-   "voice": "second",
-   "start": 714.05,
-   "end": 715.25,
-   "text": "From behind on Cafu.",
-   "caption": "From behind on Cafu.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l166",
-   "voice": "main",
-   "start": 716.3,
-   "end": 720.63,
-   "text": "A change for France. Number fourteen, Boghossian, comes on for Karembeu.",
-   "caption": "A change for France. Number fourteen, Boghossian, comes on for Karembeu.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l167",
-   "voice": "main",
-   "start": 725.05,
-   "end": 728.35,
-   "text": "Thuram steps in front of Ronaldo and takes it off him.",
-   "caption": "Thuram steps in front of Ronaldo and takes it off him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 728.65,
-   "end": 731.68,
-   "text": "Quick feet from Guivarc'h, he skips past Rivaldo.",
-   "caption": "Quick feet from Guivarc'h, he skips past Rivaldo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l169",
-   "voice": "main",
-   "start": 731.98,
-   "end": 735.06,
-   "text": "Roberto Carlos is strong, and he shepherds it out.",
-   "caption": "Roberto Carlos is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l170",
-   "voice": "second",
-   "start": 735.36,
-   "end": 739.47,
-   "text": "Simple football is the hardest football. Deschamps makes it look easy.",
-   "caption": "Simple football is the hardest football. Deschamps makes it look easy.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l171",
-   "voice": "main",
-   "start": 742.27,
-   "end": 745.52,
-   "text": "Brazil start again from the back, with Junior Baiano.",
-   "caption": "Brazil start again from the back, with Junior Baiano.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l172",
-   "voice": "main",
-   "start": 745.82,
-   "end": 748.96,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l173",
-   "voice": "second",
-   "start": 749.26,
-   "end": 753.48,
-   "text": "Taffarel is shouting at his defenders. I think I know what he is saying.",
-   "caption": "Taffarel is shouting at his defenders. I think I know what he is saying.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l174",
-   "voice": "main",
-   "start": 754.98,
-   "end": 758.57,
-   "text": "Now the pace goes up. Boghossian, Zidane, Boghossian again.",
-   "caption": "Now the pace goes up. Boghossian, Zidane, Boghossian again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l175",
-   "voice": "main",
-   "start": 758.87,
-   "end": 761.95,
-   "text": "A lovely touch from Zidane, and he is facing goal.",
-   "caption": "A lovely touch from Zidane, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 762.25,
-   "end": 765.16,
-   "text": "Brazil have everybody back. There is no way in.",
-   "caption": "Brazil have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l177",
-   "voice": "main",
-   "start": 768.65,
-   "end": 771.27,
-   "text": "A Brazilian mistake, Guivarc'h, all alone!",
-   "caption": "A Brazilian mistake, Guivarc'h, all alone!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l178",
-   "voice": "main",
-   "start": 771.62,
-   "end": 773.0,
-   "text": "Over it goes! Oh no!",
-   "caption": "Over it goes! Oh no!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l179",
-   "voice": "main",
-   "start": 776.49,
-   "end": 779.51,
-   "text": "Denilson asks for it, and Aldair gives it to him.",
-   "caption": "Denilson asks for it, and Aldair gives it to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l180",
-   "voice": "main",
-   "start": 779.81,
-   "end": 782.6,
-   "text": "He slides it into Ronaldo, between the lines.",
-   "caption": "He slides it into Ronaldo, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 782.9,
-   "end": 786.21,
-   "text": "Leboeuf stays on his feet, and that is why he wins it.",
-   "caption": "Leboeuf stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l182",
-   "voice": "second",
-   "start": 786.51,
-   "end": 788.34,
-   "text": "Dunga has hardly wasted a ball.",
-   "caption": "Dunga has hardly wasted a ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l183",
-   "voice": "main",
-   "start": 791.11,
-   "end": 794.08,
-   "text": "Barthez goes long this time, looking for Zidane.",
-   "caption": "Barthez goes long this time, looking for Zidane.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l184",
-   "voice": "main",
-   "start": 794.38,
-   "end": 796.61,
-   "text": "Zidane holds it up, waits for help.",
-   "caption": "Zidane holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l185",
-   "voice": "main",
-   "start": 796.91,
-   "end": 798.68,
-   "text": "Dunga nicks it off his toe.",
-   "caption": "Dunga nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l186",
-   "voice": "main",
-   "start": 801.92,
-   "end": 806.25,
-   "text": "A change for France. Number twenty-one, Dugarry, comes on for Guivarc'h.",
-   "caption": "A change for France. Number twenty-one, Dugarry, comes on for Guivarc'h.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l187",
-   "voice": "second",
-   "start": 810.32,
-   "end": 814.26,
-   "text": "Bebeto is asking questions. Lizarazu does not have all the answers.",
-   "caption": "Bebeto is asking questions. Lizarazu does not have all the answers.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l188",
-   "voice": "main",
-   "start": 819.73,
-   "end": 821.27,
-   "text": "Desailly, late on Cafu!",
-   "caption": "Desailly, late on Cafu!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 821.62,
-   "end": 825.5,
-   "text": "A second yellow! Marcel Desailly is off! France are down to ten!",
-   "caption": "A second yellow! Marcel Desailly is off! France are down to ten!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l190",
-   "voice": "second",
-   "start": 825.85,
-   "end": 829.79,
-   "text": "Over twenty minutes to hold on. Now we find out about that defence.",
-   "caption": "Over twenty minutes to hold on. Now we find out about that defence.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l191",
-   "voice": "main",
-   "start": 833.42,
-   "end": 836.55,
-   "text": "Loose ball, and it is Cesar Sampaio who gets there.",
-   "caption": "Loose ball, and it is Cesar Sampaio who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l192",
-   "voice": "main",
-   "start": 836.85,
-   "end": 840.84,
-   "text": "Cesar Sampaio goes himself, he has a lot of grass in front of him.",
-   "caption": "Cesar Sampaio goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l193",
-   "voice": "main",
-   "start": 841.14,
-   "end": 844.28,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l194",
-   "voice": "main",
-   "start": 845.89,
-   "end": 848.12,
+   "start": 449.07,
+   "end": 451.3,
    "text": "Deschamps drops deep to collect it.",
    "caption": "Deschamps drops deep to collect it.",
    "basis": "simulated"
   },
   {
-   "id": "l195",
+   "id": "l091",
    "voice": "main",
-   "start": 848.42,
-   "end": 851.67,
-   "text": "Dugarry and Zidane, side by side, both asking for it.",
-   "caption": "Dugarry and Zidane, side by side, both asking for it.",
+   "start": 451.6,
+   "end": 455.19,
+   "text": "France lose it, and look how fast Brazil get men around it.",
+   "caption": "France lose it, and look how fast Brazil get men around it.",
    "basis": "simulated"
   },
   {
-   "id": "l196",
-   "voice": "main",
-   "start": 851.97,
-   "end": 854.99,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l197",
+   "id": "l092",
    "voice": "second",
-   "start": 855.29,
-   "end": 859.12,
-   "text": "Deschamps is pointing where he wants it. He is the boss in there.",
-   "caption": "Deschamps is pointing where he wants it. He is the boss in there.",
+   "start": 457.56,
+   "end": 461.39,
+   "text": "France have the goal, and now they can wait and hit on the break.",
+   "caption": "France have the goal, and now they can wait and hit on the break.",
    "basis": "opinion"
   },
   {
-   "id": "l198",
+   "id": "l093",
    "voice": "main",
-   "start": 860.8,
-   "end": 863.59,
-   "text": "Junior Baiano heads it down to Cesar Sampaio.",
-   "caption": "Junior Baiano heads it down to Cesar Sampaio.",
+   "start": 463.17,
+   "end": 466.36,
+   "text": "Junior Baiano swaps it with Aldair, and looks again.",
+   "caption": "Junior Baiano swaps it with Aldair, and looks again.",
    "basis": "simulated"
   },
   {
-   "id": "l199",
+   "id": "l094",
    "voice": "main",
-   "start": 863.89,
-   "end": 865.44,
-   "text": "Lizarazu heads it away.",
-   "caption": "Lizarazu heads it away.",
+   "start": 466.66,
+   "end": 469.74,
+   "text": "Rivaldo waits, and waits, and slips it to Ronaldo.",
+   "caption": "Rivaldo waits, and waits, and slips it to Ronaldo.",
    "basis": "simulated"
   },
   {
-   "id": "l200",
+   "id": "l095",
+   "voice": "main",
+   "start": 470.04,
+   "end": 474.6,
+   "text": "Thuram keeps showing him the outside, and in the end there is no pitch left.",
+   "caption": "Thuram keeps showing him the outside, and in the end there is no pitch left.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l096",
    "voice": "second",
-   "start": 865.74,
-   "end": 868.48,
-   "text": "The clock is the best defender France have got.",
-   "caption": "The clock is the best defender France have got.",
+   "start": 476.63,
+   "end": 479.32,
+   "text": "France are getting closer together. It helps.",
+   "caption": "France are getting closer together. It helps.",
    "basis": "opinion"
   },
   {
-   "id": "l201",
-   "voice": "main",
-   "start": 871.92,
-   "end": 876.48,
-   "text": "A change for Brazil. Number twenty-one, Edmundo, comes on for Cesar Sampaio.",
-   "caption": "A change for Brazil. Number twenty-one, Edmundo, comes on for Cesar Sampaio.",
+   "id": "l097",
+   "voice": "second",
+   "start": 480.96,
+   "end": 484.61,
+   "text": "They are not leaving Zidane alone again. Two men, every time.",
+   "caption": "They are not leaving Zidane alone again. Two men, every time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l098",
+   "voice": "second",
+   "start": 488.09,
+   "end": 493.06,
+   "text": "Brazil have won this trophy four times before, most recently in nineteen ninety-four.",
+   "caption": "Brazil have won this trophy four times before, most recently in nineteen ninety-four.",
    "basis": "sourced"
   },
   {
-   "id": "l202",
+   "id": "l099",
    "voice": "main",
-   "start": 881.92,
-   "end": 885.86,
-   "text": "A change for France. Number four, Vieira, comes on for Djorkaeff.",
-   "caption": "A change for France. Number four, Vieira, comes on for Djorkaeff.",
+   "start": 498.29,
+   "end": 502.16,
+   "text": "Deschamps goes into the book. Yellow card, number seven, France.",
+   "caption": "Deschamps goes into the book. Yellow card, number seven, France.",
    "basis": "sourced"
   },
   {
-   "id": "l203",
-   "voice": "main",
-   "start": 889.7,
-   "end": 892.26,
-   "text": "Thuram, on the ball, inside his own half.",
-   "caption": "Thuram, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l204",
-   "voice": "main",
-   "start": 892.56,
-   "end": 893.71,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l205",
+   "id": "l100",
    "voice": "second",
-   "start": 894.01,
-   "end": 897.16,
-   "text": "Brazil need something special, and they need it soon.",
-   "caption": "Brazil need something special, and they need it soon.",
+   "start": 502.51,
+   "end": 503.88,
+   "text": "He dived in on Rivaldo.",
+   "caption": "He dived in on Rivaldo.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l101",
+   "voice": "main",
+   "start": 506.41,
+   "end": 509.55,
+   "text": "France have won the second ball. It is Petit's now.",
+   "caption": "France have won the second ball. It is Petit's now.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l102",
+   "voice": "main",
+   "start": 509.85,
+   "end": 512.87,
+   "text": "Dunga arrives like a train, and he gets the ball.",
+   "caption": "Dunga arrives like a train, and he gets the ball.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l103",
+   "voice": "second",
+   "start": 513.17,
+   "end": 515.57,
+   "text": "Guivarc'h just needs one to drop for him.",
+   "caption": "Guivarc'h just needs one to drop for him.",
    "basis": "opinion"
   },
   {
-   "id": "l206",
-   "voice": "second",
-   "start": 899.84,
-   "end": 903.27,
-   "text": "The midfield is where this will be decided. It usually is.",
-   "caption": "The midfield is where this will be decided. It usually is.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l207",
+   "id": "l104",
    "voice": "main",
-   "start": 903.57,
-   "end": 906.76,
-   "text": "Denilson, number nineteen, wants it, and he gets it.",
-   "caption": "Denilson, number nineteen, wants it, and he gets it.",
+   "start": 517.58,
+   "end": 520.72,
+   "text": "Won back by Cesar Sampaio, and Brazil can go again.",
+   "caption": "Won back by Cesar Sampaio, and Brazil can go again.",
    "basis": "simulated"
   },
   {
-   "id": "l208",
+   "id": "l105",
    "voice": "main",
-   "start": 907.06,
-   "end": 911.16,
-   "text": "He cannot find a way through, and Brazil turn round and start again.",
-   "caption": "He cannot find a way through, and Brazil turn round and start again.",
+   "start": 521.02,
+   "end": 524.55,
+   "text": "A little chip from Cesar Sampaio, down the side of Thuram.",
+   "caption": "A little chip from Cesar Sampaio, down the side of Thuram.",
    "basis": "simulated"
   },
   {
-   "id": "l209",
+   "id": "l106",
    "voice": "main",
-   "start": 914.02,
-   "end": 917.21,
-   "text": "Deschamps switches it, all the way across the pitch.",
-   "caption": "Deschamps switches it, all the way across the pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l210",
-   "voice": "main",
-   "start": 917.51,
-   "end": 919.45,
-   "text": "Vieira takes on Junior Baiano.",
-   "caption": "Vieira takes on Junior Baiano.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l211",
-   "voice": "main",
-   "start": 919.75,
-   "end": 922.27,
-   "text": "But Junior Baiano reads it and steps in.",
-   "caption": "But Junior Baiano reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l212",
-   "voice": "main",
-   "start": 924.18,
-   "end": 926.86,
-   "text": "Taffarel takes his time, then finds Aldair.",
-   "caption": "Taffarel takes his time, then finds Aldair.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l213",
-   "voice": "main",
-   "start": 927.16,
-   "end": 930.53,
-   "text": "Bebeto pulls out to the left, and Thuram has to follow.",
-   "caption": "Bebeto pulls out to the left, and Thuram has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l214",
-   "voice": "main",
-   "start": 930.83,
-   "end": 933.34,
+   "start": 524.85,
+   "end": 527.36,
    "text": "Petit was there again. He is everywhere.",
    "caption": "Petit was there again. He is everywhere.",
    "basis": "simulated"
   },
   {
-   "id": "l215",
+   "id": "l107",
+   "voice": "main",
+   "start": 534.88,
+   "end": 537.74,
+   "text": "A long ball, Guivarc'h is clean through again!",
+   "caption": "A long ball, Guivarc'h is clean through again!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l108",
+   "voice": "main",
+   "start": 538.09,
+   "end": 540.03,
+   "text": "Taffarel again, with his body!",
+   "caption": "Taffarel again, with his body!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l109",
    "voice": "second",
-   "start": 933.64,
-   "end": 937.23,
-   "text": "That is a tired pass. They all count, though, tired or not.",
-   "caption": "That is a tired pass. They all count, though, tired or not.",
+   "start": 540.38,
+   "end": 543.52,
+   "text": "He is getting the chances. He just cannot put one in.",
+   "caption": "He is getting the chances. He just cannot put one in.",
    "basis": "opinion"
   },
   {
-   "id": "l216",
-   "voice": "main",
-   "start": 939.39,
-   "end": 941.67,
-   "text": "Thuram looks up, and he has options.",
-   "caption": "Thuram looks up, and he has options.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l217",
-   "voice": "main",
-   "start": 941.97,
-   "end": 945.34,
-   "text": "Boghossian, still Boghossian, he will not let go of it.",
-   "caption": "Boghossian, still Boghossian, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l218",
-   "voice": "main",
-   "start": 945.64,
-   "end": 948.15,
-   "text": "Brazil win it, and now it is their turn.",
-   "caption": "Brazil win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l219",
+   "id": "l110",
    "voice": "second",
-   "start": 948.45,
-   "end": 951.42,
-   "text": "Belqola is letting the game flow, and I like that.",
-   "caption": "Belqola is letting the game flow, and I like that.",
+   "start": 546.4,
+   "end": 550.4,
+   "text": "Zidane has his goal, and he is playing like a man who wants another.",
+   "caption": "Zidane has his goal, and he is playing like a man who wants another.",
    "basis": "opinion"
   },
   {
-   "id": "l220",
+   "id": "l111",
    "voice": "main",
-   "start": 958.65,
-   "end": 961.27,
+   "start": 550.7,
+   "end": 553.55,
+   "text": "A throw-in to France, taken quickly by Thuram.",
+   "caption": "A throw-in to France, taken quickly by Thuram.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l112",
+   "voice": "main",
+   "start": 553.85,
+   "end": 556.87,
+   "text": "Brazil have it now, and Dunga is asking for calm.",
+   "caption": "Brazil have it now, and Dunga is asking for calm.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l113",
+   "voice": "second",
+   "start": 558.24,
+   "end": 562.3,
+   "text": "Thuram has read everything so far. It is like he has seen the script.",
+   "caption": "Thuram has read everything so far. It is like he has seen the script.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l114",
+   "voice": "main",
+   "start": 564.94,
+   "end": 567.74,
+   "text": "Another corner, from the left now, Djorkaeff!",
+   "caption": "Another corner, from the left now, Djorkaeff!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l115",
+   "voice": "main",
+   "start": 568.49,
+   "end": 571.17,
+   "text": "Zidane again! With his head again! Two nil!",
+   "caption": "Zidane again! With his head again! Two nil!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l116",
+   "voice": "second",
+   "start": 571.52,
+   "end": 575.91,
+   "text": "The other side, the same run, the same man! Brazil have watched it twice!",
+   "caption": "The other side, the same run, the same man! Brazil have watched it twice!",
+   "basis": "opinion"
+  },
+  {
+   "id": "l117",
+   "voice": "main",
+   "start": 576.26,
+   "end": 581.56,
+   "text": "Zidane, number ten, in the forty-fifth minute plus stoppage time. Brazil nil, France two.",
+   "caption": "Zidane, number ten, in the forty-fifth minute plus stoppage time. Brazil nil, France two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l118",
+   "voice": "second",
+   "start": 581.91,
+   "end": 588.14,
+   "text": "Again he attacks the front of the box, and this time he heads it down, through a pair of legs on the line.",
+   "caption": "Again he attacks the front of the box, and this time he heads it down, through a pair of legs on the line.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l119",
+   "voice": "main",
+   "start": 589.5,
+   "end": 592.92,
+   "text": "And that is the first half done. Brazil nil, France two.",
+   "caption": "And that is the first half done. Brazil nil, France two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l120",
+   "voice": "second",
+   "start": 593.27,
+   "end": 596.64,
+   "text": "Two corners, two headers. It is so simple that it hurts.",
+   "caption": "Two corners, two headers. It is so simple that it hurts.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l121",
+   "voice": "main",
+   "start": 598.19,
+   "end": 601.55,
+   "text": "Back we go. Forty-five minutes left, if that is enough.",
+   "caption": "Back we go. Forty-five minutes left, if that is enough.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l122",
+   "voice": "second",
+   "start": 604.57,
+   "end": 609.72,
+   "text": "You learn a lot about a player when he does not have the ball. Look at Karembeu working.",
+   "caption": "You learn a lot about a player when he does not have the ball. Look at Karembeu working.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l123",
+   "voice": "main",
+   "start": 612.5,
+   "end": 617.46,
+   "text": "A change for Brazil at half-time. Number nineteen, Denilson, comes on for Leonardo.",
+   "caption": "A change for Brazil at half-time. Number nineteen, Denilson, comes on for Leonardo.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l124",
+   "voice": "main",
+   "start": 620.57,
+   "end": 623.94,
+   "text": "Junior Baiano reads the long ball and gets there first.",
+   "caption": "Junior Baiano reads the long ball and gets there first.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l125",
+   "voice": "main",
+   "start": 624.24,
+   "end": 627.03,
+   "text": "That is where Ronaldo wanted it a second ago.",
+   "caption": "That is where Ronaldo wanted it a second ago.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l126",
+   "voice": "second",
+   "start": 627.33,
+   "end": 630.36,
+   "text": "France look a different team with a goal in the bag.",
+   "caption": "France look a different team with a goal in the bag.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l127",
+   "voice": "main",
+   "start": 632.2,
+   "end": 636.81,
+   "text": "In the quarter-final it was Denmark, and Brazil won it by three goals to two.",
+   "caption": "In the quarter-final it was Denmark, and Brazil won it by three goals to two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l128",
+   "voice": "main",
+   "start": 637.79,
+   "end": 642.86,
+   "text": "The referee reaches for his pocket. It is yellow, for Desailly, number eight, France.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Desailly, number eight, France.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l129",
+   "voice": "second",
+   "start": 643.21,
+   "end": 647.04,
+   "text": "He did not like the free kick, and he said so. Silly one, that.",
+   "caption": "He did not like the free kick, and he said so. Silly one, that.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l130",
+   "voice": "main",
+   "start": 649.62,
+   "end": 652.7,
+   "text": "Guivarc'h against Roberto Carlos, one against one.",
+   "caption": "Guivarc'h against Roberto Carlos, one against one.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l131",
+   "voice": "main",
+   "start": 653.0,
+   "end": 656.82,
+   "text": "Too close to Roberto Carlos, and he does not need asking twice.",
+   "caption": "Too close to Roberto Carlos, and he does not need asking twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l132",
+   "voice": "second",
+   "start": 657.12,
+   "end": 661.51,
+   "text": "When Petit has it, everybody else starts to run. That tells you something.",
+   "caption": "When Petit has it, everybody else starts to run. That tells you something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l133",
+   "voice": "second",
+   "start": 663.07,
+   "end": 666.1,
+   "text": "Desailly has got two jobs there, and only two legs.",
+   "caption": "Desailly has got two jobs there, and only two legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l134",
+   "voice": "main",
+   "start": 670.13,
+   "end": 671.85,
+   "text": "Denilson falls in the box!",
+   "caption": "Denilson falls in the box!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l135",
+   "voice": "main",
+   "start": 672.2,
+   "end": 674.15,
+   "text": "No penalty, says Said Belqola.",
+   "caption": "No penalty, says Said Belqola.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l136",
+   "voice": "main",
+   "start": 676.65,
+   "end": 679.39,
+   "text": "Roberto Carlos looks up, and he has options.",
+   "caption": "Roberto Carlos looks up, and he has options.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l137",
+   "voice": "main",
+   "start": 679.69,
+   "end": 683.68,
+   "text": "Now the pace goes up. Cesar Sampaio, Ronaldo, Cesar Sampaio again.",
+   "caption": "Now the pace goes up. Cesar Sampaio, Ronaldo, Cesar Sampaio again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l138",
+   "voice": "main",
+   "start": 683.98,
+   "end": 686.49,
+   "text": "Leboeuf gets up early, and gets it away.",
+   "caption": "Leboeuf gets up early, and gets it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l139",
+   "voice": "second",
+   "start": 692.2,
+   "end": 696.71,
+   "text": "To get here, France had to go past Croatia. They did it by two goals to one.",
+   "caption": "To get here, France had to go past Croatia. They did it by two goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l140",
+   "voice": "second",
+   "start": 699.6,
+   "end": 702.17,
+   "text": "Brazil do not need to panic. There is time.",
+   "caption": "Brazil do not need to panic. There is time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l141",
+   "voice": "second",
+   "start": 703.79,
+   "end": 707.5,
+   "text": "The space is on the far side. France have not looked there yet.",
+   "caption": "The space is on the far side. France have not looked there yet.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l142",
+   "voice": "main",
+   "start": 709.23,
+   "end": 711.85,
+   "text": "Roberto Carlos crosses, Ronaldo, close in!",
+   "caption": "Roberto Carlos crosses, Ronaldo, close in!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 712.2,
+   "end": 714.54,
+   "text": "Barthez holds it! Right in the chest!",
+   "caption": "Barthez holds it! Right in the chest!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l144",
+   "voice": "second",
+   "start": 714.89,
+   "end": 720.15,
+   "text": "Four years, that boy has waited for a ball like that. Tonight he has nothing in his legs.",
+   "caption": "Four years, that boy has waited for a ball like that. Tonight he has nothing in his legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 721.46,
+   "end": 724.54,
+   "text": "Yellow card for Karembeu, number nineteen, France.",
+   "caption": "Yellow card for Karembeu, number nineteen, France.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l146",
+   "voice": "second",
+   "start": 724.89,
+   "end": 726.09,
+   "text": "From behind on Cafu.",
+   "caption": "From behind on Cafu.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l147",
+   "voice": "main",
+   "start": 727.84,
+   "end": 732.17,
+   "text": "A change for France. Number fourteen, Boghossian, comes on for Karembeu.",
+   "caption": "A change for France. Number fourteen, Boghossian, comes on for Karembeu.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l148",
+   "voice": "main",
+   "start": 735.96,
+   "end": 738.7,
+   "text": "Barthez takes his time, then finds Lizarazu.",
+   "caption": "Barthez takes his time, then finds Lizarazu.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l149",
+   "voice": "main",
+   "start": 739.0,
+   "end": 742.31,
+   "text": "Roberto Carlos slides, and he takes the ball, cleanly.",
+   "caption": "Roberto Carlos slides, and he takes the ball, cleanly.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l150",
+   "voice": "second",
+   "start": 742.61,
+   "end": 746.27,
+   "text": "France can choose when to run now. That is a nice place to be.",
+   "caption": "France can choose when to run now. That is a nice place to be.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l151",
+   "voice": "main",
+   "start": 752.2,
+   "end": 756.81,
+   "text": "The only team to beat Brazil on the way here was Norway, by two goals to one.",
+   "caption": "The only team to beat Brazil on the way here was Norway, by two goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l152",
+   "voice": "second",
+   "start": 761.21,
+   "end": 765.32,
+   "text": "In the seat of Mario Zagallo, I would want one more man in the middle.",
+   "caption": "In the seat of Mario Zagallo, I would want one more man in the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l153",
+   "voice": "main",
+   "start": 765.62,
+   "end": 767.4,
+   "text": "Brazil again. Dunga has it.",
+   "caption": "Brazil again. Dunga has it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l154",
+   "voice": "main",
+   "start": 767.7,
+   "end": 769.93,
+   "text": "Petit slides across and pinches it.",
+   "caption": "Petit slides across and pinches it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l155",
+   "voice": "second",
+   "start": 772.04,
+   "end": 775.23,
+   "text": "Brazil have not lost their heads. That is a good sign.",
+   "caption": "Brazil have not lost their heads. That is a good sign.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l156",
+   "voice": "main",
+   "start": 779.23,
+   "end": 781.85,
+   "text": "A Brazilian mistake, Guivarc'h, all alone!",
+   "caption": "A Brazilian mistake, Guivarc'h, all alone!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l157",
+   "voice": "main",
+   "start": 782.2,
+   "end": 783.58,
+   "text": "Over it goes! Oh no!",
+   "caption": "Over it goes! Oh no!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l158",
+   "voice": "second",
+   "start": 787.2,
+   "end": 790.12,
+   "text": "Lizarazu and Leboeuf have hardly put a foot wrong.",
+   "caption": "Lizarazu and Leboeuf have hardly put a foot wrong.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l159",
+   "voice": "second",
+   "start": 792.3,
+   "end": 796.36,
+   "text": "Watch the space behind Roberto Carlos. That is where I would play it.",
+   "caption": "Watch the space behind Roberto Carlos. That is where I would play it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l160",
+   "voice": "main",
+   "start": 798.6,
+   "end": 801.74,
+   "text": "Boghossian takes it from Lizarazu, and off they go.",
+   "caption": "Boghossian takes it from Lizarazu, and off they go.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l161",
+   "voice": "main",
+   "start": 802.04,
+   "end": 805.0,
+   "text": "Guivarc'h comes across, and takes Cafu with him.",
+   "caption": "Guivarc'h comes across, and takes Cafu with him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l162",
+   "voice": "main",
+   "start": 805.3,
+   "end": 807.3,
+   "text": "Guivarc'h against two. Two win.",
+   "caption": "Guivarc'h against two. Two win.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l163",
+   "voice": "second",
+   "start": 807.6,
+   "end": 810.06,
+   "text": "Brazil need the ball, and France know it.",
+   "caption": "Brazil need the ball, and France know it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l164",
+   "voice": "second",
+   "start": 812.2,
+   "end": 815.63,
+   "text": "France have scored twelve on the way here, and let in two.",
+   "caption": "France have scored twelve on the way here, and let in two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l165",
+   "voice": "main",
+   "start": 816.92,
+   "end": 821.24,
+   "text": "A change for France. Number twenty-one, Dugarry, comes on for Guivarc'h.",
+   "caption": "A change for France. Number twenty-one, Dugarry, comes on for Guivarc'h.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l166",
+   "voice": "second",
+   "start": 823.97,
+   "end": 827.79,
+   "text": "France can take a few more risks now, and that makes them better.",
+   "caption": "France can take a few more risks now, and that makes them better.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l167",
+   "voice": "main",
+   "start": 830.3,
+   "end": 831.85,
+   "text": "Desailly, late on Cafu!",
+   "caption": "Desailly, late on Cafu!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 832.2,
+   "end": 836.08,
+   "text": "A second yellow! Marcel Desailly is off! France are down to ten!",
+   "caption": "A second yellow! Marcel Desailly is off! France are down to ten!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l169",
+   "voice": "second",
+   "start": 836.43,
+   "end": 840.37,
+   "text": "Over twenty minutes to hold on. Now we find out about that defence.",
+   "caption": "Over twenty minutes to hold on. Now we find out about that defence.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l170",
+   "voice": "second",
+   "start": 843.11,
+   "end": 847.8,
+   "text": "Roberto Carlos is more of a midfielder than a defender when Brazil have the ball.",
+   "caption": "Roberto Carlos is more of a midfielder than a defender when Brazil have the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l171",
+   "voice": "second",
+   "start": 849.36,
+   "end": 853.36,
+   "text": "You do not envy Belqola. Every decision, half the ground disagrees.",
+   "caption": "You do not envy Belqola. Every decision, half the ground disagrees.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l172",
+   "voice": "main",
+   "start": 853.66,
+   "end": 857.3,
+   "text": "Denilson takes the throw himself, and gets it straight back.",
+   "caption": "Denilson takes the throw himself, and gets it straight back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 857.6,
+   "end": 860.57,
+   "text": "It is a yard behind Ronaldo, and he has to stop.",
+   "caption": "It is a yard behind Ronaldo, and he has to stop.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l174",
+   "voice": "main",
+   "start": 863.42,
+   "end": 865.08,
+   "text": "Petit floats one forward.",
+   "caption": "Petit floats one forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l175",
+   "voice": "main",
+   "start": 865.38,
+   "end": 868.52,
+   "text": "Junior Baiano leaves a leg there, just long enough.",
+   "caption": "Junior Baiano leaves a leg there, just long enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l176",
+   "voice": "second",
+   "start": 868.82,
+   "end": 872.31,
+   "text": "France will keep it in the corner all night if you let them.",
+   "caption": "France will keep it in the corner all night if you let them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l177",
+   "voice": "second",
+   "start": 874.22,
+   "end": 877.02,
+   "text": "Brazil need two. So they need one very quickly.",
+   "caption": "Brazil need two. So they need one very quickly.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l178",
+   "voice": "main",
+   "start": 882.5,
+   "end": 887.06,
+   "text": "A change for Brazil. Number twenty-one, Edmundo, comes on for Cesar Sampaio.",
+   "caption": "A change for Brazil. Number twenty-one, Edmundo, comes on for Cesar Sampaio.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l179",
+   "voice": "main",
+   "start": 892.2,
+   "end": 896.76,
+   "text": "Brazil opened this tournament with a win over Scotland, by two goals to one.",
+   "caption": "Brazil opened this tournament with a win over Scotland, by two goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l180",
+   "voice": "main",
+   "start": 898.02,
+   "end": 901.95,
+   "text": "A change for France. Number four, Vieira, comes on for Djorkaeff.",
+   "caption": "A change for France. Number four, Vieira, comes on for Djorkaeff.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l181",
+   "voice": "main",
+   "start": 906.31,
+   "end": 908.99,
+   "text": "Brazil have it, and Dunga wants it to feet.",
+   "caption": "Brazil have it, and Dunga wants it to feet.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l182",
+   "voice": "main",
+   "start": 909.29,
+   "end": 912.77,
+   "text": "Head up from Dunga, and there is a runner. It is Ronaldo.",
+   "caption": "Head up from Dunga, and there is a runner. It is Ronaldo.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l183",
+   "voice": "main",
+   "start": 913.07,
+   "end": 915.29,
+   "text": "Nothing there for Brazil this time.",
+   "caption": "Nothing there for Brazil this time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l184",
+   "voice": "second",
+   "start": 915.59,
+   "end": 919.65,
+   "text": "Brazil are sending everybody forward. It leaves Taffarel very lonely.",
+   "caption": "Brazil are sending everybody forward. It leaves Taffarel very lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l185",
+   "voice": "second",
+   "start": 921.77,
+   "end": 924.85,
+   "text": "Every pass sideways is a few more seconds for France.",
+   "caption": "Every pass sideways is a few more seconds for France.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l186",
+   "voice": "main",
+   "start": 927.06,
+   "end": 930.76,
+   "text": "France on the ball. Deschamps is the one who makes them tick.",
+   "caption": "France on the ball. Deschamps is the one who makes them tick.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l187",
+   "voice": "main",
+   "start": 931.06,
+   "end": 933.92,
+   "text": "Cafu turns it back to his goalkeeper, no fuss.",
+   "caption": "Cafu turns it back to his goalkeeper, no fuss.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l188",
+   "voice": "second",
+   "start": 934.22,
+   "end": 937.81,
+   "text": "Belqola has the best view in the ground, and the hardest job.",
+   "caption": "Belqola has the best view in the ground, and the hardest job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l189",
+   "voice": "main",
+   "start": 939.53,
+   "end": 943.52,
+   "text": "That is a good first touch from Denilson, and it gives him a yard.",
+   "caption": "That is a good first touch from Denilson, and it gives him a yard.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l190",
+   "voice": "main",
+   "start": 943.82,
+   "end": 946.56,
+   "text": "Dunga disguises it, and slides it to Bebeto.",
+   "caption": "Dunga disguises it, and slides it to Bebeto.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l191",
+   "voice": "main",
+   "start": 946.86,
+   "end": 949.88,
+   "text": "And Thuram says no thanks, and thumps it upfield.",
+   "caption": "And Thuram says no thanks, and thumps it upfield.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l192",
+   "voice": "second",
+   "start": 952.2,
+   "end": 955.0,
+   "text": "Nobody has beaten France at this tournament yet.",
+   "caption": "Nobody has beaten France at this tournament yet.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l193",
+   "voice": "main",
+   "start": 958.14,
+   "end": 961.73,
+   "text": "Vieira asks the question. Has Roberto Carlos got an answer?",
+   "caption": "Vieira asks the question. Has Roberto Carlos got an answer?",
+   "basis": "simulated"
+  },
+  {
+   "id": "l194",
+   "voice": "main",
+   "start": 962.03,
+   "end": 965.73,
+   "text": "Edmundo intercepts, and now France have to run the other way.",
+   "caption": "Edmundo intercepts, and now France have to run the other way.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l195",
+   "voice": "second",
+   "start": 966.03,
+   "end": 968.43,
+   "text": "France are in no hurry over anything now.",
+   "caption": "France are in no hurry over anything now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l196",
+   "voice": "main",
+   "start": 969.23,
+   "end": 971.85,
    "text": "Dugarry is through! Only Taffarel to beat!",
    "caption": "Dugarry is through! Only Taffarel to beat!",
    "basis": "sourced"
   },
   {
-   "id": "l221",
+   "id": "l197",
    "voice": "main",
-   "start": 961.62,
-   "end": 962.15,
+   "start": 972.2,
+   "end": 972.73,
    "text": "Wide!",
    "caption": "Wide!",
    "basis": "sourced"
   },
   {
-   "id": "l222",
+   "id": "l198",
+   "voice": "main",
+   "start": 975.79,
+   "end": 979.55,
+   "text": "Back it goes to Taffarel, and he starts the whole thing again.",
+   "caption": "Back it goes to Taffarel, and he starts the whole thing again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l199",
+   "voice": "main",
+   "start": 979.85,
+   "end": 982.76,
+   "text": "France have everybody back. There is no way in.",
+   "caption": "France have everybody back. There is no way in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l200",
    "voice": "second",
-   "start": 964.63,
-   "end": 967.54,
-   "text": "Brazil are running out of time, and they know it.",
-   "caption": "Brazil are running out of time, and they know it.",
+   "start": 983.06,
+   "end": 985.86,
+   "text": "Get it into Ronaldo, and get people around him.",
+   "caption": "Get it into Ronaldo, and get people around him.",
    "basis": "opinion"
   },
   {
-   "id": "l223",
+   "id": "l201",
    "voice": "main",
-   "start": 967.84,
-   "end": 971.6,
-   "text": "Brazil keep it. Roberto Carlos, Dunga, back to Roberto Carlos.",
-   "caption": "Brazil keep it. Roberto Carlos, Dunga, back to Roberto Carlos.",
+   "start": 987.58,
+   "end": 990.94,
+   "text": "Vieira turns Junior Baiano one way, and goes the other.",
+   "caption": "Vieira turns Junior Baiano one way, and goes the other.",
    "basis": "simulated"
   },
   {
-   "id": "l224",
+   "id": "l202",
    "voice": "main",
-   "start": 971.9,
-   "end": 975.15,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
+   "start": 991.24,
+   "end": 994.89,
+   "text": "Junior Baiano makes himself big, and France have to go back.",
+   "caption": "Junior Baiano makes himself big, and France have to go back.",
    "basis": "simulated"
   },
   {
-   "id": "l225",
-   "voice": "main",
-   "start": 976.86,
-   "end": 979.6,
-   "text": "Leboeuf brings it out of defence for France.",
-   "caption": "Leboeuf brings it out of defence for France.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l226",
-   "voice": "main",
-   "start": 979.9,
-   "end": 982.07,
-   "text": "And Edmundo tracks back to win it.",
-   "caption": "And Edmundo tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l227",
+   "id": "l203",
    "voice": "second",
-   "start": 982.37,
-   "end": 985.91,
-   "text": "They keep going down that side. Somebody has seen something.",
-   "caption": "They keep going down that side. Somebody has seen something.",
+   "start": 995.19,
+   "end": 999.42,
+   "text": "A good defender makes you do what he wants. Junior Baiano is doing that.",
+   "caption": "A good defender makes you do what he wants. Junior Baiano is doing that.",
    "basis": "opinion"
   },
   {
-   "id": "l228",
+   "id": "l204",
    "voice": "main",
-   "start": 987.63,
-   "end": 990.31,
-   "text": "Won back by Dunga, and Brazil can go again.",
-   "caption": "Won back by Dunga, and Brazil can go again.",
+   "start": 1002.33,
+   "end": 1005.41,
+   "text": "A lovely touch from Bebeto, and he is facing goal.",
+   "caption": "A lovely touch from Bebeto, and he is facing goal.",
    "basis": "simulated"
   },
   {
-   "id": "l229",
+   "id": "l205",
    "voice": "main",
-   "start": 990.61,
-   "end": 992.56,
-   "text": "Bebeto spins away from Thuram.",
-   "caption": "Bebeto spins away from Thuram.",
+   "start": 1005.71,
+   "end": 1008.62,
+   "text": "Lizarazu puts it out for a throw. Safety first.",
+   "caption": "Lizarazu puts it out for a throw. Safety first.",
    "basis": "simulated"
   },
   {
-   "id": "l230",
-   "voice": "main",
-   "start": 992.86,
-   "end": 995.25,
-   "text": "Thuram gets a foot in. Good defending.",
-   "caption": "Thuram gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l231",
-   "voice": "main",
-   "start": 997.8,
-   "end": 1001.05,
-   "text": "And there is Dugarry, number twenty-one, on the move.",
-   "caption": "And there is Dugarry, number twenty-one, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l232",
-   "voice": "main",
-   "start": 1001.35,
-   "end": 1004.15,
-   "text": "Boghossian to Deschamps, and out to the wing.",
-   "caption": "Boghossian to Deschamps, and out to the wing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l233",
-   "voice": "main",
-   "start": 1004.45,
-   "end": 1007.58,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l234",
-   "voice": "main",
-   "start": 1010.0,
-   "end": 1012.8,
-   "text": "Back to Rivaldo, and he tries the other side.",
-   "caption": "Back to Rivaldo, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l235",
-   "voice": "main",
-   "start": 1013.1,
-   "end": 1015.1,
-   "text": "Rivaldo drives forward with it.",
-   "caption": "Rivaldo drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l236",
-   "voice": "main",
-   "start": 1015.4,
-   "end": 1017.85,
-   "text": "Not this time. Petit gets back in time.",
-   "caption": "Not this time. Petit gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l237",
-   "voice": "main",
-   "start": 1020.31,
-   "end": 1022.76,
-   "text": "Here come France. Petit leads them out.",
-   "caption": "Here come France. Petit leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l238",
-   "voice": "main",
-   "start": 1023.06,
-   "end": 1025.57,
-   "text": "He finds Dugarry, with his back to goal.",
-   "caption": "He finds Dugarry, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l239",
-   "voice": "main",
-   "start": 1025.87,
-   "end": 1029.12,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l240",
+   "id": "l206",
    "voice": "second",
-   "start": 1031.87,
-   "end": 1035.47,
-   "text": "France are dropping deeper and deeper. That is always a risk.",
-   "caption": "France are dropping deeper and deeper. That is always a risk.",
+   "start": 1008.92,
+   "end": 1011.55,
+   "text": "Aldair is playing as a forward now. Why not?",
+   "caption": "Aldair is playing as a forward now. Why not?",
    "basis": "opinion"
   },
   {
-   "id": "l241",
+   "id": "l207",
+   "voice": "second",
+   "start": 1014.17,
+   "end": 1018.23,
+   "text": "Barthez has kept them out up to now. He will be counting the minutes.",
+   "caption": "Barthez has kept them out up to now. He will be counting the minutes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l208",
    "voice": "main",
-   "start": 1038.38,
-   "end": 1041.52,
-   "text": "On the ball now, Aldair, number three, in no hurry.",
-   "caption": "On the ball now, Aldair, number three, in no hurry.",
+   "start": 1020.59,
+   "end": 1024.29,
+   "text": "Petit lets it run across him. Now he can see the whole pitch.",
+   "caption": "Petit lets it run across him. Now he can see the whole pitch.",
    "basis": "simulated"
   },
   {
-   "id": "l242",
+   "id": "l209",
    "voice": "main",
-   "start": 1041.82,
-   "end": 1044.11,
-   "text": "One-two between Denilson and Bebeto.",
-   "caption": "One-two between Denilson and Bebeto.",
+   "start": 1024.59,
+   "end": 1027.44,
+   "text": "Dugarry knocks it past Cafu, and it is a race.",
+   "caption": "Dugarry knocks it past Cafu, and it is a race.",
    "basis": "simulated"
   },
   {
-   "id": "l243",
+   "id": "l210",
    "voice": "main",
-   "start": 1044.41,
-   "end": 1047.2,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
+   "start": 1027.74,
+   "end": 1031.9,
+   "text": "Vieira and Dugarry go for the same ball, and neither of them gets it.",
+   "caption": "Vieira and Dugarry go for the same ball, and neither of them gets it.",
    "basis": "simulated"
   },
   {
-   "id": "l244",
+   "id": "l211",
+   "voice": "second",
+   "start": 1034.7,
+   "end": 1038.47,
+   "text": "The French fans are looking at their watches more than the pitch.",
+   "caption": "The French fans are looking at their watches more than the pitch.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l212",
    "voice": "main",
-   "start": 1049.05,
-   "end": 1051.27,
+   "start": 1040.62,
+   "end": 1044.04,
+   "text": "Petit tries to turn, and Edmundo takes it away from him.",
+   "caption": "Petit tries to turn, and Edmundo takes it away from him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l213",
+   "voice": "main",
+   "start": 1044.34,
+   "end": 1047.82,
+   "text": "There is space behind Leboeuf, and Bebeto has smelled it.",
+   "caption": "There is space behind Leboeuf, and Bebeto has smelled it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l214",
+   "voice": "main",
+   "start": 1048.12,
+   "end": 1051.03,
+   "text": "It bounces up off his shin, and Petit is on it.",
+   "caption": "It bounces up off his shin, and Petit is on it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l215",
+   "voice": "second",
+   "start": 1052.84,
+   "end": 1056.78,
+   "text": "Deschamps saw it. Good players see it. The very good ones play it.",
+   "caption": "Deschamps saw it. Good players see it. The very good ones play it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l216",
+   "voice": "main",
+   "start": 1059.62,
+   "end": 1061.85,
    "text": "Denilson, from the edge of the box!",
    "caption": "Denilson, from the edge of the box!",
    "basis": "sourced"
   },
   {
-   "id": "l245",
+   "id": "l217",
    "voice": "main",
-   "start": 1051.62,
-   "end": 1052.77,
+   "start": 1062.2,
+   "end": 1063.35,
    "text": "Against the bar!",
    "caption": "Against the bar!",
    "basis": "sourced"
   },
   {
-   "id": "l246",
+   "id": "l218",
    "voice": "second",
-   "start": 1055.63,
-   "end": 1060.48,
-   "text": "They are going to have to go round Brazil, because they are not going through them.",
-   "caption": "They are going to have to go round Brazil, because they are not going through them.",
+   "start": 1066.91,
+   "end": 1070.97,
+   "text": "Give Zidane half a yard, and you know what happens. We have seen it.",
+   "caption": "Give Zidane half a yard, and you know what happens. We have seen it.",
    "basis": "opinion"
   },
   {
-   "id": "l247",
+   "id": "l219",
    "voice": "main",
-   "start": 1067.45,
-   "end": 1071.27,
+   "start": 1071.27,
+   "end": 1073.5,
+   "text": "Barthez, to Thuram, to Petit. Easy.",
+   "caption": "Barthez, to Thuram, to Petit. Easy.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l220",
+   "voice": "main",
+   "start": 1073.8,
+   "end": 1076.93,
+   "text": "Almost. Edmundo got the very end of his boot to it.",
+   "caption": "Almost. Edmundo got the very end of his boot to it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l221",
+   "voice": "main",
+   "start": 1078.03,
+   "end": 1081.85,
    "text": "Brazil have thrown everybody forward! Vieira, through to Petit!",
    "caption": "Brazil have thrown everybody forward! Vieira, through to Petit!",
    "basis": "sourced"
   },
   {
-   "id": "l248",
+   "id": "l222",
    "voice": "main",
-   "start": 1072.02,
-   "end": 1075.22,
+   "start": 1082.6,
+   "end": 1085.79,
    "text": "Petit! Three nil! France are champions of the world!",
    "caption": "Petit! Three nil! France are champions of the world!",
    "basis": "sourced"
   },
   {
-   "id": "l249",
+   "id": "l223",
    "voice": "second",
-   "start": 1075.57,
-   "end": 1079.9,
+   "start": 1086.14,
+   "end": 1090.48,
    "text": "Ten men, and they are the ones breaking away. Low, left foot, finished.",
    "caption": "Ten men, and they are the ones breaking away. Low, left foot, finished.",
    "basis": "opinion"
   },
   {
-   "id": "l250",
+   "id": "l224",
    "voice": "main",
-   "start": 1080.25,
-   "end": 1085.83,
+   "start": 1090.83,
+   "end": 1096.41,
    "text": "Petit, number seventeen, in the ninetieth minute plus stoppage time. Brazil nil, France three.",
    "caption": "Petit, number seventeen, in the ninetieth minute plus stoppage time. Brazil nil, France three.",
    "basis": "sourced"
   },
   {
-   "id": "l251",
+   "id": "l225",
    "voice": "second",
-   "start": 1086.18,
-   "end": 1091.33,
+   "start": 1096.76,
+   "end": 1101.9,
    "text": "He is still sprinting in stoppage time, and he opens up his left foot and slides it low.",
    "caption": "He is still sprinting in stoppage time, and he opens up his left foot and slides it low.",
    "basis": "opinion"
   },
   {
-   "id": "l252",
+   "id": "l226",
    "voice": "main",
-   "start": 1093.15,
-   "end": 1095.72,
-   "text": "The referee looks at his watch. He blows!",
-   "caption": "The referee looks at his watch. He blows!",
+   "start": 1103.83,
+   "end": 1105.77,
+   "text": "That is it! The final whistle!",
+   "caption": "That is it! The final whistle!",
    "basis": "sourced"
   },
   {
-   "id": "l253",
+   "id": "l227",
    "voice": "main",
-   "start": 1096.07,
-   "end": 1099.72,
+   "start": 1106.12,
+   "end": 1109.77,
    "text": "France have won the World Cup, and they have won it at home!",
    "caption": "France have won the World Cup, and they have won it at home!",
    "basis": "sourced"
   },
   {
-   "id": "l254",
+   "id": "l228",
    "voice": "second",
-   "start": 1100.07,
-   "end": 1103.9,
+   "start": 1110.12,
+   "end": 1113.95,
    "text": "Listen to that. They will be on the Champs-Elysees until Tuesday.",
    "caption": "Listen to that. They will be on the Champs-Elysees until Tuesday.",
    "basis": "opinion"
   },
   {
-   "id": "l255",
+   "id": "l229",
    "voice": "main",
-   "start": 1104.25,
-   "end": 1109.77,
+   "start": 1114.3,
+   "end": 1119.82,
    "text": "For Ronaldo it is the worst night of his life. But his story is not finished. Not even close.",
    "caption": "For Ronaldo it is the worst night of his life. But his story is not finished. Not even close.",
    "basis": "sourced"
   },
   {
-   "id": "l256",
+   "id": "l230",
    "voice": "main",
-   "start": 1110.92,
-   "end": 1115.36,
+   "start": 1120.97,
+   "end": 1125.42,
    "text": "The French goals. Zidane, twenty-seven. Zidane, forty-five. Petit, ninety.",
    "caption": "The French goals. Zidane, twenty-seven. Zidane, forty-five. Petit, ninety.",
    "basis": "sourced"
   },
   {
-   "id": "l257",
+   "id": "l231",
    "voice": "main",
-   "start": 1115.71,
-   "end": 1119.19,
+   "start": 1125.77,
+   "end": 1129.24,
    "text": "In the referee's notebook, five yellow cards and one red.",
    "caption": "In the referee's notebook, five yellow cards and one red.",
    "basis": "sourced"
   },
   {
-   "id": "l258",
+   "id": "l232",
    "voice": "main",
-   "start": 1119.54,
-   "end": 1124.04,
+   "start": 1129.59,
+   "end": 1134.09,
    "text": "Aime Jacquet is the coach of the champions, and Deschamps is their captain.",
    "caption": "Aime Jacquet is the coach of the champions, and Deschamps is their captain.",
    "basis": "sourced"
   },
   {
-   "id": "l259",
+   "id": "l233",
    "voice": "second",
-   "start": 1124.39,
-   "end": 1132.79,
-   "text": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
+   "start": 1134.44,
+   "end": 1140.89,
+   "text": "What is real? The goals, the chances, the bookings, the changes. The passes in between, we drew ourselves.",
+   "caption": "What is real? The goals, the chances, the bookings, the changes. The passes in between, we drew ourselves.",
    "basis": "sourced"
   },
   {
-   "id": "l260",
+   "id": "l234",
    "voice": "main",
-   "start": 1133.14,
-   "end": 1139.74,
+   "start": 1141.24,
+   "end": 1147.84,
    "text": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
    "caption": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
    "basis": "opinion"

@@ -1,10 +1,10 @@
-"""Draw every visual asset so it can be looked at and scored.  python3 qa/sheets.py [kits poses grounds crowd balls hud finals]"""
+"""Draw every visual asset so it can be looked at and scored.  python3 qa/sheets.py [kits poses grounds crowd balls hud finals stadiums teams]"""
 import json, math, os, sys
 import numpy as np, cv2
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 sys.path.insert(0, ROOT)
-from engine import stickball as e
+from engine import cards, stickball as e
 from engine.poses import POSES
 
 OUT = os.path.join(ROOT, "qa", "sheets")
@@ -13,11 +13,7 @@ FIN = json.load(open(os.path.join(ROOT, "data", "finals.json"), encoding="utf8")
 pi = math.pi
 
 
-def use(f):
-    n = f["shirt_numbers"]
-    e.set_teams({**f["kits"]["winner"], "numbers": n}, {**f["kits"]["runner_up"], "numbers": n}, year=f["year"])
-    e.NAMES = tuple(f["codes"])
-    e.BALL = f["ball"]
+use = e.set_match  # side A = first country in the alphabet
 
 
 def P(t, n, x, y, h, pose=None, v=0, ph=1.0, emo="focus"):
@@ -54,7 +50,8 @@ def kits():
         y, x = r * ch, q * cw
         sheet[y : y + im.shape[0], x : x + cw] = im
         t = np.ascontiguousarray(sheet[y : y + ch, x : x + cw])
-        lab(t, f"{f['year']}  {f['codes'][0]} {f['score'][0]}-{f['score'][1]} {f['codes'][1]}", cw / 2, ch - 18, 32)
+        lab(t, str(f["year"]), cw / 2, 30, 32)
+        lab(t, " / ".join(sorted((f["winner"], f["runner_up"]))), cw / 2, ch - 14, 25)
         sheet[y : y + ch, x : x + cw] = t
     sheet = sheet[: 3 * ch]
     cv2.imwrite(f"{OUT}/kits.jpg", sheet[..., :3], [1, 92])
@@ -125,7 +122,7 @@ def finals():
 def crowd():
     f = FIN[22]
     use(f)
-    e.shot(e.Cam((12, 12, 2), (14, 40, 5.2), 1450), [P("A", 7, 13.5, 24, -pi / 2, POSES["knee_slide"], emo="joy"), P("A", 11, 16.5, 27, -pi / 2 - 0.3, POSES["arms_up"], emo="joy"), P("A", 5, 10.8, 27.5, -pi / 2 + 0.3, POSES["arms_up"], emo="joy")], None, f"{OUT}/crowd_goal.jpg", mode="day", energy=1, dof=0, hud=(1, 0, "106:00"), confetti=True, conf_t=1.2, big=("GOAL!!!", 1480, 300, 230, 1, -0.06), cap="Spain lead in extra time!")
+    e.shot(e.Cam((12, 12, 2), (14, 40, 5.2), 1450), [P("B", 7, 13.5, 24, -pi / 2, POSES["knee_slide"], emo="joy"), P("B", 11, 16.5, 27, -pi / 2 - 0.3, POSES["arms_up"], emo="joy"), P("B", 5, 10.8, 27.5, -pi / 2 + 0.3, POSES["arms_up"], emo="joy")], None, f"{OUT}/crowd_goal.jpg", mode="day", energy=1, dof=0, hud=(0, 1, "106:00"), confetti="B", conf_t=1.2, big=("GOAL!!!", 1480, 300, 230, 1, -0.06), cap="Spain lead in extra time!")
 
 
 def balls():
@@ -145,6 +142,44 @@ def balls():
     cv2.imwrite(f"{OUT}/balls.jpg", img[230:900, :, :3], [1, 92])
 
 
-for k in sys.argv[1:] or ["kits", "poses", "grounds", "finals", "crowd", "balls"]:
+def one(job):
+    kind, y = job
+    small = lambda im: cv2.resize(im[..., :3], (1280, 720), interpolation=cv2.INTER_AREA)
+    im = small(getattr(cards, kind)(y))
+    os.makedirs(f"{ROOT}/qa/{'stadiums' if kind == 'ground' else 'teams'}", exist_ok=True)
+    cv2.imwrite(f"{ROOT}/qa/{'stadiums' if kind == 'ground' else 'teams'}/{y}.jpg", im, [1, 86])
+    if kind == "teams":
+        return [im]
+    f = next(q for q in FIN if q["year"] == y)
+    inside = small(e.shot(e.Cam((-10, -70, 26), (4, 12, 3), 1150), eleven(f), (2, 0, 0.2), None, mode=f["light"], energy=0.3, hud=(0, 0, "00:00")))
+    return [im, inside]
+
+
+def board(name, ims, cols=4, w=640):
+    ims = [cv2.resize(i, (w, w * 9 // 16), interpolation=cv2.INTER_AREA) for i in ims]
+    ims += [np.full_like(ims[0], 30)] * (-len(ims) % cols)
+    cv2.imwrite(f"{OUT}/{name}.jpg", np.vstack([np.hstack(ims[i : i + cols]) for i in range(0, len(ims), cols)]), [1, 88])
+
+
+def many(kind):
+    from multiprocessing import Pool
+
+    with Pool(min(4, os.cpu_count())) as p:
+        return p.map(one, [(kind, f["year"]) for f in FIN], 1)
+
+
+def stadiums():
+    "qa/stadiums/<year>.jpg from the air, and two boards: from the air, and at kick-off"
+    R = many("ground")
+    board("stadiums_air", [r[0] for r in R])
+    board("stadiums_inside", [r[1] for r in R])
+
+
+def teams():
+    "qa/teams/<year>.jpg: country names, shirts, line-ups"
+    board("teams", [r[0] for r in many("teams")])
+
+
+for k in sys.argv[1:] or ["kits", "poses", "grounds", "finals", "crowd", "balls", "stadiums", "teams"]:
     globals()[k]()
     print("drawn", k)

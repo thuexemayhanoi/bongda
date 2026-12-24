@@ -11,258 +11,236 @@ Voice 1 = main commentary, voice 2 = second voice. (~) = simulated linking play,
 `00:01` **1** Italy are the holders, and no team has ever kept this trophy.  
 `00:05` **2** Vittorio Pozzo is the coach, just as he was four years ago. He has rebuilt the side around Meazza, and up front he has Silvio Piola.  
 `00:13` **1** Welcome to Colombes, France, and to the Stade Olympique de Colombes. It is Sunday, the nineteenth of June, nineteen thirty-eight.  
-`00:21` **1** We kick off in the afternoon. The official attendance is forty-five thousand.  
-`00:26` **2** A clear summer afternoon light, and a full house.  
-`00:29` **1** Hungary have the elegant Gyorgy Sarosi, their captain. Expect goals.  
-`00:33` **1** Hungary against Italy. Let us meet the teams.  
-`00:36` **1** Hungary first. The coach is Alfred Schaffer.  
-`00:40` **2** And there are no numbers on the shirts yet, so you will have to know your players.  
-`00:45` **1** In goal, Szabo.  
-`00:46` **1** In defence, Polgar and Biro.  
-`00:48` **1** In midfield, Szalay, Szucs and Lazar.  
-`00:51` **1** Up front, Sas, Vincze, Sarosi, the captain, Zsengeller and Titkos.  
-`00:55` **2** So that is a two three five for Hungary.  
-`00:58` **1** Italy, coached by Vittorio Pozzo.  
-`01:00` **1** In goal, Olivieri.  
-`01:02` **1** In defence, Foni and Rava.  
-`01:04` **1** In midfield, Serantoni, Andreolo and Locatelli.  
-`01:07` **1** Up front, Biavati, Meazza, the captain, Piola, Ferrari and Colaussi.  
-`01:12` **2** So that is a two three five for Italy.  
-`01:14` **1** Hungary are in dark red shirts.  
-`01:17` **1** Italy are in blue shirts.  
-`01:19` **1** The referee is Georges Capdeville, from France.  
-`01:22` **1** The captains shake hands, the whistle goes to his lips, and here we go.  
+`00:21` **1** This was the main stadium of the Olympic Games in nineteen twenty-four, and they have made it bigger since then.  
+`00:28` **1** We kick off in the afternoon. The official attendance is forty-five thousand.  
+`00:33` **2** A clear summer afternoon light, and a full house.  
+`00:36` **1** Hungary have the elegant Gyorgy Sarosi, their captain. Expect goals.  
+`00:40` **1** Hungary against Italy. Let us meet the teams.  
+`00:43` **1** Hungary first. The coach is Alfred Schaffer.  
+`00:46` **2** And there are no numbers on the shirts yet, so you will have to know your players.  
+`00:52` **1** In goal, Szabo.  
+`00:53` **1** In defence, Polgar and Biro.  
+`00:55` **1** In midfield, Szalay, Szucs and Lazar.  
+`00:58` **1** Up front, Sas, Vincze, Sarosi, the captain, Zsengeller and Titkos.  
+`01:02` **2** So that is a two three five for Hungary.  
+`01:05` **1** Italy, coached by Vittorio Pozzo.  
+`01:07` **1** In goal, Olivieri.  
+`01:09` **1** In defence, Foni and Rava.  
+`01:11` **1** In midfield, Serantoni, Andreolo and Locatelli.  
+`01:14` **1** Up front, Biavati, Meazza, the captain, Piola, Ferrari and Colaussi.  
+`01:19` **2** So that is a two three five for Italy.  
+`01:21` **1** Hungary are in dark red shirts.  
+`01:24` **1** Italy are in blue shirts.  
+`01:26` **1** The referee is Georges Capdeville, from France.  
+`01:29` **1** Eleven on one side, eleven on the other, and away we go.  
 
 ## First half
 
-`01:30` **2** Alfred Schaffer will be happy with that shape. It is exactly what he wanted.  
-`01:35` **1** (~) Won back by Andreolo, and Italy can go again.  
-`01:38` **1** (~) He runs into a crowd of Hungarian shirts.  
-`01:42` **1** (~) Szabo rolls it out to Biro.  
-`01:44` **1** (~) Italy win it, and now it is their turn.  
-`01:47` **2** You want Sarosi running at people, not standing with his back to goal.  
-`01:52` **1** (~) He slides it into Ferrari, between the lines.  
-`01:55` **1** (~) Ferrari down the line now, at full pace.  
-`01:58` **1** (~) But Biro reads it and steps in.  
-`02:03` **1** (~) Biro heads it down to Szalay.  
-`02:05` **1** (~) Szalay plays it round the corner to Sas.  
-`02:08` **1** (~) A yard too heavy, and the chance to attack is gone.  
-`02:11` **2** Zsengeller has gone quiet. That worries me more than when he is loud.  
-`02:17` **2** Capdeville has a word with both captains. Calm down, he says.  
-`02:24` **1** Italy move it quickly, it comes to Colaussi on the left!  
-`02:28` **1** Colaussi! Six minutes, and the holders lead!  
-`02:31` **2** One attack, one finish. That is about as cold as it gets.  
-`02:35` **1** Colaussi, in the sixth minute. Hungary nil, Italy one.  
-`02:39` **2** He arrives late at the back, and nobody has picked him up.  
-`02:44` **1** Hungary come straight back, Titkos on the left!  
-`02:48` **1** Titkos! One each! What a start to a final!  
-`02:51` **2** Two minutes later! Italy were still smiling.  
-`02:54` **1** Titkos, in the eighth minute. It is one each.  
-`02:57` **2** He does not take an extra touch. That is why the goalkeeper is not set.  
-`03:03` **1** (~) Olivieri takes his time, then finds Rava.  
-`03:06` **1** (~) Biavati pulls out to the left, and Polgar has to follow.  
-`03:10` **1** (~) Too long. That runs through to the goalkeeper.  
-`03:13` **2** They are only one mistake away from a real chance.  
-`03:18` **2** Nobody wants to make the first mistake.  
-`03:21` **1** (~) Hungary on the ball. Szucs is the one who makes them tick.  
-`03:25` **1** (~) Foni is strong, and he shepherds it out.  
-`03:30` **1** (~) Andreolo picks it up in the centre circle.  
-`03:33` **1** (~) Back to Serantoni, and he tries the other side.  
-`03:36` **1** (~) Not this time. Lazar gets back in time.  
-`03:41` **2** Neither side has really taken hold of it.  
-`03:46` **2** They keep going down that side. Somebody has seen something.  
-`03:50` **1** (~) Lazar drops deep to collect it.  
-`03:52` **1** (~) Foni slides, and he takes the ball, cleanly.  
-`03:57` **2** It is still finely balanced.  
-`04:04` **1** Lovely passing from Italy, round the box, Piola!  
-`04:08` **1** Piola finishes it! Italy lead again, two one!  
-`04:11` **2** That was pass, pass, pass, goal. Hungary were chasing shadows.  
-`04:15` **1** Piola, in the sixteenth minute. Hungary one, Italy two.  
-`04:19` **2** Count the passes. By the end of it he has the whole goal to look at.  
-`04:26` **1** (~) Italy have it, and Locatelli wants it to feet.  
-`04:29` **1** (~) Colaussi takes on Polgar.  
-`04:31` **1** (~) Szalay nicks it off his toe.  
-`04:33` **2** How do Hungary react? The next ten minutes will tell us a lot.  
-`04:39` **1** (~) A long throw from Szabo, and Lazar is on to it.  
-`04:43` **1** (~) And there is Zsengeller, on the move.  
-`04:45` **1** (~) He cannot find a way through, and Hungary turn round and start again.  
-`04:50` **2** Hungary have not lost their heads. That is a good sign.  
-`04:55` **1** (~) On the ball now, Foni, in no hurry.  
-`04:58` **1** (~) Three passes, four passes, and Italy are moving up.  
-`05:01` **1** (~) Polgar gets a foot in. Good defending.  
-`05:04` **2** Italy have the goal, and now they can wait and hit on the break.  
-`05:09` **1** (~) Biro brings it out of defence for Hungary.  
-`05:12` **1** (~) Zsengeller comes short, lays it off to Lazar.  
-`05:15` **1** (~) The pass is behind him, and the move breaks down.  
-`05:21` **2** Piola is not getting much service. He may have to come and find it.  
-`05:28` **1** Only two men started the last final for Italy and start this one too. Meazza and Ferrari.  
-`05:36` **1** (~) Biavati holds it up, waits for help.  
-`05:39` **1** (~) Wide now, to Ferrari, and he has got room.  
-`05:42` **1** (~) The ball skids away from him and out of play.  
-`05:47` **2** Good pressing. Three men, one ball, and nowhere to turn.  
-`05:51` **1** (~) Biro to Polgar, no hurry at all.  
-`05:53` **1** (~) It comes to nothing, but you can feel them growing.  
-`05:59` **1** (~) Foni, on the ball, inside his own half.  
-`06:02` **1** (~) Now the pace goes up. Locatelli, Biavati, Locatelli again.  
-`06:06` **1** (~) Good idea. The pass was not as good as the idea.  
-`06:09` **2** Italy look a different team with a goal in the bag.  
-`06:14` **1** (~) A throw-in to Hungary, taken quickly by Biro.  
-`06:17` **1** (~) Foni stays on his feet, and that is why he wins it.  
-`06:21` **2** The distances are too big. Lazar and Zsengeller are in different postcodes.  
-`06:28` **2** It is a dangerous score, this. One goal changes everything.  
-`06:33` **2** Olivieri is shouting at his defenders. I think I know what he is saying.  
-`06:40` **1** (~) Serantoni to Andreolo, and out to the wing.  
-`06:43` **1** (~) Andreolo switches it, all the way across the pitch.  
-`06:46` **1** (~) Out for a throw.  
-`06:49` **1** (~) Polgar steps in front of Colaussi and takes it off him.  
-`06:53` **1** (~) Zsengeller spins away from Rava.  
-`06:55` **1** (~) The defenders squeeze up, and there is nowhere to go.  
-`06:59` **2** Rava against Zsengeller. I could watch that all day.  
-`07:04` **2** It is a game of small spaces now.  
-`07:09` **2** Simple football is the hardest football. Serantoni makes it look easy.  
-`07:15` **1** Colaussi, from the left again!  
-`07:18` **1** Colaussi has his second! Three one Italy!  
-`07:21` **2** Same man, same side. If nobody closes that door he will keep walking through it.  
-`07:26` **1** Colaussi, in the thirty-fifth minute. Hungary one, Italy three.  
-`07:30` **2** Nobody near him. In a final! You cannot leave a man alone like that.  
-`07:37` **2** That is a tired pass. They all count, though, tired or not.  
-`07:40` **1** (~) Foni carries it over the halfway line, and nobody stops him.  
-`07:44` **1** (~) He is crowded out. Three of them round him.  
-`07:48` **1** (~) Hungary keep it. Polgar, Szalay, back to Polgar.  
-`07:52` **1** (~) Lazar drives forward with it.  
-`07:54` **1** (~) And Andreolo tracks back to win it.  
-`07:58` **2** Polgar is talking all the time. You can see his arms going.  
-`08:02` **1** (~) Loose ball, and it is Locatelli who gets there.  
-`08:05` **1** (~) Lazar was there again. He is everywhere.  
-`08:10` **1** (~) A simple ball from Biro into Lazar.  
-`08:13` **1** (~) Sas checks back onto his other foot.  
-`08:15` **1** (~) Italy have everybody back. There is no way in.  
-`08:20` **1** (~) Now Italy build, through Serantoni.  
-`08:22` **1** (~) One-two between Serantoni and Ferrari.  
-`08:25` **1** (~) It is cleared, but only as far as the halfway line.  
-`08:31` **2** Sas keeps drifting inside. That leaves the whole wing open.  
-`08:35` **1** (~) Biro looks up, and he has options.  
-`08:37` **1** (~) He waits too long, and Rava closes the door.  
-`08:42` **1** (~) Olivieri goes long this time, looking for Meazza.  
-`08:45` **1** (~) Locatelli, still Locatelli, he will not let go of it.  
-`08:49` **1** (~) Cut out by Biro, who has had a very tidy game so far.  
-`08:58` **1** The whistle goes for half-time. Hungary one, Italy three.  
-`09:02` **2** Four goals in one half. And Italy have controlled most of it.  
-`09:07` **1** The teams are back out. Second half.  
+`01:35` **1** (~) Italy from the throw-in. Serantoni has come over to help.  
+`01:39` **1** (~) Biavati takes three men with him, and still has it.  
+`01:43` **1** (~) It bounces up off his shin, and Szalay is on it.  
+`01:46` **2** Hungary are happy to sit and wait. It takes patience to break that down.  
+`01:52` **1** (~) Hungary win it in midfield, Lazar with a good strong tackle.  
+`01:56` **1** (~) Vincze is on his toes, waiting for this one.  
+`01:59` **1** (~) Andreolo throws a leg at it, and that is enough.  
+`02:04` **2** Watch Piola when he does not have it. He never stops moving.  
+`02:08` **1** (~) It breaks to Andreolo, and he is off.  
+`02:11` **1** (~) He looks for Biavati. Biavati has gone the other way.  
+`02:16` **1** (~) Hungary have numbers back, and Biro starts them off.  
+`02:20` **1** (~) He cannot find a way through, and Hungary turn round and start again.  
+`02:24` **2** Szucs saw it. Good players see it. The very good ones play it.  
+`02:30` **1** Italy move it quickly, it comes to Colaussi on the left!  
+`02:34` **1** Colaussi! Six minutes, and the holders lead!  
+`02:37` **2** One attack, one finish. That is about as cold as it gets.  
+`02:41` **1** Colaussi, in the sixth minute. Hungary nil, Italy one.  
+`02:45` **2** He arrives late at the back, and nobody has picked him up.  
+`02:50` **1** Hungary come straight back, Titkos on the left!  
+`02:54` **1** Titkos! One each! What a start to a final!  
+`02:57` **2** Two minutes later! Italy were still smiling.  
+`03:00` **1** Titkos, in the eighth minute. It is one each.  
+`03:03` **2** He does not take an extra touch. That is why the goalkeeper is not set.  
+`03:14` **2** First meeting at a World Cup for Hungary and Italy.  
+`03:20` **2** You can see it in how they pass. One goal, and everything feels different.  
+`03:24` **1** (~) Nicely stepped in by Rava, and Italy have it back.  
+`03:28` **1** (~) Biro stays on his feet, and that is why he wins it.  
+`03:33` **1** (~) Back it goes to Szabo, and he starts the whole thing again.  
+`03:37` **1** (~) Sarosi slips just as he goes to cross it, and Italy are out of trouble.  
+`03:42` **2** Clever. He used his body before he used his foot.  
+`03:48` **2** You can tell a lot from the first tackles. Nobody is hiding.  
+`03:53` **1** (~) Rava hooks it over his shoulder to Locatelli.  
+`03:56` **1** (~) Hungary win it, and now it is their turn.  
+`03:59` **2** It is still finely balanced.  
+`04:02` **2** I would love to hear what Alfred Schaffer says to them at the break.  
+`04:10` **1** Lovely passing from Italy, round the box, Piola!  
+`04:14` **1** Piola finishes it! Italy lead again, two one!  
+`04:17` **2** That was pass, pass, pass, goal. Hungary were chasing shadows.  
+`04:21` **1** Piola, in the sixteenth minute. Hungary one, Italy two.  
+`04:25` **2** Count the passes. By the end of it he has the whole goal to look at.  
+`04:34` **1** The ground is out in Colombes, just outside Paris. The city gets the headline, and the suburb gets the match.  
+`04:44` **1** (~) Szabo goes long this time, looking for Titkos.  
+`04:47` **1** (~) There were three to choose from, and he picked the one who was marked.  
+`04:52` **2** Hungary are still in this, all the way in it.  
+`04:56` **2** It is a game of small spaces now.  
+`05:00` **2** A match like this one, Capdeville needs good legs and a thick skin.  
+`05:05` **1** (~) Foni to Locatelli. Locatelli to Rava. Italy are happy with that.  
+`05:10` **1** (~) Wide now, to Ferrari, and he has got room.  
+`05:12` **1** (~) That is over-hit, and he puts up a hand to say sorry.  
+`05:18` **2** Give Titkos half a yard, and you know what happens. We have seen it.  
+`05:25` **2** Sas has tried the outside. I think he will try the inside next.  
+`05:34` **1** Only two men started the last final for Italy and start this one too. Meazza and Ferrari.  
+`05:42` **1** (~) Hungary break up the play, and it is Szalay who comes out with the ball.  
+`05:47` **1** (~) Vincze cushions it, first time, to Szucs.  
+`05:49` **1** (~) And that is the end of that. Rava, up and away.  
+`05:54` **2** In the quarter-final it was Switzerland, and Hungary won it by two goals to nil.  
+`06:02` **1** (~) Olivieri looks long, thinks again, and gives it to Foni.  
+`06:06` **1** (~) Colaussi backs into Biro, and keeps it.  
+`06:09` **1** (~) Hungary have everybody back. There is no way in.  
+`06:15` **2** Look at the shape of Italy. Two lines, very close together.  
+`06:21` **1** (~) Biro plays it short to Szucs.  
+`06:23` **1** (~) A dummy from Szucs, and Locatelli goes the wrong way.  
+`06:27` **1** (~) Smothered. Locatelli and Foni, one on each side.  
+`06:30` **2** It is a dangerous lead, one goal. You do not know whether to attack or to hold on.  
+`06:37` **2** Hungary have not lost their heads. That is a good sign.  
+`06:42` **1** (~) Rava looks up, and he has options.  
+`06:44` **1** (~) Piola pulls out to the left, and Polgar has to follow.  
+`06:48` **1** (~) Polgar leaves a leg there, just long enough.  
+`06:51` **2** Hungary are narrow, very narrow. Ferrari should have chalk on his boots.  
+`06:58` **2** That is a run for the team. Nobody passes to him, and he does it anyway.  
+`07:04` **1** Italy beat Brazil in the semi-final, by two goals to one.  
+`07:11` **2** That is good covering. One goes, one stays.  
+`07:16` **2** Biro is more of a midfielder than a defender when Hungary have the ball.  
+`07:21` **1** Colaussi, from the left again!  
+`07:24` **1** Colaussi has his second! Three one Italy!  
+`07:27` **2** Same man, same side. If nobody closes that door he will keep walking through it.  
+`07:32` **1** Colaussi, in the thirty-fifth minute. Hungary one, Italy three.  
+`07:36` **2** Nobody near him. In a final! You cannot leave a man alone like that.  
+`07:43` **2** They are going to have to go round Italy, because they are not going through them.  
+`07:49` **2** A good defender makes you do what he wants. Rava is doing that.  
+`07:53` **1** (~) A header from Polgar, and it drops for Szalay.  
+`07:57` **1** (~) Nothing there for Hungary this time.  
+`08:00` **2** How do Hungary react? The next ten minutes will tell us a lot.  
+`08:06` **2** Italy look a different team with a goal in the bag.  
+`08:11` **2** I like how Locatelli always knows where he is going before the ball arrives.  
+`08:16` **1** (~) Won back by Locatelli, and Italy can go again.  
+`08:19` **1** (~) Szucs was there again. He is everywhere.  
+`08:24` **2** Two teams, and not one defeat between them at this World Cup.  
+`08:30` **1** (~) Szucs picks up the pieces for Hungary.  
+`08:33` **1** (~) Szucs picks out Zsengeller, forty metres away.  
+`08:36` **1** (~) Good idea. The pass was not as good as the idea.  
+`08:42` **1** (~) Up in the air, and Serantoni gets above Szalay.  
+`08:45` **1** (~) Italy keep coming. Serantoni again.  
+`08:48` **1** (~) He tries to walk it through Biro. You do not walk it through Biro.  
+`08:53` **2** Hungary are leaving a lot of room when they lose it. That is a risk.  
+`08:58` **2** It is all very neat. Now somebody has to be brave.  
+`09:04` **1** Half-time. A chance to breathe. Hungary one, Italy three.  
+`09:08` **2** Four goals in one half. And Italy have controlled most of it.  
+`09:13` **1** Everybody ready? Second half.  
 
 ## Second half
 
-`09:13` **2** You have to move the ball quicker than that at this level.  
-`09:20` **2** Hungary scored five in their semi-final. They will not stop attacking, it is not in them.  
-`09:29` **1** (~) Sas and Sarosi, side by side, both asking for it.  
-`09:32` **1** (~) Szalay goes himself, he has a lot of grass in front of him.  
-`09:36` **1** (~) And Rava says no thanks, and thumps it upfield.  
-`09:41` **1** (~) Foni plays it short to Locatelli.  
-`09:43` **1** (~) Piola drifts inside and nobody goes with him.  
-`09:46` **1** (~) That is over-hit, and he puts up a hand to say sorry.  
-`09:50` **2** It is a chess match at the moment. Everyone is waiting for somebody to move.  
-`09:56` **1** (~) Here come Hungary. Szucs leads them out.  
-`09:59` **1** (~) Szucs looks for the gap. Is there one?  
-`10:02` **1** (~) Rava heads it away.  
-`10:05` **2** Italy are passing it well, but they are passing it in front of Hungary, not behind them.  
-`10:10` **1** (~) Italy start again from the back, with Foni.  
-`10:13` **1** (~) A yard too heavy, and the chance to attack is gone.  
-`10:18` **2** I would try one from distance, just to make the goalkeeper think.  
-`10:22` **1** (~) Hungary win it in midfield, Szalay with a good strong tackle.  
-`10:26` **1** (~) Italy win it, and now it is their turn.  
-`10:32` **2** Watch the space behind Polgar. That is where I would play it.  
-`10:36` **1** (~) Andreolo asks for it, and Rava gives it to him.  
-`10:39` **1** (~) Too long. That runs through to the goalkeeper.  
-`10:43` **1** (~) Szucs and Szalay, the two of them, passing it round Serantoni.  
-`10:47` **1** (~) Rava is strong, and he shepherds it out.  
-`10:50` **2** Capdeville is letting the game flow, and I like that.  
-`10:56` **1** (~) Serantoni turns on the ball, that is nicely done.  
-`10:59` **1** (~) He finds Colaussi, with his back to goal.  
-`11:02` **1** (~) But Biro reads it and steps in.  
-`11:04` **2** They are doubling up on Meazza every time he gets it. That is respect.  
-`11:11` **2** The midfield is where this will be decided. It usually is.  
-`11:20` **1** The story goes that Meazza took a penalty in the semi-final while holding up his shorts. The elastic had gone.  
-`11:30` **1** (~) It comes to Zsengeller, and he has a man to beat.  
-`11:33` **1** (~) Szucs floats one forward.  
-`11:35` **1** (~) Andreolo nicks it off his toe.  
-`11:39` **2** Nice and calm from Olivieri. A nervous goalkeeper makes a nervous defence.  
-`11:43` **1** (~) Andreolo, wants it, and he gets it.  
-`11:46` **1** (~) Not this time. Lazar gets back in time.  
-`11:50` **2** That is good covering. One goes, one stays.  
-`11:55` **2** You do not envy Capdeville today. Every decision, half the ground hates him.  
-`12:01` **1** (~) Andreolo gives it away, straight to Szucs.  
-`12:04` **1** (~) A clever little pass inside, and Zsengeller is moving.  
-`12:08` **1** (~) He cannot find a way through, and Hungary turn round and start again.  
-`12:13` **1** (~) Rava chests it down and plays it simple.  
-`12:16` **1** (~) He runs into a crowd of Hungarian shirts.  
-`12:19` **2** You can hear every shout from the bench.  
-`12:23` **1** (~) A lovely touch from Sas, and he is facing goal.  
-`12:27` **1** (~) Ball over the top for Sas.  
-`12:29` **1** (~) Foni slides, and he takes the ball, cleanly.  
-`12:34` **2** Italy have found a rhythm here.  
-`12:38` **1** (~) Italy have it, and Serantoni wants it to feet.  
-`12:41` **1** (~) Quick feet from Colaussi, he skips past Lazar.  
-`12:45` **1** (~) The ball skids away from him and out of play.  
-`12:48` **2** It is all very neat. Now somebody has to be brave.  
-`12:53` **1** (~) Lazar picks it up in the centre circle.  
-`12:56` **1** (~) Vincze takes on Rava.  
-`12:58` **1** (~) Rava gets a foot in. Good defending.  
-`13:00` **2** I like how Lazar always knows where he is going before the ball arrives.  
-`13:06` **2** Hungary are happy to sit and wait. It takes patience to break that down.  
-`13:11` **1** (~) Olivieri takes his time, then finds Foni.  
-`13:14` **1** (~) It comes to nothing, but you can feel them growing.  
-`13:18` **1** Sarosi, close in!  
-`13:20` **1** Sarosi! Three two! The captain gives Hungary hope!  
-`13:24` **2** Twenty minutes to go. Now we have a final again.  
-`13:27` **1** Sarosi, in the seventieth minute. Hungary two, Italy three.  
-`13:31` **2** A captain's goal. He sees the space before anybody else and gets there first.  
-`13:39` **2** Every tackle gets a cheer now.  
-`13:44` **2** The Stade Olympique de Colombes. If you play here on a day like this, you tell your grandchildren.  
-`13:50` **1** (~) A long throw from Szabo, and Lazar is on to it.  
-`13:53` **1** (~) Good idea. The pass was not as good as the idea.  
-`13:58` **2** Somebody in that defence has done his homework on Colaussi.  
-`14:01` **1** (~) Won back by Locatelli, and Italy can go again.  
-`14:04` **1** (~) The pass is behind him, and the move breaks down.  
-`14:10` **1** (~) Hungary on the ball. Szalay is the one who makes them tick.  
-`14:14` **1** (~) Zsengeller pulls out to the left, and Foni has to follow.  
-`14:18` **1** (~) Foni stays on his feet, and that is why he wins it.  
-`14:21` **2** Hungary have to throw bodies forward. What have they got to lose?  
-`14:27` **1** (~) Back to Andreolo, and he tries the other side.  
-`14:30` **1** (~) Meazza spins away from Polgar.  
-`14:33` **1** (~) Out for a throw.  
-`14:37` **1** (~) On the ball now, Biro, in no hurry.  
-`14:39` **1** (~) Three passes, four passes, and Hungary are moving up.  
-`14:43` **1** (~) The defenders squeeze up, and there is nowhere to go.  
-`14:49` **2** Titkos is on his own up there. He looks lonely.  
-`14:53` **1** (~) Olivieri rolls it out to Rava.  
-`14:55` **1** (~) Meazza down the line now, at full pace.  
-`14:58` **1** (~) He is crowded out. Three of them round him.  
-`15:01` **2** There is a little bit of needle between Colaussi and Biro. Nothing serious. Yet.  
-`15:09` **2** The clock is the best defender Italy have got.  
-`15:16` **1** Biavati, involved with Piola, a clever little touch...  
-`15:20` **1** Piola! Four goals to two! That settles it!  
-`15:23` **2** Many who saw it talk about a back-heel in the build-up. Whatever you call it, it was gorgeous.  
-`15:29` **1** Two for Colaussi, two for Piola.  
-`15:31` **1** Piola, in the eighty-second minute. Hungary two, Italy four.  
-`15:35` **2** The clever part is the little touch before the shot. It moves two defenders and opens the door.  
-`15:44` **1** (~) Polgar to Biro, no hurry at all.  
-`15:46` **1** (~) Locatelli was there again. He is everywhere.  
-`15:49` **2** Hungary are leaving a lot of room when they lose it. That is a risk.  
-`15:55` **2** I wonder what Vittorio Pozzo will tell them at the next break.  
-`16:01` **2** Look at the Italian bench. Nobody is sitting down.  
-`16:04` **1** (~) A simple ball from Foni into Andreolo.  
-`16:07` **1** (~) Hungary have everybody back. There is no way in.  
-`16:12` **2** Italy are dropping deeper and deeper. That is always a risk.  
-`16:16` **1** (~) Biro looks up, and he has options.  
-`16:18` **1** (~) It is cleared, but only as far as the halfway line.  
-`16:24` **2** Capdeville is close to the play every time. He has good legs, for a referee.  
-`16:31` **2** The first pass forward is always the hardest one.  
-`16:40` **1** The referee looks at his watch. He blows!  
-`16:43` **1** Italy keep the World Cup! Nobody has ever done that before!  
-`16:47` **2** Different country, almost a new team, same coach.  
-`16:50` **1** It will be twelve years before anyone plays another World Cup. In Paris, Italy are champions again.  
-`16:57` **1** The Hungarian goals. Titkos, eight. Sarosi, seventy.  
-`17:01` **1** The Italian goals. Colaussi, six. Piola, sixteen. Colaussi, thirty-five. Piola, eighty-two.  
-`17:07` **1** Vittorio Pozzo is the coach of the champions, and Meazza is their captain.  
-`17:11` **2** The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.  
-`17:20` **1** There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.  
+`09:18` **2** I think Zsengeller is one good touch away from something.  
+`09:25` **2** Hungary scored five in their semi-final. They will not stop attacking, it is not in them.  
+`09:35` **2** When Lazar has it, everybody else starts to run. That tells you something.  
+`09:41` **1** (~) Ball over the top for Zsengeller.  
+`09:43` **1** (~) Hungary want it too quickly, and it comes apart.  
+`09:47` **2** Zsengeller and Titkos are too close together. One man can mark them both.  
+`09:55` **1** It began well for Italy. Norway, beaten by two goals to one.  
+`10:03` **1** (~) Italy go from right to left, Rava to Foni.  
+`10:06` **1** (~) And Polgar says no thanks, and thumps it upfield.  
+`10:09` **2** You learn a lot about a player when he does not have the ball. Look at Szalay working.  
+`10:16` **1** (~) Polgar reads the long ball and gets there first.  
+`10:19` **1** (~) Vincze and Zsengeller, side by side, both asking for it.  
+`10:23` **1** (~) Italy mop it up, and Foni walks it out.  
+`10:27` **1** (~) Serantoni picks it up in the centre circle.  
+`10:30` **1** (~) Nice idea. Colaussi lets it run through his legs for Biavati.  
+`10:34` **1** (~) The defenders squeeze up, and there is nowhere to go.  
+`10:40` **1** (~) Lazar clips it up to the head of Titkos.  
+`10:43` **1** (~) That one is for nobody. It rolls all the way through.  
+`10:47` **2** In the seat of Alfred Schaffer, I would want one more man in the middle.  
+`10:54` **1** (~) Three passes, four passes, and Italy are moving up.  
+`10:57` **1** (~) Taken off him by Szucs, and Italy are caught upfield.  
+`11:01` **2** Locatelli has hardly wasted a ball.  
+`11:05` **2** It began well for Hungary. The Dutch East Indies, beaten by six goals to nil.  
+`11:14` **1** (~) Lazar speeds it all up.  
+`11:16` **1** (~) That is gone. Titkos throws his arms up, he wanted it sooner.  
+`11:20` **2** Szalay is pointing where he wants it. He is the boss in there.  
+`11:25` **1** The story goes that Meazza took a penalty in the semi-final while holding up his shorts. The elastic had gone.  
+`11:36` **1** (~) Rava takes a touch and has a look around.  
+`11:39` **1** (~) Locatelli is going to try to do this on his own.  
+`11:42` **1** (~) Colaussi looks up, and there is nobody in the middle.  
+`11:46` **2** Szucs is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.  
+`11:54` **2** Watch the goalkeeper's position. He is almost a defender.  
+`11:57` **1** (~) A simple ball from Polgar into Lazar.  
+`12:00` **1** (~) He runs into a crowd of Italian shirts.  
+`12:04` **1** (~) Piola against Polgar, one against one.  
+`12:07` **1** (~) Polgar wins the header, and he wins it well.  
+`12:10` **2** The space is on the far side. Italy have not looked there yet.  
+`12:16` **1** (~) It comes to Titkos, and he has a man to beat.  
+`12:19` **1** (~) A touch from Foni, and the danger is over.  
+`12:22` **2** You can teach that turn, but you cannot teach when to do it.  
+`12:27` **2** When Italy lose it, count how many run back. That is the real test.  
+`12:35` **1** Seven goals in three matches for Italy before today.  
+`12:42` **1** (~) Rava heads it down to Locatelli.  
+`12:45` **1** (~) Serantoni drives forward with it.  
+`12:47` **1** (~) Turned away by Biro, and Hungary can breathe.  
+`12:50` **2** Colaussi is pulling them all over the place, and somebody should use it.  
+`12:57` **1** (~) Give and go. Lazar gives, Titkos goes.  
+`13:00` **1** (~) But Rava reads it and steps in.  
+`13:02` **2** Look how early Lazar turns his head. He has the picture before he has the ball.  
+`13:08` **2** They keep going down that side. Somebody has seen something.  
+`13:14` **1** (~) A clever little pass inside, and Piola is moving.  
+`13:17` **1** (~) Too close to Polgar, and he does not need asking twice.  
+`13:21` **2** Sometimes the best pass is the boring one.  
+`13:24` **1** Sarosi, close in!  
+`13:26` **1** Sarosi! Three two! The captain gives Hungary hope!  
+`13:29` **2** Twenty minutes to go. Now we have a final again.  
+`13:33` **1** Sarosi, in the seventieth minute. Hungary two, Italy three.  
+`13:36` **2** A captain's goal. He sees the space before anybody else and gets there first.  
+`13:44` **1** (~) Biro finds Lazar, between two men.  
+`13:46` **1** (~) Vincze against two. Two win.  
+`13:48` **2** Hungary have width. What they do not have is somebody arriving in the middle.  
+`13:55` **2** Thirteen goals in three matches for Hungary before today.  
+`14:02` **1** (~) Italy, patient. Foni to Olivieri, and out again to Rava.  
+`14:06` **1** (~) Ferrari drops off the front, and Andreolo sees him.  
+`14:09` **1** (~) Not this time. Szalay gets back in time.  
+`14:12` **2** Foni is a good size for this kind of match.  
+`14:17` **1** (~) Szucs is running beyond Vincze, and nobody has told Locatelli.  
+`14:21` **1** (~) Hungary lose it, and look how fast Italy get men around it.  
+`14:25` **2** Hungary are running out of time, and they know it.  
+`14:30` **1** (~) Locatelli lets it run across him. Now he can see the whole pitch.  
+`14:35` **1** (~) Here is Biavati, coming in off the wing.  
+`14:37` **1** (~) The ball skids away from him and out of play.  
+`14:41` **2** The noise has not stopped since that goal.  
+`14:46` **2** Hungary need something special, and they need it soon.  
+`14:52` **1** (~) Lazar, still Lazar, he will not let go of it.  
+`14:55` **1** (~) Rava keeps showing him the outside, and in the end there is no pitch left.  
+`14:59` **2** The clock is the best defender Italy have got.  
+`15:05` **1** In the quarter-final it was France, and Italy won it by three goals to one.  
+`15:13` **2** Hungary have left one side open, and I am not sure they know.  
+`15:22` **1** Biavati, involved with Piola, a clever little touch...  
+`15:26` **1** Piola! Four goals to two! That settles it!  
+`15:29` **2** Many who saw it talk about a back-heel in the build-up. Whatever you call it, it was gorgeous.  
+`15:35` **1** Two for Colaussi, two for Piola.  
+`15:37` **1** Piola, in the eighty-second minute. Hungary two, Italy four.  
+`15:41` **2** The clever part is the little touch before the shot. It moves two defenders and opens the door.  
+`15:50` **2** I love that. Head up, no panic, right pass.  
+`15:56` **1** (~) It is with Andreolo, over on the left side.  
+`15:59` **1** (~) Colaussi and Polgar have been doing this dance for a while.  
+`16:03` **1** (~) Colaussi is on his own in there, and three Hungarian shirts come away with it.  
+`16:09` **1** (~) Colaussi loses it, and Biro is there to tidy up.  
+`16:13` **1** (~) Lovely football from Hungary, with nothing at the end of it.  
+`16:17` **2** Hungary have to throw bodies forward. What have they got to lose?  
+`16:22` **2** Meazza is asking questions. Biro does not have all the answers.  
+`16:26` **1** (~) Andreolo and Lazar, shoulder to shoulder, and Andreolo has it.  
+`16:30` **1** (~) Out for a throw.  
+`16:34` **2** Vincze is playing on the shoulder of Foni. Any slip, and he is in.  
+`16:39` **2** In the seat of Vittorio Pozzo, I would be quite pleased with that shape.  
+`16:46` **1** That is it! The final whistle!  
+`16:48` **1** Italy keep the World Cup! Nobody has ever done that before!  
+`16:52` **2** Different country, almost a new team, same coach.  
+`16:55` **1** It will be twelve years before anyone plays another World Cup. In Paris, Italy are champions again.  
+`17:02` **1** The Hungarian goals. Titkos, eight. Sarosi, seventy.  
+`17:06` **1** The Italian goals. Colaussi, six. Piola, sixteen. Colaussi, thirty-five. Piola, eighty-two.  
+`17:12` **1** Vittorio Pozzo is the coach of the champions, and Meazza is their captain.  
+`17:16` **2** What is real? The goals, the chances, the people. The passes in between, we drew ourselves.  
+`17:22` **1** Twenty-three title matches, twenty-three stories. Choose your next one.  

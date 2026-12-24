@@ -4,7 +4,7 @@
  "description": "Argentina against Netherlands, Estadio Monumental, Buenos Aires, Argentina, 25 June 1978. The whole final, minute by minute, played by stick figures.\nGoals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.",
  "fictional": false,
  "year": 1978,
- "length_s": 1419.6,
+ "length_s": 1430.4,
  "teams": [
   "Argentina",
   "Netherlands"
@@ -13,6 +13,17 @@
   "date": "1978-06-25",
   "kick_off": "15:00?",
   "venue": "Estadio Monumental",
+  "stadium": {
+   "name": "Estadio Monumental",
+   "city": "Buenos Aires",
+   "country": "Argentina",
+   "opened": 1938,
+   "architects": "Jose Aslan, Hector Ezcurra",
+   "capacity": 76600,
+   "running_track": true,
+   "roof": "none; open concrete bowl",
+   "source": "https://en.wikipedia.org/wiki/Estadio_Monumental_(Buenos_Aires)"
+  },
   "city": "Buenos Aires",
   "country": "Argentina",
   "attendance": 71483,
@@ -36,43 +47,49 @@
  "periods": [
   {
    "name": "first half",
-   "start": 97.39,
-   "end": 557.39,
+   "start": 109.95,
+   "end": 569.95,
    "clock_from": 0,
    "clock_to": 46
   },
   {
    "name": "second half",
-   "start": 569.94,
-   "end": 1029.94,
+   "start": 582.67,
+   "end": 1042.67,
    "clock_from": 45,
    "clock_to": 91
   },
   {
    "name": "extra time, first half",
-   "start": 1041.18,
-   "end": 1213.68,
+   "start": 1053.91,
+   "end": 1226.68,
    "clock_from": 90,
    "clock_to": 106
   },
   {
    "name": "extra time, second half",
-   "start": 1219.81,
-   "end": 1369.81,
+   "start": 1232.81,
+   "end": 1382.81,
    "clock_from": 105,
    "clock_to": 120
   }
  ],
  "events": [
   {
-   "t": 157.39,
-   "clock_t": 157.39,
+   "t": 169.95,
+   "clock_t": 169.95,
    "type": "chance",
    "minute": "6"
   },
   {
-   "t": 247.59,
-   "clock_t": 247.59,
+   "t": 209.95,
+   "clock_t": 209.95,
+   "type": "background",
+   "minute": "10"
+  },
+  {
+   "t": 260.15,
+   "clock_t": 260.15,
    "type": "card",
    "minute": "15",
    "team": "NED",
@@ -81,20 +98,32 @@
    "card": "yellow"
   },
   {
-   "t": 277.39,
-   "clock_t": 277.39,
+   "t": 289.95,
+   "clock_t": 289.95,
    "type": "background",
    "minute": "18"
   },
   {
-   "t": 347.39,
-   "clock_t": 347.39,
+   "t": 319.95,
+   "clock_t": 319.95,
+   "type": "background",
+   "minute": "21"
+  },
+  {
+   "t": 359.95,
+   "clock_t": 359.95,
    "type": "chance",
    "minute": "25"
   },
   {
-   "t": 477.39,
-   "clock_t": 477.39,
+   "t": 419.95,
+   "clock_t": 419.95,
+   "type": "background",
+   "minute": "31"
+  },
+  {
+   "t": 489.95,
+   "clock_t": 489.95,
    "type": "goal",
    "minute": "38",
    "team": "ARG",
@@ -111,8 +140,8 @@
    }
   },
   {
-   "t": 497.59,
-   "clock_t": 497.59,
+   "t": 510.15,
+   "clock_t": 510.15,
    "type": "card",
    "minute": "40",
    "team": "ARG",
@@ -121,14 +150,26 @@
    "card": "yellow"
   },
   {
-   "t": 629.94,
-   "clock_t": 629.94,
+   "t": 529.95,
+   "clock_t": 529.95,
+   "type": "background",
+   "minute": "42"
+  },
+  {
+   "t": 642.67,
+   "clock_t": 642.67,
    "type": "clearance",
    "minute": "51"
   },
   {
-   "t": 700.24,
-   "clock_t": 700.24,
+   "t": 662.67,
+   "clock_t": 662.67,
+   "type": "background",
+   "minute": "53"
+  },
+  {
+   "t": 712.97,
+   "clock_t": 712.97,
    "type": "substitution",
    "minute": "58",
    "team": "NED",
@@ -142,14 +183,20 @@
    ]
   },
   {
-   "t": 779.94,
-   "clock_t": 779.94,
+   "t": 762.67,
+   "clock_t": 762.67,
+   "type": "background",
+   "minute": "63"
+  },
+  {
+   "t": 792.67,
+   "clock_t": 792.67,
    "type": "background",
    "minute": "66"
   },
   {
-   "t": 785.37,
-   "clock_t": 780.24,
+   "t": 798.47,
+   "clock_t": 792.97,
    "type": "substitution",
    "minute": "66",
    "team": "ARG",
@@ -163,8 +210,8 @@
    ]
   },
   {
-   "t": 850.24,
-   "clock_t": 850.24,
+   "t": 862.97,
+   "clock_t": 862.97,
    "type": "substitution",
    "minute": "73",
    "team": "NED",
@@ -178,8 +225,14 @@
    ]
   },
   {
-   "t": 870.24,
-   "clock_t": 870.24,
+   "t": 872.67,
+   "clock_t": 872.67,
+   "type": "background",
+   "minute": "74"
+  },
+  {
+   "t": 882.97,
+   "clock_t": 882.97,
    "type": "substitution",
    "minute": "75",
    "team": "ARG",
@@ -193,8 +246,8 @@
    ]
   },
   {
-   "t": 939.94,
-   "clock_t": 939.94,
+   "t": 952.67,
+   "clock_t": 952.67,
    "type": "goal",
    "minute": "82",
    "team": "NED",
@@ -211,14 +264,20 @@
    }
   },
   {
-   "t": 1019.94,
-   "clock_t": 1019.94,
+   "t": 973.12,
+   "clock_t": 972.67,
+   "type": "background",
+   "minute": "84"
+  },
+  {
+   "t": 1032.67,
+   "clock_t": 1032.67,
    "type": "woodwork",
    "minute": "90"
   },
   {
-   "t": 1071.38,
-   "clock_t": 1071.38,
+   "t": 1084.11,
+   "clock_t": 1084.11,
    "type": "card",
    "minute": "93",
    "team": "ARG",
@@ -227,8 +286,8 @@
    "card": "yellow"
   },
   {
-   "t": 1081.38,
-   "clock_t": 1081.38,
+   "t": 1094.11,
+   "clock_t": 1094.11,
    "type": "card",
    "minute": "94",
    "team": "NED",
@@ -237,8 +296,14 @@
    "card": "yellow"
   },
   {
-   "t": 1101.38,
-   "clock_t": 1101.38,
+   "t": 1103.91,
+   "clock_t": 1103.91,
+   "type": "background",
+   "minute": "95"
+  },
+  {
+   "t": 1114.11,
+   "clock_t": 1114.11,
    "type": "card",
    "minute": "96",
    "team": "NED",
@@ -247,8 +312,8 @@
    "card": "yellow"
   },
   {
-   "t": 1191.18,
-   "clock_t": 1191.18,
+   "t": 1203.91,
+   "clock_t": 1203.91,
    "type": "goal",
    "minute": "105",
    "team": "ARG",
@@ -265,8 +330,14 @@
    }
   },
   {
-   "t": 1319.81,
-   "clock_t": 1319.81,
+   "t": 1252.81,
+   "clock_t": 1252.81,
+   "type": "background",
+   "minute": "107"
+  },
+  {
+   "t": 1332.81,
+   "clock_t": 1332.81,
    "type": "goal",
    "minute": "115",
    "team": "ARG",
@@ -315,295 +386,295 @@
    "id": "l004",
    "voice": "main",
    "start": 21.77,
-   "end": 28.2,
+   "end": 29.06,
+   "text": "The Monumental is the home of River Plate. It opened in nineteen thirty-eight, and it has been renovated for this World Cup.",
+   "caption": "The Monumental is the home of River Plate. It opened in nineteen thirty-eight, and it has been renovated for this World Cup.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l005",
+   "voice": "main",
+   "start": 29.41,
+   "end": 35.84,
    "text": "We kick off in the afternoon. The official attendance is seventy-one thousand, four hundred and eighty-three.",
    "caption": "We kick off in the afternoon. The official attendance is seventy-one thousand, four hundred and eighty-three.",
    "basis": "sourced"
   },
   {
-   "id": "l005",
+   "id": "l006",
    "voice": "second",
-   "start": 28.55,
-   "end": 30.89,
+   "start": 36.19,
+   "end": 38.53,
    "text": "Daylight, and the air is full of paper.",
    "caption": "Daylight, and the air is full of paper.",
    "basis": "sourced"
   },
   {
-   "id": "l006",
+   "id": "l007",
    "voice": "main",
-   "start": 31.24,
-   "end": 38.81,
+   "start": 38.88,
+   "end": 46.44,
    "text": "The Netherlands lost the last final. No Cruyff this time. For Argentina, watch the long hair and the long stride of Mario Kempes.",
    "caption": "The Netherlands lost the last final. No Cruyff this time. For Argentina, watch the long hair and the long stride of Mario Kempes.",
    "basis": "sourced"
   },
   {
-   "id": "l007",
+   "id": "l008",
    "voice": "main",
-   "start": 39.16,
-   "end": 42.64,
+   "start": 46.79,
+   "end": 50.27,
    "text": "Argentina against the Netherlands. Let us meet the teams.",
    "caption": "Argentina against the Netherlands. Let us meet the teams.",
    "basis": "sourced"
   },
   {
-   "id": "l008",
+   "id": "l009",
    "voice": "main",
-   "start": 42.99,
-   "end": 46.01,
+   "start": 50.62,
+   "end": 53.65,
    "text": "Argentina first. The coach is Cesar Luis Menotti.",
    "caption": "Argentina first. The coach is Cesar Luis Menotti.",
    "basis": "sourced"
   },
   {
-   "id": "l009",
+   "id": "l010",
    "voice": "main",
-   "start": 46.36,
-   "end": 48.25,
+   "start": 54.0,
+   "end": 55.88,
    "text": "In goal, number five, Fillol.",
    "caption": "In goal, number five, Fillol.",
    "basis": "sourced"
   },
   {
-   "id": "l010",
+   "id": "l011",
    "voice": "main",
-   "start": 48.6,
-   "end": 54.35,
+   "start": 56.23,
+   "end": 61.98,
    "text": "In defence, fifteen, Olguin. Seven, Galvan. Nineteen, the captain, Passarella. Twenty, Tarantini.",
    "caption": "In defence, fifteen, Olguin. Seven, Galvan. Nineteen, the captain, Passarella. Twenty, Tarantini.",
    "basis": "sourced"
   },
   {
-   "id": "l011",
+   "id": "l012",
    "voice": "main",
-   "start": 54.7,
-   "end": 57.95,
+   "start": 62.33,
+   "end": 65.58,
    "text": "In midfield, two, Ardiles. Six, Gallego. Ten, Kempes.",
    "caption": "In midfield, two, Ardiles. Six, Gallego. Ten, Kempes.",
    "basis": "sourced"
   },
   {
-   "id": "l012",
+   "id": "l013",
    "voice": "main",
-   "start": 58.3,
-   "end": 61.78,
+   "start": 65.93,
+   "end": 69.41,
    "text": "Up front, four, Bertoni. Fourteen, Luque. Sixteen, Ortiz.",
    "caption": "Up front, four, Bertoni. Fourteen, Luque. Sixteen, Ortiz.",
    "basis": "sourced"
   },
   {
-   "id": "l013",
+   "id": "l014",
    "voice": "second",
-   "start": 62.13,
-   "end": 64.7,
+   "start": 69.76,
+   "end": 72.33,
    "text": "So that is a four three three for Argentina.",
    "caption": "So that is a four three three for Argentina.",
    "basis": "sourced"
   },
   {
-   "id": "l014",
+   "id": "l015",
    "voice": "main",
-   "start": 65.05,
-   "end": 67.62,
+   "start": 72.68,
+   "end": 75.25,
    "text": "The Netherlands, coached by Ernst Happel.",
    "caption": "The Netherlands, coached by Ernst Happel.",
    "basis": "sourced"
   },
   {
-   "id": "l015",
+   "id": "l016",
    "voice": "main",
-   "start": 67.97,
-   "end": 70.08,
+   "start": 75.6,
+   "end": 77.72,
    "text": "In goal, number eight, Jongbloed.",
    "caption": "In goal, number eight, Jongbloed.",
    "basis": "sourced"
   },
   {
-   "id": "l016",
+   "id": "l017",
    "voice": "main",
-   "start": 70.43,
-   "end": 75.61,
+   "start": 78.07,
+   "end": 83.25,
    "text": "In defence, six, Jansen. Twenty-two, Brandts. Five, the captain, Krol. Two, Poortvliet.",
    "caption": "In defence, six, Jansen. Twenty-two, Brandts. Five, the captain, Krol. Two, Poortvliet.",
    "basis": "sourced"
   },
   {
-   "id": "l017",
+   "id": "l018",
    "voice": "main",
-   "start": 75.96,
-   "end": 80.41,
+   "start": 83.6,
+   "end": 88.04,
    "text": "In midfield, nine, Haan. Thirteen, Neeskens. Eleven, Willy van de Kerkhof.",
    "caption": "In midfield, nine, Haan. Thirteen, Neeskens. Eleven, Willy van de Kerkhof.",
    "basis": "sourced"
   },
   {
-   "id": "l018",
+   "id": "l019",
    "voice": "main",
-   "start": 80.76,
-   "end": 84.97,
+   "start": 88.39,
+   "end": 92.61,
    "text": "Up front, sixteen, Rep. Ten, Rene van de Kerkhof. Twelve, Rensenbrink.",
    "caption": "Up front, sixteen, Rep. Ten, Rene van de Kerkhof. Twelve, Rensenbrink.",
    "basis": "sourced"
   },
   {
-   "id": "l019",
+   "id": "l020",
    "voice": "second",
-   "start": 85.32,
-   "end": 88.24,
+   "start": 92.96,
+   "end": 95.87,
    "text": "So that is a four three three for the Netherlands.",
    "caption": "So that is a four three three for the Netherlands.",
    "basis": "sourced"
   },
   {
-   "id": "l020",
-   "voice": "main",
-   "start": 88.59,
-   "end": 91.21,
-   "text": "The referee is Sergio Gonella, from Italy.",
-   "caption": "The referee is Sergio Gonella, from Italy.",
-   "basis": "sourced"
-  },
-  {
    "id": "l021",
    "voice": "main",
-   "start": 91.56,
-   "end": 95.84,
-   "text": "The captains shake hands, the whistle goes to his lips, and here we go.",
-   "caption": "The captains shake hands, the whistle goes to his lips, and here we go.",
+   "start": 96.22,
+   "end": 98.96,
+   "text": "Argentina are in sky blue and white stripes.",
+   "caption": "Argentina are in sky blue and white stripes.",
    "basis": "sourced"
   },
   {
    "id": "l022",
    "voice": "main",
-   "start": 99.72,
-   "end": 101.55,
-   "text": "Ball over the top for Ortiz.",
-   "caption": "Ball over the top for Ortiz.",
-   "basis": "simulated"
+   "start": 99.31,
+   "end": 101.65,
+   "text": "The Netherlands are in orange shirts.",
+   "caption": "The Netherlands are in orange shirts.",
+   "basis": "sourced"
   },
   {
    "id": "l023",
    "voice": "main",
-   "start": 101.85,
-   "end": 104.48,
-   "text": "Ortiz comes short, lays it off to Ardiles.",
-   "caption": "Ortiz comes short, lays it off to Ardiles.",
-   "basis": "simulated"
+   "start": 102.0,
+   "end": 104.63,
+   "text": "The referee is Sergio Gonella, from Italy.",
+   "caption": "The referee is Sergio Gonella, from Italy.",
+   "basis": "sourced"
   },
   {
    "id": "l024",
    "voice": "main",
-   "start": 104.78,
-   "end": 107.57,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
+   "start": 104.98,
+   "end": 108.4,
+   "text": "Eleven on one side, eleven on the other, and away we go.",
+   "caption": "Eleven on one side, eleven on the other, and away we go.",
+   "basis": "sourced"
   },
   {
    "id": "l025",
-   "voice": "second",
-   "start": 109.69,
-   "end": 112.55,
-   "text": "They will be sweeping this pitch until Christmas.",
-   "caption": "They will be sweeping this pitch until Christmas.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 112.39,
+   "end": 115.81,
+   "text": "Head up from Kempes, and there is a runner. It is Luque.",
+   "caption": "Head up from Kempes, and there is a runner. It is Luque.",
+   "basis": "simulated"
   },
   {
    "id": "l026",
    "voice": "main",
-   "start": 112.85,
-   "end": 116.67,
-   "text": "Brandts carries it over the halfway line, and nobody stops him.",
-   "caption": "Brandts carries it over the halfway line, and nobody stops him.",
+   "start": 116.11,
+   "end": 120.39,
+   "text": "He cannot find a way through, and Argentina turn round and start again.",
+   "caption": "He cannot find a way through, and Argentina turn round and start again.",
    "basis": "simulated"
   },
   {
    "id": "l027",
-   "voice": "main",
-   "start": 116.97,
-   "end": 120.22,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 120.69,
+   "end": 124.45,
+   "text": "First few minutes, you just want a touch. Then you feel better.",
+   "caption": "First few minutes, you just want a touch. Then you feel better.",
+   "basis": "opinion"
   },
   {
    "id": "l028",
-   "voice": "main",
-   "start": 122.24,
-   "end": 125.1,
-   "text": "Kempes turns on the ball, that is nicely done.",
-   "caption": "Kempes turns on the ball, that is nicely done.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 127.03,
+   "end": 131.31,
+   "text": "I have lost the ball twice in the paper. I hope the goalkeepers have not.",
+   "caption": "I have lost the ball twice in the paper. I hope the goalkeepers have not.",
+   "basis": "opinion"
   },
   {
    "id": "l029",
    "voice": "main",
-   "start": 125.4,
-   "end": 127.85,
-   "text": "Gallego to Kempes, and out to the wing.",
-   "caption": "Gallego to Kempes, and out to the wing.",
+   "start": 132.86,
+   "end": 136.68,
+   "text": "The Netherlands have won the second ball. It is Neeskens's now.",
+   "caption": "The Netherlands have won the second ball. It is Neeskens's now.",
    "basis": "simulated"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 128.15,
-   "end": 130.83,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
+   "start": 136.98,
+   "end": 140.12,
+   "text": "Ardiles arrives like a train, and he gets the ball.",
+   "caption": "Ardiles arrives like a train, and he gets the ball.",
    "basis": "simulated"
   },
   {
    "id": "l031",
    "voice": "second",
-   "start": 131.13,
-   "end": 135.3,
-   "text": "The ball has just stopped on a pile of paper. You do not practise that.",
-   "caption": "The ball has just stopped on a pile of paper. You do not practise that.",
+   "start": 140.42,
+   "end": 144.59,
+   "text": "That is why you play with two up there. One goes short, one goes long.",
+   "caption": "That is why you play with two up there. One goes short, one goes long.",
    "basis": "opinion"
   },
   {
    "id": "l032",
-   "voice": "main",
-   "start": 138.14,
-   "end": 140.65,
-   "text": "Now the Netherlands build, through Haan.",
-   "caption": "Now the Netherlands build, through Haan.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 147.1,
+   "end": 149.96,
+   "text": "They will be sweeping this pitch until Christmas.",
+   "caption": "They will be sweeping this pitch until Christmas.",
+   "basis": "opinion"
   },
   {
    "id": "l033",
    "voice": "main",
-   "start": 140.95,
-   "end": 143.58,
-   "text": "Olguin is strong, and he shepherds it out.",
-   "caption": "Olguin is strong, and he shepherds it out.",
+   "start": 151.36,
+   "end": 154.89,
+   "text": "Kempes takes the throw himself, and gets it straight back.",
+   "caption": "Kempes takes the throw himself, and gets it straight back.",
    "basis": "simulated"
   },
   {
    "id": "l034",
-   "voice": "second",
-   "start": 143.88,
-   "end": 146.56,
-   "text": "Willy van de Kerkhof has hardly wasted a ball.",
-   "caption": "Willy van de Kerkhof has hardly wasted a ball.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 155.19,
+   "end": 158.72,
+   "text": "Not quite the weight on it, and Poortvliet says thank you.",
+   "caption": "Not quite the weight on it, and Poortvliet says thank you.",
+   "basis": "simulated"
   },
   {
    "id": "l035",
    "voice": "second",
-   "start": 148.08,
-   "end": 152.42,
-   "text": "Gonella is close to the play every time. He has good legs, for a referee.",
-   "caption": "Gonella is close to the play every time. He has good legs, for a referee.",
+   "start": 159.02,
+   "end": 162.45,
+   "text": "Both sides are still finding out how fast the other one is.",
+   "caption": "Both sides are still finding out how fast the other one is.",
    "basis": "opinion"
   },
   {
    "id": "l036",
    "voice": "main",
-   "start": 153.83,
-   "end": 156.74,
+   "start": 166.39,
+   "end": 169.3,
    "text": "A free kick from Haan, Rep gets his head to it!",
    "caption": "A free kick from Haan, Rep gets his head to it!",
    "basis": "sourced"
@@ -611,8 +682,8 @@
   {
    "id": "l037",
    "voice": "main",
-   "start": 157.09,
-   "end": 158.35,
+   "start": 169.65,
+   "end": 170.91,
    "text": "Wide! He was free!",
    "caption": "Wide! He was free!",
    "basis": "sourced"
@@ -620,1385 +691,1385 @@
   {
    "id": "l038",
    "voice": "second",
-   "start": 162.48,
-   "end": 165.85,
-   "text": "You have to move the ball quicker than that at this level.",
-   "caption": "You have to move the ball quicker than that at this level.",
+   "start": 175.21,
+   "end": 179.04,
+   "text": "Imagine passing through all that paper. You do not practise that.",
+   "caption": "Imagine passing through all that paper. You do not practise that.",
    "basis": "opinion"
   },
   {
    "id": "l039",
    "voice": "main",
-   "start": 168.31,
-   "end": 171.39,
-   "text": "A long throw from Fillol, and Ardiles is on to it.",
-   "caption": "A long throw from Fillol, and Ardiles is on to it.",
+   "start": 180.37,
+   "end": 183.96,
+   "text": "A throw-in to the Netherlands, taken quickly by Poortvliet.",
+   "caption": "A throw-in to the Netherlands, taken quickly by Poortvliet.",
    "basis": "simulated"
   },
   {
    "id": "l040",
    "voice": "main",
-   "start": 171.69,
-   "end": 174.21,
-   "text": "Wide now, to Ortiz, and he has got room.",
-   "caption": "Wide now, to Ortiz, and he has got room.",
+   "start": 184.26,
+   "end": 187.85,
+   "text": "Willy van de Kerkhof waits, and waits, and slips it to Rep.",
+   "caption": "Willy van de Kerkhof waits, and waits, and slips it to Rep.",
    "basis": "simulated"
   },
   {
    "id": "l041",
    "voice": "main",
-   "start": 174.51,
-   "end": 177.47,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
+   "start": 188.15,
+   "end": 190.72,
+   "text": "He runs into a crowd of Argentine shirts.",
+   "caption": "He runs into a crowd of Argentine shirts.",
    "basis": "simulated"
   },
   {
    "id": "l042",
    "voice": "second",
-   "start": 177.77,
-   "end": 183.09,
-   "text": "Neeskens is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Neeskens is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "start": 193.12,
+   "end": 196.37,
+   "text": "Ortiz wants to test Brandts early. I would do the same.",
+   "caption": "Ortiz wants to test Brandts early. I would do the same.",
    "basis": "opinion"
   },
   {
    "id": "l043",
-   "voice": "second",
-   "start": 184.99,
-   "end": 189.04,
-   "text": "Galvan has read everything so far. It is like he has seen the script.",
-   "caption": "Galvan has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 198.25,
+   "end": 200.48,
+   "text": "Passarella heads it down to Kempes.",
+   "caption": "Passarella heads it down to Kempes.",
+   "basis": "simulated"
   },
   {
    "id": "l044",
    "voice": "main",
-   "start": 189.34,
-   "end": 193.62,
-   "text": "The Netherlands win it in midfield, Neeskens with a good strong tackle.",
-   "caption": "The Netherlands win it in midfield, Neeskens with a good strong tackle.",
+   "start": 200.78,
+   "end": 204.15,
+   "text": "Bertoni stops, and starts, and he is half a yard clear.",
+   "caption": "Bertoni stops, and starts, and he is half a yard clear.",
    "basis": "simulated"
   },
   {
    "id": "l045",
    "voice": "main",
-   "start": 193.92,
-   "end": 196.48,
-   "text": "He runs into a crowd of Argentine shirts.",
-   "caption": "He runs into a crowd of Argentine shirts.",
+   "start": 204.45,
+   "end": 207.92,
+   "text": "And it will not come down for Luque. Krol heads it clear.",
+   "caption": "And it will not come down for Luque. Krol heads it clear.",
    "basis": "simulated"
   },
   {
    "id": "l046",
-   "voice": "main",
-   "start": 198.57,
-   "end": 201.99,
-   "text": "Willy van de Kerkhof gives it away, straight to Gallego.",
-   "caption": "Willy van de Kerkhof gives it away, straight to Gallego.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 209.65,
+   "end": 216.45,
+   "text": "The last time these two met at a World Cup was in nineteen seventy-four. The Netherlands won it by four goals to nil.",
+   "caption": "The last time these two met at a World Cup was in nineteen seventy-four. The Netherlands won it by four goals to nil.",
+   "basis": "sourced"
   },
   {
    "id": "l047",
    "voice": "main",
-   "start": 202.29,
-   "end": 204.69,
-   "text": "He finds Ortiz, with his back to goal.",
-   "caption": "He finds Ortiz, with his back to goal.",
+   "start": 219.57,
+   "end": 222.36,
+   "text": "Brandts takes it down on his thigh. No panic.",
+   "caption": "Brandts takes it down on his thigh. No panic.",
    "basis": "simulated"
   },
   {
    "id": "l048",
    "voice": "main",
-   "start": 204.99,
-   "end": 208.24,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
+   "start": 222.66,
+   "end": 224.95,
+   "text": "Here is Rep, coming in off the wing.",
+   "caption": "Here is Rep, coming in off the wing.",
    "basis": "simulated"
   },
   {
    "id": "l049",
-   "voice": "second",
-   "start": 209.64,
-   "end": 213.92,
-   "text": "Jongbloed is shouting at his defenders. I think I know what he is saying.",
-   "caption": "Jongbloed is shouting at his defenders. I think I know what he is saying.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 225.25,
+   "end": 229.01,
+   "text": "It comes to nothing, but you can feel the Netherlands growing.",
+   "caption": "It comes to nothing, but you can feel the Netherlands growing.",
+   "basis": "simulated"
   },
   {
    "id": "l050",
    "voice": "main",
-   "start": 214.22,
-   "end": 217.08,
-   "text": "Willy van de Kerkhof drops deep to collect it.",
-   "caption": "Willy van de Kerkhof drops deep to collect it.",
+   "start": 231.42,
+   "end": 233.59,
+   "text": "Fillol rolls it out to Passarella.",
+   "caption": "Fillol rolls it out to Passarella.",
    "basis": "simulated"
   },
   {
    "id": "l051",
    "voice": "main",
-   "start": 217.38,
-   "end": 220.23,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
+   "start": 233.89,
+   "end": 237.43,
+   "text": "Argentina pull them left, and then hit it right, to Ortiz.",
+   "caption": "Argentina pull them left, and then hit it right, to Ortiz.",
    "basis": "simulated"
   },
   {
    "id": "l052",
    "voice": "main",
-   "start": 222.85,
-   "end": 225.42,
-   "text": "Fillol takes his time, then finds Galvan.",
-   "caption": "Fillol takes his time, then finds Galvan.",
+   "start": 237.73,
+   "end": 241.09,
+   "text": "It fizzles out, and Argentina have to come back for it.",
+   "caption": "It fizzles out, and Argentina have to come back for it.",
    "basis": "simulated"
   },
   {
    "id": "l053",
-   "voice": "main",
-   "start": 225.72,
-   "end": 228.12,
-   "text": "Luque checks back onto his other foot.",
-   "caption": "Luque checks back onto his other foot.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 242.45,
+   "end": 246.85,
+   "text": "Nice and calm from Jongbloed. A nervous goalkeeper makes a nervous defence.",
+   "caption": "Nice and calm from Jongbloed. A nervous goalkeeper makes a nervous defence.",
+   "basis": "opinion"
   },
   {
    "id": "l054",
-   "voice": "main",
-   "start": 228.42,
-   "end": 231.67,
-   "text": "Cut out by Krol, who has had a very tidy game so far.",
-   "caption": "Cut out by Krol, who has had a very tidy game so far.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 248.6,
+   "end": 253.57,
+   "text": "The Netherlands have width. What they do not have is somebody arriving in the middle.",
+   "caption": "The Netherlands have width. What they do not have is somebody arriving in the middle.",
+   "basis": "opinion"
   },
   {
    "id": "l055",
-   "voice": "second",
-   "start": 231.97,
-   "end": 235.8,
-   "text": "I wonder what Cesar Luis Menotti will tell them at the next break.",
-   "caption": "I wonder what Cesar Luis Menotti will tell them at the next break.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 259.85,
+   "end": 265.14,
+   "text": "The referee reaches for his pocket. It is yellow, for Krol, number five, the Netherlands.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Krol, number five, the Netherlands.",
+   "basis": "sourced"
   },
   {
    "id": "l056",
    "voice": "second",
-   "start": 237.63,
-   "end": 240.54,
-   "text": "The full back is dying to go forward. Let him go.",
-   "caption": "The full back is dying to go forward. Let him go.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l057",
-   "voice": "second",
-   "start": 242.05,
-   "end": 243.71,
-   "text": "It is still finely balanced.",
-   "caption": "It is still finely balanced.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l058",
-   "voice": "main",
-   "start": 247.29,
-   "end": 251.33,
-   "text": "Krol goes into the book. Yellow card, number five, the Netherlands.",
-   "caption": "Krol goes into the book. Yellow card, number five, the Netherlands.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l059",
-   "voice": "second",
-   "start": 251.68,
-   "end": 252.88,
+   "start": 265.49,
+   "end": 266.69,
    "text": "A tackle on Bertoni.",
    "caption": "A tackle on Bertoni.",
    "basis": "sourced"
   },
   {
-   "id": "l060",
+   "id": "l057",
    "voice": "second",
-   "start": 255.35,
-   "end": 259.41,
-   "text": "There is a long way to go, and you can see that nobody wants to rush.",
-   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
+   "start": 270.39,
+   "end": 273.31,
+   "text": "The full back is dying to go forward. Let him go.",
+   "caption": "The full back is dying to go forward. Let him go.",
    "basis": "opinion"
   },
   {
-   "id": "l061",
+   "id": "l058",
    "voice": "main",
-   "start": 259.71,
-   "end": 262.45,
-   "text": "Haan, number nine, wants it, and he gets it.",
-   "caption": "Haan, number nine, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l062",
-   "voice": "main",
-   "start": 262.75,
-   "end": 264.86,
-   "text": "And Kempes tracks back to win it.",
-   "caption": "And Kempes tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l063",
-   "voice": "main",
-   "start": 266.88,
-   "end": 270.25,
-   "text": "Three passes, four passes, and Argentina are moving up.",
-   "caption": "Three passes, four passes, and Argentina are moving up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l064",
-   "voice": "main",
-   "start": 270.55,
-   "end": 273.63,
-   "text": "Ardiles switches it, all the way across the pitch.",
-   "caption": "Ardiles switches it, all the way across the pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l065",
-   "voice": "main",
-   "start": 273.93,
-   "end": 275.08,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l066",
-   "voice": "second",
-   "start": 277.09,
-   "end": 281.94,
-   "text": "Kempes did not score at all in the first round. Since then you cannot keep him out.",
-   "caption": "Kempes did not score at all in the first round. Since then you cannot keep him out.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l067",
-   "voice": "main",
-   "start": 285.82,
-   "end": 288.68,
-   "text": "Loose ball, and it is Neeskens who gets there.",
-   "caption": "Loose ball, and it is Neeskens who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l068",
-   "voice": "main",
-   "start": 288.98,
-   "end": 293.59,
-   "text": "He cannot find a way through, and the Netherlands turn round and start again.",
-   "caption": "He cannot find a way through, and the Netherlands turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l069",
-   "voice": "second",
-   "start": 293.89,
-   "end": 298.35,
-   "text": "The Netherlands are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "The Netherlands are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l070",
-   "voice": "second",
-   "start": 300.53,
-   "end": 303.16,
-   "text": "That is good covering. One goes, one stays.",
-   "caption": "That is good covering. One goes, one stays.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l071",
-   "voice": "main",
-   "start": 303.46,
-   "end": 306.43,
-   "text": "Argentina have it, and Ardiles wants it to feet.",
-   "caption": "Argentina have it, and Ardiles wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l072",
-   "voice": "main",
-   "start": 306.73,
-   "end": 309.63,
-   "text": "Brandts slides, and he takes the ball, cleanly.",
-   "caption": "Brandts slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l073",
-   "voice": "second",
-   "start": 311.97,
-   "end": 314.65,
-   "text": "I love that. Head up, no panic, right pass.",
-   "caption": "I love that. Head up, no panic, right pass.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l074",
-   "voice": "main",
-   "start": 314.95,
-   "end": 317.57,
-   "text": "Brandts, on the ball, inside his own half.",
-   "caption": "Brandts, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l075",
-   "voice": "main",
-   "start": 317.87,
-   "end": 321.07,
-   "text": "And Tarantini says no thanks, and thumps it upfield.",
-   "caption": "And Tarantini says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l076",
-   "voice": "main",
-   "start": 324.02,
-   "end": 326.65,
-   "text": "A simple ball from Tarantini into Gallego.",
-   "caption": "A simple ball from Tarantini into Gallego.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l077",
-   "voice": "main",
-   "start": 326.95,
-   "end": 329.97,
-   "text": "The Netherlands win it, and now it is their turn.",
-   "caption": "The Netherlands win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l078",
-   "voice": "second",
-   "start": 330.27,
-   "end": 333.98,
-   "text": "Bertoni keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Bertoni keeps drifting inside. That leaves the whole wing open.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l079",
-   "voice": "second",
-   "start": 336.55,
-   "end": 339.52,
-   "text": "Gonella is letting the game flow, and I like that.",
-   "caption": "Gonella is letting the game flow, and I like that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l080",
-   "voice": "main",
-   "start": 343.09,
-   "end": 346.74,
-   "text": "Olguin crosses, and it is Passarella, the captain, up front!",
-   "caption": "Olguin crosses, and it is Passarella, the captain, up front!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l081",
-   "voice": "main",
-   "start": 347.09,
-   "end": 348.06,
-   "text": "Over the bar.",
-   "caption": "Over the bar.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l082",
-   "voice": "second",
-   "start": 351.08,
-   "end": 354.68,
-   "text": "Somebody in that defence has done his homework on Rensenbrink.",
-   "caption": "Somebody in that defence has done his homework on Rensenbrink.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l083",
-   "voice": "main",
-   "start": 355.99,
-   "end": 360.83,
-   "text": "The Netherlands on the ball. Willy van de Kerkhof is the one who makes them tick.",
-   "caption": "The Netherlands on the ball. Willy van de Kerkhof is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l084",
-   "voice": "main",
-   "start": 361.13,
-   "end": 365.34,
-   "text": "Rene van de Kerkhof and Rensenbrink, side by side, both asking for it.",
-   "caption": "Rene van de Kerkhof and Rensenbrink, side by side, both asking for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l085",
-   "voice": "main",
-   "start": 365.64,
-   "end": 368.5,
-   "text": "He waits too long, and Galvan closes the door.",
-   "caption": "He waits too long, and Galvan closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l086",
-   "voice": "second",
-   "start": 368.8,
-   "end": 372.57,
-   "text": "Look at the shape of Argentina. Two lines, very close together.",
-   "caption": "Look at the shape of Argentina. Two lines, very close together.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l087",
-   "voice": "main",
-   "start": 375.3,
-   "end": 378.49,
-   "text": "A throw-in to Argentina, taken quickly by Tarantini.",
-   "caption": "A throw-in to Argentina, taken quickly by Tarantini.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l088",
-   "voice": "main",
-   "start": 378.79,
-   "end": 381.99,
-   "text": "Now the pace goes up. Gallego, Ortiz, Gallego again.",
-   "caption": "Now the pace goes up. Gallego, Ortiz, Gallego again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l089",
-   "voice": "main",
-   "start": 382.29,
-   "end": 384.97,
-   "text": "Neeskens was there again. He is everywhere.",
-   "caption": "Neeskens was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l090",
-   "voice": "main",
-   "start": 387.45,
-   "end": 390.58,
-   "text": "Here come the Netherlands. Neeskens leads them out.",
-   "caption": "Here come the Netherlands. Neeskens leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l091",
-   "voice": "main",
-   "start": 390.88,
-   "end": 394.02,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l092",
-   "voice": "second",
-   "start": 394.32,
-   "end": 398.89,
-   "text": "When Neeskens has it, everybody else starts to run. That tells you something.",
-   "caption": "When Neeskens has it, everybody else starts to run. That tells you something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l093",
-   "voice": "second",
-   "start": 400.77,
-   "end": 405.06,
-   "text": "Ernst Happel will be happy with that shape. It is exactly what he wanted.",
-   "caption": "Ernst Happel will be happy with that shape. It is exactly what he wanted.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l094",
-   "voice": "main",
-   "start": 406.42,
-   "end": 409.16,
-   "text": "Back to Kempes, and he tries the other side.",
-   "caption": "Back to Kempes, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l095",
-   "voice": "main",
-   "start": 409.46,
-   "end": 411.97,
-   "text": "Gallego looks for the gap. Is there one?",
-   "caption": "Gallego looks for the gap. Is there one?",
-   "basis": "simulated"
-  },
-  {
-   "id": "l096",
-   "voice": "main",
-   "start": 412.27,
-   "end": 414.9,
-   "text": "Not this time. Neeskens gets back in time.",
-   "caption": "Not this time. Neeskens gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l097",
-   "voice": "main",
-   "start": 417.21,
-   "end": 419.44,
-   "text": "Jansen to Brandts, no hurry at all.",
-   "caption": "Jansen to Brandts, no hurry at all.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 419.74,
-   "end": 421.18,
-   "text": "Olguin heads it away.",
-   "caption": "Olguin heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l099",
-   "voice": "second",
-   "start": 421.48,
-   "end": 425.88,
-   "text": "They are doubling up on Rensenbrink every time he gets it. That is respect.",
-   "caption": "They are doubling up on Rensenbrink every time he gets it. That is respect.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l100",
-   "voice": "second",
-   "start": 428.16,
-   "end": 430.45,
-   "text": "Nobody wants to make the first mistake.",
-   "caption": "Nobody wants to make the first mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l101",
-   "voice": "main",
-   "start": 430.75,
-   "end": 433.88,
-   "text": "Argentina keep it. Olguin, Gallego, back to Olguin.",
-   "caption": "Argentina keep it. Olguin, Gallego, back to Olguin.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l102",
-   "voice": "main",
-   "start": 434.18,
-   "end": 437.32,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l103",
-   "voice": "main",
-   "start": 439.13,
-   "end": 442.43,
-   "text": "Willy van de Kerkhof picks it up in the centre circle.",
-   "caption": "Willy van de Kerkhof picks it up in the centre circle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l104",
-   "voice": "main",
-   "start": 442.73,
-   "end": 446.84,
-   "text": "Rene van de Kerkhof pulls out to the left, and Olguin has to follow.",
-   "caption": "Rene van de Kerkhof pulls out to the left, and Olguin has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 447.14,
-   "end": 449.25,
-   "text": "But Olguin reads it and steps in.",
-   "caption": "But Olguin reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l106",
-   "voice": "second",
-   "start": 449.55,
-   "end": 453.03,
-   "text": "Gonella has a word with both captains. Calm down, he says.",
-   "caption": "Gonella has a word with both captains. Calm down, he says.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l107",
-   "voice": "main",
-   "start": 456.05,
-   "end": 458.96,
-   "text": "And there is Bertoni, number four, on the move.",
-   "caption": "And there is Bertoni, number four, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 459.26,
-   "end": 461.66,
-   "text": "Ortiz down the line now, at full pace.",
-   "caption": "Ortiz down the line now, at full pace.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
-   "voice": "main",
-   "start": 461.96,
-   "end": 465.38,
-   "text": "The Netherlands have everybody back. There is no way in.",
-   "caption": "The Netherlands have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l110",
-   "voice": "second",
-   "start": 468.08,
-   "end": 471.51,
-   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l111",
-   "voice": "main",
-   "start": 474.56,
-   "end": 476.74,
-   "text": "Luque, into the box, finds Kempes!",
-   "caption": "Luque, into the box, finds Kempes!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l112",
-   "voice": "main",
-   "start": 477.49,
-   "end": 480.0,
-   "text": "He slides it in! Kempes! Argentina lead!",
-   "caption": "He slides it in! Kempes! Argentina lead!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l113",
-   "voice": "second",
-   "start": 480.35,
-   "end": 485.37,
-   "text": "Left foot, stretching, and still too quick for Jongbloed. The paper is flying again.",
-   "caption": "Left foot, stretching, and still too quick for Jongbloed. The paper is flying again.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l114",
-   "voice": "main",
-   "start": 485.72,
-   "end": 490.51,
-   "text": "Kempes, number ten, in the thirty-eighth minute. Argentina one, Netherlands nil.",
-   "caption": "Kempes, number ten, in the thirty-eighth minute. Argentina one, Netherlands nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l115",
-   "voice": "second",
-   "start": 490.86,
-   "end": 496.23,
-   "text": "He slides as he shoots. That puts him a yard ahead of the defender and under the goalkeeper.",
-   "caption": "He slides as he shoots. That puts him a yard ahead of the defender and under the goalkeeper.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l116",
-   "voice": "main",
-   "start": 497.61,
-   "end": 501.43,
-   "text": "Ardiles goes into the book. Yellow card, number two, Argentina.",
-   "caption": "Ardiles goes into the book. Yellow card, number two, Argentina.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l117",
-   "voice": "second",
-   "start": 504.85,
-   "end": 507.25,
-   "text": "The Netherlands have found a rhythm here.",
-   "caption": "The Netherlands have found a rhythm here.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l118",
-   "voice": "main",
-   "start": 507.55,
-   "end": 510.4,
-   "text": "Jansen plays it short to Willy van de Kerkhof.",
-   "caption": "Jansen plays it short to Willy van de Kerkhof.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l119",
-   "voice": "main",
-   "start": 510.7,
-   "end": 514.12,
-   "text": "Tarantini stays on his feet, and that is why he wins it.",
-   "caption": "Tarantini stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l120",
-   "voice": "main",
-   "start": 515.57,
-   "end": 518.82,
-   "text": "Argentina start again from the back, with Passarella.",
-   "caption": "Argentina start again from the back, with Passarella.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l121",
-   "voice": "main",
-   "start": 519.12,
-   "end": 522.14,
-   "text": "A lovely touch from Luque, and he is facing goal.",
-   "caption": "A lovely touch from Luque, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l122",
-   "voice": "main",
-   "start": 522.44,
-   "end": 524.73,
-   "text": "Krol gets a foot in. Good defending.",
-   "caption": "Krol gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l123",
-   "voice": "second",
-   "start": 526.41,
-   "end": 528.76,
-   "text": "You can hear every shout from the bench.",
-   "caption": "You can hear every shout from the bench.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l124",
-   "voice": "main",
-   "start": 529.06,
-   "end": 532.42,
-   "text": "Brandts steps in front of Bertoni and takes it off him.",
-   "caption": "Brandts steps in front of Bertoni and takes it off him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l125",
-   "voice": "main",
-   "start": 532.72,
-   "end": 535.74,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l126",
-   "voice": "main",
-   "start": 538.19,
-   "end": 541.33,
-   "text": "On the ball now, Galvan, number seven, in no hurry.",
-   "caption": "On the ball now, Galvan, number seven, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l127",
-   "voice": "main",
-   "start": 541.63,
-   "end": 543.01,
-   "text": "Ortiz takes on Krol.",
-   "caption": "Ortiz takes on Krol.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l128",
-   "voice": "main",
-   "start": 543.31,
-   "end": 545.93,
-   "text": "Willy van de Kerkhof nicks it off his toe.",
-   "caption": "Willy van de Kerkhof nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l129",
-   "voice": "second",
-   "start": 547.38,
-   "end": 550.97,
-   "text": "One good run, that is all it needs. Somebody has to make it.",
-   "caption": "One good run, that is all it needs. Somebody has to make it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l130",
-   "voice": "main",
-   "start": 557.39,
-   "end": 561.2,
-   "text": "The whistle goes for half-time. Argentina one, Netherlands nil.",
-   "caption": "The whistle goes for half-time. Argentina one, Netherlands nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l131",
-   "voice": "second",
-   "start": 561.55,
-   "end": 565.15,
-   "text": "One goal in it, and the Dutch look annoyed more than worried.",
-   "caption": "One goal in it, and the Dutch look annoyed more than worried.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l132",
-   "voice": "main",
-   "start": 566.7,
-   "end": 568.99,
-   "text": "The teams are back out. Second half.",
-   "caption": "The teams are back out. Second half.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 572.33,
-   "end": 574.67,
-   "text": "One-two between Haan and Rensenbrink.",
-   "caption": "One-two between Haan and Rensenbrink.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l134",
-   "voice": "main",
-   "start": 574.97,
-   "end": 578.34,
-   "text": "A clever little pass inside, and Rensenbrink is moving.",
-   "caption": "A clever little pass inside, and Rensenbrink is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l135",
-   "voice": "main",
-   "start": 578.64,
-   "end": 581.26,
-   "text": "Olguin is strong, and he shepherds it out.",
-   "caption": "Olguin is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l136",
-   "voice": "second",
-   "start": 583.91,
-   "end": 587.91,
-   "text": "Argentina have the goal, and now they can wait and hit on the break.",
-   "caption": "Argentina have the goal, and now they can wait and hit on the break.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l137",
-   "voice": "main",
-   "start": 588.21,
-   "end": 591.18,
-   "text": "Won back by Gallego, and Argentina can go again.",
-   "caption": "Won back by Gallego, and Argentina can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l138",
-   "voice": "main",
-   "start": 591.48,
-   "end": 594.73,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l139",
-   "voice": "main",
-   "start": 596.63,
-   "end": 601.13,
-   "text": "Willy van de Kerkhof, still Willy van de Kerkhof, he will not let go of it.",
-   "caption": "Willy van de Kerkhof, still Willy van de Kerkhof, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l140",
-   "voice": "main",
-   "start": 601.43,
-   "end": 604.74,
-   "text": "Willy van de Kerkhof plays it round the corner to Rep.",
-   "caption": "Willy van de Kerkhof plays it round the corner to Rep.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l141",
-   "voice": "main",
-   "start": 605.04,
-   "end": 608.0,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l142",
-   "voice": "second",
-   "start": 610.7,
-   "end": 614.41,
-   "text": "The Netherlands have not lost their heads. That is a good sign.",
-   "caption": "The Netherlands have not lost their heads. That is a good sign.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 614.71,
-   "end": 617.57,
-   "text": "Fillol goes long this time, looking for Luque.",
-   "caption": "Fillol goes long this time, looking for Luque.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l144",
-   "voice": "main",
-   "start": 617.87,
-   "end": 620.55,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l145",
-   "voice": "main",
-   "start": 627.69,
-   "end": 629.29,
-   "text": "Luque goes past Brandts!",
-   "caption": "Luque goes past Brandts!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l146",
-   "voice": "main",
-   "start": 629.64,
-   "end": 635.9,
-   "text": "Out comes Jongbloed, outside his box, and he kicks it away. Number eight, and he plays like a number five.",
-   "caption": "Out comes Jongbloed, outside his box, and he kicks it away. Number eight, and he plays like a number five.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l147",
-   "voice": "second",
-   "start": 639.27,
-   "end": 643.39,
-   "text": "How do the Netherlands react? The next ten minutes will tell us a lot.",
-   "caption": "How do the Netherlands react? The next ten minutes will tell us a lot.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l148",
-   "voice": "main",
-   "start": 644.7,
-   "end": 647.32,
+   "start": 273.61,
+   "end": 276.23,
    "text": "Jansen chests it down and plays it simple.",
    "caption": "Jansen chests it down and plays it simple.",
    "basis": "simulated"
   },
   {
-   "id": "l149",
+   "id": "l059",
    "voice": "main",
-   "start": 647.62,
-   "end": 650.02,
-   "text": "Rensenbrink spins away from Tarantini.",
-   "caption": "Rensenbrink spins away from Tarantini.",
+   "start": 276.53,
+   "end": 279.78,
+   "text": "Olguin stays on his feet, and that is why he wins it.",
+   "caption": "Olguin stays on his feet, and that is why he wins it.",
    "basis": "simulated"
   },
   {
-   "id": "l150",
-   "voice": "main",
-   "start": 650.32,
-   "end": 653.17,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l151",
-   "voice": "main",
-   "start": 654.55,
-   "end": 659.05,
-   "text": "Kempes and Ardiles, the two of them, passing it round Willy van de Kerkhof.",
-   "caption": "Kempes and Ardiles, the two of them, passing it round Willy van de Kerkhof.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l152",
-   "voice": "main",
-   "start": 659.35,
-   "end": 662.15,
-   "text": "He slides it into Bertoni, between the lines.",
-   "caption": "He slides it into Bertoni, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l153",
-   "voice": "main",
-   "start": 662.45,
-   "end": 665.24,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l154",
+   "id": "l060",
    "voice": "second",
-   "start": 665.54,
-   "end": 669.37,
+   "start": 281.92,
+   "end": 284.78,
+   "text": "The first pass forward is always the hardest one.",
+   "caption": "The first pass forward is always the hardest one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l061",
+   "voice": "second",
+   "start": 289.65,
+   "end": 294.51,
+   "text": "Kempes did not score at all in the first round. Since then you cannot keep him out.",
+   "caption": "Kempes did not score at all in the first round. Since then you cannot keep him out.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l062",
+   "voice": "second",
+   "start": 298.4,
+   "end": 301.95,
+   "text": "You can tell a lot from the first tackles. Nobody is hiding.",
+   "caption": "You can tell a lot from the first tackles. Nobody is hiding.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l063",
+   "voice": "main",
+   "start": 304.13,
+   "end": 308.57,
+   "text": "Straight out of Willy van de Kerkhof's feet, and Kempes is up and running.",
+   "caption": "Straight out of Willy van de Kerkhof's feet, and Kempes is up and running.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l064",
+   "voice": "main",
+   "start": 308.87,
+   "end": 311.67,
+   "text": "Bertoni is on his toes, waiting for this one.",
+   "caption": "Bertoni is on his toes, waiting for this one.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l065",
+   "voice": "main",
+   "start": 311.97,
+   "end": 314.71,
+   "text": "Krol was favourite for that, and he gets it.",
+   "caption": "Krol was favourite for that, and he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l066",
+   "voice": "main",
+   "start": 319.65,
+   "end": 326.53,
+   "text": "There is a running track around the pitch here, so the crowd is further away. You would never know it from the noise.",
+   "caption": "There is a running track around the pitch here, so the crowd is further away. You would never know it from the noise.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l067",
+   "voice": "second",
+   "start": 330.05,
+   "end": 332.97,
+   "text": "Argentina defend as if every ball is the last one.",
+   "caption": "Argentina defend as if every ball is the last one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l068",
+   "voice": "main",
+   "start": 334.68,
+   "end": 337.71,
+   "text": "It breaks to Willy van de Kerkhof, and he is off.",
+   "caption": "It breaks to Willy van de Kerkhof, and he is off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l069",
+   "voice": "main",
+   "start": 338.01,
+   "end": 341.77,
+   "text": "Rensenbrink and Galvan have been doing this dance for a while.",
+   "caption": "Rensenbrink and Galvan have been doing this dance for a while.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l070",
+   "voice": "main",
+   "start": 342.07,
+   "end": 345.43,
+   "text": "Cut out by Galvan, who has had a very tidy game so far.",
+   "caption": "Cut out by Galvan, who has had a very tidy game so far.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l071",
+   "voice": "second",
+   "start": 345.73,
+   "end": 349.45,
+   "text": "There is a bit of needle in this one. You can hear the tackles.",
+   "caption": "There is a bit of needle in this one. You can hear the tackles.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l072",
+   "voice": "main",
+   "start": 355.65,
+   "end": 359.3,
+   "text": "Olguin crosses, and it is Passarella, the captain, up front!",
+   "caption": "Olguin crosses, and it is Passarella, the captain, up front!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l073",
+   "voice": "main",
+   "start": 359.65,
+   "end": 360.63,
+   "text": "Over the bar.",
+   "caption": "Over the bar.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l074",
+   "voice": "second",
+   "start": 364.45,
+   "end": 368.28,
    "text": "I would try one from distance, just to make the goalkeeper think.",
    "caption": "I would try one from distance, just to make the goalkeeper think.",
    "basis": "opinion"
   },
   {
-   "id": "l155",
+   "id": "l075",
+   "voice": "main",
+   "start": 370.23,
+   "end": 374.56,
+   "text": "Passarella to Gallego. Gallego to Olguin. Argentina are happy with that.",
+   "caption": "Passarella to Gallego. Gallego to Olguin. Argentina are happy with that.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l076",
+   "voice": "main",
+   "start": 374.86,
+   "end": 377.77,
+   "text": "Gallego steps over it, and Ortiz is behind him.",
+   "caption": "Gallego steps over it, and Ortiz is behind him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l077",
+   "voice": "main",
+   "start": 378.07,
+   "end": 382.0,
+   "text": "Neeskens intercepts, and now Argentina have to run the other way.",
+   "caption": "Neeskens intercepts, and now Argentina have to run the other way.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l078",
    "voice": "second",
-   "start": 670.72,
-   "end": 674.38,
-   "text": "Tarantini is talking all the time. You can see his arms going.",
-   "caption": "Tarantini is talking all the time. You can see his arms going.",
+   "start": 382.3,
+   "end": 384.59,
+   "text": "All those forwards, and still nothing.",
+   "caption": "All those forwards, and still nothing.",
    "basis": "opinion"
   },
   {
-   "id": "l156",
-   "voice": "main",
-   "start": 676.2,
-   "end": 679.96,
-   "text": "Willy van de Kerkhof asks for it, and Brandts gives it to him.",
-   "caption": "Willy van de Kerkhof asks for it, and Brandts gives it to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l157",
-   "voice": "main",
-   "start": 680.26,
-   "end": 682.43,
-   "text": "And Gallego tracks back to win it.",
-   "caption": "And Gallego tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l158",
+   "id": "l079",
    "voice": "second",
-   "start": 682.73,
-   "end": 686.27,
-   "text": "It is a dangerous score, this. One goal changes everything.",
-   "caption": "It is a dangerous score, this. One goal changes everything.",
+   "start": 387.32,
+   "end": 390.69,
+   "text": "The longer it stays like this, the heavier the ball gets.",
+   "caption": "The longer it stays like this, the heavier the ball gets.",
    "basis": "opinion"
   },
   {
-   "id": "l159",
+   "id": "l080",
+   "voice": "main",
+   "start": 390.99,
+   "end": 393.22,
+   "text": "The Netherlands again. Haan has it.",
+   "caption": "The Netherlands again. Haan has it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l081",
+   "voice": "main",
+   "start": 393.52,
+   "end": 397.34,
+   "text": "Rene van de Kerkhof lets it run too far, and Tarantini mops up.",
+   "caption": "Rene van de Kerkhof lets it run too far, and Tarantini mops up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l082",
    "voice": "second",
-   "start": 687.66,
-   "end": 690.86,
-   "text": "Argentina look a different team with a goal in the bag.",
-   "caption": "Argentina look a different team with a goal in the bag.",
+   "start": 398.96,
+   "end": 403.02,
+   "text": "Jansen has read everything so far. It is like he has seen the script.",
+   "caption": "Jansen has read everything so far. It is like he has seen the script.",
    "basis": "opinion"
   },
   {
-   "id": "l160",
+   "id": "l083",
    "voice": "main",
-   "start": 691.16,
-   "end": 693.62,
-   "text": "Tarantini looks up, and he has options.",
-   "caption": "Tarantini looks up, and he has options.",
+   "start": 403.32,
+   "end": 405.89,
+   "text": "Fillol takes his time, then finds Galvan.",
+   "caption": "Fillol takes his time, then finds Galvan.",
    "basis": "simulated"
   },
   {
-   "id": "l161",
+   "id": "l084",
    "voice": "main",
-   "start": 693.92,
-   "end": 695.07,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
+   "start": 406.19,
+   "end": 410.18,
+   "text": "Ortiz and Luque go for the same ball, and neither of them gets it.",
+   "caption": "Ortiz and Luque go for the same ball, and neither of them gets it.",
    "basis": "simulated"
   },
   {
-   "id": "l162",
-   "voice": "main",
-   "start": 699.94,
-   "end": 704.38,
-   "text": "A change for the Netherlands. Number eighteen, Nanninga, comes on for Rep.",
-   "caption": "A change for the Netherlands. Number eighteen, Nanninga, comes on for Rep.",
+   "id": "l085",
+   "voice": "second",
+   "start": 412.69,
+   "end": 415.32,
+   "text": "Jansen and Krol have hardly put a foot wrong.",
+   "caption": "Jansen and Krol have hardly put a foot wrong.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l086",
+   "voice": "second",
+   "start": 419.65,
+   "end": 425.02,
+   "text": "Before today Argentina had played six matches here, with twelve goals for and three against.",
+   "caption": "Before today Argentina had played six matches here, with twelve goals for and three against.",
    "basis": "sourced"
   },
   {
-   "id": "l163",
+   "id": "l087",
    "voice": "main",
-   "start": 708.33,
-   "end": 711.47,
-   "text": "Quick feet from Rensenbrink, he skips past Gallego.",
-   "caption": "Quick feet from Rensenbrink, he skips past Gallego.",
+   "start": 428.16,
+   "end": 430.9,
+   "text": "A heavy touch, but Rensenbrink gets it back.",
+   "caption": "A heavy touch, but Rensenbrink gets it back.",
    "basis": "simulated"
   },
   {
-   "id": "l164",
+   "id": "l088",
    "voice": "main",
-   "start": 711.77,
-   "end": 715.7,
-   "text": "It comes to Rensenbrink, number twelve, and he has a man to beat.",
-   "caption": "It comes to Rensenbrink, number twelve, and he has a man to beat.",
+   "start": 431.2,
+   "end": 434.39,
+   "text": "And that is the end of that. Tarantini, up and away.",
+   "caption": "And that is the end of that. Tarantini, up and away.",
    "basis": "simulated"
   },
   {
-   "id": "l165",
-   "voice": "main",
-   "start": 716.0,
-   "end": 719.53,
-   "text": "Cut out by Tarantini, who has had a very tidy game so far.",
-   "caption": "Cut out by Tarantini, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l166",
-   "voice": "main",
-   "start": 722.52,
-   "end": 725.55,
-   "text": "Tarantini brings it out of defence for Argentina.",
-   "caption": "Tarantini brings it out of defence for Argentina.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l167",
-   "voice": "main",
-   "start": 725.85,
-   "end": 727.79,
-   "text": "Kempes drives forward with it.",
-   "caption": "Kempes drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 728.09,
-   "end": 730.94,
-   "text": "Jansen slides, and he takes the ball, cleanly.",
-   "caption": "Jansen slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l169",
+   "id": "l089",
    "voice": "second",
-   "start": 731.24,
-   "end": 734.84,
-   "text": "Watch the space behind Jansen. That is where I would play it.",
-   "caption": "Watch the space behind Jansen. That is where I would play it.",
+   "start": 434.69,
+   "end": 438.81,
+   "text": "It is not that they are playing badly. The defenders are playing well.",
+   "caption": "It is not that they are playing badly. The defenders are playing well.",
    "basis": "opinion"
   },
   {
-   "id": "l170",
+   "id": "l090",
    "voice": "main",
-   "start": 737.93,
-   "end": 740.1,
-   "text": "Jongbloed rolls it out to Brandts.",
-   "caption": "Jongbloed rolls it out to Brandts.",
+   "start": 441.45,
+   "end": 444.53,
+   "text": "Olguin steps in front of Rep and takes it off him.",
+   "caption": "Olguin steps in front of Rep and takes it off him.",
    "basis": "simulated"
   },
   {
-   "id": "l171",
+   "id": "l091",
    "voice": "main",
-   "start": 740.4,
-   "end": 742.97,
-   "text": "He runs into a crowd of Argentine shirts.",
-   "caption": "He runs into a crowd of Argentine shirts.",
+   "start": 444.83,
+   "end": 447.97,
+   "text": "Brandts gets his body in the way, and that is that.",
+   "caption": "Brandts gets his body in the way, and that is that.",
    "basis": "simulated"
   },
   {
-   "id": "l172",
+   "id": "l092",
    "voice": "second",
-   "start": 743.27,
-   "end": 748.47,
-   "text": "There is a little bit of needle between Rensenbrink and Tarantini. Nothing serious. Yet.",
-   "caption": "There is a little bit of needle between Rensenbrink and Tarantini. Nothing serious. Yet.",
+   "start": 448.27,
+   "end": 451.87,
+   "text": "The defenders are winning so far. I say that as a compliment.",
+   "caption": "The defenders are winning so far. I say that as a compliment.",
    "basis": "opinion"
   },
   {
-   "id": "l173",
+   "id": "l093",
    "voice": "second",
-   "start": 751.51,
-   "end": 756.89,
-   "text": "They are going to have to go round the Netherlands, because they are not going through them.",
-   "caption": "They are going to have to go round the Netherlands, because they are not going through them.",
+   "start": 453.25,
+   "end": 456.68,
+   "text": "I would not like to be on the end of some of these tackles.",
+   "caption": "I would not like to be on the end of some of these tackles.",
    "basis": "opinion"
   },
   {
-   "id": "l174",
-   "voice": "main",
-   "start": 759.83,
-   "end": 762.62,
-   "text": "Luque drifts inside and nobody goes with him.",
-   "caption": "Luque drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l175",
-   "voice": "main",
-   "start": 762.92,
-   "end": 764.7,
-   "text": "Gallego floats one forward.",
-   "caption": "Gallego floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 765.0,
-   "end": 768.02,
-   "text": "The Netherlands win it, and now it is their turn.",
-   "caption": "The Netherlands win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l177",
+   "id": "l094",
    "voice": "second",
-   "start": 769.97,
-   "end": 775.06,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Gallego working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Gallego working.",
+   "start": 459.65,
+   "end": 463.31,
+   "text": "Haan saw it. Good players see it. The very good ones play it.",
+   "caption": "Haan saw it. Good players see it. The very good ones play it.",
    "basis": "opinion"
   },
   {
-   "id": "l178",
+   "id": "l095",
    "voice": "main",
-   "start": 779.64,
-   "end": 784.25,
-   "text": "He is the only player in this Argentina squad who earns his living in Europe.",
-   "caption": "He is the only player in this Argentina squad who earns his living in Europe.",
+   "start": 466.35,
+   "end": 469.26,
+   "text": "Jansen goes past Bertoni as if he is not there.",
+   "caption": "Jansen goes past Bertoni as if he is not there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l096",
+   "voice": "main",
+   "start": 469.56,
+   "end": 473.26,
+   "text": "One-two between Willy van de Kerkhof and Rene van de Kerkhof.",
+   "caption": "One-two between Willy van de Kerkhof and Rene van de Kerkhof.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l097",
+   "voice": "main",
+   "start": 473.56,
+   "end": 478.29,
+   "text": "It is a little bit in front of Rene van de Kerkhof, and a little bit is enough.",
+   "caption": "It is a little bit in front of Rene van de Kerkhof, and a little bit is enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l098",
+   "voice": "second",
+   "start": 478.59,
+   "end": 480.87,
+   "text": "Nobody wants to make the first mistake.",
+   "caption": "Nobody wants to make the first mistake.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l099",
+   "voice": "main",
+   "start": 487.13,
+   "end": 489.3,
+   "text": "Luque, into the box, finds Kempes!",
+   "caption": "Luque, into the box, finds Kempes!",
    "basis": "sourced"
   },
   {
-   "id": "l179",
+   "id": "l100",
    "voice": "main",
-   "start": 785.57,
-   "end": 789.73,
-   "text": "A change for Argentina. Number twelve, Larrosa, comes on for Ardiles.",
-   "caption": "A change for Argentina. Number twelve, Larrosa, comes on for Ardiles.",
+   "start": 490.05,
+   "end": 492.56,
+   "text": "He slides it in! Kempes! Argentina lead!",
+   "caption": "He slides it in! Kempes! Argentina lead!",
    "basis": "sourced"
   },
   {
-   "id": "l180",
+   "id": "l101",
+   "voice": "second",
+   "start": 492.91,
+   "end": 497.94,
+   "text": "Left foot, stretching, and still too quick for Jongbloed. The paper is flying again.",
+   "caption": "Left foot, stretching, and still too quick for Jongbloed. The paper is flying again.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l102",
    "voice": "main",
-   "start": 793.68,
-   "end": 796.65,
-   "text": "Jongbloed takes his time, then finds Poortvliet.",
-   "caption": "Jongbloed takes his time, then finds Poortvliet.",
+   "start": 498.29,
+   "end": 503.07,
+   "text": "Kempes, number ten, in the thirty-eighth minute. Argentina one, Netherlands nil.",
+   "caption": "Kempes, number ten, in the thirty-eighth minute. Argentina one, Netherlands nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l103",
+   "voice": "second",
+   "start": 503.42,
+   "end": 508.79,
+   "text": "He slides as he shoots. That puts him a yard ahead of the defender and under the goalkeeper.",
+   "caption": "He slides as he shoots. That puts him a yard ahead of the defender and under the goalkeeper.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l104",
+   "voice": "main",
+   "start": 510.23,
+   "end": 515.3,
+   "text": "The referee reaches for his pocket. It is yellow, for Ardiles, number two, Argentina.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Ardiles, number two, Argentina.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l105",
+   "voice": "main",
+   "start": 518.67,
+   "end": 521.64,
+   "text": "Galvan swaps it with Tarantini, and looks again.",
+   "caption": "Galvan swaps it with Tarantini, and looks again.",
    "basis": "simulated"
   },
   {
-   "id": "l181",
+   "id": "l106",
    "voice": "main",
-   "start": 796.95,
-   "end": 799.92,
-   "text": "Rene van de Kerkhof holds it up, waits for help.",
-   "caption": "Rene van de Kerkhof holds it up, waits for help.",
+   "start": 521.94,
+   "end": 523.71,
+   "text": "Luque against two. Two win.",
+   "caption": "Luque against two. Two win.",
    "basis": "simulated"
   },
   {
-   "id": "l182",
+   "id": "l107",
+   "voice": "second",
+   "start": 524.01,
+   "end": 528.52,
+   "text": "When Gallego has it, everybody else starts to run. That tells you something.",
+   "caption": "When Gallego has it, everybody else starts to run. That tells you something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l108",
    "voice": "main",
-   "start": 800.22,
-   "end": 803.07,
+   "start": 529.65,
+   "end": 534.83,
+   "text": "Italy were the last team to try to stop the Netherlands. They lost by two goals to one.",
+   "caption": "Italy were the last team to try to stop the Netherlands. They lost by two goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l109",
+   "voice": "second",
+   "start": 538.7,
+   "end": 541.67,
+   "text": "It is all very neat. Now somebody has to be brave.",
+   "caption": "It is all very neat. Now somebody has to be brave.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l110",
+   "voice": "main",
+   "start": 541.97,
+   "end": 545.96,
+   "text": "That is a good first touch from Neeskens, and it gives him a yard.",
+   "caption": "That is a good first touch from Neeskens, and it gives him a yard.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l111",
+   "voice": "main",
+   "start": 546.26,
+   "end": 548.83,
+   "text": "Tarantini is not a man to get past twice.",
+   "caption": "Tarantini is not a man to get past twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l112",
+   "voice": "main",
+   "start": 551.41,
+   "end": 554.15,
+   "text": "Neeskens gives it away, straight to Ardiles.",
+   "caption": "Neeskens gives it away, straight to Ardiles.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l113",
+   "voice": "main",
+   "start": 554.45,
+   "end": 558.04,
+   "text": "Ortiz wants it in behind. Ardiles gives it to him in front.",
+   "caption": "Ortiz wants it in behind. Ardiles gives it to him in front.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l114",
+   "voice": "main",
+   "start": 558.34,
+   "end": 561.77,
+   "text": "Turned away by Brandts, and the Netherlands can breathe.",
+   "caption": "Turned away by Brandts, and the Netherlands can breathe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l115",
+   "voice": "second",
+   "start": 563.95,
+   "end": 568.41,
+   "text": "The Netherlands are leaving a lot of room when they lose it. That is a risk.",
+   "caption": "The Netherlands are leaving a lot of room when they lose it. That is a risk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l116",
+   "voice": "main",
+   "start": 569.95,
+   "end": 573.43,
+   "text": "They go in for the break. Argentina one, Netherlands nil.",
+   "caption": "They go in for the break. Argentina one, Netherlands nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l117",
+   "voice": "second",
+   "start": 573.78,
+   "end": 577.38,
+   "text": "One goal in it, and the Dutch look annoyed more than worried.",
+   "caption": "One goal in it, and the Dutch look annoyed more than worried.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l118",
+   "voice": "main",
+   "start": 578.93,
+   "end": 581.72,
+   "text": "Out they come, and the ball is rolling again.",
+   "caption": "Out they come, and the ball is rolling again.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l119",
+   "voice": "main",
+   "start": 584.04,
+   "end": 585.87,
+   "text": "Haan drives forward with it.",
+   "caption": "Haan drives forward with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l120",
+   "voice": "main",
+   "start": 586.17,
+   "end": 589.03,
    "text": "He waits too long, and Galvan closes the door.",
    "caption": "He waits too long, and Galvan closes the door.",
    "basis": "simulated"
   },
   {
+   "id": "l121",
+   "voice": "second",
+   "start": 589.33,
+   "end": 593.38,
+   "text": "In the seat of Ernst Happel, I would want one more man in the middle.",
+   "caption": "In the seat of Ernst Happel, I would want one more man in the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l122",
+   "voice": "main",
+   "start": 595.15,
+   "end": 599.36,
+   "text": "Rene van de Kerkhof closes him down, but Olguin is out the other side.",
+   "caption": "Rene van de Kerkhof closes him down, but Olguin is out the other side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l123",
+   "voice": "main",
+   "start": 599.66,
+   "end": 602.46,
+   "text": "Brandts leaves a leg there, just long enough.",
+   "caption": "Brandts leaves a leg there, just long enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l124",
+   "voice": "second",
+   "start": 602.76,
+   "end": 606.7,
+   "text": "Haan and Gallego have run past each other about a hundred times now.",
+   "caption": "Haan and Gallego have run past each other about a hundred times now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l125",
+   "voice": "main",
+   "start": 609.52,
+   "end": 613.29,
+   "text": "Willy van de Kerkhof, number eleven, wants it, and he gets it.",
+   "caption": "Willy van de Kerkhof, number eleven, wants it, and he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l126",
+   "voice": "main",
+   "start": 613.59,
+   "end": 616.61,
+   "text": "And the Netherlands are three against three here.",
+   "caption": "And the Netherlands are three against three here.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l127",
+   "voice": "main",
+   "start": 616.91,
+   "end": 620.61,
+   "text": "He looks for Rensenbrink. Rensenbrink has gone the other way.",
+   "caption": "He looks for Rensenbrink. Rensenbrink has gone the other way.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l128",
+   "voice": "second",
+   "start": 620.91,
+   "end": 624.68,
+   "text": "Look at the shape of Argentina. Two lines, very close together.",
+   "caption": "Look at the shape of Argentina. Two lines, very close together.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l129",
+   "voice": "main",
+   "start": 626.05,
+   "end": 629.64,
+   "text": "Argentina have numbers back, and Tarantini starts them off.",
+   "caption": "Argentina have numbers back, and Tarantini starts them off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l130",
+   "voice": "main",
+   "start": 629.94,
+   "end": 633.02,
+   "text": "Willy van de Kerkhof slides across and pinches it.",
+   "caption": "Willy van de Kerkhof slides across and pinches it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l131",
+   "voice": "second",
+   "start": 633.32,
+   "end": 636.46,
+   "text": "The Netherlands are still in this, all the way in it.",
+   "caption": "The Netherlands are still in this, all the way in it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l132",
+   "voice": "main",
+   "start": 640.42,
+   "end": 642.02,
+   "text": "Luque goes past Brandts!",
+   "caption": "Luque goes past Brandts!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l133",
+   "voice": "main",
+   "start": 642.37,
+   "end": 648.63,
+   "text": "Out comes Jongbloed, outside his box, and he kicks it away. Number eight, and he plays like a number five.",
+   "caption": "Out comes Jongbloed, outside his box, and he kicks it away. Number eight, and he plays like a number five.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l134",
+   "voice": "second",
+   "start": 651.7,
+   "end": 655.7,
+   "text": "A good defender makes you do what he wants. Tarantini is doing that.",
+   "caption": "A good defender makes you do what he wants. Tarantini is doing that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l135",
+   "voice": "second",
+   "start": 662.37,
+   "end": 666.94,
+   "text": "The only team to beat Argentina on the way here was Italy, by one goal to nil.",
+   "caption": "The only team to beat Argentina on the way here was Italy, by one goal to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l136",
+   "voice": "main",
+   "start": 671.6,
+   "end": 677.18,
+   "text": "The Netherlands break up the play, and it is Willy van de Kerkhof who comes out with the ball.",
+   "caption": "The Netherlands break up the play, and it is Willy van de Kerkhof who comes out with the ball.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l137",
+   "voice": "main",
+   "start": 677.48,
+   "end": 680.79,
+   "text": "Willy van de Kerkhof to Neeskens, and out to the wing.",
+   "caption": "Willy van de Kerkhof to Neeskens, and out to the wing.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l138",
+   "voice": "main",
+   "start": 681.09,
+   "end": 684.96,
+   "text": "Tarantini takes no chances, and it goes back where it came from.",
+   "caption": "Tarantini takes no chances, and it goes back where it came from.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l139",
+   "voice": "main",
+   "start": 687.67,
+   "end": 690.13,
+   "text": "Olguin is allowed to come, so he comes.",
+   "caption": "Olguin is allowed to come, so he comes.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 690.43,
+   "end": 693.51,
+   "text": "Ortiz and Luque, side by side, both asking for it.",
+   "caption": "Ortiz and Luque, side by side, both asking for it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l141",
+   "voice": "main",
+   "start": 693.81,
+   "end": 695.81,
+   "text": "And Haan tracks back to win it.",
+   "caption": "And Haan tracks back to win it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l142",
+   "voice": "main",
+   "start": 697.19,
+   "end": 699.64,
+   "text": "Willy van de Kerkhof slows it all down.",
+   "caption": "Willy van de Kerkhof slows it all down.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 699.94,
+   "end": 702.68,
+   "text": "Olguin wins the header, and he wins it well.",
+   "caption": "Olguin wins the header, and he wins it well.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l144",
+   "voice": "second",
+   "start": 702.98,
+   "end": 706.64,
+   "text": "Rep is asking questions. Olguin does not have all the answers.",
+   "caption": "Rep is asking questions. Olguin does not have all the answers.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 712.67,
+   "end": 717.11,
+   "text": "A change for the Netherlands. Number eighteen, Nanninga, comes on for Rep.",
+   "caption": "A change for the Netherlands. Number eighteen, Nanninga, comes on for Rep.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l146",
+   "voice": "main",
+   "start": 720.09,
+   "end": 723.34,
+   "text": "It is with Ardiles, wide on the right, near the line.",
+   "caption": "It is with Ardiles, wide on the right, near the line.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l147",
+   "voice": "main",
+   "start": 723.64,
+   "end": 727.63,
+   "text": "Ortiz leaves it for Bertoni. They did not even look at each other.",
+   "caption": "Ortiz leaves it for Bertoni. They did not even look at each other.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l148",
+   "voice": "main",
+   "start": 727.93,
+   "end": 731.12,
+   "text": "Bertoni looks up, and there is nobody in the middle.",
+   "caption": "Bertoni looks up, and there is nobody in the middle.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l149",
+   "voice": "main",
+   "start": 733.01,
+   "end": 736.83,
+   "text": "Willy van de Kerkhof switches it, all the way across the pitch.",
+   "caption": "Willy van de Kerkhof switches it, all the way across the pitch.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 737.13,
+   "end": 739.93,
+   "text": "Argentina mop it up, and Olguin walks it out.",
+   "caption": "Argentina mop it up, and Olguin walks it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l151",
+   "voice": "second",
+   "start": 740.23,
+   "end": 744.23,
+   "text": "This is the part of the match where your legs start asking questions.",
+   "caption": "This is the part of the match where your legs start asking questions.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l152",
+   "voice": "second",
+   "start": 746.11,
+   "end": 749.19,
+   "text": "The Netherlands do not need to panic. There is time.",
+   "caption": "The Netherlands do not need to panic. There is time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l153",
+   "voice": "main",
+   "start": 752.0,
+   "end": 754.17,
+   "text": "Galvan to Olguin, no hurry at all.",
+   "caption": "Galvan to Olguin, no hurry at all.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l154",
+   "voice": "main",
+   "start": 754.47,
+   "end": 757.21,
+   "text": "Ardiles carries it at Haan, straight at him.",
+   "caption": "Ardiles carries it at Haan, straight at him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l155",
+   "voice": "main",
+   "start": 757.51,
+   "end": 761.16,
+   "text": "That is gone. Luque throws his arms up, he wanted it sooner.",
+   "caption": "That is gone. Luque throws his arms up, he wanted it sooner.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l156",
+   "voice": "main",
+   "start": 762.37,
+   "end": 767.61,
+   "text": "First match of this World Cup for the Netherlands, they beat Iran by three goals to nil.",
+   "caption": "First match of this World Cup for the Netherlands, they beat Iran by three goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l157",
+   "voice": "main",
+   "start": 771.42,
+   "end": 774.16,
+   "text": "Brandts heads it on, Neeskens runs after it.",
+   "caption": "Brandts heads it on, Neeskens runs after it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l158",
+   "voice": "main",
+   "start": 774.46,
+   "end": 778.17,
+   "text": "Rensenbrink rolls his foot over it, and Galvan does not bite.",
+   "caption": "Rensenbrink rolls his foot over it, and Galvan does not bite.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 778.47,
+   "end": 781.72,
+   "text": "Gallego blocks the pass, and it spins away to nobody.",
+   "caption": "Gallego blocks the pass, and it spins away to nobody.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l160",
+   "voice": "second",
+   "start": 783.97,
+   "end": 787.4,
+   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
+   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l161",
+   "voice": "main",
+   "start": 792.37,
+   "end": 797.21,
+   "text": "Kempes is the only player in this Argentina squad who earns his living in Europe.",
+   "caption": "Kempes is the only player in this Argentina squad who earns his living in Europe.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l162",
+   "voice": "main",
+   "start": 798.67,
+   "end": 802.83,
+   "text": "A change for Argentina. Number twelve, Larrosa, comes on for Ardiles.",
+   "caption": "A change for Argentina. Number twelve, Larrosa, comes on for Ardiles.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l163",
+   "voice": "main",
+   "start": 806.26,
+   "end": 809.23,
+   "text": "Fillol with a short one, and Tarantini has time.",
+   "caption": "Fillol with a short one, and Tarantini has time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l164",
+   "voice": "main",
+   "start": 809.53,
+   "end": 811.98,
+   "text": "Give and go. Larrosa gives, Ortiz goes.",
+   "caption": "Give and go. Larrosa gives, Ortiz goes.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l165",
+   "voice": "main",
+   "start": 812.28,
+   "end": 815.99,
+   "text": "Smothered. Willy van de Kerkhof and Jansen, one on each side.",
+   "caption": "Smothered. Willy van de Kerkhof and Jansen, one on each side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l166",
+   "voice": "second",
+   "start": 816.29,
+   "end": 820.46,
+   "text": "The distances are too big. Kempes and Ortiz are in different postcodes.",
+   "caption": "The distances are too big. Kempes and Ortiz are in different postcodes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l167",
+   "voice": "main",
+   "start": 822.51,
+   "end": 825.76,
+   "text": "Willy van de Kerkhof looks for the gap. Is there one?",
+   "caption": "Willy van de Kerkhof looks for the gap. Is there one?",
+   "basis": "simulated"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 826.06,
+   "end": 829.82,
+   "text": "Argentina shut the gate, with Gallego the last man through it.",
+   "caption": "Argentina shut the gate, with Gallego the last man through it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l169",
+   "voice": "second",
+   "start": 830.12,
+   "end": 833.26,
+   "text": "The Netherlands need the ball, and Argentina know it.",
+   "caption": "The Netherlands need the ball, and Argentina know it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l170",
+   "voice": "main",
+   "start": 835.94,
+   "end": 838.29,
+   "text": "Now Argentina build, through Larrosa.",
+   "caption": "Now Argentina build, through Larrosa.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l171",
+   "voice": "main",
+   "start": 838.59,
+   "end": 841.67,
+   "text": "Ortiz has Poortvliet backing off, and backing off.",
+   "caption": "Ortiz has Poortvliet backing off, and backing off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l172",
+   "voice": "main",
+   "start": 841.97,
+   "end": 845.61,
+   "text": "Taken off him by Neeskens, and Argentina are caught upfield.",
+   "caption": "Taken off him by Neeskens, and Argentina are caught upfield.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l173",
+   "voice": "second",
+   "start": 847.0,
+   "end": 849.86,
+   "text": "Get it into Nanninga, and get people around him.",
+   "caption": "Get it into Nanninga, and get people around him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l174",
+   "voice": "main",
+   "start": 850.16,
+   "end": 853.69,
+   "text": "Ortiz chases it back to Jongbloed, who plays it round him.",
+   "caption": "Ortiz chases it back to Jongbloed, who plays it round him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l175",
+   "voice": "main",
+   "start": 853.99,
+   "end": 857.24,
+   "text": "And Passarella says no thanks, and thumps it upfield.",
+   "caption": "And Passarella says no thanks, and thumps it upfield.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l176",
+   "voice": "main",
+   "start": 862.67,
+   "end": 867.17,
+   "text": "A change for the Netherlands. Number twenty, Suurbier, comes on for Jansen.",
+   "caption": "A change for the Netherlands. Number twenty, Suurbier, comes on for Jansen.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l177",
+   "voice": "second",
+   "start": 872.37,
+   "end": 876.88,
+   "text": "To get here, Argentina had to go past Peru. They did it by six goals to nil.",
+   "caption": "To get here, Argentina had to go past Peru. They did it by six goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l178",
+   "voice": "main",
+   "start": 882.67,
+   "end": 886.66,
+   "text": "A change for Argentina. Number nine, Houseman, comes on for Ortiz.",
+   "caption": "A change for Argentina. Number nine, Houseman, comes on for Ortiz.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l179",
+   "voice": "second",
+   "start": 889.36,
+   "end": 893.36,
+   "text": "Fillol has kept them out up to now. He will be counting the minutes.",
+   "caption": "Fillol has kept them out up to now. He will be counting the minutes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l180",
+   "voice": "main",
+   "start": 893.66,
+   "end": 896.91,
+   "text": "Rensenbrink loses it, and Olguin is there to tidy up.",
+   "caption": "Rensenbrink loses it, and Olguin is there to tidy up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l181",
+   "voice": "main",
+   "start": 897.21,
+   "end": 899.78,
+   "text": "Suurbier gets up early, and gets it away.",
+   "caption": "Suurbier gets up early, and gets it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l182",
+   "voice": "second",
+   "start": 902.83,
+   "end": 905.34,
+   "text": "Krol is playing as a forward now. Why not?",
+   "caption": "Krol is playing as a forward now. Why not?",
+   "basis": "opinion"
+  },
+  {
    "id": "l183",
    "voice": "main",
-   "start": 804.9,
-   "end": 807.01,
-   "text": "Gallego drops deep to collect it.",
-   "caption": "Gallego drops deep to collect it.",
+   "start": 905.64,
+   "end": 907.7,
+   "text": "Krol plays it short to Neeskens.",
+   "caption": "Krol plays it short to Neeskens.",
    "basis": "simulated"
   },
   {
    "id": "l184",
    "voice": "main",
-   "start": 807.31,
-   "end": 810.56,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
+   "start": 908.0,
+   "end": 909.89,
+   "text": "Larrosa, toe first, and away.",
+   "caption": "Larrosa, toe first, and away.",
    "basis": "simulated"
   },
   {
    "id": "l185",
    "voice": "second",
-   "start": 810.86,
-   "end": 816.75,
-   "text": "Argentina are passing it well, but they are passing it in front of the Netherlands, not behind them.",
-   "caption": "Argentina are passing it well, but they are passing it in front of the Netherlands, not behind them.",
+   "start": 912.61,
+   "end": 915.86,
+   "text": "Every pass sideways is a few more seconds for Argentina.",
+   "caption": "Every pass sideways is a few more seconds for Argentina.",
    "basis": "opinion"
   },
   {
    "id": "l186",
    "voice": "main",
-   "start": 819.59,
-   "end": 823.01,
-   "text": "Now the Netherlands build, through Willy van de Kerkhof.",
-   "caption": "Now the Netherlands build, through Willy van de Kerkhof.",
+   "start": 918.53,
+   "end": 921.67,
+   "text": "Argentina keep it. Galvan, Larrosa, back to Galvan.",
+   "caption": "Argentina keep it. Galvan, Larrosa, back to Galvan.",
    "basis": "simulated"
   },
   {
    "id": "l187",
    "voice": "main",
-   "start": 823.31,
-   "end": 827.01,
-   "text": "Neeskens goes himself, he has a lot of grass in front of him.",
-   "caption": "Neeskens goes himself, he has a lot of grass in front of him.",
+   "start": 921.97,
+   "end": 925.11,
+   "text": "Poortvliet does the simple thing, and does it well.",
+   "caption": "Poortvliet does the simple thing, and does it well.",
    "basis": "simulated"
   },
   {
    "id": "l188",
-   "voice": "main",
-   "start": 827.31,
-   "end": 830.45,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 925.41,
+   "end": 927.98,
+   "text": "Argentina are in no hurry over anything now.",
+   "caption": "Argentina are in no hurry over anything now.",
+   "basis": "opinion"
   },
   {
    "id": "l189",
    "voice": "main",
-   "start": 832.54,
-   "end": 835.22,
-   "text": "Neeskens gives it away, straight to Kempes.",
-   "caption": "Neeskens gives it away, straight to Kempes.",
+   "start": 930.35,
+   "end": 935.13,
+   "text": "Rene van de Kerkhof drags Galvan out of position, and there is a hole there now.",
+   "caption": "Rene van de Kerkhof drags Galvan out of position, and there is a hole there now.",
    "basis": "simulated"
   },
   {
    "id": "l190",
    "voice": "main",
-   "start": 835.52,
-   "end": 838.66,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
+   "start": 935.43,
+   "end": 937.55,
+   "text": "But Galvan reads it and steps in.",
+   "caption": "But Galvan reads it and steps in.",
    "basis": "simulated"
   },
   {
    "id": "l191",
    "voice": "second",
-   "start": 838.96,
-   "end": 842.73,
+   "start": 937.85,
+   "end": 941.62,
    "text": "Argentina are dropping deeper and deeper. That is always a risk.",
    "caption": "Argentina are dropping deeper and deeper. That is always a risk.",
    "basis": "opinion"
@@ -2006,1124 +2077,845 @@
   {
    "id": "l192",
    "voice": "main",
-   "start": 849.94,
-   "end": 854.44,
-   "text": "A change for the Netherlands. Number twenty, Suurbier, comes on for Jansen.",
-   "caption": "A change for the Netherlands. Number twenty, Suurbier, comes on for Jansen.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l193",
-   "voice": "second",
-   "start": 857.72,
-   "end": 861.49,
-   "text": "Neeskens is pointing where he wants it. He is the boss in there.",
-   "caption": "Neeskens is pointing where he wants it. He is the boss in there.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l194",
-   "voice": "main",
-   "start": 861.79,
-   "end": 864.53,
-   "text": "Haan turns on the ball, that is nicely done.",
-   "caption": "Haan turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l195",
-   "voice": "main",
-   "start": 864.83,
-   "end": 866.26,
-   "text": "Olguin heads it away.",
-   "caption": "Olguin heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l196",
-   "voice": "main",
-   "start": 869.94,
-   "end": 873.93,
-   "text": "A change for Argentina. Number nine, Houseman, comes on for Ortiz.",
-   "caption": "A change for Argentina. Number nine, Houseman, comes on for Ortiz.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l197",
-   "voice": "main",
-   "start": 876.09,
-   "end": 880.02,
-   "text": "Tarantini carries it over the halfway line, and nobody stops him.",
-   "caption": "Tarantini carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l198",
-   "voice": "main",
-   "start": 880.32,
-   "end": 883.01,
-   "text": "Neeskens was there again. He is everywhere.",
-   "caption": "Neeskens was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l199",
-   "voice": "second",
-   "start": 883.31,
-   "end": 885.88,
-   "text": "Argentina are in no hurry over anything now.",
-   "caption": "Argentina are in no hurry over anything now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l200",
-   "voice": "main",
-   "start": 888.25,
-   "end": 891.56,
-   "text": "Neeskens to Willy van de Kerkhof, and out to the wing.",
-   "caption": "Neeskens to Willy van de Kerkhof, and out to the wing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l201",
-   "voice": "main",
-   "start": 891.86,
-   "end": 894.48,
-   "text": "Ball over the top for Rene van de Kerkhof.",
-   "caption": "Ball over the top for Rene van de Kerkhof.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l202",
-   "voice": "main",
-   "start": 894.78,
-   "end": 897.8,
-   "text": "And Galvan says no thanks, and thumps it upfield.",
-   "caption": "And Galvan says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l203",
-   "voice": "second",
-   "start": 899.22,
-   "end": 903.27,
-   "text": "Houseman is asking questions. Suurbier does not have all the answers.",
-   "caption": "Houseman is asking questions. Suurbier does not have all the answers.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l204",
-   "voice": "main",
-   "start": 903.57,
-   "end": 906.6,
-   "text": "A long throw from Fillol, and Kempes is on to it.",
-   "caption": "A long throw from Fillol, and Kempes is on to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l205",
-   "voice": "main",
-   "start": 906.9,
-   "end": 911.17,
-   "text": "He cannot find a way through, and Argentina turn round and start again.",
-   "caption": "He cannot find a way through, and Argentina turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l206",
-   "voice": "second",
-   "start": 913.28,
-   "end": 916.93,
-   "text": "The Netherlands need something special, and they need it soon.",
-   "caption": "The Netherlands need something special, and they need it soon.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l207",
-   "voice": "main",
-   "start": 917.23,
-   "end": 921.51,
-   "text": "The Netherlands win it in midfield, Neeskens with a good strong tackle.",
-   "caption": "The Netherlands win it in midfield, Neeskens with a good strong tackle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l208",
-   "voice": "main",
-   "start": 921.81,
-   "end": 924.32,
-   "text": "Not this time. Kempes gets back in time.",
-   "caption": "Not this time. Kempes gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l209",
-   "voice": "second",
-   "start": 926.46,
-   "end": 929.49,
-   "text": "Every clearance gets a roar from the Argentine fans.",
-   "caption": "Every clearance gets a roar from the Argentine fans.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l210",
-   "voice": "main",
-   "start": 935.58,
-   "end": 939.29,
+   "start": 948.32,
+   "end": 952.02,
    "text": "Rene van de Kerkhof, down the right, the cross is a good one!",
    "caption": "Rene van de Kerkhof, down the right, the cross is a good one!",
    "basis": "sourced"
   },
   {
-   "id": "l211",
+   "id": "l193",
    "voice": "main",
-   "start": 940.04,
-   "end": 942.27,
+   "start": 952.77,
+   "end": 955.0,
    "text": "Nanninga! The substitute! One each!",
    "caption": "Nanninga! The substitute! One each!",
    "basis": "sourced"
   },
   {
-   "id": "l212",
+   "id": "l194",
    "voice": "second",
-   "start": 942.62,
-   "end": 949.53,
+   "start": 955.35,
+   "end": 962.26,
    "text": "They sent on a big man for one reason, and there it is. And that was the arm with the cast, by the way, celebrating.",
    "caption": "They sent on a big man for one reason, and there it is. And that was the arm with the cast, by the way, celebrating.",
    "basis": "opinion"
   },
   {
-   "id": "l213",
+   "id": "l195",
    "voice": "main",
-   "start": 949.88,
-   "end": 954.15,
+   "start": 962.61,
+   "end": 966.88,
    "text": "Nanninga, number eighteen, in the eighty-second minute. It is one each.",
    "caption": "Nanninga, number eighteen, in the eighty-second minute. It is one each.",
    "basis": "sourced"
   },
   {
-   "id": "l214",
+   "id": "l196",
    "voice": "second",
-   "start": 954.5,
-   "end": 958.84,
+   "start": 967.23,
+   "end": 971.57,
    "text": "A big jump and a clean header. He attacks the space between two defenders.",
    "caption": "A big jump and a clean header. He attacks the space between two defenders.",
    "basis": "opinion"
   },
   {
-   "id": "l215",
+   "id": "l197",
    "voice": "main",
-   "start": 961.62,
-   "end": 964.47,
-   "text": "Gallego, number six, wants it, and he gets it.",
-   "caption": "Gallego, number six, wants it, and he gets it.",
-   "basis": "simulated"
+   "start": 973.32,
+   "end": 978.67,
+   "text": "The only team to beat the Netherlands on the way here was Scotland, by three goals to two.",
+   "caption": "The only team to beat the Netherlands on the way here was Scotland, by three goals to two.",
+   "basis": "sourced"
   },
   {
-   "id": "l216",
-   "voice": "main",
-   "start": 964.77,
-   "end": 967.34,
-   "text": "He finds Houseman, with his back to goal.",
-   "caption": "He finds Houseman, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l217",
-   "voice": "main",
-   "start": 967.64,
-   "end": 969.36,
-   "text": "Haan nicks it off his toe.",
-   "caption": "Haan nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l218",
+   "id": "l198",
    "voice": "second",
-   "start": 969.66,
-   "end": 973.25,
-   "text": "That is a tired pass. They all count, though, tired or not.",
-   "caption": "That is a tired pass. They all count, though, tired or not.",
+   "start": 982.85,
+   "end": 985.36,
+   "text": "If you have a trick left, now is the time.",
+   "caption": "If you have a trick left, now is the time.",
    "basis": "opinion"
   },
   {
-   "id": "l219",
-   "voice": "main",
-   "start": 975.43,
-   "end": 977.43,
-   "text": "Suurbier heads it down to Haan.",
-   "caption": "Suurbier heads it down to Haan.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l220",
-   "voice": "main",
-   "start": 977.73,
-   "end": 980.93,
-   "text": "Now the pace goes up. Haan, Rensenbrink, Haan again.",
-   "caption": "Now the pace goes up. Haan, Rensenbrink, Haan again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l221",
-   "voice": "main",
-   "start": 981.23,
-   "end": 984.25,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l222",
-   "voice": "main",
-   "start": 986.68,
-   "end": 989.3,
-   "text": "Wide now, to Bertoni, and he has got room.",
-   "caption": "Wide now, to Bertoni, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l223",
-   "voice": "main",
-   "start": 989.6,
-   "end": 992.23,
-   "text": "Luque comes short, lays it off to Gallego.",
-   "caption": "Luque comes short, lays it off to Gallego.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l224",
-   "voice": "main",
-   "start": 992.53,
-   "end": 996.01,
-   "text": "Poortvliet stays on his feet, and that is why he wins it.",
-   "caption": "Poortvliet stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l225",
-   "voice": "main",
-   "start": 998.95,
-   "end": 1001.35,
-   "text": "A simple ball from Suurbier into Haan.",
-   "caption": "A simple ball from Suurbier into Haan.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l226",
-   "voice": "main",
-   "start": 1001.65,
-   "end": 1005.69,
-   "text": "Rene van de Kerkhof and Nanninga, side by side, both asking for it.",
-   "caption": "Rene van de Kerkhof and Nanninga, side by side, both asking for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l227",
-   "voice": "main",
-   "start": 1005.99,
-   "end": 1008.62,
-   "text": "Galvan is strong, and he shepherds it out.",
-   "caption": "Galvan is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l228",
+   "id": "l199",
    "voice": "second",
-   "start": 1010.81,
-   "end": 1014.75,
-   "text": "Luque is not getting much service. He may have to come and find it.",
-   "caption": "Luque is not getting much service. He may have to come and find it.",
+   "start": 987.47,
+   "end": 989.59,
+   "text": "Now the simple things get difficult.",
+   "caption": "Now the simple things get difficult.",
    "basis": "opinion"
   },
   {
-   "id": "l229",
+   "id": "l200",
    "voice": "main",
-   "start": 1015.98,
-   "end": 1019.29,
+   "start": 989.89,
+   "end": 992.85,
+   "text": "Olguin reads the long ball and gets there first.",
+   "caption": "Olguin reads the long ball and gets there first.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l201",
+   "voice": "main",
+   "start": 993.15,
+   "end": 996.63,
+   "text": "Willy van de Kerkhof saw that coming from a long way off.",
+   "caption": "Willy van de Kerkhof saw that coming from a long way off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l202",
+   "voice": "main",
+   "start": 998.15,
+   "end": 1001.96,
+   "text": "Jongbloed goes long this time, looking for Rene van de Kerkhof.",
+   "caption": "Jongbloed goes long this time, looking for Rene van de Kerkhof.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l203",
+   "voice": "main",
+   "start": 1002.26,
+   "end": 1007.28,
+   "text": "Willy van de Kerkhof, on the outside, and Nanninga has gone inside to make the room.",
+   "caption": "Willy van de Kerkhof, on the outside, and Nanninga has gone inside to make the room.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l204",
+   "voice": "main",
+   "start": 1007.58,
+   "end": 1009.01,
+   "text": "Olguin heads it away.",
+   "caption": "Olguin heads it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l205",
+   "voice": "main",
+   "start": 1011.86,
+   "end": 1014.71,
+   "text": "Olguin stretches, reaches it, and keeps it in.",
+   "caption": "Olguin stretches, reaches it, and keeps it in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l206",
+   "voice": "main",
+   "start": 1015.01,
+   "end": 1019.22,
+   "text": "Good covering by Willy van de Kerkhof. That could have been a problem.",
+   "caption": "Good covering by Willy van de Kerkhof. That could have been a problem.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l207",
+   "voice": "second",
+   "start": 1019.52,
+   "end": 1023.06,
+   "text": "That was a pass with a message on it. The message was, run.",
+   "caption": "That was a pass with a message on it. The message was, run.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l208",
+   "voice": "main",
+   "start": 1028.71,
+   "end": 1032.02,
    "text": "A long ball, Rensenbrink is in behind! From the angle!",
    "caption": "A long ball, Rensenbrink is in behind! From the angle!",
    "basis": "sourced"
   },
   {
-   "id": "l230",
+   "id": "l209",
    "voice": "main",
-   "start": 1019.64,
-   "end": 1022.83,
+   "start": 1032.37,
+   "end": 1035.56,
    "text": "It is off the post! Off the post in the last minute!",
    "caption": "It is off the post! Off the post in the last minute!",
    "basis": "sourced"
   },
   {
-   "id": "l231",
+   "id": "l210",
    "voice": "second",
-   "start": 1023.18,
-   "end": 1027.29,
+   "start": 1035.91,
+   "end": 1040.02,
    "text": "That was the World Cup. That was it, right there. A few centimetres.",
    "caption": "That was the World Cup. That was it, right there. A few centimetres.",
    "basis": "opinion"
   },
   {
-   "id": "l232",
+   "id": "l211",
    "voice": "main",
-   "start": 1029.94,
-   "end": 1034.27,
+   "start": 1042.67,
+   "end": 1047.0,
    "text": "The whistle goes. Ninety minutes are up. Argentina one, Netherlands one.",
    "caption": "The whistle goes. Ninety minutes are up. Argentina one, Netherlands one.",
    "basis": "sourced"
   },
   {
-   "id": "l233",
+   "id": "l212",
    "voice": "main",
-   "start": 1034.62,
-   "end": 1039.23,
+   "start": 1047.35,
+   "end": 1051.96,
    "text": "One each after ninety minutes. And Rensenbrink is still looking at that post.",
    "caption": "One each after ninety minutes. And Rensenbrink is still looking at that post.",
    "basis": "sourced"
   },
   {
-   "id": "l234",
-   "voice": "main",
-   "start": 1042.69,
-   "end": 1045.71,
-   "text": "A throw-in to Argentina, taken quickly by Olguin.",
-   "caption": "A throw-in to Argentina, taken quickly by Olguin.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l235",
-   "voice": "main",
-   "start": 1046.01,
-   "end": 1049.04,
-   "text": "Larrosa, still Larrosa, he will not let go of it.",
-   "caption": "Larrosa, still Larrosa, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l236",
-   "voice": "main",
-   "start": 1049.34,
-   "end": 1052.76,
-   "text": "The Netherlands have everybody back. There is no way in.",
-   "caption": "The Netherlands have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l237",
+   "id": "l213",
    "voice": "second",
-   "start": 1053.06,
-   "end": 1055.46,
-   "text": "Whoever has something left will win this.",
-   "caption": "Whoever has something left will win this.",
+   "start": 1056.0,
+   "end": 1060.34,
+   "text": "Rensenbrink is playing on the shoulder of Olguin. Any slip, and he is in.",
+   "caption": "Rensenbrink is playing on the shoulder of Olguin. Any slip, and he is in.",
    "basis": "opinion"
   },
   {
-   "id": "l238",
+   "id": "l214",
    "voice": "main",
-   "start": 1058.43,
-   "end": 1061.68,
-   "text": "On the ball now, Poortvliet, number two, in no hurry.",
-   "caption": "On the ball now, Poortvliet, number two, in no hurry.",
+   "start": 1060.64,
+   "end": 1063.32,
+   "text": "It is with Neeskens, over on the left side.",
+   "caption": "It is with Neeskens, over on the left side.",
    "basis": "simulated"
   },
   {
-   "id": "l239",
+   "id": "l215",
    "voice": "main",
-   "start": 1061.98,
-   "end": 1065.69,
-   "text": "Three passes, four passes, and the Netherlands are moving up.",
-   "caption": "Three passes, four passes, and the Netherlands are moving up.",
+   "start": 1063.62,
+   "end": 1067.89,
+   "text": "The Netherlands lose it, and look how fast Argentina get men around it.",
+   "caption": "The Netherlands lose it, and look how fast Argentina get men around it.",
    "basis": "simulated"
   },
   {
-   "id": "l240",
+   "id": "l216",
    "voice": "main",
-   "start": 1065.99,
-   "end": 1069.24,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
+   "start": 1070.58,
+   "end": 1073.2,
+   "text": "A simple ball from Tarantini into Gallego.",
+   "caption": "A simple ball from Tarantini into Gallego.",
    "basis": "simulated"
   },
   {
-   "id": "l241",
+   "id": "l217",
    "voice": "main",
-   "start": 1071.08,
-   "end": 1076.32,
-   "text": "The referee reaches for his pocket. It is yellow, for Larrosa, number twelve, Argentina.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Larrosa, number twelve, Argentina.",
+   "start": 1073.5,
+   "end": 1076.24,
+   "text": "Luque knocks it past Krol, and it is a race.",
+   "caption": "Luque knocks it past Krol, and it is a race.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l218",
+   "voice": "main",
+   "start": 1076.54,
+   "end": 1079.57,
+   "text": "The Netherlands win it, and now it is their turn.",
+   "caption": "The Netherlands win it, and now it is their turn.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l219",
+   "voice": "main",
+   "start": 1083.81,
+   "end": 1086.89,
+   "text": "Yellow card for Larrosa, number twelve, Argentina.",
+   "caption": "Yellow card for Larrosa, number twelve, Argentina.",
    "basis": "sourced"
   },
   {
-   "id": "l242",
+   "id": "l220",
    "voice": "main",
-   "start": 1081.08,
-   "end": 1084.56,
-   "text": "Yellow card for Suurbier, number twenty, the Netherlands.",
-   "caption": "Yellow card for Suurbier, number twenty, the Netherlands.",
+   "start": 1093.81,
+   "end": 1098.2,
+   "text": "Suurbier goes into the book. Yellow card, number twenty, the Netherlands.",
+   "caption": "Suurbier goes into the book. Yellow card, number twenty, the Netherlands.",
    "basis": "sourced"
   },
   {
-   "id": "l243",
-   "voice": "main",
-   "start": 1088.44,
-   "end": 1091.4,
-   "text": "Won back by Gallego, and Argentina can go again.",
-   "caption": "Won back by Gallego, and Argentina can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l244",
-   "voice": "main",
-   "start": 1091.7,
-   "end": 1094.84,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l245",
+   "id": "l221",
    "voice": "second",
-   "start": 1095.14,
-   "end": 1098.45,
+   "start": 1103.61,
+   "end": 1108.47,
+   "text": "First match of this World Cup for Argentina, they beat Hungary by two goals to one.",
+   "caption": "First match of this World Cup for Argentina, they beat Hungary by two goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l222",
+   "voice": "main",
+   "start": 1113.81,
+   "end": 1117.24,
+   "text": "Yellow card for Poortvliet, number two, the Netherlands.",
+   "caption": "Yellow card for Poortvliet, number two, the Netherlands.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l223",
+   "voice": "second",
+   "start": 1121.31,
+   "end": 1125.25,
+   "text": "You do not run to the ball in extra time. You hope it comes to you.",
+   "caption": "You do not run to the ball in extra time. You hope it comes to you.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l224",
+   "voice": "main",
+   "start": 1128.06,
+   "end": 1130.63,
+   "text": "He finds Nanninga, with his back to goal.",
+   "caption": "He finds Nanninga, with his back to goal.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l225",
+   "voice": "main",
+   "start": 1130.93,
+   "end": 1133.56,
+   "text": "Galvan is strong, and he shepherds it out.",
+   "caption": "Galvan is strong, and he shepherds it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l226",
+   "voice": "second",
+   "start": 1133.86,
+   "end": 1137.17,
    "text": "This is not about tactics any more. This is about heart.",
    "caption": "This is not about tactics any more. This is about heart.",
    "basis": "opinion"
   },
   {
-   "id": "l246",
+   "id": "l227",
    "voice": "main",
-   "start": 1101.08,
-   "end": 1105.41,
-   "text": "Poortvliet goes into the book. Yellow card, number two, the Netherlands.",
-   "caption": "Poortvliet goes into the book. Yellow card, number two, the Netherlands.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l247",
-   "voice": "main",
-   "start": 1108.03,
-   "end": 1110.83,
-   "text": "Poortvliet, on the ball, inside his own half.",
-   "caption": "Poortvliet, on the ball, inside his own half.",
+   "start": 1139.2,
+   "end": 1142.05,
+   "text": "Gallego picks out Houseman, forty metres away.",
+   "caption": "Gallego picks out Houseman, forty metres away.",
    "basis": "simulated"
   },
   {
-   "id": "l248",
+   "id": "l228",
    "voice": "main",
-   "start": 1111.13,
-   "end": 1113.75,
-   "text": "Back to Haan, and he tries the other side.",
-   "caption": "Back to Haan, and he tries the other side.",
+   "start": 1142.35,
+   "end": 1144.46,
+   "text": "One pass too many from Argentina.",
+   "caption": "One pass too many from Argentina.",
    "basis": "simulated"
   },
   {
-   "id": "l249",
-   "voice": "main",
-   "start": 1114.05,
-   "end": 1117.02,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l250",
+   "id": "l229",
    "voice": "second",
-   "start": 1118.55,
-   "end": 1122.44,
-   "text": "Bertoni has gone quiet. That worries me more than when he is loud.",
-   "caption": "Bertoni has gone quiet. That worries me more than when he is loud.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l251",
-   "voice": "main",
-   "start": 1122.74,
-   "end": 1125.71,
-   "text": "Gallego asks for it, and Galvan gives it to him.",
-   "caption": "Gallego asks for it, and Galvan gives it to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l252",
-   "voice": "main",
-   "start": 1126.01,
-   "end": 1128.92,
-   "text": "And Willy van de Kerkhof tracks back to win it.",
-   "caption": "And Willy van de Kerkhof tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l253",
-   "voice": "main",
-   "start": 1130.59,
-   "end": 1133.78,
-   "text": "Jongbloed goes long this time, looking for Nanninga.",
-   "caption": "Jongbloed goes long this time, looking for Nanninga.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l254",
-   "voice": "main",
-   "start": 1134.08,
-   "end": 1137.27,
-   "text": "A lovely touch from Nanninga, and he is facing goal.",
-   "caption": "A lovely touch from Nanninga, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l255",
-   "voice": "main",
-   "start": 1137.57,
-   "end": 1140.94,
-   "text": "Cut out by Olguin, who has had a very tidy game so far.",
-   "caption": "Cut out by Olguin, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l256",
-   "voice": "second",
-   "start": 1141.24,
-   "end": 1144.49,
-   "text": "Ernst Happel has picked this team to attack. So attack.",
-   "caption": "Ernst Happel has picked this team to attack. So attack.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l257",
-   "voice": "second",
-   "start": 1146.6,
-   "end": 1150.94,
-   "text": "You do not envy Gonella today. Every decision, half the ground hates him.",
-   "caption": "You do not envy Gonella today. Every decision, half the ground hates him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l258",
-   "voice": "main",
-   "start": 1151.24,
-   "end": 1154.37,
-   "text": "Argentina keep it. Galvan, Gallego, back to Galvan.",
-   "caption": "Argentina keep it. Galvan, Gallego, back to Galvan.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l259",
-   "voice": "main",
-   "start": 1154.67,
-   "end": 1157.19,
-   "text": "Suurbier gets a foot in. Good defending.",
-   "caption": "Suurbier gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l260",
-   "voice": "main",
-   "start": 1159.37,
-   "end": 1162.0,
-   "text": "Neeskens picks it up in the centre circle.",
-   "caption": "Neeskens picks it up in the centre circle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l261",
-   "voice": "main",
-   "start": 1162.3,
-   "end": 1165.15,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l262",
-   "voice": "second",
-   "start": 1165.45,
-   "end": 1169.79,
-   "text": "I like how Neeskens always knows where he is going before the ball arrives.",
-   "caption": "I like how Neeskens always knows where he is going before the ball arrives.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l263",
-   "voice": "main",
-   "start": 1171.11,
-   "end": 1173.9,
-   "text": "Larrosa plays it round the corner to Bertoni.",
-   "caption": "Larrosa plays it round the corner to Bertoni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l264",
-   "voice": "main",
-   "start": 1174.2,
-   "end": 1177.28,
-   "text": "Gallego switches it, all the way across the pitch.",
-   "caption": "Gallego switches it, all the way across the pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l265",
-   "voice": "main",
-   "start": 1177.58,
-   "end": 1180.38,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l266",
-   "voice": "second",
-   "start": 1181.88,
-   "end": 1186.11,
-   "text": "The distances are too big. Haan and Nanninga are in different postcodes.",
-   "caption": "The distances are too big. Haan and Nanninga are in different postcodes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l267",
-   "voice": "main",
-   "start": 1186.94,
-   "end": 1190.53,
-   "text": "Kempes, he goes past one, past another, Jongbloed blocks...",
-   "caption": "Kempes, he goes past one, past another, Jongbloed blocks...",
-   "basis": "sourced"
-  },
-  {
-   "id": "l268",
-   "voice": "main",
-   "start": 1191.28,
-   "end": 1194.82,
-   "text": "He has forced it in! Kempes again! Argentina lead two one!",
-   "caption": "He has forced it in! Kempes again! Argentina lead two one!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l269",
-   "voice": "second",
-   "start": 1195.17,
-   "end": 1200.36,
-   "text": "It bounced off everybody, and he still got there first. He simply refused to be stopped.",
-   "caption": "It bounced off everybody, and he still got there first. He simply refused to be stopped.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l270",
-   "voice": "main",
-   "start": 1200.71,
-   "end": 1205.95,
-   "text": "Kempes, number ten, in the one hundred and fifth minute. Argentina two, Netherlands one.",
-   "caption": "Kempes, number ten, in the one hundred and fifth minute. Argentina two, Netherlands one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l271",
-   "voice": "second",
-   "start": 1206.3,
-   "end": 1212.36,
-   "text": "He beats men with strength rather than tricks, and when it is blocked he does not stop. He never stops.",
-   "caption": "He beats men with strength rather than tricks, and when it is blocked he does not stop. He never stops.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l272",
-   "voice": "main",
-   "start": 1213.68,
-   "end": 1218.86,
-   "text": "They change ends. No rest now, just a drink and a word. Argentina two, Netherlands one.",
-   "caption": "They change ends. No rest now, just a drink and a word. Argentina two, Netherlands one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l273",
-   "voice": "second",
-   "start": 1222.3,
-   "end": 1224.25,
-   "text": "It is a game of small spaces now.",
-   "caption": "It is a game of small spaces now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l274",
-   "voice": "main",
-   "start": 1227.33,
-   "end": 1230.01,
-   "text": "Rene van de Kerkhof spins away from Galvan.",
-   "caption": "Rene van de Kerkhof spins away from Galvan.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l275",
-   "voice": "main",
-   "start": 1230.31,
-   "end": 1233.28,
-   "text": "Quick feet from Nanninga, he skips past Gallego.",
-   "caption": "Quick feet from Nanninga, he skips past Gallego.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l276",
-   "voice": "main",
-   "start": 1233.58,
-   "end": 1236.15,
-   "text": "He runs into a crowd of Argentine shirts.",
-   "caption": "He runs into a crowd of Argentine shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l277",
-   "voice": "main",
-   "start": 1238.47,
-   "end": 1242.23,
-   "text": "Argentina on the ball. Gallego is the one who makes them tick.",
-   "caption": "Argentina on the ball. Gallego is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l278",
-   "voice": "main",
-   "start": 1242.53,
-   "end": 1244.42,
-   "text": "Houseman takes on Poortvliet.",
-   "caption": "Houseman takes on Poortvliet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l279",
-   "voice": "main",
-   "start": 1244.72,
-   "end": 1247.06,
-   "text": "But Poortvliet reads it and steps in.",
-   "caption": "But Poortvliet reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l280",
-   "voice": "second",
-   "start": 1247.36,
-   "end": 1249.13,
+   "start": 1144.76,
+   "end": 1146.53,
    "text": "Every sprint costs double now.",
    "caption": "Every sprint costs double now.",
    "basis": "opinion"
   },
   {
-   "id": "l281",
-   "voice": "main",
-   "start": 1252.1,
-   "end": 1255.75,
-   "text": "Neeskens and Haan, the two of them, passing it round Kempes.",
-   "caption": "Neeskens and Haan, the two of them, passing it round Kempes.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l282",
-   "voice": "main",
-   "start": 1256.05,
-   "end": 1258.62,
-   "text": "Neeskens looks for the gap. Is there one?",
-   "caption": "Neeskens looks for the gap. Is there one?",
-   "basis": "simulated"
-  },
-  {
-   "id": "l283",
-   "voice": "main",
-   "start": 1258.92,
-   "end": 1261.6,
-   "text": "Argentina win it, and now it is their turn.",
-   "caption": "Argentina win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l284",
+   "id": "l230",
    "voice": "second",
-   "start": 1261.9,
-   "end": 1264.82,
-   "text": "They are only one mistake away from a real chance.",
-   "caption": "They are only one mistake away from a real chance.",
+   "start": 1147.91,
+   "end": 1150.48,
+   "text": "At this stage every leg on that pitch hurts.",
+   "caption": "At this stage every leg on that pitch hurts.",
    "basis": "opinion"
   },
   {
-   "id": "l285",
+   "id": "l231",
+   "voice": "main",
+   "start": 1150.78,
+   "end": 1154.2,
+   "text": "Jongbloed, to Poortvliet, to Willy van de Kerkhof. Easy.",
+   "caption": "Jongbloed, to Poortvliet, to Willy van de Kerkhof. Easy.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l232",
+   "voice": "main",
+   "start": 1154.5,
+   "end": 1157.64,
+   "text": "Straight to Larrosa. He could not believe his luck.",
+   "caption": "Straight to Larrosa. He could not believe his luck.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l233",
    "voice": "second",
-   "start": 1267.72,
-   "end": 1271.2,
-   "text": "They need one pass, just one, between those two defenders.",
-   "caption": "They need one pass, just one, between those two defenders.",
+   "start": 1160.58,
+   "end": 1164.13,
+   "text": "Rene van de Kerkhof is on his own up there. He looks lonely.",
+   "caption": "Rene van de Kerkhof is on his own up there. He looks lonely.",
    "basis": "opinion"
   },
   {
-   "id": "l286",
+   "id": "l234",
    "voice": "main",
-   "start": 1271.5,
-   "end": 1274.87,
-   "text": "Willy van de Kerkhof gives it away, straight to Kempes.",
-   "caption": "Willy van de Kerkhof gives it away, straight to Kempes.",
+   "start": 1166.47,
+   "end": 1169.49,
+   "text": "Argentina start again from the back, with Olguin.",
+   "caption": "Argentina start again from the back, with Olguin.",
    "basis": "simulated"
   },
   {
-   "id": "l287",
+   "id": "l235",
    "voice": "main",
-   "start": 1275.17,
-   "end": 1278.42,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
+   "start": 1169.79,
+   "end": 1172.47,
+   "text": "That is where Luque wanted it a second ago.",
+   "caption": "That is where Luque wanted it a second ago.",
    "basis": "simulated"
   },
   {
-   "id": "l288",
-   "voice": "main",
-   "start": 1281.04,
-   "end": 1283.78,
-   "text": "Willy van de Kerkhof drives forward with it.",
-   "caption": "Willy van de Kerkhof drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l289",
-   "voice": "main",
-   "start": 1284.08,
-   "end": 1286.59,
-   "text": "Rensenbrink holds it up, waits for help.",
-   "caption": "Rensenbrink holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l290",
-   "voice": "main",
-   "start": 1286.89,
-   "end": 1289.75,
-   "text": "He waits too long, and Galvan closes the door.",
-   "caption": "He waits too long, and Galvan closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l291",
-   "voice": "main",
-   "start": 1292.64,
-   "end": 1295.84,
-   "text": "Argentina start again from the back, with Tarantini.",
-   "caption": "Argentina start again from the back, with Tarantini.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l292",
-   "voice": "main",
-   "start": 1296.14,
-   "end": 1299.16,
-   "text": "A clever little pass inside, and Luque is moving.",
-   "caption": "A clever little pass inside, and Luque is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l293",
-   "voice": "main",
-   "start": 1299.46,
-   "end": 1302.37,
-   "text": "Brandts slides, and he takes the ball, cleanly.",
-   "caption": "Brandts slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l294",
+   "id": "l236",
    "voice": "second",
-   "start": 1304.0,
-   "end": 1308.34,
-   "text": "Argentina are happy to sit and wait. It takes patience to break that down.",
-   "caption": "Argentina are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l295",
-   "voice": "main",
-   "start": 1308.64,
-   "end": 1311.61,
-   "text": "Neeskens turns on the ball, that is nicely done.",
-   "caption": "Neeskens turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l296",
-   "voice": "main",
-   "start": 1311.91,
-   "end": 1315.04,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l297",
-   "voice": "main",
-   "start": 1316.03,
-   "end": 1319.16,
-   "text": "Kempes and Bertoni, one-two, it breaks for Bertoni!",
-   "caption": "Kempes and Bertoni, one-two, it breaks for Bertoni!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l298",
-   "voice": "main",
-   "start": 1319.91,
-   "end": 1323.33,
-   "text": "Bertoni! Three one! Argentina are going to be champions!",
-   "caption": "Bertoni! Three one! Argentina are going to be champions!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l299",
-   "voice": "second",
-   "start": 1323.68,
-   "end": 1327.51,
-   "text": "Lucky bounce? Maybe. But look who made it happen. Kempes again.",
-   "caption": "Lucky bounce? Maybe. But look who made it happen. Kempes again.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l300",
-   "voice": "main",
-   "start": 1327.86,
-   "end": 1333.55,
-   "text": "Bertoni, number four, in the one hundred and fifteenth minute. Argentina three, Netherlands one.",
-   "caption": "Bertoni, number four, in the one hundred and fifteenth minute. Argentina three, Netherlands one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l301",
-   "voice": "second",
-   "start": 1333.9,
-   "end": 1338.64,
-   "text": "Give and go in a crowded box. He stays calm while everybody else is falling over.",
-   "caption": "Give and go in a crowded box. He stays calm while everybody else is falling over.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l302",
-   "voice": "second",
-   "start": 1340.82,
-   "end": 1344.36,
+   "start": 1172.77,
+   "end": 1176.31,
    "text": "Socks down, shirts out. That is what extra time looks like.",
    "caption": "Socks down, shirts out. That is what extra time looks like.",
    "basis": "opinion"
   },
   {
-   "id": "l303",
-   "voice": "main",
-   "start": 1344.66,
-   "end": 1347.45,
-   "text": "Loose ball, and it is Larrosa who gets there.",
-   "caption": "Loose ball, and it is Larrosa who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l304",
-   "voice": "main",
-   "start": 1347.75,
-   "end": 1351.06,
-   "text": "Not this time. Willy van de Kerkhof gets back in time.",
-   "caption": "Not this time. Willy van de Kerkhof gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l305",
-   "voice": "main",
-   "start": 1353.59,
-   "end": 1357.01,
-   "text": "Poortvliet brings it out of defence for the Netherlands.",
-   "caption": "Poortvliet brings it out of defence for the Netherlands.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l306",
-   "voice": "main",
-   "start": 1357.31,
-   "end": 1360.45,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l307",
+   "id": "l237",
    "voice": "second",
-   "start": 1360.75,
-   "end": 1363.55,
-   "text": "There are players with cramp all over the pitch.",
-   "caption": "There are players with cramp all over the pitch.",
+   "start": 1178.98,
+   "end": 1181.26,
+   "text": "Some of them are running on memory now.",
+   "caption": "Some of them are running on memory now.",
    "basis": "opinion"
   },
   {
-   "id": "l308",
+   "id": "l238",
    "voice": "main",
-   "start": 1369.81,
-   "end": 1372.44,
-   "text": "That is the final whistle! It is all over!",
-   "caption": "That is the final whistle! It is all over!",
+   "start": 1181.56,
+   "end": 1185.55,
+   "text": "A long throw from Jongbloed, and Willy van de Kerkhof is on to it.",
+   "caption": "A long throw from Jongbloed, and Willy van de Kerkhof is on to it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l239",
+   "voice": "main",
+   "start": 1185.85,
+   "end": 1188.76,
+   "text": "And Galvan waits, waits, and takes it from him.",
+   "caption": "And Galvan waits, waits, and takes it from him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l240",
+   "voice": "second",
+   "start": 1191.66,
+   "end": 1193.54,
+   "text": "Kempes has hardly wasted a ball.",
+   "caption": "Kempes has hardly wasted a ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l241",
+   "voice": "main",
+   "start": 1199.67,
+   "end": 1203.26,
+   "text": "Kempes, he goes past one, past another, Jongbloed blocks...",
+   "caption": "Kempes, he goes past one, past another, Jongbloed blocks...",
    "basis": "sourced"
   },
   {
-   "id": "l309",
+   "id": "l242",
    "voice": "main",
-   "start": 1372.79,
-   "end": 1376.21,
+   "start": 1204.01,
+   "end": 1207.55,
+   "text": "He has forced it in! Kempes again! Argentina lead two one!",
+   "caption": "He has forced it in! Kempes again! Argentina lead two one!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l243",
+   "voice": "second",
+   "start": 1207.9,
+   "end": 1213.1,
+   "text": "It bounced off everybody, and he still got there first. He simply refused to be stopped.",
+   "caption": "It bounced off everybody, and he still got there first. He simply refused to be stopped.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l244",
+   "voice": "main",
+   "start": 1213.45,
+   "end": 1218.69,
+   "text": "Kempes, number ten, in the one hundred and fifth minute. Argentina two, Netherlands one.",
+   "caption": "Kempes, number ten, in the one hundred and fifth minute. Argentina two, Netherlands one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l245",
+   "voice": "second",
+   "start": 1219.04,
+   "end": 1225.09,
+   "text": "He beats men with strength rather than tricks, and when it is blocked he does not stop. He never stops.",
+   "caption": "He beats men with strength rather than tricks, and when it is blocked he does not stop. He never stops.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l246",
+   "voice": "main",
+   "start": 1226.68,
+   "end": 1231.86,
+   "text": "They change ends. No rest now, just a drink and a word. Argentina two, Netherlands one.",
+   "caption": "They change ends. No rest now, just a drink and a word. Argentina two, Netherlands one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l247",
+   "voice": "main",
+   "start": 1235.24,
+   "end": 1237.75,
+   "text": "Larrosa, and he waves everybody forward.",
+   "caption": "Larrosa, and he waves everybody forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l248",
+   "voice": "main",
+   "start": 1238.05,
+   "end": 1240.85,
+   "text": "Quick, quick, quick. Larrosa, Luque, Bertoni.",
+   "caption": "Quick, quick, quick. Larrosa, Luque, Bertoni.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l249",
+   "voice": "main",
+   "start": 1241.15,
+   "end": 1243.55,
+   "text": "Nothing there for Argentina this time.",
+   "caption": "Nothing there for Argentina this time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l250",
+   "voice": "second",
+   "start": 1243.85,
+   "end": 1246.25,
+   "text": "Whoever has something left will win this.",
+   "caption": "Whoever has something left will win this.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l251",
+   "voice": "main",
+   "start": 1252.51,
+   "end": 1256.33,
+   "text": "Fourteen goals in six matches for the Netherlands before today.",
+   "caption": "Fourteen goals in six matches for the Netherlands before today.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l252",
+   "voice": "main",
+   "start": 1259.24,
+   "end": 1262.15,
+   "text": "Rene van de Kerkhof spins away from Passarella.",
+   "caption": "Rene van de Kerkhof spins away from Passarella.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l253",
+   "voice": "main",
+   "start": 1262.45,
+   "end": 1265.42,
+   "text": "A touch from Passarella, and the danger is over.",
+   "caption": "A touch from Passarella, and the danger is over.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l254",
+   "voice": "second",
+   "start": 1265.72,
+   "end": 1268.8,
+   "text": "If you let Neeskens turn, you are running backwards.",
+   "caption": "If you let Neeskens turn, you are running backwards.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l255",
+   "voice": "main",
+   "start": 1271.7,
+   "end": 1274.05,
+   "text": "Low into Bertoni, and he has company.",
+   "caption": "Low into Bertoni, and he has company.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l256",
+   "voice": "main",
+   "start": 1274.35,
+   "end": 1277.94,
+   "text": "Too close to Poortvliet, and he does not need asking twice.",
+   "caption": "Too close to Poortvliet, and he does not need asking twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l257",
+   "voice": "second",
+   "start": 1278.24,
+   "end": 1282.01,
+   "text": "Straight after a goal, that is when you switch off. Be careful.",
+   "caption": "Straight after a goal, that is when you switch off. Be careful.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l258",
+   "voice": "second",
+   "start": 1284.56,
+   "end": 1287.93,
+   "text": "Twenty-two tired men, and one ball that never gets tired.",
+   "caption": "Twenty-two tired men, and one ball that never gets tired.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l259",
+   "voice": "main",
+   "start": 1288.23,
+   "end": 1292.1,
+   "text": "Nicely stepped in by Suurbier, and the Netherlands have it back.",
+   "caption": "Nicely stepped in by Suurbier, and the Netherlands have it back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l260",
+   "voice": "main",
+   "start": 1292.4,
+   "end": 1296.5,
+   "text": "Lovely football from the Netherlands, with nothing at the end of it.",
+   "caption": "Lovely football from the Netherlands, with nothing at the end of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l261",
+   "voice": "second",
+   "start": 1297.97,
+   "end": 1301.46,
+   "text": "One ball into the box, that is all it takes to change this.",
+   "caption": "One ball into the box, that is all it takes to change this.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l262",
+   "voice": "main",
+   "start": 1301.76,
+   "end": 1305.35,
+   "text": "Argentina from the throw-in. Larrosa has come over to help.",
+   "caption": "Argentina from the throw-in. Larrosa has come over to help.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l263",
+   "voice": "main",
+   "start": 1305.65,
+   "end": 1308.96,
+   "text": "Krol makes himself big, and Argentina have to go back.",
+   "caption": "Krol makes himself big, and Argentina have to go back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l264",
+   "voice": "main",
+   "start": 1311.08,
+   "end": 1313.7,
+   "text": "Loose ball, and it is Haan who gets there.",
+   "caption": "Loose ball, and it is Haan who gets there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l265",
+   "voice": "main",
+   "start": 1314.0,
+   "end": 1317.42,
+   "text": "The Netherlands want it too quickly, and it comes apart.",
+   "caption": "The Netherlands want it too quickly, and it comes apart.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l266",
+   "voice": "second",
+   "start": 1317.72,
+   "end": 1321.84,
+   "text": "Nanninga has his goal, and he is playing like a man who wants another.",
+   "caption": "Nanninga has his goal, and he is playing like a man who wants another.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l267",
+   "voice": "main",
+   "start": 1329.02,
+   "end": 1332.16,
+   "text": "Kempes and Bertoni, one-two, it breaks for Bertoni!",
+   "caption": "Kempes and Bertoni, one-two, it breaks for Bertoni!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l268",
+   "voice": "main",
+   "start": 1332.91,
+   "end": 1336.33,
+   "text": "Bertoni! Three one! Argentina are going to be champions!",
+   "caption": "Bertoni! Three one! Argentina are going to be champions!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l269",
+   "voice": "second",
+   "start": 1336.68,
+   "end": 1340.51,
+   "text": "Lucky bounce? Maybe. But look who made it happen. Kempes again.",
+   "caption": "Lucky bounce? Maybe. But look who made it happen. Kempes again.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l270",
+   "voice": "main",
+   "start": 1340.86,
+   "end": 1346.55,
+   "text": "Bertoni, number four, in the one hundred and fifteenth minute. Argentina three, Netherlands one.",
+   "caption": "Bertoni, number four, in the one hundred and fifteenth minute. Argentina three, Netherlands one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l271",
+   "voice": "second",
+   "start": 1346.9,
+   "end": 1351.64,
+   "text": "Give and go in a crowded box. He stays calm while everybody else is falling over.",
+   "caption": "Give and go in a crowded box. He stays calm while everybody else is falling over.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l272",
+   "voice": "second",
+   "start": 1355.7,
+   "end": 1359.47,
+   "text": "Ask anyone on the pitch, they all know exactly how long is left.",
+   "caption": "Ask anyone on the pitch, they all know exactly how long is left.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l273",
+   "voice": "main",
+   "start": 1361.81,
+   "end": 1365.62,
+   "text": "Argentina win it in midfield, Kempes with a good strong tackle.",
+   "caption": "Argentina win it in midfield, Kempes with a good strong tackle.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l274",
+   "voice": "main",
+   "start": 1365.92,
+   "end": 1368.95,
+   "text": "Poortvliet puts it out for a throw. Safety first.",
+   "caption": "Poortvliet puts it out for a throw. Safety first.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l275",
+   "voice": "second",
+   "start": 1369.25,
+   "end": 1372.56,
+   "text": "The Netherlands need two. So they need one very quickly.",
+   "caption": "The Netherlands need two. So they need one very quickly.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l276",
+   "voice": "second",
+   "start": 1374.57,
+   "end": 1378.57,
+   "text": "Argentina can take a few more risks now, and that makes them better.",
+   "caption": "Argentina can take a few more risks now, and that makes them better.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l277",
+   "voice": "main",
+   "start": 1382.81,
+   "end": 1385.1,
+   "text": "No more time. That is the end of it!",
+   "caption": "No more time. That is the end of it!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l278",
+   "voice": "main",
+   "start": 1385.45,
+   "end": 1388.87,
    "text": "Argentina are champions of the world for the first time.",
    "caption": "Argentina are champions of the world for the first time.",
    "basis": "sourced"
   },
   {
-   "id": "l310",
+   "id": "l279",
    "voice": "second",
-   "start": 1376.56,
-   "end": 1381.47,
+   "start": 1389.22,
+   "end": 1394.13,
    "text": "Two finals running, two defeats for the Dutch. And one post they will never forget.",
    "caption": "Two finals running, two defeats for the Dutch. And one post they will never forget.",
    "basis": "opinion"
   },
   {
-   "id": "l311",
+   "id": "l280",
    "voice": "main",
-   "start": 1382.62,
-   "end": 1388.88,
+   "start": 1395.28,
+   "end": 1401.54,
    "text": "The Argentine goals. Kempes, thirty-eight. Kempes, one hundred and five. Bertoni, one hundred and fifteen.",
    "caption": "The Argentine goals. Kempes, thirty-eight. Kempes, one hundred and five. Bertoni, one hundred and fifteen.",
    "basis": "sourced"
   },
   {
-   "id": "l312",
+   "id": "l281",
    "voice": "main",
-   "start": 1389.23,
-   "end": 1391.57,
+   "start": 1401.89,
+   "end": 1404.23,
    "text": "The Dutch goal. Nanninga, eighty-two.",
    "caption": "The Dutch goal. Nanninga, eighty-two.",
    "basis": "sourced"
   },
   {
-   "id": "l313",
+   "id": "l282",
    "voice": "main",
-   "start": 1391.92,
-   "end": 1395.35,
+   "start": 1404.58,
+   "end": 1408.0,
    "text": "In the referee's notebook, five yellow cards and no red.",
    "caption": "In the referee's notebook, five yellow cards and no red.",
    "basis": "sourced"
   },
   {
-   "id": "l314",
+   "id": "l283",
    "voice": "main",
-   "start": 1395.7,
-   "end": 1400.59,
+   "start": 1408.35,
+   "end": 1413.25,
    "text": "Cesar Luis Menotti is the coach of the champions, and Passarella is their captain.",
    "caption": "Cesar Luis Menotti is the coach of the champions, and Passarella is their captain.",
    "basis": "sourced"
   },
   {
-   "id": "l315",
+   "id": "l284",
    "voice": "second",
-   "start": 1400.94,
-   "end": 1409.34,
-   "text": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
+   "start": 1413.6,
+   "end": 1420.05,
+   "text": "What is real? The goals, the chances, the bookings, the changes. The passes in between, we drew ourselves.",
+   "caption": "What is real? The goals, the chances, the bookings, the changes. The passes in between, we drew ourselves.",
    "basis": "sourced"
   },
   {
-   "id": "l316",
+   "id": "l285",
    "voice": "main",
-   "start": 1409.69,
-   "end": 1416.29,
+   "start": 1420.4,
+   "end": 1427.0,
    "text": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
    "caption": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
    "basis": "opinion"

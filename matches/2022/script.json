@@ -4,7 +4,7 @@
  "description": "Argentina against France, Lusail Stadium, Lusail, Qatar, 18 December 2022. The whole final, minute by minute, played by stick figures.\nGoals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.",
  "fictional": false,
  "year": 2022,
- "length_s": 1724.7,
+ "length_s": 1726.3,
  "teams": [
   "Argentina",
   "France"
@@ -13,6 +13,17 @@
   "date": "2022-12-18",
   "kick_off": "18:00",
   "venue": "Lusail Stadium",
+  "stadium": {
+   "name": "Lusail Stadium",
+   "city": "Lusail",
+   "country": "Qatar",
+   "opened": 2021,
+   "architects": "Foster + Partners, Populous",
+   "capacity": 88966,
+   "running_track": false,
+   "roof": "all-round roof; golden bowl outside",
+   "source": "https://en.wikipedia.org/wiki/Lusail_Stadium"
+  },
   "city": "Lusail",
   "country": "Qatar",
   "attendance": 88966,
@@ -39,42 +50,54 @@
  "periods": [
   {
    "name": "first half",
-   "start": 103.06,
-   "end": 633.06,
+   "start": 107.63,
+   "end": 637.63,
    "clock_from": 0,
    "clock_to": 53
   },
   {
    "name": "second half",
-   "start": 646.02,
-   "end": 1186.02,
+   "start": 651.72,
+   "end": 1191.72,
    "clock_from": 45,
    "clock_to": 99
   },
   {
    "name": "extra time, first half",
-   "start": 1196.92,
-   "end": 1356.92,
+   "start": 1202.62,
+   "end": 1362.62,
    "clock_from": 90,
    "clock_to": 106
   },
   {
    "name": "extra time, second half",
-   "start": 1362.77,
-   "end": 1552.77,
+   "start": 1368.47,
+   "end": 1559.16,
    "clock_from": 105,
    "clock_to": 124
   },
   {
    "name": "shoot-out",
-   "start": 1553.27,
-   "end": 1670.53
+   "start": 1559.66,
+   "end": 1676.98
   }
  ],
  "events": [
   {
-   "t": 333.06,
-   "clock_t": 333.06,
+   "t": 207.63,
+   "clock_t": 207.63,
+   "type": "background",
+   "minute": "10"
+  },
+  {
+   "t": 317.63,
+   "clock_t": 317.63,
+   "type": "background",
+   "minute": "21"
+  },
+  {
+   "t": 337.63,
+   "clock_t": 337.63,
    "type": "goal",
    "minute": "23",
    "team": "ARG",
@@ -91,8 +114,14 @@
    }
   },
   {
-   "t": 463.06,
-   "clock_t": 463.06,
+   "t": 417.63,
+   "clock_t": 417.63,
+   "type": "background",
+   "minute": "31"
+  },
+  {
+   "t": 467.63,
+   "clock_t": 467.63,
    "type": "goal",
    "minute": "36",
    "team": "ARG",
@@ -109,8 +138,8 @@
    }
   },
   {
-   "t": 513.36,
-   "clock_t": 513.36,
+   "t": 517.93,
+   "clock_t": 517.93,
    "type": "substitution",
    "minute": "41",
    "team": "FRA",
@@ -130,8 +159,14 @@
    ]
   },
   {
-   "t": 623.26,
-   "clock_t": 623.26,
+   "t": 527.63,
+   "clock_t": 527.63,
+   "type": "background",
+   "minute": "42"
+  },
+  {
+   "t": 627.83,
+   "clock_t": 627.83,
    "type": "card",
    "minute": "45+7",
    "team": "ARG",
@@ -140,8 +175,14 @@
    "card": "yellow"
   },
   {
-   "t": 746.22,
-   "clock_t": 746.22,
+   "t": 731.72,
+   "clock_t": 731.72,
+   "type": "background",
+   "minute": "53"
+  },
+  {
+   "t": 751.92,
+   "clock_t": 751.92,
    "type": "card",
    "minute": "55",
    "team": "FRA",
@@ -150,8 +191,14 @@
    "card": "yellow"
   },
   {
-   "t": 836.32,
-   "clock_t": 836.32,
+   "t": 831.72,
+   "clock_t": 831.72,
+   "type": "background",
+   "minute": "63"
+  },
+  {
+   "t": 842.02,
+   "clock_t": 842.02,
    "type": "substitution",
    "minute": "64",
    "team": "ARG",
@@ -165,14 +212,14 @@
    ]
   },
   {
-   "t": 906.02,
-   "clock_t": 906.02,
+   "t": 911.72,
+   "clock_t": 911.72,
    "type": "story",
    "minute": "71"
   },
   {
-   "t": 910.87,
-   "clock_t": 906.32,
+   "t": 915.71,
+   "clock_t": 912.02,
    "type": "substitution",
    "minute": "71",
    "team": "FRA",
@@ -192,8 +239,14 @@
    ]
   },
   {
-   "t": 996.02,
-   "clock_t": 996.02,
+   "t": 941.72,
+   "clock_t": 941.72,
+   "type": "background",
+   "minute": "74"
+  },
+  {
+   "t": 1001.72,
+   "clock_t": 1001.72,
    "type": "goal",
    "minute": "80",
    "team": "FRA",
@@ -210,8 +263,8 @@
    }
   },
   {
-   "t": 1006.02,
-   "clock_t": 1006.02,
+   "t": 1011.72,
+   "clock_t": 1011.72,
    "type": "goal",
    "minute": "81",
    "team": "FRA",
@@ -228,8 +281,14 @@
    }
   },
   {
-   "t": 1066.22,
-   "clock_t": 1066.22,
+   "t": 1041.72,
+   "clock_t": 1041.72,
+   "type": "background",
+   "minute": "84"
+  },
+  {
+   "t": 1071.92,
+   "clock_t": 1071.92,
    "type": "card",
    "minute": "87",
    "team": "FRA",
@@ -238,15 +297,15 @@
    "card": "yellow"
   },
   {
-   "t": 1136.02,
-   "clock_t": 1136.02,
+   "t": 1141.72,
+   "clock_t": 1141.72,
    "type": "save",
    "minute": "90+4",
    "minute_estimated": true
   },
   {
-   "t": 1146.22,
-   "clock_t": 1146.22,
+   "t": 1151.92,
+   "clock_t": 1151.92,
    "type": "card",
    "minute": "90+5",
    "team": "FRA",
@@ -255,8 +314,8 @@
    "card": "yellow"
   },
   {
-   "t": 1176.22,
-   "clock_t": 1176.22,
+   "t": 1181.92,
+   "clock_t": 1181.92,
    "type": "card",
    "minute": "90+8",
    "team": "ARG",
@@ -265,8 +324,8 @@
    "card": "yellow"
   },
   {
-   "t": 1207.22,
-   "clock_t": 1207.22,
+   "t": 1212.92,
+   "clock_t": 1212.92,
    "type": "substitution",
    "minute": "91",
    "team": "ARG",
@@ -280,8 +339,14 @@
    ]
   },
   {
-   "t": 1257.22,
-   "clock_t": 1257.22,
+   "t": 1262.62,
+   "clock_t": 1262.62,
+   "type": "background",
+   "minute": "96"
+  },
+  {
+   "t": 1268.34,
+   "clock_t": 1262.92,
    "type": "substitution",
    "minute": "96",
    "team": "FRA",
@@ -295,8 +360,8 @@
    ]
   },
   {
-   "t": 1317.22,
-   "clock_t": 1317.22,
+   "t": 1322.92,
+   "clock_t": 1322.92,
    "type": "substitution",
    "minute": "102",
    "team": "ARG",
@@ -316,15 +381,21 @@
    ]
   },
   {
-   "t": 1346.92,
-   "clock_t": 1346.92,
+   "t": 1352.62,
+   "clock_t": 1352.62,
    "type": "chance",
    "minute": "105",
    "minute_estimated": true
   },
   {
-   "t": 1402.77,
-   "clock_t": 1402.77,
+   "t": 1388.47,
+   "clock_t": 1388.47,
+   "type": "background",
+   "minute": "107"
+  },
+  {
+   "t": 1408.47,
+   "clock_t": 1408.47,
    "type": "goal",
    "minute": "109",
    "team": "ARG",
@@ -341,8 +412,8 @@
    }
   },
   {
-   "t": 1443.07,
-   "clock_t": 1443.07,
+   "t": 1448.77,
+   "clock_t": 1448.77,
    "type": "substitution",
    "minute": "113",
    "team": "FRA",
@@ -356,8 +427,8 @@
    ]
   },
   {
-   "t": 1452.97,
-   "clock_t": 1452.97,
+   "t": 1458.67,
+   "clock_t": 1458.67,
    "type": "card",
    "minute": "114",
    "team": "ARG",
@@ -366,14 +437,14 @@
    "card": "yellow"
   },
   {
-   "t": 1472.77,
-   "clock_t": 1472.77,
+   "t": 1478.47,
+   "clock_t": 1478.47,
    "type": "penalty",
    "minute": "116"
   },
   {
-   "t": 1480.1,
-   "clock_t": 1472.97,
+   "t": 1485.91,
+   "clock_t": 1478.67,
    "type": "card",
    "minute": "116",
    "team": "ARG",
@@ -382,8 +453,8 @@
    "card": "yellow"
   },
   {
-   "t": 1492.77,
-   "clock_t": 1492.77,
+   "t": 1498.47,
+   "clock_t": 1498.47,
    "type": "goal",
    "minute": "118",
    "team": "FRA",
@@ -400,8 +471,8 @@
    }
   },
   {
-   "t": 1512.44,
-   "clock_t": 1473.07,
+   "t": 1517.92,
+   "clock_t": 1478.77,
    "type": "substitution",
    "minute": "116",
    "team": "ARG",
@@ -415,8 +486,8 @@
    ]
   },
   {
-   "t": 1523.07,
-   "clock_t": 1523.07,
+   "t": 1528.77,
+   "clock_t": 1528.77,
    "type": "substitution",
    "minute": "120+1",
    "team": "ARG",
@@ -430,8 +501,8 @@
    ]
   },
   {
-   "t": 1528.08,
-   "clock_t": 1523.07,
+   "t": 1533.73,
+   "clock_t": 1528.77,
    "type": "substitution",
    "minute": "120+1",
    "team": "FRA",
@@ -445,13 +516,13 @@
    ]
   },
   {
-   "t": 1542.77,
-   "clock_t": 1542.77,
+   "t": 1548.47,
+   "clock_t": 1548.47,
    "type": "save",
    "minute": "120+3"
   },
   {
-   "t": 1573.12,
+   "t": 1579.51,
    "type": "shoot-out kick",
    "team": "FRA",
    "player": "Mbappe",
@@ -464,7 +535,7 @@
    }
   },
   {
-   "t": 1581.99,
+   "t": 1588.39,
    "type": "shoot-out kick",
    "team": "ARG",
    "player": "Messi",
@@ -477,7 +548,7 @@
    }
   },
   {
-   "t": 1595.9,
+   "t": 1602.3,
    "type": "shoot-out kick",
    "team": "FRA",
    "player": "Coman",
@@ -490,7 +561,7 @@
    }
   },
   {
-   "t": 1609.59,
+   "t": 1615.98,
    "type": "shoot-out kick",
    "team": "ARG",
    "player": "Dybala",
@@ -503,7 +574,7 @@
    }
   },
   {
-   "t": 1624.75,
+   "t": 1631.37,
    "type": "shoot-out kick",
    "team": "FRA",
    "player": "Tchouameni",
@@ -516,7 +587,7 @@
    }
   },
   {
-   "t": 1638.49,
+   "t": 1645.79,
    "type": "shoot-out kick",
    "team": "ARG",
    "player": "Paredes",
@@ -529,7 +600,7 @@
    }
   },
   {
-   "t": 1647.02,
+   "t": 1653.47,
    "type": "shoot-out kick",
    "team": "FRA",
    "player": "Kolo Muani",
@@ -542,7 +613,7 @@
    }
   },
   {
-   "t": 1661.16,
+   "t": 1667.61,
    "type": "shoot-out kick",
    "team": "ARG",
    "player": "Montiel",
@@ -587,3402 +658,3033 @@
    "id": "l004",
    "voice": "main",
    "start": 20.51,
-   "end": 27.79,
+   "end": 26.65,
+   "text": "This stadium is one year old. It was built for this World Cup, and it is the biggest in the Middle East.",
+   "caption": "This stadium is one year old. It was built for this World Cup, and it is the biggest in the Middle East.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l005",
+   "voice": "main",
+   "start": 27.0,
+   "end": 34.29,
    "text": "Kick-off is at six in the evening, local time. The official attendance is eighty-eight thousand, nine hundred and sixty-six.",
    "caption": "Kick-off is at six in the evening, local time. The official attendance is eighty-eight thousand, nine hundred and sixty-six.",
    "basis": "sourced"
   },
   {
-   "id": "l005",
+   "id": "l006",
    "voice": "second",
-   "start": 28.14,
-   "end": 31.56,
+   "start": 34.64,
+   "end": 38.06,
    "text": "Twenty-two degrees, under the lights, just about perfect.",
    "caption": "Twenty-two degrees, under the lights, just about perfect.",
    "basis": "sourced"
   },
   {
-   "id": "l006",
+   "id": "l007",
    "voice": "main",
-   "start": 31.91,
-   "end": 37.21,
+   "start": 38.41,
+   "end": 43.71,
    "text": "France are the holders. No one has kept the World Cup since Brazil in nineteen sixty-two.",
    "caption": "France are the holders. No one has kept the World Cup since Brazil in nineteen sixty-two.",
    "basis": "sourced"
   },
   {
-   "id": "l007",
+   "id": "l008",
    "voice": "main",
-   "start": 37.56,
-   "end": 40.53,
+   "start": 44.06,
+   "end": 47.02,
    "text": "Argentina against France. Let us meet the teams.",
    "caption": "Argentina against France. Let us meet the teams.",
    "basis": "sourced"
   },
   {
-   "id": "l008",
+   "id": "l009",
    "voice": "main",
-   "start": 40.88,
-   "end": 43.67,
+   "start": 47.37,
+   "end": 50.17,
    "text": "Argentina first. The coach is Lionel Scaloni.",
    "caption": "Argentina first. The coach is Lionel Scaloni.",
    "basis": "sourced"
   },
   {
-   "id": "l009",
+   "id": "l010",
    "voice": "main",
-   "start": 44.02,
-   "end": 46.99,
+   "start": 50.52,
+   "end": 53.49,
    "text": "In goal, number twenty-three, Emiliano Martinez.",
    "caption": "In goal, number twenty-three, Emiliano Martinez.",
    "basis": "sourced"
   },
   {
-   "id": "l010",
+   "id": "l011",
    "voice": "main",
-   "start": 47.34,
-   "end": 52.58,
+   "start": 53.84,
+   "end": 59.07,
    "text": "In defence, twenty-six, Molina. Thirteen, Romero. Nineteen, Otamendi. Three, Tagliafico.",
    "caption": "In defence, twenty-six, Molina. Thirteen, Romero. Nineteen, Otamendi. Three, Tagliafico.",
    "basis": "sourced"
   },
   {
-   "id": "l011",
+   "id": "l012",
    "voice": "main",
-   "start": 52.93,
-   "end": 57.65,
+   "start": 59.42,
+   "end": 64.15,
    "text": "In midfield, seven, De Paul. Twenty-four, Enzo Fernandez. Twenty, Mac Allister.",
    "caption": "In midfield, seven, De Paul. Twenty-four, Enzo Fernandez. Twenty, Mac Allister.",
    "basis": "sourced"
   },
   {
-   "id": "l012",
+   "id": "l013",
    "voice": "main",
-   "start": 58.0,
-   "end": 62.05,
+   "start": 64.5,
+   "end": 68.55,
    "text": "Up front, ten, the captain, Messi. Nine, Alvarez. Eleven, Di Maria.",
    "caption": "Up front, ten, the captain, Messi. Nine, Alvarez. Eleven, Di Maria.",
    "basis": "sourced"
   },
   {
-   "id": "l013",
+   "id": "l014",
    "voice": "second",
-   "start": 62.4,
-   "end": 64.97,
+   "start": 68.9,
+   "end": 71.47,
    "text": "So that is a four three three for Argentina.",
    "caption": "So that is a four three three for Argentina.",
    "basis": "sourced"
   },
   {
-   "id": "l014",
+   "id": "l015",
    "voice": "main",
-   "start": 65.32,
-   "end": 67.61,
+   "start": 71.82,
+   "end": 74.1,
    "text": "France, coached by Didier Deschamps.",
    "caption": "France, coached by Didier Deschamps.",
    "basis": "sourced"
   },
   {
-   "id": "l015",
+   "id": "l016",
    "voice": "main",
-   "start": 67.96,
-   "end": 70.52,
+   "start": 74.45,
+   "end": 77.02,
    "text": "In goal, number one, the captain, Lloris.",
    "caption": "In goal, number one, the captain, Lloris.",
    "basis": "sourced"
   },
   {
-   "id": "l016",
+   "id": "l017",
    "voice": "main",
-   "start": 70.87,
-   "end": 76.11,
+   "start": 77.37,
+   "end": 82.61,
    "text": "In defence, five, Kounde. Four, Varane. Eighteen, Upamecano. Twenty-two, Theo Hernandez.",
    "caption": "In defence, five, Kounde. Four, Varane. Eighteen, Upamecano. Twenty-two, Theo Hernandez.",
    "basis": "sourced"
   },
   {
-   "id": "l017",
+   "id": "l018",
    "voice": "main",
-   "start": 76.46,
-   "end": 79.49,
+   "start": 82.96,
+   "end": 85.98,
    "text": "In midfield, eight, Tchouameni. Fourteen, Rabiot.",
    "caption": "In midfield, eight, Tchouameni. Fourteen, Rabiot.",
    "basis": "sourced"
   },
   {
-   "id": "l018",
+   "id": "l019",
    "voice": "main",
-   "start": 79.84,
-   "end": 83.6,
+   "start": 86.33,
+   "end": 90.1,
    "text": "Ahead of them, eleven, Dembele. Seven, Griezmann. Ten, Mbappe.",
    "caption": "Ahead of them, eleven, Dembele. Seven, Griezmann. Ten, Mbappe.",
    "basis": "sourced"
   },
   {
-   "id": "l019",
+   "id": "l020",
    "voice": "main",
-   "start": 83.95,
-   "end": 85.72,
+   "start": 90.45,
+   "end": 92.22,
    "text": "And up front, nine, Giroud.",
    "caption": "And up front, nine, Giroud.",
    "basis": "sourced"
   },
   {
-   "id": "l020",
+   "id": "l021",
    "voice": "second",
-   "start": 86.07,
-   "end": 88.59,
+   "start": 92.57,
+   "end": 95.08,
    "text": "So that is a four two three one for France.",
    "caption": "So that is a four two three one for France.",
    "basis": "sourced"
   },
   {
-   "id": "l021",
+   "id": "l022",
    "voice": "main",
-   "start": 88.94,
-   "end": 91.68,
+   "start": 95.43,
+   "end": 98.17,
    "text": "Argentina are in sky blue and white stripes.",
    "caption": "Argentina are in sky blue and white stripes.",
    "basis": "sourced"
   },
   {
-   "id": "l022",
+   "id": "l023",
    "voice": "main",
-   "start": 92.03,
-   "end": 93.74,
+   "start": 98.52,
+   "end": 100.24,
    "text": "France are in blue shirts.",
    "caption": "France are in blue shirts.",
    "basis": "sourced"
   },
   {
-   "id": "l023",
+   "id": "l024",
    "voice": "main",
-   "start": 94.09,
-   "end": 96.89,
+   "start": 100.59,
+   "end": 103.39,
    "text": "The referee is Szymon Marciniak, from Poland.",
    "caption": "The referee is Szymon Marciniak, from Poland.",
    "basis": "sourced"
   },
   {
-   "id": "l024",
+   "id": "l025",
    "voice": "main",
-   "start": 97.24,
-   "end": 101.51,
-   "text": "The captains shake hands, the whistle goes to his lips, and here we go.",
-   "caption": "The captains shake hands, the whistle goes to his lips, and here we go.",
+   "start": 103.74,
+   "end": 106.08,
+   "text": "This is it, then. They are under way.",
+   "caption": "This is it, then. They are under way.",
    "basis": "sourced"
   },
   {
-   "id": "l025",
-   "voice": "second",
-   "start": 106.03,
-   "end": 109.74,
-   "text": "The floodlights, the noise, the colour. This is why you play.",
-   "caption": "The floodlights, the noise, the colour. This is why you play.",
-   "basis": "opinion"
-  },
-  {
    "id": "l026",
-   "voice": "second",
-   "start": 112.71,
-   "end": 116.6,
-   "text": "Dembele has gone quiet. That worries me more than when he is loud.",
-   "caption": "Dembele has gone quiet. That worries me more than when he is loud.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 108.9,
+   "end": 112.15,
+   "text": "Nicely stepped in by Kounde, and France have it back.",
+   "caption": "Nicely stepped in by Kounde, and France have it back.",
+   "basis": "simulated"
   },
   {
    "id": "l027",
    "voice": "main",
-   "start": 118.39,
-   "end": 121.47,
-   "text": "On the ball now, Kounde, number five, in no hurry.",
-   "caption": "On the ball now, Kounde, number five, in no hurry.",
+   "start": 112.45,
+   "end": 115.53,
+   "text": "A clever little pass inside, and Giroud is moving.",
+   "caption": "A clever little pass inside, and Giroud is moving.",
    "basis": "simulated"
   },
   {
    "id": "l028",
    "voice": "main",
-   "start": 121.77,
-   "end": 124.68,
-   "text": "Quick feet from Dembele, he skips past De Paul.",
-   "caption": "Quick feet from Dembele, he skips past De Paul.",
+   "start": 115.83,
+   "end": 118.96,
+   "text": "Enzo Fernandez saw that coming from a long way off.",
+   "caption": "Enzo Fernandez saw that coming from a long way off.",
    "basis": "simulated"
   },
   {
    "id": "l029",
    "voice": "main",
-   "start": 124.98,
-   "end": 126.13,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
+   "start": 120.47,
+   "end": 123.38,
+   "text": "It is with Mac Allister, over on the left side.",
+   "caption": "It is with Mac Allister, over on the left side.",
    "basis": "simulated"
   },
   {
    "id": "l030",
-   "voice": "second",
-   "start": 127.6,
-   "end": 132.86,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Tchouameni working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Tchouameni working.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 123.68,
+   "end": 126.53,
+   "text": "Give and go. Mac Allister gives, Alvarez goes.",
+   "caption": "Give and go. Mac Allister gives, Alvarez goes.",
+   "basis": "simulated"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 133.16,
-   "end": 135.33,
-   "text": "Otamendi heads it down to De Paul.",
-   "caption": "Otamendi heads it down to De Paul.",
+   "start": 126.83,
+   "end": 130.65,
+   "text": "Rabiot intercepts, and now Argentina have to run the other way.",
+   "caption": "Rabiot intercepts, and now Argentina have to run the other way.",
    "basis": "simulated"
   },
   {
    "id": "l032",
    "voice": "main",
-   "start": 135.63,
-   "end": 139.45,
-   "text": "Cut out by Theo Hernandez, who has had a very tidy game so far.",
-   "caption": "Cut out by Theo Hernandez, who has had a very tidy game so far.",
+   "start": 133.21,
+   "end": 136.17,
+   "text": "Upamecano drives it along the ground to Dembele.",
+   "caption": "Upamecano drives it along the ground to Dembele.",
    "basis": "simulated"
   },
   {
    "id": "l033",
-   "voice": "second",
-   "start": 141.47,
-   "end": 142.67,
-   "text": "What a night for it.",
-   "caption": "What a night for it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 136.47,
+   "end": 138.99,
+   "text": "Dembele backs into Romero, and keeps it.",
+   "caption": "Dembele backs into Romero, and keeps it.",
+   "basis": "simulated"
   },
   {
    "id": "l034",
    "voice": "main",
-   "start": 144.7,
-   "end": 147.38,
-   "text": "Tchouameni looks for the gap. Is there one?",
-   "caption": "Tchouameni looks for the gap. Is there one?",
+   "start": 139.29,
+   "end": 142.31,
+   "text": "And that is the end of that. Romero, up and away.",
+   "caption": "And that is the end of that. Romero, up and away.",
    "basis": "simulated"
   },
   {
    "id": "l035",
-   "voice": "main",
-   "start": 147.68,
-   "end": 150.2,
-   "text": "Dembele checks back onto his other foot.",
-   "caption": "Dembele checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l036",
-   "voice": "main",
-   "start": 150.5,
-   "end": 153.63,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l037",
-   "voice": "main",
-   "start": 155.4,
-   "end": 157.29,
-   "text": "Messi spins away from Varane.",
-   "caption": "Messi spins away from Varane.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l038",
-   "voice": "main",
-   "start": 157.59,
-   "end": 160.78,
-   "text": "Now the pace goes up. De Paul, Messi, De Paul again.",
-   "caption": "Now the pace goes up. De Paul, Messi, De Paul again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l039",
-   "voice": "main",
-   "start": 161.08,
-   "end": 163.2,
-   "text": "But Varane reads it and steps in.",
-   "caption": "But Varane reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l040",
-   "voice": "main",
-   "start": 165.73,
-   "end": 168.7,
-   "text": "Won back by Tchouameni, and France can go again.",
-   "caption": "Won back by Tchouameni, and France can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l041",
-   "voice": "main",
-   "start": 169.0,
-   "end": 171.79,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l042",
    "voice": "second",
-   "start": 172.09,
-   "end": 176.03,
-   "text": "France are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "France are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l043",
-   "voice": "main",
-   "start": 178.11,
-   "end": 180.9,
-   "text": "Tagliafico, on the ball, inside his own half.",
-   "caption": "Tagliafico, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l044",
-   "voice": "main",
-   "start": 181.2,
-   "end": 183.15,
-   "text": "Ball over the top for Alvarez.",
-   "caption": "Ball over the top for Alvarez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l045",
-   "voice": "main",
-   "start": 183.45,
-   "end": 186.41,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l046",
-   "voice": "second",
-   "start": 186.71,
-   "end": 191.17,
-   "text": "Marciniak is close to the play every time. He has good legs, for a referee.",
-   "caption": "Marciniak is close to the play every time. He has good legs, for a referee.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l047",
-   "voice": "main",
-   "start": 193.07,
-   "end": 196.09,
-   "text": "A long throw from Lloris, and Rabiot is on to it.",
-   "caption": "A long throw from Lloris, and Rabiot is on to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l048",
-   "voice": "main",
-   "start": 196.39,
-   "end": 199.07,
-   "text": "Dembele comes short, lays it off to Rabiot.",
-   "caption": "Dembele comes short, lays it off to Rabiot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l049",
-   "voice": "main",
-   "start": 199.37,
-   "end": 202.62,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l050",
-   "voice": "main",
-   "start": 205.21,
-   "end": 207.78,
-   "text": "Emiliano Martinez rolls it out to Molina.",
-   "caption": "Emiliano Martinez rolls it out to Molina.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l051",
-   "voice": "main",
-   "start": 208.08,
-   "end": 210.48,
-   "text": "Messi down the line now, at full pace.",
-   "caption": "Messi down the line now, at full pace.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l052",
-   "voice": "main",
-   "start": 210.78,
-   "end": 213.18,
-   "text": "He runs into a crowd of French shirts.",
-   "caption": "He runs into a crowd of French shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l053",
-   "voice": "second",
-   "start": 213.48,
-   "end": 217.08,
-   "text": "Watch the space behind Kounde. That is where I would play it.",
-   "caption": "Watch the space behind Kounde. That is where I would play it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l054",
-   "voice": "second",
-   "start": 218.61,
-   "end": 223.01,
-   "text": "Lionel Scaloni will be happy with that shape. It is exactly what he wanted.",
-   "caption": "Lionel Scaloni will be happy with that shape. It is exactly what he wanted.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l055",
-   "voice": "main",
-   "start": 223.31,
-   "end": 225.65,
-   "text": "Upamecano to Kounde, no hurry at all.",
-   "caption": "Upamecano to Kounde, no hurry at all.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l056",
-   "voice": "main",
-   "start": 225.95,
-   "end": 228.57,
-   "text": "Molina is strong, and he shepherds it out.",
-   "caption": "Molina is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l057",
-   "voice": "main",
-   "start": 230.91,
-   "end": 234.1,
-   "text": "Enzo Fernandez plays it round the corner to Alvarez.",
-   "caption": "Enzo Fernandez plays it round the corner to Alvarez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l058",
-   "voice": "main",
-   "start": 234.4,
-   "end": 237.2,
-   "text": "He slides it into Alvarez, between the lines.",
-   "caption": "He slides it into Alvarez, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l059",
-   "voice": "main",
-   "start": 237.5,
-   "end": 240.35,
-   "text": "Kounde slides, and he takes the ball, cleanly.",
-   "caption": "Kounde slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l060",
-   "voice": "main",
-   "start": 242.17,
-   "end": 245.13,
-   "text": "Loose ball, and it is Tchouameni who gets there.",
-   "caption": "Loose ball, and it is Tchouameni who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l061",
-   "voice": "main",
-   "start": 245.43,
-   "end": 248.34,
-   "text": "Mac Allister was there again. He is everywhere.",
-   "caption": "Mac Allister was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l062",
-   "voice": "second",
-   "start": 248.64,
-   "end": 250.3,
-   "text": "It is still finely balanced.",
-   "caption": "It is still finely balanced.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l063",
-   "voice": "main",
-   "start": 252.93,
-   "end": 255.78,
-   "text": "Tagliafico chests it down and plays it simple.",
-   "caption": "Tagliafico chests it down and plays it simple.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l064",
-   "voice": "main",
-   "start": 256.08,
-   "end": 259.22,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l065",
-   "voice": "second",
-   "start": 259.52,
-   "end": 263.58,
-   "text": "There is a long way to go, and you can see that nobody wants to rush.",
-   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l066",
-   "voice": "main",
-   "start": 265.35,
-   "end": 269.12,
-   "text": "Varane carries it over the halfway line, and nobody stops him.",
-   "caption": "Varane carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l067",
-   "voice": "main",
-   "start": 269.42,
-   "end": 272.44,
-   "text": "Griezmann drifts inside and nobody goes with him.",
-   "caption": "Griezmann drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l068",
-   "voice": "main",
-   "start": 272.74,
-   "end": 274.17,
-   "text": "Molina heads it away.",
-   "caption": "Molina heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l069",
-   "voice": "second",
-   "start": 274.47,
-   "end": 276.87,
-   "text": "Neither side has really taken hold of it.",
-   "caption": "Neither side has really taken hold of it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l070",
-   "voice": "second",
-   "start": 279.24,
-   "end": 282.72,
-   "text": "They need one pass, just one, between those two defenders.",
-   "caption": "They need one pass, just one, between those two defenders.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l071",
-   "voice": "main",
-   "start": 284.29,
-   "end": 288.05,
-   "text": "Argentina on the ball. De Paul is the one who makes them tick.",
-   "caption": "Argentina on the ball. De Paul is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l072",
-   "voice": "main",
-   "start": 288.35,
-   "end": 292.17,
-   "text": "Enzo Fernandez, still Enzo Fernandez, he will not let go of it.",
-   "caption": "Enzo Fernandez, still Enzo Fernandez, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l073",
-   "voice": "main",
-   "start": 292.47,
-   "end": 295.15,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l074",
-   "voice": "main",
-   "start": 297.48,
-   "end": 300.62,
-   "text": "Mac Allister gives it away, straight to Tchouameni.",
-   "caption": "Mac Allister gives it away, straight to Tchouameni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l075",
-   "voice": "main",
-   "start": 300.92,
-   "end": 304.17,
-   "text": "A lovely touch from Griezmann, and he is facing goal.",
-   "caption": "A lovely touch from Griezmann, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l076",
-   "voice": "main",
-   "start": 304.47,
-   "end": 307.72,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l077",
-   "voice": "main",
-   "start": 309.05,
-   "end": 312.35,
-   "text": "Emiliano Martinez takes his time, then finds Otamendi.",
-   "caption": "Emiliano Martinez takes his time, then finds Otamendi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l078",
-   "voice": "main",
-   "start": 312.65,
-   "end": 315.28,
-   "text": "One-two between Mac Allister and Di Maria.",
-   "caption": "One-two between Mac Allister and Di Maria.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l079",
-   "voice": "main",
-   "start": 315.58,
-   "end": 318.09,
-   "text": "France win it, and now it is their turn.",
-   "caption": "France win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l080",
-   "voice": "second",
-   "start": 320.26,
-   "end": 324.49,
-   "text": "Nice and calm from Lloris. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Lloris. A nervous goalkeeper makes a nervous defence.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l081",
-   "voice": "main",
-   "start": 328.54,
-   "end": 332.41,
-   "text": "Di Maria, past Dembele, he is down! Penalty! It has to be Messi.",
-   "caption": "Di Maria, past Dembele, he is down! Penalty! It has to be Messi.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l082",
-   "voice": "main",
-   "start": 333.16,
-   "end": 335.9,
-   "text": "Messi! Rolled in! Lloris went the other way!",
-   "caption": "Messi! Rolled in! Lloris went the other way!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l083",
-   "voice": "second",
-   "start": 336.25,
-   "end": 339.33,
-   "text": "So calm. You would think he was playing in the park.",
-   "caption": "So calm. You would think he was playing in the park.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l084",
-   "voice": "main",
-   "start": 339.68,
-   "end": 344.07,
-   "text": "Messi, number ten, in the twenty-third minute. Argentina one, France nil.",
-   "caption": "Messi, number ten, in the twenty-third minute. Argentina one, France nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l085",
-   "voice": "second",
-   "start": 344.42,
-   "end": 350.19,
-   "text": "Short steps, a little pause, and he sends the keeper the wrong way. He does not even hit it hard.",
-   "caption": "Short steps, a little pause, and he sends the keeper the wrong way. He does not even hit it hard.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l086",
-   "voice": "main",
-   "start": 353.43,
-   "end": 356.39,
-   "text": "Lloris goes long this time, looking for Dembele.",
-   "caption": "Lloris goes long this time, looking for Dembele.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l087",
-   "voice": "main",
-   "start": 356.69,
-   "end": 359.94,
-   "text": "Tchouameni switches it, all the way across the pitch.",
-   "caption": "Tchouameni switches it, all the way across the pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l088",
-   "voice": "main",
-   "start": 360.24,
-   "end": 364.35,
-   "text": "He cannot find a way through, and France turn round and start again.",
-   "caption": "He cannot find a way through, and France turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l089",
-   "voice": "second",
-   "start": 364.65,
-   "end": 367.79,
-   "text": "Otamendi against Dembele. I could watch that all day.",
-   "caption": "Otamendi against Dembele. I could watch that all day.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l090",
-   "voice": "main",
-   "start": 369.34,
-   "end": 373.38,
-   "text": "Enzo Fernandez goes himself, he has a lot of grass in front of him.",
-   "caption": "Enzo Fernandez goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l091",
-   "voice": "main",
-   "start": 373.68,
-   "end": 376.08,
-   "text": "Enzo Fernandez drives forward with it.",
-   "caption": "Enzo Fernandez drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l092",
-   "voice": "main",
-   "start": 376.38,
-   "end": 378.21,
-   "text": "Rabiot nicks it off his toe.",
-   "caption": "Rabiot nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l093",
-   "voice": "main",
-   "start": 381.22,
-   "end": 383.34,
-   "text": "Now France build, through Rabiot.",
-   "caption": "Now France build, through Rabiot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l094",
-   "voice": "main",
-   "start": 383.64,
-   "end": 387.4,
-   "text": "It comes to Griezmann, number seven, and he has a man to beat.",
-   "caption": "It comes to Griezmann, number seven, and he has a man to beat.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l095",
-   "voice": "main",
-   "start": 387.7,
-   "end": 390.55,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l096",
-   "voice": "second",
-   "start": 390.85,
-   "end": 396.22,
-   "text": "France are passing it well, but they are passing it in front of Argentina, not behind them.",
-   "caption": "France are passing it well, but they are passing it in front of Argentina, not behind them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l097",
-   "voice": "main",
-   "start": 398.95,
-   "end": 401.46,
-   "text": "He finds Alvarez, with his back to goal.",
-   "caption": "He finds Alvarez, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 401.76,
-   "end": 404.05,
-   "text": "Alvarez holds it up, waits for help.",
-   "caption": "Alvarez holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l099",
-   "voice": "main",
-   "start": 404.35,
-   "end": 407.48,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l100",
-   "voice": "main",
-   "start": 410.36,
-   "end": 412.13,
-   "text": "Mbappe takes on Tagliafico.",
-   "caption": "Mbappe takes on Tagliafico.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l101",
-   "voice": "main",
-   "start": 412.43,
-   "end": 415.63,
-   "text": "Three passes, four passes, and France are moving up.",
-   "caption": "Three passes, four passes, and France are moving up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l102",
-   "voice": "main",
-   "start": 415.93,
-   "end": 418.55,
-   "text": "Tagliafico gets a foot in. Good defending.",
-   "caption": "Tagliafico gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l103",
-   "voice": "main",
-   "start": 420.64,
-   "end": 423.32,
-   "text": "Wide now, to Di Maria, and he has got room.",
-   "caption": "Wide now, to Di Maria, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l104",
-   "voice": "main",
-   "start": 423.62,
-   "end": 426.65,
-   "text": "A clever little pass inside, and Messi is moving.",
-   "caption": "A clever little pass inside, and Messi is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 426.95,
-   "end": 429.06,
-   "text": "And Rabiot tracks back to win it.",
-   "caption": "And Rabiot tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l106",
-   "voice": "second",
-   "start": 431.29,
-   "end": 434.89,
-   "text": "How do France react? The next ten minutes will tell us a lot.",
-   "caption": "How do France react? The next ten minutes will tell us a lot.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l107",
-   "voice": "main",
-   "start": 435.19,
-   "end": 437.47,
-   "text": "Kounde plays it short to Tchouameni.",
-   "caption": "Kounde plays it short to Tchouameni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 437.77,
-   "end": 441.02,
-   "text": "Romero stays on his feet, and that is why he wins it.",
-   "caption": "Romero stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
-   "voice": "main",
-   "start": 443.73,
-   "end": 447.09,
-   "text": "Enzo Fernandez asks for it, and Molina gives it to him.",
-   "caption": "Enzo Fernandez asks for it, and Molina gives it to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l110",
-   "voice": "main",
-   "start": 447.39,
-   "end": 450.47,
-   "text": "Back to Mac Allister, and he tries the other side.",
-   "caption": "Back to Mac Allister, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l111",
-   "voice": "main",
-   "start": 450.77,
-   "end": 454.08,
-   "text": "He waits too long, and Theo Hernandez closes the door.",
-   "caption": "He waits too long, and Theo Hernandez closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l112",
-   "voice": "main",
-   "start": 457.8,
-   "end": 462.41,
-   "text": "Argentina break! Messi, one touch, Alvarez, Mac Allister, across to Di Maria!",
-   "caption": "Argentina break! Messi, one touch, Alvarez, Mac Allister, across to Di Maria!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l113",
-   "voice": "main",
-   "start": 463.16,
-   "end": 465.39,
-   "text": "Di Maria! Two nil! Oh, what a goal!",
-   "caption": "Di Maria! Two nil! Oh, what a goal!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l114",
-   "voice": "second",
-   "start": 465.74,
-   "end": 473.51,
-   "text": "From one end to the other in a few seconds, and hardly anybody touched it twice. Di Maria is crying. He knows what he has just done.",
-   "caption": "From one end to the other in a few seconds, and hardly anybody touched it twice. Di Maria is crying. He knows what he has just done.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l115",
-   "voice": "main",
-   "start": 473.86,
-   "end": 478.59,
-   "text": "Di Maria, number eleven, in the thirty-sixth minute. Argentina two, France nil.",
-   "caption": "Di Maria, number eleven, in the thirty-sixth minute. Argentina two, France nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l116",
-   "voice": "second",
-   "start": 478.94,
-   "end": 485.57,
-   "text": "A side-foot over the diving goalkeeper with his left. The finish is lovely, but the passing before it is perfect.",
-   "caption": "A side-foot over the diving goalkeeper with his left. The finish is lovely, but the passing before it is perfect.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l117",
-   "voice": "second",
-   "start": 488.98,
-   "end": 494.64,
-   "text": "Enzo Fernandez is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Enzo Fernandez is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l118",
-   "voice": "main",
-   "start": 494.94,
-   "end": 499.27,
-   "text": "Rabiot and Tchouameni, the two of them, passing it round Enzo Fernandez.",
-   "caption": "Rabiot and Tchouameni, the two of them, passing it round Enzo Fernandez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l119",
-   "voice": "main",
-   "start": 499.57,
-   "end": 502.53,
-   "text": "Not this time. Enzo Fernandez gets back in time.",
-   "caption": "Not this time. Enzo Fernandez gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l120",
-   "voice": "second",
-   "start": 505.07,
-   "end": 508.61,
-   "text": "It is a dangerous score, this. One goal changes everything.",
-   "caption": "It is a dangerous score, this. One goal changes everything.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l121",
-   "voice": "main",
-   "start": 513.06,
-   "end": 519.89,
-   "text": "Changes for France. Number twelve, Kolo Muani, comes on for Dembele. Number twenty-six, Thuram, comes on for Giroud.",
-   "caption": "Changes for France. Number twelve, Kolo Muani, comes on for Dembele. Number twenty-six, Thuram, comes on for Giroud.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l122",
-   "voice": "second",
-   "start": 524.09,
-   "end": 527.29,
-   "text": "Argentina look a different team with a goal in the bag.",
-   "caption": "Argentina look a different team with a goal in the bag.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l123",
-   "voice": "main",
-   "start": 528.68,
-   "end": 531.93,
-   "text": "A throw-in to Argentina, taken quickly by Tagliafico.",
-   "caption": "A throw-in to Argentina, taken quickly by Tagliafico.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l124",
-   "voice": "main",
-   "start": 532.23,
-   "end": 534.97,
-   "text": "And there is Messi, number ten, on the move.",
-   "caption": "And there is Messi, number ten, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l125",
-   "voice": "main",
-   "start": 535.27,
-   "end": 538.18,
-   "text": "France have everybody back. There is no way in.",
-   "caption": "France have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l126",
-   "voice": "second",
-   "start": 540.29,
-   "end": 542.29,
-   "text": "Argentina do not mind this at all.",
-   "caption": "Argentina do not mind this at all.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l127",
-   "voice": "main",
-   "start": 544.68,
-   "end": 547.08,
-   "text": "A simple ball from Kounde into Rabiot.",
-   "caption": "A simple ball from Kounde into Rabiot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l128",
-   "voice": "main",
-   "start": 547.38,
-   "end": 549.1,
-   "text": "Rabiot floats one forward.",
-   "caption": "Rabiot floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l129",
-   "voice": "main",
-   "start": 549.4,
-   "end": 552.53,
-   "text": "And Otamendi says no thanks, and thumps it upfield.",
-   "caption": "And Otamendi says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l130",
-   "voice": "second",
-   "start": 552.83,
-   "end": 555.12,
-   "text": "Nobody wants to make the first mistake.",
-   "caption": "Nobody wants to make the first mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l131",
-   "voice": "main",
-   "start": 557.94,
-   "end": 560.22,
-   "text": "Molina looks up, and he has options.",
-   "caption": "Molina looks up, and he has options.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l132",
-   "voice": "main",
-   "start": 560.52,
-   "end": 563.54,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l133",
-   "voice": "second",
-   "start": 563.84,
-   "end": 566.47,
-   "text": "That is good covering. One goes, one stays.",
-   "caption": "That is good covering. One goes, one stays.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l134",
-   "voice": "main",
-   "start": 567.95,
-   "end": 570.69,
-   "text": "France have it, and Rabiot wants it to feet.",
-   "caption": "France have it, and Rabiot wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l135",
-   "voice": "main",
-   "start": 570.99,
-   "end": 574.52,
-   "text": "Griezmann pulls out to the left, and Molina has to follow.",
-   "caption": "Griezmann pulls out to the left, and Molina has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l136",
-   "voice": "main",
-   "start": 574.82,
-   "end": 577.96,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l137",
-   "voice": "second",
-   "start": 578.26,
-   "end": 582.26,
-   "text": "Argentina have the goal, and now they can wait and hit on the break.",
-   "caption": "Argentina have the goal, and now they can wait and hit on the break.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l138",
-   "voice": "main",
-   "start": 584.96,
-   "end": 588.32,
-   "text": "Otamendi steps in front of Thuram and takes it off him.",
-   "caption": "Otamendi steps in front of Thuram and takes it off him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l139",
-   "voice": "main",
-   "start": 588.62,
-   "end": 591.87,
-   "text": "Messi and Di Maria, side by side, both asking for it.",
-   "caption": "Messi and Di Maria, side by side, both asking for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l140",
-   "voice": "main",
-   "start": 592.17,
-   "end": 593.32,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l141",
-   "voice": "main",
-   "start": 596.37,
-   "end": 599.68,
-   "text": "France start again from the back, with Theo Hernandez.",
-   "caption": "France start again from the back, with Theo Hernandez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l142",
-   "voice": "main",
-   "start": 599.98,
-   "end": 602.32,
-   "text": "But Tagliafico reads it and steps in.",
-   "caption": "But Tagliafico reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
-   "voice": "second",
-   "start": 602.62,
-   "end": 605.82,
-   "text": "France have not lost their heads. That is a good sign.",
-   "caption": "France have not lost their heads. That is a good sign.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l144",
-   "voice": "second",
-   "start": 608.9,
-   "end": 611.58,
-   "text": "I love that. Head up, no panic, right pass.",
-   "caption": "I love that. Head up, no panic, right pass.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l145",
-   "voice": "main",
-   "start": 611.88,
-   "end": 615.47,
-   "text": "Argentina keep it. Tagliafico, De Paul, back to Tagliafico.",
-   "caption": "Argentina keep it. Tagliafico, De Paul, back to Tagliafico.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l146",
-   "voice": "main",
-   "start": 615.77,
-   "end": 619.13,
-   "text": "Cut out by Varane, who has had a very tidy game so far.",
-   "caption": "Cut out by Varane, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l147",
-   "voice": "main",
-   "start": 622.96,
-   "end": 627.63,
-   "text": "Enzo Fernandez goes into the book. Yellow card, number twenty-four, Argentina.",
-   "caption": "Enzo Fernandez goes into the book. Yellow card, number twenty-four, Argentina.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l148",
-   "voice": "main",
-   "start": 633.06,
-   "end": 636.6,
-   "text": "The whistle goes for half-time. Argentina two, France nil.",
-   "caption": "The whistle goes for half-time. Argentina two, France nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l149",
-   "voice": "second",
-   "start": 636.95,
-   "end": 641.23,
-   "text": "France have made two changes before half-time. That tells you everything.",
-   "caption": "France have made two changes before half-time. That tells you everything.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l150",
-   "voice": "main",
-   "start": 642.78,
-   "end": 645.07,
-   "text": "The teams are back out. Second half.",
-   "caption": "The teams are back out. Second half.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l151",
-   "voice": "main",
-   "start": 648.96,
-   "end": 652.1,
-   "text": "Tchouameni, number eight, wants it, and he gets it.",
-   "caption": "Tchouameni, number eight, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l152",
-   "voice": "main",
-   "start": 652.4,
-   "end": 655.2,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l153",
-   "voice": "second",
-   "start": 655.5,
-   "end": 659.38,
-   "text": "Tchouameni is pointing where he wants it. He is the boss in there.",
-   "caption": "Tchouameni is pointing where he wants it. He is the boss in there.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 661.54,
-   "end": 664.45,
-   "text": "De Paul to Enzo Fernandez, and out to the wing.",
-   "caption": "De Paul to Enzo Fernandez, and out to the wing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 664.75,
-   "end": 667.15,
-   "text": "Messi checks back onto his other foot.",
-   "caption": "Messi checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l156",
-   "voice": "main",
-   "start": 667.45,
-   "end": 670.3,
-   "text": "Kounde slides, and he takes the ball, cleanly.",
-   "caption": "Kounde slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l157",
-   "voice": "main",
-   "start": 671.78,
-   "end": 674.81,
-   "text": "Griezmann comes short, lays it off to Tchouameni.",
-   "caption": "Griezmann comes short, lays it off to Tchouameni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l158",
-   "voice": "main",
-   "start": 675.11,
-   "end": 677.56,
-   "text": "Mbappe down the line now, at full pace.",
-   "caption": "Mbappe down the line now, at full pace.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l159",
-   "voice": "main",
-   "start": 677.86,
-   "end": 681.0,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l160",
-   "voice": "second",
-   "start": 682.6,
-   "end": 685.52,
-   "text": "The full back is dying to go forward. Let him go.",
-   "caption": "The full back is dying to go forward. Let him go.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l161",
-   "voice": "main",
-   "start": 688.28,
-   "end": 692.16,
-   "text": "Argentina win it in midfield, De Paul with a good strong tackle.",
-   "caption": "Argentina win it in midfield, De Paul with a good strong tackle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 692.46,
-   "end": 694.34,
-   "text": "Theo Hernandez heads it away.",
-   "caption": "Theo Hernandez heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l163",
-   "voice": "second",
-   "start": 694.64,
-   "end": 698.24,
-   "text": "Messi keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Messi keeps drifting inside. That leaves the whole wing open.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l164",
-   "voice": "second",
-   "start": 700.56,
-   "end": 704.04,
-   "text": "Didier Deschamps has picked this team to attack. So attack.",
-   "caption": "Didier Deschamps has picked this team to attack. So attack.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l165",
-   "voice": "main",
-   "start": 704.34,
-   "end": 706.4,
-   "text": "Rabiot drops deep to collect it.",
-   "caption": "Rabiot drops deep to collect it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l166",
-   "voice": "main",
-   "start": 706.7,
-   "end": 709.56,
-   "text": "Tagliafico is strong, and he shepherds it out.",
-   "caption": "Tagliafico is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l167",
-   "voice": "main",
-   "start": 710.88,
-   "end": 714.19,
-   "text": "Enzo Fernandez turns on the ball, that is nicely done.",
-   "caption": "Enzo Fernandez turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 714.49,
-   "end": 717.4,
-   "text": "Alvarez drifts inside and nobody goes with him.",
-   "caption": "Alvarez drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l169",
-   "voice": "main",
-   "start": 717.7,
-   "end": 720.66,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l170",
-   "voice": "main",
-   "start": 722.08,
-   "end": 724.77,
-   "text": "Varane brings it out of defence for France.",
-   "caption": "Varane brings it out of defence for France.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l171",
-   "voice": "main",
-   "start": 725.07,
-   "end": 727.75,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l172",
-   "voice": "second",
-   "start": 728.05,
-   "end": 732.22,
+   "start": 142.61,
+   "end": 146.78,
    "text": "Simple football is the hardest football. Tchouameni makes it look easy.",
    "caption": "Simple football is the hardest football. Tchouameni makes it look easy.",
    "basis": "opinion"
   },
   {
-   "id": "l173",
+   "id": "l036",
    "voice": "main",
-   "start": 735.23,
-   "end": 737.8,
-   "text": "De Paul picks it up in the centre circle.",
-   "caption": "De Paul picks it up in the centre circle.",
+   "start": 149.7,
+   "end": 153.97,
+   "text": "Back it goes to Emiliano Martinez, and he starts the whole thing again.",
+   "caption": "Back it goes to Emiliano Martinez, and he starts the whole thing again.",
    "basis": "simulated"
   },
   {
-   "id": "l174",
+   "id": "l037",
    "voice": "main",
-   "start": 738.1,
-   "end": 740.89,
-   "text": "De Paul plays it round the corner to Alvarez.",
-   "caption": "De Paul plays it round the corner to Alvarez.",
+   "start": 154.27,
+   "end": 156.33,
+   "text": "Messi takes it on the half turn.",
+   "caption": "Messi takes it on the half turn.",
    "basis": "simulated"
   },
   {
-   "id": "l175",
+   "id": "l038",
    "voice": "main",
-   "start": 741.19,
-   "end": 743.59,
-   "text": "He runs into a crowd of French shirts.",
-   "caption": "He runs into a crowd of French shirts.",
+   "start": 156.63,
+   "end": 159.65,
+   "text": "Di Maria lets it run too far, and Kounde mops up.",
+   "caption": "Di Maria lets it run too far, and Kounde mops up.",
    "basis": "simulated"
   },
   {
-   "id": "l176",
+   "id": "l039",
+   "voice": "second",
+   "start": 159.95,
+   "end": 164.81,
+   "text": "Nice and calm from Emiliano Martinez. A nervous goalkeeper makes a nervous defence.",
+   "caption": "Nice and calm from Emiliano Martinez. A nervous goalkeeper makes a nervous defence.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l040",
    "voice": "main",
-   "start": 745.92,
-   "end": 751.04,
-   "text": "The referee reaches for his pocket. It is yellow, for Rabiot, number fourteen, France.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Rabiot, number fourteen, France.",
+   "start": 166.95,
+   "end": 169.97,
+   "text": "Griezmann drifts inside and nobody goes with him.",
+   "caption": "Griezmann drifts inside and nobody goes with him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l041",
+   "voice": "main",
+   "start": 170.27,
+   "end": 172.33,
+   "text": "Romero has seen that one before.",
+   "caption": "Romero has seen that one before.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l042",
+   "voice": "second",
+   "start": 172.63,
+   "end": 176.0,
+   "text": "I like the look of France when they play it forward early.",
+   "caption": "I like the look of France when they play it forward early.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l043",
+   "voice": "second",
+   "start": 177.77,
+   "end": 181.77,
+   "text": "Di Maria has tried the outside. I think he will try the inside next.",
+   "caption": "Di Maria has tried the outside. I think he will try the inside next.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l044",
+   "voice": "main",
+   "start": 184.32,
+   "end": 187.11,
+   "text": "Loose ball, and it is De Paul who gets there.",
+   "caption": "Loose ball, and it is De Paul who gets there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l045",
+   "voice": "main",
+   "start": 187.41,
+   "end": 190.55,
+   "text": "Mac Allister is going to try to do this on his own.",
+   "caption": "Mac Allister is going to try to do this on his own.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l046",
+   "voice": "main",
+   "start": 190.85,
+   "end": 194.27,
+   "text": "Tchouameni blocks the pass, and it spins away to nobody.",
+   "caption": "Tchouameni blocks the pass, and it spins away to nobody.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l047",
+   "voice": "second",
+   "start": 196.79,
+   "end": 200.68,
+   "text": "Giroud and Griezmann understand each other. You cannot coach that.",
+   "caption": "Giroud and Griezmann understand each other. You cannot coach that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l048",
+   "voice": "second",
+   "start": 207.33,
+   "end": 213.39,
+   "text": "The last time these two met at a World Cup was in twenty eighteen. France won it by four goals to three.",
+   "caption": "The last time these two met at a World Cup was in twenty eighteen. France won it by four goals to three.",
    "basis": "sourced"
   },
   {
-   "id": "l177",
+   "id": "l049",
    "voice": "main",
-   "start": 753.76,
-   "end": 756.1,
-   "text": "One-two between Rabiot and Griezmann.",
-   "caption": "One-two between Rabiot and Griezmann.",
+   "start": 216.46,
+   "end": 218.52,
+   "text": "Rabiot drops deep to collect it.",
+   "caption": "Rabiot drops deep to collect it.",
    "basis": "simulated"
   },
   {
-   "id": "l178",
+   "id": "l050",
    "voice": "main",
-   "start": 756.4,
-   "end": 758.86,
-   "text": "Rabiot looks for the gap. Is there one?",
-   "caption": "Rabiot looks for the gap. Is there one?",
+   "start": 218.82,
+   "end": 221.79,
+   "text": "Back to Tchouameni, and he tries the other side.",
+   "caption": "Back to Tchouameni, and he tries the other side.",
    "basis": "simulated"
   },
   {
-   "id": "l179",
+   "id": "l051",
    "voice": "main",
-   "start": 759.16,
-   "end": 762.41,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
+   "start": 222.09,
+   "end": 225.39,
+   "text": "Not quite the weight on it, and Molina says thank you.",
+   "caption": "Not quite the weight on it, and Molina says thank you.",
    "basis": "simulated"
   },
   {
-   "id": "l180",
+   "id": "l052",
    "voice": "main",
-   "start": 764.06,
-   "end": 767.2,
-   "text": "Here come Argentina. Enzo Fernandez leads them out.",
-   "caption": "Here come Argentina. Enzo Fernandez leads them out.",
+   "start": 227.57,
+   "end": 231.1,
+   "text": "Messi asks the question. Has Theo Hernandez got an answer?",
+   "caption": "Messi asks the question. Has Theo Hernandez got an answer?",
    "basis": "simulated"
   },
   {
-   "id": "l181",
+   "id": "l053",
    "voice": "main",
-   "start": 767.5,
-   "end": 769.95,
-   "text": "Alvarez spins away from Theo Hernandez.",
-   "caption": "Alvarez spins away from Theo Hernandez.",
+   "start": 231.4,
+   "end": 234.71,
+   "text": "Theo Hernandez was favourite for that, and he gets it.",
+   "caption": "Theo Hernandez was favourite for that, and he gets it.",
    "basis": "simulated"
   },
   {
-   "id": "l182",
-   "voice": "main",
-   "start": 770.25,
-   "end": 773.05,
-   "text": "Tchouameni was there again. He is everywhere.",
-   "caption": "Tchouameni was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l183",
+   "id": "l054",
    "voice": "second",
-   "start": 774.74,
-   "end": 776.51,
-   "text": "Every tackle gets a cheer now.",
-   "caption": "Every tackle gets a cheer now.",
+   "start": 235.01,
+   "end": 238.9,
+   "text": "I would love to hear what Lionel Scaloni says to them at the break.",
+   "caption": "I would love to hear what Lionel Scaloni says to them at the break.",
    "basis": "opinion"
   },
   {
-   "id": "l184",
-   "voice": "main",
-   "start": 778.59,
-   "end": 781.84,
-   "text": "Tchouameni switches it, all the way across the pitch.",
-   "caption": "Tchouameni switches it, all the way across the pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l185",
-   "voice": "main",
-   "start": 782.14,
-   "end": 784.88,
-   "text": "He slides it into Mbappe, between the lines.",
-   "caption": "He slides it into Mbappe, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l186",
-   "voice": "main",
-   "start": 785.18,
-   "end": 789.28,
-   "text": "He cannot find a way through, and France turn round and start again.",
-   "caption": "He cannot find a way through, and France turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l187",
+   "id": "l055",
    "voice": "second",
-   "start": 790.7,
-   "end": 794.08,
-   "text": "You have to move the ball quicker than that at this level.",
-   "caption": "You have to move the ball quicker than that at this level.",
+   "start": 240.9,
+   "end": 245.53,
+   "text": "They talk about forwards all week. It is the Argentine midfield doing the work.",
+   "caption": "They talk about forwards all week. It is the Argentine midfield doing the work.",
    "basis": "opinion"
   },
   {
-   "id": "l188",
+   "id": "l056",
    "voice": "main",
-   "start": 794.38,
-   "end": 797.8,
-   "text": "Emiliano Martinez takes his time, then finds Tagliafico.",
-   "caption": "Emiliano Martinez takes his time, then finds Tagliafico.",
+   "start": 248.62,
+   "end": 251.14,
+   "text": "Theo Hernandez plays it short to Rabiot.",
+   "caption": "Theo Hernandez plays it short to Rabiot.",
    "basis": "simulated"
   },
   {
-   "id": "l189",
+   "id": "l057",
    "voice": "main",
-   "start": 798.1,
-   "end": 800.61,
-   "text": "France win it, and now it is their turn.",
-   "caption": "France win it, and now it is their turn.",
+   "start": 251.44,
+   "end": 254.91,
+   "text": "Dembele rolls his foot over it, and Molina does not bite.",
+   "caption": "Dembele rolls his foot over it, and Molina does not bite.",
    "basis": "simulated"
   },
   {
-   "id": "l190",
+   "id": "l058",
    "voice": "main",
-   "start": 803.07,
-   "end": 805.47,
-   "text": "Upamecano heads it down to Tchouameni.",
-   "caption": "Upamecano heads it down to Tchouameni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l191",
-   "voice": "main",
-   "start": 805.77,
-   "end": 809.36,
-   "text": "Now the pace goes up. Tchouameni, Mbappe, Tchouameni again.",
-   "caption": "Now the pace goes up. Tchouameni, Mbappe, Tchouameni again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l192",
-   "voice": "main",
-   "start": 809.66,
-   "end": 812.91,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l193",
-   "voice": "second",
-   "start": 814.75,
-   "end": 819.49,
-   "text": "The distances are too big. Enzo Fernandez and Alvarez are in different postcodes.",
-   "caption": "The distances are too big. Enzo Fernandez and Alvarez are in different postcodes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l194",
-   "voice": "main",
-   "start": 819.79,
-   "end": 823.89,
-   "text": "A long throw from Emiliano Martinez, and Enzo Fernandez is on to it.",
-   "caption": "A long throw from Emiliano Martinez, and Enzo Fernandez is on to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l195",
-   "voice": "main",
-   "start": 824.19,
-   "end": 827.05,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l196",
-   "voice": "second",
-   "start": 829.38,
-   "end": 832.98,
-   "text": "One good run, that is all it needs. Somebody has to make it.",
-   "caption": "One good run, that is all it needs. Somebody has to make it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l197",
-   "voice": "main",
-   "start": 836.02,
-   "end": 840.06,
-   "text": "A change for Argentina. Number eight, Acuna, comes on for Di Maria.",
-   "caption": "A change for Argentina. Number eight, Acuna, comes on for Di Maria.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l198",
-   "voice": "main",
-   "start": 843.2,
-   "end": 845.6,
-   "text": "Lloris rolls it out to Theo Hernandez.",
-   "caption": "Lloris rolls it out to Theo Hernandez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l199",
-   "voice": "main",
-   "start": 845.9,
-   "end": 848.07,
-   "text": "Tchouameni drives forward with it.",
-   "caption": "Tchouameni drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l200",
-   "voice": "main",
-   "start": 848.37,
-   "end": 850.94,
-   "text": "And Enzo Fernandez tracks back to win it.",
-   "caption": "And Enzo Fernandez tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l201",
-   "voice": "second",
-   "start": 851.24,
-   "end": 854.55,
-   "text": "Somebody in that defence has done his homework on Mbappe.",
-   "caption": "Somebody in that defence has done his homework on Mbappe.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l202",
-   "voice": "main",
-   "start": 856.33,
-   "end": 859.92,
-   "text": "Mac Allister, still Mac Allister, he will not let go of it.",
-   "caption": "Mac Allister, still Mac Allister, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l203",
-   "voice": "main",
-   "start": 860.22,
-   "end": 863.64,
-   "text": "It comes to Messi, number ten, and he has a man to beat.",
-   "caption": "It comes to Messi, number ten, and he has a man to beat.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l204",
-   "voice": "main",
-   "start": 863.94,
-   "end": 867.36,
-   "text": "Upamecano stays on his feet, and that is why he wins it.",
-   "caption": "Upamecano stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l205",
-   "voice": "main",
-   "start": 869.89,
-   "end": 873.42,
-   "text": "France on the ball. Rabiot is the one who makes them tick.",
-   "caption": "France on the ball. Rabiot is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l206",
-   "voice": "main",
-   "start": 873.72,
-   "end": 876.8,
-   "text": "A lovely touch from Mbappe, and he is facing goal.",
-   "caption": "A lovely touch from Mbappe, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l207",
-   "voice": "main",
-   "start": 877.1,
-   "end": 879.96,
+   "start": 255.21,
+   "end": 258.07,
    "text": "He waits too long, and Molina closes the door.",
    "caption": "He waits too long, and Molina closes the door.",
    "basis": "simulated"
   },
   {
-   "id": "l208",
-   "voice": "main",
-   "start": 882.27,
-   "end": 885.35,
-   "text": "Loose ball, and it is Mac Allister who gets there.",
-   "caption": "Loose ball, and it is Mac Allister who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l209",
-   "voice": "main",
-   "start": 885.65,
-   "end": 888.5,
-   "text": "Theo Hernandez gets a foot in. Good defending.",
-   "caption": "Theo Hernandez gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l210",
+   "id": "l059",
    "voice": "second",
-   "start": 888.8,
-   "end": 891.89,
-   "text": "Marciniak is letting the game flow, and I like that.",
-   "caption": "Marciniak is letting the game flow, and I like that.",
+   "start": 258.37,
+   "end": 262.14,
+   "text": "You need one player who is not nervous. For France it is Rabiot.",
+   "caption": "You need one player who is not nervous. For France it is Rabiot.",
    "basis": "opinion"
   },
   {
-   "id": "l211",
-   "voice": "main",
-   "start": 894.9,
-   "end": 897.75,
-   "text": "De Paul gives it away, straight to Tchouameni.",
-   "caption": "De Paul gives it away, straight to Tchouameni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l212",
-   "voice": "main",
-   "start": 898.05,
-   "end": 899.94,
-   "text": "De Paul nicks it off his toe.",
-   "caption": "De Paul nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l213",
+   "id": "l060",
    "voice": "second",
-   "start": 900.24,
-   "end": 902.58,
-   "text": "You can hear every shout from the bench.",
-   "caption": "You can hear every shout from the bench.",
+   "start": 264.82,
+   "end": 269.97,
+   "text": "Look how early Enzo Fernandez turns his head. He has the picture before he has the ball.",
+   "caption": "Look how early Enzo Fernandez turns his head. He has the picture before he has the ball.",
    "basis": "opinion"
   },
   {
-   "id": "l214",
+   "id": "l061",
+   "voice": "main",
+   "start": 272.5,
+   "end": 276.65,
+   "text": "Argentina on the ball. Enzo Fernandez is the one who makes them tick.",
+   "caption": "Argentina on the ball. Enzo Fernandez is the one who makes them tick.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l062",
+   "voice": "main",
+   "start": 276.95,
+   "end": 280.03,
+   "text": "Argentina want it too quickly, and it comes apart.",
+   "caption": "Argentina want it too quickly, and it comes apart.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l063",
    "voice": "second",
-   "start": 905.72,
-   "end": 909.2,
-   "text": "France have not had a shot. Not one. I have checked twice.",
-   "caption": "France have not had a shot. Not one. I have checked twice.",
+   "start": 280.33,
+   "end": 284.79,
+   "text": "There, see that? Tchouameni lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Tchouameni lets him have the ball and takes away the pass.",
    "basis": "opinion"
   },
   {
-   "id": "l215",
+   "id": "l064",
    "voice": "main",
-   "start": 911.07,
-   "end": 918.41,
-   "text": "Changes for France. Number twenty-five, Camavinga, comes on for Theo Hernandez. Number twenty, Coman, comes on for Griezmann.",
-   "caption": "Changes for France. Number twenty-five, Camavinga, comes on for Theo Hernandez. Number twenty, Coman, comes on for Griezmann.",
+   "start": 287.62,
+   "end": 291.04,
+   "text": "Up in the air, and Tchouameni gets above Enzo Fernandez.",
+   "caption": "Up in the air, and Tchouameni gets above Enzo Fernandez.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l065",
+   "voice": "main",
+   "start": 291.34,
+   "end": 293.68,
+   "text": "One-two between Rabiot and Griezmann.",
+   "caption": "One-two between Rabiot and Griezmann.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l066",
+   "voice": "main",
+   "start": 293.98,
+   "end": 298.48,
+   "text": "Mbappe slips just as he goes to cross it, and Argentina are out of trouble.",
+   "caption": "Mbappe slips just as he goes to cross it, and Argentina are out of trouble.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l067",
+   "voice": "main",
+   "start": 300.49,
+   "end": 303.51,
+   "text": "Dembele loses it, and Romero is there to tidy up.",
+   "caption": "Dembele loses it, and Romero is there to tidy up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l068",
+   "voice": "main",
+   "start": 303.81,
+   "end": 306.89,
+   "text": "Theo Hernandez is strong, and he shepherds it out.",
+   "caption": "Theo Hernandez is strong, and he shepherds it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l069",
+   "voice": "second",
+   "start": 307.19,
+   "end": 311.25,
+   "text": "They are doubling up on Messi every time he gets it. That is respect.",
+   "caption": "They are doubling up on Messi every time he gets it. That is respect.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l070",
+   "voice": "main",
+   "start": 317.33,
+   "end": 321.94,
+   "text": "From the outside it is a golden bowl. From the inside, it is a very loud one.",
+   "caption": "From the outside it is a golden bowl. From the inside, it is a very loud one.",
    "basis": "sourced"
   },
   {
-   "id": "l216",
+   "id": "l071",
    "voice": "second",
-   "start": 922.5,
-   "end": 924.44,
-   "text": "De Paul has hardly wasted a ball.",
-   "caption": "De Paul has hardly wasted a ball.",
+   "start": 324.85,
+   "end": 327.76,
+   "text": "Varane and Upamecano have hardly put a foot wrong.",
+   "caption": "Varane and Upamecano have hardly put a foot wrong.",
    "basis": "opinion"
   },
   {
-   "id": "l217",
+   "id": "l072",
    "voice": "main",
-   "start": 924.74,
-   "end": 928.9,
-   "text": "Enzo Fernandez and De Paul, the two of them, passing it round Rabiot.",
-   "caption": "Enzo Fernandez and De Paul, the two of them, passing it round Rabiot.",
-   "basis": "simulated"
+   "start": 333.1,
+   "end": 336.98,
+   "text": "Di Maria, past Dembele, he is down! Penalty! It has to be Messi.",
+   "caption": "Di Maria, past Dembele, he is down! Penalty! It has to be Messi.",
+   "basis": "sourced"
   },
   {
-   "id": "l218",
+   "id": "l073",
    "voice": "main",
-   "start": 929.2,
-   "end": 932.34,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
+   "start": 337.73,
+   "end": 340.47,
+   "text": "Messi! Rolled in! Lloris went the other way!",
+   "caption": "Messi! Rolled in! Lloris went the other way!",
+   "basis": "sourced"
   },
   {
-   "id": "l219",
-   "voice": "main",
-   "start": 935.0,
-   "end": 938.08,
-   "text": "On the ball now, Kounde, number five, in no hurry.",
-   "caption": "On the ball now, Kounde, number five, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l220",
-   "voice": "main",
-   "start": 938.38,
-   "end": 941.23,
-   "text": "Not this time. Mac Allister gets back in time.",
-   "caption": "Not this time. Mac Allister gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l221",
+   "id": "l074",
    "voice": "second",
-   "start": 941.53,
-   "end": 945.36,
-   "text": "Mbappe is asking questions. Molina does not have all the answers.",
-   "caption": "Mbappe is asking questions. Molina does not have all the answers.",
+   "start": 340.82,
+   "end": 343.9,
+   "text": "So calm. You would think he was playing in the park.",
+   "caption": "So calm. You would think he was playing in the park.",
    "basis": "opinion"
   },
   {
-   "id": "l222",
+   "id": "l075",
    "voice": "main",
-   "start": 947.61,
-   "end": 951.54,
-   "text": "Mac Allister goes himself, he has a lot of grass in front of him.",
-   "caption": "Mac Allister goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
+   "start": 344.25,
+   "end": 348.64,
+   "text": "Messi, number ten, in the twenty-third minute. Argentina one, France nil.",
+   "caption": "Messi, number ten, in the twenty-third minute. Argentina one, France nil.",
+   "basis": "sourced"
   },
   {
-   "id": "l223",
-   "voice": "main",
-   "start": 951.84,
-   "end": 954.92,
-   "text": "Quick feet from Alvarez, he skips past Tchouameni.",
-   "caption": "Quick feet from Alvarez, he skips past Tchouameni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l224",
+   "id": "l076",
    "voice": "second",
-   "start": 957.35,
-   "end": 960.94,
-   "text": "Marciniak has a word with both captains. Calm down, he says.",
-   "caption": "Marciniak has a word with both captains. Calm down, he says.",
+   "start": 348.99,
+   "end": 354.76,
+   "text": "Short steps, a little pause, and he sends the keeper the wrong way. He does not even hit it hard.",
+   "caption": "Short steps, a little pause, and he sends the keeper the wrong way. He does not even hit it hard.",
    "basis": "opinion"
   },
   {
-   "id": "l225",
-   "voice": "main",
-   "start": 961.24,
-   "end": 964.21,
-   "text": "Won back by Tchouameni, and France can go again.",
-   "caption": "Won back by Tchouameni, and France can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l226",
-   "voice": "main",
-   "start": 964.51,
-   "end": 967.59,
-   "text": "Argentina have everybody back. There is no way in.",
-   "caption": "Argentina have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l227",
-   "voice": "main",
-   "start": 969.81,
-   "end": 973.29,
-   "text": "Emiliano Martinez goes long this time, looking for Messi.",
-   "caption": "Emiliano Martinez goes long this time, looking for Messi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l228",
-   "voice": "main",
-   "start": 973.59,
-   "end": 976.61,
-   "text": "And Kounde says no thanks, and thumps it upfield.",
-   "caption": "And Kounde says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l229",
+   "id": "l077",
    "voice": "second",
-   "start": 976.91,
-   "end": 979.88,
-   "text": "It is all very neat. Now somebody has to be brave.",
-   "caption": "It is all very neat. Now somebody has to be brave.",
+   "start": 358.09,
+   "end": 360.72,
+   "text": "France need the ball, and Argentina know it.",
+   "caption": "France need the ball, and Argentina know it.",
    "basis": "opinion"
   },
   {
-   "id": "l230",
+   "id": "l078",
+   "voice": "main",
+   "start": 363.37,
+   "end": 367.65,
+   "text": "Upamecano has all the time he wants, and all the pitch in front of him.",
+   "caption": "Upamecano has all the time he wants, and all the pitch in front of him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l079",
+   "voice": "main",
+   "start": 367.95,
+   "end": 370.23,
+   "text": "Enzo Fernandez, toe first, and away.",
+   "caption": "Enzo Fernandez, toe first, and away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l080",
    "voice": "second",
-   "start": 982.26,
-   "end": 986.38,
-   "text": "Lloris is shouting at his defenders. I think I know what he is saying.",
-   "caption": "Lloris is shouting at his defenders. I think I know what he is saying.",
+   "start": 370.53,
+   "end": 374.47,
+   "text": "France have to answer. Not in one minute, but they have to answer.",
+   "caption": "France have to answer. Not in one minute, but they have to answer.",
    "basis": "opinion"
   },
   {
-   "id": "l231",
-   "voice": "main",
-   "start": 990.3,
-   "end": 995.37,
-   "text": "Kolo Muani, he is pulled back by Otamendi! Penalty to France, out of nothing! Mbappe.",
-   "caption": "Kolo Muani, he is pulled back by Otamendi! Penalty to France, out of nothing! Mbappe.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l232",
-   "voice": "main",
-   "start": 996.12,
-   "end": 998.97,
-   "text": "He scores! Martinez got a hand to it! Two one!",
-   "caption": "He scores! Martinez got a hand to it! Two one!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l233",
-   "voice": "main",
-   "start": 1000.98,
-   "end": 1005.37,
-   "text": "France win it straight back! Mbappe heads it to Thuram, he wants it back!",
-   "caption": "France win it straight back! Mbappe heads it to Thuram, he wants it back!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l234",
-   "voice": "main",
-   "start": 1006.12,
-   "end": 1010.62,
-   "text": "He volleys it! He has done it again! Two two! In about a minute and a half!",
-   "caption": "He volleys it! He has done it again! Two two! In about a minute and a half!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l235",
+   "id": "l081",
    "voice": "second",
-   "start": 1010.97,
-   "end": 1014.28,
-   "text": "I cannot keep up! Argentina were champions a moment ago!",
-   "caption": "I cannot keep up! Argentina were champions a moment ago!",
+   "start": 375.79,
+   "end": 378.65,
+   "text": "Look at Argentina now. Everybody wants the ball.",
+   "caption": "Look at Argentina now. Everybody wants the ball.",
    "basis": "opinion"
   },
   {
-   "id": "l236",
+   "id": "l082",
    "voice": "main",
-   "start": 1014.63,
-   "end": 1018.45,
-   "text": "Mbappe, number ten, in the eighty-first minute. It is two each.",
-   "caption": "Mbappe, number ten, in the eighty-first minute. It is two each.",
-   "basis": "sourced"
+   "start": 380.16,
+   "end": 384.04,
+   "text": "Otamendi carries it over the halfway line, and nobody stops him.",
+   "caption": "Otamendi carries it over the halfway line, and nobody stops him.",
+   "basis": "simulated"
   },
   {
-   "id": "l237",
+   "id": "l083",
+   "voice": "main",
+   "start": 384.34,
+   "end": 388.21,
+   "text": "Upamecano takes no chances, and it goes back where it came from.",
+   "caption": "Upamecano takes no chances, and it goes back where it came from.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l084",
    "voice": "second",
-   "start": 1018.8,
-   "end": 1025.36,
-   "text": "He is falling sideways as he hits it. Right foot, first time, across the keeper. That is ridiculous technique.",
-   "caption": "He is falling sideways as he hits it. Right foot, first time, across the keeper. That is ridiculous technique.",
+   "start": 388.51,
+   "end": 391.08,
+   "text": "France do not need to panic. There is time.",
+   "caption": "France do not need to panic. There is time.",
    "basis": "opinion"
   },
   {
-   "id": "l238",
+   "id": "l085",
+   "voice": "main",
+   "start": 392.63,
+   "end": 396.05,
+   "text": "There is space behind Romero, and Giroud has smelled it.",
+   "caption": "There is space behind Romero, and Giroud has smelled it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l086",
+   "voice": "main",
+   "start": 396.35,
+   "end": 399.26,
+   "text": "Mac Allister was there again. He is everywhere.",
+   "caption": "Mac Allister was there again. He is everywhere.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l087",
    "voice": "second",
-   "start": 1026.41,
-   "end": 1034.24,
-   "text": "Can we go back to the goal from Mbappe for a second? Pure pace. The keeper guesses right and gets a hand on it, and it still goes in.",
-   "caption": "Can we go back to the goal from Mbappe for a second? Pure pace. The keeper guesses right and gets a hand on it, and it still goes in.",
+   "start": 399.56,
+   "end": 403.39,
+   "text": "Argentina can choose when to run now. That is a nice place to be.",
+   "caption": "Argentina can choose when to run now. That is a nice place to be.",
    "basis": "opinion"
   },
   {
-   "id": "l239",
-   "voice": "main",
-   "start": 1038.51,
-   "end": 1040.46,
-   "text": "Tchouameni floats one forward.",
-   "caption": "Tchouameni floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l240",
-   "voice": "main",
-   "start": 1040.76,
-   "end": 1042.98,
-   "text": "Mbappe holds it up, waits for help.",
-   "caption": "Mbappe holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l241",
-   "voice": "main",
-   "start": 1043.28,
-   "end": 1046.42,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l242",
-   "voice": "main",
-   "start": 1048.66,
-   "end": 1051.29,
-   "text": "Molina chests it down and plays it simple.",
-   "caption": "Molina chests it down and plays it simple.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l243",
-   "voice": "main",
-   "start": 1051.59,
-   "end": 1054.67,
-   "text": "Messi and Acuna, side by side, both asking for it.",
-   "caption": "Messi and Acuna, side by side, both asking for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l244",
-   "voice": "main",
-   "start": 1054.97,
-   "end": 1057.99,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l245",
+   "id": "l088",
    "voice": "second",
-   "start": 1059.31,
-   "end": 1062.23,
-   "text": "They are only one mistake away from a real chance.",
-   "caption": "They are only one mistake away from a real chance.",
+   "start": 405.03,
+   "end": 410.05,
+   "text": "The Lusail Stadium. If you play here on a day like this, you tell your grandchildren.",
+   "caption": "The Lusail Stadium. If you play here on a day like this, you tell your grandchildren.",
    "basis": "opinion"
   },
   {
-   "id": "l246",
-   "voice": "main",
-   "start": 1065.92,
-   "end": 1069.9,
-   "text": "Thuram goes into the book. Yellow card, number twenty-six, France.",
-   "caption": "Thuram goes into the book. Yellow card, number twenty-six, France.",
+   "id": "l089",
+   "voice": "second",
+   "start": 417.33,
+   "end": 422.3,
+   "text": "Croatia were the last team to try to stop Argentina. They lost by three goals to nil.",
+   "caption": "Croatia were the last team to try to stop Argentina. They lost by three goals to nil.",
    "basis": "sourced"
   },
   {
-   "id": "l247",
+   "id": "l090",
    "voice": "second",
-   "start": 1070.25,
-   "end": 1074.25,
-   "text": "He went down in the box, and the referee says he dived. No penalty!",
-   "caption": "He went down in the box, and the referee says he dived. No penalty!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l248",
-   "voice": "main",
-   "start": 1077.23,
-   "end": 1079.75,
-   "text": "Wide now, to Coman, and he has got room.",
-   "caption": "Wide now, to Coman, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l249",
-   "voice": "main",
-   "start": 1080.05,
-   "end": 1083.41,
-   "text": "Thuram pulls out to the left, and Molina has to follow.",
-   "caption": "Thuram pulls out to the left, and Molina has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l250",
-   "voice": "main",
-   "start": 1083.71,
-   "end": 1087.07,
-   "text": "Cut out by Molina, who has had a very tidy game so far.",
-   "caption": "Cut out by Molina, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l251",
-   "voice": "main",
-   "start": 1088.43,
-   "end": 1092.2,
-   "text": "Molina carries it over the halfway line, and nobody stops him.",
-   "caption": "Molina carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l252",
-   "voice": "main",
-   "start": 1092.5,
-   "end": 1094.89,
-   "text": "He finds Messi, with his back to goal.",
-   "caption": "He finds Messi, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l253",
-   "voice": "main",
-   "start": 1095.19,
-   "end": 1097.99,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l254",
-   "voice": "second",
-   "start": 1098.29,
-   "end": 1101.15,
-   "text": "Nobody wants to be the man who makes the mistake.",
-   "caption": "Nobody wants to be the man who makes the mistake.",
+   "start": 425.51,
+   "end": 429.51,
+   "text": "Give Messi half a yard, and you know what happens. We have seen it.",
+   "caption": "Give Messi half a yard, and you know what happens. We have seen it.",
    "basis": "opinion"
   },
   {
-   "id": "l255",
+   "id": "l091",
    "voice": "main",
-   "start": 1102.6,
-   "end": 1105.68,
-   "text": "Rabiot asks for it, and Camavinga gives it to him.",
-   "caption": "Rabiot asks for it, and Camavinga gives it to him.",
+   "start": 432.24,
+   "end": 435.66,
+   "text": "Emiliano Martinez takes his time, then finds Tagliafico.",
+   "caption": "Emiliano Martinez takes his time, then finds Tagliafico.",
    "basis": "simulated"
   },
   {
-   "id": "l256",
+   "id": "l092",
    "voice": "main",
-   "start": 1105.98,
-   "end": 1109.17,
-   "text": "Three passes, four passes, and France are moving up.",
-   "caption": "Three passes, four passes, and France are moving up.",
+   "start": 435.96,
+   "end": 439.27,
+   "text": "Messi pulls out to the left, and Varane has to follow.",
+   "caption": "Messi pulls out to the left, and Varane has to follow.",
    "basis": "simulated"
   },
   {
-   "id": "l257",
+   "id": "l093",
    "voice": "main",
-   "start": 1109.47,
-   "end": 1112.61,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l258",
-   "voice": "second",
-   "start": 1112.91,
-   "end": 1115.71,
-   "text": "This is where the big players put their hand up.",
-   "caption": "This is where the big players put their hand up.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l259",
-   "voice": "main",
-   "start": 1117.6,
-   "end": 1120.68,
-   "text": "Argentina start again from the back, with Montiel.",
-   "caption": "Argentina start again from the back, with Montiel.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l260",
-   "voice": "main",
-   "start": 1120.98,
-   "end": 1123.89,
-   "text": "And there is Alvarez, number nine, on the move.",
-   "caption": "And there is Alvarez, number nine, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l261",
-   "voice": "main",
-   "start": 1124.19,
-   "end": 1127.05,
-   "text": "Kounde slides, and he takes the ball, cleanly.",
-   "caption": "Kounde slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l262",
-   "voice": "main",
-   "start": 1134.05,
-   "end": 1135.37,
-   "text": "Rabiot shoots, low!",
-   "caption": "Rabiot shoots, low!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l263",
-   "voice": "main",
-   "start": 1135.72,
-   "end": 1138.23,
-   "text": "Martinez fumbles it, and grabs it again!",
-   "caption": "Martinez fumbles it, and grabs it again!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l264",
-   "voice": "main",
-   "start": 1145.92,
-   "end": 1150.81,
-   "text": "The referee reaches for his pocket. It is yellow, for Giroud, number nine, France.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Giroud, number nine, France.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l265",
-   "voice": "second",
-   "start": 1151.16,
-   "end": 1155.45,
-   "text": "And he is not even playing any more. He was substituted before half-time.",
-   "caption": "And he is not even playing any more. He was substituted before half-time.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l266",
-   "voice": "second",
-   "start": 1159.59,
-   "end": 1163.76,
-   "text": "Do you stick or do you twist? Both coaches are thinking the same thing.",
-   "caption": "Do you stick or do you twist? Both coaches are thinking the same thing.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l267",
-   "voice": "main",
-   "start": 1164.06,
-   "end": 1166.91,
-   "text": "Fofana turns on the ball, that is nicely done.",
-   "caption": "Fofana turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l268",
-   "voice": "main",
-   "start": 1167.21,
-   "end": 1169.89,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l269",
-   "voice": "main",
-   "start": 1175.92,
-   "end": 1178.83,
-   "text": "Yellow card for Acuna, number eight, Argentina.",
-   "caption": "Yellow card for Acuna, number eight, Argentina.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l270",
-   "voice": "main",
-   "start": 1186.02,
-   "end": 1190.06,
-   "text": "The whistle goes. Ninety minutes are up. Argentina two, France two.",
-   "caption": "The whistle goes. Ninety minutes are up. Argentina two, France two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l271",
-   "voice": "main",
-   "start": 1190.41,
-   "end": 1194.97,
-   "text": "Two each. Ten minutes ago this was finished. Now we are going to extra time!",
-   "caption": "Two each. Ten minutes ago this was finished. Now we are going to extra time!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l272",
-   "voice": "second",
-   "start": 1199.3,
-   "end": 1202.61,
-   "text": "This is not about tactics any more. This is about heart.",
-   "caption": "This is not about tactics any more. This is about heart.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l273",
-   "voice": "main",
-   "start": 1206.92,
-   "end": 1212.44,
-   "text": "A change for Argentina at the start of extra time. Number four, Montiel, comes on for Molina.",
-   "caption": "A change for Argentina at the start of extra time. Number four, Montiel, comes on for Molina.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l274",
-   "voice": "second",
-   "start": 1214.98,
-   "end": 1217.26,
-   "text": "Some of them are running on memory now.",
-   "caption": "Some of them are running on memory now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l275",
-   "voice": "main",
-   "start": 1217.56,
-   "end": 1220.87,
-   "text": "Emiliano Martinez takes his time, then finds Otamendi.",
-   "caption": "Emiliano Martinez takes his time, then finds Otamendi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l276",
-   "voice": "main",
-   "start": 1221.17,
-   "end": 1225.44,
+   "start": 439.57,
+   "end": 443.84,
    "text": "He cannot find a way through, and Argentina turn round and start again.",
    "caption": "He cannot find a way through, and Argentina turn round and start again.",
    "basis": "simulated"
   },
   {
-   "id": "l277",
+   "id": "l094",
    "voice": "main",
-   "start": 1228.52,
-   "end": 1230.86,
-   "text": "Varane to Camavinga, no hurry at all.",
-   "caption": "Varane to Camavinga, no hurry at all.",
+   "start": 445.48,
+   "end": 448.16,
+   "text": "Lloris, to Theo Hernandez, to Rabiot. Easy.",
+   "caption": "Lloris, to Theo Hernandez, to Rabiot. Easy.",
    "basis": "simulated"
   },
   {
-   "id": "l278",
+   "id": "l095",
    "voice": "main",
-   "start": 1231.16,
-   "end": 1233.73,
-   "text": "He runs into a crowd of Argentine shirts.",
-   "caption": "He runs into a crowd of Argentine shirts.",
+   "start": 448.46,
+   "end": 451.37,
+   "text": "De Paul throws a leg at it, and that is enough.",
+   "caption": "De Paul throws a leg at it, and that is enough.",
    "basis": "simulated"
   },
   {
-   "id": "l279",
+   "id": "l096",
    "voice": "second",
-   "start": 1234.03,
-   "end": 1236.83,
-   "text": "There are players with cramp all over the pitch.",
-   "caption": "There are players with cramp all over the pitch.",
+   "start": 451.67,
+   "end": 454.87,
+   "text": "France have not lost their heads. That is a good sign.",
+   "caption": "France have not lost their heads. That is a good sign.",
    "basis": "opinion"
   },
   {
-   "id": "l280",
+   "id": "l097",
    "voice": "second",
-   "start": 1238.3,
-   "end": 1241.21,
-   "text": "Clever. He used his body before he used his foot.",
-   "caption": "Clever. He used his body before he used his foot.",
+   "start": 456.5,
+   "end": 460.28,
+   "text": "Di Maria keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Di Maria keeps drifting inside. That leaves the whole wing open.",
    "basis": "opinion"
   },
   {
-   "id": "l281",
+   "id": "l098",
    "voice": "main",
-   "start": 1242.8,
-   "end": 1245.15,
-   "text": "Now Argentina build, through De Paul.",
-   "caption": "Now Argentina build, through De Paul.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l282",
-   "voice": "main",
-   "start": 1245.45,
-   "end": 1247.96,
-   "text": "Alvarez checks back onto his other foot.",
-   "caption": "Alvarez checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l283",
-   "voice": "main",
-   "start": 1248.26,
-   "end": 1251.05,
-   "text": "Upamecano is strong, and he shepherds it out.",
-   "caption": "Upamecano is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l284",
-   "voice": "second",
-   "start": 1251.35,
-   "end": 1254.78,
-   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l285",
-   "voice": "main",
-   "start": 1256.92,
-   "end": 1260.91,
-   "text": "A change for France. Number thirteen, Fofana, comes on for Rabiot.",
-   "caption": "A change for France. Number thirteen, Fofana, comes on for Rabiot.",
+   "start": 462.36,
+   "end": 466.98,
+   "text": "Argentina break! Messi, one touch, Alvarez, Mac Allister, across to Di Maria!",
+   "caption": "Argentina break! Messi, one touch, Alvarez, Mac Allister, across to Di Maria!",
    "basis": "sourced"
   },
   {
-   "id": "l286",
+   "id": "l099",
    "voice": "main",
-   "start": 1263.41,
-   "end": 1266.43,
-   "text": "A long throw from Lloris, and Fofana is on to it.",
-   "caption": "A long throw from Lloris, and Fofana is on to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l287",
-   "voice": "main",
-   "start": 1266.73,
-   "end": 1269.98,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l288",
-   "voice": "second",
-   "start": 1270.28,
-   "end": 1272.06,
-   "text": "Every sprint costs double now.",
-   "caption": "Every sprint costs double now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l289",
-   "voice": "main",
-   "start": 1274.88,
-   "end": 1277.4,
-   "text": "Enzo Fernandez drops deep to collect it.",
-   "caption": "Enzo Fernandez drops deep to collect it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l290",
-   "voice": "main",
-   "start": 1277.7,
-   "end": 1280.26,
-   "text": "One-two between Enzo Fernandez and Acuna.",
-   "caption": "One-two between Enzo Fernandez and Acuna.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l291",
-   "voice": "main",
-   "start": 1280.56,
-   "end": 1282.68,
-   "text": "But Kounde reads it and steps in.",
-   "caption": "But Kounde reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l292",
-   "voice": "main",
-   "start": 1285.36,
-   "end": 1287.24,
-   "text": "Kolo Muani takes on Otamendi.",
-   "caption": "Kolo Muani takes on Otamendi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l293",
-   "voice": "main",
-   "start": 1287.54,
-   "end": 1290.4,
-   "text": "Thuram comes short, lays it off to Tchouameni.",
-   "caption": "Thuram comes short, lays it off to Tchouameni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l294",
-   "voice": "main",
-   "start": 1290.7,
-   "end": 1293.66,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l295",
-   "voice": "main",
-   "start": 1295.96,
-   "end": 1299.83,
-   "text": "Argentina win it in midfield, De Paul with a good strong tackle.",
-   "caption": "Argentina win it in midfield, De Paul with a good strong tackle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l296",
-   "voice": "main",
-   "start": 1300.13,
-   "end": 1302.93,
-   "text": "Mac Allister looks for the gap. Is there one?",
-   "caption": "Mac Allister looks for the gap. Is there one?",
-   "basis": "simulated"
-  },
-  {
-   "id": "l297",
-   "voice": "main",
-   "start": 1303.23,
-   "end": 1306.48,
-   "text": "Varane stays on his feet, and that is why he wins it.",
-   "caption": "Varane stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l298",
-   "voice": "second",
-   "start": 1308.02,
-   "end": 1311.51,
-   "text": "Romero is talking all the time. You can see his arms going.",
-   "caption": "Romero is talking all the time. You can see his arms going.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l299",
-   "voice": "main",
-   "start": 1316.92,
-   "end": 1324.26,
-   "text": "Changes for Argentina. Number five, Paredes, comes on for De Paul. Number twenty-two, Lautaro Martinez, comes on for Alvarez.",
-   "caption": "Changes for Argentina. Number five, Paredes, comes on for De Paul. Number twenty-two, Lautaro Martinez, comes on for Alvarez.",
+   "start": 467.73,
+   "end": 469.95,
+   "text": "Di Maria! Two nil! Oh, what a goal!",
+   "caption": "Di Maria! Two nil! Oh, what a goal!",
    "basis": "sourced"
   },
   {
-   "id": "l300",
+   "id": "l100",
    "voice": "second",
-   "start": 1327.35,
-   "end": 1332.38,
-   "text": "They are going to have to go round Argentina, because they are not going through them.",
-   "caption": "They are going to have to go round Argentina, because they are not going through them.",
+   "start": 470.31,
+   "end": 478.08,
+   "text": "From one end to the other in a few seconds, and hardly anybody touched it twice. Di Maria is crying. He knows what he has just done.",
+   "caption": "From one end to the other in a few seconds, and hardly anybody touched it twice. Di Maria is crying. He knows what he has just done.",
    "basis": "opinion"
   },
   {
-   "id": "l301",
+   "id": "l101",
+   "voice": "main",
+   "start": 478.43,
+   "end": 483.15,
+   "text": "Di Maria, number eleven, in the thirty-sixth minute. Argentina two, France nil.",
+   "caption": "Di Maria, number eleven, in the thirty-sixth minute. Argentina two, France nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l102",
    "voice": "second",
-   "start": 1333.98,
-   "end": 1337.8,
-   "text": "I would try one from distance, just to make the goalkeeper think.",
-   "caption": "I would try one from distance, just to make the goalkeeper think.",
+   "start": 483.5,
+   "end": 490.13,
+   "text": "A side-foot over the diving goalkeeper with his left. The finish is lovely, but the passing before it is perfect.",
+   "caption": "A side-foot over the diving goalkeeper with his left. The finish is lovely, but the passing before it is perfect.",
    "basis": "opinion"
   },
   {
-   "id": "l302",
-   "voice": "main",
-   "start": 1342.11,
-   "end": 1346.27,
-   "text": "Lautaro Martinez is through, he shoots! Blocked! He is through again!",
-   "caption": "Lautaro Martinez is through, he shoots! Blocked! He is through again!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l303",
-   "voice": "main",
-   "start": 1346.62,
-   "end": 1348.85,
-   "text": "Wide! Two chances in a few seconds!",
-   "caption": "Wide! Two chances in a few seconds!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l304",
-   "voice": "main",
-   "start": 1356.92,
-   "end": 1361.82,
-   "text": "They change ends. No rest now, just a drink and a word. Argentina two, France two.",
-   "caption": "They change ends. No rest now, just a drink and a word. Argentina two, France two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l305",
-   "voice": "main",
-   "start": 1364.09,
-   "end": 1366.72,
-   "text": "A simple ball from Varane into Tchouameni.",
-   "caption": "A simple ball from Varane into Tchouameni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l306",
-   "voice": "main",
-   "start": 1367.02,
-   "end": 1368.9,
-   "text": "Paredes nicks it off his toe.",
-   "caption": "Paredes nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l307",
+   "id": "l103",
    "voice": "second",
-   "start": 1369.2,
-   "end": 1372.74,
-   "text": "Socks down, shirts out. That is what extra time looks like.",
-   "caption": "Socks down, shirts out. That is what extra time looks like.",
+   "start": 494.28,
+   "end": 498.4,
+   "text": "Di Maria has his goal, and he is playing like a man who wants another.",
+   "caption": "Di Maria has his goal, and he is playing like a man who wants another.",
    "basis": "opinion"
   },
   {
-   "id": "l308",
+   "id": "l104",
    "voice": "main",
-   "start": 1374.77,
-   "end": 1377.56,
-   "text": "Tagliafico, on the ball, inside his own half.",
-   "caption": "Tagliafico, on the ball, inside his own half.",
+   "start": 498.7,
+   "end": 503.03,
+   "text": "De Paul with his back to play. He turns, and he is away from Tchouameni.",
+   "caption": "De Paul with his back to play. He turns, and he is away from Tchouameni.",
    "basis": "simulated"
   },
   {
-   "id": "l309",
+   "id": "l105",
    "voice": "main",
-   "start": 1377.86,
-   "end": 1380.38,
-   "text": "Lautaro Martinez spins away from Kounde.",
-   "caption": "Lautaro Martinez spins away from Kounde.",
+   "start": 503.33,
+   "end": 505.73,
+   "text": "He runs into a crowd of French shirts.",
+   "caption": "He runs into a crowd of French shirts.",
    "basis": "simulated"
   },
   {
-   "id": "l310",
-   "voice": "main",
-   "start": 1380.68,
-   "end": 1383.81,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l311",
-   "voice": "main",
-   "start": 1386.24,
-   "end": 1389.32,
-   "text": "A clever little pass inside, and Thuram is moving.",
-   "caption": "A clever little pass inside, and Thuram is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l312",
-   "voice": "main",
-   "start": 1389.62,
-   "end": 1392.36,
-   "text": "Back to Fofana, and he tries the other side.",
-   "caption": "Back to Fofana, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l313",
-   "voice": "main",
-   "start": 1392.66,
-   "end": 1395.52,
-   "text": "Not this time. Mac Allister gets back in time.",
-   "caption": "Not this time. Mac Allister gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l314",
-   "voice": "main",
-   "start": 1399.32,
-   "end": 1402.12,
-   "text": "Lautaro Martinez shoots! Lloris saves! Messi!",
-   "caption": "Lautaro Martinez shoots! Lloris saves! Messi!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l315",
-   "voice": "main",
-   "start": 1402.87,
-   "end": 1406.74,
-   "text": "Is it over the line? It is! The goal is given! Messi! Three two!",
-   "caption": "Is it over the line? It is! The goal is given! Messi! Three two!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l316",
+   "id": "l106",
    "voice": "second",
-   "start": 1407.09,
-   "end": 1411.77,
-   "text": "A defender hooked it out, but it was too late. That is his second of the night.",
-   "caption": "A defender hooked it out, but it was too late. That is his second of the night.",
+   "start": 508.03,
+   "end": 512.03,
+   "text": "Argentina have the goal, and now they can wait and hit on the break.",
+   "caption": "Argentina have the goal, and now they can wait and hit on the break.",
    "basis": "opinion"
   },
   {
-   "id": "l317",
+   "id": "l107",
    "voice": "main",
-   "start": 1412.12,
-   "end": 1417.14,
-   "text": "Messi, number ten, in the one hundred and ninth minute. Argentina three, France two.",
-   "caption": "Messi, number ten, in the one hundred and ninth minute. Argentina three, France two.",
+   "start": 517.63,
+   "end": 524.46,
+   "text": "Changes for France. Number twelve, Kolo Muani, comes on for Dembele. Number twenty-six, Thuram, comes on for Giroud.",
+   "caption": "Changes for France. Number twelve, Kolo Muani, comes on for Dembele. Number twenty-six, Thuram, comes on for Giroud.",
    "basis": "sourced"
   },
   {
-   "id": "l318",
-   "voice": "second",
-   "start": 1417.49,
-   "end": 1421.37,
-   "text": "He follows the shot in. The great ones do the simple jobs as well.",
-   "caption": "He follows the shot in. The great ones do the simple jobs as well.",
-   "basis": "opinion"
+   "id": "l108",
+   "voice": "main",
+   "start": 527.33,
+   "end": 531.94,
+   "text": "The only team to beat France on the way here was Tunisia, by one goal to nil.",
+   "caption": "The only team to beat France on the way here was Tunisia, by one goal to nil.",
+   "basis": "sourced"
   },
   {
-   "id": "l319",
+   "id": "l109",
    "voice": "main",
-   "start": 1424.68,
-   "end": 1427.82,
-   "text": "A throw-in to Argentina, taken quickly by Otamendi.",
-   "caption": "A throw-in to Argentina, taken quickly by Otamendi.",
+   "start": 534.9,
+   "end": 536.51,
+   "text": "Rabiot speeds it all up.",
+   "caption": "Rabiot speeds it all up.",
    "basis": "simulated"
   },
   {
-   "id": "l320",
+   "id": "l110",
    "voice": "main",
-   "start": 1428.12,
-   "end": 1429.27,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
+   "start": 536.81,
+   "end": 540.28,
+   "text": "Cut out by Otamendi, who has had a very tidy game so far.",
+   "caption": "Cut out by Otamendi, who has had a very tidy game so far.",
    "basis": "simulated"
   },
   {
-   "id": "l321",
+   "id": "l111",
    "voice": "second",
-   "start": 1429.57,
-   "end": 1431.97,
-   "text": "Whoever has something left will win this.",
-   "caption": "Whoever has something left will win this.",
+   "start": 540.58,
+   "end": 544.58,
+   "text": "Argentina can take a few more risks now, and that makes them better.",
+   "caption": "Argentina can take a few more risks now, and that makes them better.",
    "basis": "opinion"
   },
   {
-   "id": "l322",
+   "id": "l112",
+   "voice": "main",
+   "start": 546.16,
+   "end": 548.55,
+   "text": "Romero finds De Paul, between two men.",
+   "caption": "Romero finds De Paul, between two men.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l113",
+   "voice": "main",
+   "start": 548.85,
+   "end": 552.73,
+   "text": "It is bouncing, it is awkward, but Alvarez has it under control.",
+   "caption": "It is bouncing, it is awkward, but Alvarez has it under control.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l114",
+   "voice": "main",
+   "start": 553.03,
+   "end": 555.14,
+   "text": "And Rabiot tracks back to win it.",
+   "caption": "And Rabiot tracks back to win it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l115",
    "voice": "second",
-   "start": 1434.22,
-   "end": 1438.56,
+   "start": 555.44,
+   "end": 558.19,
+   "text": "Kounde plays with his head. It saves his legs.",
+   "caption": "Kounde plays with his head. It saves his legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l116",
+   "voice": "second",
+   "start": 559.81,
+   "end": 564.39,
+   "text": "Mac Allister and Tchouameni have run past each other about a hundred times now.",
+   "caption": "Mac Allister and Tchouameni have run past each other about a hundred times now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l117",
+   "voice": "main",
+   "start": 564.69,
+   "end": 568.22,
+   "text": "Rabiot takes the throw himself, and gets it straight back.",
+   "caption": "Rabiot takes the throw himself, and gets it straight back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l118",
+   "voice": "main",
+   "start": 568.52,
+   "end": 570.69,
+   "text": "Mac Allister nicks it off his toe.",
+   "caption": "Mac Allister nicks it off his toe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l119",
+   "voice": "second",
+   "start": 572.41,
+   "end": 576.18,
+   "text": "They are not leaving Di Maria alone again. Two men, every time.",
+   "caption": "They are not leaving Di Maria alone again. Two men, every time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l120",
+   "voice": "main",
+   "start": 576.48,
+   "end": 579.62,
+   "text": "Tagliafico swaps it with Otamendi, and looks again.",
+   "caption": "Tagliafico swaps it with Otamendi, and looks again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l121",
+   "voice": "main",
+   "start": 579.92,
+   "end": 583.34,
+   "text": "Kounde makes himself big, and Argentina have to go back.",
+   "caption": "Kounde makes himself big, and Argentina have to go back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l122",
+   "voice": "main",
+   "start": 584.75,
+   "end": 588.34,
+   "text": "France from the throw-in. Tchouameni has come over to help.",
+   "caption": "France from the throw-in. Tchouameni has come over to help.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l123",
+   "voice": "main",
+   "start": 588.64,
+   "end": 591.61,
+   "text": "Kolo Muani is on his toes, waiting for this one.",
+   "caption": "Kolo Muani is on his toes, waiting for this one.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l124",
+   "voice": "main",
+   "start": 591.91,
+   "end": 595.27,
+   "text": "Too close to Romero, and he does not need asking twice.",
+   "caption": "Too close to Romero, and he does not need asking twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l125",
+   "voice": "main",
+   "start": 598.34,
+   "end": 600.68,
+   "text": "Low into Alvarez, and he has company.",
+   "caption": "Low into Alvarez, and he has company.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l126",
+   "voice": "main",
+   "start": 600.98,
+   "end": 604.35,
+   "text": "It drops to Upamecano, and he puts his foot through it.",
+   "caption": "It drops to Upamecano, and he puts his foot through it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l127",
+   "voice": "second",
+   "start": 604.65,
+   "end": 609.16,
+   "text": "Otamendi is more of a midfielder than a defender when Argentina have the ball.",
+   "caption": "Otamendi is more of a midfielder than a defender when Argentina have the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l128",
+   "voice": "main",
+   "start": 610.58,
+   "end": 613.55,
+   "text": "Lloris with a short one, and Upamecano has time.",
+   "caption": "Lloris with a short one, and Upamecano has time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l129",
+   "voice": "main",
+   "start": 613.85,
+   "end": 617.04,
+   "text": "Griezmann hugs the line, and the ball sticks to him.",
+   "caption": "Griezmann hugs the line, and the ball sticks to him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l130",
+   "voice": "main",
+   "start": 617.34,
+   "end": 620.31,
+   "text": "Tagliafico wins the header, and he wins it well.",
+   "caption": "Tagliafico wins the header, and he wins it well.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l131",
+   "voice": "main",
+   "start": 627.53,
+   "end": 632.2,
+   "text": "Enzo Fernandez goes into the book. Yellow card, number twenty-four, Argentina.",
+   "caption": "Enzo Fernandez goes into the book. Yellow card, number twenty-four, Argentina.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l132",
+   "voice": "main",
+   "start": 637.63,
+   "end": 641.22,
+   "text": "And that is the first half done. Argentina two, France nil.",
+   "caption": "And that is the first half done. Argentina two, France nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l133",
+   "voice": "second",
+   "start": 641.57,
+   "end": 645.85,
+   "text": "France have made two changes before half-time. That tells you everything.",
+   "caption": "France have made two changes before half-time. That tells you everything.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l134",
+   "voice": "main",
+   "start": 647.4,
+   "end": 650.77,
+   "text": "Back we go. Forty-five minutes left, if that is enough.",
+   "caption": "Back we go. Forty-five minutes left, if that is enough.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l135",
+   "voice": "second",
+   "start": 653.99,
+   "end": 657.76,
+   "text": "Watch the space behind Upamecano. That is where I would play it.",
+   "caption": "Watch the space behind Upamecano. That is where I would play it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l136",
+   "voice": "second",
+   "start": 660.6,
+   "end": 665.23,
+   "text": "Argentina have width. What they do not have is somebody arriving in the middle.",
+   "caption": "Argentina have width. What they do not have is somebody arriving in the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l137",
+   "voice": "main",
+   "start": 665.53,
+   "end": 669.01,
+   "text": "Emiliano Martinez drops it on the toe of De Paul. Lovely.",
+   "caption": "Emiliano Martinez drops it on the toe of De Paul. Lovely.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l138",
+   "voice": "main",
+   "start": 669.31,
+   "end": 673.07,
+   "text": "Lovely football from Argentina, with nothing at the end of it.",
+   "caption": "Lovely football from Argentina, with nothing at the end of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l139",
+   "voice": "main",
+   "start": 675.49,
+   "end": 677.6,
+   "text": "France keep coming. Rabiot again.",
+   "caption": "France keep coming. Rabiot again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 677.9,
+   "end": 681.04,
+   "text": "Almost. De Paul got the very end of his boot to it.",
+   "caption": "Almost. De Paul got the very end of his boot to it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l141",
+   "voice": "second",
+   "start": 681.34,
+   "end": 685.68,
    "text": "Argentina are happy to sit and wait. It takes patience to break that down.",
    "caption": "Argentina are happy to sit and wait. It takes patience to break that down.",
    "basis": "opinion"
   },
   {
-   "id": "l323",
+   "id": "l142",
+   "voice": "second",
+   "start": 687.85,
+   "end": 691.0,
+   "text": "I think Alvarez is one good touch away from something.",
+   "caption": "I think Alvarez is one good touch away from something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l143",
+   "voice": "second",
+   "start": 693.78,
+   "end": 697.89,
+   "text": "You do not envy Marciniak. Every decision, half the ground disagrees.",
+   "caption": "You do not envy Marciniak. Every decision, half the ground disagrees.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l144",
    "voice": "main",
-   "start": 1442.77,
-   "end": 1446.92,
+   "start": 698.19,
+   "end": 701.1,
+   "text": "A header from Molina, and it drops for De Paul.",
+   "caption": "A header from Molina, and it drops for De Paul.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 701.4,
+   "end": 704.26,
+   "text": "Theo Hernandez gets a foot in. Good defending.",
+   "caption": "Theo Hernandez gets a foot in. Good defending.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l146",
+   "voice": "main",
+   "start": 707.16,
+   "end": 710.47,
+   "text": "Varane steps in front of Alvarez and takes it off him.",
+   "caption": "Varane steps in front of Alvarez and takes it off him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l147",
+   "voice": "main",
+   "start": 710.77,
+   "end": 712.71,
+   "text": "One pass too many from France.",
+   "caption": "One pass too many from France.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l148",
+   "voice": "second",
+   "start": 713.01,
+   "end": 718.5,
+   "text": "You learn a lot about a player when he does not have the ball. Look at Enzo Fernandez working.",
+   "caption": "You learn a lot about a player when he does not have the ball. Look at Enzo Fernandez working.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l149",
+   "voice": "main",
+   "start": 720.82,
+   "end": 723.84,
+   "text": "Rabiot gives it away, straight to Enzo Fernandez.",
+   "caption": "Rabiot gives it away, straight to Enzo Fernandez.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 724.14,
+   "end": 726.65,
+   "text": "He finds Alvarez, with his back to goal.",
+   "caption": "He finds Alvarez, with his back to goal.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l151",
+   "voice": "main",
+   "start": 726.95,
+   "end": 729.52,
+   "text": "But Theo Hernandez reads it and steps in.",
+   "caption": "But Theo Hernandez reads it and steps in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l152",
+   "voice": "second",
+   "start": 731.42,
+   "end": 736.9,
+   "text": "It is easy to forget that Saudi Arabia beat Argentina in the first match, by two goals to one.",
+   "caption": "It is easy to forget that Saudi Arabia beat Argentina in the first match, by two goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l153",
+   "voice": "second",
+   "start": 741.0,
+   "end": 746.55,
+   "text": "Mac Allister is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "caption": "Mac Allister is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l154",
+   "voice": "main",
+   "start": 751.62,
+   "end": 756.74,
+   "text": "The referee reaches for his pocket. It is yellow, for Rabiot, number fourteen, France.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Rabiot, number fourteen, France.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l155",
+   "voice": "main",
+   "start": 759.88,
+   "end": 763.41,
+   "text": "Tchouameni takes one touch to stop it, and one to move it.",
+   "caption": "Tchouameni takes one touch to stop it, and one to move it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l156",
+   "voice": "main",
+   "start": 763.71,
+   "end": 767.53,
+   "text": "A dummy from Tchouameni, and Enzo Fernandez goes the wrong way.",
+   "caption": "A dummy from Tchouameni, and Enzo Fernandez goes the wrong way.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l157",
+   "voice": "main",
+   "start": 767.83,
+   "end": 771.59,
+   "text": "France lose it, and look how fast Argentina get men around it.",
+   "caption": "France lose it, and look how fast Argentina get men around it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l158",
+   "voice": "main",
+   "start": 773.97,
+   "end": 777.39,
+   "text": "Argentina have numbers back, and Molina starts them off.",
+   "caption": "Argentina have numbers back, and Molina starts them off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 777.69,
+   "end": 780.26,
+   "text": "A heavy touch, but Di Maria gets it back.",
+   "caption": "A heavy touch, but Di Maria gets it back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l160",
+   "voice": "main",
+   "start": 780.56,
+   "end": 783.01,
+   "text": "Kounde gets up early, and gets it away.",
+   "caption": "Kounde gets up early, and gets it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l161",
+   "voice": "second",
+   "start": 785.78,
+   "end": 789.78,
+   "text": "Griezmann has gone quiet. That worries me more than when he is loud.",
+   "caption": "Griezmann has gone quiet. That worries me more than when he is loud.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l162",
+   "voice": "second",
+   "start": 792.15,
+   "end": 796.66,
+   "text": "De Paul wins it, gives it, and goes to win it again. That is his whole job.",
+   "caption": "De Paul wins it, gives it, and goes to win it again. That is his whole job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l163",
+   "voice": "main",
+   "start": 796.96,
+   "end": 799.81,
+   "text": "Varane stretches, reaches it, and keeps it in.",
+   "caption": "Varane stretches, reaches it, and keeps it in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l164",
+   "voice": "main",
+   "start": 800.11,
+   "end": 803.13,
+   "text": "It bounces up off his shin, and De Paul is on it.",
+   "caption": "It bounces up off his shin, and De Paul is on it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l165",
+   "voice": "second",
+   "start": 806.16,
+   "end": 810.04,
+   "text": "Alvarez is asking questions. Varane does not have all the answers.",
+   "caption": "Alvarez is asking questions. Varane does not have all the answers.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l166",
+   "voice": "main",
+   "start": 812.12,
+   "end": 814.4,
+   "text": "Molina looks up, and he has options.",
+   "caption": "Molina looks up, and he has options.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l167",
+   "voice": "main",
+   "start": 814.7,
+   "end": 817.1,
+   "text": "Enzo Fernandez drives forward with it.",
+   "caption": "Enzo Fernandez drives forward with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 817.4,
+   "end": 820.31,
+   "text": "Upamecano leaves a leg there, just long enough.",
+   "caption": "Upamecano leaves a leg there, just long enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l169",
+   "voice": "second",
+   "start": 823.14,
+   "end": 826.51,
+   "text": "There is a pass on there, and Tchouameni has not seen it.",
+   "caption": "There is a pass on there, and Tchouameni has not seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l170",
+   "voice": "main",
+   "start": 831.42,
+   "end": 836.2,
+   "text": "Morocco were the last team to try to stop France. They lost by two goals to nil.",
+   "caption": "Morocco were the last team to try to stop France. They lost by two goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l171",
+   "voice": "main",
+   "start": 841.72,
+   "end": 845.76,
+   "text": "A change for Argentina. Number eight, Acuna, comes on for Di Maria.",
+   "caption": "A change for Argentina. Number eight, Acuna, comes on for Di Maria.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l172",
+   "voice": "second",
+   "start": 849.54,
+   "end": 853.88,
+   "text": "Argentina are narrow, very narrow. Mbappe should have chalk on his boots.",
+   "caption": "Argentina are narrow, very narrow. Mbappe should have chalk on his boots.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 855.32,
+   "end": 859.26,
+   "text": "Straight out of De Paul's feet, and Tchouameni is up and running.",
+   "caption": "Straight out of De Paul's feet, and Tchouameni is up and running.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l174",
+   "voice": "main",
+   "start": 859.56,
+   "end": 861.5,
+   "text": "Thuram spins away from Romero.",
+   "caption": "Thuram spins away from Romero.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l175",
+   "voice": "main",
+   "start": 861.8,
+   "end": 864.2,
+   "text": "Romero is not a man to get past twice.",
+   "caption": "Romero is not a man to get past twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l176",
+   "voice": "main",
+   "start": 866.42,
+   "end": 870.41,
+   "text": "Acuna wants it in behind. Enzo Fernandez gives it to him in front.",
+   "caption": "Acuna wants it in behind. Enzo Fernandez gives it to him in front.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l177",
+   "voice": "main",
+   "start": 870.71,
+   "end": 874.47,
+   "text": "And it will not come down for Acuna. Upamecano heads it clear.",
+   "caption": "And it will not come down for Acuna. Upamecano heads it clear.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l178",
+   "voice": "second",
+   "start": 874.77,
+   "end": 878.83,
+   "text": "Acuna and Alvarez are too close together. One man can mark them both.",
+   "caption": "Acuna and Alvarez are too close together. One man can mark them both.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l179",
+   "voice": "second",
+   "start": 880.3,
+   "end": 885.67,
+   "text": "France are passing it well, but they are passing it in front of Argentina, not behind them.",
+   "caption": "France are passing it well, but they are passing it in front of Argentina, not behind them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l180",
+   "voice": "second",
+   "start": 887.45,
+   "end": 891.16,
+   "text": "Marciniak has the best view in the ground, and the hardest job.",
+   "caption": "Marciniak has the best view in the ground, and the hardest job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l181",
+   "voice": "main",
+   "start": 891.46,
+   "end": 893.97,
+   "text": "Rabiot comes all the way back to get it.",
+   "caption": "Rabiot comes all the way back to get it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l182",
+   "voice": "main",
+   "start": 894.27,
+   "end": 897.24,
+   "text": "A touch from Tagliafico, and the danger is over.",
+   "caption": "A touch from Tagliafico, and the danger is over.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l183",
+   "voice": "main",
+   "start": 899.41,
+   "end": 902.61,
+   "text": "Mac Allister turns on the ball, that is nicely done.",
+   "caption": "Mac Allister turns on the ball, that is nicely done.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l184",
+   "voice": "main",
+   "start": 902.91,
+   "end": 906.61,
+   "text": "Theo Hernandez stays on his feet, and that is why he wins it.",
+   "caption": "Theo Hernandez stays on his feet, and that is why he wins it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l185",
+   "voice": "second",
+   "start": 906.91,
+   "end": 910.45,
+   "text": "Watch Messi when he does not have it. He never stops moving.",
+   "caption": "Watch Messi when he does not have it. He never stops moving.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l186",
+   "voice": "second",
+   "start": 911.42,
+   "end": 914.9,
+   "text": "France have not had a shot. Not one. I have checked twice.",
+   "caption": "France have not had a shot. Not one. I have checked twice.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l187",
+   "voice": "main",
+   "start": 915.91,
+   "end": 923.25,
+   "text": "Changes for France. Number twenty-five, Camavinga, comes on for Theo Hernandez. Number twenty, Coman, comes on for Griezmann.",
+   "caption": "Changes for France. Number twenty-five, Camavinga, comes on for Theo Hernandez. Number twenty, Coman, comes on for Griezmann.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l188",
+   "voice": "main",
+   "start": 926.9,
+   "end": 929.75,
+   "text": "A throw-in to France, taken quickly by Kounde.",
+   "caption": "A throw-in to France, taken quickly by Kounde.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l189",
+   "voice": "main",
+   "start": 930.05,
+   "end": 932.28,
+   "text": "Nothing there for France this time.",
+   "caption": "Nothing there for France this time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l190",
+   "voice": "second",
+   "start": 932.58,
+   "end": 936.52,
+   "text": "France are sending everybody forward. It leaves Lloris very lonely.",
+   "caption": "France are sending everybody forward. It leaves Lloris very lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l191",
+   "voice": "second",
+   "start": 941.42,
+   "end": 945.07,
+   "text": "Argentina have scored twelve on the way here, and let in five.",
+   "caption": "Argentina have scored twelve on the way here, and let in five.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l192",
+   "voice": "second",
+   "start": 947.67,
+   "end": 950.47,
+   "text": "France need two. So they need one very quickly.",
+   "caption": "France need two. So they need one very quickly.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l193",
+   "voice": "second",
+   "start": 952.37,
+   "end": 956.03,
+   "text": "Argentina will keep it in the corner all night if you let them.",
+   "caption": "Argentina will keep it in the corner all night if you let them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l194",
+   "voice": "main",
+   "start": 958.91,
+   "end": 962.73,
+   "text": "Argentina squeeze up, and Molina wins it near the halfway line.",
+   "caption": "Argentina squeeze up, and Molina wins it near the halfway line.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l195",
+   "voice": "main",
+   "start": 963.03,
+   "end": 966.68,
+   "text": "Argentina pull them left, and then hit it right, to Alvarez.",
+   "caption": "Argentina pull them left, and then hit it right, to Alvarez.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l196",
+   "voice": "main",
+   "start": 966.98,
+   "end": 970.29,
+   "text": "France have it now, and Tchouameni is asking for calm.",
+   "caption": "France have it now, and Tchouameni is asking for calm.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l197",
+   "voice": "main",
+   "start": 972.01,
+   "end": 974.52,
+   "text": "Inside to Rabiot. Outside to Kolo Muani.",
+   "caption": "Inside to Rabiot. Outside to Kolo Muani.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l198",
+   "voice": "main",
+   "start": 974.82,
+   "end": 977.85,
+   "text": "Tagliafico puts it out for a throw. Safety first.",
+   "caption": "Tagliafico puts it out for a throw. Safety first.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l199",
+   "voice": "second",
+   "start": 978.15,
+   "end": 981.06,
+   "text": "The clock is the best defender Argentina have got.",
+   "caption": "The clock is the best defender Argentina have got.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l200",
+   "voice": "second",
+   "start": 983.56,
+   "end": 986.13,
+   "text": "Argentina are in no hurry over anything now.",
+   "caption": "Argentina are in no hurry over anything now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l201",
+   "voice": "second",
+   "start": 988.15,
+   "end": 991.06,
+   "text": "France are running out of time, and they know it.",
+   "caption": "France are running out of time, and they know it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l202",
+   "voice": "main",
+   "start": 996.0,
+   "end": 1001.07,
+   "text": "Kolo Muani, he is pulled back by Otamendi! Penalty to France, out of nothing! Mbappe.",
+   "caption": "Kolo Muani, he is pulled back by Otamendi! Penalty to France, out of nothing! Mbappe.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l203",
+   "voice": "main",
+   "start": 1001.82,
+   "end": 1004.67,
+   "text": "He scores! Martinez got a hand to it! Two one!",
+   "caption": "He scores! Martinez got a hand to it! Two one!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l204",
+   "voice": "main",
+   "start": 1006.68,
+   "end": 1011.07,
+   "text": "France win it straight back! Mbappe heads it to Thuram, he wants it back!",
+   "caption": "France win it straight back! Mbappe heads it to Thuram, he wants it back!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l205",
+   "voice": "main",
+   "start": 1011.82,
+   "end": 1016.32,
+   "text": "He volleys it! He has done it again! Two two! In about a minute and a half!",
+   "caption": "He volleys it! He has done it again! Two two! In about a minute and a half!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l206",
+   "voice": "second",
+   "start": 1016.67,
+   "end": 1019.98,
+   "text": "I cannot keep up! Argentina were champions a moment ago!",
+   "caption": "I cannot keep up! Argentina were champions a moment ago!",
+   "basis": "opinion"
+  },
+  {
+   "id": "l207",
+   "voice": "main",
+   "start": 1020.33,
+   "end": 1024.15,
+   "text": "Mbappe, number ten, in the eighty-first minute. It is two each.",
+   "caption": "Mbappe, number ten, in the eighty-first minute. It is two each.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l208",
+   "voice": "second",
+   "start": 1024.5,
+   "end": 1031.07,
+   "text": "He is falling sideways as he hits it. Right foot, first time, across the keeper. That is ridiculous technique.",
+   "caption": "He is falling sideways as he hits it. Right foot, first time, across the keeper. That is ridiculous technique.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l209",
+   "voice": "second",
+   "start": 1032.24,
+   "end": 1040.07,
+   "text": "Can we go back to the goal from Mbappe for a second? Pure pace. The keeper guesses right and gets a hand on it, and it still goes in.",
+   "caption": "Can we go back to the goal from Mbappe for a second? Pure pace. The keeper guesses right and gets a hand on it, and it still goes in.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l210",
+   "voice": "main",
+   "start": 1041.65,
+   "end": 1045.58,
+   "text": "It began well for France. Australia, beaten by four goals to one.",
+   "caption": "It began well for France. Australia, beaten by four goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l211",
+   "voice": "main",
+   "start": 1048.5,
+   "end": 1052.61,
+   "text": "Mac Allister lets it run across him. Now he can see the whole pitch.",
+   "caption": "Mac Allister lets it run across him. Now he can see the whole pitch.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l212",
+   "voice": "main",
+   "start": 1052.91,
+   "end": 1055.99,
+   "text": "And Upamecano waits, waits, and takes it from him.",
+   "caption": "And Upamecano waits, waits, and takes it from him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l213",
+   "voice": "second",
+   "start": 1056.29,
+   "end": 1059.14,
+   "text": "Nobody wants to be the man who makes the mistake.",
+   "caption": "Nobody wants to be the man who makes the mistake.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l214",
+   "voice": "second",
+   "start": 1061.4,
+   "end": 1066.37,
+   "text": "You see how Coman looks over his shoulder? He knows where Otamendi is, all the time.",
+   "caption": "You see how Coman looks over his shoulder? He knows where Otamendi is, all the time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l215",
+   "voice": "main",
+   "start": 1071.62,
+   "end": 1076.86,
+   "text": "The referee reaches for his pocket. It is yellow, for Thuram, number twenty-six, France.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Thuram, number twenty-six, France.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l216",
+   "voice": "second",
+   "start": 1077.21,
+   "end": 1081.2,
+   "text": "He went down in the box, and the referee says he dived. No penalty!",
+   "caption": "He went down in the box, and the referee says he dived. No penalty!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l217",
+   "voice": "main",
+   "start": 1085.03,
+   "end": 1087.66,
+   "text": "Upamecano is allowed to come, so he comes.",
+   "caption": "Upamecano is allowed to come, so he comes.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l218",
+   "voice": "main",
+   "start": 1087.96,
+   "end": 1091.32,
+   "text": "Tchouameni, still Tchouameni, he will not let go of it.",
+   "caption": "Tchouameni, still Tchouameni, he will not let go of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l219",
+   "voice": "main",
+   "start": 1091.62,
+   "end": 1094.76,
+   "text": "De Paul arrives like a train, and he gets the ball.",
+   "caption": "De Paul arrives like a train, and he gets the ball.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l220",
+   "voice": "second",
+   "start": 1096.43,
+   "end": 1100.03,
+   "text": "Look at the shape of France. Two lines, very close together.",
+   "caption": "Look at the shape of France. Two lines, very close together.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l221",
+   "voice": "main",
+   "start": 1100.33,
+   "end": 1103.52,
+   "text": "France drop off, so Tagliafico can bring it forward.",
+   "caption": "France drop off, so Tagliafico can bring it forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l222",
+   "voice": "main",
+   "start": 1103.82,
+   "end": 1106.85,
+   "text": "He looks for Acuna. Acuna has gone the other way.",
+   "caption": "He looks for Acuna. Acuna has gone the other way.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l223",
+   "voice": "second",
+   "start": 1109.75,
+   "end": 1113.35,
+   "text": "Molina is giving Thuram two metres. I would not give him one.",
+   "caption": "Molina is giving Thuram two metres. I would not give him one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l224",
+   "voice": "second",
+   "start": 1115.79,
+   "end": 1120.08,
+   "text": "Tagliafico would rather be anywhere else than one against one with Mbappe.",
+   "caption": "Tagliafico would rather be anywhere else than one against one with Mbappe.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l225",
+   "voice": "main",
+   "start": 1122.05,
+   "end": 1125.87,
+   "text": "Varane to Rabiot. Rabiot to Kounde. France are happy with that.",
+   "caption": "Varane to Rabiot. Rabiot to Kounde. France are happy with that.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l226",
+   "voice": "main",
+   "start": 1126.17,
+   "end": 1128.23,
+   "text": "Kolo Muani against two. Two win.",
+   "caption": "Kolo Muani against two. Two win.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l227",
+   "voice": "second",
+   "start": 1128.53,
+   "end": 1130.53,
+   "text": "Argentina do not mind this at all.",
+   "caption": "Argentina do not mind this at all.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l228",
+   "voice": "second",
+   "start": 1132.53,
+   "end": 1134.82,
+   "text": "Alvarez just needs one to drop for him.",
+   "caption": "Alvarez just needs one to drop for him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l229",
+   "voice": "main",
+   "start": 1139.75,
+   "end": 1141.07,
+   "text": "Rabiot shoots, low!",
+   "caption": "Rabiot shoots, low!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l230",
+   "voice": "main",
+   "start": 1141.42,
+   "end": 1143.93,
+   "text": "Martinez fumbles it, and grabs it again!",
+   "caption": "Martinez fumbles it, and grabs it again!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l231",
+   "voice": "main",
+   "start": 1151.62,
+   "end": 1155.27,
+   "text": "Giroud goes into the book. Yellow card, number nine, France.",
+   "caption": "Giroud goes into the book. Yellow card, number nine, France.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l232",
+   "voice": "second",
+   "start": 1155.62,
+   "end": 1159.9,
+   "text": "And he is not even playing any more. He was substituted before half-time.",
+   "caption": "And he is not even playing any more. He was substituted before half-time.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l233",
+   "voice": "second",
+   "start": 1162.66,
+   "end": 1165.97,
+   "text": "If you let Mac Allister turn, you are running backwards.",
+   "caption": "If you let Mac Allister turn, you are running backwards.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l234",
+   "voice": "main",
+   "start": 1167.74,
+   "end": 1170.82,
+   "text": "Argentina start again from the back, with Montiel.",
+   "caption": "Argentina start again from the back, with Montiel.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l235",
+   "voice": "main",
+   "start": 1171.12,
+   "end": 1173.97,
+   "text": "Turned away by Kounde, and France can breathe.",
+   "caption": "Turned away by Kounde, and France can breathe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l236",
+   "voice": "second",
+   "start": 1174.27,
+   "end": 1178.62,
+   "text": "In the seat of Didier Deschamps, I would be quite pleased with that shape.",
+   "caption": "In the seat of Didier Deschamps, I would be quite pleased with that shape.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l237",
+   "voice": "main",
+   "start": 1181.62,
+   "end": 1186.69,
+   "text": "The referee reaches for his pocket. It is yellow, for Acuna, number eight, Argentina.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Acuna, number eight, Argentina.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l238",
+   "voice": "main",
+   "start": 1191.72,
+   "end": 1195.76,
+   "text": "The whistle goes. Ninety minutes are up. Argentina two, France two.",
+   "caption": "The whistle goes. Ninety minutes are up. Argentina two, France two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l239",
+   "voice": "main",
+   "start": 1196.11,
+   "end": 1200.67,
+   "text": "Two each. Ten minutes ago this was finished. Now we are going to extra time!",
+   "caption": "Two each. Ten minutes ago this was finished. Now we are going to extra time!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l240",
+   "voice": "second",
+   "start": 1203.85,
+   "end": 1207.45,
+   "text": "Rabiot is still running. I do not know where he gets it from.",
+   "caption": "Rabiot is still running. I do not know where he gets it from.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l241",
+   "voice": "main",
+   "start": 1212.62,
+   "end": 1218.14,
+   "text": "A change for Argentina at the start of extra time. Number four, Montiel, comes on for Molina.",
+   "caption": "A change for Argentina at the start of extra time. Number four, Montiel, comes on for Molina.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l242",
+   "voice": "main",
+   "start": 1221.8,
+   "end": 1223.92,
+   "text": "Now France build, through Rabiot.",
+   "caption": "Now France build, through Rabiot.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l243",
+   "voice": "main",
+   "start": 1224.22,
+   "end": 1227.98,
+   "text": "Romero sticks to him like chewing gum, and wins it in the end.",
+   "caption": "Romero sticks to him like chewing gum, and wins it in the end.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l244",
+   "voice": "second",
+   "start": 1228.28,
+   "end": 1232.34,
+   "text": "When France lose it, count how many run back. That is the real test.",
+   "caption": "When France lose it, count how many run back. That is the real test.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l245",
+   "voice": "main",
+   "start": 1235.16,
+   "end": 1238.24,
+   "text": "Tagliafico brings it out of defence for Argentina.",
+   "caption": "Tagliafico brings it out of defence for Argentina.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l246",
+   "voice": "main",
+   "start": 1238.54,
+   "end": 1241.68,
+   "text": "Alvarez takes three men with him, and still has it.",
+   "caption": "Alvarez takes three men with him, and still has it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l247",
+   "voice": "main",
+   "start": 1241.98,
+   "end": 1245.17,
+   "text": "Alvarez looks up, and there is nobody in the middle.",
+   "caption": "Alvarez looks up, and there is nobody in the middle.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l248",
+   "voice": "second",
+   "start": 1248.15,
+   "end": 1251.86,
+   "text": "Argentina have left one side open, and I am not sure they know.",
+   "caption": "Argentina have left one side open, and I am not sure they know.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l249",
+   "voice": "second",
+   "start": 1253.21,
+   "end": 1256.87,
+   "text": "Rabiot is pointing where he wants it. He is the boss in there.",
+   "caption": "Rabiot is pointing where he wants it. He is the boss in there.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l250",
+   "voice": "second",
+   "start": 1262.32,
+   "end": 1266.72,
+   "text": "In the quarter-final it was England, and France won it by two goals to one.",
+   "caption": "In the quarter-final it was England, and France won it by two goals to one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l251",
+   "voice": "main",
+   "start": 1268.54,
+   "end": 1272.53,
+   "text": "A change for France. Number thirteen, Fofana, comes on for Rabiot.",
+   "caption": "A change for France. Number thirteen, Fofana, comes on for Rabiot.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l252",
+   "voice": "main",
+   "start": 1275.08,
+   "end": 1276.91,
+   "text": "France again. Fofana has it.",
+   "caption": "France again. Fofana has it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l253",
+   "voice": "main",
+   "start": 1277.21,
+   "end": 1281.77,
+   "text": "Tchouameni, on the outside, and Kolo Muani has gone inside to make the room.",
+   "caption": "Tchouameni, on the outside, and Kolo Muani has gone inside to make the room.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l254",
+   "voice": "main",
+   "start": 1282.07,
+   "end": 1286.06,
+   "text": "It is a little bit in front of Thuram, and a little bit is enough.",
+   "caption": "It is a little bit in front of Thuram, and a little bit is enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l255",
+   "voice": "second",
+   "start": 1286.36,
+   "end": 1290.24,
+   "text": "Everybody in here has an opinion about Thuram. Including Otamendi.",
+   "caption": "Everybody in here has an opinion about Thuram. Including Otamendi.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l256",
+   "voice": "main",
+   "start": 1291.61,
+   "end": 1294.4,
+   "text": "A simple ball from Montiel into Mac Allister.",
+   "caption": "A simple ball from Montiel into Mac Allister.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l257",
+   "voice": "main",
+   "start": 1294.7,
+   "end": 1297.78,
+   "text": "Messi and Acuna, side by side, both asking for it.",
+   "caption": "Messi and Acuna, side by side, both asking for it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l258",
+   "voice": "main",
+   "start": 1298.08,
+   "end": 1300.6,
+   "text": "France win it, and now it is their turn.",
+   "caption": "France win it, and now it is their turn.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l259",
+   "voice": "second",
+   "start": 1300.9,
+   "end": 1305.53,
+   "text": "Tchouameni is walking a thin line there. One bad step and Mac Allister is gone.",
+   "caption": "Tchouameni is walking a thin line there. One bad step and Mac Allister is gone.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l260",
+   "voice": "second",
+   "start": 1307.86,
+   "end": 1310.6,
+   "text": "Fofana does not run much. He does not have to.",
+   "caption": "Fofana does not run much. He does not have to.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l261",
+   "voice": "second",
+   "start": 1313.17,
+   "end": 1316.6,
+   "text": "Tagliafico against Kolo Muani. I could watch that all day.",
+   "caption": "Tagliafico against Kolo Muani. I could watch that all day.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l262",
+   "voice": "main",
+   "start": 1322.62,
+   "end": 1329.96,
+   "text": "Changes for Argentina. Number five, Paredes, comes on for De Paul. Number twenty-two, Lautaro Martinez, comes on for Alvarez.",
+   "caption": "Changes for Argentina. Number five, Paredes, comes on for De Paul. Number twenty-two, Lautaro Martinez, comes on for Alvarez.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l263",
+   "voice": "second",
+   "start": 1334.2,
+   "end": 1339.23,
+   "text": "They are going to have to go round Argentina, because they are not going through them.",
+   "caption": "They are going to have to go round Argentina, because they are not going through them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l264",
+   "voice": "second",
+   "start": 1341.02,
+   "end": 1345.47,
+   "text": "When Fofana has it, everybody else starts to run. That tells you something.",
+   "caption": "When Fofana has it, everybody else starts to run. That tells you something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l265",
+   "voice": "main",
+   "start": 1347.81,
+   "end": 1351.97,
+   "text": "Lautaro Martinez is through, he shoots! Blocked! He is through again!",
+   "caption": "Lautaro Martinez is through, he shoots! Blocked! He is through again!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l266",
+   "voice": "main",
+   "start": 1352.32,
+   "end": 1354.55,
+   "text": "Wide! Two chances in a few seconds!",
+   "caption": "Wide! Two chances in a few seconds!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l267",
+   "voice": "main",
+   "start": 1362.62,
+   "end": 1367.52,
+   "text": "They change ends. No rest now, just a drink and a word. Argentina two, France two.",
+   "caption": "They change ends. No rest now, just a drink and a word. Argentina two, France two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l268",
+   "voice": "main",
+   "start": 1370.82,
+   "end": 1374.02,
+   "text": "It is with Fofana, wide on the right, near the line.",
+   "caption": "It is with Fofana, wide on the right, near the line.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l269",
+   "voice": "main",
+   "start": 1374.32,
+   "end": 1376.04,
+   "text": "Fofana floats one forward.",
+   "caption": "Fofana floats one forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l270",
+   "voice": "main",
+   "start": 1376.34,
+   "end": 1377.88,
+   "text": "Otamendi heads it away.",
+   "caption": "Otamendi heads it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l271",
+   "voice": "second",
+   "start": 1378.18,
+   "end": 1381.95,
+   "text": "Fofana saw it. Good players see it. The very good ones play it.",
+   "caption": "Fofana saw it. Good players see it. The very good ones play it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l272",
+   "voice": "main",
+   "start": 1388.17,
+   "end": 1393.52,
+   "text": "Before today France had played six matches here, with thirteen goals for and five against.",
+   "caption": "Before today France had played six matches here, with thirteen goals for and five against.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l273",
+   "voice": "second",
+   "start": 1397.58,
+   "end": 1400.38,
+   "text": "Thuram is on his own up there. He looks lonely.",
+   "caption": "Thuram is on his own up there. He looks lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l274",
+   "voice": "main",
+   "start": 1405.02,
+   "end": 1407.82,
+   "text": "Lautaro Martinez shoots! Lloris saves! Messi!",
+   "caption": "Lautaro Martinez shoots! Lloris saves! Messi!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l275",
+   "voice": "main",
+   "start": 1408.57,
+   "end": 1412.44,
+   "text": "Is it over the line? It is! The goal is given! Messi! Three two!",
+   "caption": "Is it over the line? It is! The goal is given! Messi! Three two!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l276",
+   "voice": "second",
+   "start": 1412.79,
+   "end": 1417.48,
+   "text": "A defender hooked it out, but it was too late. That is his second of the night.",
+   "caption": "A defender hooked it out, but it was too late. That is his second of the night.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l277",
+   "voice": "main",
+   "start": 1417.83,
+   "end": 1422.84,
+   "text": "Messi, number ten, in the one hundred and ninth minute. Argentina three, France two.",
+   "caption": "Messi, number ten, in the one hundred and ninth minute. Argentina three, France two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l278",
+   "voice": "second",
+   "start": 1423.19,
+   "end": 1427.07,
+   "text": "He follows the shot in. The great ones do the simple jobs as well.",
+   "caption": "He follows the shot in. The great ones do the simple jobs as well.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l279",
+   "voice": "second",
+   "start": 1430.69,
+   "end": 1433.95,
+   "text": "Every pass sideways is a few more seconds for Argentina.",
+   "caption": "Every pass sideways is a few more seconds for Argentina.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l280",
+   "voice": "second",
+   "start": 1436.36,
+   "end": 1439.61,
+   "text": "Acuna likes it to his feet. Give it to him to his feet.",
+   "caption": "Acuna likes it to his feet. Give it to him to his feet.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l281",
+   "voice": "second",
+   "start": 1441.78,
+   "end": 1444.7,
+   "text": "Kounde has got two jobs there, and only two legs.",
+   "caption": "Kounde has got two jobs there, and only two legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l282",
+   "voice": "main",
+   "start": 1448.47,
+   "end": 1452.63,
    "text": "A change for France. Number twenty-four, Konate, comes on for Varane.",
    "caption": "A change for France. Number twenty-four, Konate, comes on for Varane.",
    "basis": "sourced"
   },
   {
-   "id": "l324",
+   "id": "l283",
    "voice": "main",
-   "start": 1452.67,
-   "end": 1457.79,
+   "start": 1458.37,
+   "end": 1463.49,
    "text": "The referee reaches for his pocket. It is yellow, for Paredes, number five, Argentina.",
    "caption": "The referee reaches for his pocket. It is yellow, for Paredes, number five, Argentina.",
    "basis": "sourced"
   },
   {
-   "id": "l325",
+   "id": "l284",
    "voice": "second",
-   "start": 1462.03,
-   "end": 1466.26,
-   "text": "I like how Fofana always knows where he is going before the ball arrives.",
-   "caption": "I like how Fofana always knows where he is going before the ball arrives.",
+   "start": 1467.16,
+   "end": 1471.21,
+   "text": "You want Acuna running at people, not standing with his back to goal.",
+   "caption": "You want Acuna running at people, not standing with his back to goal.",
    "basis": "opinion"
   },
   {
-   "id": "l326",
+   "id": "l285",
    "voice": "main",
-   "start": 1470.0,
-   "end": 1472.12,
+   "start": 1475.7,
+   "end": 1477.82,
    "text": "Mbappe shoots, and it is blocked!",
    "caption": "Mbappe shoots, and it is blocked!",
    "basis": "sourced"
   },
   {
-   "id": "l327",
+   "id": "l286",
    "voice": "main",
-   "start": 1472.87,
-   "end": 1476.29,
+   "start": 1478.57,
+   "end": 1481.99,
    "text": "With an arm! It hit Montiel on the arm! Another penalty!",
    "caption": "With an arm! It hit Montiel on the arm! Another penalty!",
    "basis": "sourced"
   },
   {
-   "id": "l328",
+   "id": "l287",
    "voice": "second",
-   "start": 1476.64,
-   "end": 1479.32,
+   "start": 1482.34,
+   "end": 1485.02,
    "text": "I do not believe this match. I really do not.",
    "caption": "I do not believe this match. I really do not.",
    "basis": "opinion"
   },
   {
-   "id": "l329",
+   "id": "l288",
    "voice": "main",
-   "start": 1480.3,
-   "end": 1485.42,
+   "start": 1486.11,
+   "end": 1491.24,
    "text": "The referee reaches for his pocket. It is yellow, for Montiel, number four, Argentina.",
    "caption": "The referee reaches for his pocket. It is yellow, for Montiel, number four, Argentina.",
    "basis": "sourced"
   },
   {
-   "id": "l330",
+   "id": "l289",
    "voice": "second",
-   "start": 1485.77,
-   "end": 1487.26,
+   "start": 1491.59,
+   "end": 1493.07,
    "text": "That is for the handball.",
    "caption": "That is for the handball.",
    "basis": "sourced"
   },
   {
-   "id": "l331",
+   "id": "l290",
    "voice": "main",
-   "start": 1488.92,
-   "end": 1492.12,
+   "start": 1494.62,
+   "end": 1497.82,
    "text": "Mbappe against Martinez, for the third time tonight.",
    "caption": "Mbappe against Martinez, for the third time tonight.",
    "basis": "sourced"
   },
   {
-   "id": "l332",
+   "id": "l291",
    "voice": "main",
-   "start": 1492.87,
-   "end": 1496.12,
+   "start": 1498.57,
+   "end": 1501.82,
    "text": "Mbappe! A hat-trick in a World Cup final! Three each!",
    "caption": "Mbappe! A hat-trick in a World Cup final! Three each!",
    "basis": "sourced"
   },
   {
-   "id": "l333",
+   "id": "l292",
    "voice": "second",
-   "start": 1496.47,
-   "end": 1502.06,
+   "start": 1502.17,
+   "end": 1507.76,
    "text": "Only one man had ever done that before. Geoff Hurst, in nineteen sixty-six. And Hurst won his.",
    "caption": "Only one man had ever done that before. Geoff Hurst, in nineteen sixty-six. And Hurst won his.",
    "basis": "opinion"
   },
   {
-   "id": "l334",
+   "id": "l293",
    "voice": "main",
-   "start": 1502.41,
-   "end": 1507.14,
+   "start": 1508.11,
+   "end": 1512.84,
    "text": "Mbappe, number ten, in the one hundred and eighteenth minute. It is three each.",
    "caption": "Mbappe, number ten, in the one hundred and eighteenth minute. It is three each.",
    "basis": "sourced"
   },
   {
-   "id": "l335",
+   "id": "l294",
    "voice": "second",
-   "start": 1507.49,
-   "end": 1511.32,
+   "start": 1513.19,
+   "end": 1517.02,
    "text": "Same man, same pressure, and again he goes low and he goes hard.",
    "caption": "Same man, same pressure, and again he goes low and he goes hard.",
    "basis": "opinion"
   },
   {
-   "id": "l336",
+   "id": "l295",
    "voice": "main",
-   "start": 1512.64,
-   "end": 1516.97,
+   "start": 1518.12,
+   "end": 1522.45,
    "text": "A change for Argentina. Number six, Pezzella, comes on for Mac Allister.",
    "caption": "A change for Argentina. Number six, Pezzella, comes on for Mac Allister.",
    "basis": "sourced"
   },
   {
-   "id": "l337",
+   "id": "l296",
    "voice": "main",
-   "start": 1522.77,
-   "end": 1527.27,
+   "start": 1528.47,
+   "end": 1532.97,
    "text": "A change for Argentina. Number twenty-one, Dybala, comes on for Tagliafico.",
    "caption": "A change for Argentina. Number twenty-one, Dybala, comes on for Tagliafico.",
    "basis": "sourced"
   },
   {
-   "id": "l338",
+   "id": "l297",
    "voice": "main",
-   "start": 1528.28,
-   "end": 1532.1,
+   "start": 1533.93,
+   "end": 1537.75,
    "text": "A change for France. Number three, Disasi, comes on for Kounde.",
    "caption": "A change for France. Number three, Disasi, comes on for Kounde.",
    "basis": "sourced"
   },
   {
-   "id": "l339",
+   "id": "l298",
    "voice": "main",
-   "start": 1537.9,
-   "end": 1542.12,
+   "start": 1543.6,
+   "end": 1547.82,
    "text": "The last seconds! Kolo Muani is through! He has only Martinez to beat!",
    "caption": "The last seconds! Kolo Muani is through! He has only Martinez to beat!",
    "basis": "sourced"
   },
   {
-   "id": "l340",
+   "id": "l299",
    "voice": "main",
-   "start": 1542.47,
-   "end": 1545.77,
+   "start": 1548.17,
+   "end": 1551.47,
    "text": "Martinez! With his leg! Oh, my goodness, with his leg!",
    "caption": "Martinez! With his leg! Oh, my goodness, with his leg!",
    "basis": "sourced"
   },
   {
-   "id": "l341",
+   "id": "l300",
    "voice": "second",
-   "start": 1546.12,
-   "end": 1551.72,
+   "start": 1551.82,
+   "end": 1557.42,
    "text": "He threw himself like a goalkeeper in the playground. That is the World Cup, saved with a shin!",
    "caption": "He threw himself like a goalkeeper in the playground. That is the World Cup, saved with a shin!",
    "basis": "opinion"
   },
   {
-   "id": "l342",
+   "id": "l301",
    "voice": "main",
-   "start": 1553.27,
-   "end": 1560.83,
+   "start": 1559.66,
+   "end": 1567.23,
    "text": "It is over after one hundred and twenty minutes, and it is still level. Argentina three, France three. We are going to penalties.",
    "caption": "It is over after one hundred and twenty minutes, and it is still level. Argentina three, France three. We are going to penalties.",
    "basis": "sourced"
   },
   {
-   "id": "l343",
+   "id": "l302",
    "voice": "second",
-   "start": 1561.18,
-   "end": 1567.06,
+   "start": 1567.58,
+   "end": 1573.45,
    "text": "Five each. No defenders, no team-mates, nobody to pass to. Just you, the ball and the goalkeeper.",
    "caption": "Five each. No defenders, no team-mates, nobody to pass to. Just you, the ball and the goalkeeper.",
    "basis": "opinion"
   },
   {
-   "id": "l344",
+   "id": "l303",
    "voice": "main",
-   "start": 1568.21,
-   "end": 1571.52,
+   "start": 1574.6,
+   "end": 1577.91,
    "text": "France first. Mbappe is first. It is a very long walk.",
    "caption": "France first. Mbappe is first. It is a very long walk.",
    "basis": "sourced"
   },
   {
-   "id": "l345",
+   "id": "l304",
    "voice": "main",
-   "start": 1573.12,
-   "end": 1573.98,
+   "start": 1579.51,
+   "end": 1580.38,
    "text": "In it goes!",
    "caption": "In it goes!",
    "basis": "sourced"
   },
   {
-   "id": "l346",
+   "id": "l305",
    "voice": "main",
-   "start": 1574.33,
-   "end": 1576.05,
+   "start": 1580.73,
+   "end": 1582.44,
    "text": "Argentina nil, France one.",
    "caption": "Argentina nil, France one.",
    "basis": "sourced"
   },
   {
-   "id": "l347",
+   "id": "l306",
    "voice": "main",
-   "start": 1577.2,
-   "end": 1580.39,
+   "start": 1583.59,
+   "end": 1586.79,
    "text": "Argentina. Messi puts the ball down, and steps back.",
    "caption": "Argentina. Messi puts the ball down, and steps back.",
    "basis": "sourced"
   },
   {
-   "id": "l348",
+   "id": "l307",
    "voice": "main",
-   "start": 1581.99,
-   "end": 1583.71,
+   "start": 1588.39,
+   "end": 1590.1,
    "text": "In! He makes it look easy!",
    "caption": "In! He makes it look easy!",
    "basis": "sourced"
   },
   {
-   "id": "l349",
+   "id": "l308",
    "voice": "second",
-   "start": 1584.06,
-   "end": 1589.37,
+   "start": 1590.45,
+   "end": 1595.76,
    "text": "He waited, and waited, and rolled it. In a shoot-out. His heart must beat once a minute.",
    "caption": "He waited, and waited, and rolled it. In a shoot-out. His heart must beat once a minute.",
    "basis": "opinion"
   },
   {
-   "id": "l350",
+   "id": "l309",
    "voice": "main",
-   "start": 1589.72,
-   "end": 1590.47,
+   "start": 1596.11,
+   "end": 1596.86,
    "text": "One each.",
    "caption": "One each.",
    "basis": "sourced"
   },
   {
-   "id": "l351",
+   "id": "l310",
    "voice": "main",
-   "start": 1591.62,
-   "end": 1594.3,
+   "start": 1598.01,
+   "end": 1600.7,
    "text": "France. Coman is next. Listen to the noise.",
    "caption": "France. Coman is next. Listen to the noise.",
    "basis": "sourced"
   },
   {
-   "id": "l352",
+   "id": "l311",
    "voice": "main",
-   "start": 1595.9,
-   "end": 1597.9,
+   "start": 1602.3,
+   "end": 1604.3,
    "text": "Saved! Emiliano Martinez saves!",
    "caption": "Saved! Emiliano Martinez saves!",
    "basis": "sourced"
   },
   {
-   "id": "l353",
+   "id": "l312",
    "voice": "second",
-   "start": 1598.25,
-   "end": 1603.45,
+   "start": 1604.65,
+   "end": 1609.84,
    "text": "Martinez had been talking to him, walking about, taking his time. And then he saves it.",
    "caption": "Martinez had been talking to him, walking about, taking his time. And then he saves it.",
    "basis": "opinion"
   },
   {
-   "id": "l354",
+   "id": "l313",
    "voice": "main",
-   "start": 1603.8,
-   "end": 1604.55,
+   "start": 1610.19,
+   "end": 1610.94,
    "text": "One each.",
    "caption": "One each.",
    "basis": "sourced"
   },
   {
-   "id": "l355",
+   "id": "l314",
    "voice": "main",
-   "start": 1605.7,
-   "end": 1607.99,
+   "start": 1612.09,
+   "end": 1614.38,
    "text": "Argentina. Dybala. Everything stops.",
    "caption": "Argentina. Dybala. Everything stops.",
    "basis": "sourced"
   },
   {
-   "id": "l356",
+   "id": "l315",
    "voice": "main",
-   "start": 1609.59,
-   "end": 1611.42,
+   "start": 1615.98,
+   "end": 1617.81,
    "text": "That is a very good penalty!",
    "caption": "That is a very good penalty!",
    "basis": "sourced"
   },
   {
-   "id": "l357",
+   "id": "l316",
    "voice": "second",
-   "start": 1611.77,
-   "end": 1616.22,
+   "start": 1618.16,
+   "end": 1622.62,
    "text": "Straight down the middle! He came on in the last seconds to do exactly that.",
    "caption": "Straight down the middle! He came on in the last seconds to do exactly that.",
    "basis": "opinion"
   },
   {
-   "id": "l358",
+   "id": "l317",
    "voice": "main",
-   "start": 1616.57,
-   "end": 1618.29,
+   "start": 1622.97,
+   "end": 1624.68,
    "text": "Argentina two, France one.",
    "caption": "Argentina two, France one.",
    "basis": "sourced"
   },
   {
-   "id": "l359",
+   "id": "l318",
    "voice": "main",
-   "start": 1619.44,
-   "end": 1623.15,
-   "text": "France. It is Tchouameni. He does not look at the goalkeeper.",
-   "caption": "France. It is Tchouameni. He does not look at the goalkeeper.",
+   "start": 1625.83,
+   "end": 1629.77,
+   "text": "France. It is Tchouameni. The whole ground is holding its breath.",
+   "caption": "France. It is Tchouameni. The whole ground is holding its breath.",
    "basis": "sourced"
   },
   {
-   "id": "l360",
+   "id": "l319",
    "voice": "main",
-   "start": 1624.75,
-   "end": 1625.95,
+   "start": 1631.37,
+   "end": 1632.57,
    "text": "Wide! It is wide!",
    "caption": "Wide! It is wide!",
    "basis": "sourced"
   },
   {
-   "id": "l361",
+   "id": "l320",
    "voice": "second",
-   "start": 1626.3,
-   "end": 1631.21,
+   "start": 1632.92,
+   "end": 1637.83,
    "text": "Martinez threw the ball away before that kick, and made him go and wait. It worked.",
    "caption": "Martinez threw the ball away before that kick, and made him go and wait. It worked.",
    "basis": "opinion"
   },
   {
-   "id": "l362",
+   "id": "l321",
    "voice": "main",
-   "start": 1631.56,
-   "end": 1633.28,
+   "start": 1638.18,
+   "end": 1639.9,
    "text": "Argentina two, France one.",
    "caption": "Argentina two, France one.",
    "basis": "sourced"
   },
   {
-   "id": "l363",
+   "id": "l322",
    "voice": "main",
-   "start": 1634.43,
-   "end": 1636.89,
-   "text": "Argentina. Paredes takes a deep breath.",
-   "caption": "Argentina. Paredes takes a deep breath.",
+   "start": 1641.05,
+   "end": 1644.19,
+   "text": "Argentina. Paredes next. No hiding place out there.",
+   "caption": "Argentina. Paredes next. No hiding place out there.",
    "basis": "sourced"
   },
   {
-   "id": "l364",
+   "id": "l323",
    "voice": "main",
-   "start": 1638.49,
-   "end": 1640.54,
-   "text": "He scores, and he hardly smiles!",
-   "caption": "He scores, and he hardly smiles!",
+   "start": 1645.79,
+   "end": 1646.99,
+   "text": "It is in the net!",
+   "caption": "It is in the net!",
    "basis": "sourced"
   },
   {
-   "id": "l365",
+   "id": "l324",
    "voice": "main",
-   "start": 1640.89,
-   "end": 1642.72,
+   "start": 1647.34,
+   "end": 1649.17,
    "text": "Argentina three, France one.",
    "caption": "Argentina three, France one.",
    "basis": "sourced"
   },
   {
-   "id": "l366",
+   "id": "l325",
    "voice": "main",
-   "start": 1643.87,
-   "end": 1645.42,
+   "start": 1650.32,
+   "end": 1651.87,
    "text": "France. Now Kolo Muani.",
    "caption": "France. Now Kolo Muani.",
    "basis": "sourced"
   },
   {
-   "id": "l367",
+   "id": "l326",
    "voice": "main",
-   "start": 1647.02,
-   "end": 1648.74,
+   "start": 1653.47,
+   "end": 1655.19,
    "text": "Scores! No doubt about it!",
    "caption": "Scores! No doubt about it!",
    "basis": "sourced"
   },
   {
-   "id": "l368",
+   "id": "l327",
    "voice": "second",
-   "start": 1649.09,
-   "end": 1653.72,
+   "start": 1655.54,
+   "end": 1660.17,
    "text": "And Martinez gets a yellow card for his little games. He does not mind one bit.",
    "caption": "And Martinez gets a yellow card for his little games. He does not mind one bit.",
    "basis": "opinion"
   },
   {
-   "id": "l369",
+   "id": "l328",
    "voice": "main",
-   "start": 1654.07,
-   "end": 1655.9,
+   "start": 1660.52,
+   "end": 1662.35,
    "text": "Argentina three, France two.",
    "caption": "Argentina three, France two.",
    "basis": "sourced"
   },
   {
-   "id": "l370",
+   "id": "l329",
    "voice": "main",
-   "start": 1657.05,
-   "end": 1659.56,
+   "start": 1663.5,
+   "end": 1666.01,
    "text": "Argentina. Here is Montiel, number four.",
    "caption": "Argentina. Here is Montiel, number four.",
    "basis": "sourced"
   },
   {
-   "id": "l371",
+   "id": "l330",
    "voice": "main",
-   "start": 1661.16,
-   "end": 1664.64,
+   "start": 1667.61,
+   "end": 1671.09,
    "text": "He scores! Argentina have won the World Cup on penalties!",
    "caption": "He scores! Argentina have won the World Cup on penalties!",
    "basis": "sourced"
   },
   {
-   "id": "l372",
+   "id": "l331",
    "voice": "second",
-   "start": 1664.99,
-   "end": 1670.18,
+   "start": 1671.44,
+   "end": 1676.63,
    "text": "He gave away the penalty that brought us here. Look at him now, his shirt over his face.",
    "caption": "He gave away the penalty that brought us here. Look at him now, his shirt over his face.",
    "basis": "opinion"
   },
   {
-   "id": "l373",
+   "id": "l332",
    "voice": "main",
-   "start": 1670.53,
-   "end": 1674.92,
+   "start": 1676.98,
+   "end": 1681.37,
    "text": "Argentina are champions of the world! And Lionel Messi has his World Cup!",
    "caption": "Argentina are champions of the world! And Lionel Messi has his World Cup!",
    "basis": "sourced"
   },
   {
-   "id": "l374",
+   "id": "l333",
    "voice": "second",
-   "start": 1675.27,
-   "end": 1680.35,
+   "start": 1681.72,
+   "end": 1686.8,
    "text": "Mbappe scored three, and scored in the shoot-out, and lost. That is football for you.",
    "caption": "Mbappe scored three, and scored in the shoot-out, and lost. That is football for you.",
    "basis": "opinion"
   },
   {
-   "id": "l375",
+   "id": "l334",
    "voice": "main",
-   "start": 1680.7,
-   "end": 1684.92,
+   "start": 1687.15,
+   "end": 1691.37,
    "text": "If anyone ever asks you why people love this game, show them this one.",
    "caption": "If anyone ever asks you why people love this game, show them this one.",
    "basis": "sourced"
   },
   {
-   "id": "l376",
+   "id": "l335",
    "voice": "main",
-   "start": 1686.07,
-   "end": 1691.53,
+   "start": 1692.52,
+   "end": 1697.98,
    "text": "The Argentine goals. Messi, twenty-three. Di Maria, thirty-six. Messi, one hundred and nine.",
    "caption": "The Argentine goals. Messi, twenty-three. Di Maria, thirty-six. Messi, one hundred and nine.",
    "basis": "sourced"
   },
   {
-   "id": "l377",
+   "id": "l336",
    "voice": "main",
-   "start": 1691.88,
-   "end": 1697.07,
+   "start": 1698.33,
+   "end": 1703.52,
    "text": "The French goals. Mbappe, eighty. Mbappe, eighty-one. Mbappe, one hundred and eighteen.",
    "caption": "The French goals. Mbappe, eighty. Mbappe, eighty-one. Mbappe, one hundred and eighteen.",
    "basis": "sourced"
   },
   {
-   "id": "l378",
+   "id": "l337",
    "voice": "main",
-   "start": 1697.42,
-   "end": 1700.89,
+   "start": 1703.87,
+   "end": 1707.34,
    "text": "In the referee's notebook, eight yellow cards and no red.",
    "caption": "In the referee's notebook, eight yellow cards and no red.",
    "basis": "sourced"
   },
   {
-   "id": "l379",
+   "id": "l338",
    "voice": "main",
-   "start": 1701.24,
-   "end": 1705.63,
+   "start": 1707.69,
+   "end": 1712.08,
    "text": "Lionel Scaloni is the coach of the champions, and Messi is their captain.",
    "caption": "Lionel Scaloni is the coach of the champions, and Messi is their captain.",
    "basis": "sourced"
   },
   {
-   "id": "l380",
+   "id": "l339",
    "voice": "second",
-   "start": 1705.98,
-   "end": 1714.37,
-   "text": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
+   "start": 1712.43,
+   "end": 1719.06,
+   "text": "A word about how we do this. The big moments follow the record of the match. The play that links them is our own.",
+   "caption": "A word about how we do this. The big moments follow the record of the match. The play that links them is our own.",
    "basis": "sourced"
   },
   {
-   "id": "l381",
+   "id": "l340",
    "voice": "main",
-   "start": 1714.72,
-   "end": 1721.33,
-   "text": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
-   "caption": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
+   "start": 1719.41,
+   "end": 1723.0,
+   "text": "That was one of twenty-three. Which one shall we play next?",
+   "caption": "That was one of twenty-three. Which one shall we play next?",
    "basis": "opinion"
   }
  ]

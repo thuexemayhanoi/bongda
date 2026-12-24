@@ -5,3 +5,4 @@ opencv-python-headless
 soundfile
 kokoro-onnx==0.6.1
 faster-whisper  # only for: qa/check.py --speech
+openpyxl  # only for: scripts/build_workbook.py, scripts/build_road.py

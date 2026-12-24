@@ -4,7 +4,7 @@
  "description": "France against Italy, Olympiastadion, Berlin, Berlin, Germany, 09 July 2006. The whole final, minute by minute, played by stick figures.\nGoals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.",
  "fictional": false,
  "year": 2006,
- "length_s": 1508.3,
+ "length_s": 1513.8,
  "teams": [
   "France",
   "Italy"
@@ -13,6 +13,17 @@
   "date": "2006-07-09",
   "kick_off": "20:00",
   "venue": "Olympiastadion, Berlin",
+  "stadium": {
+   "name": "Olympiastadion",
+   "city": "Berlin",
+   "country": "Germany",
+   "opened": 1936,
+   "architects": "Werner March",
+   "capacity": 74475,
+   "running_track": true,
+   "roof": "light roof ring, open above the Marathon Gate; blue track",
+   "source": "https://en.wikipedia.org/wiki/Olympiastadion_(Berlin)"
+  },
   "city": "Berlin",
   "country": "Germany",
   "attendance": 69000,
@@ -39,48 +50,48 @@
  "periods": [
   {
    "name": "first half",
-   "start": 94.79,
-   "end": 564.79,
+   "start": 103.55,
+   "end": 573.55,
    "clock_from": 0,
    "clock_to": 47
   },
   {
    "name": "second half",
-   "start": 577.23,
-   "end": 1047.23,
+   "start": 587.24,
+   "end": 1057.24,
    "clock_from": 45,
    "clock_to": 92
   },
   {
    "name": "extra time, first half",
-   "start": 1057.05,
-   "end": 1207.05,
+   "start": 1067.06,
+   "end": 1217.06,
    "clock_from": 90,
    "clock_to": 105
   },
   {
    "name": "extra time, second half",
-   "start": 1212.67,
-   "end": 1362.67,
+   "start": 1222.68,
+   "end": 1372.68,
    "clock_from": 105,
    "clock_to": 120
   },
   {
    "name": "shoot-out",
-   "start": 1363.17,
-   "end": 1466.33
+   "start": 1373.18,
+   "end": 1475.48
   }
  ],
  "events": [
   {
-   "t": 124.79,
-   "clock_t": 124.79,
+   "t": 133.55,
+   "clock_t": 133.55,
    "type": "injury",
    "minute": "3"
   },
   {
-   "t": 144.99,
-   "clock_t": 144.99,
+   "t": 153.75,
+   "clock_t": 153.75,
    "type": "card",
    "minute": "5",
    "team": "ITA",
@@ -89,8 +100,8 @@
    "card": "yellow"
   },
   {
-   "t": 164.79,
-   "clock_t": 164.79,
+   "t": 173.55,
+   "clock_t": 173.55,
    "type": "goal",
    "minute": "7",
    "team": "FRA",
@@ -107,8 +118,14 @@
    }
   },
   {
-   "t": 214.99,
-   "clock_t": 214.99,
+   "t": 203.55,
+   "clock_t": 203.55,
+   "type": "background",
+   "minute": "10"
+  },
+  {
+   "t": 223.75,
+   "clock_t": 223.75,
    "type": "card",
    "minute": "12",
    "team": "FRA",
@@ -117,8 +134,8 @@
    "card": "yellow"
   },
   {
-   "t": 284.79,
-   "clock_t": 284.79,
+   "t": 293.55,
+   "clock_t": 293.55,
    "type": "goal",
    "minute": "19",
    "team": "ITA",
@@ -135,28 +152,52 @@
    }
   },
   {
-   "t": 444.79,
-   "clock_t": 444.79,
+   "t": 313.55,
+   "clock_t": 313.55,
+   "type": "background",
+   "minute": "21"
+  },
+  {
+   "t": 393.55,
+   "clock_t": 393.55,
+   "type": "background",
+   "minute": "29"
+  },
+  {
+   "t": 453.55,
+   "clock_t": 453.55,
    "type": "woodwork",
    "minute": "35"
   },
   {
-   "t": 587.23,
-   "clock_t": 587.23,
+   "t": 493.55,
+   "clock_t": 493.55,
+   "type": "background",
+   "minute": "39"
+  },
+  {
+   "t": 597.24,
+   "clock_t": 597.24,
    "type": "save",
    "minute": "46",
    "minute_estimated": true
   },
   {
-   "t": 647.23,
-   "clock_t": 647.23,
+   "t": 617.24,
+   "clock_t": 617.24,
+   "type": "background",
+   "minute": "48"
+  },
+  {
+   "t": 657.24,
+   "clock_t": 657.24,
    "type": "appeal",
    "minute": "52",
    "minute_estimated": true
   },
   {
-   "t": 687.53,
-   "clock_t": 687.53,
+   "t": 697.54,
+   "clock_t": 697.54,
    "type": "substitution",
    "minute": "56",
    "team": "FRA",
@@ -170,8 +211,14 @@
    ]
   },
   {
-   "t": 737.53,
-   "clock_t": 737.53,
+   "t": 717.24,
+   "clock_t": 717.24,
+   "type": "background",
+   "minute": "58"
+  },
+  {
+   "t": 747.54,
+   "clock_t": 747.54,
    "type": "substitution",
    "minute": "61",
    "team": "ITA",
@@ -191,14 +238,20 @@
    ]
   },
   {
-   "t": 748.16,
-   "clock_t": 747.23,
+   "t": 758.17,
+   "clock_t": 757.24,
    "type": "disallowed",
    "minute": "62"
   },
   {
-   "t": 887.43,
-   "clock_t": 887.43,
+   "t": 817.24,
+   "clock_t": 817.24,
+   "type": "background",
+   "minute": "68"
+  },
+  {
+   "t": 897.44,
+   "clock_t": 897.44,
    "type": "card",
    "minute": "76",
    "team": "FRA",
@@ -207,14 +260,20 @@
    "card": "yellow"
   },
   {
-   "t": 917.23,
-   "clock_t": 917.23,
+   "t": 907.24,
+   "clock_t": 907.24,
+   "type": "background",
+   "minute": "77"
+  },
+  {
+   "t": 927.24,
+   "clock_t": 927.24,
    "type": "injury",
    "minute": "79"
   },
   {
-   "t": 987.53,
-   "clock_t": 987.53,
+   "t": 997.54,
+   "clock_t": 997.54,
    "type": "substitution",
    "minute": "86",
    "team": "ITA",
@@ -228,14 +287,26 @@
    ]
   },
   {
-   "t": 1147.05,
-   "clock_t": 1147.05,
+   "t": 1007.24,
+   "clock_t": 1007.24,
+   "type": "background",
+   "minute": "87"
+  },
+  {
+   "t": 1137.06,
+   "clock_t": 1137.06,
+   "type": "background",
+   "minute": "97"
+  },
+  {
+   "t": 1157.06,
+   "clock_t": 1157.06,
    "type": "chance",
    "minute": "99"
   },
   {
-   "t": 1157.35,
-   "clock_t": 1157.35,
+   "t": 1167.36,
+   "clock_t": 1167.36,
    "type": "substitution",
    "minute": "100",
    "team": "FRA",
@@ -249,14 +320,20 @@
    ]
   },
   {
-   "t": 1197.05,
-   "clock_t": 1197.05,
+   "t": 1207.06,
+   "clock_t": 1207.06,
    "type": "save",
    "minute": "104"
   },
   {
-   "t": 1232.97,
-   "clock_t": 1232.97,
+   "t": 1242.68,
+   "clock_t": 1242.68,
+   "type": "background",
+   "minute": "107"
+  },
+  {
+   "t": 1248.78,
+   "clock_t": 1242.98,
    "type": "substitution",
    "minute": "107",
    "team": "FRA",
@@ -270,8 +347,8 @@
    ]
   },
   {
-   "t": 1262.67,
-   "clock_t": 1262.67,
+   "t": 1272.68,
+   "clock_t": 1272.68,
    "type": "card",
    "minute": "110",
    "team": "FRA",
@@ -280,8 +357,8 @@
    "card": "red"
   },
   {
-   "t": 1281.02,
-   "clock_t": 1272.87,
+   "t": 1291.18,
+   "clock_t": 1282.88,
    "type": "card",
    "minute": "111",
    "team": "FRA",
@@ -290,7 +367,7 @@
    "card": "yellow"
   },
   {
-   "t": 1382.46,
+   "t": 1392.46,
    "type": "shoot-out kick",
    "team": "ITA",
    "player": "Pirlo",
@@ -303,7 +380,7 @@
    }
   },
   {
-   "t": 1391.05,
+   "t": 1401.06,
    "type": "shoot-out kick",
    "team": "FRA",
    "player": "Wiltord",
@@ -316,7 +393,7 @@
    }
   },
   {
-   "t": 1399.47,
+   "t": 1409.48,
    "type": "shoot-out kick",
    "team": "ITA",
    "player": "Materazzi",
@@ -329,7 +406,7 @@
    }
   },
   {
-   "t": 1407.55,
+   "t": 1417.44,
    "type": "shoot-out kick",
    "team": "FRA",
    "player": "Trezeguet",
@@ -342,7 +419,7 @@
    }
   },
   {
-   "t": 1423.05,
+   "t": 1433.17,
    "type": "shoot-out kick",
    "team": "ITA",
    "player": "De Rossi",
@@ -355,7 +432,7 @@
    }
   },
   {
-   "t": 1431.13,
+   "t": 1441.93,
    "type": "shoot-out kick",
    "team": "FRA",
    "player": "Abidal",
@@ -368,7 +445,7 @@
    }
   },
   {
-   "t": 1439.32,
+   "t": 1449.27,
    "type": "shoot-out kick",
    "team": "ITA",
    "player": "Del Piero",
@@ -381,7 +458,7 @@
    }
   },
   {
-   "t": 1448.2,
+   "t": 1458.15,
    "type": "shoot-out kick",
    "team": "FRA",
    "player": "Sagnol",
@@ -394,7 +471,7 @@
    }
   },
   {
-   "t": 1457.93,
+   "t": 1467.08,
    "type": "shoot-out kick",
    "team": "ITA",
    "player": "Grosso",
@@ -439,3141 +516,2916 @@
    "id": "l004",
    "voice": "main",
    "start": 19.64,
-   "end": 25.33,
+   "end": 24.48,
+   "text": "The stadium is from nineteen thirty-six. The roof is new, finished two years ago.",
+   "caption": "The stadium is from nineteen thirty-six. The roof is new, finished two years ago.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l005",
+   "voice": "main",
+   "start": 24.83,
+   "end": 30.53,
    "text": "Kick-off is at eight in the evening, local time. The official attendance is sixty-nine thousand.",
    "caption": "Kick-off is at eight in the evening, local time. The official attendance is sixty-nine thousand.",
    "basis": "sourced"
   },
   {
-   "id": "l005",
+   "id": "l006",
    "voice": "second",
-   "start": 25.68,
-   "end": 28.71,
+   "start": 30.88,
+   "end": 33.9,
    "text": "Still daylight, and the floodlights are warming up.",
    "caption": "Still daylight, and the floodlights are warming up.",
    "basis": "sourced"
   },
   {
-   "id": "l006",
+   "id": "l007",
    "voice": "main",
-   "start": 29.06,
-   "end": 35.61,
+   "start": 34.25,
+   "end": 40.8,
    "text": "Italy have Buffon, they have Cannavaro, and they have let in one goal all tournament. And that was an own goal.",
    "caption": "Italy have Buffon, they have Cannavaro, and they have let in one goal all tournament. And that was an own goal.",
    "basis": "sourced"
   },
   {
-   "id": "l007",
+   "id": "l008",
    "voice": "main",
-   "start": 35.96,
-   "end": 38.7,
+   "start": 41.15,
+   "end": 43.89,
    "text": "France against Italy. Let us meet the teams.",
    "caption": "France against Italy. Let us meet the teams.",
    "basis": "sourced"
   },
   {
-   "id": "l008",
+   "id": "l009",
    "voice": "main",
-   "start": 39.05,
-   "end": 41.78,
+   "start": 44.24,
+   "end": 46.98,
    "text": "France first. The coach is Raymond Domenech.",
    "caption": "France first. The coach is Raymond Domenech.",
    "basis": "sourced"
   },
   {
-   "id": "l009",
+   "id": "l010",
    "voice": "main",
-   "start": 42.13,
-   "end": 44.25,
+   "start": 47.33,
+   "end": 49.44,
    "text": "In goal, number sixteen, Barthez.",
    "caption": "In goal, number sixteen, Barthez.",
    "basis": "sourced"
   },
   {
-   "id": "l010",
+   "id": "l011",
    "voice": "main",
-   "start": 44.6,
-   "end": 49.1,
+   "start": 49.79,
+   "end": 54.29,
    "text": "In defence, nineteen, Sagnol. Fifteen, Thuram. Five, Gallas. Three, Abidal.",
    "caption": "In defence, nineteen, Sagnol. Fifteen, Thuram. Five, Gallas. Three, Abidal.",
    "basis": "sourced"
   },
   {
-   "id": "l011",
+   "id": "l012",
    "voice": "main",
-   "start": 49.45,
-   "end": 52.02,
+   "start": 54.64,
+   "end": 57.21,
    "text": "In midfield, four, Vieira. Six, Makelele.",
    "caption": "In midfield, four, Vieira. Six, Makelele.",
    "basis": "sourced"
   },
   {
-   "id": "l012",
+   "id": "l013",
    "voice": "main",
-   "start": 52.37,
-   "end": 56.92,
+   "start": 57.56,
+   "end": 62.12,
    "text": "Ahead of them, twenty-two, Ribery. Ten, the captain, Zidane. Seven, Malouda.",
    "caption": "Ahead of them, twenty-two, Ribery. Ten, the captain, Zidane. Seven, Malouda.",
    "basis": "sourced"
   },
   {
-   "id": "l013",
+   "id": "l014",
    "voice": "main",
-   "start": 57.27,
-   "end": 59.11,
+   "start": 62.47,
+   "end": 64.3,
    "text": "And up front, twelve, Henry.",
    "caption": "And up front, twelve, Henry.",
    "basis": "sourced"
   },
   {
-   "id": "l014",
+   "id": "l015",
    "voice": "second",
-   "start": 59.46,
-   "end": 61.97,
+   "start": 64.65,
+   "end": 67.16,
    "text": "So that is a four two three one for France.",
    "caption": "So that is a four two three one for France.",
    "basis": "sourced"
   },
   {
-   "id": "l015",
+   "id": "l016",
    "voice": "main",
-   "start": 62.32,
-   "end": 64.43,
+   "start": 67.51,
+   "end": 69.62,
    "text": "Italy, coached by Marcello Lippi.",
    "caption": "Italy, coached by Marcello Lippi.",
    "basis": "sourced"
   },
   {
-   "id": "l016",
+   "id": "l017",
    "voice": "main",
-   "start": 64.78,
-   "end": 66.61,
+   "start": 69.97,
+   "end": 71.81,
    "text": "In goal, number one, Buffon.",
    "caption": "In goal, number one, Buffon.",
    "basis": "sourced"
   },
   {
-   "id": "l017",
+   "id": "l018",
    "voice": "main",
-   "start": 66.96,
-   "end": 73.0,
+   "start": 72.16,
+   "end": 78.19,
    "text": "In defence, nineteen, Zambrotta. Five, the captain, Cannavaro. Twenty-three, Materazzi. Three, Grosso.",
    "caption": "In defence, nineteen, Zambrotta. Five, the captain, Cannavaro. Twenty-three, Materazzi. Three, Grosso.",
    "basis": "sourced"
   },
   {
-   "id": "l018",
+   "id": "l019",
    "voice": "main",
-   "start": 73.35,
-   "end": 78.47,
+   "start": 78.54,
+   "end": 83.66,
    "text": "In midfield, sixteen, Camoranesi. Twenty-one, Pirlo. Eight, Gattuso. Twenty, Perrotta.",
    "caption": "In midfield, sixteen, Camoranesi. Twenty-one, Pirlo. Eight, Gattuso. Twenty, Perrotta.",
    "basis": "sourced"
   },
   {
-   "id": "l019",
+   "id": "l020",
    "voice": "main",
-   "start": 78.82,
-   "end": 80.54,
+   "start": 84.01,
+   "end": 85.73,
    "text": "Ahead of them, ten, Totti.",
    "caption": "Ahead of them, ten, Totti.",
    "basis": "sourced"
   },
   {
-   "id": "l020",
+   "id": "l021",
    "voice": "main",
-   "start": 80.89,
-   "end": 82.55,
+   "start": 86.08,
+   "end": 87.74,
    "text": "And up front, nine, Toni.",
    "caption": "And up front, nine, Toni.",
    "basis": "sourced"
   },
   {
-   "id": "l021",
+   "id": "l022",
    "voice": "second",
-   "start": 82.9,
-   "end": 85.3,
+   "start": 88.09,
+   "end": 90.49,
    "text": "So that is a four four one one for Italy.",
    "caption": "So that is a four four one one for Italy.",
    "basis": "sourced"
   },
   {
-   "id": "l022",
-   "voice": "main",
-   "start": 85.65,
-   "end": 88.62,
-   "text": "The referee is Horacio Elizondo, from Argentina.",
-   "caption": "The referee is Horacio Elizondo, from Argentina.",
-   "basis": "sourced"
-  },
-  {
    "id": "l023",
    "voice": "main",
-   "start": 88.97,
-   "end": 93.24,
-   "text": "The captains shake hands, the whistle goes to his lips, and here we go.",
-   "caption": "The captains shake hands, the whistle goes to his lips, and here we go.",
+   "start": 90.84,
+   "end": 92.61,
+   "text": "France are in white shirts.",
+   "caption": "France are in white shirts.",
    "basis": "sourced"
   },
   {
    "id": "l024",
    "voice": "main",
-   "start": 97.16,
-   "end": 100.87,
-   "text": "Italy on the ball. Camoranesi is the one who makes them tick.",
-   "caption": "Italy on the ball. Camoranesi is the one who makes them tick.",
-   "basis": "simulated"
+   "start": 92.96,
+   "end": 94.62,
+   "text": "Italy are in blue shirts.",
+   "caption": "Italy are in blue shirts.",
+   "basis": "sourced"
   },
   {
    "id": "l025",
    "voice": "main",
-   "start": 101.17,
-   "end": 102.94,
-   "text": "Ball over the top for Toni.",
-   "caption": "Ball over the top for Toni.",
-   "basis": "simulated"
+   "start": 94.97,
+   "end": 97.94,
+   "text": "The referee is Horacio Elizondo, from Argentina.",
+   "caption": "The referee is Horacio Elizondo, from Argentina.",
+   "basis": "sourced"
   },
   {
    "id": "l026",
    "voice": "main",
-   "start": 103.24,
-   "end": 106.38,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
+   "start": 98.29,
+   "end": 102.0,
+   "text": "Everything is ready. The ball is on the spot. And we are off!",
+   "caption": "Everything is ready. The ball is on the spot. And we are off!",
+   "basis": "sourced"
   },
   {
    "id": "l027",
    "voice": "main",
-   "start": 107.73,
-   "end": 111.38,
-   "text": "It comes to Malouda, number seven, and he has a man to beat.",
-   "caption": "It comes to Malouda, number seven, and he has a man to beat.",
+   "start": 106.45,
+   "end": 110.61,
+   "text": "Grosso to Perrotta. Perrotta to Zambrotta. Italy are happy with that.",
+   "caption": "Grosso to Perrotta. Perrotta to Zambrotta. Italy are happy with that.",
    "basis": "simulated"
   },
   {
    "id": "l028",
    "voice": "main",
-   "start": 111.68,
-   "end": 114.76,
-   "text": "Now the pace goes up. Vieira, Henry, Vieira again.",
-   "caption": "Now the pace goes up. Vieira, Henry, Vieira again.",
+   "start": 110.91,
+   "end": 113.31,
+   "text": "Toni waits for Camoranesi to catch up.",
+   "caption": "Toni waits for Camoranesi to catch up.",
    "basis": "simulated"
   },
   {
    "id": "l029",
    "voice": "main",
-   "start": 115.06,
-   "end": 117.51,
-   "text": "Italy win it, and now it is their turn.",
-   "caption": "Italy win it, and now it is their turn.",
+   "start": 113.61,
+   "end": 116.8,
+   "text": "It comes to nothing, but you can feel Italy growing.",
+   "caption": "It comes to nothing, but you can feel Italy growing.",
    "basis": "simulated"
   },
   {
    "id": "l030",
+   "voice": "second",
+   "start": 119.68,
+   "end": 123.51,
+   "text": "It is funny, everybody watches the ball. Watch Makelele instead.",
+   "caption": "It is funny, everybody watches the ball. Watch Makelele instead.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l031",
    "voice": "main",
-   "start": 124.49,
-   "end": 128.99,
+   "start": 123.81,
+   "end": 126.44,
+   "text": "Barthez takes his time, then finds Sagnol.",
+   "caption": "Barthez takes his time, then finds Sagnol.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l032",
+   "voice": "main",
+   "start": 126.74,
+   "end": 130.04,
+   "text": "Perrotta blocks the pass, and it spins away to nobody.",
+   "caption": "Perrotta blocks the pass, and it spins away to nobody.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l033",
+   "voice": "main",
+   "start": 133.25,
+   "end": 137.75,
    "text": "Henry is down. He ran into Cannavaro, and that is like running into a door.",
    "caption": "Henry is down. He ran into Cannavaro, and that is like running into a door.",
    "basis": "sourced"
   },
   {
-   "id": "l031",
+   "id": "l034",
    "voice": "second",
-   "start": 129.34,
-   "end": 131.34,
+   "start": 138.1,
+   "end": 140.09,
    "text": "He is fine. He is walking it off.",
    "caption": "He is fine. He is walking it off.",
    "basis": "opinion"
   },
   {
-   "id": "l032",
-   "voice": "second",
-   "start": 135.41,
-   "end": 137.24,
-   "text": "France do not mind this at all.",
-   "caption": "France do not mind this at all.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l033",
-   "voice": "second",
-   "start": 138.88,
-   "end": 142.94,
-   "text": "They are doubling up on Totti every time he gets it. That is respect.",
-   "caption": "They are doubling up on Totti every time he gets it. That is respect.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l034",
-   "voice": "main",
-   "start": 144.69,
-   "end": 147.77,
-   "text": "Yellow card for Zambrotta, number nineteen, Italy.",
-   "caption": "Yellow card for Zambrotta, number nineteen, Italy.",
-   "basis": "sourced"
-  },
-  {
    "id": "l035",
    "voice": "second",
-   "start": 148.12,
-   "end": 150.46,
-   "text": "A foul on Vieira. It is lively already.",
-   "caption": "A foul on Vieira. It is lively already.",
-   "basis": "sourced"
+   "start": 143.07,
+   "end": 145.98,
+   "text": "Gallas has got two jobs there, and only two legs.",
+   "caption": "Gallas has got two jobs there, and only two legs.",
+   "basis": "opinion"
   },
   {
    "id": "l036",
    "voice": "second",
-   "start": 153.19,
-   "end": 158.5,
-   "text": "Makelele is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Makelele is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "start": 148.37,
+   "end": 152.59,
+   "text": "Pirlo has had plenty of the ball already. That is a good sign for Italy.",
+   "caption": "Pirlo has had plenty of the ball already. That is a good sign for Italy.",
    "basis": "opinion"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 159.3,
-   "end": 164.14,
+   "start": 153.45,
+   "end": 157.43,
+   "text": "Zambrotta goes into the book. Yellow card, number nineteen, Italy.",
+   "caption": "Zambrotta goes into the book. Yellow card, number nineteen, Italy.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l038",
+   "voice": "second",
+   "start": 157.78,
+   "end": 160.12,
+   "text": "A foul on Vieira. It is lively already.",
+   "caption": "A foul on Vieira. It is lively already.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l039",
+   "voice": "main",
+   "start": 168.05,
+   "end": 172.9,
    "text": "Malouda goes down, Materazzi was there! Penalty to France. Zidane against Buffon.",
    "caption": "Malouda goes down, Materazzi was there! Penalty to France. Zidane against Buffon.",
    "basis": "sourced"
   },
   {
-   "id": "l038",
+   "id": "l040",
    "voice": "main",
-   "start": 164.89,
-   "end": 168.31,
+   "start": 173.65,
+   "end": 177.07,
    "text": "He chips it! Off the bar, down, and it is over the line!",
    "caption": "He chips it! Off the bar, down, and it is over the line!",
    "basis": "sourced"
   },
   {
-   "id": "l039",
+   "id": "l041",
    "voice": "second",
-   "start": 168.66,
-   "end": 173.97,
+   "start": 177.42,
+   "end": 182.73,
    "text": "In a World Cup final! He has chipped the best goalkeeper in the world in a World Cup final!",
    "caption": "In a World Cup final! He has chipped the best goalkeeper in the world in a World Cup final!",
    "basis": "opinion"
   },
   {
-   "id": "l040",
+   "id": "l042",
    "voice": "main",
-   "start": 174.32,
-   "end": 178.26,
+   "start": 183.08,
+   "end": 187.01,
    "text": "Zidane, number ten, in the seventh minute. France one, Italy nil.",
    "caption": "Zidane, number ten, in the seventh minute. France one, Italy nil.",
    "basis": "sourced"
   },
   {
-   "id": "l041",
+   "id": "l043",
    "voice": "second",
-   "start": 178.61,
-   "end": 185.24,
+   "start": 187.36,
+   "end": 193.99,
    "text": "The chip down the middle. He slides his foot under the ball, and it takes the underside of the bar on its way in.",
    "caption": "The chip down the middle. He slides his foot under the ball, and it takes the underside of the bar on its way in.",
    "basis": "opinion"
   },
   {
-   "id": "l042",
-   "voice": "main",
-   "start": 189.6,
-   "end": 192.4,
-   "text": "Materazzi chests it down and plays it simple.",
-   "caption": "Materazzi chests it down and plays it simple.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l043",
-   "voice": "main",
-   "start": 192.7,
-   "end": 194.19,
-   "text": "Totti takes on Abidal.",
-   "caption": "Totti takes on Abidal.",
-   "basis": "simulated"
-  },
-  {
    "id": "l044",
-   "voice": "main",
-   "start": 194.49,
-   "end": 195.92,
-   "text": "Abidal heads it away.",
-   "caption": "Abidal heads it away.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 198.14,
+   "end": 200.31,
+   "text": "Italy have started on the front foot.",
+   "caption": "Italy have started on the front foot.",
+   "basis": "opinion"
   },
   {
    "id": "l045",
    "voice": "second",
-   "start": 196.22,
-   "end": 199.36,
-   "text": "Italy have not lost their heads. That is a good sign.",
-   "caption": "Italy have not lost their heads. That is a good sign.",
-   "basis": "opinion"
+   "start": 203.25,
+   "end": 208.67,
+   "text": "The last time these two met at a World Cup was in nineteen ninety-eight. It finished nil nil.",
+   "caption": "The last time these two met at a World Cup was in nineteen ninety-eight. It finished nil nil.",
+   "basis": "sourced"
   },
   {
    "id": "l046",
-   "voice": "main",
-   "start": 200.83,
-   "end": 203.34,
-   "text": "Vieira picks it up in the centre circle.",
-   "caption": "Vieira picks it up in the centre circle.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 213.05,
+   "end": 216.93,
+   "text": "I would love to hear what Marcello Lippi says to them at the break.",
+   "caption": "I would love to hear what Marcello Lippi says to them at the break.",
+   "basis": "opinion"
   },
   {
    "id": "l047",
    "voice": "main",
-   "start": 203.64,
-   "end": 207.74,
-   "text": "He cannot find a way through, and France turn round and start again.",
-   "caption": "He cannot find a way through, and France turn round and start again.",
-   "basis": "simulated"
+   "start": 223.45,
+   "end": 226.41,
+   "text": "Yellow card for Sagnol, number nineteen, France.",
+   "caption": "Yellow card for Sagnol, number nineteen, France.",
+   "basis": "sourced"
   },
   {
    "id": "l048",
+   "voice": "main",
+   "start": 230.17,
+   "end": 234.05,
+   "text": "Straight out of Makelele's feet, and Perrotta is up and running.",
+   "caption": "Straight out of Makelele's feet, and Perrotta is up and running.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l049",
+   "voice": "main",
+   "start": 234.35,
+   "end": 237.88,
+   "text": "Italy lose it, and look how fast France get men around it.",
+   "caption": "Italy lose it, and look how fast France get men around it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l050",
    "voice": "second",
-   "start": 208.04,
-   "end": 211.58,
+   "start": 238.18,
+   "end": 241.21,
+   "text": "France look a different team with a goal in the bag.",
+   "caption": "France look a different team with a goal in the bag.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l051",
+   "voice": "second",
+   "start": 243.69,
+   "end": 247.23,
    "text": "How do Italy react? The next ten minutes will tell us a lot.",
    "caption": "How do Italy react? The next ten minutes will tell us a lot.",
    "basis": "opinion"
   },
   {
-   "id": "l049",
-   "voice": "main",
-   "start": 214.69,
-   "end": 219.81,
-   "text": "The referee reaches for his pocket. It is yellow, for Sagnol, number nineteen, France.",
-   "caption": "The referee reaches for his pocket. It is yellow, for Sagnol, number nineteen, France.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l050",
-   "voice": "main",
-   "start": 222.24,
-   "end": 224.41,
-   "text": "Cannavaro plays it short to Pirlo.",
-   "caption": "Cannavaro plays it short to Pirlo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l051",
-   "voice": "main",
-   "start": 224.71,
-   "end": 227.56,
-   "text": "Abidal slides, and he takes the ball, cleanly.",
-   "caption": "Abidal slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
    "id": "l052",
    "voice": "second",
-   "start": 227.86,
-   "end": 231.4,
-   "text": "It is a dangerous score, this. One goal changes everything.",
-   "caption": "It is a dangerous score, this. One goal changes everything.",
+   "start": 249.89,
+   "end": 253.77,
+   "text": "Italy have to answer. Not in one minute, but they have to answer.",
+   "caption": "Italy have to answer. Not in one minute, but they have to answer.",
    "basis": "opinion"
   },
   {
    "id": "l053",
-   "voice": "second",
-   "start": 233.99,
-   "end": 237.82,
-   "text": "France have the goal, and now they can wait and hit on the break.",
-   "caption": "France have the goal, and now they can wait and hit on the break.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 256.39,
+   "end": 259.81,
+   "text": "Makelele takes one touch to stop it, and one to move it.",
+   "caption": "Makelele takes one touch to stop it, and one to move it.",
+   "basis": "simulated"
   },
   {
    "id": "l054",
    "voice": "main",
-   "start": 238.12,
-   "end": 241.31,
-   "text": "Thuram steps in front of Totti and takes it off him.",
-   "caption": "Thuram steps in front of Totti and takes it off him.",
+   "start": 260.11,
+   "end": 263.3,
+   "text": "Up to Malouda, who is all on his own for the moment.",
+   "caption": "Up to Malouda, who is all on his own for the moment.",
    "basis": "simulated"
   },
   {
    "id": "l055",
    "voice": "main",
-   "start": 241.61,
-   "end": 244.01,
-   "text": "Grosso gets a foot in. Good defending.",
-   "caption": "Grosso gets a foot in. Good defending.",
+   "start": 263.6,
+   "end": 267.31,
+   "text": "And it will not come down for Malouda. Grosso heads it clear.",
+   "caption": "And it will not come down for Malouda. Grosso heads it clear.",
    "basis": "simulated"
   },
   {
    "id": "l056",
    "voice": "second",
-   "start": 246.67,
-   "end": 250.9,
-   "text": "Nice and calm from Buffon. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Buffon. A nervous goalkeeper makes a nervous defence.",
+   "start": 267.61,
+   "end": 270.18,
+   "text": "Italy are still in this, all the way in it.",
+   "caption": "Italy are still in this, all the way in it.",
    "basis": "opinion"
   },
   {
    "id": "l057",
    "voice": "main",
-   "start": 253.51,
-   "end": 256.31,
-   "text": "Buffon goes long this time, looking for Toni.",
-   "caption": "Buffon goes long this time, looking for Toni.",
+   "start": 273.18,
+   "end": 277.11,
+   "text": "Cannavaro carries it over the halfway line, and nobody stops him.",
+   "caption": "Cannavaro carries it over the halfway line, and nobody stops him.",
    "basis": "simulated"
   },
   {
    "id": "l058",
    "voice": "main",
-   "start": 256.61,
-   "end": 259.63,
-   "text": "Toni and Totti, side by side, both asking for it.",
-   "caption": "Toni and Totti, side by side, both asking for it.",
+   "start": 277.41,
+   "end": 280.66,
+   "text": "Italy pull them left, and then hit it right, to Toni.",
+   "caption": "Italy pull them left, and then hit it right, to Toni.",
    "basis": "simulated"
   },
   {
    "id": "l059",
    "voice": "main",
-   "start": 259.93,
-   "end": 263.07,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
+   "start": 280.96,
+   "end": 283.81,
+   "text": "He waits too long, and Sagnol closes the door.",
+   "caption": "He waits too long, and Sagnol closes the door.",
    "basis": "simulated"
   },
   {
    "id": "l060",
-   "voice": "second",
-   "start": 263.37,
-   "end": 265.14,
-   "text": "Every tackle gets a cheer now.",
-   "caption": "Every tackle gets a cheer now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l061",
    "voice": "main",
-   "start": 267.66,
-   "end": 270.51,
-   "text": "France have it, and Makelele wants it to feet.",
-   "caption": "France have it, and Makelele wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l062",
-   "voice": "main",
-   "start": 270.81,
-   "end": 273.27,
-   "text": "Ribery checks back onto his other foot.",
-   "caption": "Ribery checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l063",
-   "voice": "main",
-   "start": 273.57,
-   "end": 277.1,
-   "text": "Cut out by Materazzi, who has had a very tidy game so far.",
-   "caption": "Cut out by Materazzi, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l064",
-   "voice": "main",
-   "start": 281.0,
-   "end": 284.14,
+   "start": 289.76,
+   "end": 292.9,
    "text": "Pirlo, the corner from the right. Materazzi climbs!",
    "caption": "Pirlo, the corner from the right. Materazzi climbs!",
    "basis": "sourced"
   },
   {
-   "id": "l065",
+   "id": "l061",
    "voice": "main",
-   "start": 284.89,
-   "end": 289.05,
+   "start": 293.65,
+   "end": 297.8,
    "text": "Materazzi! One each! He gave away the penalty, and now he has scored!",
    "caption": "Materazzi! One each! He gave away the penalty, and now he has scored!",
    "basis": "sourced"
   },
   {
-   "id": "l066",
+   "id": "l062",
    "voice": "second",
-   "start": 289.4,
-   "end": 292.88,
+   "start": 298.15,
+   "end": 301.64,
    "text": "Above Vieira, and you do not often see anyone above Vieira.",
    "caption": "Above Vieira, and you do not often see anyone above Vieira.",
    "basis": "opinion"
   },
   {
-   "id": "l067",
+   "id": "l063",
    "voice": "main",
-   "start": 293.23,
-   "end": 297.62,
+   "start": 301.99,
+   "end": 306.38,
    "text": "Materazzi, number twenty-three, in the nineteenth minute. It is one each.",
    "caption": "Materazzi, number twenty-three, in the nineteenth minute. It is one each.",
    "basis": "sourced"
   },
   {
-   "id": "l068",
+   "id": "l064",
    "voice": "second",
-   "start": 297.97,
-   "end": 302.83,
+   "start": 306.73,
+   "end": 311.58,
    "text": "He gets a run at it from deep. A standing man never beats a running man in the air.",
    "caption": "He gets a run at it from deep. A standing man never beats a running man in the air.",
    "basis": "opinion"
   },
   {
+   "id": "l065",
+   "voice": "main",
+   "start": 313.25,
+   "end": 320.13,
+   "text": "There is a gap in the roof at one end, above the marathon gate. They left it open so that you can see the bell tower.",
+   "caption": "There is a gap in the roof at one end, above the marathon gate. They left it open so that you can see the bell tower.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l066",
+   "voice": "main",
+   "start": 323.15,
+   "end": 326.0,
+   "text": "Vieira, number four, wants it, and he gets it.",
+   "caption": "Vieira, number four, wants it, and he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l067",
+   "voice": "main",
+   "start": 326.3,
+   "end": 329.04,
+   "text": "He slides it into Zidane, between the lines.",
+   "caption": "He slides it into Zidane, between the lines.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l068",
+   "voice": "main",
+   "start": 329.34,
+   "end": 332.93,
+   "text": "Lovely football from France, with nothing at the end of it.",
+   "caption": "Lovely football from France, with nothing at the end of it.",
+   "basis": "simulated"
+  },
+  {
    "id": "l069",
    "voice": "second",
-   "start": 306.66,
-   "end": 309.06,
-   "text": "Neither side has really taken hold of it.",
-   "caption": "Neither side has really taken hold of it.",
+   "start": 334.93,
+   "end": 336.98,
+   "text": "Now we have a match all over again.",
+   "caption": "Now we have a match all over again.",
    "basis": "opinion"
   },
   {
    "id": "l070",
    "voice": "main",
-   "start": 309.36,
-   "end": 312.39,
-   "text": "Perrotta asks for it, and Grosso gives it to him.",
-   "caption": "Perrotta asks for it, and Grosso gives it to him.",
+   "start": 339.16,
+   "end": 342.47,
+   "text": "Now the pace goes up. Perrotta, Totti, Perrotta again.",
+   "caption": "Now the pace goes up. Perrotta, Totti, Perrotta again.",
    "basis": "simulated"
   },
   {
    "id": "l071",
    "voice": "main",
-   "start": 312.69,
-   "end": 315.31,
-   "text": "Sagnol is strong, and he shepherds it out.",
-   "caption": "Sagnol is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l072",
-   "voice": "second",
-   "start": 317.15,
-   "end": 318.8,
-   "text": "It is still finely balanced.",
-   "caption": "It is still finely balanced.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l073",
-   "voice": "main",
-   "start": 319.1,
-   "end": 321.22,
-   "text": "Now France build, through Vieira.",
-   "caption": "Now France build, through Vieira.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l074",
-   "voice": "main",
-   "start": 321.52,
-   "end": 323.8,
-   "text": "But Zambrotta reads it and steps in.",
-   "caption": "But Zambrotta reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l075",
-   "voice": "main",
-   "start": 325.83,
-   "end": 329.09,
-   "text": "A long throw from Buffon, and Camoranesi is on to it.",
-   "caption": "A long throw from Buffon, and Camoranesi is on to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l076",
-   "voice": "main",
-   "start": 329.39,
-   "end": 332.35,
-   "text": "A clever little pass inside, and Toni is moving.",
-   "caption": "A clever little pass inside, and Toni is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l077",
-   "voice": "main",
-   "start": 332.65,
-   "end": 335.67,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l078",
-   "voice": "second",
-   "start": 335.97,
-   "end": 340.03,
-   "text": "There is a long way to go, and you can see that nobody wants to rush.",
-   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l079",
-   "voice": "main",
-   "start": 342.24,
-   "end": 344.3,
-   "text": "Vieira drops deep to collect it.",
-   "caption": "Vieira drops deep to collect it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l080",
-   "voice": "main",
-   "start": 344.6,
-   "end": 347.62,
-   "text": "He waits too long, and Materazzi closes the door.",
-   "caption": "He waits too long, and Materazzi closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l081",
-   "voice": "second",
-   "start": 347.92,
-   "end": 351.46,
-   "text": "Look at the shape of Italy. Two lines, very close together.",
-   "caption": "Look at the shape of Italy. Two lines, very close together.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l082",
-   "voice": "main",
-   "start": 353.18,
-   "end": 357.0,
-   "text": "Camoranesi and Pirlo, the two of them, passing it round Vieira.",
-   "caption": "Camoranesi and Pirlo, the two of them, passing it round Vieira.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l083",
-   "voice": "main",
-   "start": 357.3,
-   "end": 360.55,
-   "text": "Sagnol stays on his feet, and that is why he wins it.",
-   "caption": "Sagnol stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l084",
-   "voice": "second",
-   "start": 360.85,
-   "end": 365.31,
-   "text": "I like how Camoranesi always knows where he is going before the ball arrives.",
-   "caption": "I like how Camoranesi always knows where he is going before the ball arrives.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l085",
-   "voice": "main",
-   "start": 367.77,
-   "end": 370.51,
-   "text": "Loose ball, and it is Vieira who gets there.",
-   "caption": "Loose ball, and it is Vieira who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l086",
-   "voice": "main",
-   "start": 370.81,
-   "end": 373.61,
-   "text": "Quick feet from Malouda, he skips past Pirlo.",
-   "caption": "Quick feet from Malouda, he skips past Pirlo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l087",
-   "voice": "main",
-   "start": 373.91,
-   "end": 375.97,
-   "text": "And Pirlo tracks back to win it.",
-   "caption": "And Pirlo tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l088",
-   "voice": "main",
-   "start": 378.1,
-   "end": 380.61,
-   "text": "Wide now, to Totti, and he has got room.",
-   "caption": "Wide now, to Totti, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l089",
-   "voice": "main",
-   "start": 380.91,
-   "end": 383.65,
-   "text": "Toni comes short, lays it off to Camoranesi.",
-   "caption": "Toni comes short, lays it off to Camoranesi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l090",
-   "voice": "main",
-   "start": 383.95,
-   "end": 386.81,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l091",
-   "voice": "main",
-   "start": 389.1,
-   "end": 392.86,
-   "text": "Thuram carries it over the halfway line, and nobody stops him.",
-   "caption": "Thuram carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l092",
-   "voice": "main",
-   "start": 393.16,
-   "end": 396.41,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l093",
-   "voice": "second",
-   "start": 396.71,
-   "end": 400.2,
-   "text": "Raymond Domenech has picked this team to attack. So attack.",
-   "caption": "Raymond Domenech has picked this team to attack. So attack.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l094",
-   "voice": "main",
-   "start": 402.95,
-   "end": 405.06,
-   "text": "Zambrotta heads it down to Pirlo.",
-   "caption": "Zambrotta heads it down to Pirlo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l095",
-   "voice": "main",
-   "start": 405.36,
-   "end": 408.16,
-   "text": "Totti drifts inside and nobody goes with him.",
-   "caption": "Totti drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l096",
-   "voice": "main",
-   "start": 408.46,
-   "end": 410.29,
-   "text": "Vieira nicks it off his toe.",
-   "caption": "Vieira nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l097",
-   "voice": "main",
-   "start": 413.07,
-   "end": 415.53,
-   "text": "He finds Ribery, with his back to goal.",
-   "caption": "He finds Ribery, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 415.83,
-   "end": 418.4,
-   "text": "Makelele looks for the gap. Is there one?",
-   "caption": "Makelele looks for the gap. Is there one?",
-   "basis": "simulated"
-  },
-  {
-   "id": "l099",
-   "voice": "main",
-   "start": 418.7,
-   "end": 421.49,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l100",
-   "voice": "second",
-   "start": 424.06,
-   "end": 428.91,
-   "text": "They are going to have to go round France, because they are not going through them.",
-   "caption": "They are going to have to go round France, because they are not going through them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l101",
-   "voice": "second",
-   "start": 431.29,
-   "end": 434.89,
-   "text": "I wonder what Marcello Lippi will tell them at the next break.",
-   "caption": "I wonder what Marcello Lippi will tell them at the next break.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l102",
-   "voice": "main",
-   "start": 435.19,
-   "end": 437.98,
-   "text": "A throw-in to Italy, taken quickly by Grosso.",
-   "caption": "A throw-in to Italy, taken quickly by Grosso.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l103",
-   "voice": "main",
-   "start": 438.28,
-   "end": 441.53,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l104",
-   "voice": "main",
-   "start": 442.37,
-   "end": 444.14,
-   "text": "Another Pirlo corner, Toni!",
-   "caption": "Another Pirlo corner, Toni!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 444.49,
-   "end": 446.89,
-   "text": "Against the bar! So close to a second!",
-   "caption": "Against the bar! So close to a second!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l106",
-   "voice": "second",
-   "start": 447.24,
-   "end": 450.04,
-   "text": "France do not like these corners one little bit.",
-   "caption": "France do not like these corners one little bit.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l107",
-   "voice": "main",
-   "start": 453.76,
-   "end": 456.67,
-   "text": "Vieira, still Vieira, he will not let go of it.",
-   "caption": "Vieira, still Vieira, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 456.97,
-   "end": 459.65,
-   "text": "He slides it into Henry, between the lines.",
-   "caption": "He slides it into Henry, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
-   "voice": "main",
-   "start": 459.95,
-   "end": 461.1,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l110",
-   "voice": "second",
-   "start": 462.92,
-   "end": 465.55,
-   "text": "That is good covering. One goes, one stays.",
-   "caption": "That is good covering. One goes, one stays.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l111",
-   "voice": "main",
-   "start": 467.98,
-   "end": 470.78,
-   "text": "Pirlo turns on the ball, that is nicely done.",
-   "caption": "Pirlo turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l112",
-   "voice": "main",
-   "start": 471.08,
-   "end": 473.76,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l113",
-   "voice": "second",
-   "start": 474.06,
-   "end": 476.92,
-   "text": "Sagnol against Toni. I could watch that all day.",
-   "caption": "Sagnol against Toni. I could watch that all day.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l114",
-   "voice": "main",
-   "start": 479.63,
-   "end": 482.14,
-   "text": "Vieira to Makelele, and out to the wing.",
-   "caption": "Vieira to Makelele, and out to the wing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l115",
-   "voice": "main",
-   "start": 482.44,
-   "end": 485.64,
-   "text": "Three passes, four passes, and France are moving up.",
-   "caption": "Three passes, four passes, and France are moving up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l116",
-   "voice": "main",
-   "start": 485.94,
-   "end": 489.07,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l117",
-   "voice": "second",
-   "start": 491.06,
-   "end": 494.77,
-   "text": "Toni is asking questions. Gallas does not have all the answers.",
-   "caption": "Toni is asking questions. Gallas does not have all the answers.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l118",
-   "voice": "second",
-   "start": 497.05,
-   "end": 501.45,
-   "text": "Elizondo is close to the play every time. He has good legs, for a referee.",
-   "caption": "Elizondo is close to the play every time. He has good legs, for a referee.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l119",
-   "voice": "main",
-   "start": 504.18,
-   "end": 506.8,
-   "text": "A simple ball from Materazzi into Gattuso.",
-   "caption": "A simple ball from Materazzi into Gattuso.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l120",
-   "voice": "main",
-   "start": 507.1,
-   "end": 510.01,
-   "text": "France have everybody back. There is no way in.",
-   "caption": "France have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l121",
-   "voice": "second",
-   "start": 510.31,
-   "end": 514.83,
-   "text": "Raymond Domenech will be happy with that shape. It is exactly what he wanted.",
-   "caption": "Raymond Domenech will be happy with that shape. It is exactly what he wanted.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l122",
-   "voice": "second",
-   "start": 517.89,
-   "end": 520.8,
-   "text": "The full back is dying to go forward. Let him go.",
-   "caption": "The full back is dying to go forward. Let him go.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l123",
-   "voice": "main",
-   "start": 521.1,
-   "end": 524.01,
-   "text": "Makelele, number six, wants it, and he gets it.",
-   "caption": "Makelele, number six, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l124",
-   "voice": "main",
-   "start": 524.31,
-   "end": 526.76,
-   "text": "He runs into a crowd of Italian shirts.",
-   "caption": "He runs into a crowd of Italian shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l125",
-   "voice": "main",
-   "start": 528.87,
-   "end": 531.66,
-   "text": "Italy start again from the back, with Grosso.",
-   "caption": "Italy start again from the back, with Grosso.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l126",
-   "voice": "main",
-   "start": 531.96,
-   "end": 534.13,
-   "text": "Totti holds it up, waits for help.",
-   "caption": "Totti holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l127",
-   "voice": "main",
-   "start": 534.43,
-   "end": 537.06,
-   "text": "Not this time. Makelele gets back in time.",
-   "caption": "Not this time. Makelele gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l128",
-   "voice": "second",
-   "start": 537.36,
-   "end": 540.33,
-   "text": "It is all very neat. Now somebody has to be brave.",
-   "caption": "It is all very neat. Now somebody has to be brave.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l129",
-   "voice": "second",
-   "start": 543.02,
-   "end": 547.08,
-   "text": "Simple football is the hardest football. Makelele makes it look easy.",
-   "caption": "Simple football is the hardest football. Makelele makes it look easy.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l130",
-   "voice": "second",
-   "start": 549.97,
-   "end": 553.29,
-   "text": "Somebody in that defence has done his homework on Zidane.",
-   "caption": "Somebody in that defence has done his homework on Zidane.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l131",
-   "voice": "main",
-   "start": 553.59,
-   "end": 555.76,
-   "text": "Abidal to Sagnol, no hurry at all.",
-   "caption": "Abidal to Sagnol, no hurry at all.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l132",
-   "voice": "main",
-   "start": 556.06,
-   "end": 558.57,
-   "text": "Pirlo was there again. He is everywhere.",
-   "caption": "Pirlo was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 564.79,
-   "end": 568.1,
-   "text": "The whistle goes for half-time. France one, Italy one.",
-   "caption": "The whistle goes for half-time. France one, Italy one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l134",
-   "voice": "second",
-   "start": 568.45,
-   "end": 572.45,
-   "text": "A penalty and a header, and the same two men involved in both boxes.",
-   "caption": "A penalty and a header, and the same two men involved in both boxes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l135",
-   "voice": "main",
-   "start": 574.0,
-   "end": 576.28,
-   "text": "The teams are back out. Second half.",
-   "caption": "The teams are back out. Second half.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l136",
-   "voice": "second",
-   "start": 578.87,
-   "end": 581.9,
-   "text": "Elizondo is letting the game flow, and I like that.",
-   "caption": "Elizondo is letting the game flow, and I like that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l137",
-   "voice": "main",
-   "start": 584.58,
-   "end": 586.58,
-   "text": "Henry goes past two, he shoots!",
-   "caption": "Henry goes past two, he shoots!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l138",
-   "voice": "main",
-   "start": 586.93,
-   "end": 588.7,
-   "text": "Buffon has it, comfortably.",
-   "caption": "Buffon has it, comfortably.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l139",
-   "voice": "main",
-   "start": 592.74,
-   "end": 595.48,
-   "text": "And there is Toni, number nine, on the move.",
-   "caption": "And there is Toni, number nine, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l140",
-   "voice": "main",
-   "start": 595.78,
-   "end": 598.86,
-   "text": "Gattuso switches it, all the way across the pitch.",
-   "caption": "Gattuso switches it, all the way across the pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l141",
-   "voice": "main",
-   "start": 599.16,
-   "end": 602.18,
-   "text": "And Gallas says no thanks, and thumps it upfield.",
-   "caption": "And Gallas says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l142",
-   "voice": "second",
-   "start": 603.99,
-   "end": 605.99,
-   "text": "Makelele has hardly wasted a ball.",
-   "caption": "Makelele has hardly wasted a ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 606.29,
-   "end": 608.81,
-   "text": "Here come France. Vieira leads them out.",
-   "caption": "Here come France. Vieira leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l144",
-   "voice": "main",
-   "start": 609.11,
-   "end": 612.24,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l145",
-   "voice": "main",
-   "start": 614.28,
-   "end": 617.08,
-   "text": "Won back by Perrotta, and Italy can go again.",
-   "caption": "Won back by Perrotta, and Italy can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l146",
-   "voice": "main",
-   "start": 617.38,
-   "end": 618.81,
-   "text": "Sagnol heads it away.",
-   "caption": "Sagnol heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l147",
-   "voice": "second",
-   "start": 619.11,
-   "end": 624.14,
-   "text": "The Olympiastadion. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "The Olympiastadion. If you play here on a day like this, you tell your grandchildren.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l148",
-   "voice": "second",
-   "start": 625.76,
-   "end": 629.87,
-   "text": "Italy are happy to sit and wait. It takes patience to break that down.",
-   "caption": "Italy are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l149",
-   "voice": "main",
-   "start": 630.17,
-   "end": 632.8,
-   "text": "Barthez takes his time, then finds Abidal.",
-   "caption": "Barthez takes his time, then finds Abidal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l150",
-   "voice": "main",
-   "start": 633.1,
-   "end": 635.55,
-   "text": "Italy win it, and now it is their turn.",
-   "caption": "Italy win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l151",
-   "voice": "second",
-   "start": 637.06,
-   "end": 640.6,
-   "text": "Elizondo has a word with both captains. Calm down, he says.",
-   "caption": "Elizondo has a word with both captains. Calm down, he says.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l152",
-   "voice": "main",
-   "start": 644.98,
-   "end": 646.58,
-   "text": "Malouda goes down again!",
-   "caption": "Malouda goes down again!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l153",
-   "voice": "main",
-   "start": 646.93,
-   "end": 649.5,
-   "text": "No. Elizondo is not interested this time.",
-   "caption": "No. Elizondo is not interested this time.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 653.05,
-   "end": 655.9,
-   "text": "Back to Perrotta, and he tries the other side.",
-   "caption": "Back to Perrotta, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 656.2,
-   "end": 659.91,
-   "text": "Perrotta goes himself, he has a lot of grass in front of him.",
-   "caption": "Perrotta goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l156",
-   "voice": "main",
-   "start": 660.21,
-   "end": 663.06,
-   "text": "Sagnol slides, and he takes the ball, cleanly.",
-   "caption": "Sagnol slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l157",
-   "voice": "main",
-   "start": 664.78,
-   "end": 667.35,
-   "text": "Gallas, on the ball, inside his own half.",
-   "caption": "Gallas, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l158",
-   "voice": "main",
-   "start": 667.65,
-   "end": 670.05,
-   "text": "Henry down the line now, at full pace.",
-   "caption": "Henry down the line now, at full pace.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l159",
-   "voice": "main",
-   "start": 670.35,
-   "end": 672.92,
-   "text": "Zambrotta gets a foot in. Good defending.",
-   "caption": "Zambrotta gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l160",
-   "voice": "main",
-   "start": 674.81,
-   "end": 677.49,
-   "text": "Perrotta plays it round the corner to Toni.",
-   "caption": "Perrotta plays it round the corner to Toni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l161",
-   "voice": "main",
-   "start": 677.79,
-   "end": 679.68,
-   "text": "Totti spins away from Abidal.",
-   "caption": "Totti spins away from Abidal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 679.98,
-   "end": 683.12,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l163",
-   "voice": "main",
-   "start": 687.23,
-   "end": 691.22,
-   "text": "A change for France. Number eighteen, Diarra, comes on for Vieira.",
-   "caption": "A change for France. Number eighteen, Diarra, comes on for Vieira.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l164",
-   "voice": "second",
-   "start": 693.9,
-   "end": 697.27,
-   "text": "You have to move the ball quicker than that at this level.",
-   "caption": "You have to move the ball quicker than that at this level.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l165",
-   "voice": "second",
-   "start": 699.61,
-   "end": 703.04,
-   "text": "The midfield is where this will be decided. It usually is.",
-   "caption": "The midfield is where this will be decided. It usually is.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l166",
-   "voice": "second",
-   "start": 705.44,
-   "end": 709.49,
-   "text": "You want Henry running at people, not standing with his back to goal.",
-   "caption": "You want Henry running at people, not standing with his back to goal.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l167",
-   "voice": "second",
-   "start": 712.05,
-   "end": 715.87,
-   "text": "Zidane has gone quiet. That worries me more than when he is loud.",
-   "caption": "Zidane has gone quiet. That worries me more than when he is loud.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 717.83,
-   "end": 720.45,
-   "text": "Gattuso gives it away, straight to Diarra.",
-   "caption": "Gattuso gives it away, straight to Diarra.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l169",
-   "voice": "main",
-   "start": 720.75,
-   "end": 724.29,
-   "text": "Cut out by Materazzi, who has had a very tidy game so far.",
-   "caption": "Cut out by Materazzi, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l170",
-   "voice": "second",
-   "start": 724.59,
-   "end": 728.59,
-   "text": "Zidane is not getting much service. He may have to come and find it.",
-   "caption": "Zidane is not getting much service. He may have to come and find it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l171",
-   "voice": "second",
-   "start": 730.02,
-   "end": 733.5,
-   "text": "Abidal is talking all the time. You can see his arms going.",
-   "caption": "Abidal is talking all the time. You can see his arms going.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l172",
-   "voice": "main",
-   "start": 737.23,
-   "end": 743.72,
-   "text": "Changes for Italy. Number fifteen, Iaquinta, comes on for Perrotta. Number four, De Rossi, comes on for Totti.",
-   "caption": "Changes for Italy. Number fifteen, Iaquinta, comes on for Perrotta. Number four, De Rossi, comes on for Totti.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l173",
-   "voice": "main",
-   "start": 745.33,
-   "end": 748.01,
-   "text": "A free kick into the box, Toni heads it in!",
-   "caption": "A free kick into the box, Toni heads it in!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l174",
-   "voice": "main",
-   "start": 748.36,
-   "end": 750.19,
-   "text": "No! The flag is up. Offside.",
-   "caption": "No! The flag is up. Offside.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l175",
-   "voice": "second",
-   "start": 750.54,
-   "end": 753.69,
-   "text": "Tight, but the right side of the argument for France.",
-   "caption": "Tight, but the right side of the argument for France.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 756.83,
-   "end": 759.34,
-   "text": "One-two between Camoranesi and De Rossi.",
-   "caption": "One-two between Camoranesi and De Rossi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l177",
-   "voice": "main",
-   "start": 759.64,
-   "end": 761.58,
-   "text": "Camoranesi floats one forward.",
-   "caption": "Camoranesi floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l178",
-   "voice": "main",
-   "start": 761.88,
-   "end": 764.51,
-   "text": "Abidal is strong, and he shepherds it out.",
-   "caption": "Abidal is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l179",
-   "voice": "second",
-   "start": 766.38,
-   "end": 771.29,
-   "text": "There is a little bit of needle between Zidane and Cannavaro. Nothing serious. Yet.",
-   "caption": "There is a little bit of needle between Zidane and Cannavaro. Nothing serious. Yet.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l180",
-   "voice": "main",
-   "start": 773.32,
-   "end": 775.37,
-   "text": "Makelele drives forward with it.",
-   "caption": "Makelele drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 775.67,
-   "end": 779.04,
-   "text": "Ribery pulls out to the left, and Grosso has to follow.",
-   "caption": "Ribery pulls out to the left, and Grosso has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l182",
-   "voice": "main",
-   "start": 779.34,
-   "end": 781.45,
-   "text": "But Grosso reads it and steps in.",
-   "caption": "But Grosso reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l183",
-   "voice": "second",
-   "start": 783.33,
-   "end": 788.47,
-   "text": "Italy are passing it well, but they are passing it in front of France, not behind them.",
-   "caption": "Italy are passing it well, but they are passing it in front of France, not behind them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l184",
-   "voice": "main",
-   "start": 788.77,
-   "end": 791.23,
-   "text": "Zambrotta looks up, and he has options.",
-   "caption": "Zambrotta looks up, and he has options.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l185",
-   "voice": "main",
-   "start": 791.53,
-   "end": 794.78,
-   "text": "Abidal stays on his feet, and that is why he wins it.",
-   "caption": "Abidal stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l186",
-   "voice": "main",
-   "start": 797.74,
-   "end": 800.88,
-   "text": "A lovely touch from Malouda, and he is facing goal.",
-   "caption": "A lovely touch from Malouda, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l187",
-   "voice": "main",
-   "start": 801.18,
-   "end": 804.77,
-   "text": "It comes to Henry, number twelve, and he has a man to beat.",
-   "caption": "It comes to Henry, number twelve, and he has a man to beat.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l188",
-   "voice": "main",
-   "start": 805.07,
-   "end": 808.09,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 810.2,
-   "end": 812.31,
-   "text": "Buffon rolls it out to Zambrotta.",
-   "caption": "Buffon rolls it out to Zambrotta.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l190",
-   "voice": "main",
-   "start": 812.61,
-   "end": 815.63,
-   "text": "Quick feet from De Rossi, he skips past Makelele.",
-   "caption": "Quick feet from De Rossi, he skips past Makelele.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l191",
-   "voice": "main",
-   "start": 815.93,
-   "end": 818.16,
-   "text": "And Makelele tracks back to win it.",
-   "caption": "And Makelele tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l192",
-   "voice": "main",
-   "start": 819.82,
-   "end": 822.85,
-   "text": "France keep it. Sagnol, Makelele, back to Sagnol.",
-   "caption": "France keep it. Sagnol, Makelele, back to Sagnol.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l193",
-   "voice": "main",
-   "start": 823.15,
-   "end": 825.71,
-   "text": "Wide now, to Zidane, and he has got room.",
-   "caption": "Wide now, to Zidane, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l194",
-   "voice": "main",
-   "start": 826.01,
-   "end": 829.26,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l195",
-   "voice": "second",
-   "start": 829.56,
-   "end": 833.16,
-   "text": "One good run, that is all it needs. Somebody has to make it.",
-   "caption": "One good run, that is all it needs. Somebody has to make it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l196",
-   "voice": "second",
-   "start": 835.13,
-   "end": 837.42,
-   "text": "Nobody wants to make the first mistake.",
-   "caption": "Nobody wants to make the first mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l197",
-   "voice": "main",
-   "start": 839.0,
-   "end": 841.85,
-   "text": "De Rossi comes short, lays it off to Iaquinta.",
-   "caption": "De Rossi comes short, lays it off to Iaquinta.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l198",
-   "voice": "main",
-   "start": 842.15,
-   "end": 844.15,
-   "text": "Ball over the top for De Rossi.",
-   "caption": "Ball over the top for De Rossi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l199",
-   "voice": "main",
-   "start": 844.45,
-   "end": 846.29,
-   "text": "Diarra nicks it off his toe.",
-   "caption": "Diarra nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l200",
-   "voice": "main",
-   "start": 847.67,
-   "end": 850.35,
-   "text": "Gallas brings it out of defence for France.",
-   "caption": "Gallas brings it out of defence for France.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l201",
-   "voice": "main",
-   "start": 850.65,
-   "end": 853.67,
-   "text": "He waits too long, and Materazzi closes the door.",
-   "caption": "He waits too long, and Materazzi closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l202",
-   "voice": "second",
-   "start": 853.97,
-   "end": 857.39,
-   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l203",
-   "voice": "second",
-   "start": 859.58,
-   "end": 861.52,
-   "text": "It is a game of small spaces now.",
-   "caption": "It is a game of small spaces now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l204",
-   "voice": "main",
-   "start": 861.82,
-   "end": 865.53,
-   "text": "Italy on the ball. Camoranesi is the one who makes them tick.",
-   "caption": "Italy on the ball. Camoranesi is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l205",
-   "voice": "main",
-   "start": 865.83,
-   "end": 868.68,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l206",
-   "voice": "second",
-   "start": 870.01,
-   "end": 872.92,
-   "text": "They are only one mistake away from a real chance.",
-   "caption": "They are only one mistake away from a real chance.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l207",
-   "voice": "main",
-   "start": 873.22,
-   "end": 876.19,
-   "text": "Barthez goes long this time, looking for Zidane.",
-   "caption": "Barthez goes long this time, looking for Zidane.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l208",
-   "voice": "main",
-   "start": 876.49,
-   "end": 879.29,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l209",
-   "voice": "second",
-   "start": 882.07,
-   "end": 884.93,
-   "text": "Nobody wants to be the man who makes the mistake.",
-   "caption": "Nobody wants to be the man who makes the mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l210",
-   "voice": "main",
-   "start": 887.13,
-   "end": 889.93,
-   "text": "Yellow card for Makelele, number six, France.",
-   "caption": "Yellow card for Makelele, number six, France.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l211",
-   "voice": "second",
-   "start": 893.48,
-   "end": 895.31,
-   "text": "Italy have found a rhythm here.",
-   "caption": "Italy have found a rhythm here.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l212",
-   "voice": "main",
-   "start": 895.61,
-   "end": 898.97,
-   "text": "Materazzi steps in front of Henry and takes it off him.",
-   "caption": "Materazzi steps in front of Henry and takes it off him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l213",
-   "voice": "main",
-   "start": 899.27,
-   "end": 902.52,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l214",
-   "voice": "second",
-   "start": 904.6,
-   "end": 908.77,
-   "text": "Do you stick or do you twist? Both coaches are thinking the same thing.",
-   "caption": "Do you stick or do you twist? Both coaches are thinking the same thing.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l215",
-   "voice": "main",
-   "start": 909.07,
-   "end": 911.59,
-   "text": "Diarra picks it up in the centre circle.",
-   "caption": "Diarra picks it up in the centre circle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l216",
-   "voice": "main",
-   "start": 911.89,
-   "end": 914.85,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l217",
-   "voice": "main",
-   "start": 916.93,
-   "end": 920.12,
-   "text": "Zidane is holding his shoulder. He has fallen badly.",
-   "caption": "Zidane is holding his shoulder. He has fallen badly.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l218",
-   "voice": "second",
-   "start": 920.47,
-   "end": 925.56,
-   "text": "He is waving to the bench. Do not say that this is how it ends. No, he is staying on.",
-   "caption": "He is waving to the bench. Do not say that this is how it ends. No, he is staying on.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l219",
-   "voice": "second",
-   "start": 929.97,
-   "end": 933.85,
-   "text": "Camoranesi is pointing where he wants it. He is the boss in there.",
-   "caption": "Camoranesi is pointing where he wants it. He is the boss in there.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l220",
-   "voice": "main",
-   "start": 936.5,
-   "end": 939.75,
-   "text": "A long throw from Buffon, and Camoranesi is on to it.",
-   "caption": "A long throw from Buffon, and Camoranesi is on to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l221",
-   "voice": "main",
-   "start": 940.05,
-   "end": 942.39,
-   "text": "He finds Toni, with his back to goal.",
-   "caption": "He finds Toni, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l222",
-   "voice": "main",
-   "start": 942.69,
-   "end": 945.6,
-   "text": "France have everybody back. There is no way in.",
-   "caption": "France have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l223",
-   "voice": "second",
-   "start": 946.93,
-   "end": 950.52,
-   "text": "That is a tired pass. They all count, though, tired or not.",
-   "caption": "That is a tired pass. They all count, though, tired or not.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l224",
-   "voice": "second",
-   "start": 952.17,
-   "end": 954.57,
-   "text": "You can feel it. One goal wins this now.",
-   "caption": "You can feel it. One goal wins this now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l225",
-   "voice": "main",
-   "start": 954.87,
-   "end": 958.69,
-   "text": "Diarra and Makelele, the two of them, passing it round Gattuso.",
-   "caption": "Diarra and Makelele, the two of them, passing it round Gattuso.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l226",
-   "voice": "main",
-   "start": 958.99,
-   "end": 961.44,
-   "text": "He runs into a crowd of Italian shirts.",
-   "caption": "He runs into a crowd of Italian shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l227",
-   "voice": "main",
-   "start": 962.93,
-   "end": 966.13,
-   "text": "Iaquinta asks for it, and Materazzi gives it to him.",
-   "caption": "Iaquinta asks for it, and Materazzi gives it to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l228",
-   "voice": "main",
-   "start": 966.43,
-   "end": 969.11,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l229",
-   "voice": "second",
-   "start": 969.41,
-   "end": 972.32,
-   "text": "Legs are heavy, and the pitch looks twice as big.",
-   "caption": "Legs are heavy, and the pitch looks twice as big.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l230",
-   "voice": "main",
-   "start": 973.74,
-   "end": 975.91,
-   "text": "Gallas plays it short to Makelele.",
-   "caption": "Gallas plays it short to Makelele.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l231",
-   "voice": "main",
-   "start": 976.21,
-   "end": 978.83,
-   "text": "Gattuso was there again. He is everywhere.",
-   "caption": "Gattuso was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l232",
-   "voice": "second",
-   "start": 979.13,
-   "end": 982.79,
-   "text": "Zidane keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Zidane keeps drifting inside. That leaves the whole wing open.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l233",
-   "voice": "main",
-   "start": 987.23,
-   "end": 991.39,
-   "text": "A change for Italy. Number seven, Del Piero, comes on for Camoranesi.",
-   "caption": "A change for Italy. Number seven, Del Piero, comes on for Camoranesi.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l234",
-   "voice": "main",
-   "start": 995.19,
-   "end": 998.73,
-   "text": "Italy win it in midfield, Pirlo with a good strong tackle.",
-   "caption": "Italy win it in midfield, Pirlo with a good strong tackle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l235",
-   "voice": "main",
-   "start": 999.03,
-   "end": 1000.69,
-   "text": "De Rossi takes on Thuram.",
-   "caption": "De Rossi takes on Thuram.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l236",
-   "voice": "main",
-   "start": 1000.99,
-   "end": 1003.61,
-   "text": "Not this time. Makelele gets back in time.",
-   "caption": "Not this time. Makelele gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l237",
-   "voice": "main",
-   "start": 1006.52,
-   "end": 1009.66,
-   "text": "Henry and Ribery, side by side, both asking for it.",
-   "caption": "Henry and Ribery, side by side, both asking for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l238",
-   "voice": "main",
-   "start": 1009.96,
-   "end": 1012.42,
-   "text": "Ribery checks back onto his other foot.",
-   "caption": "Ribery checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l239",
-   "voice": "main",
-   "start": 1012.72,
-   "end": 1013.87,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l240",
-   "voice": "main",
-   "start": 1016.4,
-   "end": 1018.74,
-   "text": "De Rossi holds it up, waits for help.",
-   "caption": "De Rossi holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l241",
-   "voice": "main",
-   "start": 1019.04,
-   "end": 1022.18,
-   "text": "Three passes, four passes, and Italy are moving up.",
-   "caption": "Three passes, four passes, and Italy are moving up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l242",
-   "voice": "main",
-   "start": 1022.48,
-   "end": 1025.5,
-   "text": "And Sagnol says no thanks, and thumps it upfield.",
-   "caption": "And Sagnol says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l243",
-   "voice": "second",
-   "start": 1027.22,
-   "end": 1029.91,
-   "text": "Toni is on his own up there. He looks lonely.",
-   "caption": "Toni is on his own up there. He looks lonely.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l244",
-   "voice": "main",
-   "start": 1030.21,
-   "end": 1032.72,
-   "text": "Here come France. Diarra leads them out.",
-   "caption": "Here come France. Diarra leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l245",
-   "voice": "main",
-   "start": 1033.02,
-   "end": 1036.16,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l246",
-   "voice": "second",
-   "start": 1037.73,
-   "end": 1041.79,
-   "text": "Thuram has read everything so far. It is like he has seen the script.",
-   "caption": "Thuram has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l247",
-   "voice": "main",
-   "start": 1047.23,
-   "end": 1051.05,
-   "text": "The whistle goes. Ninety minutes are up. France one, Italy one.",
-   "caption": "The whistle goes. Ninety minutes are up. France one, Italy one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l248",
-   "voice": "main",
-   "start": 1051.4,
-   "end": 1055.1,
-   "text": "One each after ninety minutes in Berlin. Thirty more to come.",
-   "caption": "One each after ninety minutes in Berlin. Thirty more to come.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l249",
-   "voice": "main",
-   "start": 1059.92,
-   "end": 1062.89,
-   "text": "Italy start again from the back, with Cannavaro.",
-   "caption": "Italy start again from the back, with Cannavaro.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l250",
-   "voice": "main",
-   "start": 1063.19,
-   "end": 1065.59,
-   "text": "Pirlo to Gattuso, and out to the wing.",
-   "caption": "Pirlo to Gattuso, and out to the wing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l251",
-   "voice": "main",
-   "start": 1065.89,
-   "end": 1067.32,
-   "text": "Sagnol heads it away.",
-   "caption": "Sagnol heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l252",
-   "voice": "second",
-   "start": 1067.62,
-   "end": 1072.02,
-   "text": "You do not envy Elizondo today. Every decision, half the ground hates him.",
-   "caption": "You do not envy Elizondo today. Every decision, half the ground hates him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l253",
-   "voice": "second",
-   "start": 1074.63,
-   "end": 1078.4,
-   "text": "Watch the space behind Zambrotta. That is where I would play it.",
-   "caption": "Watch the space behind Zambrotta. That is where I would play it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l254",
-   "voice": "second",
-   "start": 1080.33,
-   "end": 1083.19,
-   "text": "The first pass forward is always the hardest one.",
-   "caption": "The first pass forward is always the hardest one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l255",
-   "voice": "main",
-   "start": 1083.49,
-   "end": 1085.66,
-   "text": "Makelele drops deep to collect it.",
-   "caption": "Makelele drops deep to collect it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l256",
-   "voice": "main",
-   "start": 1085.96,
-   "end": 1089.09,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l257",
-   "voice": "second",
-   "start": 1090.58,
-   "end": 1093.5,
-   "text": "Clever. He used his body before he used his foot.",
-   "caption": "Clever. He used his body before he used his foot.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l258",
-   "voice": "second",
-   "start": 1095.14,
-   "end": 1099.54,
-   "text": "When Pirlo has it, everybody else starts to run. That tells you something.",
-   "caption": "When Pirlo has it, everybody else starts to run. That tells you something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l259",
-   "voice": "main",
-   "start": 1101.64,
-   "end": 1104.21,
-   "text": "Iaquinta looks for the gap. Is there one?",
-   "caption": "Iaquinta looks for the gap. Is there one?",
-   "basis": "simulated"
-  },
-  {
-   "id": "l260",
-   "voice": "main",
-   "start": 1104.51,
-   "end": 1107.3,
-   "text": "Back to Gattuso, and he tries the other side.",
-   "caption": "Back to Gattuso, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l261",
-   "voice": "main",
-   "start": 1107.6,
-   "end": 1110.0,
+   "start": 342.77,
+   "end": 345.16,
    "text": "Gallas gets a foot in. Good defending.",
    "caption": "Gallas gets a foot in. Good defending.",
    "basis": "simulated"
   },
   {
-   "id": "l262",
+   "id": "l072",
    "voice": "second",
-   "start": 1112.69,
-   "end": 1115.49,
-   "text": "There are players with cramp all over the pitch.",
-   "caption": "There are players with cramp all over the pitch.",
+   "start": 345.46,
+   "end": 349.69,
+   "text": "There, see that? Vieira lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Vieira lets him have the ball and takes away the pass.",
    "basis": "opinion"
   },
   {
-   "id": "l263",
+   "id": "l073",
+   "voice": "main",
+   "start": 352.7,
+   "end": 354.76,
+   "text": "Sagnol plays it short to Vieira.",
+   "caption": "Sagnol plays it short to Vieira.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l074",
+   "voice": "main",
+   "start": 355.06,
+   "end": 358.14,
+   "text": "And Materazzi waits, waits, and takes it from him.",
+   "caption": "And Materazzi waits, waits, and takes it from him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l075",
    "voice": "second",
-   "start": 1116.81,
-   "end": 1120.29,
-   "text": "They need one pass, just one, between those two defenders.",
-   "caption": "They need one pass, just one, between those two defenders.",
+   "start": 358.44,
+   "end": 362.09,
+   "text": "They are not leaving Zidane alone again. Two men, every time.",
+   "caption": "They are not leaving Zidane alone again. Two men, every time.",
    "basis": "opinion"
   },
   {
-   "id": "l264",
-   "voice": "main",
-   "start": 1122.45,
-   "end": 1125.08,
-   "text": "Thuram chests it down and plays it simple.",
-   "caption": "Thuram chests it down and plays it simple.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l265",
-   "voice": "main",
-   "start": 1125.38,
-   "end": 1128.17,
-   "text": "He slides it into Malouda, between the lines.",
-   "caption": "He slides it into Malouda, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l266",
-   "voice": "main",
-   "start": 1128.47,
-   "end": 1131.5,
-   "text": "Zambrotta slides, and he takes the ball, cleanly.",
-   "caption": "Zambrotta slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l267",
+   "id": "l076",
    "voice": "second",
-   "start": 1131.8,
-   "end": 1134.2,
-   "text": "Whoever has something left will win this.",
-   "caption": "Whoever has something left will win this.",
+   "start": 363.81,
+   "end": 365.64,
+   "text": "Italy have found a rhythm here.",
+   "caption": "Italy have found a rhythm here.",
    "basis": "opinion"
   },
   {
-   "id": "l268",
-   "voice": "second",
-   "start": 1135.55,
-   "end": 1139.09,
-   "text": "They keep going down that side. Somebody has seen something.",
-   "caption": "They keep going down that side. Somebody has seen something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l269",
+   "id": "l077",
    "voice": "main",
-   "start": 1144.63,
-   "end": 1146.4,
-   "text": "Ribery, he goes, he shoots!",
-   "caption": "Ribery, he goes, he shoots!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l270",
-   "voice": "main",
-   "start": 1146.75,
-   "end": 1147.68,
-   "text": "Inches wide!",
-   "caption": "Inches wide!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l271",
-   "voice": "second",
-   "start": 1150.46,
-   "end": 1153.77,
-   "text": "This is not about tactics any more. This is about heart.",
-   "caption": "This is not about tactics any more. This is about heart.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l272",
-   "voice": "main",
-   "start": 1157.05,
-   "end": 1161.1,
-   "text": "A change for France. Number twenty, Trezeguet, comes on for Ribery.",
-   "caption": "A change for France. Number twenty, Trezeguet, comes on for Ribery.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l273",
-   "voice": "second",
-   "start": 1164.34,
-   "end": 1168.62,
-   "text": "The distances are too big. Del Piero and Toni are in different postcodes.",
-   "caption": "The distances are too big. Del Piero and Toni are in different postcodes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l274",
-   "voice": "main",
-   "start": 1168.92,
-   "end": 1172.0,
-   "text": "Del Piero, number seven, wants it, and he gets it.",
-   "caption": "Del Piero, number seven, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l275",
-   "voice": "main",
-   "start": 1172.3,
-   "end": 1175.67,
-   "text": "Cut out by Gallas, who has had a very tidy game so far.",
-   "caption": "Cut out by Gallas, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l276",
-   "voice": "main",
-   "start": 1177.53,
-   "end": 1179.98,
-   "text": "One-two between Makelele and Trezeguet.",
-   "caption": "One-two between Makelele and Trezeguet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l277",
-   "voice": "main",
-   "start": 1180.28,
-   "end": 1183.53,
-   "text": "A clever little pass inside, and Trezeguet is moving.",
-   "caption": "A clever little pass inside, and Trezeguet is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l278",
-   "voice": "main",
-   "start": 1183.83,
-   "end": 1186.63,
-   "text": "Zambrotta is strong, and he shepherds it out.",
-   "caption": "Zambrotta is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l279",
-   "voice": "main",
-   "start": 1193.72,
-   "end": 1196.4,
-   "text": "Sagnol crosses, Zidane is free! The header!",
-   "caption": "Sagnol crosses, Zidane is free! The header!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l280",
-   "voice": "main",
-   "start": 1196.75,
-   "end": 1199.49,
-   "text": "Buffon! What a save! One hand, over the bar!",
-   "caption": "Buffon! What a save! One hand, over the bar!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l281",
-   "voice": "second",
-   "start": 1199.84,
-   "end": 1204.18,
-   "text": "That was the ending. That was the perfect ending, and Buffon has said no.",
-   "caption": "That was the ending. That was the perfect ending, and Buffon has said no.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l282",
-   "voice": "main",
-   "start": 1207.05,
-   "end": 1211.72,
-   "text": "They change ends. No rest now, just a drink and a word. France one, Italy one.",
-   "caption": "They change ends. No rest now, just a drink and a word. France one, Italy one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l283",
-   "voice": "second",
-   "start": 1215.28,
-   "end": 1217.96,
-   "text": "I love that. Head up, no panic, right pass.",
-   "caption": "I love that. Head up, no panic, right pass.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l284",
-   "voice": "main",
-   "start": 1218.26,
-   "end": 1220.72,
-   "text": "Cannavaro looks up, and he has options.",
-   "caption": "Cannavaro looks up, and he has options.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l285",
-   "voice": "main",
-   "start": 1221.02,
-   "end": 1223.13,
-   "text": "But Thuram reads it and steps in.",
-   "caption": "But Thuram reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l286",
-   "voice": "second",
-   "start": 1224.77,
-   "end": 1226.55,
-   "text": "Every sprint costs double now.",
-   "caption": "Every sprint costs double now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l287",
-   "voice": "main",
-   "start": 1232.67,
-   "end": 1236.55,
-   "text": "A change for France. Number eleven, Wiltord, comes on for Henry.",
-   "caption": "A change for France. Number eleven, Wiltord, comes on for Henry.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l288",
-   "voice": "main",
-   "start": 1239.94,
-   "end": 1242.79,
-   "text": "A throw-in to France, taken quickly by Gallas.",
-   "caption": "A throw-in to France, taken quickly by Gallas.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l289",
-   "voice": "main",
-   "start": 1243.09,
-   "end": 1245.15,
-   "text": "And Pirlo tracks back to win it.",
-   "caption": "And Pirlo tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l290",
-   "voice": "second",
-   "start": 1245.45,
-   "end": 1248.99,
-   "text": "Socks down, shirts out. That is what extra time looks like.",
-   "caption": "Socks down, shirts out. That is what extra time looks like.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l291",
-   "voice": "second",
-   "start": 1250.88,
-   "end": 1254.76,
-   "text": "Italy are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "Italy are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l292",
-   "voice": "second",
-   "start": 1256.32,
-   "end": 1258.6,
-   "text": "Some of them are running on memory now.",
-   "caption": "Some of them are running on memory now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l293",
-   "voice": "main",
-   "start": 1262.37,
-   "end": 1266.25,
-   "text": "Something has happened off the ball. Materazzi is on the ground.",
-   "caption": "Something has happened off the ball. Materazzi is on the ground.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l294",
-   "voice": "second",
-   "start": 1266.6,
-   "end": 1272.65,
-   "text": "Oh no. Zidane has put his head into his chest. Words were said, and he turned round, and he did that.",
-   "caption": "Oh no. Zidane has put his head into his chest. Words were said, and he turned round, and he did that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l295",
-   "voice": "main",
-   "start": 1273.0,
-   "end": 1280.23,
-   "text": "It is a red card. Zinedine Zidane walks off, past the World Cup, down the tunnel. That is the last we will ever see of him.",
-   "caption": "It is a red card. Zinedine Zidane walks off, past the World Cup, down the tunnel. That is the last we will ever see of him.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l296",
-   "voice": "main",
-   "start": 1281.22,
-   "end": 1284.98,
-   "text": "Malouda goes into the book. Yellow card, number seven, France.",
-   "caption": "Malouda goes into the book. Yellow card, number seven, France.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l297",
-   "voice": "main",
-   "start": 1289.34,
-   "end": 1293.04,
-   "text": "On the ball now, Materazzi, number twenty-three, in no hurry.",
-   "caption": "On the ball now, Materazzi, number twenty-three, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l298",
-   "voice": "main",
-   "start": 1293.34,
-   "end": 1295.17,
-   "text": "Toni spins away from Gallas.",
-   "caption": "Toni spins away from Gallas.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l299",
-   "voice": "main",
-   "start": 1295.47,
-   "end": 1298.32,
-   "text": "He waits too long, and Gallas closes the door.",
-   "caption": "He waits too long, and Gallas closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l300",
-   "voice": "main",
-   "start": 1300.34,
-   "end": 1302.57,
-   "text": "Now France build, through Makelele.",
-   "caption": "Now France build, through Makelele.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l301",
-   "voice": "main",
-   "start": 1302.87,
-   "end": 1305.66,
-   "text": "Wiltord comes short, lays it off to Makelele.",
-   "caption": "Wiltord comes short, lays it off to Makelele.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l302",
-   "voice": "main",
-   "start": 1305.96,
-   "end": 1307.91,
-   "text": "Iaquinta nicks it off his toe.",
-   "caption": "Iaquinta nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l303",
-   "voice": "main",
-   "start": 1310.6,
-   "end": 1313.22,
+   "start": 367.62,
+   "end": 370.24,
    "text": "Italy have it, and Pirlo wants it to feet.",
    "caption": "Italy have it, and Pirlo wants it to feet.",
    "basis": "simulated"
   },
   {
-   "id": "l304",
+   "id": "l078",
    "voice": "main",
-   "start": 1313.52,
-   "end": 1315.18,
-   "text": "Pirlo floats one forward.",
-   "caption": "Pirlo floats one forward.",
+   "start": 370.54,
+   "end": 373.62,
+   "text": "Around the edge of the area now, Pirlo to Gattuso.",
+   "caption": "Around the edge of the area now, Pirlo to Gattuso.",
    "basis": "simulated"
   },
   {
-   "id": "l305",
+   "id": "l079",
    "voice": "main",
-   "start": 1315.48,
-   "end": 1318.73,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
+   "start": 373.92,
+   "end": 377.86,
+   "text": "It is a little bit in front of Totti, and a little bit is enough.",
+   "caption": "It is a little bit in front of Totti, and a little bit is enough.",
    "basis": "simulated"
   },
   {
-   "id": "l306",
+   "id": "l080",
+   "voice": "main",
+   "start": 380.56,
+   "end": 382.45,
+   "text": "Ball over the top for Zidane.",
+   "caption": "Ball over the top for Zidane.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l081",
+   "voice": "main",
+   "start": 382.75,
+   "end": 384.35,
+   "text": "Zambrotta heads it away.",
+   "caption": "Zambrotta heads it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l082",
    "voice": "second",
-   "start": 1319.03,
-   "end": 1322.86,
-   "text": "I would try one from distance, just to make the goalkeeper think.",
-   "caption": "I would try one from distance, just to make the goalkeeper think.",
+   "start": 384.65,
+   "end": 388.71,
+   "text": "Malouda is asking questions. Zambrotta does not have all the answers.",
+   "caption": "Malouda is asking questions. Zambrotta does not have all the answers.",
    "basis": "opinion"
   },
   {
-   "id": "l307",
+   "id": "l083",
+   "voice": "second",
+   "start": 393.25,
+   "end": 397.59,
+   "text": "France started this tournament with a draw, nil nil, against Switzerland.",
+   "caption": "France started this tournament with a draw, nil nil, against Switzerland.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l084",
+   "voice": "second",
+   "start": 401.43,
+   "end": 406.29,
+   "text": "They are going to have to go round France, because they are not going through them.",
+   "caption": "They are going to have to go round France, because they are not going through them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l085",
    "voice": "main",
-   "start": 1325.64,
-   "end": 1328.32,
+   "start": 406.59,
+   "end": 409.84,
+   "text": "Italy from the throw-in. Pirlo has come over to help.",
+   "caption": "Italy from the throw-in. Pirlo has come over to help.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l086",
+   "voice": "main",
+   "start": 410.14,
+   "end": 413.33,
+   "text": "It drops to Sagnol, and he puts his foot through it.",
+   "caption": "It drops to Sagnol, and he puts his foot through it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l087",
+   "voice": "main",
+   "start": 416.11,
+   "end": 418.05,
+   "text": "France again. Makelele has it.",
+   "caption": "France again. Makelele has it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l088",
+   "voice": "main",
+   "start": 418.35,
+   "end": 421.89,
+   "text": "Vieira bends one round the corner, into the path of Henry.",
+   "caption": "Vieira bends one round the corner, into the path of Henry.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l089",
+   "voice": "main",
+   "start": 422.19,
+   "end": 424.98,
+   "text": "Cannavaro is strong, and he shepherds it out.",
+   "caption": "Cannavaro is strong, and he shepherds it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l090",
+   "voice": "second",
+   "start": 425.28,
+   "end": 429.28,
+   "text": "A good defender makes you do what he wants. Cannavaro is doing that.",
+   "caption": "A good defender makes you do what he wants. Cannavaro is doing that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l091",
+   "voice": "main",
+   "start": 430.87,
+   "end": 433.27,
+   "text": "Pirlo, and he waves everybody forward.",
+   "caption": "Pirlo, and he waves everybody forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l092",
+   "voice": "main",
+   "start": 433.57,
+   "end": 436.25,
+   "text": "Camoranesi looks for the gap. Is there one?",
+   "caption": "Camoranesi looks for the gap. Is there one?",
+   "basis": "simulated"
+  },
+  {
+   "id": "l093",
+   "voice": "main",
+   "start": 436.55,
+   "end": 439.58,
+   "text": "And that is the end of that. Thuram, up and away.",
+   "caption": "And that is the end of that. Thuram, up and away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l094",
+   "voice": "second",
+   "start": 439.88,
+   "end": 443.76,
+   "text": "Totti and Toni are too close together. One man can mark them both.",
+   "caption": "Totti and Toni are too close together. One man can mark them both.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l095",
+   "voice": "second",
+   "start": 445.74,
+   "end": 450.08,
+   "text": "I like how Makelele always knows where he is going before the ball arrives.",
+   "caption": "I like how Makelele always knows where he is going before the ball arrives.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l096",
+   "voice": "main",
+   "start": 451.12,
+   "end": 452.9,
+   "text": "Another Pirlo corner, Toni!",
+   "caption": "Another Pirlo corner, Toni!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l097",
+   "voice": "main",
+   "start": 453.25,
+   "end": 455.64,
+   "text": "Against the bar! So close to a second!",
+   "caption": "Against the bar! So close to a second!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l098",
+   "voice": "second",
+   "start": 455.99,
+   "end": 458.79,
+   "text": "France do not like these corners one little bit.",
+   "caption": "France do not like these corners one little bit.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l099",
+   "voice": "second",
+   "start": 463.14,
+   "end": 466.85,
+   "text": "Good players make time. Vieira has made himself a whole second.",
+   "caption": "Good players make time. Vieira has made himself a whole second.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l100",
+   "voice": "main",
+   "start": 469.86,
+   "end": 473.11,
+   "text": "France work it out from the left, Thuram to Makelele.",
+   "caption": "France work it out from the left, Thuram to Makelele.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l101",
+   "voice": "main",
+   "start": 473.41,
+   "end": 476.14,
+   "text": "Ribery is on his toes, waiting for this one.",
+   "caption": "Ribery is on his toes, waiting for this one.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l102",
+   "voice": "main",
+   "start": 476.44,
+   "end": 480.89,
+   "text": "Ribery is on his own in there, and three Italian shirts come away with it.",
+   "caption": "Ribery is on his own in there, and three Italian shirts come away with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l103",
+   "voice": "main",
+   "start": 482.98,
+   "end": 485.72,
+   "text": "Buffon throws it, flat and quick, to Grosso.",
+   "caption": "Buffon throws it, flat and quick, to Grosso.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l104",
+   "voice": "main",
+   "start": 486.02,
+   "end": 488.76,
+   "text": "Thuram wins the header, and he wins it well.",
+   "caption": "Thuram wins the header, and he wins it well.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l105",
+   "voice": "second",
+   "start": 489.06,
+   "end": 492.43,
+   "text": "There is a pass on there, and Camoranesi has not seen it.",
+   "caption": "There is a pass on there, and Camoranesi has not seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l106",
+   "voice": "main",
+   "start": 493.25,
+   "end": 497.8,
+   "text": "In the quarter-final it was Ukraine, and Italy won it by three goals to nil.",
+   "caption": "In the quarter-final it was Ukraine, and Italy won it by three goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l107",
+   "voice": "second",
+   "start": 500.86,
+   "end": 504.46,
+   "text": "Materazzi has kept Malouda quiet up to now. That is not easy.",
+   "caption": "Materazzi has kept Malouda quiet up to now. That is not easy.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l108",
+   "voice": "second",
+   "start": 505.8,
+   "end": 509.57,
+   "text": "Henry has gone quiet. That worries me more than when he is loud.",
+   "caption": "Henry has gone quiet. That worries me more than when he is loud.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l109",
+   "voice": "main",
+   "start": 511.83,
+   "end": 514.74,
+   "text": "France go from right to left, Thuram to Sagnol.",
+   "caption": "France go from right to left, Thuram to Sagnol.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l110",
+   "voice": "main",
+   "start": 515.04,
+   "end": 518.35,
+   "text": "Vieira lifts it over Perrotta, and Ribery is after it.",
+   "caption": "Vieira lifts it over Perrotta, and Ribery is after it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l111",
+   "voice": "main",
+   "start": 518.65,
+   "end": 521.84,
+   "text": "Well held up by Materazzi, until his friends arrive.",
+   "caption": "Well held up by Materazzi, until his friends arrive.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l112",
+   "voice": "main",
+   "start": 524.57,
+   "end": 527.71,
+   "text": "France drop off, so Materazzi can bring it forward.",
+   "caption": "France drop off, so Materazzi can bring it forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l113",
+   "voice": "main",
+   "start": 528.01,
+   "end": 530.8,
+   "text": "Toni lets it run too far, and Abidal mops up.",
+   "caption": "Toni lets it run too far, and Abidal mops up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l114",
+   "voice": "second",
+   "start": 531.1,
+   "end": 535.9,
+   "text": "Look how early Perrotta turns his head. He has the picture before he has the ball.",
+   "caption": "Look how early Perrotta turns his head. He has the picture before he has the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l115",
+   "voice": "second",
+   "start": 538.12,
+   "end": 540.75,
+   "text": "France need more people in front of the ball.",
+   "caption": "France need more people in front of the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l116",
+   "voice": "main",
+   "start": 543.4,
+   "end": 546.37,
+   "text": "Malouda has stayed out wide, and now he gets it.",
+   "caption": "Malouda has stayed out wide, and now he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l117",
+   "voice": "main",
+   "start": 546.67,
+   "end": 549.75,
+   "text": "Camoranesi throws a leg at it, and that is enough.",
+   "caption": "Camoranesi throws a leg at it, and that is enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l118",
+   "voice": "second",
+   "start": 550.05,
+   "end": 554.1,
+   "text": "When France lose it, count how many run back. That is the real test.",
+   "caption": "When France lose it, count how many run back. That is the real test.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l119",
+   "voice": "second",
+   "start": 557.03,
+   "end": 562.28,
+   "text": "You do not stop Toni with one man. You slow him down with one man, and stop him with two.",
+   "caption": "You do not stop Toni with one man. You slow him down with one man, and stop him with two.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l120",
+   "voice": "second",
+   "start": 565.12,
+   "end": 570.26,
+   "text": "Italy are passing it well, but they are passing it in front of France, not behind them.",
+   "caption": "Italy are passing it well, but they are passing it in front of France, not behind them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l121",
+   "voice": "main",
+   "start": 573.55,
+   "end": 577.59,
+   "text": "Forty-five minutes gone, forty-five to play. France one, Italy one.",
+   "caption": "Forty-five minutes gone, forty-five to play. France one, Italy one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l122",
+   "voice": "second",
+   "start": 577.94,
+   "end": 581.94,
+   "text": "A penalty and a header, and the same two men involved in both boxes.",
+   "caption": "A penalty and a header, and the same two men involved in both boxes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l123",
+   "voice": "main",
+   "start": 583.49,
+   "end": 586.29,
+   "text": "They have changed ends, and we are off again.",
+   "caption": "They have changed ends, and we are off again.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l124",
+   "voice": "second",
+   "start": 589.04,
+   "end": 592.69,
+   "text": "Italy go left, right, left, like a man looking for his keys.",
+   "caption": "Italy go left, right, left, like a man looking for his keys.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l125",
+   "voice": "main",
+   "start": 594.59,
+   "end": 596.59,
+   "text": "Henry goes past two, he shoots!",
+   "caption": "Henry goes past two, he shoots!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l126",
+   "voice": "main",
+   "start": 596.94,
+   "end": 598.71,
+   "text": "Buffon has it, comfortably.",
+   "caption": "Buffon has it, comfortably.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l127",
+   "voice": "main",
+   "start": 602.07,
+   "end": 604.18,
+   "text": "Italy keep coming. Gattuso again.",
+   "caption": "Italy keep coming. Gattuso again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l128",
+   "voice": "main",
+   "start": 604.48,
+   "end": 606.31,
+   "text": "Vieira, toe first, and away.",
+   "caption": "Vieira, toe first, and away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l129",
+   "voice": "second",
+   "start": 606.61,
+   "end": 610.21,
+   "text": "Look at the shape of France. Two lines, very close together.",
+   "caption": "Look at the shape of France. Two lines, very close together.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l130",
+   "voice": "second",
+   "start": 616.94,
+   "end": 620.82,
+   "text": "France have won this trophy once before, in nineteen ninety-eight.",
+   "caption": "France have won this trophy once before, in nineteen ninety-eight.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l131",
+   "voice": "second",
+   "start": 624.99,
+   "end": 629.27,
+   "text": "Malouda is playing on the shoulder of Cannavaro. Any slip, and he is in.",
+   "caption": "Malouda is playing on the shoulder of Cannavaro. Any slip, and he is in.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l132",
+   "voice": "second",
+   "start": 631.02,
+   "end": 635.42,
+   "text": "Pirlo wins it, gives it, and goes to win it again. That is his whole job.",
+   "caption": "Pirlo wins it, gives it, and goes to win it again. That is his whole job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l133",
+   "voice": "second",
+   "start": 638.4,
+   "end": 641.43,
+   "text": "Gallas has a lovely left foot, or a very lucky one.",
+   "caption": "Gallas has a lovely left foot, or a very lucky one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l134",
+   "voice": "main",
+   "start": 643.01,
+   "end": 645.98,
+   "text": "Gallas reads the long ball and gets there first.",
+   "caption": "Gallas reads the long ball and gets there first.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l135",
+   "voice": "main",
+   "start": 646.28,
+   "end": 648.96,
+   "text": "Still France. Makelele to Zidane, and back.",
+   "caption": "Still France. Makelele to Zidane, and back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l136",
+   "voice": "main",
+   "start": 649.26,
+   "end": 652.45,
+   "text": "It fizzles out, and France have to come back for it.",
+   "caption": "It fizzles out, and France have to come back for it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l137",
+   "voice": "main",
+   "start": 654.98,
+   "end": 656.59,
+   "text": "Malouda goes down again!",
+   "caption": "Malouda goes down again!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l138",
+   "voice": "main",
+   "start": 656.94,
+   "end": 659.51,
+   "text": "No. Elizondo is not interested this time.",
+   "caption": "No. Elizondo is not interested this time.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l139",
+   "voice": "main",
+   "start": 662.77,
+   "end": 665.33,
+   "text": "Pirlo plays it round the corner to Totti.",
+   "caption": "Pirlo plays it round the corner to Totti.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 665.63,
+   "end": 668.54,
+   "text": "Thuram does the simple thing, and does it well.",
+   "caption": "Thuram does the simple thing, and does it well.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l141",
+   "voice": "second",
+   "start": 668.84,
+   "end": 672.5,
+   "text": "You need one player who is not nervous. For Italy it is Pirlo.",
+   "caption": "You need one player who is not nervous. For Italy it is Pirlo.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l142",
+   "voice": "second",
+   "start": 674.15,
+   "end": 678.32,
+   "text": "Italy are narrow, very narrow. Malouda should have chalk on his boots.",
+   "caption": "Italy are narrow, very narrow. Malouda should have chalk on his boots.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l143",
+   "voice": "second",
+   "start": 680.09,
+   "end": 682.09,
+   "text": "Makelele has hardly wasted a ball.",
+   "caption": "Makelele has hardly wasted a ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l144",
+   "voice": "main",
+   "start": 683.5,
+   "end": 687.15,
+   "text": "France squeeze up, and Gallas wins it near the halfway line.",
+   "caption": "France squeeze up, and Gallas wins it near the halfway line.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 687.45,
+   "end": 691.1,
+   "text": "That is gone. Henry throws his arms up, he wanted it sooner.",
+   "caption": "That is gone. Henry throws his arms up, he wanted it sooner.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l146",
+   "voice": "second",
+   "start": 691.4,
+   "end": 693.17,
+   "text": "Italy do not mind this at all.",
+   "caption": "Italy do not mind this at all.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l147",
+   "voice": "main",
+   "start": 697.24,
+   "end": 701.23,
+   "text": "A change for France. Number eighteen, Diarra, comes on for Vieira.",
+   "caption": "A change for France. Number eighteen, Diarra, comes on for Vieira.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l148",
+   "voice": "second",
+   "start": 704.7,
+   "end": 708.42,
+   "text": "Everybody in here has an opinion about Totti. Including Gallas.",
+   "caption": "Everybody in here has an opinion about Totti. Including Gallas.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l149",
+   "voice": "second",
+   "start": 709.87,
+   "end": 713.81,
+   "text": "Perrotta against Makelele. Whoever wins that one, wins the middle.",
+   "caption": "Perrotta against Makelele. Whoever wins that one, wins the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 716.94,
+   "end": 722.86,
+   "text": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
+   "caption": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l151",
+   "voice": "second",
+   "start": 725.37,
+   "end": 729.37,
+   "text": "Buffon is a long way off his line. I hope he knows what he is doing.",
+   "caption": "Buffon is a long way off his line. I hope he knows what he is doing.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l152",
+   "voice": "second",
+   "start": 731.32,
+   "end": 735.26,
+   "text": "Totti is not getting much service. He may have to come and find it.",
+   "caption": "Totti is not getting much service. He may have to come and find it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l153",
+   "voice": "second",
+   "start": 736.7,
+   "end": 740.3,
+   "text": "Watch the space behind Abidal. That is where I would play it.",
+   "caption": "Watch the space behind Abidal. That is where I would play it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l154",
+   "voice": "main",
+   "start": 747.24,
+   "end": 753.72,
+   "text": "Changes for Italy. Number fifteen, Iaquinta, comes on for Perrotta. Number four, De Rossi, comes on for Totti.",
+   "caption": "Changes for Italy. Number fifteen, Iaquinta, comes on for Perrotta. Number four, De Rossi, comes on for Totti.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l155",
+   "voice": "main",
+   "start": 755.34,
+   "end": 758.02,
+   "text": "A free kick into the box, Toni heads it in!",
+   "caption": "A free kick into the box, Toni heads it in!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l156",
+   "voice": "main",
+   "start": 758.37,
+   "end": 760.2,
+   "text": "No! The flag is up. Offside.",
+   "caption": "No! The flag is up. Offside.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l157",
+   "voice": "second",
+   "start": 760.55,
+   "end": 763.69,
+   "text": "Tight, but the right side of the argument for France.",
+   "caption": "Tight, but the right side of the argument for France.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l158",
+   "voice": "main",
+   "start": 766.83,
+   "end": 770.82,
+   "text": "De Rossi leaves it for Toni. They did not even look at each other.",
+   "caption": "De Rossi leaves it for Toni. They did not even look at each other.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 771.12,
+   "end": 773.52,
+   "text": "He runs into a crowd of French shirts.",
+   "caption": "He runs into a crowd of French shirts.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l160",
+   "voice": "second",
+   "start": 773.82,
+   "end": 778.05,
+   "text": "De Rossi is pulling them all over the place, and somebody should use it.",
+   "caption": "De Rossi is pulling them all over the place, and somebody should use it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l161",
+   "voice": "second",
+   "start": 779.92,
+   "end": 783.97,
+   "text": "Give Zidane half a yard, and you know what happens. We have seen it.",
+   "caption": "Give Zidane half a yard, and you know what happens. We have seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l162",
+   "voice": "main",
+   "start": 786.0,
+   "end": 788.51,
+   "text": "Malouda down the line now, at full pace.",
+   "caption": "Malouda down the line now, at full pace.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l163",
+   "voice": "main",
+   "start": 788.81,
+   "end": 790.87,
+   "text": "Grosso has seen that one before.",
+   "caption": "Grosso has seen that one before.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l164",
+   "voice": "second",
+   "start": 791.17,
+   "end": 793.4,
+   "text": "Ribery just needs one to drop for him.",
+   "caption": "Ribery just needs one to drop for him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l165",
+   "voice": "main",
+   "start": 796.0,
+   "end": 799.99,
+   "text": "Iaquinta and Camoranesi, the two of them, passing it round Diarra.",
+   "caption": "Iaquinta and Camoranesi, the two of them, passing it round Diarra.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l166",
+   "voice": "main",
+   "start": 800.29,
+   "end": 803.03,
+   "text": "A touch from Abidal, and the danger is over.",
+   "caption": "A touch from Abidal, and the danger is over.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l167",
+   "voice": "second",
+   "start": 803.33,
+   "end": 807.1,
+   "text": "De Rossi keeps drifting inside. That leaves the whole wing open.",
+   "caption": "De Rossi keeps drifting inside. That leaves the whole wing open.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l168",
+   "voice": "second",
+   "start": 809.75,
+   "end": 813.41,
+   "text": "Watch Malouda when he does not have it. He never stops moving.",
+   "caption": "Watch Malouda when he does not have it. He never stops moving.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l169",
+   "voice": "second",
+   "start": 816.94,
+   "end": 820.36,
+   "text": "Italy beat Germany in the semi-final, by two goals to nil.",
+   "caption": "Italy beat Germany in the semi-final, by two goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l170",
+   "voice": "main",
+   "start": 823.55,
+   "end": 827.31,
+   "text": "Makelele and Pirlo, shoulder to shoulder, and Makelele has it.",
+   "caption": "Makelele and Pirlo, shoulder to shoulder, and Makelele has it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l171",
+   "voice": "main",
+   "start": 827.61,
+   "end": 831.49,
+   "text": "Materazzi takes no chances, and it goes back where it came from.",
+   "caption": "Materazzi takes no chances, and it goes back where it came from.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l172",
+   "voice": "second",
+   "start": 831.79,
+   "end": 835.1,
+   "text": "Zidane likes it to his feet. Give it to him to his feet.",
+   "caption": "Zidane likes it to his feet. Give it to him to his feet.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 837.44,
+   "end": 840.3,
+   "text": "Buffon drops it on the toe of Gattuso. Lovely.",
+   "caption": "Buffon drops it on the toe of Gattuso. Lovely.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l174",
+   "voice": "main",
+   "start": 840.6,
+   "end": 843.0,
+   "text": "Gallas is not a man to get past twice.",
+   "caption": "Gallas is not a man to get past twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l175",
+   "voice": "second",
+   "start": 843.3,
+   "end": 848.44,
+   "text": "You learn a lot about a player when he does not have the ball. Look at Makelele working.",
+   "caption": "You learn a lot about a player when he does not have the ball. Look at Makelele working.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l176",
+   "voice": "main",
+   "start": 850.36,
+   "end": 853.21,
+   "text": "A throw-in to France, taken quickly by Thuram.",
+   "caption": "A throw-in to France, taken quickly by Thuram.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l177",
+   "voice": "main",
+   "start": 853.51,
+   "end": 856.76,
+   "text": "France have got Italy running towards their own goal.",
+   "caption": "France have got Italy running towards their own goal.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l178",
+   "voice": "main",
+   "start": 857.06,
+   "end": 860.42,
+   "text": "Too close to Grosso, and he does not need asking twice.",
+   "caption": "Too close to Grosso, and he does not need asking twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l179",
+   "voice": "main",
+   "start": 861.96,
+   "end": 864.65,
+   "text": "De Rossi comes short, lays it off to Pirlo.",
+   "caption": "De Rossi comes short, lays it off to Pirlo.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l180",
+   "voice": "main",
+   "start": 864.95,
+   "end": 866.83,
+   "text": "One pass too many from Italy.",
+   "caption": "One pass too many from Italy.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l181",
+   "voice": "second",
+   "start": 867.13,
+   "end": 869.93,
+   "text": "Whoever scores next may not have to score again.",
+   "caption": "Whoever scores next may not have to score again.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l182",
+   "voice": "main",
+   "start": 871.54,
+   "end": 874.05,
+   "text": "And France are three against three here.",
+   "caption": "And France are three against three here.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l183",
+   "voice": "main",
+   "start": 874.35,
+   "end": 877.26,
+   "text": "France want it too quickly, and it comes apart.",
+   "caption": "France want it too quickly, and it comes apart.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l184",
+   "voice": "second",
+   "start": 877.56,
+   "end": 880.87,
+   "text": "You can hear them breathing from up here. Well, almost.",
+   "caption": "You can hear them breathing from up here. Well, almost.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l185",
+   "voice": "main",
+   "start": 882.4,
+   "end": 886.1,
+   "text": "It is bouncing, it is awkward, but Toni has it under control.",
+   "caption": "It is bouncing, it is awkward, but Toni has it under control.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l186",
+   "voice": "main",
+   "start": 886.4,
+   "end": 889.48,
+   "text": "Straight to Diarra. He could not believe his luck.",
+   "caption": "Straight to Diarra. He could not believe his luck.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l187",
+   "voice": "second",
+   "start": 889.78,
+   "end": 892.64,
+   "text": "Nobody wants to be the man who makes the mistake.",
+   "caption": "Nobody wants to be the man who makes the mistake.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l188",
+   "voice": "main",
+   "start": 897.14,
+   "end": 899.93,
+   "text": "Yellow card for Makelele, number six, France.",
+   "caption": "Yellow card for Makelele, number six, France.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l189",
+   "voice": "main",
+   "start": 906.94,
+   "end": 911.95,
+   "text": "Italy have won this trophy three times before, most recently in nineteen eighty-two.",
+   "caption": "Italy have won this trophy three times before, most recently in nineteen eighty-two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l190",
+   "voice": "second",
+   "start": 914.53,
+   "end": 916.93,
+   "text": "You can feel it. One goal wins this now.",
+   "caption": "You can feel it. One goal wins this now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l191",
+   "voice": "main",
+   "start": 917.23,
+   "end": 920.99,
+   "text": "Iaquinta and Makelele both go, and Makelele comes out with it.",
+   "caption": "Iaquinta and Makelele both go, and Makelele comes out with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l192",
+   "voice": "main",
+   "start": 921.29,
+   "end": 923.97,
+   "text": "Iaquinta was there again. He is everywhere.",
+   "caption": "Iaquinta was there again. He is everywhere.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l193",
+   "voice": "main",
+   "start": 926.94,
+   "end": 930.13,
+   "text": "Zidane is holding his shoulder. He has fallen badly.",
+   "caption": "Zidane is holding his shoulder. He has fallen badly.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l194",
+   "voice": "second",
+   "start": 930.48,
+   "end": 935.56,
+   "text": "He is waving to the bench. Do not say that this is how it ends. No, he is staying on.",
+   "caption": "He is waving to the bench. Do not say that this is how it ends. No, he is staying on.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l195",
+   "voice": "main",
+   "start": 939.68,
+   "end": 942.02,
+   "text": "Toni checks back onto his other foot.",
+   "caption": "Toni checks back onto his other foot.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l196",
+   "voice": "main",
+   "start": 942.32,
+   "end": 945.11,
+   "text": "Abidal puts it out for a throw. Safety first.",
+   "caption": "Abidal puts it out for a throw. Safety first.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l197",
+   "voice": "second",
+   "start": 945.41,
+   "end": 949.41,
+   "text": "They are doubling up on Toni every time he gets it. That is respect.",
+   "caption": "They are doubling up on Toni every time he gets it. That is respect.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l198",
+   "voice": "main",
+   "start": 952.4,
+   "end": 955.94,
+   "text": "Diarra takes the throw himself, and gets it straight back.",
+   "caption": "Diarra takes the throw himself, and gets it straight back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l199",
+   "voice": "main",
+   "start": 956.24,
+   "end": 959.83,
+   "text": "Taken off him by Camoranesi, and France are caught upfield.",
+   "caption": "Taken off him by Camoranesi, and France are caught upfield.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l200",
+   "voice": "second",
+   "start": 960.13,
+   "end": 963.84,
+   "text": "Makelele is still running. I do not know where he gets it from.",
+   "caption": "Makelele is still running. I do not know where he gets it from.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l201",
+   "voice": "main",
+   "start": 965.81,
+   "end": 969.46,
+   "text": "Makelele tries to turn, and Iaquinta takes it away from him.",
+   "caption": "Makelele tries to turn, and Iaquinta takes it away from him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l202",
+   "voice": "main",
+   "start": 969.76,
+   "end": 973.01,
+   "text": "De Rossi looks up, and there is nobody in the middle.",
+   "caption": "De Rossi looks up, and there is nobody in the middle.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l203",
+   "voice": "second",
+   "start": 973.31,
+   "end": 977.48,
+   "text": "Thuram would rather be anywhere else than one against one with De Rossi.",
+   "caption": "Thuram would rather be anywhere else than one against one with De Rossi.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l204",
+   "voice": "main",
+   "start": 980.51,
+   "end": 982.96,
+   "text": "Thuram finds Makelele, between two men.",
+   "caption": "Thuram finds Makelele, between two men.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l205",
+   "voice": "main",
+   "start": 983.26,
+   "end": 985.95,
+   "text": "Malouda against Materazzi, one against one.",
+   "caption": "Malouda against Materazzi, one against one.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l206",
+   "voice": "main",
+   "start": 986.25,
+   "end": 989.67,
+   "text": "Materazzi stays on his feet, and that is why he wins it.",
+   "caption": "Materazzi stays on his feet, and that is why he wins it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l207",
+   "voice": "second",
+   "start": 991.17,
+   "end": 994.54,
+   "text": "Do you stick or do you twist? I would not like to choose.",
+   "caption": "Do you stick or do you twist? I would not like to choose.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l208",
+   "voice": "main",
+   "start": 997.24,
+   "end": 1001.4,
+   "text": "A change for Italy. Number seven, Del Piero, comes on for Camoranesi.",
+   "caption": "A change for Italy. Number seven, Del Piero, comes on for Camoranesi.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l209",
+   "voice": "second",
+   "start": 1006.94,
+   "end": 1011.22,
+   "text": "In the quarter-final it was Brazil, and France won it by one goal to nil.",
+   "caption": "In the quarter-final it was Brazil, and France won it by one goal to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l210",
+   "voice": "second",
+   "start": 1013.33,
+   "end": 1016.24,
+   "text": "Legs are heavy, and the pitch looks twice as big.",
+   "caption": "Legs are heavy, and the pitch looks twice as big.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l211",
+   "voice": "main",
+   "start": 1018.19,
+   "end": 1020.65,
+   "text": "Iaquinta picks up the pieces for Italy.",
+   "caption": "Iaquinta picks up the pieces for Italy.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l212",
+   "voice": "main",
+   "start": 1020.95,
+   "end": 1023.35,
+   "text": "Low into De Rossi, and he has company.",
+   "caption": "Low into De Rossi, and he has company.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l213",
+   "voice": "main",
+   "start": 1023.65,
+   "end": 1026.96,
+   "text": "Not quite the weight on it, and Abidal says thank you.",
+   "caption": "Not quite the weight on it, and Abidal says thank you.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l214",
+   "voice": "second",
+   "start": 1029.69,
+   "end": 1031.81,
+   "text": "Now the simple things get difficult.",
+   "caption": "Now the simple things get difficult.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l215",
+   "voice": "main",
+   "start": 1032.11,
+   "end": 1034.11,
+   "text": "Barthez rolls it out to Gallas.",
+   "caption": "Barthez rolls it out to Gallas.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l216",
+   "voice": "main",
+   "start": 1034.41,
+   "end": 1037.54,
+   "text": "He looks for Ribery. Ribery has gone the other way.",
+   "caption": "He looks for Ribery. Ribery has gone the other way.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l217",
+   "voice": "main",
+   "start": 1038.99,
+   "end": 1043.2,
+   "text": "Gattuso with his back to play. He turns, and he is away from Makelele.",
+   "caption": "Gattuso with his back to play. He turns, and he is away from Makelele.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l218",
+   "voice": "main",
+   "start": 1043.5,
+   "end": 1045.51,
+   "text": "Toni flicks it on for De Rossi.",
+   "caption": "Toni flicks it on for De Rossi.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l219",
+   "voice": "main",
+   "start": 1045.81,
+   "end": 1048.03,
+   "text": "And Makelele tracks back to win it.",
+   "caption": "And Makelele tracks back to win it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l220",
+   "voice": "second",
+   "start": 1051.05,
+   "end": 1054.87,
+   "text": "Henry has tried the outside. I think he will try the inside next.",
+   "caption": "Henry has tried the outside. I think he will try the inside next.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l221",
+   "voice": "main",
+   "start": 1057.24,
+   "end": 1061.06,
+   "text": "The whistle goes. Ninety minutes are up. France one, Italy one.",
+   "caption": "The whistle goes. Ninety minutes are up. France one, Italy one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l222",
+   "voice": "main",
+   "start": 1061.41,
+   "end": 1065.11,
+   "text": "One each after ninety minutes in Berlin. Thirty more to come.",
+   "caption": "One each after ninety minutes in Berlin. Thirty more to come.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l223",
+   "voice": "main",
+   "start": 1069.52,
+   "end": 1073.11,
+   "text": "Diarra goes himself, he has a lot of grass in front of him.",
+   "caption": "Diarra goes himself, he has a lot of grass in front of him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l224",
+   "voice": "main",
+   "start": 1073.41,
+   "end": 1075.7,
+   "text": "But Cannavaro reads it and steps in.",
+   "caption": "But Cannavaro reads it and steps in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l225",
+   "voice": "second",
+   "start": 1076.0,
+   "end": 1078.79,
+   "text": "You can see penalties from here, if you squint.",
+   "caption": "You can see penalties from here, if you squint.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l226",
+   "voice": "second",
+   "start": 1080.25,
+   "end": 1083.62,
+   "text": "Somebody on each side is already thinking about a penalty.",
+   "caption": "Somebody on each side is already thinking about a penalty.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l227",
+   "voice": "second",
+   "start": 1085.7,
+   "end": 1089.64,
+   "text": "You do not run to the ball in extra time. You hope it comes to you.",
+   "caption": "You do not run to the ball in extra time. You hope it comes to you.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l228",
+   "voice": "main",
+   "start": 1089.94,
+   "end": 1093.19,
+   "text": "Grosso steps in front of Zidane and takes it off him.",
+   "caption": "Grosso steps in front of Zidane and takes it off him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l229",
+   "voice": "main",
+   "start": 1093.49,
+   "end": 1096.45,
+   "text": "It bounces up off his shin, and Diarra is on it.",
+   "caption": "It bounces up off his shin, and Diarra is on it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l230",
+   "voice": "second",
+   "start": 1098.99,
+   "end": 1102.7,
+   "text": "The space is on the far side. France have not looked there yet.",
+   "caption": "The space is on the far side. France have not looked there yet.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l231",
+   "voice": "main",
+   "start": 1103.0,
+   "end": 1105.68,
    "text": "Abidal brings it out of defence for France.",
    "caption": "Abidal brings it out of defence for France.",
    "basis": "simulated"
   },
   {
-   "id": "l308",
+   "id": "l232",
    "voice": "main",
-   "start": 1328.62,
-   "end": 1331.59,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
+   "start": 1105.98,
+   "end": 1108.61,
+   "text": "Not this time. Iaquinta gets back in time.",
+   "caption": "Not this time. Iaquinta gets back in time.",
    "basis": "simulated"
   },
   {
-   "id": "l309",
+   "id": "l233",
+   "voice": "main",
+   "start": 1111.67,
+   "end": 1114.81,
+   "text": "A poor pass by France, and Iaquinta says thank you.",
+   "caption": "A poor pass by France, and Iaquinta says thank you.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l234",
+   "voice": "main",
+   "start": 1115.11,
+   "end": 1117.05,
+   "text": "Makelele nicks it off his toe.",
+   "caption": "Makelele nicks it off his toe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l235",
    "voice": "second",
-   "start": 1331.89,
-   "end": 1334.23,
-   "text": "You can hear every shout from the bench.",
-   "caption": "You can hear every shout from the bench.",
+   "start": 1117.35,
+   "end": 1121.07,
+   "text": "Toni and De Rossi understand each other. You cannot coach that.",
+   "caption": "Toni and De Rossi understand each other. You cannot coach that.",
    "basis": "opinion"
   },
   {
-   "id": "l310",
-   "voice": "main",
-   "start": 1336.23,
-   "end": 1338.91,
-   "text": "Loose ball, and it is Pirlo who gets there.",
-   "caption": "Loose ball, and it is Pirlo who gets there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l311",
-   "voice": "main",
-   "start": 1339.21,
-   "end": 1342.46,
-   "text": "Del Piero, still Del Piero, he will not let go of it.",
-   "caption": "Del Piero, still Del Piero, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l312",
-   "voice": "main",
-   "start": 1342.76,
-   "end": 1345.61,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l313",
+   "id": "l236",
    "voice": "second",
-   "start": 1345.91,
-   "end": 1350.03,
-   "text": "Buffon is shouting at his defenders. I think I know what he is saying.",
-   "caption": "Buffon is shouting at his defenders. I think I know what he is saying.",
+   "start": 1123.1,
+   "end": 1127.67,
+   "text": "When Makelele has it, everybody else starts to run. That tells you something.",
+   "caption": "When Makelele has it, everybody else starts to run. That tells you something.",
    "basis": "opinion"
   },
   {
-   "id": "l314",
+   "id": "l237",
    "voice": "second",
-   "start": 1352.27,
-   "end": 1355.81,
-   "text": "Elizondo has a word with both captains. Calm down, he says.",
-   "caption": "Elizondo has a word with both captains. Calm down, he says.",
+   "start": 1130.22,
+   "end": 1134.27,
+   "text": "You do not envy Elizondo. Every decision, half the ground disagrees.",
+   "caption": "You do not envy Elizondo. Every decision, half the ground disagrees.",
    "basis": "opinion"
   },
   {
-   "id": "l315",
+   "id": "l238",
    "voice": "main",
-   "start": 1363.17,
-   "end": 1370.29,
+   "start": 1136.76,
+   "end": 1140.35,
+   "text": "It began well for Italy. Ghana, beaten by two goals to nil.",
+   "caption": "It began well for Italy. Ghana, beaten by two goals to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l239",
+   "voice": "main",
+   "start": 1143.52,
+   "end": 1145.69,
+   "text": "Malouda spins away from Cannavaro.",
+   "caption": "Malouda spins away from Cannavaro.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l240",
+   "voice": "main",
+   "start": 1145.99,
+   "end": 1148.84,
+   "text": "Del Piero saw that coming from a long way off.",
+   "caption": "Del Piero saw that coming from a long way off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l241",
+   "voice": "second",
+   "start": 1149.14,
+   "end": 1152.11,
+   "text": "If you let Diarra turn, you are running backwards.",
+   "caption": "If you let Diarra turn, you are running backwards.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l242",
+   "voice": "main",
+   "start": 1154.64,
+   "end": 1156.41,
+   "text": "Ribery, he goes, he shoots!",
+   "caption": "Ribery, he goes, he shoots!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l243",
+   "voice": "main",
+   "start": 1156.76,
+   "end": 1157.68,
+   "text": "Inches wide!",
+   "caption": "Inches wide!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l244",
+   "voice": "second",
+   "start": 1161.19,
+   "end": 1164.51,
+   "text": "I like the look of Italy when they play it forward early.",
+   "caption": "I like the look of Italy when they play it forward early.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l245",
+   "voice": "main",
+   "start": 1167.06,
+   "end": 1171.11,
+   "text": "A change for France. Number twenty, Trezeguet, comes on for Ribery.",
+   "caption": "A change for France. Number twenty, Trezeguet, comes on for Ribery.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l246",
+   "voice": "main",
+   "start": 1174.39,
+   "end": 1177.3,
+   "text": "Zambrotta takes it down on his thigh. No panic.",
+   "caption": "Zambrotta takes it down on his thigh. No panic.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l247",
+   "voice": "main",
+   "start": 1177.6,
+   "end": 1180.5,
+   "text": "Smothered. Diarra and Gallas, one on each side.",
+   "caption": "Smothered. Diarra and Gallas, one on each side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l248",
+   "voice": "second",
+   "start": 1180.8,
+   "end": 1184.34,
+   "text": "Socks down, shirts out. That is what extra time looks like.",
+   "caption": "Socks down, shirts out. That is what extra time looks like.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l249",
+   "voice": "second",
+   "start": 1186.08,
+   "end": 1189.4,
+   "text": "This is not about tactics any more. This is about heart.",
+   "caption": "This is not about tactics any more. This is about heart.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l250",
+   "voice": "main",
+   "start": 1191.15,
+   "end": 1194.4,
+   "text": "Henry stops, and starts, and he is half a yard clear.",
+   "caption": "Henry stops, and starts, and he is half a yard clear.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l251",
+   "voice": "main",
+   "start": 1194.7,
+   "end": 1197.61,
+   "text": "Zambrotta leaves a leg there, just long enough.",
+   "caption": "Zambrotta leaves a leg there, just long enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l252",
+   "voice": "second",
+   "start": 1197.91,
+   "end": 1201.9,
+   "text": "Zidane has his goal, and he is playing like a man who wants another.",
+   "caption": "Zidane has his goal, and he is playing like a man who wants another.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l253",
+   "voice": "main",
+   "start": 1203.73,
+   "end": 1206.41,
+   "text": "Sagnol crosses, Zidane is free! The header!",
+   "caption": "Sagnol crosses, Zidane is free! The header!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l254",
+   "voice": "main",
+   "start": 1206.76,
+   "end": 1209.5,
+   "text": "Buffon! What a save! One hand, over the bar!",
+   "caption": "Buffon! What a save! One hand, over the bar!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l255",
+   "voice": "second",
+   "start": 1209.85,
+   "end": 1214.19,
+   "text": "That was the ending. That was the perfect ending, and Buffon has said no.",
+   "caption": "That was the ending. That was the perfect ending, and Buffon has said no.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l256",
+   "voice": "main",
+   "start": 1217.06,
+   "end": 1221.73,
+   "text": "They change ends. No rest now, just a drink and a word. France one, Italy one.",
+   "caption": "They change ends. No rest now, just a drink and a word. France one, Italy one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l257",
+   "voice": "second",
+   "start": 1225.58,
+   "end": 1227.98,
+   "text": "Whoever has something left will win this.",
+   "caption": "Whoever has something left will win this.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l258",
+   "voice": "main",
+   "start": 1229.77,
+   "end": 1233.13,
+   "text": "Henry chases it back to Buffon, who plays it round him.",
+   "caption": "Henry chases it back to Buffon, who plays it round him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l259",
+   "voice": "main",
+   "start": 1233.43,
+   "end": 1236.29,
+   "text": "Turned away by Sagnol, and France can breathe.",
+   "caption": "Turned away by Sagnol, and France can breathe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l260",
+   "voice": "second",
+   "start": 1236.59,
+   "end": 1238.36,
+   "text": "Every sprint costs double now.",
+   "caption": "Every sprint costs double now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l261",
+   "voice": "second",
+   "start": 1242.38,
+   "end": 1247.07,
+   "text": "Portugal were the last team to try to stop France. They lost by one goal to nil.",
+   "caption": "Portugal were the last team to try to stop France. They lost by one goal to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l262",
+   "voice": "main",
+   "start": 1248.98,
+   "end": 1252.86,
+   "text": "A change for France. Number eleven, Wiltord, comes on for Henry.",
+   "caption": "A change for France. Number eleven, Wiltord, comes on for Henry.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l263",
+   "voice": "second",
+   "start": 1255.26,
+   "end": 1257.83,
+   "text": "At this stage every leg on that pitch hurts.",
+   "caption": "At this stage every leg on that pitch hurts.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l264",
+   "voice": "main",
+   "start": 1258.13,
+   "end": 1260.7,
+   "text": "Thuram, on the ball, inside his own half.",
+   "caption": "Thuram, on the ball, inside his own half.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l265",
+   "voice": "main",
+   "start": 1261.0,
+   "end": 1264.59,
+   "text": "Good covering by Del Piero. That could have been a problem.",
+   "caption": "Good covering by Del Piero. That could have been a problem.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l266",
+   "voice": "second",
+   "start": 1267.3,
+   "end": 1271.24,
+   "text": "Marcello Lippi has one pair of eyes, and eleven men to worry about.",
+   "caption": "Marcello Lippi has one pair of eyes, and eleven men to worry about.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l267",
+   "voice": "main",
+   "start": 1272.38,
+   "end": 1276.26,
+   "text": "Something has happened off the ball. Materazzi is on the ground.",
+   "caption": "Something has happened off the ball. Materazzi is on the ground.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l268",
+   "voice": "second",
+   "start": 1276.61,
+   "end": 1282.66,
+   "text": "Oh no. Zidane has put his head into his chest. Words were said, and he turned round, and he did that.",
+   "caption": "Oh no. Zidane has put his head into his chest. Words were said, and he turned round, and he did that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l269",
+   "voice": "main",
+   "start": 1283.01,
+   "end": 1290.23,
+   "text": "It is a red card. Zinedine Zidane walks off, past the World Cup, down the tunnel. That is the last we will ever see of him.",
+   "caption": "It is a red card. Zinedine Zidane walks off, past the World Cup, down the tunnel. That is the last we will ever see of him.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l270",
+   "voice": "main",
+   "start": 1291.38,
+   "end": 1296.39,
+   "text": "The referee reaches for his pocket. It is yellow, for Malouda, number seven, France.",
+   "caption": "The referee reaches for his pocket. It is yellow, for Malouda, number seven, France.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l271",
+   "voice": "second",
+   "start": 1299.62,
+   "end": 1302.94,
+   "text": "Italy play as if they have all afternoon to find the gap.",
+   "caption": "Italy play as if they have all afternoon to find the gap.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l272",
+   "voice": "main",
+   "start": 1303.24,
+   "end": 1306.03,
+   "text": "Loose ball, and it is Gattuso who gets there.",
+   "caption": "Loose ball, and it is Gattuso who gets there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l273",
+   "voice": "main",
+   "start": 1306.33,
+   "end": 1308.84,
+   "text": "France win it, and now it is their turn.",
+   "caption": "France win it, and now it is their turn.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l274",
+   "voice": "second",
+   "start": 1311.08,
+   "end": 1313.36,
+   "text": "Some of them are running on memory now.",
+   "caption": "Some of them are running on memory now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l275",
+   "voice": "second",
+   "start": 1315.25,
+   "end": 1318.39,
+   "text": "I think Wiltord is one good touch away from something.",
+   "caption": "I think Wiltord is one good touch away from something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l276",
+   "voice": "main",
+   "start": 1318.69,
+   "end": 1321.09,
+   "text": "A simple ball from Abidal into Diarra.",
+   "caption": "A simple ball from Abidal into Diarra.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l277",
+   "voice": "main",
+   "start": 1321.39,
+   "end": 1323.73,
+   "text": "Gattuso slides across and pinches it.",
+   "caption": "Gattuso slides across and pinches it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l278",
+   "voice": "second",
+   "start": 1325.93,
+   "end": 1328.79,
+   "text": "Gallas against Toni. I could watch that all day.",
+   "caption": "Gallas against Toni. I could watch that all day.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l279",
+   "voice": "main",
+   "start": 1329.09,
+   "end": 1331.37,
+   "text": "Zambrotta heads it down to Iaquinta.",
+   "caption": "Zambrotta heads it down to Iaquinta.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l280",
+   "voice": "main",
+   "start": 1331.67,
+   "end": 1334.3,
+   "text": "France mop it up, and Gallas walks it out.",
+   "caption": "France mop it up, and Gallas walks it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l281",
+   "voice": "main",
+   "start": 1336.69,
+   "end": 1339.37,
+   "text": "It is with Makelele, over on the left side.",
+   "caption": "It is with Makelele, over on the left side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l282",
+   "voice": "main",
+   "start": 1339.67,
+   "end": 1342.69,
+   "text": "Malouda drops off the front, and Diarra sees him.",
+   "caption": "Malouda drops off the front, and Diarra sees him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l283",
+   "voice": "main",
+   "start": 1342.99,
+   "end": 1346.92,
+   "text": "Materazzi sticks to him like chewing gum, and wins it in the end.",
+   "caption": "Materazzi sticks to him like chewing gum, and wins it in the end.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l284",
+   "voice": "main",
+   "start": 1348.94,
+   "end": 1351.91,
+   "text": "Iaquinta turns on the ball, that is nicely done.",
+   "caption": "Iaquinta turns on the ball, that is nicely done.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l285",
+   "voice": "main",
+   "start": 1352.21,
+   "end": 1355.17,
+   "text": "Toni takes three men with him, and still has it.",
+   "caption": "Toni takes three men with him, and still has it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l286",
+   "voice": "main",
+   "start": 1355.47,
+   "end": 1358.33,
+   "text": "Thuram slides, and he takes the ball, cleanly.",
+   "caption": "Thuram slides, and he takes the ball, cleanly.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l287",
+   "voice": "main",
+   "start": 1360.12,
+   "end": 1362.91,
+   "text": "Quick feet from Malouda, he skips past Pirlo.",
+   "caption": "Quick feet from Malouda, he skips past Pirlo.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l288",
+   "voice": "main",
+   "start": 1363.21,
+   "end": 1365.1,
+   "text": "Wiltord against two. Two win.",
+   "caption": "Wiltord against two. Two win.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l289",
+   "voice": "second",
+   "start": 1365.4,
+   "end": 1369.52,
+   "text": "Pirlo is walking a thin line there. One bad step and Makelele is gone.",
+   "caption": "Pirlo is walking a thin line there. One bad step and Makelele is gone.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l290",
+   "voice": "main",
+   "start": 1373.18,
+   "end": 1380.29,
    "text": "It is over after one hundred and twenty minutes, and it is still level. France one, Italy one. We are going to penalties.",
    "caption": "It is over after one hundred and twenty minutes, and it is still level. France one, Italy one. We are going to penalties.",
    "basis": "sourced"
   },
   {
-   "id": "l316",
+   "id": "l291",
    "voice": "second",
-   "start": 1370.64,
-   "end": 1376.52,
+   "start": 1380.64,
+   "end": 1386.52,
    "text": "Five each. No defenders, no team-mates, nobody to pass to. Just you, the ball and the goalkeeper.",
    "caption": "Five each. No defenders, no team-mates, nobody to pass to. Just you, the ball and the goalkeeper.",
    "basis": "opinion"
   },
   {
-   "id": "l317",
+   "id": "l292",
    "voice": "main",
-   "start": 1377.67,
-   "end": 1380.86,
+   "start": 1387.67,
+   "end": 1390.86,
    "text": "Italy first. Pirlo is first. It is a very long walk.",
    "caption": "Italy first. Pirlo is first. It is a very long walk.",
    "basis": "sourced"
   },
   {
-   "id": "l318",
+   "id": "l293",
    "voice": "main",
-   "start": 1382.46,
-   "end": 1383.32,
+   "start": 1392.46,
+   "end": 1393.33,
    "text": "In it goes!",
    "caption": "In it goes!",
    "basis": "sourced"
   },
   {
-   "id": "l319",
+   "id": "l294",
    "voice": "main",
-   "start": 1383.67,
-   "end": 1385.16,
+   "start": 1393.68,
+   "end": 1395.17,
    "text": "France nil, Italy one.",
    "caption": "France nil, Italy one.",
    "basis": "sourced"
   },
   {
-   "id": "l320",
+   "id": "l295",
    "voice": "main",
-   "start": 1386.31,
-   "end": 1389.45,
+   "start": 1396.32,
+   "end": 1399.46,
    "text": "France. Wiltord puts the ball down, and steps back.",
    "caption": "France. Wiltord puts the ball down, and steps back.",
    "basis": "sourced"
   },
   {
-   "id": "l321",
+   "id": "l296",
    "voice": "main",
-   "start": 1391.05,
-   "end": 1392.77,
+   "start": 1401.06,
+   "end": 1402.77,
    "text": "In! He makes it look easy!",
    "caption": "In! He makes it look easy!",
    "basis": "sourced"
   },
   {
-   "id": "l322",
+   "id": "l297",
    "voice": "main",
-   "start": 1393.12,
-   "end": 1393.87,
+   "start": 1403.12,
+   "end": 1403.87,
    "text": "One each.",
    "caption": "One each.",
    "basis": "sourced"
   },
   {
-   "id": "l323",
+   "id": "l298",
    "voice": "main",
-   "start": 1395.02,
-   "end": 1397.87,
+   "start": 1405.02,
+   "end": 1407.88,
    "text": "Italy. Materazzi is next. Listen to the noise.",
    "caption": "Italy. Materazzi is next. Listen to the noise.",
    "basis": "sourced"
   },
   {
-   "id": "l324",
+   "id": "l299",
    "voice": "main",
-   "start": 1399.47,
-   "end": 1400.68,
-   "text": "Yes! Straight in!",
-   "caption": "Yes! Straight in!",
+   "start": 1409.48,
+   "end": 1410.57,
+   "text": "Yes! He scores!",
+   "caption": "Yes! He scores!",
    "basis": "sourced"
   },
   {
-   "id": "l325",
+   "id": "l300",
    "voice": "main",
-   "start": 1401.03,
-   "end": 1402.52,
+   "start": 1410.92,
+   "end": 1412.41,
    "text": "France one, Italy two.",
    "caption": "France one, Italy two.",
    "basis": "sourced"
   },
   {
-   "id": "l326",
+   "id": "l301",
    "voice": "main",
-   "start": 1403.67,
-   "end": 1405.95,
+   "start": 1413.56,
+   "end": 1415.84,
    "text": "France. Trezeguet. Everything stops.",
    "caption": "France. Trezeguet. Everything stops.",
    "basis": "sourced"
   },
   {
-   "id": "l327",
+   "id": "l302",
    "voice": "main",
-   "start": 1407.55,
-   "end": 1409.32,
+   "start": 1417.44,
+   "end": 1419.22,
    "text": "Off the bar! He has missed!",
    "caption": "Off the bar! He has missed!",
    "basis": "sourced"
   },
   {
-   "id": "l328",
+   "id": "l303",
    "voice": "second",
-   "start": 1409.67,
-   "end": 1414.93,
+   "start": 1419.57,
+   "end": 1424.82,
    "text": "Onto the bar, down, and out! The same bar that helped Zidane, and this time it says no.",
    "caption": "Onto the bar, down, and out! The same bar that helped Zidane, and this time it says no.",
    "basis": "opinion"
   },
   {
-   "id": "l329",
+   "id": "l304",
    "voice": "main",
-   "start": 1415.28,
-   "end": 1416.77,
+   "start": 1425.17,
+   "end": 1426.66,
    "text": "France one, Italy two.",
    "caption": "France one, Italy two.",
    "basis": "sourced"
   },
   {
-   "id": "l330",
+   "id": "l305",
    "voice": "main",
-   "start": 1417.92,
-   "end": 1421.45,
-   "text": "Italy. It is De Rossi. He does not look at the goalkeeper.",
-   "caption": "Italy. It is De Rossi. He does not look at the goalkeeper.",
+   "start": 1427.81,
+   "end": 1431.57,
+   "text": "Italy. It is De Rossi. The whole ground is holding its breath.",
+   "caption": "Italy. It is De Rossi. The whole ground is holding its breath.",
    "basis": "sourced"
   },
   {
-   "id": "l331",
+   "id": "l306",
    "voice": "main",
-   "start": 1423.05,
-   "end": 1424.2,
+   "start": 1433.17,
+   "end": 1434.32,
    "text": "He puts it away!",
    "caption": "He puts it away!",
    "basis": "sourced"
   },
   {
-   "id": "l332",
+   "id": "l307",
    "voice": "main",
-   "start": 1424.55,
-   "end": 1426.15,
+   "start": 1434.67,
+   "end": 1436.27,
    "text": "France one, Italy three.",
    "caption": "France one, Italy three.",
    "basis": "sourced"
   },
   {
-   "id": "l333",
+   "id": "l308",
    "voice": "main",
-   "start": 1427.3,
-   "end": 1429.53,
-   "text": "France. Abidal takes a deep breath.",
-   "caption": "France. Abidal takes a deep breath.",
+   "start": 1437.42,
+   "end": 1440.33,
+   "text": "France. Abidal next. No hiding place out there.",
+   "caption": "France. Abidal next. No hiding place out there.",
    "basis": "sourced"
   },
   {
-   "id": "l334",
+   "id": "l309",
    "voice": "main",
-   "start": 1431.13,
-   "end": 1433.19,
-   "text": "He scores, and he hardly smiles!",
-   "caption": "He scores, and he hardly smiles!",
+   "start": 1441.93,
+   "end": 1443.14,
+   "text": "It is in the net!",
+   "caption": "It is in the net!",
    "basis": "sourced"
   },
   {
-   "id": "l335",
+   "id": "l310",
    "voice": "main",
-   "start": 1433.54,
-   "end": 1435.14,
+   "start": 1443.49,
+   "end": 1445.09,
    "text": "France two, Italy three.",
    "caption": "France two, Italy three.",
    "basis": "sourced"
   },
   {
-   "id": "l336",
+   "id": "l311",
    "voice": "main",
-   "start": 1436.29,
-   "end": 1437.72,
+   "start": 1446.24,
+   "end": 1447.67,
    "text": "Italy. Now Del Piero.",
    "caption": "Italy. Now Del Piero.",
    "basis": "sourced"
   },
   {
-   "id": "l337",
+   "id": "l312",
    "voice": "main",
-   "start": 1439.32,
-   "end": 1441.04,
+   "start": 1449.27,
+   "end": 1450.99,
    "text": "Scores! No doubt about it!",
    "caption": "Scores! No doubt about it!",
    "basis": "sourced"
   },
   {
-   "id": "l338",
+   "id": "l313",
    "voice": "main",
-   "start": 1441.39,
-   "end": 1442.94,
+   "start": 1451.34,
+   "end": 1452.89,
    "text": "France two, Italy four.",
    "caption": "France two, Italy four.",
    "basis": "sourced"
   },
   {
-   "id": "l339",
+   "id": "l314",
    "voice": "main",
-   "start": 1444.09,
-   "end": 1446.6,
+   "start": 1454.04,
+   "end": 1456.55,
    "text": "France. Here is Sagnol, number nineteen.",
    "caption": "France. Here is Sagnol, number nineteen.",
    "basis": "sourced"
   },
   {
-   "id": "l340",
+   "id": "l315",
    "voice": "main",
-   "start": 1448.2,
-   "end": 1450.43,
-   "text": "Goal! The goalkeeper had no chance!",
-   "caption": "Goal! The goalkeeper had no chance!",
+   "start": 1458.15,
+   "end": 1459.58,
+   "text": "Goal! Another one in!",
+   "caption": "Goal! Another one in!",
    "basis": "sourced"
   },
   {
-   "id": "l341",
+   "id": "l316",
    "voice": "main",
-   "start": 1450.78,
-   "end": 1452.44,
+   "start": 1459.93,
+   "end": 1461.59,
    "text": "France three, Italy four.",
    "caption": "France three, Italy four.",
    "basis": "sourced"
   },
   {
-   "id": "l342",
+   "id": "l317",
    "voice": "main",
-   "start": 1453.59,
-   "end": 1456.33,
+   "start": 1462.74,
+   "end": 1465.48,
    "text": "Italy. The next man is Grosso, number three.",
    "caption": "Italy. The next man is Grosso, number three.",
    "basis": "sourced"
   },
   {
-   "id": "l343",
+   "id": "l318",
    "voice": "main",
-   "start": 1457.93,
-   "end": 1461.18,
+   "start": 1467.08,
+   "end": 1470.33,
    "text": "He scores! Italy have won the World Cup on penalties!",
    "caption": "He scores! Italy have won the World Cup on penalties!",
    "basis": "sourced"
   },
   {
-   "id": "l344",
+   "id": "l319",
    "voice": "second",
-   "start": 1461.53,
-   "end": 1465.98,
+   "start": 1470.68,
+   "end": 1475.13,
    "text": "Not a star, not a striker. A left back. And he has just won the World Cup.",
    "caption": "Not a star, not a striker. A left back. And he has just won the World Cup.",
    "basis": "opinion"
   },
   {
-   "id": "l345",
+   "id": "l320",
    "voice": "main",
-   "start": 1466.33,
-   "end": 1471.74,
+   "start": 1475.48,
+   "end": 1480.89,
    "text": "Italy are champions of the world for the fourth time. Every one of their penalties went in.",
    "caption": "Italy are champions of the world for the fourth time. Every one of their penalties went in.",
    "basis": "sourced"
   },
   {
-   "id": "l346",
+   "id": "l321",
    "voice": "second",
-   "start": 1472.09,
-   "end": 1474.6,
+   "start": 1481.24,
+   "end": 1483.75,
    "text": "And France will always wonder. So will he.",
    "caption": "And France will always wonder. So will he.",
    "basis": "opinion"
   },
   {
-   "id": "l347",
+   "id": "l322",
    "voice": "main",
-   "start": 1475.75,
-   "end": 1477.75,
+   "start": 1484.9,
+   "end": 1486.91,
    "text": "The French goal. Zidane, seven.",
    "caption": "The French goal. Zidane, seven.",
    "basis": "sourced"
   },
   {
-   "id": "l348",
+   "id": "l323",
    "voice": "main",
-   "start": 1478.1,
-   "end": 1480.5,
+   "start": 1487.26,
+   "end": 1489.65,
    "text": "The Italian goal. Materazzi, nineteen.",
    "caption": "The Italian goal. Materazzi, nineteen.",
    "basis": "sourced"
   },
   {
-   "id": "l349",
+   "id": "l324",
    "voice": "main",
-   "start": 1480.85,
-   "end": 1484.33,
+   "start": 1490.0,
+   "end": 1493.48,
    "text": "In the referee's notebook, four yellow cards and one red.",
    "caption": "In the referee's notebook, four yellow cards and one red.",
    "basis": "sourced"
   },
   {
-   "id": "l350",
+   "id": "l325",
    "voice": "main",
-   "start": 1484.68,
-   "end": 1489.29,
+   "start": 1493.83,
+   "end": 1498.44,
    "text": "Marcello Lippi is the coach of the champions, and Cannavaro is their captain.",
    "caption": "Marcello Lippi is the coach of the champions, and Cannavaro is their captain.",
    "basis": "sourced"
   },
   {
-   "id": "l351",
+   "id": "l326",
    "voice": "second",
-   "start": 1489.64,
-   "end": 1498.04,
-   "text": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
+   "start": 1498.79,
+   "end": 1505.82,
+   "text": "The moments that matter are the ones that happened. The passing that joins them up is imagined, one stick man at a time.",
+   "caption": "The moments that matter are the ones that happened. The passing that joins them up is imagined, one stick man at a time.",
    "basis": "sourced"
   },
   {
-   "id": "l352",
+   "id": "l327",
    "voice": "main",
-   "start": 1498.39,
-   "end": 1504.99,
-   "text": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
-   "caption": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
+   "start": 1506.17,
+   "end": 1510.45,
+   "text": "Twenty-three title matches, twenty-three stories. Choose your next one.",
+   "caption": "Twenty-three title matches, twenty-three stories. Choose your next one.",
    "basis": "opinion"
   }
  ]

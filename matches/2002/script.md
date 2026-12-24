@@ -1,6 +1,6 @@
 # Brazil vs Germany: Ronaldo Against Oliver Kahn | World Cup Final 2002
 
-Video 18:15 · International Stadium Yokohama, Yokohama, Japan · 2002-06-30 · kick-off 20:00 · referee Pierluigi Collina (Italy)
+Video 18:20 · International Stadium Yokohama, Yokohama, Japan · 2002-06-30 · kick-off 20:00 · referee Pierluigi Collina (Italy)
 
 Thumbnail text: **RONALDO v KAHN**
 
@@ -11,255 +11,229 @@ Voice 1 = main commentary, voice 2 = second voice. (~) = simulated linking play,
 `00:01` **1** Brazil and Germany. Between them, seven World Cups. And they have never met at one until tonight.  
 `00:07` **2** Four years ago Ronaldo sleepwalked through a final. Since then, two terrible knee injuries. People said he was finished.  
 `00:14` **1** Welcome to Yokohama, Japan, and to the International Stadium Yokohama. It is Sunday, the thirtieth of June, two thousand and two.  
-`00:22` **1** Kick-off is at eight in the evening, local time. The official attendance is sixty-nine thousand and twenty-nine.  
-`00:29` **2** Floodlights, very humid, and a little rain in the air.  
-`00:33` **1** Germany have lost Michael Ballack to suspension. But they have Oliver Kahn, and he has let in one goal in the whole tournament.  
-`00:40` **1** Brazil against Germany. Let us meet the teams.  
-`00:44` **1** Brazil first. The coach is Luiz Felipe Scolari.  
-`00:47` **1** In goal, number one, Marcos.  
-`00:49` **1** In defence, three, Lucio. Five, Edmilson. Four, Roque Junior.  
-`00:53` **1** In midfield, two, the captain, Cafu. Fifteen, Kleberson. Eight, Gilberto Silva. Six, Roberto Carlos.  
-`00:59` **1** Ahead of them, eleven, Ronaldinho. Ten, Rivaldo.  
-`01:03` **1** And up front, nine, Ronaldo.  
-`01:05` **2** So that is a three four two one for Brazil.  
-`01:08` **1** Germany, coached by Rudi Voller.  
-`01:10` **1** In goal, number one, the captain, Kahn.  
-`01:13` **1** In defence, two, Linke. Five, Ramelow. Twenty-one, Metzelder.  
-`01:17` **1** In midfield, twenty-two, Frings. Sixteen, Jeremies. Eight, Hamann. Nineteen, Schneider. Seventeen, Bode.  
-`01:23` **1** Up front, seven, Neuville. Eleven, Klose.  
-`01:26` **1** The referee is Pierluigi Collina, from Italy.  
-`01:29` **1** The captains shake hands, the whistle goes to his lips, and here we go.  
+`00:22` **1** This stadium opened four years ago, and no stadium in Japan has more seats.  
+`00:27` **1** Kick-off is at eight in the evening, local time. The official attendance is sixty-nine thousand and twenty-nine.  
+`00:34` **2** Floodlights, very humid, and a little rain in the air.  
+`00:37` **1** Germany have lost Michael Ballack to suspension. But they have Oliver Kahn, and he has let in one goal in the whole tournament.  
+`00:45` **1** Brazil against Germany. Let us meet the teams.  
+`00:48` **1** Brazil first. The coach is Luiz Felipe Scolari.  
+`00:52` **1** In goal, number one, Marcos.  
+`00:54` **1** In defence, three, Lucio. Five, Edmilson. Four, Roque Junior.  
+`00:58` **1** In midfield, two, the captain, Cafu. Fifteen, Kleberson. Eight, Gilberto Silva. Six, Roberto Carlos.  
+`01:04` **1** Ahead of them, eleven, Ronaldinho. Ten, Rivaldo.  
+`01:07` **1** And up front, nine, Ronaldo.  
+`01:10` **2** So that is a three four two one for Brazil.  
+`01:12` **1** Germany, coached by Rudi Voller.  
+`01:15` **1** In goal, number one, the captain, Kahn.  
+`01:18` **1** In defence, two, Linke. Five, Ramelow. Twenty-one, Metzelder.  
+`01:22` **1** In midfield, twenty-two, Frings. Sixteen, Jeremies. Eight, Hamann. Nineteen, Schneider. Seventeen, Bode.  
+`01:28` **1** Up front, seven, Neuville. Eleven, Klose.  
+`01:31` **1** Brazil are in yellow shirts.  
+`01:33` **1** Germany are in white shirts.  
+`01:36` **1** The referee is Pierluigi Collina, from Italy.  
+`01:39` **1** The captains shake hands, the whistle goes to his lips, and here we go.  
 
 ## First half
 
-`01:38` **1** (~) Marcos rolls it out to Roque Junior.  
-`01:40` **1** (~) Gilberto Silva floats one forward.  
-`01:43` **1** (~) But Linke reads it and steps in.  
-`01:48` **1** (~) Hamann and Schneider, the two of them, passing it round Cafu.  
-`01:52` **1** (~) The pass is behind him, and the move breaks down.  
-`01:55` **2** Every tackle gets a cheer now.  
-`01:59` **2** That is good covering. One goes, one stays.  
-`02:04` **1** (~) A throw-in to Brazil, taken quickly by Edmilson.  
-`02:07` **1** (~) Kleberson plays it round the corner to Rivaldo.  
-`02:11` **1** (~) Frings was there again. He is everywhere.  
-`02:16` **1** (~) Linke carries it over the halfway line, and nobody stops him.  
-`02:20` **1** (~) Klose checks back onto his other foot.  
-`02:22` **1** (~) Lucio stays on his feet, and that is why he wins it.  
-`02:26` **2** The International Stadium Yokohama. If you play here on a day like this, you tell your grandchildren.  
-`02:35` **1** The referee reaches for his pocket. It is yellow, for Roque Junior, number four, Brazil.  
-`02:44` **2** What a night for it.  
-`02:47` **2** You learn a lot about a player when he does not have the ball. Look at Schneider working.  
-`02:54` **1** (~) Brazil start again from the back, with Roque Junior.  
-`02:58` **1** (~) Ball over the top for Ronaldo.  
-`03:00` **1** (~) Germany have everybody back. There is no way in.  
-`03:05` **1** Klose goes into the book. Yellow card, number eleven, Germany.  
-`03:13` **1** (~) Kahn goes long this time, looking for Neuville.  
-`03:16` **1** (~) Schneider to Hamann, and out to the wing.  
-`03:19` **1** (~) Good idea. The pass was not as good as the idea.  
-`03:22` **2** The floodlights, the noise, the colour. This is why you play.  
-`03:29` **2** Clever. He used his body before he used his foot.  
-`03:35` **1** Ronaldo has six goals already in this tournament, and a haircut that nobody can explain.  
-`03:44` **2** They are doubling up on Rivaldo every time he gets it. That is respect.  
-`03:49` **1** (~) Edmilson plays it short to Kleberson.  
-`03:52` **1** (~) And Metzelder says no thanks, and thumps it upfield.  
-`03:56` **2** There is a long way to go, and you can see that nobody wants to rush.  
-`04:01` **1** (~) Gilberto Silva gives it away, straight to Bode.  
-`04:04` **1** (~) Edmilson is strong, and he shepherds it out.  
-`04:09` **1** (~) Quick feet from Ronaldinho, he skips past Frings.  
-`04:13` **1** (~) Three passes, four passes, and Brazil are moving up.  
-`04:16` **1** (~) He waits too long, and Ramelow closes the door.  
-`04:21` **2** It is still finely balanced.  
-`04:23` **1** (~) Germany have it, and Jeremies wants it to feet.  
-`04:27` **1** (~) Too long. That runs through to the goalkeeper.  
-`04:32` **1** Ronaldinho finds Ronaldo! One on one with Kahn!  
-`04:35` **1** Wide, with the outside of his left foot.  
-`04:38` **2** The first test, and Kahn did not even have to move.  
-`04:45` **1** (~) Edmilson steps in front of Neuville and takes it off him.  
-`04:49` **1** (~) Cafu looks for the gap. Is there one?  
-`04:52` **1** (~) Out for a throw.  
-`04:55` **1** (~) Frings turns on the ball, that is nicely done.  
-`04:58` **1** (~) Cut out by Edmilson, who has had a very tidy game so far.  
-`05:02` **2** I like how Jeremies always knows where he is going before the ball arrives.  
-`05:08` **2** Neither side has really taken hold of it.  
-`05:10` **1** (~) Brazil win it in midfield, Roberto Carlos with a good strong tackle.  
-`05:15` **1** (~) Ramelow heads it away.  
-`05:19` **1** (~) A simple ball from Ramelow into Schneider.  
-`05:22` **1** (~) Klose down the line now, at full pace.  
-`05:25` **1** (~) Brazil win it, and now it is their turn.  
-`05:28` **2** Gilberto Silva is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.  
-`05:35` **2** Simple football is the hardest football. Roberto Carlos makes it look easy.  
-`05:40` **1** (~) Gilberto Silva asks for it, and Edmilson gives it to him.  
-`05:44` **1** (~) Hamann nicks it off his toe.  
-`05:48` **1** (~) Now Germany build, through Schneider.  
-`05:51` **1** (~) Now the pace goes up. Schneider, Klose, Schneider again.  
-`05:54` **1** (~) A yard too heavy, and the chance to attack is gone.  
-`05:58` **2** It is a chess match at the moment. Everyone is waiting for somebody to move.  
-`06:05` **1** (~) Brazil on the ball. Kleberson is the one who makes them tick.  
-`06:09` **1** (~) A clever little pass inside, and Ronaldinho is moving.  
-`06:12` **1** (~) Metzelder slides, and he takes the ball, cleanly.  
-`06:18` **1** (~) Neuville and Klose, side by side, both asking for it.  
-`06:22` **1** (~) One-two between Jeremies and Neuville.  
-`06:24` **1** (~) He cannot find a way through, and Germany turn round and start again.  
-`06:33` **1** Ronaldinho again, Ronaldo again!  
-`06:35` **1** Kahn smothers it.  
-`06:39` **1** (~) Edmilson chests it down and plays it simple.  
-`06:42` **1** (~) It is cleared, but only as far as the halfway line.  
-`06:46` **2** Luiz Felipe Scolari has picked this team to attack. So attack.  
-`06:51` **1** (~) Schneider, number nineteen, wants it, and he gets it.  
-`06:55` **1** (~) He runs into a crowd of Brazilian shirts.  
-`06:58` **2** Neuville keeps drifting inside. That leaves the whole wing open.  
-`07:05` **1** (~) Lucio to Edmilson, no hurry at all.  
-`07:07` **1** (~) He is crowded out. Three of them round him.  
-`07:10` **2** There is a little bit of needle between Rivaldo and Metzelder. Nothing serious. Yet.  
-`07:18` **2** You want Klose running at people, not standing with his back to goal.  
-`07:22` **1** (~) A long throw from Kahn, and Jeremies is on to it.  
-`07:26` **1** (~) That is over-hit, and he puts up a hand to say sorry.  
-`07:31` **2** Rudi Voller will be happy with that shape. It is exactly what he wanted.  
-`07:37` **1** (~) Lucio, on the ball, inside his own half.  
-`07:40` **1** (~) It comes to nothing, but you can feel them growing.  
-`07:44` **2** Linke against Ronaldo. I could watch that all day.  
-`07:48` **1** (~) Bode picks it up in the centre circle.  
-`07:51` **1** (~) The defenders squeeze up, and there is nowhere to go.  
-`07:55` **2** Ronaldinho is on his own up there. He looks lonely.  
-`07:59` **1** (~) Brazil keep it. Roque Junior, Kleberson, back to Roque Junior.  
-`08:04` **1** (~) Ronaldinho drifts inside and nobody goes with him.  
-`08:07` **1** (~) Linke gets a foot in. Good defending.  
-`08:10` **2** Germany are happy to sit and wait. It takes patience to break that down.  
-`08:16` **1** (~) On the ball now, Ramelow, number five, in no hurry.  
-`08:19` **1** (~) Klose takes on Roque Junior.  
-`08:21` **1** (~) And Gilberto Silva tracks back to win it.  
-`08:24` **2** You do not envy Collina today. Every decision, half the ground hates him.  
-`08:33` **1** Kleberson shoots!  
-`08:35` **1** Just wide.  
-`08:38` **2** Ramelow has read everything so far. It is like he has seen the script.  
-`08:45` **2** Watch the space behind Metzelder. That is where I would play it.  
-`08:52` **1** Kleberson again, from a long way out!  
-`08:55` **1** It has hit the bar! Kahn was beaten!  
-`09:00` **2** Germany do not mind this at all.  
-`09:04` **2** Rivaldo is not getting much service. He may have to come and find it.  
-`09:12` **1** Roberto Carlos, it breaks to Ronaldo!  
-`09:15` **1** Kahn, with an outstretched leg!  
-`09:17` **2** Three times now, and the goalkeeper has not been beaten. What a duel.  
-`09:25` **1** The whistle goes for half-time. Brazil nil, Germany nil.  
-`09:29` **2** No goals, but Germany have been much better than people expected.  
-`09:34` **1** The teams are back out. Second half.  
+`01:46` **1** (~) Cafu takes it from Edmilson, and off they go.  
+`01:49` **1** (~) And that is the end of that. Metzelder, up and away.  
+`01:53` **2** In the seat of Rudi Voller, I would be quite pleased with that shape.  
+`01:59` **2** Germany go left, right, left, like a man looking for his keys.  
+`02:05` **1** (~) A long throw from Kahn, and Jeremies is on to it.  
+`02:09` **1** (~) Not this time. Kleberson gets back in time.  
+`02:12` **2** There is nothing like a big match under the lights.  
+`02:17` **1** (~) Brazil start again from the back, with Edmilson.  
+`02:21` **1** (~) Brazil want it too quickly, and it comes apart.  
+`02:24` **2** They talk about forwards all week. It is the German midfield doing the work.  
+`02:31` **2** Germany play as if they have all afternoon to find the gap.  
+`02:37` **2** Klose likes it to his feet. Give it to him to his feet.  
+`02:44` **1** Yellow card for Roque Junior, number four, Brazil.  
+`02:50` **1** (~) Metzelder looks up, and he has options.  
+`02:52` **1** (~) Germany have five men forward now.  
+`02:55` **1** (~) He looks for Neuville. Neuville has gone the other way.  
+`03:01` **1** (~) It breaks to Roberto Carlos, and he is off.  
+`03:04` **1** (~) Wide now, to Rivaldo, and he has got room.  
+`03:07` **1** (~) Not quite the weight on it, and Metzelder says thank you.  
+`03:14` **1** Yellow card for Klose, number eleven, Germany.  
+`03:24` **2** There is a running track between the crowd and the pitch. You have to shout a little louder here.  
+`03:34` **2** When Jeremies has it, everybody else starts to run. That tells you something.  
+`03:44` **1** Ronaldo has six goals already in this tournament, and a haircut that nobody can explain.  
+`03:53` **2** Cafu is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.  
+`03:58` **1** (~) Linke stretches, reaches it, and keeps it in.  
+`04:01` **1** (~) Well held up by Roque Junior, until his friends arrive.  
+`04:07` **2** The floodlights, the noise, the colour. This is why you play.  
+`04:13` **1** (~) Gilberto Silva bends one round the corner, into the path of Ronaldo.  
+`04:17` **1** (~) Frings throws a leg at it, and that is enough.  
+`04:20` **2** Ronaldinho wants to test Ramelow early. I would do the same.  
+`04:26` **2** What a night for it.  
+`04:28` **1** (~) Roberto Carlos gives it away, straight to Frings.  
+`04:31` **1** (~) It fizzles out, and Germany have to come back for it.  
+`04:41` **1** Ronaldinho finds Ronaldo! One on one with Kahn!  
+`04:44` **1** Wide, with the outside of his left foot.  
+`04:47` **2** The first test, and Kahn did not even have to move.  
+`04:54` **2** Brazil have started on the front foot.  
+`04:56` **1** (~) A flat pass from Lucio, straight through to Cafu.  
+`05:00` **1** (~) That is gone. Ronaldo throws his arms up, he wanted it sooner.  
+`05:04` **1** In the quarter-final it was England, and Brazil won it by two goals to one.  
+`05:11` **2** Brazil defend as if every ball is the last one.  
+`05:15` **1** (~) Neuville rolls his foot over it, and Edmilson does not bite.  
+`05:19` **1** (~) Turned away by Edmilson, and Brazil can breathe.  
+`05:23` **2** They are going to have to go round Brazil, because they are not going through them.  
+`05:29` **1** (~) Brazil, patient. Edmilson to Marcos, and out again to Roque Junior.  
+`05:33` **1** (~) Ronaldo drags Metzelder out of position, and there is a hole there now.  
+`05:38` **1** (~) Schneider saw that coming from a long way off.  
+`05:41` **2** Schneider and Gilberto Silva have run past each other about a hundred times now.  
+`05:48` **1** (~) Hamann calls for it early, and Metzelder listens.  
+`05:52` **1** (~) Klose drops off the front, and Schneider sees him.  
+`05:55` **1** (~) Roberto Carlos, toe first, and away.  
+`05:58` **2** Rudi Voller has one pair of eyes, and eleven men to worry about.  
+`06:04` **1** (~) Edmilson drives it along the ground to Rivaldo.  
+`06:08` **1** (~) Roberto Carlos clips it up to the head of Rivaldo.  
+`06:11` **1** (~) Rivaldo is on his own in there, and three German shirts come away with it.  
+`06:17` **2** You learn a lot about a player when he does not have the ball. Look at Kleberson working.  
+`06:24` **2** Germany opened this tournament with a win over Saudi Arabia, by eight goals to nil.  
+`06:33` **2** Germany are passing it well, but they are passing it in front of Brazil, not behind them.  
+`06:42` **1** Ronaldinho again, Ronaldo again!  
+`06:44` **1** Kahn smothers it.  
+`06:49` **1** (~) Linke goes past Ronaldinho as if he is not there.  
+`06:52` **1** (~) Klose checks back onto his other foot.  
+`06:55` **1** (~) And it will not come down for Neuville. Roque Junior heads it clear.  
+`07:02` **1** (~) Ronaldinho turns Ramelow one way, and goes the other.  
+`07:05` **1** (~) Ramelow sticks to him like chewing gum, and wins it in the end.  
+`07:09` **2** Ronaldo is playing on the shoulder of Ramelow. Any slip, and he is in.  
+`07:16` **2** Metzelder has a lovely left foot, or a very lucky one.  
+`07:21` **1** (~) Bode asks for it, and Metzelder gives it to him.  
+`07:25` **1** (~) Edmilson stays on his feet, and that is why he wins it.  
+`07:28` **2** Neuville and Klose understand each other. You cannot coach that.  
+`07:34` **2** Ronaldo is pulling them all over the place, and somebody should use it.  
+`07:42` **1** (~) Brazil keep it. Lucio, Cafu, back to Lucio.  
+`07:45` **1** (~) Germany shut the gate, with Schneider the last man through it.  
+`07:49` **2** Lucio is a good size for this kind of match.  
+`07:53` **2** Klose just needs one to drop for him.  
+`07:57` **2** Germany have found a rhythm here.  
+`08:02` **1** (~) And there is Klose, number eleven, on the move.  
+`08:05` **1** (~) And Lucio waits, waits, and takes it from him.  
+`08:08` **2** Collina has the best view in the ground, and the hardest job.  
+`08:14` **2** Roberto Carlos does not run much. He does not have to.  
+`08:17` **1** (~) Marcos goes long this time, looking for Rivaldo.  
+`08:21` **1** (~) It is a yard behind Rivaldo, and he has to stop.  
+`08:24` **1** Neither of these two has lost a match at this tournament. After today, that changes for one of them.  
+`08:33` **2** Bode saw it. Good players see it. The very good ones play it.  
+`08:43` **1** Kleberson shoots!  
+`08:44` **1** Just wide.  
+`08:49` **1** (~) A clever little pass inside, and Klose is moving.  
+`08:52` **1** (~) Kleberson arrives like a train, and he gets the ball.  
+`08:55` **2** You see how Klose looks over his shoulder? He knows where Edmilson is, all the time.  
+`09:02` **1** Kleberson again, from a long way out!  
+`09:04` **1** It has hit the bar! Kahn was beaten!  
+`09:10` **2** You do not stop Ronaldo with one man. You slow him down with one man, and stop him with two.  
+`09:22` **1** Roberto Carlos, it breaks to Ronaldo!  
+`09:24` **1** Kahn, with an outstretched leg!  
+`09:27` **2** Three times now, and the goalkeeper has not been beaten. What a duel.  
+`09:35` **1** They go in for the break. Brazil nil, Germany nil.  
+`09:38` **2** No goals, but Germany have been much better than people expected.  
+`09:43` **1** Out they come, and the ball is rolling again.  
 
 ## Second half
 
-`09:40` **1** (~) Here come Brazil. Kleberson leads them out.  
-`09:43` **1** (~) Wide now, to Rivaldo, and he has got room.  
-`09:46` **1** (~) Not this time. Hamann gets back in time.  
-`09:55` **1** A German corner, Jeremies heads it!  
-`09:57` **1** Edmilson gets his boot in the way!  
-`10:03` **1** (~) Loose ball, and it is Bode who gets there.  
-`10:06` **1** (~) Klose comes short, lays it off to Jeremies.  
-`10:09` **1** (~) The ball skids away from him and out of play.  
-`10:13` **1** Free kick, Neuville, a very long way out, he hits it hard!  
-`10:17` **1** Marcos gets a touch! It is onto the post!  
-`10:20` **2** Nobody talks about that save. They should.  
-`10:26` **1** (~) Cafu drops deep to collect it.  
-`10:28` **1** (~) Kleberson drives forward with it.  
-`10:31` **1** (~) Metzelder stays on his feet, and that is why he wins it.  
-`10:36` **2** Schneider has hardly wasted a ball.  
-`10:45` **1** Gilberto Silva, a free header!  
-`10:47` **1** Kahn again!  
-`10:52` **1** (~) Back to Bode, and he tries the other side.  
-`10:55` **1** (~) And there is Klose, number eleven, on the move.  
-`10:58` **1** (~) The pass is behind him, and the move breaks down.  
-`11:04` **1** (~) Lucio heads it down to Kleberson.  
-`11:07` **1** (~) Ronaldinho spins away from Linke.  
-`11:09` **1** (~) Germany have everybody back. There is no way in.  
-`11:13` **2** I would try one from distance, just to make the goalkeeper think.  
-`11:18` **1** (~) Bode switches it, all the way across the pitch.  
-`11:21` **1** (~) A lovely touch from Klose, and he is facing goal.  
-`11:25` **1** (~) But Edmilson reads it and steps in.  
-`11:29` **1** (~) Marcos takes his time, then finds Roque Junior.  
-`11:32` **1** (~) Ronaldinho holds it up, waits for help.  
-`11:35` **1** (~) Linke is strong, and he shepherds it out.  
-`11:38` **2** Somebody in that defence has done his homework on Ronaldinho.  
-`11:44` **1** (~) Frings goes himself, he has a lot of grass in front of him.  
-`11:48` **1** (~) He slides it into Neuville, between the lines.  
-`11:51` **1** (~) Good idea. The pass was not as good as the idea.  
-`11:55` **1** (~) Won back by Roberto Carlos, and Brazil can go again.  
-`11:59` **1** (~) Out for a throw.  
-`12:00` **2** It is a game of small spaces now.  
-`12:05` **1** (~) Metzelder brings it out of defence for Germany.  
-`12:08` **1** (~) Cut out by Lucio, who has had a very tidy game so far.  
-`12:12` **2** It is all very neat. Now somebody has to be brave.  
-`12:17` **1** (~) Lucio looks up, and he has options.  
-`12:19` **1** (~) Ronaldo pulls out to the left, and Metzelder has to follow.  
-`12:23` **1** (~) And Metzelder says no thanks, and thumps it upfield.  
-`12:28` **1** (~) Germany start again from the back, with Metzelder.  
-`12:32` **1** (~) Jeremies, still Jeremies, he will not let go of it.  
-`12:35` **1** (~) Too long. That runs through to the goalkeeper.  
-`12:38` **2** Nobody wants to make the first mistake.  
-`12:43` **1** (~) Roque Junior carries it over the halfway line, and nobody stops him.  
-`12:47` **1** (~) It comes to Rivaldo, number ten, and he has a man to beat.  
-`12:51` **1** (~) Ramelow heads it away.  
-`12:53` **2** Brazil have found a rhythm here.  
-`12:56` **2** They need one pass, just one, between those two defenders.  
-`13:02` **1** (~) Roberto Carlos gives it away, straight to Schneider.  
-`13:06` **1** (~) He finds Neuville, with his back to goal.  
-`13:09` **1** (~) Roberto Carlos nicks it off his toe.  
-`13:14` **1** Ronaldo robs Hamann! To Rivaldo, he shoots!  
-`13:18` **1** Kahn has dropped it! Ronaldo! Ronaldo scores!  
-`13:21` **2** The best goalkeeper in the world, one mistake in a month, and look who was waiting.  
-`13:26` **1** And the smile is back.  
-`13:28` **1** Ronaldo, number nine, in the sixty-seventh minute. Brazil one, Germany nil.  
-`13:33` **2** He never stops moving. He shoots with his eyes first, sees the ball come loose, and he is there.  
-`13:42` **2** Brazil have the goal, and now they can wait and hit on the break.  
-`13:46` **1** (~) A simple ball from Edmilson into Gilberto Silva.  
-`13:49` **1** (~) Metzelder slides, and he takes the ball, cleanly.  
-`13:54` **1** (~) Bode turns on the ball, that is nicely done.  
-`13:57` **1** (~) Schneider floats one forward.  
-`13:59` **1** (~) Brazil win it, and now it is their turn.  
-`14:02` **2** Germany are running out of time, and they know it.  
-`14:06` **2** Germany have to throw bodies forward. What have they got to lose?  
-`14:10` **1** (~) Marcos rolls it out to Lucio.  
-`14:12` **1** (~) He waits too long, and Metzelder closes the door.  
-`14:17` **1** (~) Kahn goes long this time, looking for Neuville.  
-`14:20` **1** (~) Three passes, four passes, and Germany are moving up.  
-`14:24` **1** (~) He runs into a crowd of Brazilian shirts.  
-`14:28` **1** A change for Germany. Number twenty, Bierhoff, comes on for Klose.  
-`14:35` **1** (~) Roque Junior chests it down and plays it simple.  
-`14:38` **1** (~) Kleberson plays it round the corner to Ronaldo.  
-`14:42` **1** (~) He is crowded out. Three of them round him.  
-`14:45` **2** The clock is the best defender Brazil have got.  
-`14:50` **2** Brazil are in no hurry over anything now.  
-`14:58` **1** A change for Germany. Number fourteen, Asamoah, comes on for Jeremies.  
-`15:05` **2** That is a tired pass. They all count, though, tired or not.  
-`15:13` **1** Kleberson, along the right, plays it in low. Rivaldo leaves it!  
-`15:18` **1** Ronaldo! In the corner! Two nil! That is the World Cup!  
-`15:21` **2** Rivaldo never touched it, and that was the best thing anyone did all night. Everybody followed him, and nobody followed Ronaldo.  
-`15:29` **1** Ronaldo, number nine, in the seventy-ninth minute. Brazil two, Germany nil.  
-`15:34` **2** One touch to take it out of his feet, and he passes it into the corner. No backlift at all.  
-`15:43` **1** (~) Neuville checks back onto his other foot.  
-`15:46` **1** (~) Neuville drifts inside and nobody goes with him.  
-`15:50` **1** (~) A yard too heavy, and the chance to attack is gone.  
-`15:55` **1** (~) Edmilson to Lucio, no hurry at all.  
-`15:57` **1** (~) It is cleared, but only as far as the halfway line.  
-`16:01` **2** Every clearance gets a roar from the Brazilian fans.  
-`16:08` **1** A change for Germany. Number six, Ziege, comes on for Bode.  
-`16:18` **1** A change for Brazil. Number nineteen, Juninho, comes on for Ronaldinho.  
-`16:25` **1** (~) Asamoah and Frings, the two of them, passing it round Cafu.  
-`16:29` **1** (~) He cannot find a way through, and Germany turn round and start again.  
-`16:33` **2** The first pass forward is always the hardest one.  
-`16:39` **2** They are only one mistake away from a real chance.  
-`16:42` **1** (~) A throw-in to Brazil, taken quickly by Lucio.  
-`16:45` **1** (~) Ziege was there again. He is everywhere.  
-`16:51` **1** (~) Germany win it in midfield, Asamoah with a good strong tackle.  
-`16:55` **1** (~) Hamann looks for the gap. Is there one?  
-`16:57` **1** (~) That is over-hit, and he puts up a hand to say sorry.  
-`17:08` **1** A change for Brazil. Number seventeen, Denilson, comes on for Ronaldo.  
-`17:15` **1** (~) Cafu to Roberto Carlos, and out to the wing.  
-`17:18` **1** (~) Now the pace goes up. Cafu, Rivaldo, Cafu again.  
-`17:21` **1** (~) It comes to nothing, but you can feel them growing.  
-`17:28` **1** The referee looks at his watch. He blows!  
-`17:31` **1** Brazil are champions of the world, for the fifth time!  
-`17:34` **2** Nobody else has five.  
-`17:36` **1** Eight goals in the tournament. Two in the final. Four years after Paris, Ronaldo has his World Cup.  
-`17:43` **1** The Brazilian goals. Ronaldo, sixty-seven. Ronaldo, seventy-nine.  
-`17:47` **1** In the referee's notebook, two yellow cards and no red.  
-`17:51` **1** Luiz Felipe Scolari is the coach of the champions, and Cafu is their captain.  
-`17:56` **2** The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.  
-`18:05` **1** There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.  
+`09:49` **1** (~) Rivaldo and Linke have been doing this dance for a while.  
+`09:53` **1** (~) Linke keeps showing him the outside, and in the end there is no pitch left.  
+`09:58` **2** The distances are too big. Cafu and Rivaldo are in different postcodes.  
+`10:04` **1** A German corner, Jeremies heads it!  
+`10:07` **1** Edmilson gets his boot in the way!  
+`10:12` **2** Lucio against Neuville. I could watch that all day.  
+`10:17` **2** Good players make time. Hamann has made himself a whole second.  
+`10:23` **1** Free kick, Neuville, a very long way out, he hits it hard!  
+`10:27` **1** Marcos gets a touch! It is onto the post!  
+`10:30` **2** Nobody talks about that save. They should.  
+`10:36` **2** When Germany lose it, count how many run back. That is the real test.  
+`10:40` **1** (~) Schneider speeds it all up.  
+`10:43` **1** (~) Edmilson gets up early, and gets it away.  
+`10:47` **2** If you let Roberto Carlos turn, you are running backwards.  
+`10:54` **1** Gilberto Silva, a free header!  
+`10:57` **1** Kahn again!  
+`11:00` **2** A match like this one, Collina needs good legs and a thick skin.  
+`11:06` **2** Germany have left one side open, and I am not sure they know.  
+`11:17` **2** To get here, Germany had to go past South Korea. They did it by one goal to nil.  
+`11:25` **1** (~) Ronaldinho wants it in behind. Gilberto Silva gives it to him in front.  
+`11:30` **1** (~) Linke slides, and he takes the ball, cleanly.  
+`11:33` **2** Gilberto Silva is pointing where he wants it. He is the boss in there.  
+`11:40` **1** (~) Germany work it out from the left, Ramelow to Jeremies.  
+`11:44` **1** (~) Neuville drifts inside and nobody goes with him.  
+`11:47` **1** (~) Neuville looks up, and there is nobody in the middle.  
+`11:53` **1** (~) Ronaldinho takes it on the half turn.  
+`11:56` **1** (~) Ronaldinho against two. Two win.  
+`11:58` **2** Metzelder plays with his head. It saves his legs.  
+`12:04` **2** Watch Klose when he does not have it. He never stops moving.  
+`12:11` **2** Simple football is the hardest football. Schneider makes it look easy.  
+`12:17` **1** It began well for Brazil. Turkey, beaten by two goals to one.  
+`12:23` **1** (~) Neuville pins Edmilson, and waits for the ball.  
+`12:26` **1** (~) Cut out by Edmilson, who has had a very tidy game so far.  
+`12:30` **2** Gilberto Silva is walking a thin line there. One bad step and Hamann is gone.  
+`12:36` **1** (~) Give and go. Cafu gives, Rivaldo goes.  
+`12:39` **1** (~) He tries to walk it through Linke. You do not walk it through Linke.  
+`12:43` **2** Neuville is on his own up there. He looks lonely.  
+`12:49` **2** It is funny, everybody watches the ball. Watch Bode instead.  
+`12:55` **1** (~) One-two between Bode and Neuville.  
+`12:58` **1** (~) Roberto Carlos blocks the pass, and it spins away to nobody.  
+`13:02` **2** Roque Junior has kept Neuville quiet up to now. That is not easy.  
+`13:08` **1** (~) Won back by Roberto Carlos, and Brazil can go again.  
+`13:11` **1** (~) Schneider intercepts, and now Brazil have to run the other way.  
+`13:15` **2** Germany do not mind this at all.  
+`13:24` **1** Ronaldo robs Hamann! To Rivaldo, he shoots!  
+`13:27` **1** Kahn has dropped it! Ronaldo! Ronaldo scores!  
+`13:30` **2** The best goalkeeper in the world, one mistake in a month, and look who was waiting.  
+`13:36` **1** And the smile is back.  
+`13:37` **1** Ronaldo, number nine, in the sixty-seventh minute. Brazil one, Germany nil.  
+`13:42` **2** He never stops moving. He shoots with his eyes first, sees the ball come loose, and he is there.  
+`13:51` **2** Brazil have the goal, and now they can wait and hit on the break.  
+`13:57` **2** In the quarter-final it was the United States, and Germany won it by one goal to nil.  
+`14:06` **1** (~) Germany break up the play, and it is Hamann who comes out with the ball.  
+`14:10` **1** (~) Brazil mop it up, and Roque Junior walks it out.  
+`14:13` **2** Roque Junior has his sleeves up. Nothing is going past him if he can help it.  
+`14:20` **1** (~) Roque Junior takes a touch and has a look around.  
+`14:23` **1** (~) Ronaldo and Rivaldo, side by side, both asking for it.  
+`14:27` **1** (~) It is a little bit in front of Ronaldo, and a little bit is enough.  
+`14:31` **2** One ball into the box, that is all it takes to change this.  
+`14:37` **1** A change for Germany. Number twenty, Bierhoff, comes on for Klose.  
+`14:45` **2** Brazil are dropping deeper and deeper. That is always a risk.  
+`14:49` **1** (~) A header from Ramelow, and it drops for Hamann.  
+`14:52` **1** (~) That is where Bierhoff wanted it a second ago.  
+`14:56` **2** Give Ronaldo half a yard, and you know what happens. We have seen it.  
+`15:01` **1** (~) Roque Junior, a few steps forward, and a few more.  
+`15:04` **1** (~) Schneider nicks it off his toe.  
+`15:07` **1** A change for Germany. Number fourteen, Asamoah, comes on for Jeremies.  
+`15:14` **2** Linke is playing as a forward now. Why not?  
+`15:23` **1** Kleberson, along the right, plays it in low. Rivaldo leaves it!  
+`15:27` **1** Ronaldo! In the corner! Two nil! That is the World Cup!  
+`15:31` **2** Rivaldo never touched it, and that was the best thing anyone did all night. Everybody followed him, and nobody followed Ronaldo.  
+`15:39` **1** Ronaldo, number nine, in the seventy-ninth minute. Brazil two, Germany nil.  
+`15:44` **2** One touch to take it out of his feet, and he passes it into the corner. No backlift at all.  
+`15:50` **1** To get here, Brazil had to go past Turkey. They did it by one goal to nil.  
+`15:58` **1** (~) A dummy from Hamann, and Roberto Carlos goes the wrong way.  
+`16:02` **1** (~) Neuville and Bierhoff go for the same ball, and neither of them gets it.  
+`16:07` **2** Germany have to answer. Not in one minute, but they have to answer.  
+`16:17` **1** A change for Germany. Number six, Ziege, comes on for Bode.  
+`16:27` **1** A change for Brazil. Number nineteen, Juninho, comes on for Ronaldinho.  
+`16:34` **1** (~) Gilberto Silva slows it all down.  
+`16:37` **1** (~) Gilberto Silva carries it at Schneider, straight at him.  
+`16:40` **1** (~) Ramelow gets his body in the way, and that is that.  
+`16:44` **2** The Brazilian fans are looking at their watches more than the pitch.  
+`16:50` **2** Germany need something special, and they need it soon.  
+`16:56` **1** (~) Asamoah switches it, all the way across the pitch.  
+`17:00` **1** (~) Neuville slips just as he goes to cross it, and Brazil are out of trouble.  
+`17:04` **2** Get it into Bierhoff, and get people around him.  
+`17:09` **2** Germany need two. So they need one very quickly.  
+`17:17` **1** A change for Brazil. Number seventeen, Denilson, comes on for Ronaldo.  
+`17:26` **2** Brazil are in no hurry over anything now.  
+`17:28` **1** (~) Roque Junior chests it down and plays it simple.  
+`17:32` **1** (~) And Ramelow says no thanks, and thumps it upfield.  
+`17:37` **1** He puts the whistle to his mouth. It is finished!  
+`17:40` **1** Brazil are champions of the world, for the fifth time!  
+`17:44` **2** Nobody else has five.  
+`17:46` **1** Eight goals in the tournament. Two in the final. Four years after Paris, Ronaldo has his World Cup.  
+`17:53` **1** The Brazilian goals. Ronaldo, sixty-seven. Ronaldo, seventy-nine.  
+`17:57` **1** In the referee's notebook, two yellow cards and no red.  
+`18:01` **1** Luiz Felipe Scolari is the coach of the champions, and Cafu is their captain.  
+`18:06` **2** A word about how we do this. The big moments follow the record of the match. The play that links them is our own.  
+`18:13` **1** That was one of twenty-three. Which one shall we play next?  

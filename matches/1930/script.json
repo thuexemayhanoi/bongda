@@ -4,7 +4,7 @@
  "description": "Argentina against Uruguay, Estadio Centenario, Montevideo, Uruguay, 30 July 1930. The whole final, minute by minute, played by stick figures.\nGoals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.",
  "fictional": false,
  "year": 1930,
- "length_s": 1080.1,
+ "length_s": 1082.8,
  "teams": [
   "Argentina",
   "Uruguay"
@@ -13,6 +13,17 @@
   "date": "1930-07-30",
   "kick_off": "15:30?",
   "venue": "Estadio Centenario",
+  "stadium": {
+   "name": "Estadio Centenario",
+   "city": "Montevideo",
+   "country": "Uruguay",
+   "opened": 1930,
+   "architects": "Juan Antonio Scasso",
+   "capacity": null,
+   "running_track": false,
+   "roof": "none; tall memorial tower on one side",
+   "source": "https://en.wikipedia.org/wiki/Estadio_Centenario"
+  },
   "city": "Montevideo",
   "country": "Uruguay",
   "attendance": 68346,
@@ -36,29 +47,35 @@
  "periods": [
   {
    "name": "first half",
-   "start": 99.18,
-   "end": 549.18,
+   "start": 104.2,
+   "end": 554.2,
    "clock_from": 0,
    "clock_to": 45
   },
   {
    "name": "second half",
-   "start": 566.71,
-   "end": 1028.05,
+   "start": 571.73,
+   "end": 1032.19,
    "clock_from": 45,
    "clock_to": 90
   }
  ],
  "events": [
   {
-   "t": 139.18,
-   "clock_t": 139.18,
+   "t": 144.2,
+   "clock_t": 144.2,
    "type": "background",
    "minute": "4"
   },
   {
-   "t": 219.18,
-   "clock_t": 219.18,
+   "t": 204.2,
+   "clock_t": 204.2,
+   "type": "background",
+   "minute": "10"
+  },
+  {
+   "t": 224.2,
+   "clock_t": 224.2,
    "type": "goal",
    "minute": "12",
    "team": "URU",
@@ -75,8 +92,8 @@
    }
   },
   {
-   "t": 299.18,
-   "clock_t": 299.18,
+   "t": 304.2,
+   "clock_t": 304.2,
    "type": "goal",
    "minute": "20",
    "team": "ARG",
@@ -93,14 +110,20 @@
    }
   },
   {
-   "t": 369.18,
-   "clock_t": 369.18,
+   "t": 354.2,
+   "clock_t": 354.2,
+   "type": "background",
+   "minute": "25"
+  },
+  {
+   "t": 374.2,
+   "clock_t": 374.2,
    "type": "background",
    "minute": "27"
   },
   {
-   "t": 469.18,
-   "clock_t": 469.18,
+   "t": 474.2,
+   "clock_t": 474.2,
    "type": "goal",
    "minute": "37",
    "team": "ARG",
@@ -117,14 +140,26 @@
    }
   },
   {
-   "t": 616.71,
-   "clock_t": 616.71,
+   "t": 499.53,
+   "clock_t": 494.2,
+   "type": "background",
+   "minute": "39"
+  },
+  {
+   "t": 621.73,
+   "clock_t": 621.73,
    "type": "background",
    "minute": "50"
   },
   {
-   "t": 686.71,
-   "clock_t": 686.71,
+   "t": 641.73,
+   "clock_t": 641.73,
+   "type": "background",
+   "minute": "52"
+  },
+  {
+   "t": 691.73,
+   "clock_t": 691.73,
    "type": "goal",
    "minute": "57",
    "team": "URU",
@@ -141,14 +176,20 @@
    }
   },
   {
-   "t": 736.71,
-   "clock_t": 736.71,
+   "t": 741.73,
+   "clock_t": 741.73,
    "type": "background",
    "minute": "62"
   },
   {
-   "t": 796.71,
-   "clock_t": 796.71,
+   "t": 771.73,
+   "clock_t": 771.73,
+   "type": "background",
+   "minute": "65"
+  },
+  {
+   "t": 801.73,
+   "clock_t": 801.73,
    "type": "goal",
    "minute": "68",
    "team": "URU",
@@ -165,14 +206,20 @@
    }
   },
   {
-   "t": 886.71,
-   "clock_t": 886.71,
+   "t": 891.73,
+   "clock_t": 891.73,
    "type": "background",
    "minute": "77"
   },
   {
-   "t": 1006.71,
-   "clock_t": 1006.71,
+   "t": 911.73,
+   "clock_t": 911.73,
+   "type": "background",
+   "minute": "79"
+  },
+  {
+   "t": 1011.73,
+   "clock_t": 1011.73,
    "type": "goal",
    "minute": "89",
    "team": "URU",
@@ -221,277 +268,277 @@
    "id": "l004",
    "voice": "main",
    "start": 20.07,
-   "end": 26.38,
+   "end": 24.74,
+   "text": "The name, Centenario, marks one hundred years of Uruguay's first constitution.",
+   "caption": "The name, Centenario, marks one hundred years of Uruguay's first constitution.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l005",
+   "voice": "main",
+   "start": 25.09,
+   "end": 31.41,
    "text": "We kick off in the afternoon. The official attendance is sixty-eight thousand, three hundred and forty-six.",
    "caption": "We kick off in the afternoon. The official attendance is sixty-eight thousand, three hundred and forty-six.",
    "basis": "sourced"
   },
   {
-   "id": "l005",
+   "id": "l006",
    "voice": "second",
-   "start": 26.73,
-   "end": 31.48,
+   "start": 31.76,
+   "end": 36.5,
    "text": "It is daylight, it is winter in this part of the world, and the place is packed.",
    "caption": "It is daylight, it is winter in this part of the world, and the place is packed.",
    "basis": "sourced"
   },
   {
-   "id": "l006",
+   "id": "l007",
    "voice": "main",
-   "start": 31.83,
-   "end": 38.94,
+   "start": 36.85,
+   "end": 43.96,
    "text": "Both sides want to use their own. So here is the compromise: Argentina's ball in the first half, Uruguay's in the second.",
    "caption": "Both sides want to use their own. So here is the compromise: Argentina's ball in the first half, Uruguay's in the second.",
    "basis": "sourced"
   },
   {
-   "id": "l007",
+   "id": "l008",
    "voice": "main",
-   "start": 39.29,
-   "end": 42.31,
+   "start": 44.31,
+   "end": 47.33,
    "text": "Argentina against Uruguay. Let us meet the teams.",
    "caption": "Argentina against Uruguay. Let us meet the teams.",
    "basis": "sourced"
   },
   {
-   "id": "l008",
+   "id": "l009",
    "voice": "main",
-   "start": 42.66,
-   "end": 46.82,
+   "start": 47.68,
+   "end": 51.84,
    "text": "Argentina first, coached by Francisco Olazar and Juan Jose Tramutola.",
    "caption": "Argentina first, coached by Francisco Olazar and Juan Jose Tramutola.",
    "basis": "sourced"
   },
   {
-   "id": "l009",
+   "id": "l010",
    "voice": "second",
-   "start": 47.17,
-   "end": 51.97,
+   "start": 52.19,
+   "end": 56.99,
    "text": "And there are no numbers on the shirts yet, so you will have to know your players.",
    "caption": "And there are no numbers on the shirts yet, so you will have to know your players.",
    "basis": "sourced"
   },
   {
-   "id": "l010",
+   "id": "l011",
    "voice": "main",
-   "start": 52.32,
-   "end": 53.53,
+   "start": 57.34,
+   "end": 58.55,
    "text": "In goal, Botasso.",
    "caption": "In goal, Botasso.",
    "basis": "sourced"
   },
   {
-   "id": "l011",
+   "id": "l012",
    "voice": "main",
-   "start": 53.88,
-   "end": 56.39,
+   "start": 58.9,
+   "end": 61.41,
    "text": "In defence, Della Torre and Paternoster.",
    "caption": "In defence, Della Torre and Paternoster.",
    "basis": "sourced"
   },
   {
-   "id": "l012",
+   "id": "l013",
    "voice": "main",
-   "start": 56.74,
-   "end": 59.54,
+   "start": 61.76,
+   "end": 64.56,
    "text": "In midfield, Juan Evaristo, Monti and Suarez.",
    "caption": "In midfield, Juan Evaristo, Monti and Suarez.",
    "basis": "sourced"
   },
   {
-   "id": "l013",
+   "id": "l014",
    "voice": "main",
-   "start": 59.89,
-   "end": 64.67,
+   "start": 64.91,
+   "end": 69.69,
    "text": "Up front, Peucelle, Varallo, Stabile, Ferreira, the captain, and Mario Evaristo.",
    "caption": "Up front, Peucelle, Varallo, Stabile, Ferreira, the captain, and Mario Evaristo.",
    "basis": "sourced"
   },
   {
-   "id": "l014",
+   "id": "l015",
    "voice": "second",
-   "start": 65.02,
-   "end": 67.48,
+   "start": 70.04,
+   "end": 72.5,
    "text": "So that is a two three five for Argentina.",
    "caption": "So that is a two three five for Argentina.",
    "basis": "sourced"
   },
   {
-   "id": "l015",
+   "id": "l016",
    "voice": "main",
-   "start": 67.83,
-   "end": 70.11,
+   "start": 72.85,
+   "end": 75.13,
    "text": "Uruguay, coached by Alberto Suppici.",
    "caption": "Uruguay, coached by Alberto Suppici.",
    "basis": "sourced"
   },
   {
-   "id": "l016",
+   "id": "l017",
    "voice": "main",
-   "start": 70.46,
-   "end": 71.89,
+   "start": 75.48,
+   "end": 76.91,
    "text": "In goal, Ballestrero.",
    "caption": "In goal, Ballestrero.",
    "basis": "sourced"
   },
   {
-   "id": "l017",
+   "id": "l018",
    "voice": "main",
-   "start": 72.24,
-   "end": 75.27,
+   "start": 77.26,
+   "end": 80.29,
    "text": "In defence, Nasazzi, the captain, and Mascheroni.",
    "caption": "In defence, Nasazzi, the captain, and Mascheroni.",
    "basis": "sourced"
   },
   {
-   "id": "l018",
+   "id": "l019",
    "voice": "main",
-   "start": 75.62,
-   "end": 78.36,
+   "start": 80.64,
+   "end": 83.38,
    "text": "In midfield, Andrade, Fernandez and Gestido.",
    "caption": "In midfield, Andrade, Fernandez and Gestido.",
    "basis": "sourced"
   },
   {
-   "id": "l019",
+   "id": "l020",
    "voice": "main",
-   "start": 78.71,
-   "end": 81.84,
+   "start": 83.73,
+   "end": 86.86,
    "text": "Up front, Dorado, Scarone, Castro, Cea and Iriarte.",
    "caption": "Up front, Dorado, Scarone, Castro, Cea and Iriarte.",
    "basis": "sourced"
   },
   {
-   "id": "l020",
+   "id": "l021",
    "voice": "second",
-   "start": 82.19,
-   "end": 84.54,
+   "start": 87.21,
+   "end": 89.56,
    "text": "So that is a two three five for Uruguay.",
    "caption": "So that is a two three five for Uruguay.",
    "basis": "sourced"
   },
   {
-   "id": "l021",
+   "id": "l022",
    "voice": "main",
-   "start": 84.89,
-   "end": 87.63,
+   "start": 89.91,
+   "end": 92.65,
    "text": "Argentina are in sky blue and white stripes.",
    "caption": "Argentina are in sky blue and white stripes.",
    "basis": "sourced"
   },
   {
-   "id": "l022",
+   "id": "l023",
    "voice": "main",
-   "start": 87.98,
-   "end": 89.98,
+   "start": 93.0,
+   "end": 95.0,
    "text": "Uruguay are in sky blue shirts.",
    "caption": "Uruguay are in sky blue shirts.",
    "basis": "sourced"
   },
   {
-   "id": "l023",
+   "id": "l024",
    "voice": "main",
-   "start": 90.33,
-   "end": 93.01,
+   "start": 95.35,
+   "end": 98.03,
    "text": "The referee is John Langenus, from Belgium.",
    "caption": "The referee is John Langenus, from Belgium.",
    "basis": "sourced"
   },
   {
-   "id": "l024",
+   "id": "l025",
    "voice": "main",
-   "start": 93.36,
-   "end": 97.63,
+   "start": 98.38,
+   "end": 102.65,
    "text": "The captains shake hands, the whistle goes to his lips, and here we go.",
    "caption": "The captains shake hands, the whistle goes to his lips, and here we go.",
    "basis": "sourced"
   },
   {
-   "id": "l025",
-   "voice": "main",
-   "start": 101.09,
-   "end": 104.28,
-   "text": "Suarez asks for it, and Paternoster gives it to him.",
-   "caption": "Suarez asks for it, and Paternoster gives it to him.",
-   "basis": "simulated"
-  },
-  {
    "id": "l026",
-   "voice": "main",
-   "start": 104.58,
-   "end": 107.38,
-   "text": "Suarez to Juan Evaristo, and out to the wing.",
-   "caption": "Suarez to Juan Evaristo, and out to the wing.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 107.05,
+   "end": 112.31,
+   "text": "Gestido is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "caption": "Gestido is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "basis": "opinion"
   },
   {
    "id": "l027",
    "voice": "main",
-   "start": 107.68,
-   "end": 109.96,
-   "text": "And Fernandez tracks back to win it.",
-   "caption": "And Fernandez tracks back to win it.",
+   "start": 113.76,
+   "end": 117.52,
+   "text": "Castro closes him down, but Paternoster is out the other side.",
+   "caption": "Castro closes him down, but Paternoster is out the other side.",
    "basis": "simulated"
   },
   {
    "id": "l028",
-   "voice": "second",
-   "start": 110.26,
-   "end": 115.69,
-   "text": "Argentina are passing it well, but they are passing it in front of Uruguay, not behind them.",
-   "caption": "Argentina are passing it well, but they are passing it in front of Uruguay, not behind them.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 117.82,
+   "end": 121.98,
+   "text": "Ferreira leaves it for Varallo. They did not even look at each other.",
+   "caption": "Ferreira leaves it for Varallo. They did not even look at each other.",
+   "basis": "simulated"
   },
   {
    "id": "l029",
    "voice": "main",
-   "start": 117.29,
-   "end": 119.69,
-   "text": "On the ball now, Nasazzi, in no hurry.",
-   "caption": "On the ball now, Nasazzi, in no hurry.",
+   "start": 122.28,
+   "end": 126.27,
+   "text": "Fernandez intercepts, and now Argentina have to run the other way.",
+   "caption": "Fernandez intercepts, and now Argentina have to run the other way.",
    "basis": "simulated"
   },
   {
    "id": "l030",
-   "voice": "main",
-   "start": 119.99,
-   "end": 123.01,
-   "text": "Dorado and Cea, side by side, both asking for it.",
-   "caption": "Dorado and Cea, side by side, both asking for it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 126.57,
+   "end": 130.45,
+   "text": "Argentina go left, right, left, like a man looking for his keys.",
+   "caption": "Argentina go left, right, left, like a man looking for his keys.",
+   "basis": "opinion"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 123.31,
-   "end": 126.56,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
+   "start": 132.85,
+   "end": 136.55,
+   "text": "There is space behind Paternoster, and Dorado has smelled it.",
+   "caption": "There is space behind Paternoster, and Dorado has smelled it.",
    "basis": "simulated"
   },
   {
    "id": "l032",
-   "voice": "second",
-   "start": 126.86,
-   "end": 130.46,
-   "text": "One good run, that is all it needs. Somebody has to make it.",
-   "caption": "One good run, that is all it needs. Somebody has to make it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 136.85,
+   "end": 139.65,
+   "text": "That is where Iriarte wanted it a second ago.",
+   "caption": "That is where Iriarte wanted it a second ago.",
+   "basis": "simulated"
   },
   {
    "id": "l033",
    "voice": "second",
-   "start": 132.91,
-   "end": 135.76,
-   "text": "Scarone is on his own up there. He looks lonely.",
-   "caption": "Scarone is on his own up there. He looks lonely.",
+   "start": 139.95,
+   "end": 142.23,
+   "text": "Nobody wants to make the first mistake.",
+   "caption": "Nobody wants to make the first mistake.",
    "basis": "opinion"
   },
   {
    "id": "l034",
    "voice": "second",
-   "start": 138.88,
-   "end": 144.14,
+   "start": 143.9,
+   "end": 149.16,
    "text": "Thirteen teams came to this World Cup. Some of them spent two weeks on a ship to get here.",
    "caption": "Thirteen teams came to this World Cup. Some of them spent two weeks on a ship to get here.",
    "basis": "sourced"
@@ -499,1835 +546,1655 @@
   {
    "id": "l035",
    "voice": "main",
-   "start": 147.96,
-   "end": 150.64,
-   "text": "Here come Argentina. Suarez leads them out.",
-   "caption": "Here come Argentina. Suarez leads them out.",
+   "start": 153.18,
+   "end": 156.49,
+   "text": "Uruguay drop off, so Paternoster can bring it forward.",
+   "caption": "Uruguay drop off, so Paternoster can bring it forward.",
    "basis": "simulated"
   },
   {
    "id": "l036",
    "voice": "main",
-   "start": 150.94,
-   "end": 153.39,
-   "text": "Suarez looks for the gap. Is there one?",
-   "caption": "Suarez looks for the gap. Is there one?",
+   "start": 156.79,
+   "end": 159.59,
+   "text": "Quick, quick, quick. Monti, Stabile, Varallo.",
+   "caption": "Quick, quick, quick. Monti, Stabile, Varallo.",
    "basis": "simulated"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 153.69,
-   "end": 156.49,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
+   "start": 159.89,
+   "end": 163.42,
+   "text": "Not quite the weight on it, and Mascheroni says thank you.",
+   "caption": "Not quite the weight on it, and Mascheroni says thank you.",
    "basis": "simulated"
   },
   {
    "id": "l038",
    "voice": "second",
-   "start": 156.79,
-   "end": 159.82,
-   "text": "Langenus is letting the game flow, and I like that.",
-   "caption": "Langenus is letting the game flow, and I like that.",
+   "start": 163.72,
+   "end": 168.01,
+   "text": "In the seat of Alberto Suppici, I would be quite pleased with that shape.",
+   "caption": "In the seat of Alberto Suppici, I would be quite pleased with that shape.",
    "basis": "opinion"
   },
   {
    "id": "l039",
-   "voice": "main",
-   "start": 161.63,
-   "end": 165.1,
-   "text": "A long throw from Ballestrero, and Fernandez is on to it.",
-   "caption": "A long throw from Ballestrero, and Fernandez is on to it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 169.55,
+   "end": 172.98,
+   "text": "That is a leather ball. Heading it is a brave thing to do.",
+   "caption": "That is a leather ball. Heading it is a brave thing to do.",
+   "basis": "opinion"
   },
   {
    "id": "l040",
    "voice": "main",
-   "start": 165.4,
-   "end": 168.48,
-   "text": "A lovely touch from Castro, and he is facing goal.",
-   "caption": "A lovely touch from Castro, and he is facing goal.",
+   "start": 173.28,
+   "end": 175.51,
+   "text": "Fernandez drops deep to collect it.",
+   "caption": "Fernandez drops deep to collect it.",
    "basis": "simulated"
   },
   {
    "id": "l041",
    "voice": "main",
-   "start": 168.78,
-   "end": 171.64,
-   "text": "Too long. That runs through to the goalkeeper.",
-   "caption": "Too long. That runs through to the goalkeeper.",
+   "start": 175.81,
+   "end": 178.77,
+   "text": "Uruguay want it too quickly, and it comes apart.",
+   "caption": "Uruguay want it too quickly, and it comes apart.",
    "basis": "simulated"
   },
   {
    "id": "l042",
-   "voice": "second",
-   "start": 171.94,
-   "end": 174.91,
-   "text": "It is all very neat. Now somebody has to be brave.",
-   "caption": "It is all very neat. Now somebody has to be brave.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 180.9,
+   "end": 183.53,
+   "text": "It breaks to Juan Evaristo, and he is off.",
+   "caption": "It breaks to Juan Evaristo, and he is off.",
+   "basis": "simulated"
   },
   {
    "id": "l043",
    "voice": "main",
-   "start": 176.3,
-   "end": 178.99,
-   "text": "A simple ball from Paternoster into Suarez.",
-   "caption": "A simple ball from Paternoster into Suarez.",
+   "start": 183.83,
+   "end": 186.68,
+   "text": "Juan Evaristo looks for the gap. Is there one?",
+   "caption": "Juan Evaristo looks for the gap. Is there one?",
    "basis": "simulated"
   },
   {
    "id": "l044",
    "voice": "main",
-   "start": 179.29,
-   "end": 182.54,
-   "text": "The defenders squeeze up, and there is nowhere to go.",
-   "caption": "The defenders squeeze up, and there is nowhere to go.",
+   "start": 186.98,
+   "end": 190.74,
+   "text": "That is gone. Varallo throws his arms up, he wanted it sooner.",
+   "caption": "That is gone. Varallo throws his arms up, he wanted it sooner.",
    "basis": "simulated"
   },
   {
    "id": "l045",
    "voice": "second",
-   "start": 182.84,
-   "end": 187.24,
-   "text": "Langenus is close to the play every time. He has good legs, for a referee.",
-   "caption": "Langenus is close to the play every time. He has good legs, for a referee.",
+   "start": 193.73,
+   "end": 197.73,
+   "text": "Simple football is the hardest football. Gestido makes it look easy.",
+   "caption": "Simple football is the hardest football. Gestido makes it look easy.",
    "basis": "opinion"
   },
   {
    "id": "l046",
    "voice": "second",
-   "start": 190.23,
-   "end": 192.91,
-   "text": "I love that. Head up, no panic, right pass.",
-   "caption": "I love that. Head up, no panic, right pass.",
-   "basis": "opinion"
+   "start": 203.9,
+   "end": 209.79,
+   "text": "They laid the first stone here in July last year. Eight months of building, for a stadium this size!",
+   "caption": "They laid the first stone here in July last year. Eight months of building, for a stadium this size!",
+   "basis": "sourced"
   },
   {
    "id": "l047",
-   "voice": "main",
-   "start": 193.21,
-   "end": 195.5,
-   "text": "Ballestrero rolls it out to Nasazzi.",
-   "caption": "Ballestrero rolls it out to Nasazzi.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 214.0,
+   "end": 218.0,
+   "text": "You need one player who is not nervous. For Uruguay it is Fernandez.",
+   "caption": "You need one player who is not nervous. For Uruguay it is Fernandez.",
+   "basis": "opinion"
   },
   {
    "id": "l048",
    "voice": "main",
-   "start": 195.8,
-   "end": 198.93,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l049",
-   "voice": "second",
-   "start": 201.47,
-   "end": 205.3,
-   "text": "Watch the space behind Mascheroni. That is where I would play it.",
-   "caption": "Watch the space behind Mascheroni. That is where I would play it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l050",
-   "voice": "second",
-   "start": 207.29,
-   "end": 210.66,
-   "text": "You have to move the ball quicker than that at this level.",
-   "caption": "You have to move the ball quicker than that at this level.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l051",
-   "voice": "main",
-   "start": 215.28,
-   "end": 218.53,
+   "start": 220.3,
+   "end": 223.55,
    "text": "Uruguay work it to the right side of the box. Dorado!",
    "caption": "Uruguay work it to the right side of the box. Dorado!",
    "basis": "sourced"
   },
   {
-   "id": "l052",
+   "id": "l049",
    "voice": "main",
-   "start": 219.28,
-   "end": 225.54,
+   "start": 224.3,
+   "end": 230.56,
    "text": "It is in! Pablo Dorado, low and hard past Botasso! The first goal in a World Cup final belongs to Uruguay!",
    "caption": "It is in! Pablo Dorado, low and hard past Botasso! The first goal in a World Cup final belongs to Uruguay!",
    "basis": "sourced"
   },
   {
-   "id": "l053",
+   "id": "l050",
    "voice": "second",
-   "start": 225.89,
-   "end": 231.26,
+   "start": 230.91,
+   "end": 236.28,
    "text": "He did not wait, he did not place it, he just hit it. Low is always hard for a goalkeeper.",
    "caption": "He did not wait, he did not place it, he just hit it. Low is always hard for a goalkeeper.",
    "basis": "opinion"
   },
   {
-   "id": "l054",
+   "id": "l051",
    "voice": "main",
-   "start": 231.61,
-   "end": 234.01,
+   "start": 236.63,
+   "end": 239.03,
    "text": "And the Centenario is a wall of noise.",
    "caption": "And the Centenario is a wall of noise.",
    "basis": "sourced"
   },
   {
-   "id": "l055",
+   "id": "l052",
    "voice": "main",
-   "start": 234.36,
-   "end": 237.89,
+   "start": 239.38,
+   "end": 242.91,
    "text": "Dorado, in the twelfth minute. Argentina nil, Uruguay one.",
    "caption": "Dorado, in the twelfth minute. Argentina nil, Uruguay one.",
    "basis": "sourced"
   },
   {
-   "id": "l056",
+   "id": "l053",
    "voice": "second",
-   "start": 238.24,
-   "end": 243.95,
+   "start": 243.26,
+   "end": 248.97,
    "text": "See it again. No lift, no curl. He gets his weight over the ball and it never leaves the ground.",
    "caption": "See it again. No lift, no curl. He gets his weight over the ball and it never leaves the ground.",
    "basis": "opinion"
   },
   {
-   "id": "l057",
+   "id": "l054",
    "voice": "main",
-   "start": 246.79,
-   "end": 249.53,
-   "text": "Della Torre to Paternoster, no hurry at all.",
-   "caption": "Della Torre to Paternoster, no hurry at all.",
+   "start": 252.8,
+   "end": 256.0,
+   "text": "Dorado comes across, and takes Paternoster with him.",
+   "caption": "Dorado comes across, and takes Paternoster with him.",
    "basis": "simulated"
   },
   {
-   "id": "l058",
+   "id": "l055",
    "voice": "main",
-   "start": 249.83,
-   "end": 253.25,
-   "text": "Juan Evaristo switches it, all the way across the pitch.",
-   "caption": "Juan Evaristo switches it, all the way across the pitch.",
+   "start": 256.3,
+   "end": 260.29,
+   "text": "It is a little bit in front of Dorado, and a little bit is enough.",
+   "caption": "It is a little bit in front of Dorado, and a little bit is enough.",
    "basis": "simulated"
   },
   {
-   "id": "l059",
-   "voice": "main",
-   "start": 253.55,
-   "end": 255.21,
-   "text": "Mascheroni heads it away.",
-   "caption": "Mascheroni heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l060",
+   "id": "l056",
    "voice": "second",
-   "start": 255.51,
-   "end": 258.88,
-   "text": "Argentina have not lost their heads. That is a good sign.",
-   "caption": "Argentina have not lost their heads. That is a good sign.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l061",
-   "voice": "second",
-   "start": 260.46,
-   "end": 263.55,
-   "text": "Uruguay look a different team with a goal in the bag.",
-   "caption": "Uruguay look a different team with a goal in the bag.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l062",
-   "voice": "second",
-   "start": 266.23,
-   "end": 270.0,
+   "start": 260.59,
+   "end": 264.36,
    "text": "How do Argentina react? The next ten minutes will tell us a lot.",
    "caption": "How do Argentina react? The next ten minutes will tell us a lot.",
    "basis": "opinion"
   },
   {
-   "id": "l063",
+   "id": "l057",
    "voice": "main",
-   "start": 273.06,
-   "end": 276.02,
-   "text": "Uruguay start again from the back, with Nasazzi.",
-   "caption": "Uruguay start again from the back, with Nasazzi.",
+   "start": 266.88,
+   "end": 270.53,
+   "text": "Stabile, a drop of the shoulder, and he is by the first man.",
+   "caption": "Stabile, a drop of the shoulder, and he is by the first man.",
    "basis": "simulated"
   },
   {
-   "id": "l064",
+   "id": "l058",
    "voice": "main",
-   "start": 276.32,
-   "end": 278.78,
-   "text": "Dorado checks back onto his other foot.",
-   "caption": "Dorado checks back onto his other foot.",
+   "start": 270.83,
+   "end": 273.46,
+   "text": "Mascheroni is not a man to get past twice.",
+   "caption": "Mascheroni is not a man to get past twice.",
    "basis": "simulated"
   },
   {
-   "id": "l065",
-   "voice": "main",
-   "start": 279.08,
-   "end": 282.16,
-   "text": "Argentina have everybody back. There is no way in.",
-   "caption": "Argentina have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l066",
+   "id": "l059",
    "voice": "second",
-   "start": 282.46,
-   "end": 286.34,
-   "text": "Uruguay have the goal, and now they can wait and hit on the break.",
-   "caption": "Uruguay have the goal, and now they can wait and hit on the break.",
+   "start": 273.76,
+   "end": 277.81,
+   "text": "Francisco Olazar has one pair of eyes, and eleven men to worry about.",
+   "caption": "Francisco Olazar has one pair of eyes, and eleven men to worry about.",
    "basis": "opinion"
   },
   {
-   "id": "l067",
+   "id": "l060",
    "voice": "second",
-   "start": 288.03,
-   "end": 291.57,
-   "text": "It is a dangerous score, this. One goal changes everything.",
-   "caption": "It is a dangerous score, this. One goal changes everything.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l068",
-   "voice": "main",
-   "start": 295.22,
-   "end": 298.53,
-   "text": "A ball forward, and Peucelle is on to it on the right!",
-   "caption": "A ball forward, and Peucelle is on to it on the right!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l069",
-   "voice": "main",
-   "start": 299.28,
-   "end": 301.62,
-   "text": "Peucelle scores! Argentina are level!",
-   "caption": "Peucelle scores! Argentina are level!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l070",
-   "voice": "second",
-   "start": 301.97,
-   "end": 307.34,
-   "text": "Eight minutes. That is all the lead lasted. Straight through, and finished from the right.",
-   "caption": "Eight minutes. That is all the lead lasted. Straight through, and finished from the right.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l071",
-   "voice": "main",
-   "start": 307.69,
-   "end": 310.77,
-   "text": "Peucelle, in the twentieth minute. It is one each.",
-   "caption": "Peucelle, in the twentieth minute. It is one each.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l072",
-   "voice": "second",
-   "start": 311.12,
-   "end": 315.58,
-   "text": "The forward pass takes out the defence in one go, and then it is pure power.",
-   "caption": "The forward pass takes out the defence in one go, and then it is pure power.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l073",
-   "voice": "main",
-   "start": 319.19,
-   "end": 322.32,
-   "text": "Della Torre brings it out of defence for Argentina.",
-   "caption": "Della Torre brings it out of defence for Argentina.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l074",
-   "voice": "main",
-   "start": 322.62,
-   "end": 324.91,
-   "text": "Peucelle spins away from Mascheroni.",
-   "caption": "Peucelle spins away from Mascheroni.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l075",
-   "voice": "main",
-   "start": 325.21,
-   "end": 327.89,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l076",
-   "voice": "second",
-   "start": 328.19,
-   "end": 329.85,
-   "text": "It is still finely balanced.",
-   "caption": "It is still finely balanced.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l077",
-   "voice": "main",
-   "start": 331.9,
-   "end": 334.69,
-   "text": "It comes to Castro, and he has a man to beat.",
-   "caption": "It comes to Castro, and he has a man to beat.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l078",
-   "voice": "main",
-   "start": 334.99,
-   "end": 336.94,
-   "text": "Ball over the top for Scarone.",
-   "caption": "Ball over the top for Scarone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l079",
-   "voice": "main",
-   "start": 337.24,
-   "end": 340.37,
-   "text": "He waits too long, and Della Torre closes the door.",
-   "caption": "He waits too long, and Della Torre closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l080",
-   "voice": "second",
-   "start": 341.93,
-   "end": 347.18,
-   "text": "Gestido is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Gestido is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l081",
-   "voice": "main",
-   "start": 347.48,
-   "end": 350.79,
-   "text": "Won back by Juan Evaristo, and Argentina can go again.",
-   "caption": "Won back by Juan Evaristo, and Argentina can go again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l082",
-   "voice": "main",
-   "start": 351.09,
-   "end": 355.36,
-   "text": "He cannot find a way through, and Argentina turn round and start again.",
-   "caption": "He cannot find a way through, and Argentina turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l083",
-   "voice": "main",
-   "start": 358.26,
-   "end": 360.6,
-   "text": "One-two between Fernandez and Dorado.",
-   "caption": "One-two between Fernandez and Dorado.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l084",
-   "voice": "main",
-   "start": 360.9,
-   "end": 362.79,
-   "text": "Fernandez floats one forward.",
-   "caption": "Fernandez floats one forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l085",
-   "voice": "main",
-   "start": 363.09,
-   "end": 365.66,
-   "text": "Suarez was there again. He is everywhere.",
-   "caption": "Suarez was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l086",
-   "voice": "main",
-   "start": 368.88,
-   "end": 374.35,
-   "text": "These two met in the Olympic final two years ago as well. They needed a replay to settle it.",
-   "caption": "These two met in the Olympic final two years ago as well. They needed a replay to settle it.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l087",
-   "voice": "main",
-   "start": 377.89,
-   "end": 380.8,
-   "text": "Botasso takes his time, then finds Paternoster.",
-   "caption": "Botasso takes his time, then finds Paternoster.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l088",
-   "voice": "main",
-   "start": 381.1,
-   "end": 384.23,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l089",
-   "voice": "second",
-   "start": 384.53,
-   "end": 386.93,
-   "text": "Neither side has really taken hold of it.",
-   "caption": "Neither side has really taken hold of it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l090",
-   "voice": "main",
-   "start": 388.58,
-   "end": 392.34,
-   "text": "Uruguay win it in midfield, Andrade with a good strong tackle.",
-   "caption": "Uruguay win it in midfield, Andrade with a good strong tackle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l091",
-   "voice": "main",
-   "start": 392.64,
-   "end": 395.49,
-   "text": "Dorado drifts inside and nobody goes with him.",
-   "caption": "Dorado drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l092",
-   "voice": "main",
-   "start": 395.79,
-   "end": 396.94,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l093",
-   "voice": "second",
-   "start": 397.24,
-   "end": 401.3,
-   "text": "There is a long way to go, and you can see that nobody wants to rush.",
-   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l094",
-   "voice": "main",
-   "start": 403.55,
-   "end": 407.2,
-   "text": "Argentina keep it. Paternoster, Suarez, back to Paternoster.",
-   "caption": "Argentina keep it. Paternoster, Suarez, back to Paternoster.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l095",
-   "voice": "main",
-   "start": 407.5,
-   "end": 411.49,
-   "text": "Juan Evaristo goes himself, he has a lot of grass in front of him.",
-   "caption": "Juan Evaristo goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l096",
-   "voice": "main",
-   "start": 411.79,
-   "end": 414.24,
-   "text": "Nasazzi gets a foot in. Good defending.",
-   "caption": "Nasazzi gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l097",
-   "voice": "second",
-   "start": 416.85,
-   "end": 419.19,
-   "text": "You can hear every shout from the bench.",
-   "caption": "You can hear every shout from the bench.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 421.64,
-   "end": 423.98,
-   "text": "Mascheroni plays it short to Gestido.",
-   "caption": "Mascheroni plays it short to Gestido.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l099",
-   "voice": "main",
-   "start": 424.28,
-   "end": 426.79,
-   "text": "He finds Scarone, with his back to goal.",
-   "caption": "He finds Scarone, with his back to goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l100",
-   "voice": "main",
-   "start": 427.09,
-   "end": 429.55,
-   "text": "Not this time. Monti gets back in time.",
-   "caption": "Not this time. Monti gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l101",
-   "voice": "second",
-   "start": 429.85,
-   "end": 433.22,
-   "text": "Somebody in that defence has done his homework on Scarone.",
-   "caption": "Somebody in that defence has done his homework on Scarone.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l102",
-   "voice": "second",
-   "start": 434.73,
-   "end": 438.78,
-   "text": "Stabile is not getting much service. He may have to come and find it.",
-   "caption": "Stabile is not getting much service. He may have to come and find it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l103",
-   "voice": "second",
-   "start": 440.54,
-   "end": 442.32,
-   "text": "Every tackle gets a cheer now.",
-   "caption": "Every tackle gets a cheer now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l104",
-   "voice": "main",
-   "start": 442.62,
-   "end": 445.18,
-   "text": "Paternoster looks up, and he has options.",
-   "caption": "Paternoster looks up, and he has options.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l105",
-   "voice": "main",
-   "start": 445.48,
-   "end": 448.62,
-   "text": "A yard too heavy, and the chance to attack is gone.",
-   "caption": "A yard too heavy, and the chance to attack is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l106",
-   "voice": "main",
-   "start": 450.68,
-   "end": 452.85,
-   "text": "Gestido, wants it, and he gets it.",
-   "caption": "Gestido, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l107",
-   "voice": "main",
-   "start": 453.15,
-   "end": 455.04,
-   "text": "Iriarte takes on Paternoster.",
-   "caption": "Iriarte takes on Paternoster.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 455.34,
-   "end": 458.99,
-   "text": "Cut out by Paternoster, who has had a very tidy game so far.",
-   "caption": "Cut out by Paternoster, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
-   "voice": "main",
-   "start": 465.85,
-   "end": 468.53,
-   "text": "Stabile is in behind! Uruguay want offside!",
-   "caption": "Stabile is in behind! Uruguay want offside!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l110",
-   "voice": "main",
-   "start": 469.28,
-   "end": 474.35,
-   "text": "No flag! Stabile puts it in from close range, and Argentina lead by two goals to one!",
-   "caption": "No flag! Stabile puts it in from close range, and Argentina lead by two goals to one!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l111",
-   "voice": "second",
-   "start": 474.7,
-   "end": 479.9,
-   "text": "The Uruguayans are furious. They are sure he was offside. The referee is not interested.",
-   "caption": "The Uruguayans are furious. They are sure he was offside. The referee is not interested.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l112",
-   "voice": "main",
-   "start": 480.25,
-   "end": 484.07,
-   "text": "Guillermo Stabile, and the hosts are behind in their own final.",
-   "caption": "Guillermo Stabile, and the hosts are behind in their own final.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l113",
-   "voice": "main",
-   "start": 484.42,
-   "end": 488.41,
-   "text": "Stabile, in the thirty-seventh minute. Argentina two, Uruguay one.",
-   "caption": "Stabile, in the thirty-seventh minute. Argentina two, Uruguay one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l114",
-   "voice": "second",
-   "start": 488.76,
-   "end": 493.67,
-   "text": "A striker's goal. He is two steps ahead of his marker, and he only needs one touch.",
-   "caption": "A striker's goal. He is two steps ahead of his marker, and he only needs one touch.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l115",
-   "voice": "main",
-   "start": 497.28,
-   "end": 500.87,
-   "text": "Della Torre steps in front of Iriarte and takes it off him.",
-   "caption": "Della Torre steps in front of Iriarte and takes it off him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l116",
-   "voice": "main",
-   "start": 501.17,
-   "end": 503.96,
-   "text": "He slides it into Varallo, between the lines.",
-   "caption": "He slides it into Varallo, between the lines.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l117",
-   "voice": "main",
-   "start": 504.26,
-   "end": 506.83,
-   "text": "He runs into a crowd of Uruguayan shirts.",
-   "caption": "He runs into a crowd of Uruguayan shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l118",
-   "voice": "main",
-   "start": 509.34,
-   "end": 513.61,
-   "text": "Andrade and Fernandez, the two of them, passing it round Juan Evaristo.",
-   "caption": "Andrade and Fernandez, the two of them, passing it round Juan Evaristo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l119",
-   "voice": "main",
-   "start": 513.91,
-   "end": 516.65,
-   "text": "Andrade plays it round the corner to Dorado.",
-   "caption": "Andrade plays it round the corner to Dorado.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l120",
-   "voice": "main",
-   "start": 516.95,
-   "end": 519.86,
-   "text": "Della Torre is strong, and he shepherds it out.",
-   "caption": "Della Torre is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l121",
-   "voice": "second",
-   "start": 520.16,
-   "end": 524.5,
-   "text": "Della Torre has read everything so far. It is like he has seen the script.",
-   "caption": "Della Torre has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l122",
-   "voice": "second",
-   "start": 527.52,
-   "end": 530.14,
-   "text": "That is good covering. One goes, one stays.",
-   "caption": "That is good covering. One goes, one stays.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l123",
-   "voice": "main",
-   "start": 530.44,
-   "end": 532.95,
-   "text": "Suarez picks it up in the centre circle.",
-   "caption": "Suarez picks it up in the centre circle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l124",
-   "voice": "main",
-   "start": 533.25,
-   "end": 535.82,
-   "text": "Uruguay win it, and now it is their turn.",
-   "caption": "Uruguay win it, and now it is their turn.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l125",
-   "voice": "second",
-   "start": 537.3,
-   "end": 541.47,
+   "start": 280.17,
+   "end": 284.34,
    "text": "Iriarte is asking questions. Della Torre does not have all the answers.",
    "caption": "Iriarte is asking questions. Della Torre does not have all the answers.",
    "basis": "opinion"
   },
   {
-   "id": "l126",
-   "voice": "main",
-   "start": 549.18,
-   "end": 552.77,
-   "text": "The whistle goes for half-time. Argentina two, Uruguay one.",
-   "caption": "The whistle goes for half-time. Argentina two, Uruguay one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l127",
+   "id": "l061",
    "voice": "second",
-   "start": 553.12,
-   "end": 558.04,
-   "text": "So Argentina win the half played with Argentina's ball. Now out comes the other one.",
-   "caption": "So Argentina win the half played with Argentina's ball. Now out comes the other one.",
+   "start": 287.04,
+   "end": 291.15,
+   "text": "The distances are too big. Andrade and Cea are in different postcodes.",
+   "caption": "The distances are too big. Andrade and Cea are in different postcodes.",
    "basis": "opinion"
   },
   {
-   "id": "l128",
+   "id": "l062",
    "voice": "main",
-   "start": 558.39,
-   "end": 561.92,
-   "text": "Uruguay have forty-five minutes to rescue their own party.",
-   "caption": "Uruguay have forty-five minutes to rescue their own party.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l129",
-   "voice": "main",
-   "start": 563.47,
-   "end": 565.76,
-   "text": "The teams are back out. Second half.",
-   "caption": "The teams are back out. Second half.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l130",
-   "voice": "main",
-   "start": 568.31,
-   "end": 571.1,
-   "text": "Mascheroni, on the ball, inside his own half.",
-   "caption": "Mascheroni, on the ball, inside his own half.",
+   "start": 291.45,
+   "end": 294.53,
+   "text": "Andrade takes it from Mascheroni, and off they go.",
+   "caption": "Andrade takes it from Mascheroni, and off they go.",
    "basis": "simulated"
   },
   {
-   "id": "l131",
+   "id": "l063",
    "voice": "main",
-   "start": 571.4,
-   "end": 574.54,
-   "text": "Paternoster slides, and he takes the ball, cleanly.",
-   "caption": "Paternoster slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l132",
-   "voice": "second",
-   "start": 574.84,
-   "end": 578.32,
-   "text": "They need one pass, just one, between those two defenders.",
-   "caption": "They need one pass, just one, between those two defenders.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 581.09,
-   "end": 583.32,
-   "text": "And there is Ferreira, on the move.",
-   "caption": "And there is Ferreira, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l134",
-   "voice": "main",
-   "start": 583.62,
-   "end": 586.3,
-   "text": "Wide now, to Peucelle, and he has got room.",
-   "caption": "Wide now, to Peucelle, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l135",
-   "voice": "main",
-   "start": 586.6,
-   "end": 588.49,
-   "text": "Andrade nicks it off his toe.",
-   "caption": "Andrade nicks it off his toe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l136",
-   "voice": "main",
-   "start": 589.84,
-   "end": 592.98,
-   "text": "A clever little pass inside, and Iriarte is moving.",
-   "caption": "A clever little pass inside, and Iriarte is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l137",
-   "voice": "main",
-   "start": 593.28,
-   "end": 595.39,
-   "text": "Fernandez drives forward with it.",
-   "caption": "Fernandez drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l138",
-   "voice": "main",
-   "start": 595.69,
-   "end": 598.66,
-   "text": "Good idea. The pass was not as good as the idea.",
-   "caption": "Good idea. The pass was not as good as the idea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l139",
-   "voice": "main",
-   "start": 601.03,
-   "end": 603.94,
-   "text": "Suarez, still Suarez, he will not let go of it.",
-   "caption": "Suarez, still Suarez, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l140",
-   "voice": "main",
-   "start": 604.24,
-   "end": 607.61,
-   "text": "Three passes, four passes, and Argentina are moving up.",
-   "caption": "Three passes, four passes, and Argentina are moving up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l141",
-   "voice": "main",
-   "start": 607.91,
-   "end": 610.99,
-   "text": "And Nasazzi says no thanks, and thumps it upfield.",
-   "caption": "And Nasazzi says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l142",
-   "voice": "second",
-   "start": 616.41,
-   "end": 621.38,
-   "text": "Both of them won their semi-final by six goals to one. So nobody is here by accident.",
-   "caption": "Both of them won their semi-final by six goals to one. So nobody is here by accident.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 625.7,
-   "end": 628.55,
-   "text": "Mascheroni chests it down and plays it simple.",
-   "caption": "Mascheroni chests it down and plays it simple.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l144",
-   "voice": "main",
-   "start": 628.85,
-   "end": 632.04,
-   "text": "Quick feet from Dorado, he skips past Juan Evaristo.",
-   "caption": "Quick feet from Dorado, he skips past Juan Evaristo.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l145",
-   "voice": "main",
-   "start": 632.34,
-   "end": 634.74,
-   "text": "But Della Torre reads it and steps in.",
-   "caption": "But Della Torre reads it and steps in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l146",
-   "voice": "second",
-   "start": 636.07,
-   "end": 641.32,
-   "text": "There is a little bit of needle between Mario Evaristo and Nasazzi. Nothing serious. Yet.",
-   "caption": "There is a little bit of needle between Mario Evaristo and Nasazzi. Nothing serious. Yet.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l147",
-   "voice": "main",
-   "start": 641.62,
-   "end": 644.31,
-   "text": "Fernandez gives it away, straight to Monti.",
-   "caption": "Fernandez gives it away, straight to Monti.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l148",
-   "voice": "main",
-   "start": 644.61,
-   "end": 647.63,
-   "text": "The pass is behind him, and the move breaks down.",
-   "caption": "The pass is behind him, and the move breaks down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l149",
-   "voice": "second",
-   "start": 649.93,
-   "end": 653.93,
-   "text": "Uruguay are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "Uruguay are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l150",
-   "voice": "main",
-   "start": 654.23,
-   "end": 658.05,
-   "text": "Nasazzi carries it over the halfway line, and nobody stops him.",
-   "caption": "Nasazzi carries it over the halfway line, and nobody stops him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l151",
-   "voice": "main",
-   "start": 658.35,
-   "end": 661.88,
-   "text": "Della Torre stays on his feet, and that is why he wins it.",
-   "caption": "Della Torre stays on his feet, and that is why he wins it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l152",
-   "voice": "second",
-   "start": 664.2,
-   "end": 669.28,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Gestido working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Gestido working.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l153",
-   "voice": "main",
-   "start": 669.58,
-   "end": 673.29,
-   "text": "Argentina on the ball. Suarez is the one who makes them tick.",
-   "caption": "Argentina on the ball. Suarez is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 673.59,
-   "end": 675.76,
-   "text": "And Gestido tracks back to win it.",
-   "caption": "And Gestido tracks back to win it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l155",
-   "voice": "second",
-   "start": 677.8,
-   "end": 682.2,
-   "text": "I like how Fernandez always knows where he is going before the ball arrives.",
-   "caption": "I like how Fernandez always knows where he is going before the ball arrives.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l156",
-   "voice": "main",
-   "start": 683.15,
-   "end": 686.06,
-   "text": "Cea has it, through the middle, he keeps going!",
-   "caption": "Cea has it, through the middle, he keeps going!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l157",
-   "voice": "main",
-   "start": 686.81,
-   "end": 690.91,
-   "text": "Cea! Two each! He danced straight through the centre of the defence!",
-   "caption": "Cea! Two each! He danced straight through the centre of the defence!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l158",
-   "voice": "second",
-   "start": 691.26,
-   "end": 696.0,
-   "text": "New half, new ball, new game. Now it is their turn to play with their own ball.",
-   "caption": "New half, new ball, new game. Now it is their turn to play with their own ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l159",
-   "voice": "main",
-   "start": 696.35,
-   "end": 699.37,
-   "text": "Cea, in the fifty-seventh minute. It is two each.",
-   "caption": "Cea, in the fifty-seventh minute. It is two each.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l160",
-   "voice": "second",
-   "start": 699.72,
-   "end": 705.09,
-   "text": "That is close control. The ball stays right on his foot, and he lets the defenders dive in.",
-   "caption": "That is close control. The ball stays right on his foot, and he lets the defenders dive in.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l161",
-   "voice": "main",
-   "start": 709.28,
-   "end": 712.07,
-   "text": "Castro comes short, lays it off to Fernandez.",
-   "caption": "Castro comes short, lays it off to Fernandez.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 712.37,
-   "end": 716.02,
-   "text": "Castro pulls out to the left, and Paternoster has to follow.",
-   "caption": "Castro pulls out to the left, and Paternoster has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l163",
-   "voice": "main",
-   "start": 716.32,
-   "end": 719.4,
-   "text": "Argentina have everybody back. There is no way in.",
-   "caption": "Argentina have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l164",
-   "voice": "main",
-   "start": 721.89,
-   "end": 724.45,
-   "text": "Peucelle down the line now, at full pace.",
-   "caption": "Peucelle down the line now, at full pace.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l165",
-   "voice": "main",
-   "start": 724.75,
-   "end": 727.89,
-   "text": "Back to Juan Evaristo, and he tries the other side.",
-   "caption": "Back to Juan Evaristo, and he tries the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l166",
-   "voice": "main",
-   "start": 728.19,
-   "end": 730.99,
-   "text": "The ball skids away from him and out of play.",
-   "caption": "The ball skids away from him and out of play.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l167",
-   "voice": "main",
-   "start": 736.41,
-   "end": 741.76,
-   "text": "This stadium was built for the tournament. It opened only days after the tournament began.",
-   "caption": "This stadium was built for the tournament. It opened only days after the tournament began.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 745.24,
-   "end": 748.78,
-   "text": "Now the pace goes up. Fernandez, Scarone, Fernandez again.",
-   "caption": "Now the pace goes up. Fernandez, Scarone, Fernandez again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l169",
-   "voice": "main",
-   "start": 749.08,
-   "end": 751.36,
-   "text": "Scarone holds it up, waits for help.",
-   "caption": "Scarone holds it up, waits for help.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l170",
-   "voice": "main",
-   "start": 751.66,
-   "end": 754.91,
+   "start": 294.83,
+   "end": 298.08,
    "text": "The defenders squeeze up, and there is nowhere to go.",
    "caption": "The defenders squeeze up, and there is nowhere to go.",
    "basis": "simulated"
   },
   {
-   "id": "l171",
-   "voice": "second",
-   "start": 757.92,
-   "end": 761.35,
-   "text": "The midfield is where this will be decided. It usually is.",
-   "caption": "The midfield is where this will be decided. It usually is.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l172",
+   "id": "l064",
    "voice": "main",
-   "start": 761.65,
-   "end": 764.73,
-   "text": "Botasso goes long this time, looking for Peucelle.",
-   "caption": "Botasso goes long this time, looking for Peucelle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l173",
-   "voice": "main",
-   "start": 765.03,
-   "end": 768.11,
-   "text": "He waits too long, and Mascheroni closes the door.",
-   "caption": "He waits too long, and Mascheroni closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l174",
-   "voice": "main",
-   "start": 770.15,
-   "end": 772.38,
-   "text": "Now Uruguay build, through Gestido.",
-   "caption": "Now Uruguay build, through Gestido.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l175",
-   "voice": "main",
-   "start": 772.68,
-   "end": 775.7,
-   "text": "Castro and Cea, side by side, both asking for it.",
-   "caption": "Castro and Cea, side by side, both asking for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 776.0,
-   "end": 779.14,
-   "text": "It comes to nothing, but you can feel them growing.",
-   "caption": "It comes to nothing, but you can feel them growing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l177",
-   "voice": "second",
-   "start": 779.44,
-   "end": 781.44,
-   "text": "Argentina do not mind this at all.",
-   "caption": "Argentina do not mind this at all.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l178",
-   "voice": "second",
-   "start": 784.31,
-   "end": 786.14,
-   "text": "Monti has hardly wasted a ball.",
-   "caption": "Monti has hardly wasted a ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l179",
-   "voice": "main",
-   "start": 792.98,
-   "end": 796.06,
-   "text": "Iriarte, a long way out. He is going to have a go!",
-   "caption": "Iriarte, a long way out. He is going to have a go!",
+   "start": 300.24,
+   "end": 303.55,
+   "text": "A ball forward, and Peucelle is on to it on the right!",
+   "caption": "A ball forward, and Peucelle is on to it on the right!",
    "basis": "sourced"
   },
   {
-   "id": "l180",
+   "id": "l065",
    "voice": "main",
-   "start": 796.81,
-   "end": 802.5,
-   "text": "Oh, what a strike! Santos Iriarte, from about twenty-five metres, and Uruguay are back in front!",
-   "caption": "Oh, what a strike! Santos Iriarte, from about twenty-five metres, and Uruguay are back in front!",
+   "start": 304.3,
+   "end": 306.64,
+   "text": "Peucelle scores! Argentina are level!",
+   "caption": "Peucelle scores! Argentina are level!",
    "basis": "sourced"
   },
   {
-   "id": "l181",
+   "id": "l066",
    "voice": "second",
-   "start": 802.85,
-   "end": 807.31,
-   "text": "You do not save those. You just turn round and pick the ball out of the net.",
-   "caption": "You do not save those. You just turn round and pick the ball out of the net.",
+   "start": 306.99,
+   "end": 312.36,
+   "text": "Eight minutes. That is all the lead lasted. Straight through, and finished from the right.",
+   "caption": "Eight minutes. That is all the lead lasted. Straight through, and finished from the right.",
    "basis": "opinion"
   },
   {
-   "id": "l182",
+   "id": "l067",
    "voice": "main",
-   "start": 807.66,
-   "end": 811.65,
-   "text": "Iriarte, in the sixty-eighth minute. Argentina two, Uruguay three.",
-   "caption": "Iriarte, in the sixty-eighth minute. Argentina two, Uruguay three.",
+   "start": 312.71,
+   "end": 315.79,
+   "text": "Peucelle, in the twentieth minute. It is one each.",
+   "caption": "Peucelle, in the twentieth minute. It is one each.",
    "basis": "sourced"
   },
   {
-   "id": "l183",
+   "id": "l068",
    "voice": "second",
-   "start": 812.0,
-   "end": 817.77,
-   "text": "From there you have to strike through the middle of the ball. He did, and it just kept travelling.",
-   "caption": "From there you have to strike through the middle of the ball. He did, and it just kept travelling.",
+   "start": 316.14,
+   "end": 320.6,
+   "text": "The forward pass takes out the defence in one go, and then it is pure power.",
+   "caption": "The forward pass takes out the defence in one go, and then it is pure power.",
    "basis": "opinion"
   },
   {
-   "id": "l184",
-   "voice": "main",
-   "start": 820.49,
-   "end": 823.4,
-   "text": "Argentina have it, and Suarez wants it to feet.",
-   "caption": "Argentina have it, and Suarez wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l185",
-   "voice": "main",
-   "start": 823.7,
-   "end": 826.55,
-   "text": "It comes to Varallo, and he has a man to beat.",
-   "caption": "It comes to Varallo, and he has a man to beat.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l186",
-   "voice": "main",
-   "start": 826.85,
-   "end": 830.1,
-   "text": "That is over-hit, and he puts up a hand to say sorry.",
-   "caption": "That is over-hit, and he puts up a hand to say sorry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l187",
+   "id": "l069",
    "voice": "second",
-   "start": 830.4,
-   "end": 833.48,
-   "text": "Look at the Uruguayan bench. Nobody is sitting down.",
-   "caption": "Look at the Uruguayan bench. Nobody is sitting down.",
+   "start": 323.46,
+   "end": 328.89,
+   "text": "Argentina are passing it well, but they are passing it in front of Uruguay, not behind them.",
+   "caption": "Argentina are passing it well, but they are passing it in front of Uruguay, not behind them.",
    "basis": "opinion"
   },
   {
-   "id": "l188",
-   "voice": "second",
-   "start": 836.18,
-   "end": 838.98,
-   "text": "The clock is the best defender Uruguay have got.",
-   "caption": "The clock is the best defender Uruguay have got.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l189",
-   "voice": "second",
-   "start": 841.13,
-   "end": 844.16,
-   "text": "Every clearance gets a roar from the Uruguayan fans.",
-   "caption": "Every clearance gets a roar from the Uruguayan fans.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l190",
+   "id": "l070",
    "voice": "main",
-   "start": 844.46,
-   "end": 846.57,
-   "text": "Andrade drops deep to collect it.",
-   "caption": "Andrade drops deep to collect it.",
+   "start": 329.19,
+   "end": 332.32,
+   "text": "Botasso with a short one, and Della Torre has time.",
+   "caption": "Botasso with a short one, and Della Torre has time.",
    "basis": "simulated"
   },
   {
-   "id": "l191",
+   "id": "l071",
    "voice": "main",
-   "start": 846.87,
-   "end": 849.56,
-   "text": "Della Torre gets a foot in. Good defending.",
-   "caption": "Della Torre gets a foot in. Good defending.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l192",
-   "voice": "main",
-   "start": 852.18,
-   "end": 855.43,
-   "text": "Juan Evaristo turns on the ball, that is nicely done.",
-   "caption": "Juan Evaristo turns on the ball, that is nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l193",
-   "voice": "main",
-   "start": 855.73,
-   "end": 858.58,
+   "start": 332.62,
+   "end": 335.48,
    "text": "Too long. That runs through to the goalkeeper.",
    "caption": "Too long. That runs through to the goalkeeper.",
    "basis": "simulated"
   },
   {
-   "id": "l194",
+   "id": "l072",
    "voice": "second",
-   "start": 858.88,
-   "end": 863.28,
-   "text": "You do not envy Langenus today. Every decision, half the ground hates him.",
-   "caption": "You do not envy Langenus today. Every decision, half the ground hates him.",
+   "start": 337.67,
+   "end": 342.02,
+   "text": "Della Torre would rather be anywhere else than one against one with Castro.",
+   "caption": "Della Torre would rather be anywhere else than one against one with Castro.",
    "basis": "opinion"
   },
   {
-   "id": "l195",
+   "id": "l073",
    "voice": "main",
-   "start": 865.36,
-   "end": 867.64,
-   "text": "Mascheroni heads it down to Andrade.",
-   "caption": "Mascheroni heads it down to Andrade.",
+   "start": 342.32,
+   "end": 344.6,
+   "text": "Fernandez, wants it, and he gets it.",
+   "caption": "Fernandez, wants it, and he gets it.",
    "basis": "simulated"
   },
   {
-   "id": "l196",
+   "id": "l074",
    "voice": "main",
-   "start": 867.94,
-   "end": 870.85,
-   "text": "Iriarte drifts inside and nobody goes with him.",
-   "caption": "Iriarte drifts inside and nobody goes with him.",
+   "start": 344.9,
+   "end": 347.98,
+   "text": "Juan Evaristo saw that coming from a long way off.",
+   "caption": "Juan Evaristo saw that coming from a long way off.",
    "basis": "simulated"
   },
   {
-   "id": "l197",
+   "id": "l075",
    "voice": "main",
-   "start": 871.15,
-   "end": 873.72,
-   "text": "Suarez was there again. He is everywhere.",
-   "caption": "Suarez was there again. He is everywhere.",
-   "basis": "simulated"
+   "start": 353.9,
+   "end": 359.82,
+   "text": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
+   "caption": "Neither of these two has lost a match at this tournament. After today, that changes for one of them.",
+   "basis": "sourced"
   },
   {
-   "id": "l198",
+   "id": "l076",
    "voice": "second",
-   "start": 876.51,
-   "end": 879.82,
-   "text": "Argentina need something special, and they need it soon.",
-   "caption": "Argentina need something special, and they need it soon.",
+   "start": 363.44,
+   "end": 367.09,
+   "text": "A heavy ball and heavy boots. And still they can make it talk.",
+   "caption": "A heavy ball and heavy boots. And still they can make it talk.",
    "basis": "opinion"
   },
   {
-   "id": "l199",
+   "id": "l077",
+   "voice": "main",
+   "start": 373.9,
+   "end": 379.37,
+   "text": "These two met in the Olympic final two years ago as well. They needed a replay to settle it.",
+   "caption": "These two met in the Olympic final two years ago as well. They needed a replay to settle it.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l078",
    "voice": "second",
-   "start": 886.41,
-   "end": 892.46,
+   "start": 381.82,
+   "end": 385.31,
+   "text": "You would not bet on this one yet. Not with your own money.",
+   "caption": "You would not bet on this one yet. Not with your own money.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l079",
+   "voice": "main",
+   "start": 387.19,
+   "end": 390.1,
+   "text": "Juan Evaristo picks it up in the centre circle.",
+   "caption": "Juan Evaristo picks it up in the centre circle.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l080",
+   "voice": "main",
+   "start": 390.4,
+   "end": 395.18,
+   "text": "Mascheroni keeps showing him the outside, and in the end there is no pitch left.",
+   "caption": "Mascheroni keeps showing him the outside, and in the end there is no pitch left.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l081",
+   "voice": "second",
+   "start": 395.48,
+   "end": 398.16,
+   "text": "I love that. Head up, no panic, right pass.",
+   "caption": "I love that. Head up, no panic, right pass.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l082",
+   "voice": "second",
+   "start": 400.14,
+   "end": 403.85,
+   "text": "Gestido is pointing where he wants it. He is the boss in there.",
+   "caption": "Gestido is pointing where he wants it. He is the boss in there.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l083",
+   "voice": "second",
+   "start": 405.6,
+   "end": 409.66,
+   "text": "There is a long way to go, and you can see that nobody wants to rush.",
+   "caption": "There is a long way to go, and you can see that nobody wants to rush.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l084",
+   "voice": "main",
+   "start": 412.66,
+   "end": 415.51,
+   "text": "Uruguay have it, and Gestido wants it to feet.",
+   "caption": "Uruguay have it, and Gestido wants it to feet.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l085",
+   "voice": "main",
+   "start": 415.81,
+   "end": 417.93,
+   "text": "Fernandez drives forward with it.",
+   "caption": "Fernandez drives forward with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l086",
+   "voice": "main",
+   "start": 418.23,
+   "end": 420.23,
+   "text": "One pass too many from Uruguay.",
+   "caption": "One pass too many from Uruguay.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l087",
+   "voice": "main",
+   "start": 422.14,
+   "end": 424.48,
+   "text": "Peucelle holds it up, waits for help.",
+   "caption": "Peucelle holds it up, waits for help.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l088",
+   "voice": "main",
+   "start": 424.78,
+   "end": 427.86,
+   "text": "Well held up by Nasazzi, until his friends arrive.",
+   "caption": "Well held up by Nasazzi, until his friends arrive.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l089",
+   "voice": "second",
+   "start": 428.16,
+   "end": 432.39,
+   "text": "Peucelle and Stabile are too close together. One man can mark them both.",
+   "caption": "Peucelle and Stabile are too close together. One man can mark them both.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l090",
+   "voice": "main",
+   "start": 433.81,
+   "end": 437.4,
+   "text": "Andrade takes the throw himself, and gets it straight back.",
+   "caption": "Andrade takes the throw himself, and gets it straight back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l091",
+   "voice": "main",
+   "start": 437.7,
+   "end": 439.82,
+   "text": "Scarone flicks it on for Iriarte.",
+   "caption": "Scarone flicks it on for Iriarte.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l092",
+   "voice": "main",
+   "start": 440.12,
+   "end": 443.71,
+   "text": "Paternoster makes himself big, and Uruguay have to go back.",
+   "caption": "Paternoster makes himself big, and Uruguay have to go back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l093",
+   "voice": "second",
+   "start": 444.01,
+   "end": 446.41,
+   "text": "Neither side has really taken hold of it.",
+   "caption": "Neither side has really taken hold of it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l094",
+   "voice": "second",
+   "start": 448.02,
+   "end": 451.85,
+   "text": "Watch the space behind Mascheroni. That is where I would play it.",
+   "caption": "Watch the space behind Mascheroni. That is where I would play it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l095",
+   "voice": "second",
+   "start": 453.61,
+   "end": 457.15,
+   "text": "They keep going down that side. Somebody has seen something.",
+   "caption": "They keep going down that side. Somebody has seen something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l096",
+   "voice": "main",
+   "start": 460.0,
+   "end": 463.25,
+   "text": "Botasso drops it on the toe of Juan Evaristo. Lovely.",
+   "caption": "Botasso drops it on the toe of Juan Evaristo. Lovely.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l097",
+   "voice": "main",
+   "start": 463.55,
+   "end": 466.86,
+   "text": "Peucelle turns Mascheroni one way, and goes the other.",
+   "caption": "Peucelle turns Mascheroni one way, and goes the other.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l098",
+   "voice": "main",
+   "start": 467.16,
+   "end": 469.9,
+   "text": "The gap was there. It is not there any more.",
+   "caption": "The gap was there. It is not there any more.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l099",
+   "voice": "main",
+   "start": 470.87,
+   "end": 473.55,
+   "text": "Stabile is in behind! Uruguay want offside!",
+   "caption": "Stabile is in behind! Uruguay want offside!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l100",
+   "voice": "main",
+   "start": 474.3,
+   "end": 479.37,
+   "text": "No flag! Stabile puts it in from close range, and Argentina lead by two goals to one!",
+   "caption": "No flag! Stabile puts it in from close range, and Argentina lead by two goals to one!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l101",
+   "voice": "second",
+   "start": 479.72,
+   "end": 484.92,
+   "text": "The Uruguayans are furious. They are sure he was offside. The referee is not interested.",
+   "caption": "The Uruguayans are furious. They are sure he was offside. The referee is not interested.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l102",
+   "voice": "main",
+   "start": 485.27,
+   "end": 489.09,
+   "text": "Guillermo Stabile, and the hosts are behind in their own final.",
+   "caption": "Guillermo Stabile, and the hosts are behind in their own final.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l103",
+   "voice": "main",
+   "start": 489.44,
+   "end": 493.43,
+   "text": "Stabile, in the thirty-seventh minute. Argentina two, Uruguay one.",
+   "caption": "Stabile, in the thirty-seventh minute. Argentina two, Uruguay one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l104",
+   "voice": "second",
+   "start": 493.78,
+   "end": 498.69,
+   "text": "A striker's goal. He is two steps ahead of his marker, and he only needs one touch.",
+   "caption": "A striker's goal. He is two steps ahead of his marker, and he only needs one touch.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l105",
+   "voice": "second",
+   "start": 499.73,
+   "end": 504.99,
+   "text": "Before today Uruguay had played three matches here, with eleven goals for and one against.",
+   "caption": "Before today Uruguay had played three matches here, with eleven goals for and one against.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l106",
+   "voice": "main",
+   "start": 508.97,
+   "end": 511.54,
+   "text": "Monti gives it away, straight to Andrade.",
+   "caption": "Monti gives it away, straight to Andrade.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l107",
+   "voice": "main",
+   "start": 511.84,
+   "end": 514.64,
+   "text": "Andrade carries it at Monti, straight at him.",
+   "caption": "Andrade carries it at Monti, straight at him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l108",
+   "voice": "main",
+   "start": 514.94,
+   "end": 517.62,
+   "text": "Argentina win it, and now it is their turn.",
+   "caption": "Argentina win it, and now it is their turn.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l109",
+   "voice": "second",
+   "start": 520.13,
+   "end": 522.81,
+   "text": "Uruguay are still in this, all the way in it.",
+   "caption": "Uruguay are still in this, all the way in it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l110",
+   "voice": "second",
+   "start": 525.82,
+   "end": 529.94,
+   "text": "Peucelle has his goal, and he is playing like a man who wants another.",
+   "caption": "Peucelle has his goal, and he is playing like a man who wants another.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l111",
+   "voice": "main",
+   "start": 530.24,
+   "end": 532.81,
+   "text": "Botasso, to Paternoster, to Suarez. Easy.",
+   "caption": "Botasso, to Paternoster, to Suarez. Easy.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l112",
+   "voice": "main",
+   "start": 533.11,
+   "end": 536.13,
+   "text": "The pass is behind him, and the move breaks down.",
+   "caption": "The pass is behind him, and the move breaks down.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l113",
+   "voice": "second",
+   "start": 538.61,
+   "end": 542.73,
+   "text": "A good defender makes you do what he wants. Della Torre is doing that.",
+   "caption": "A good defender makes you do what he wants. Della Torre is doing that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l114",
+   "voice": "second",
+   "start": 545.47,
+   "end": 549.47,
+   "text": "Argentina have the goal, and now they can wait and hit on the break.",
+   "caption": "Argentina have the goal, and now they can wait and hit on the break.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l115",
+   "voice": "main",
+   "start": 554.2,
+   "end": 557.79,
+   "text": "The whistle goes for half-time. Argentina two, Uruguay one.",
+   "caption": "The whistle goes for half-time. Argentina two, Uruguay one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l116",
+   "voice": "second",
+   "start": 558.14,
+   "end": 563.06,
+   "text": "So Argentina win the half played with Argentina's ball. Now out comes the other one.",
+   "caption": "So Argentina win the half played with Argentina's ball. Now out comes the other one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l117",
+   "voice": "main",
+   "start": 563.41,
+   "end": 566.94,
+   "text": "Uruguay have forty-five minutes to rescue their own party.",
+   "caption": "Uruguay have forty-five minutes to rescue their own party.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l118",
+   "voice": "main",
+   "start": 568.49,
+   "end": 570.78,
+   "text": "The teams are back out. Second half.",
+   "caption": "The teams are back out. Second half.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l119",
+   "voice": "main",
+   "start": 573.04,
+   "end": 575.67,
+   "text": "Mascheroni finds Gestido, between two men.",
+   "caption": "Mascheroni finds Gestido, between two men.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l120",
+   "voice": "main",
+   "start": 575.97,
+   "end": 578.48,
+   "text": "And Juan Evaristo tracks back to win it.",
+   "caption": "And Juan Evaristo tracks back to win it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l121",
+   "voice": "second",
+   "start": 578.78,
+   "end": 583.63,
+   "text": "Juan Evaristo wins it, gives it, and goes to win it again. That is his whole job.",
+   "caption": "Juan Evaristo wins it, gives it, and goes to win it again. That is his whole job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l122",
+   "voice": "main",
+   "start": 586.6,
+   "end": 589.79,
+   "text": "It is with Suarez, wide on the right, near the line.",
+   "caption": "It is with Suarez, wide on the right, near the line.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l123",
+   "voice": "main",
+   "start": 590.09,
+   "end": 592.32,
+   "text": "Argentina keep coming. Monti again.",
+   "caption": "Argentina keep coming. Monti again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l124",
+   "voice": "main",
+   "start": 592.62,
+   "end": 595.53,
+   "text": "He waits too long, and Nasazzi closes the door.",
+   "caption": "He waits too long, and Nasazzi closes the door.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l125",
+   "voice": "second",
+   "start": 598.27,
+   "end": 602.9,
+   "text": "They talk about forwards all week. It is the Argentine midfield doing the work.",
+   "caption": "They talk about forwards all week. It is the Argentine midfield doing the work.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l126",
+   "voice": "main",
+   "start": 604.97,
+   "end": 608.11,
+   "text": "A throw-in to Uruguay, taken quickly by Mascheroni.",
+   "caption": "A throw-in to Uruguay, taken quickly by Mascheroni.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l127",
+   "voice": "main",
+   "start": 608.41,
+   "end": 610.92,
+   "text": "He finds Scarone, with his back to goal.",
+   "caption": "He finds Scarone, with his back to goal.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l128",
+   "voice": "main",
+   "start": 611.22,
+   "end": 614.47,
+   "text": "That is over-hit, and he puts up a hand to say sorry.",
+   "caption": "That is over-hit, and he puts up a hand to say sorry.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l129",
+   "voice": "second",
+   "start": 614.77,
+   "end": 618.43,
+   "text": "That is a brave pass. If it goes wrong, everybody blames you.",
+   "caption": "That is a brave pass. If it goes wrong, everybody blames you.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l130",
+   "voice": "second",
+   "start": 621.43,
+   "end": 626.4,
+   "text": "Both of them won their semi-final by six goals to one. So nobody is here by accident.",
+   "caption": "Both of them won their semi-final by six goals to one. So nobody is here by accident.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l131",
+   "voice": "second",
+   "start": 629.44,
+   "end": 632.7,
+   "text": "Uruguay have not lost their heads. That is a good sign.",
+   "caption": "Uruguay have not lost their heads. That is a good sign.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l132",
+   "voice": "second",
+   "start": 634.44,
+   "end": 639.13,
+   "text": "Paternoster is more of a midfielder than a defender when Argentina have the ball.",
+   "caption": "Paternoster is more of a midfielder than a defender when Argentina have the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l133",
+   "voice": "main",
+   "start": 641.43,
+   "end": 646.27,
+   "text": "First match of this World Cup for Argentina, they beat France by one goal to nil.",
+   "caption": "First match of this World Cup for Argentina, they beat France by one goal to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l134",
+   "voice": "second",
+   "start": 650.61,
+   "end": 655.47,
+   "text": "It is a dangerous lead, one goal. You do not know whether to attack or to hold on.",
+   "caption": "It is a dangerous lead, one goal. You do not know whether to attack or to hold on.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l135",
+   "voice": "second",
+   "start": 657.42,
+   "end": 659.25,
+   "text": "Monti has hardly wasted a ball.",
+   "caption": "Monti has hardly wasted a ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l136",
+   "voice": "main",
+   "start": 660.97,
+   "end": 663.82,
+   "text": "Won back by Monti, and Argentina can go again.",
+   "caption": "Won back by Monti, and Argentina can go again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l137",
+   "voice": "main",
+   "start": 664.12,
+   "end": 667.88,
+   "text": "Nasazzi takes no chances, and it goes back where it came from.",
+   "caption": "Nasazzi takes no chances, and it goes back where it came from.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l138",
+   "voice": "second",
+   "start": 668.18,
+   "end": 672.13,
+   "text": "A twisted ankle here, and you stay on and limp. That is how it is.",
+   "caption": "A twisted ankle here, and you stay on and limp. That is how it is.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l139",
+   "voice": "main",
+   "start": 674.61,
+   "end": 677.52,
+   "text": "A lovely touch from Cea, and he is facing goal.",
+   "caption": "A lovely touch from Cea, and he is facing goal.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 677.82,
+   "end": 680.9,
+   "text": "Della Torre puts it out for a throw. Safety first.",
+   "caption": "Della Torre puts it out for a throw. Safety first.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l141",
+   "voice": "second",
+   "start": 681.2,
+   "end": 685.08,
+   "text": "Everybody in here has an opinion about Cea. Including Della Torre.",
+   "caption": "Everybody in here has an opinion about Cea. Including Della Torre.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l142",
+   "voice": "main",
+   "start": 688.17,
+   "end": 691.08,
+   "text": "Cea has it, through the middle, he keeps going!",
+   "caption": "Cea has it, through the middle, he keeps going!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 691.83,
+   "end": 695.93,
+   "text": "Cea! Two each! He danced straight through the centre of the defence!",
+   "caption": "Cea! Two each! He danced straight through the centre of the defence!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l144",
+   "voice": "second",
+   "start": 696.28,
+   "end": 701.02,
+   "text": "New half, new ball, new game. Now it is their turn to play with their own ball.",
+   "caption": "New half, new ball, new game. Now it is their turn to play with their own ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 701.37,
+   "end": 704.39,
+   "text": "Cea, in the fifty-seventh minute. It is two each.",
+   "caption": "Cea, in the fifty-seventh minute. It is two each.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l146",
+   "voice": "second",
+   "start": 704.74,
+   "end": 710.11,
+   "text": "That is close control. The ball stays right on his foot, and he lets the defenders dive in.",
+   "caption": "That is close control. The ball stays right on his foot, and he lets the defenders dive in.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l147",
+   "voice": "second",
+   "start": 713.63,
+   "end": 715.29,
+   "text": "It is still finely balanced.",
+   "caption": "It is still finely balanced.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l148",
+   "voice": "main",
+   "start": 716.66,
+   "end": 719.52,
+   "text": "Suarez turns on the ball, that is nicely done.",
+   "caption": "Suarez turns on the ball, that is nicely done.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l149",
+   "voice": "main",
+   "start": 719.82,
+   "end": 722.84,
+   "text": "Suarez steps over it, and Ferreira is behind him.",
+   "caption": "Suarez steps over it, and Ferreira is behind him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 723.14,
+   "end": 726.11,
+   "text": "Nasazzi does the simple thing, and does it well.",
+   "caption": "Nasazzi does the simple thing, and does it well.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l151",
+   "voice": "second",
+   "start": 726.41,
+   "end": 730.29,
+   "text": "Ferreira and Stabile understand each other. You cannot coach that.",
+   "caption": "Ferreira and Stabile understand each other. You cannot coach that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l152",
+   "voice": "second",
+   "start": 733.16,
+   "end": 737.44,
+   "text": "Ballestrero is a long way off his line. I hope he knows what he is doing.",
+   "caption": "Ballestrero is a long way off his line. I hope he knows what he is doing.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l153",
+   "voice": "main",
+   "start": 741.43,
+   "end": 746.78,
+   "text": "This stadium was built for the tournament. It opened only days after the tournament began.",
+   "caption": "This stadium was built for the tournament. It opened only days after the tournament began.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l154",
+   "voice": "second",
+   "start": 749.96,
+   "end": 751.96,
+   "text": "Argentina do not mind this at all.",
+   "caption": "Argentina do not mind this at all.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l155",
+   "voice": "main",
+   "start": 752.26,
+   "end": 755.22,
+   "text": "A header from Nasazzi, and it drops for Andrade.",
+   "caption": "A header from Nasazzi, and it drops for Andrade.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l156",
+   "voice": "main",
+   "start": 755.52,
+   "end": 758.78,
+   "text": "Argentina have it now, and Suarez is asking for calm.",
+   "caption": "Argentina have it now, and Suarez is asking for calm.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l157",
+   "voice": "second",
+   "start": 761.14,
+   "end": 764.22,
+   "text": "I cannot separate these two, and I have been trying.",
+   "caption": "I cannot separate these two, and I have been trying.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l158",
+   "voice": "second",
+   "start": 771.43,
+   "end": 774.97,
+   "text": "It began well for Uruguay. Peru, beaten by one goal to nil.",
+   "caption": "It began well for Uruguay. Peru, beaten by one goal to nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l159",
+   "voice": "second",
+   "start": 778.68,
+   "end": 782.11,
+   "text": "Nothing between them so far, on the pitch or on the board.",
+   "caption": "Nothing between them so far, on the pitch or on the board.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l160",
+   "voice": "main",
+   "start": 782.41,
+   "end": 785.94,
+   "text": "Fernandez tries to turn, and Monti takes it away from him.",
+   "caption": "Fernandez tries to turn, and Monti takes it away from him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l161",
+   "voice": "main",
+   "start": 786.24,
+   "end": 788.36,
+   "text": "Nasazzi has seen that one before.",
+   "caption": "Nasazzi has seen that one before.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l162",
+   "voice": "second",
+   "start": 791.11,
+   "end": 795.39,
+   "text": "That is a run for the team. Nobody passes to him, and he does it anyway.",
+   "caption": "That is a run for the team. Nobody passes to him, and he does it anyway.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l163",
+   "voice": "main",
+   "start": 798.0,
+   "end": 801.08,
+   "text": "Iriarte, a long way out. He is going to have a go!",
+   "caption": "Iriarte, a long way out. He is going to have a go!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l164",
+   "voice": "main",
+   "start": 801.83,
+   "end": 807.52,
+   "text": "Oh, what a strike! Santos Iriarte, from about twenty-five metres, and Uruguay are back in front!",
+   "caption": "Oh, what a strike! Santos Iriarte, from about twenty-five metres, and Uruguay are back in front!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l165",
+   "voice": "second",
+   "start": 807.87,
+   "end": 812.33,
+   "text": "You do not save those. You just turn round and pick the ball out of the net.",
+   "caption": "You do not save those. You just turn round and pick the ball out of the net.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l166",
+   "voice": "main",
+   "start": 812.68,
+   "end": 816.67,
+   "text": "Iriarte, in the sixty-eighth minute. Argentina two, Uruguay three.",
+   "caption": "Iriarte, in the sixty-eighth minute. Argentina two, Uruguay three.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l167",
+   "voice": "second",
+   "start": 817.02,
+   "end": 822.79,
+   "text": "From there you have to strike through the middle of the ball. He did, and it just kept travelling.",
+   "caption": "From there you have to strike through the middle of the ball. He did, and it just kept travelling.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 826.07,
+   "end": 829.26,
+   "text": "Dorado has Della Torre backing off, and backing off.",
+   "caption": "Dorado has Della Torre backing off, and backing off.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l169",
+   "voice": "main",
+   "start": 829.56,
+   "end": 833.27,
+   "text": "Argentina shut the gate, with Suarez the last man through it.",
+   "caption": "Argentina shut the gate, with Suarez the last man through it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l170",
+   "voice": "second",
+   "start": 833.57,
+   "end": 837.22,
+   "text": "Langenus has the best view in the ground, and the hardest job.",
+   "caption": "Langenus has the best view in the ground, and the hardest job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l171",
+   "voice": "main",
+   "start": 839.76,
+   "end": 843.18,
+   "text": "Ferreira and Peucelle, side by side, both asking for it.",
+   "caption": "Ferreira and Peucelle, side by side, both asking for it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l172",
+   "voice": "main",
+   "start": 843.48,
+   "end": 846.1,
+   "text": "Mascheroni gets a foot in. Good defending.",
+   "caption": "Mascheroni gets a foot in. Good defending.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l173",
+   "voice": "second",
+   "start": 846.4,
+   "end": 849.77,
+   "text": "If you let Juan Evaristo turn, you are running backwards.",
+   "caption": "If you let Juan Evaristo turn, you are running backwards.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l174",
+   "voice": "second",
+   "start": 852.79,
+   "end": 856.74,
+   "text": "The Uruguayan fans are looking at their watches more than the pitch.",
+   "caption": "The Uruguayan fans are looking at their watches more than the pitch.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l175",
+   "voice": "second",
+   "start": 859.65,
+   "end": 863.02,
+   "text": "Watch the goalkeeper's position. He is almost a defender.",
+   "caption": "Watch the goalkeeper's position. He is almost a defender.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l176",
+   "voice": "second",
+   "start": 865.17,
+   "end": 867.62,
+   "text": "Uruguay are in no hurry over anything now.",
+   "caption": "Uruguay are in no hurry over anything now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l177",
+   "voice": "main",
+   "start": 867.92,
+   "end": 871.29,
+   "text": "Nasazzi steps in front of Stabile and takes it off him.",
+   "caption": "Nasazzi steps in front of Stabile and takes it off him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l178",
+   "voice": "main",
+   "start": 871.59,
+   "end": 875.58,
+   "text": "Cea and Iriarte go for the same ball, and neither of them gets it.",
+   "caption": "Cea and Iriarte go for the same ball, and neither of them gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l179",
+   "voice": "second",
+   "start": 877.9,
+   "end": 881.62,
+   "text": "Watch Peucelle when he does not have it. He never stops moving.",
+   "caption": "Watch Peucelle when he does not have it. He never stops moving.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l180",
+   "voice": "second",
+   "start": 883.21,
+   "end": 886.35,
+   "text": "Mascheroni has got two jobs there, and only two legs.",
+   "caption": "Mascheroni has got two jobs there, and only two legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l181",
+   "voice": "second",
+   "start": 891.43,
+   "end": 897.48,
    "text": "Look at Castro. He lost part of his arm in an accident when he was a boy. It has never slowed him down.",
    "caption": "Look at Castro. He lost part of his arm in an accident when he was a boy. It has never slowed him down.",
    "basis": "sourced"
   },
   {
-   "id": "l200",
-   "voice": "second",
-   "start": 896.15,
-   "end": 899.98,
-   "text": "I would try one from distance, just to make the goalkeeper think.",
-   "caption": "I would try one from distance, just to make the goalkeeper think.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l201",
+   "id": "l182",
    "voice": "main",
-   "start": 900.28,
-   "end": 903.58,
-   "text": "A throw-in to Argentina, taken quickly by Paternoster.",
-   "caption": "A throw-in to Argentina, taken quickly by Paternoster.",
+   "start": 900.71,
+   "end": 903.06,
+   "text": "Low into Stabile, and he has company.",
+   "caption": "Low into Stabile, and he has company.",
    "basis": "simulated"
   },
   {
-   "id": "l202",
+   "id": "l183",
    "voice": "main",
-   "start": 903.88,
-   "end": 908.16,
-   "text": "He cannot find a way through, and Argentina turn round and start again.",
-   "caption": "He cannot find a way through, and Argentina turn round and start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l203",
-   "voice": "main",
-   "start": 911.23,
-   "end": 914.48,
-   "text": "Uruguay keep it. Nasazzi, Fernandez, back to Nasazzi.",
-   "caption": "Uruguay keep it. Nasazzi, Fernandez, back to Nasazzi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l204",
-   "voice": "main",
-   "start": 914.78,
-   "end": 917.41,
-   "text": "Fernandez looks for the gap. Is there one?",
-   "caption": "Fernandez looks for the gap. Is there one?",
-   "basis": "simulated"
-  },
-  {
-   "id": "l205",
-   "voice": "main",
-   "start": 917.71,
-   "end": 919.42,
-   "text": "Della Torre heads it away.",
-   "caption": "Della Torre heads it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l206",
-   "voice": "second",
-   "start": 919.72,
-   "end": 924.75,
-   "text": "They are going to have to go round Argentina, because they are not going through them.",
-   "caption": "They are going to have to go round Argentina, because they are not going through them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l207",
-   "voice": "main",
-   "start": 926.15,
-   "end": 928.84,
-   "text": "Here come Argentina. Suarez leads them out.",
-   "caption": "Here come Argentina. Suarez leads them out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l208",
-   "voice": "main",
-   "start": 929.14,
-   "end": 932.73,
-   "text": "Cut out by Mascheroni, who has had a very tidy game so far.",
-   "caption": "Cut out by Mascheroni, who has had a very tidy game so far.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l209",
-   "voice": "second",
-   "start": 933.03,
-   "end": 936.97,
-   "text": "Argentina have to throw bodies forward. What have they got to lose?",
-   "caption": "Argentina have to throw bodies forward. What have they got to lose?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l210",
-   "voice": "main",
-   "start": 939.41,
-   "end": 942.6,
-   "text": "Gestido asks for it, and Mascheroni gives it to him.",
-   "caption": "Gestido asks for it, and Mascheroni gives it to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l211",
-   "voice": "main",
-   "start": 942.9,
-   "end": 944.84,
-   "text": "Ball over the top for Scarone.",
-   "caption": "Ball over the top for Scarone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l212",
-   "voice": "main",
-   "start": 945.14,
-   "end": 948.28,
-   "text": "It is cleared, but only as far as the halfway line.",
-   "caption": "It is cleared, but only as far as the halfway line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l213",
-   "voice": "main",
-   "start": 951.22,
-   "end": 953.45,
-   "text": "One-two between Suarez and Stabile.",
-   "caption": "One-two between Suarez and Stabile.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l214",
-   "voice": "main",
-   "start": 953.75,
-   "end": 956.89,
-   "text": "A lovely touch from Stabile, and he is facing goal.",
-   "caption": "A lovely touch from Stabile, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l215",
-   "voice": "main",
-   "start": 957.19,
-   "end": 959.87,
+   "start": 903.36,
+   "end": 906.04,
    "text": "Nasazzi is strong, and he shepherds it out.",
    "caption": "Nasazzi is strong, and he shepherds it out.",
    "basis": "simulated"
   },
   {
-   "id": "l216",
+   "id": "l184",
    "voice": "second",
-   "start": 961.26,
-   "end": 964.12,
-   "text": "The first pass forward is always the hardest one.",
-   "caption": "The first pass forward is always the hardest one.",
+   "start": 906.34,
+   "end": 909.82,
+   "text": "One ball into the box, that is all it takes to change this.",
+   "caption": "One ball into the box, that is all it takes to change this.",
    "basis": "opinion"
   },
   {
-   "id": "l217",
+   "id": "l185",
    "voice": "main",
-   "start": 966.82,
-   "end": 968.99,
-   "text": "Nasazzi plays it short to Andrade.",
-   "caption": "Nasazzi plays it short to Andrade.",
-   "basis": "simulated"
+   "start": 911.43,
+   "end": 914.9,
+   "text": "Sixteen goals in four matches for Argentina before today.",
+   "caption": "Sixteen goals in four matches for Argentina before today.",
+   "basis": "sourced"
   },
   {
-   "id": "l218",
-   "voice": "main",
-   "start": 969.29,
-   "end": 973.05,
-   "text": "Fernandez goes himself, he has a lot of grass in front of him.",
-   "caption": "Fernandez goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l219",
-   "voice": "main",
-   "start": 973.35,
-   "end": 974.5,
-   "text": "Out for a throw.",
-   "caption": "Out for a throw.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l220",
-   "voice": "main",
-   "start": 975.85,
-   "end": 979.61,
-   "text": "Argentina win it in midfield, Monti with a good strong tackle.",
-   "caption": "Argentina win it in midfield, Monti with a good strong tackle.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l221",
-   "voice": "main",
-   "start": 979.91,
-   "end": 982.59,
-   "text": "He is crowded out. Three of them round him.",
-   "caption": "He is crowded out. Three of them round him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l222",
+   "id": "l186",
    "voice": "second",
-   "start": 982.89,
-   "end": 986.37,
-   "text": "Francisco Olazar has picked this team to attack. So attack.",
-   "caption": "Francisco Olazar has picked this team to attack. So attack.",
+   "start": 918.84,
+   "end": 922.67,
+   "text": "Andrade saw it. Good players see it. The very good ones play it.",
+   "caption": "Andrade saw it. Good players see it. The very good ones play it.",
    "basis": "opinion"
   },
   {
-   "id": "l223",
-   "voice": "second",
-   "start": 987.79,
-   "end": 991.56,
-   "text": "Look at the shape of Argentina. Two lines, very close together.",
-   "caption": "Look at the shape of Argentina. Two lines, very close together.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l224",
-   "voice": "second",
-   "start": 994.3,
-   "end": 998.81,
-   "text": "Nice and calm from Ballestrero. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Ballestrero. A nervous goalkeeper makes a nervous defence.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l225",
+   "id": "l187",
    "voice": "main",
-   "start": 1002.98,
-   "end": 1006.06,
+   "start": 922.97,
+   "end": 926.28,
+   "text": "Uruguay have won the second ball. It is Andrade's now.",
+   "caption": "Uruguay have won the second ball. It is Andrade's now.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l188",
+   "voice": "main",
+   "start": 926.58,
+   "end": 930.57,
+   "text": "And it will not come down for Scarone. Paternoster heads it clear.",
+   "caption": "And it will not come down for Scarone. Paternoster heads it clear.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l189",
+   "voice": "main",
+   "start": 932.3,
+   "end": 935.44,
+   "text": "Paternoster goes past Castro as if he is not there.",
+   "caption": "Paternoster goes past Castro as if he is not there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l190",
+   "voice": "main",
+   "start": 935.74,
+   "end": 939.73,
+   "text": "Mascheroni sticks to him like chewing gum, and wins it in the end.",
+   "caption": "Mascheroni sticks to him like chewing gum, and wins it in the end.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l191",
+   "voice": "second",
+   "start": 940.03,
+   "end": 943.68,
+   "text": "Good players make time. Monti has made himself a whole second.",
+   "caption": "Good players make time. Monti has made himself a whole second.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l192",
+   "voice": "second",
+   "start": 945.9,
+   "end": 949.73,
+   "text": "Castro has gone quiet. That worries me more than when he is loud.",
+   "caption": "Castro has gone quiet. That worries me more than when he is loud.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l193",
+   "voice": "second",
+   "start": 951.24,
+   "end": 954.96,
+   "text": "Paternoster is giving Cea two metres. I would not give him one.",
+   "caption": "Paternoster is giving Cea two metres. I would not give him one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l194",
+   "voice": "main",
+   "start": 956.28,
+   "end": 959.07,
+   "text": "Nasazzi takes it down on his thigh. No panic.",
+   "caption": "Nasazzi takes it down on his thigh. No panic.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l195",
+   "voice": "main",
+   "start": 959.37,
+   "end": 962.85,
+   "text": "A little chip from Andrade, down the side of Paternoster.",
+   "caption": "A little chip from Andrade, down the side of Paternoster.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l196",
+   "voice": "main",
+   "start": 963.15,
+   "end": 966.29,
+   "text": "Monti blocks the pass, and it spins away to nobody.",
+   "caption": "Monti blocks the pass, and it spins away to nobody.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l197",
+   "voice": "second",
+   "start": 966.59,
+   "end": 969.79,
+   "text": "There is a pass on there, and Andrade has not seen it.",
+   "caption": "There is a pass on there, and Andrade has not seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l198",
+   "voice": "second",
+   "start": 972.26,
+   "end": 975.8,
+   "text": "Argentina play as if they have all afternoon to find the gap.",
+   "caption": "Argentina play as if they have all afternoon to find the gap.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l199",
+   "voice": "second",
+   "start": 978.45,
+   "end": 981.88,
+   "text": "Good pressing. Three men, one ball, and nowhere to turn.",
+   "caption": "Good pressing. Three men, one ball, and nowhere to turn.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l200",
+   "voice": "second",
+   "start": 984.05,
+   "end": 987.71,
+   "text": "Uruguay are dropping deeper and deeper. That is always a risk.",
+   "caption": "Uruguay are dropping deeper and deeper. That is always a risk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l201",
+   "voice": "main",
+   "start": 988.01,
+   "end": 990.63,
+   "text": "Here come Argentina. Monti leads them out.",
+   "caption": "Here come Argentina. Monti leads them out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l202",
+   "voice": "main",
+   "start": 990.93,
+   "end": 994.52,
+   "text": "Mario Evaristo lets it run too far, and Mascheroni mops up.",
+   "caption": "Mario Evaristo lets it run too far, and Mascheroni mops up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l203",
+   "voice": "second",
+   "start": 997.24,
+   "end": 1000.5,
+   "text": "Mascheroni has a lovely left foot, or a very lucky one.",
+   "caption": "Mascheroni has a lovely left foot, or a very lucky one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l204",
+   "voice": "second",
+   "start": 1002.6,
+   "end": 1005.4,
+   "text": "The clock is the best defender Uruguay have got.",
+   "caption": "The clock is the best defender Uruguay have got.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l205",
+   "voice": "main",
+   "start": 1008.0,
+   "end": 1011.08,
    "text": "Uruguay swing one in from the right. Castro is up!",
    "caption": "Uruguay swing one in from the right. Castro is up!",
    "basis": "sourced"
   },
   {
-   "id": "l226",
+   "id": "l206",
    "voice": "main",
-   "start": 1006.81,
-   "end": 1010.74,
+   "start": 1011.83,
+   "end": 1015.76,
    "text": "Castro with the header! Four goals to two! That is the World Cup!",
    "caption": "Castro with the header! Four goals to two! That is the World Cup!",
    "basis": "sourced"
   },
   {
-   "id": "l227",
+   "id": "l207",
    "voice": "second",
-   "start": 1011.09,
-   "end": 1016.17,
+   "start": 1016.11,
+   "end": 1021.19,
    "text": "Castro, who lost part of an arm as a boy, has just finished the first World Cup final.",
    "caption": "Castro, who lost part of an arm as a boy, has just finished the first World Cup final.",
    "basis": "opinion"
   },
   {
-   "id": "l228",
+   "id": "l208",
    "voice": "main",
-   "start": 1016.52,
-   "end": 1020.4,
+   "start": 1021.54,
+   "end": 1025.42,
    "text": "Castro, in the eighty-ninth minute. Argentina two, Uruguay four.",
    "caption": "Castro, in the eighty-ninth minute. Argentina two, Uruguay four.",
    "basis": "sourced"
   },
   {
-   "id": "l229",
+   "id": "l209",
    "voice": "second",
-   "start": 1020.75,
-   "end": 1026.17,
+   "start": 1025.77,
+   "end": 1031.19,
    "text": "Good movement. He attacks the ball, he does not wait for it, and he heads it on the way up.",
    "caption": "Good movement. He attacks the ball, he does not wait for it, and he heads it on the way up.",
    "basis": "opinion"
   },
   {
-   "id": "l230",
+   "id": "l210",
    "voice": "main",
-   "start": 1028.05,
-   "end": 1030.62,
+   "start": 1032.19,
+   "end": 1034.76,
    "text": "The referee looks at his watch. He blows!",
    "caption": "The referee looks at his watch. He blows!",
    "basis": "sourced"
   },
   {
-   "id": "l231",
+   "id": "l211",
    "voice": "main",
-   "start": 1030.97,
-   "end": 1034.45,
+   "start": 1035.11,
+   "end": 1038.59,
    "text": "It is over! Uruguay are the first champions of the world!",
    "caption": "It is over! Uruguay are the first champions of the world!",
    "basis": "sourced"
   },
   {
-   "id": "l232",
+   "id": "l212",
    "voice": "second",
-   "start": 1034.8,
-   "end": 1040.57,
+   "start": 1038.94,
+   "end": 1044.71,
    "text": "Behind at the break, three goals without reply after it. A tale of two halves, and two footballs.",
    "caption": "Behind at the break, three goals without reply after it. A tale of two halves, and two footballs.",
    "basis": "opinion"
   },
   {
-   "id": "l233",
+   "id": "l213",
    "voice": "main",
-   "start": 1040.92,
-   "end": 1045.19,
+   "start": 1045.06,
+   "end": 1049.33,
    "text": "Every final since then started here, in Montevideo, in nineteen thirty.",
    "caption": "Every final since then started here, in Montevideo, in nineteen thirty.",
    "basis": "sourced"
   },
   {
-   "id": "l234",
+   "id": "l214",
    "voice": "main",
-   "start": 1046.34,
-   "end": 1050.04,
+   "start": 1050.48,
+   "end": 1054.18,
    "text": "The Argentine goals. Peucelle, twenty. Stabile, thirty-seven.",
    "caption": "The Argentine goals. Peucelle, twenty. Stabile, thirty-seven.",
    "basis": "sourced"
   },
   {
-   "id": "l235",
+   "id": "l215",
    "voice": "main",
-   "start": 1050.39,
-   "end": 1056.14,
+   "start": 1054.53,
+   "end": 1060.28,
    "text": "The Uruguayan goals. Dorado, twelve. Cea, fifty-seven. Iriarte, sixty-eight. Castro, eighty-nine.",
    "caption": "The Uruguayan goals. Dorado, twelve. Cea, fifty-seven. Iriarte, sixty-eight. Castro, eighty-nine.",
    "basis": "sourced"
   },
   {
-   "id": "l236",
+   "id": "l216",
    "voice": "main",
-   "start": 1056.49,
-   "end": 1061.05,
+   "start": 1060.63,
+   "end": 1065.19,
    "text": "Alberto Suppici is the coach of the champions, and Nasazzi is their captain.",
    "caption": "Alberto Suppici is the coach of the champions, and Nasazzi is their captain.",
    "basis": "sourced"
   },
   {
-   "id": "l237",
+   "id": "l217",
    "voice": "second",
-   "start": 1061.4,
-   "end": 1069.8,
-   "text": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
+   "start": 1065.54,
+   "end": 1072.45,
+   "text": "The goals and the chances you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
+   "caption": "The goals and the chances you saw all really happened. The passing in between is ours, drawn by hand, stick by stick.",
    "basis": "sourced"
   },
   {
-   "id": "l238",
+   "id": "l218",
    "voice": "main",
-   "start": 1070.15,
-   "end": 1076.75,
+   "start": 1072.8,
+   "end": 1079.4,
    "text": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
    "caption": "There are twenty-three of these matches, and every one has a story. Pick another one, and we will see you there.",
    "basis": "opinion"
