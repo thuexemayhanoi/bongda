@@ -645,6 +645,8 @@ def skel(pl):
     return {k: v + o for k, v in J.items()}
 
 
+# faces: how far the inner end of the eyebrow drops (frown) or rises (worry)
+BROW = dict(focus=0.1, calm=0.0, smile=-0.04, joy=-0.02, fear=-0.14, sad=-0.16, cry=-0.16, angry=0.17, pain=0.12, shout=0.08)
 LIMBS = [("nk", "pel")] + [
     (a + k, b + k)
     for k in "LR"
@@ -877,10 +879,24 @@ def player(c, cam, pl):
                 c.arc(ex, 0, R * 0.085, 0, 6.29)
                 c.fill()
                 c.set_line_width(R * 0.1)
-                br = {"focus": 0.1, "joy": -0.02, "fear": -0.14}[e]
+                br = BROW[e]
+                if e == "pain" or e == "cry":  # eyes shut
+                    c.set_source_rgb(*CREAM)
+                    c.arc(ex, 0, R * 0.12, 0, 6.29)
+                    c.fill()
+                    c.set_source_rgb(*INK)
+                    c.move_to(ex - R * 0.14, R * 0.02)
+                    c.line_to(ex, R * (0.08 if e == "cry" else -0.05))
+                    c.line_to(ex + R * 0.14, R * 0.02)
+                    c.stroke()
                 c.move_to(ex - sd * R * 0.17, -R * 0.24 + R * br)
                 c.line_to(ex + sd * R * 0.17, -R * 0.3 - R * br * 0.6)
                 c.stroke()
+                if e == "cry":
+                    c.set_source_rgb(0.3, 0.62, 0.95)
+                    c.arc(ex + sd * R * 0.06, R * (0.24 + 0.22 * ((TM * 1.3 + sd * 0.25) % 1)), R * 0.075, 0, 6.29)
+                    c.fill()
+                    c.set_source_rgb(*INK)
             if e == "joy":
                 c.arc(cx, R * 0.28, R * 0.34, 0, math.pi)
                 c.close_path()
@@ -888,6 +904,33 @@ def player(c, cam, pl):
             elif e == "fear":
                 c.arc(cx, R * 0.48, R * 0.16, 0, 6.29)
                 c.fill()
+            elif e == "shout":
+                c.save()
+                c.translate(cx, R * 0.5)
+                c.scale(1, 1.25)
+                c.arc(0, 0, R * 0.22, 0, 6.29)
+                c.restore()
+                c.fill()
+            elif e in ("sad", "cry"):
+                c.set_line_width(R * 0.1)
+                c.arc(cx, R * 0.66, R * 0.22, math.pi * 1.15, math.pi * 1.85)
+                c.stroke()
+            elif e in ("angry", "pain"):  # clenched teeth
+                c.rectangle(cx - R * 0.25, R * 0.36, R * 0.5, R * 0.22)
+                c.set_source_rgb(*WHITE)
+                c.fill_preserve()
+                c.set_source_rgb(*INK)
+                c.set_line_width(R * 0.07)
+                c.stroke()
+                c.set_line_width(R * 0.045)
+                for i in (-1, 0, 1):
+                    c.move_to(cx + i * R * 0.125, R * 0.36)
+                    c.line_to(cx + i * R * 0.125, R * 0.58)
+                c.stroke()
+            elif e == "smile":
+                c.set_line_width(R * 0.1)
+                c.arc(cx, R * 0.24, R * 0.26, math.pi * 0.15, math.pi * 0.85)
+                c.stroke()
             else:
                 c.set_line_width(R * 0.1)
                 c.move_to(cx - R * 0.17, R * 0.47)
