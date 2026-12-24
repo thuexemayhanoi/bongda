@@ -1,4 +1,4 @@
-# Brazil vs Italy: 120 Minutes in the California Heat | World Cup Final 1994
+# Brazil vs Italy: Romario Meets Baggio in the Heat | World Cup Final 1994
 
 Video 25:52 · Rose Bowl, Pasadena, United States · 1994-07-17 · kick-off 12:30 · referee Sandor Puhl (Hungary)
 

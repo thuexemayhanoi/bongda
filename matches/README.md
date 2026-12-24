@@ -18,7 +18,7 @@ Titles, thumbnails and everything said before kick-off keep the result, the scor
 | 1982 | Italy vs West Germany: Two Giants, One Night in Madrid · World Cup Final 1982 | MADRID 1982 | 17:53 | [read](1982/script.md) · [json](1982/script.json) |
 | 1986 | Argentina vs West Germany: Who Can Stop Maradona? · World Cup Final 1986 | STOP MARADONA? | 17:53 | [read](1986/script.md) · [json](1986/script.json) |
 | 1990 | Argentina vs West Germany: The Angriest Final Ever · World Cup 1990 | ANGRIEST FINAL | 17:50 | [read](1990/script.md) · [json](1990/script.json) |
-| 1994 | Brazil vs Italy: 120 Minutes in the California Heat · World Cup Final 1994 | CALIFORNIA HEAT | 25:52 | [read](1994/script.md) · [json](1994/script.json) |
+| 1994 | Brazil vs Italy: Romario Meets Baggio in the Heat · World Cup Final 1994 | CALIFORNIA HEAT | 25:52 | [read](1994/script.md) · [json](1994/script.json) |
 | 1998 | Brazil vs France: What Happened to Ronaldo? · World Cup Final 1998 | WHAT HAPPENED? | 19:03 | [read](1998/script.md) · [json](1998/script.json) |
 | 2002 | Brazil vs Germany: Ronaldo Against Oliver Kahn · World Cup Final 2002 | RONALDO v KAHN | 18:15 | [read](2002/script.md) · [json](2002/script.json) |
 | 2006 | France vs Italy: Zidane's Very Last Match · World Cup Final 2006 | ZIDANE'S LAST MATCH | 25:08 | [read](2006/script.md) · [json](2006/script.json) |

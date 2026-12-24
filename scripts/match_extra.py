@@ -17,7 +17,7 @@ TITLES = {
 1982:("Italy vs West Germany: Two Giants, One Night in Madrid | World Cup Final 1982","MADRID 1982"),
 1986:("Argentina vs West Germany: Who Can Stop Maradona? | World Cup Final 1986","STOP MARADONA?"),
 1990:("Argentina vs West Germany: The Angriest Final Ever | World Cup 1990","ANGRIEST FINAL"),
-1994:("Brazil vs Italy: 120 Minutes in the California Heat | World Cup Final 1994","CALIFORNIA HEAT"),
+1994:("Brazil vs Italy: Romario Meets Baggio in the Heat | World Cup Final 1994","CALIFORNIA HEAT"),
 1998:("Brazil vs France: What Happened to Ronaldo? | World Cup Final 1998","WHAT HAPPENED?"),
 2002:("Brazil vs Germany: Ronaldo Against Oliver Kahn | World Cup Final 2002","RONALDO v KAHN"),
 2006:("France vs Italy: Zidane's Very Last Match | World Cup Final 2006","ZIDANE'S LAST MATCH"),
