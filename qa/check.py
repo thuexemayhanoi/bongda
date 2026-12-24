@@ -1,9 +1,9 @@
-"""Measured checks that must pass before any video is made.  python3 qa/check.py [--speech]"""
+"""Measured checks that must pass before any video is made.  python3 qa/check.py [--fast] [--speech]"""
 import collections, glob, json, os, re, sys
 import numpy as np
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-sys.path[:0] = [ROOT, os.path.join(ROOT, "scripts")]
+sys.path[:0] = [ROOT, os.path.join(ROOT, "scripts"), os.path.join(ROOT, "qa")]
 from engine import stickball as e
 import check_script
 
@@ -56,9 +56,16 @@ ok("23 stadiums with a source, a drawing and lines", not weak and len(ST) == len
 
 # scripts never say who the commentator is
 ok("scripts carry no commentator name", not sum(check_script.check(p) for p in glob.glob(f"{ROOT}/demo/*script.json") + glob.glob(f"{ROOT}/matches/*/script.json")))
-trap = ["Commentator: Goal!", "MC: welcome!", "Hello, I'm John and this is the final.", "Peter Smith: What a goal!", "My name is Alex.", "Thank you, David. Back to you."]
-fine = ["Goal! Pele rises and heads it in!", "Maradona finds Burruchaga: he is through!", "Eighty-eight minutes gone.", "This is the final everyone waited for."]
+trap = ["Commentator: Goal!", "MC: welcome!", "Hello, I'm John and this is the final.", "Peter Smith: What a goal!", "My name is Alex.", "Thank you, David. Back to you.", "George: Goal!", "Goal! Michael, what a strike.", "Voice 1: He scores.", "**1** He scores.", "[excited] He scores!", "He scores! (pause)", "This is a Kokoro voice.", "bm_george He scores."]
+fine = ["Goal! Pele rises and heads it in!", "Maradona finds Burruchaga: he is through!", "Eighty-eight minutes gone.", "This is the final everyone waited for.", "The referee is George Reader, from England.", "They call this place the Colossus of Santa Ursula."]
 ok("the checker catches names and passes players", all(check_script.problems(x) for x in trap) and not any(check_script.problems(x) for x in fine), str([x for x in trap if not check_script.problems(x)] + [x for x in fine if check_script.problems(x)]))
+
+# what the ear of scripts/voice.py calls an extra word
+from voice import extra
+
+heard = [("Straight at Pagliuca.", "George. Straight at Pagliuca.", 1), ("Straight at Pagliuca.", "Straight at Pagliuca. I'm Michael.", 1), ("Fair weather today.", "Hello everyone. Fair weather today.", 1), ("In goal, number one, Romero.", "In goal, number one, Romero. Back to you, David.", 1),
+    ("Straight at Pagliuca.", "Straight at Pally Luca.", 0), ("The attendance is seventy-four thousand, seven hundred and thirty-eight.", "The attendance is 74,738.", 0), ("Gotze! Left foot!", "Gerte, left foot.", 0), ("The referee is George Reader.", "The referee is George Reader.", 0)]
+ok("listening back: added words are caught, misheard names and figures are not", all(bool(extra(a, b)) == bool(w) for a, b, w in heard), str([b for a, b, w in heard if bool(extra(a, b)) != bool(w)]))
 
 # scripts agree with the match data
 LU = json.load(open(f"{ROOT}/data/lineups.json"))
@@ -118,7 +125,8 @@ ok(f"{len(F)} skills move cleanly: feet reach the ground, standing feet do not s
 
 
 def run_in(n):
-    return n, skills.Actor(0, 9, [(0, 0, 0), (1.6, 7, 0), (6.5, 20, 3)], [(1.6, n)]).faults()
+    end = max(6.5, 1.6 + skills.MOVES[n].len + 3.0)  # somebody who lies on the ground needs his time first
+    return n, skills.Actor(0, 9, [(0, 0, 0), (1.6, 7, 0), (end, 20, 3)], [(1.6, n)]).faults()
 
 
 with get_context("fork").Pool(min(4, os.cpu_count())) as pool:
@@ -166,11 +174,29 @@ ok("offside: level is off until 1990 and on from 1994, own half and behind the b
 # sounds
 import soundfile as sf
 
-for p in sorted(glob.glob(f"{ROOT}/assets/audio/*.flac")):
+LOOPS = ("crowd_bed", "crowd_vuvuzela", "samba", "rain", "music_walk")
+NEED = set("crowd_bed crowd_roar crowd_goal_shout crowd_chant crowd_cheer crowd_ooh crowd_boo crowd_gasp applause stand_drums trumpet_call air_horn rattle samba crowd_vuvuzela rain kick net slide post post_wood whistle whoosh slow_boom drum music_intro music_walk music_outro sting_break".split())
+weak, have = [], set()
+for p in sorted(glob.glob(f"{ROOT}/assets/audio/*.*")):
+    n = os.path.basename(p).split(".")[0]
     x, sr = sf.read(p)
-    if sr != 48000 or np.abs(x).max() > 0.99 or np.abs(x).max() < 0.3 or np.abs(x[-20:]).max() > 0.05 or np.isnan(x).any():
-        ok(os.path.basename(p), False)
-ok("sound files: 48 kHz, no clipping, clean endings", True)
+    x = x if x.ndim == 2 else x[:, None]
+    have.add(n)
+    if sr != 48000 or not 0.3 <= np.abs(x).max() <= 0.99 or np.isnan(x).any(): weak.append((n, "level"))
+    if n not in LOOPS and np.abs(x[-20:]).max() > 0.05: weak.append((n, "ends with a click"))
+    if n in LOOPS and np.abs(x[0] - x[-1]).max() > 0.35: weak.append((n, "the loop clicks"))
+ok(f"{len(have)} sounds, instruments and pieces of music: 48 kHz, no clipping, clean ends and loops", not weak and NEED <= have, str(weak + sorted(NEED - have)) if weak or NEED - have else "")
+
+# whole matches, played without drawing: about five minutes
+if "--fast" not in sys.argv:
+    from match_check import whole
+
+    weak, tot = [], collections.Counter()
+    with get_context("fork").Pool(min(4, os.cpu_count())) as pool:
+        for y, b, q in pool.imap(whole, [f["year"] for f in FIN]):
+            weak += [(y, *x) for x in b]
+            tot.update(shots=q["shots"], sounds=q["sounds"], cues=q["cues"], missed=q["missed"])
+    ok("23 matches play from the script: every goal in the net at its second by its scorer, nobody faster than 11 m/s, the ball stays in the picture, every goal and card has its sound", not weak, str(weak[:6]) if weak else f"{tot['shots']} shots, {tot['sounds']} sounds, {1 - tot['missed'] / tot['cues']:.0%} of the named players on the ball when they are named")
 
 if "--speech" in sys.argv:  # needs faster-whisper and out/voice
     from faster_whisper import WhisperModel

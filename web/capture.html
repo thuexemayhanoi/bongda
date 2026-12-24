@@ -1,0 +1,21 @@
+<!DOCTYPE html><meta charset="utf-8"><title>stage</title><style>html,body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"/web/node_modules/three/build/three.module.js"}}</script>
+<script type="module">
+import { Stage, fonts } from '/web/stage.js';
+// opened by render.mjs: /web/capture.html?dir=/out/2014/&scale=1
+const q = new URLSearchParams(location.search), dir = q.get('dir'), img = u => new Promise((ok, no) => { const i = new Image(); i.onload = () => ok(i); i.onerror = no; i.src = u; });
+await fonts('/assets/fonts/');
+const world = await (await fetch(dir + 'world.json')).json(), crowd = new Float32Array(await (await fetch(dir + 'crowd.bin')).arrayBuffer());
+const cards = {}; for (const n of (q.get('cards') || '').split(',').filter(Boolean)) cards[n] = await img(`${dir}cards/${n}.png`);
+const stage = new Stage(world, crowd, cards, { scale: +(q.get('scale') || 1), aa: q.get('aa') === '1' });
+let chunk = -1, F = null;
+const load = async i => { if (i !== chunk) { F = await (await fetch(`${dir}f_${String(i).padStart(5, '0')}.json`)).json(); chunk = i; } return F; };
+const blob = (c, k) => new Promise(ok => c.toBlob(ok, 'image/jpeg', k));
+// draw pictures [a, b) of one chunk and send each to the server that pipes them into ffmpeg
+window.run = async (i, a, b, url, k = 0.93) => { const F = await load(i); let t = 0, prev = Promise.resolve(); for (let n = a; n < Math.min(b, F.length); n++) { const t0 = performance.now(); stage.draw(F[n]); const j = await blob(stage.out, k); t += performance.now() - t0; await prev; prev = fetch(`${url}?n=${n}`, { method: 'POST', body: j }); } await prev; return t; };
+window.still = async (i, n, k = 0.93) => { const F = await load(i); stage.draw(F[n]); const j = await blob(stage.out, k), r = new FileReader(); return new Promise(ok => { r.onload = () => ok(r.result); r.readAsDataURL(j); }); };
+window.time = async (i, n) => { const F = await load(i), t0 = performance.now(); for (let j = 0; j < 4; j++) { stage.draw(F[n]); await blob(stage.out, 0.93); } return (performance.now() - t0) / 4; };
+window.parts = async (i, n) => { const F = await load(i), q = F[n], g = stage.gl.getContext(), px = new Uint8Array(4), R = {}, tm = (k, f) => { const t = performance.now(); for (let j = 0; j < 3; j++) f(); R[k] = Math.round((performance.now() - t) / 3); }; stage.draw(q); tm('gl', () => { stage.world(q); g.readPixels(0, 0, 1, 1, g.RGBA, g.UNSIGNED_BYTE, px); }); tm('copy', () => { stage.c.drawImage(stage.gl.domElement, 0, 0); stage.c.getImageData(0, 0, 1, 1); }); const M = stage.men(q); tm('shadow', () => { stage.shadows(M); stage.c.getImageData(0, 0, 1, 1); }); tm('men', () => { stage.c.lineCap = stage.c.lineJoin = 'round'; for (const m of M) stage.player(m, 0); stage.c.getImageData(0, 0, 1, 1); }); tm('goals', () => { stage.goal(1, false); stage.goal(-1, false); stage.c.getImageData(0, 0, 1, 1); }); const t = performance.now(); await blob(stage.out, 0.93); R.jpeg = Math.round(performance.now() - t); return JSON.stringify(R); };
+window.exp = async (i, n) => { const F = await load(i), q = F[n], g = stage.gl.getContext(), px = new Uint8Array(4), R = {}, tm = (k) => { const t = performance.now(); for (let j = 0; j < 4; j++) { stage.world(q); g.readPixels(0, 0, 1, 1, g.RGBA, g.UNSIGNED_BYTE, px); } R[k] = Math.round((performance.now() - t) / 4); }; stage.draw(q); tm('all'); const fs = stage.panels.filter(p => p.f); fs.forEach(p => p.g.remove(p.f)); tm('no crowd'); stage.panels.forEach(p => p.g.remove(p.m)); tm('no panels'); stage.back.traverse(o => o.isMesh && o.visible && (o.visible = o === stage.back)); tm('no back'); return JSON.stringify(R); };
+window.ready = true;
+</script>
