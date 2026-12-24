@@ -19,14 +19,17 @@ Kênh YouTube **tiếng Anh**, tái hiện **toàn bộ các trận tranh chức
 - Không có nhãn người nói trong câu đọc ("Commentator:", "MC:", "John:"), không tự giới thiệu ("I'm ...", "My name is ..."), không gọi tên nhau ("Thank you, David", "Back to you").
 - Tên cầu thủ, đội tuyển, sân vận động thì đọc bình thường.
 - Ai đọc câu nào chỉ ghi ở trường `voice` (`main` hoặc `second`), không ghi trong `text`, `caption` hay `script.md`.
-- **Không có tên giọng TTS** (George, Michael, Kokoro...) và **không có nhãn hay chỉ dẫn** ("Voice 1", "[excited]", dấu sao, ngoặc) trong bất kỳ bản kịch bản nào, vì giọng đọc đôi khi đọc luôn các chữ đó. Tên người thật trùng tên giọng (trọng tài George Reader...) khai báo trong `PEOPLE` của `scripts/check_script.py`.
+- **Không có tên giọng TTS** (George, Michael, Kokoro...) và **không có nhãn hay chỉ dẫn** ("Voice 1", "[excited]", dấu sao, ngoặc) trong bất kỳ bản kịch bản nào, vì giọng đọc đôi khi đọc luôn các chữ đó. Tên người thật trùng tên giọng (trọng tài George Reader...) khai báo trong `PEOPLE` của `scripts/namegate.py`.
 - Đưa kịch bản cho công cụ đọc nào thì dùng `matches/<năm>/read.txt`: chỉ có lời đọc, không có gì khác.
 - **Thu xong phải nghe lại.** `scripts/voice.py` tự cho máy nghe từng câu, câu nào có chữ ngoài kịch bản thì thu lại, vẫn sai thì báo lỗi và dừng. File thu ở nơi khác thì kiểm bằng `python3 scripts/voice.py --listen <script.json> <thư mục>`.
 - **Không nói trước kết quả.** Tiêu đề, thumbnail, mô tả và mọi câu trước giờ bóng lăn không được lộ tỷ số, đội thắng thua, số thẻ vàng, thẻ đỏ. Tên hai đội luôn xếp theo bảng chữ cái, không xếp đội thắng trước.
 - Thẻ, bàn thắng, thay người chỉ được đọc đúng phút xảy ra. Tổng kết để ở cuối video.
 - Mỗi bàn thắng phải có cách ghi bàn và một câu phân tích kỹ thuật dứt điểm (`TECH` trong `scripts/match_extra.py`).
 - Chạy `python3 scripts/check_script.py <script.json>` trước khi thu. `scripts/voice.py` tự từ chối kịch bản vi phạm.
-- Giọng hiện tại là **giọng tạm**, khai báo ở `data/voices.json`. Khi chủ kênh chọn giọng chính thức, chỉ sửa file đó.
+- **Cổng chặn tên** `scripts/namegate.py` (chủ kênh yêu cầu 24/12/2026): không tên MC, không tên giọng TTS (cả giọng Anh Kokoro lẫn giọng Việt như Hải Đăng, có dấu hay không dấu) trong lời đọc, phụ đề, chữ trên hình, tiêu đề, thumbnail, mô tả, file thu. `make.py voice` và `make.py video` tự gọi cổng này, `qa/check.py` kiểm đủ 23 trận. Gặp tên thì sửa kịch bản, **không nới cổng**. Người, câu lạc bộ, địa danh có thật bị trùng tên thì thêm vào `PEOPLE`.
+- **Kênh tiếng Anh dùng giọng Anh bản xứ, không dùng giọng Việt** (chủ kênh chốt 24/12/2026). 11 giọng chọn sẵn ở `library` trong `data/voices.json`, lấy từ dàn giọng của `stickman-studio`. Nghe cả 11: `python3 scripts/sampler.py out/voices.mp3`.
+- **Một giọng Mỹ duy nhất đọc mọi trận**, đã chốt ngày 24/12/2026, ghi ở `voices` trong `data/voices.json`. `main` và `second` là cùng một người, câu `second` đọc chậm hơn một chút. Muốn đổi giọng chỉ sửa file đó.
+- Câu hô bàn thắng tự được nâng giọng (`lift` trong `scripts/voice.py`): cao hơn, nhanh hơn một chút.
 
 ## Kỹ năng cầu thủ và luật bóng đá
 
@@ -108,7 +111,7 @@ Máy dựng hoạt động thế nào:
 | `data/road.json` | Đường vào chung kết và các lần gặp trước ở World Cup. Tạo bằng `scripts/build_road.py` |
 | `data/world_cup_finals.xlsx` | Bảng tổng hợp: 23 trận, bàn thắng, thẻ, đội hình, luân lưu, áo, sân, 1.068 trận World Cup, nguồn. Tạo bằng `scripts/build_workbook.py` |
 | `matches/<năm>/` | Kịch bản từng trận: `script.md` để xem có giờ, `read.txt` chỉ có lời đọc, `script.json` để máy thu giọng và dựng hình |
-| `data/voices.json` | Giọng đọc tạm |
+| `data/voices.json` | Giọng đang dùng, 11 giọng Anh để chọn, giọng khán giả |
 | `demo/` | Trận mẫu 20 giây, hai đội hư cấu. `skills_film.py`: clip mẫu 20 giây dùng `skills.Actor`, nối 6 kỹ năng, có quay chậm |
 | `scripts/` | Tạo dữ liệu trận, nghiên cứu (`finals_research.py`), viết và kiểm kịch bản, thu giọng |
 | `qa/` | Ảnh kiểm tra, phép đo, báo cáo điểm. `match_check.py` chơi thử cả trận và đo. `qa/stadiums/` và `qa/teams/` có ảnh từng sân, từng thẻ đội hình |

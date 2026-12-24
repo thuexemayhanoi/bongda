@@ -113,7 +113,17 @@ def srt(y, d):
     print(len(out), "subtitles in", f"{d}/captions.srt")
 
 
+def gate(y, d=None, r=None):
+    "no name of a presenter or a reading voice: script, screen, recordings, subtitles"
+    sys.path.insert(0, f"{ROOT}/scripts")
+    import namegate
+
+    if not namegate.gate(y, d, r):
+        sys.exit("a name of a voice or a presenter, or a recording nobody listened to: change the script or record again")
+
+
 def voice(y, d):
+    gate(y)
     sh(sys.executable, "scripts/voice.py", f"matches/{y}/script.json", f"{d}/voice")
 
 
@@ -156,13 +166,15 @@ def video(y, d, a, b, jobs):
 
     r = reel.Reel(y)
     n = math.ceil(r.n / 300)
+    gate(y, None, r)
     if a is None and b is None:
         voice(y, d)
+        srt(y, d)
+        gate(y, d)
         if not os.path.exists(f"{d}/sound.wav"):
             mix.mix(y, d)
         draw(y, d, range(n), jobs)
-        join(d, range(n), f"{d}/sound.wav", f"{d}/video.mp4")
-        return srt(y, d)
+        return join(d, range(n), f"{d}/sound.wav", f"{d}/video.mp4")
     i0, i1 = int((a or 0) // 10), min(n, math.ceil((b or r.len) / 10))
     draw(y, d, range(i0, i1), jobs)
     keep = f"{d}/sound.wav.keep"
@@ -236,8 +248,8 @@ if __name__ == "__main__":
         n = math.ceil(reel.Reel(y).n / 300)
         draw(y, d, range(int(q.rest[0]), n, int(q.rest[1])), q.jobs)
     if q.what == "join":
-        n = len(glob.glob(f"{d}/v_*.mp4"))
-        join(d, range(n), f"{d}/sound.wav", f"{d}/video.mp4")
         srt(y, d)
+        gate(y, d)
+        join(d, range(len(glob.glob(f"{d}/v_*.mp4"))), f"{d}/sound.wav", f"{d}/video.mp4")
     if q.what == "preview":
         preview(y, *q.rest, d)

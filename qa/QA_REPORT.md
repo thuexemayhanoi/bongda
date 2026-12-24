@@ -26,8 +26,8 @@ Mức đạt: từ 7 đến 10. Điểm hình ảnh do AI tự chấm khi xem �
 | 23 sân vận động | 8 | `stadiums_air.jpg`, `stadiums_inside.jpg`, dữ kiện có nguồn từng sân | Hình giản lược, không đúng tỷ lệ, chưa đối chiếu ảnh từng sân |
 | Thẻ sân, thẻ đội hình | 8,5 | `teams.jpg`, `qa/stadiums`, tên nước đọc rõ, không lộ kết quả | |
 | 29 âm thanh, nhạc cụ và nhạc | 7,5 | 48 kHz, không vỡ tiếng, vòng lặp không lách cách | Mới đo, **chưa có người nghe duyệt**. Nhạc cụ là tiếng tổng hợp, không phải thu thật |
-| Bản trộn cả trận | 7,5 | Thử trận 2014: -14 LUFS, đỉnh -1,7 dB, giọng cao hơn khán giả 12,7 dB (trung vị). Máy vẫn nghe ra 89% số từ trong bản trộn | Chưa có người nghe duyệt |
-| Giọng bình luận tạm | 7 | Trận 2014: máy nghe lại cả 288 câu, không câu nào thừa chữ | Độ phấn khích chưa có người nghe duyệt. Tên cầu thủ đọc theo kiểu Anh |
+| Bản trộn cả trận | 7,5 | Thử trận 2014: -14 LUFS, đỉnh -1,7 dB, giọng cao hơn khán giả 12,2 dB (trung vị). Máy vẫn nghe ra 86% số từ trong bản trộn | Chưa có người nghe duyệt |
+| Giọng bình luận: một giọng Mỹ, miễn phí | 7,5 | Trận 2014: máy nghe lại cả 288 câu, không câu nào thừa chữ, không câu nào phải thu lại. Câu hô bàn thắng được nâng giọng | Chưa có người nghe duyệt trọn trận. Tên cầu thủ đọc theo kiểu Mỹ |
 
 ## Đã sửa để đạt 7
 
@@ -46,6 +46,8 @@ Mức đạt: từ 7 đến 10. Điểm hình ảnh do AI tự chấm khi xem �
 - Khoảng 10% góc máy gần để bóng chạy ra ngoài khung: nay máy quay dẫn theo bóng và cắt đúng lúc.
 - Bản đọc kịch bản có nhãn "Voice 1", "voice 2", số 1 và 2 ở đầu mỗi câu: đã xóa ở cả 23 trận. Thêm `read.txt` chỉ có lời đọc.
 - Giọng đọc có thể chèn thêm chữ: nay máy nghe lại từng câu, có chữ thừa thì thu lại.
+
+- Tên MC và tên giọng TTS: một cổng chung `scripts/namegate.py` cho lời đọc, phụ đề, chữ trên hình, tiêu đề, mô tả, thumbnail và file thu.
 
 ## Nguồn áo
 

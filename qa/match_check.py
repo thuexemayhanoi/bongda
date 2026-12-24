@@ -47,6 +47,10 @@ def picture(r):
     S = r.d["result_after_match"]["score"]
     if not f or [f[0], f[1]] != [S[c] for c in r.m.code]:
         bad.append(("final score", f and f[:2], S))
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    from namegate import screen_hits, text_hits
+
+    bad += [("the name of a voice or a presenter", *q) for q in text_hits(y)[0] + screen_hits(r)[0]]
     E, _ = mix.plan(r)
     near = lambda t, n, a=0.5: any(k == n and abs(s - t) < a for s, k, *_ in E)
     for e in r.d["events"]:

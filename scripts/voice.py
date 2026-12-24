@@ -10,12 +10,13 @@ run fails and names the line. Lines that are already recorded are kept, so a sto
 Models (~350 MB, once): kokoro-v1.0.onnx and voices-v1.0.bin from github.com/thewh1teagle/kokoro-onnx (release model-files-v1.0)
 in ~/.cache/kokoro. Listening: faster-whisper, model base.en (~140 MB, once).
 """
-import difflib, hashlib, json, os, re, sys
+import difflib, hashlib, json, os, re, subprocess, sys
 import numpy as np, soundfile as sf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from check_script import INTRO, MACHINE, PEOPLE, VOICE_NAME, check
+from check_script import INTRO, MACHINE, check
+from namegate import names
 
 ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
 TENS = "- - twenty thirty forty fifty sixty seventy eighty ninety".split()
@@ -30,9 +31,9 @@ def words(t):
 def extra(text, heard):
     "words that were spoken but do not stand in the script: [] is good"
     a, b = words(text), words(heard)
-    for m in VOICE_NAME.finditer(heard):
-        if m.group(1).lower() not in a:
-            return [m.group(0)]
+    for m in names(heard):
+        if not set(words(m)) & set(a):
+            return [m]
     if m := (MACHINE.search(heard) or INTRO.search(heard)):
         if not set(words(m.group(0))) <= set(a):
             return [m.group(0)]
@@ -47,6 +48,30 @@ def extra(text, heard):
         if op == "insert" and (edge or len(B) > 1) or op == "replace" and (long > 9 or len(B) > len(A) + 2):
             out.append(" ".join(B))
     return out
+
+
+# How much is happening: 2 the call of a goal, 1 a line that is shouted, 0 plain talk. (semitones, tempo)
+HEAT = {0: None, 1: (0.7, 1.02), 2: (1.9, 1.05)}
+
+
+def heat(l, goals):
+    if any(l["start"] < g + 4.5 and l["end"] > g - 0.4 for g in goals) and "!" in l["text"]:
+        return 2
+    return int(l["text"].rstrip().endswith("!"))
+
+
+def lift(x, sr, h):
+    "raise a line the way a voice rises when it gets excited: higher, a little faster, brighter"
+    if not HEAT[h]:
+        return x
+    up, tempo = HEAT[h]
+    f = f"rubberband=pitch={2 ** (up / 12):.4f}:tempo={tempo}:formant=preserved,equalizer=f=2800:t=q:w=1:g={2 * h},acompressor=threshold=0.1:ratio=2.5:attack=5:release=90"
+    x = np.pad(x, sr // 5)  # the stretcher blurs the edges: give it silence, cut that off again
+    q = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", f, "-f", "f32le", "-"], input=x.astype(np.float32).tobytes(), capture_output=True, check=True)
+    y = np.frombuffer(q.stdout, np.float32)
+    i = np.where(np.abs(y) > 0.01)[0]
+    y = y[max(0, i[0] - sr // 50) : i[-1] + sr // 20]
+    return y * min(1, 0.95 / (np.abs(y).max() + 1e-9))
 
 
 class Ear:
@@ -65,6 +90,10 @@ class Ear:
         return " ".join(q.text for q in s.m.transcribe(np.pad(x, (1600, 4800)), beam_size=1, condition_on_previous_text=False, without_timestamps=True)[0]).strip()
 
 
+def signature(l, v, h):
+    return hashlib.md5(json.dumps([l["text"], {k: v[k] for k in ("voice", "lang", "speed")}, round(l["end"] - l["start"], 2), HEAT[h]]).encode()).hexdigest()[:12]
+
+
 def main():
     argv = [a for a in sys.argv[1:] if a[0] != "-"]
     only, deaf = "--listen" in sys.argv, "--no-listen" in sys.argv
@@ -72,13 +101,14 @@ def main():
     if check(script):
         sys.exit("script rejected, nothing was recorded")
     cfg = json.load(open(os.path.join(HERE, "..", "data", "voices.json"), encoding="utf8"))
-    lines = json.load(open(script, encoding="utf8"))["lines"]
+    S = json.load(open(script, encoding="utf8"))
+    lines, goals = S["lines"], [e["t"] for e in S.get("events", []) if e["type"] == "goal"]
     os.makedirs(out, exist_ok=True)
     log = f"{out}/heard.json"
     H = json.load(open(log)) if os.path.exists(log) else {}
     K, ear = None, None if deaf else Ear()
 
-    def say(name, text, voice, lang, speed):
+    def say(name, text, voice, lang, speed, h=0):
         nonlocal K
         if K is None:
             from kokoro_onnx import Kokoro
@@ -87,7 +117,7 @@ def main():
             K = Kokoro(f"{d}/kokoro-v1.0.onnx", f"{d}/voices-v1.0.bin")
         x, sr = K.create(text, voice=voice, lang=lang, speed=speed)
         i = np.where(np.abs(x) > 0.01)[0]
-        x = x[max(0, i[0] - sr // 50) : i[-1] + sr // 20]
+        x = lift(x[max(0, i[0] - sr // 50) : i[-1] + sr // 20], sr, h)
         sf.write(f"{out}/{name}.wav", x, sr)
         return len(x) / sr
 
@@ -95,7 +125,8 @@ def main():
     for l, nx in zip(lines, lines[1:] + [None]):
         v, p = cfg["voices"][l["voice"]], f"{out}/{l['id']}.wav"
         room = l["end"] - l["start"]
-        sig = hashlib.md5(json.dumps([l["text"], {k: v[k] for k in ("voice", "lang", "speed")}, round(room, 2)]).encode()).hexdigest()[:12]
+        h = heat(l, goals)
+        sig = signature(l, v, h)
         q = H.get(l["id"], {})
         if q.get("ok") and q.get("sig") == sig and os.path.exists(p):
             continue
@@ -105,9 +136,9 @@ def main():
         ex, text = [], ""
         for k, f in enumerate((1.0, 0.96, 1.04, 0.92)):  # another speed is another reading
             if not only:
-                t = say(l["id"], l["text"], v["voice"], v["lang"], v["speed"] * f)
+                t = say(l["id"], l["text"], v["voice"], v["lang"], v["speed"] * f, h)
                 if t > room:  # speak a little faster rather than run into the next line
-                    t = say(l["id"], l["text"], v["voice"], v["lang"], min(1.35, v["speed"] * f * t / room * 1.03))
+                    t = say(l["id"], l["text"], v["voice"], v["lang"], min(1.35, v["speed"] * f * t / room * 1.03), h)
             else:
                 t = sf.info(p).duration
             if ear is None:

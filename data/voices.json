@@ -1,19 +1,19 @@
 {
- "status": "temporary",
- "note": "Placeholder commentary voices until the owner picks the final ones. Change them here only, never in a script.",
+ "status": "chosen",
+ "note": "One American commentator reads every match (owner, 24 Dec 2026: one free native American or British voice). Compared on real lines of five matches: clear, and the liveliest of the American voices. Change it here only, never in a script. No name in this file may ever be spoken or shown: scripts/namegate.py checks it.",
  "engine": "kokoro-onnx 0.6.1 (Apache-2.0, offline, CPU)",
  "voices": {
   "main": {
-   "voice": "bm_george",
-   "lang": "en-gb",
-   "speed": 1.12,
+   "voice": "am_fenrir",
+   "lang": "en-us",
+   "speed": 1.0,
    "use": "play-by-play"
   },
   "second": {
-   "voice": "am_michael",
+   "voice": "am_fenrir",
    "lang": "en-us",
-   "speed": 1.08,
-   "use": "short reactions and replays"
+   "speed": 0.97,
+   "use": "the same man, a little calmer: remarks and replays"
   }
  },
  "crowd": [
@@ -22,8 +22,99 @@
   "bm_lewis",
   "am_eric",
   "bf_emma",
-  "am_fenrir",
   "af_nova",
-  "bm_daniel"
+  "bm_daniel",
+  "am_puck"
+ ],
+ "source": "Cast and characters from thuexemayhanoi/stickman-studio (historical/audio/english.py). Kokoro-82M v1.0, Apache-2.0, ready-made synthetic voices, nobody's voice is cloned, free for a monetised channel.",
+ "library": [
+  {
+   "no": 1,
+   "voice": "am_fenrir",
+   "lang": "en-us",
+   "speed": 1.1,
+   "studio": "EN-03",
+   "character": "American man, lively and bold"
+  },
+  {
+   "no": 2,
+   "voice": "am_michael",
+   "lang": "en-us",
+   "speed": 1.08,
+   "studio": "EN-02",
+   "character": "American man, plain and thoughtful"
+  },
+  {
+   "no": 3,
+   "voice": "am_eric",
+   "lang": "en-us",
+   "speed": 1.1,
+   "studio": "EN-09",
+   "character": "American man, friendly"
+  },
+  {
+   "no": 4,
+   "voice": "am_puck",
+   "lang": "en-us",
+   "speed": 1.08,
+   "studio": "EN-04",
+   "character": "American man, young and quick"
+  },
+  {
+   "no": 5,
+   "voice": "am_adam",
+   "lang": "en-us",
+   "speed": 1.1,
+   "studio": "EN-12",
+   "character": "American man, rough and blunt"
+  },
+  {
+   "no": 6,
+   "voice": "am_onyx",
+   "lang": "en-us",
+   "speed": 1.12,
+   "studio": "EN-07",
+   "character": "American man, very deep"
+  },
+  {
+   "no": 7,
+   "voice": "bm_george",
+   "lang": "en-gb",
+   "speed": 1.12,
+   "studio": "EN-01",
+   "character": "British man, calm and warm"
+  },
+  {
+   "no": 8,
+   "voice": "bm_fable",
+   "lang": "en-gb",
+   "speed": 1.1,
+   "studio": "EN-05",
+   "character": "British man, educated and dry"
+  },
+  {
+   "no": 9,
+   "voice": "bm_daniel",
+   "lang": "en-gb",
+   "speed": 1.1,
+   "studio": "EN-10",
+   "character": "British man, precise"
+  },
+  {
+   "no": 10,
+   "voice": "bm_lewis",
+   "lang": "en-gb",
+   "speed": 1.14,
+   "studio": "EN-06",
+   "character": "British man, deep and careful"
+  },
+  {
+   "no": 11,
+   "voice": "af_bella",
+   "lang": "en-us",
+   "speed": 1.1,
+   "studio": "EN-18",
+   "character": "American woman, strong and quick"
+  }
  ]
 }

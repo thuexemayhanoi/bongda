@@ -5,21 +5,20 @@ text-to-speech voice, no speaker label, no self-introduction, no stage direction
 """
 import json, os, re, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from namegate import names, text_hits
+
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 LABEL = re.compile(r"^\s*[\[(*_#]*\s*(mc|host|narrator|commentator|presenter|announcer|speaker|voice|analyst|pundit|main|second|v ?\d)\b[^:]{0,20}[:\])*]", re.I)
 NAME_LABEL = re.compile(r"^\s*[A-Z][\w.'-]+(\s[A-Z][\w.'-]+)?\s*:\s")
 INTRO = re.compile(r"\b(my name is|i am your|i'm your|(your|tonight's|today's) (host|commentator|narrator|mc|presenter)|this is \w+( \w+)? (reporting|speaking|here)|(?i:i'm|i am) [A-Z]\w+|(joined|alongside me|with me) (by|is|today|tonight)|back to you|over to you|thank you,? [A-Z]\w+)")
 WORD = re.compile(r"\bM\.?C\.?\b")
 MACHINE = re.compile(r"\b(tts|text[- ]to[- ]speech|kokoro|vieneu|elevenlabs|voice[- ]?over|voice (one|two|\d)|speaker (one|two|\d)|narrators?|commentators?|presenters?|announcers?|ssml|[ab][fm]_[a-z]+)\b", re.I)
-# names of text-to-speech voices that are also names of people
-VOICES = "Adam Alice Alloy Aoede Bella Daniel Echo Emma Eric Fable Fenrir George Heart Isabella Jessica Kore Lewis Liam Lily Michael Nicole Nova Onyx Puck Santa Sarah Sky".split()
-PEOPLE = {"George Reader", "George Raynor", "Michael Ballack", "Eric Garcia", "Santa Ursula"}  # real people and places in the matches that share one
-VOICE_NAME = re.compile(r"\b(" + "|".join(VOICES) + r")\b(\s+[A-Z][\w'-]+)?")
 MARKS = re.compile(r"[^\w\s.,!?'’\-:;\"%$&/]")  # brackets, stars, arrows, emoji: a voice may read them out
 DIRECTION = re.compile(r"\b(pause|beat|laughs?|sighs?|shouts?|whispers?|excited|music|sfx)\s*[\])}>]", re.I)
 
 
-def problems(text, people=PEOPLE):
+def problems(text):
     out = []
     if LABEL.search(text) or NAME_LABEL.search(text):
         out.append("speaker label")
@@ -29,7 +28,7 @@ def problems(text, people=PEOPLE):
         out.append("says MC")
     if MACHINE.search(text):
         out.append("talks about the voice")
-    if any((m.group(1) + (m.group(2) or "")) not in people for m in VOICE_NAME.finditer(text)):
+    if names(text):
         out.append("name of a text-to-speech voice")
     if MARKS.search(text) or DIRECTION.search(text):
         out.append("a mark or a stage direction the voice could read out: " + "".join(sorted(set(MARKS.findall(text)))))
@@ -53,12 +52,15 @@ def check(path):
     for i, t in spoilers(d):
         say(f"[{i}] gives the result away before kick-off: {t}")
         bad += 1
-    names = {v["voice"] for v in json.load(open(f"{ROOT}/data/voices.json", encoding="utf8"))["voices"].values()}
+    for k in ("title", "thumbnail_text", "description"):
+        if names(d.get(k, "")) or WORD.search(d.get(k, "")):
+            say(f"[{k}] names a voice or a presenter: {d[k]}")
+            bad += 1
     for l in d["lines"]:
         for p in problems(l["text"]) + [f"caption: {q}" for q in problems(l.get("caption", ""))]:
             say(f"[{l['id']}] {p}: {l['text']}")
             bad += 1
-        if l["voice"] not in ("main", "second") or names & set(map(str, l.values())):
+        if l["voice"] not in ("main", "second") or re.search(r"\b[ab][fm]_[a-z]+\b", json.dumps(l)):
             say(f"[{l['id']}] the script names a voice; it may only say main or second")
             bad += 1
     # the readable copies next to it: words only
