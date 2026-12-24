@@ -66,13 +66,21 @@ jobs:
   film:
     needs: [sound, draw]
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with: { name: "sound-${{ inputs.year }}", path: "out/${{ inputs.year }}" }
       - uses: actions/download-artifact@v4
         with: { pattern: "piece-${{ inputs.year }}-*", path: "out/${{ inputs.year }}", merge-multiple: true }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q numpy soundfile
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 && pip install -q numpy scipy soundfile cairocffi opencv-python-headless
       - run: python3 make.py join "$YEAR"
       - uses: actions/upload-artifact@v4
-        with: { name: "film-${{ inputs.year }}", path: "out/${{ inputs.year }}/video.mp4\nout/${{ inputs.year }}/captions.srt\nout/${{ inputs.year }}/thumb_*.jpg", retention-days: 14, compression-level: 0 }
+        with: { name: "film-${{ inputs.year }}", path: "out/${{ inputs.year }}/video.mp4\nout/${{ inputs.year }}/captions.srt\nout/${{ inputs.year }}/thumb_*.jpg", retention-days: 90, compression-level: 0 }
+      - name: Look at the finished film
+        run: |
+          set -o pipefail
+          python3 qa/film_check.py "$YEAR" "out/$YEAR/video.mp4" "out/$YEAR/sheet.jpg" | tee "out/$YEAR/check.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "report-${{ inputs.year }}", path: "out/${{ inputs.year }}/check.txt\nout/${{ inputs.year }}/sheet.jpg\nout/${{ inputs.year }}/captions.srt\nout/${{ inputs.year }}/thumb_*.jpg", retention-days: 90 }

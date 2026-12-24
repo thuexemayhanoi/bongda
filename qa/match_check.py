@@ -14,7 +14,7 @@ def whole(year):
 
 def picture(r):
     "the film of the match: cuts without holes, the ball in the picture, the right score, every sound that belongs to a moment"
-    from engine import export, mix
+    from engine import export, mix, reel
 
     bad, y = [], r.y
     Q = r.cuts
@@ -33,6 +33,14 @@ def picture(r):
                 bad.append(("camera in the ground", round(q["a"], 1), q["cam"]))
             if not np.isfinite([v for m in export.pack(f)["m"] for v in m]).all():
                 bad.append(("a man without a body", round(q["a"], 1)))
+            if q["cam"] in reel.LIVE:  # somebody must be in it
+                d = np.subtract(g, p) / np.linalg.norm(np.subtract(g, p))
+                x = np.cross(d, (0, 0, 1))
+                x /= np.linalg.norm(x)
+                V = np.array([(m["x"], m["y"], 1.2) for m in f["men"]]).reshape(-1, 3) - np.array(p)
+                w = V @ d
+                if not ((w > 0.6) & (np.abs(V @ x) * foc < 930 * w) & (np.abs(V @ np.cross(x, d)) * foc < 560 * w)).any():
+                    bad.append(("nobody in the picture", round(q["a"] + (q["b"] - q["a"]) * u, 1), q["cam"]))
             if q["cam"] in ("wide", "high", "follow", "track", "box") and f["ball"] is not None and abs(f["ball"][0]) < 53.5 and not q.get("src") and not q.get("react"):
                 d = np.subtract(g, p) / np.linalg.norm(np.subtract(g, p))
                 x = np.cross(d, (0, 0, 1))

@@ -36,7 +36,7 @@ try {
       const p = await open(need(L));
       for (const i of L) {
         const o = path.join(dir, `v_${String(i).padStart(5, '0')}`), t0 = Date.now();
-        const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', '30', '-i', '-', '-vf', 'scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-c:v', 'libx264', '-preset', process.env.PRESET || 'veryfast', '-crf', process.env.CRF || '21', '-maxrate', '16M', '-bufsize', '32M', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-video_track_timescale', '30000', '-f', 'mp4', o + '.tmp'], { stdio: ['pipe', 'inherit', 'inherit'] });
+        const ff = spawn('ffmpeg', ['-y', '-v', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', '30', '-i', '-', '-vf', 'scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p', '-c:v', 'libx264', '-preset', process.env.PRESET || 'faster', '-crf', process.env.CRF || '23', '-maxrate', '9M', '-bufsize', '18M', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-video_track_timescale', '30000', '-f', 'mp4', o + '.tmp'], { stdio: ['pipe', 'inherit', 'inherit'] });
         sink = ff.stdin; const done = new Promise((ok, no) => ff.on('close', c => (c ? no(new Error('ffmpeg ' + c)) : ok()))); await p.evaluate(([i, C, u]) => run(i, 0, C, u), [i, C, base + '/frame']); ff.stdin.end(); await done; fs.renameSync(o + '.tmp', o + '.mp4'); console.log(`chunk ${i} ${((Date.now() - t0) / 1000).toFixed(1)} s`);
       }
     }

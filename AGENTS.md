@@ -42,7 +42,7 @@ Kênh YouTube **tiếng Anh**, tái hiện **toàn bộ các trận tranh chức
 ## Trạng thái
 
 - **Đã có kịch bản đủ 23 trận** ở `matches/`, dài 17 đến 29 phút. Mục lục: `matches/README.md`.
-- **Máy dựng trận tự động đã xong cho cả 23 trận** (`make.py`). **CHƯA làm video trận nào.** Chỉ chạy `make.py video` khi chủ kênh yêu cầu rõ trận nào.
+- **Máy dựng trận tự động đã xong cho cả 23 trận** (`make.py`). Ngày 25/12/2026 chủ kênh yêu cầu **làm video cả 23 trận**, vẽ trên GitHub Actions. Phim nằm ở cuối trang của từng lần chạy (`film-<năm>`, giữ 90 ngày), không để trong repo. Đăng YouTube thì chờ chủ kênh bảo.
 - Tài sản phải đạt QA từ **7 đến 10 điểm** mới được dùng. Điểm hiện tại ở `qa/QA_REPORT.md`.
 - `kit_status`: `sourced` là áo có nguồn cho đúng trận đó (6 trận), `traditional` là áo truyền thống của nước đó (17 trận). Cả hai đều được dựng. Muốn đổi áo thì sửa trong `scripts/build_finals.py`.
 - Tên quốc gia viết đầy đủ phải có trên bảng tỷ số và thẻ đội hình. `set_match()` trong `engine/stickball.py` tự lo việc này.
@@ -55,7 +55,7 @@ Mọi việc qua một lệnh, `python3 make.py --help` để xem đủ. Lệnh 
 2. `python3 qa/match_check.py <năm>`: chơi thử cả trận mà không vẽ. Phải ra `OK`.
 3. `python3 make.py stills <năm>`: ảnh các khoảnh khắc chính. Xem kỹ, gửi chủ kênh duyệt. `make.py thumb <năm>` làm ba thumbnail.
 4. Chủ kênh duyệt rồi mới chạy `python3 make.py video <năm>`: thu giọng và nghe lại, trộn âm, vẽ, ghép, phụ đề. Muốn xem trước một đoạn: `--from 1290 --to 1320`.
-5. Cần nhanh: GitHub, tab Actions, "Render a match", chọn năm. 16 máy vẽ cùng lúc, tải phim ở cuối trang chạy. Chỉ khởi động bằng tay.
+5. Cần nhanh: GitHub, tab Actions, "Render a match", chọn năm. 16 máy vẽ cùng lúc, tải phim ở cuối trang chạy. Phim xong máy tự kiểm bằng `qa/film_check.py` và để lại `report-<năm>` (kết quả kiểm, 40 ảnh). Chỉ khởi động bằng tay.
 6. Chạy `python3 qa/check.py` (khoảng 5 phút, thêm `--fast` để bỏ phần chơi thử). Phải ra `RESULT PASS`.
 
 Máy dựng hoạt động thế nào:
@@ -114,6 +114,6 @@ Máy dựng hoạt động thế nào:
 | `data/voices.json` | Giọng đang dùng, 11 giọng Anh để chọn, giọng khán giả |
 | `demo/` | Trận mẫu 20 giây, hai đội hư cấu. `skills_film.py`: clip mẫu 20 giây dùng `skills.Actor`, nối 6 kỹ năng, có quay chậm |
 | `scripts/` | Tạo dữ liệu trận, nghiên cứu (`finals_research.py`), viết và kiểm kịch bản, thu giọng |
-| `qa/` | Ảnh kiểm tra, phép đo, báo cáo điểm. `match_check.py` chơi thử cả trận và đo. `qa/stadiums/` và `qa/teams/` có ảnh từng sân, từng thẻ đội hình |
+| `qa/` | Ảnh kiểm tra, phép đo, báo cáo điểm. `match_check.py` chơi thử cả trận và đo. `film_check.py` kiểm phim đã xong: độ dài, độ to, hình đen hay đứng, phụ đề. `qa/stadiums/` và `qa/teams/` có ảnh từng sân, từng thẻ đội hình |
 
 Tọa độ sân tính bằng mét: x dọc sân (-52.5 đến 52.5), y ngang sân (-34 đến 34), z là độ cao. Máy quay chính ở phía y âm.

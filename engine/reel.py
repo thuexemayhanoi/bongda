@@ -416,7 +416,9 @@ class Reel:
         if c == "follow":
             p = s.eye(t)
             x = float(np.clip(p[0], -44, 44))
-            return (x * 0.86, max(-37.6, p[1] - 27), 9.5), (x, p[1] + 1, 0.8), 1750, 0
+            # near our own touchline: from outside the pitch, higher and looking inwards, or there is only grass to see
+            n = ease(float(np.clip((-9.0 - p[1]) / 12, 0, 1)))
+            return (x * 0.86, p[1] - 27, 9.5 + 5.5 * n), (x * (1 - 0.06 * n), p[1] + 1 + 8 * n, 0.8), 1750 + 150 * n, 0
         if c in ("track", "face"):
             p = steady(q["k"])
             gap = 8.8 if c == "track" else 5.6
