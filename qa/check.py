@@ -50,6 +50,28 @@ trap = ["Commentator: Goal!", "MC: welcome!", "Hello, I'm John and this is the f
 fine = ["Goal! Pele rises and heads it in!", "Maradona finds Burruchaga: he is through!", "Eighty-eight minutes gone.", "This is the final everyone waited for."]
 ok("the checker catches names and passes players", all(check_script.problems(x) for x in trap) and not any(check_script.problems(x) for x in fine), str([x for x in trap if not check_script.problems(x)] + [x for x in fine if check_script.problems(x)]))
 
+# scripts agree with the match data
+LU = json.load(open(f"{ROOT}/data/lineups.json"))
+weak = []
+for f in FIN:
+    p = f"{ROOT}/matches/{f['year']}/script.json"
+    if not os.path.exists(p):
+        continue
+    d = json.load(open(p, encoding="utf8")); L = d["lines"]; g = [x for x in d["events"] if x["type"] == "goal"]; y = f["year"]
+    sc = {c: sum(x["team"] == c for x in g) for c in f["codes"]}
+    if [sc[c] for c in f["codes"]] != f["score"] or d["result_after_match"]["score"] != sc: weak.append((y, "score"))
+    if sorted(int(x["minute"].split("+")[0]) for x in g) != sorted(x["minute"] for x in f["goals"]): weak.append((y, "goal minutes"))
+    if any(x["t"] - x["clock_t"] > 8 for x in g): weak.append((y, "goal late"))
+    if not 15 * 60 <= d["length_s"] <= 30 * 60: weak.append((y, "length"))
+    if any(b["start"] < a["end"] for a, b in zip(L, L[1:])): weak.append((y, "lines overlap"))
+    text = " ".join(l["text"] for l in L)
+    for t in LU[str(y)]:
+        for q in t["starters"] + t["subs"]:
+            if q["name"] not in text: weak.append((y, "never named", q["name"]))
+        if t["coach"].split(" (")[0].split(" / ")[0] not in text: weak.append((y, "coach"))
+    if d["info"]["referee"].split(" (")[0] not in text: weak.append((y, "referee"))
+ok("scripts match the scores, minutes, players, coaches and referees; 15 to 30 minutes long", not weak, str(weak) if weak else "")
+
 # sounds
 import soundfile as sf
 

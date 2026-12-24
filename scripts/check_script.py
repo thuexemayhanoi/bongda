@@ -22,8 +22,22 @@ def problems(text):
     return out
 
 
+# Nothing before kick-off may give the match away: no score, no winner, no card, no goalscorer talk.
+SPOILER = re.compile(r"\b\d+\s*[-–:]\s*\d+\b|\b(yellow|red) cards?\b|\bsent off\b|\bchampions of the world\b|\b(win|won|beat|lose|lost)s? (this|today|tonight|the match)\b|\bon penalties\b|\bextra time tonight\b", re.I)
+
+
+def spoilers(d):
+    if not d.get("periods"): return []
+    kick = d["periods"][0]["start"]
+    early = [("title", d["title"]), ("thumbnail", d.get("thumbnail_text", "")), ("description", d.get("description", ""))] + [(l["id"], l["text"]) for l in d["lines"] if l["start"] < kick]
+    return [(i, t) for i, t in early if SPOILER.search(t)]
+
+
 def check(path):
     bad = 0
+    for i, t in spoilers(json.load(open(path, encoding="utf8"))):
+        print(f"{path} [{i}] gives the result away before kick-off: {t}")
+        bad += 1
     for l in json.load(open(path, encoding="utf8"))["lines"]:
         for p in problems(l["text"]) + [f"caption: {q}" for q in problems(l.get("caption", ""))]:
             print(f"{path} [{l['id']}] {p}: {l['text']}")

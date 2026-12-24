@@ -33,7 +33,7 @@ T = {
     1938: ("1938-06-19", "Italy", "Hungary", "Stade Olympique de Colombes", "leather", "day", k(AZZ, WHITE, BLACK), k(HUN, WHITE, "#1f7a44"), "sourced", KB),
     1950: ("1950-07-16", "Uruguay", "Brazil", "Maracana", "leather", "day", k(SKY, BLACK, BLACK, WHITE, number=BLACK), k(WHITE, BRB, WHITE, BRB, number=BRB), "sourced", KB),
     1954: ("1954-07-04", "West Germany", "Hungary", "Wankdorf Stadium", "leather", "day", GER, k(HUN, WHITE, "#1f7a44"), "partial", KB + " (Hungary only)"),
-    1958: ("1958-06-29", "Brazil", "Sweden", "Rasunda Stadium", "leather", "day", k(BRB, WHITE, WHITE), k(YEL, BRB, YEL, BRB, number=BRB), "check", ""),
+    1958: ("1958-06-29", "Brazil", "Sweden", "Rasunda Stadium", "leather", "day", k(BRB, WHITE, WHITE), k(YEL, BRB, YEL, BRB, number=BRB), "partial", ""),
     1962: ("1962-06-17", "Brazil", "Czechoslovakia", "Estadio Nacional", "leather", "day", BRA, k(WHITE, RED, "#1d3f8f", RED, number=RED), "partial", "seznamzpravy.cz line-up photo, cited in agent-bridge issue 3 (Czechoslovakia)"),
     1966: ("1966-07-30", "England", "West Germany", "Wembley", "orange", "day", k(RED, WHITE, RED, number=WHITE), GER, "partial", "kitgeek.co.uk (England)"),
     1970: ("1970-06-21", "Brazil", "Italy", "Estadio Azteca", "classic", "day", BRA, ITA, "check", ""),
@@ -46,11 +46,11 @@ T = {
     1998: ("1998-07-12", "France", "Brazil", "Stade de France", "modern", "night", k(FRB, WHITE, RED, RED), BRA, "check", ""),
     2002: ("2002-06-30", "Brazil", "Germany", "International Stadium Yokohama", "modern", "night", BRA, GER, "check", ""),
     2006: ("2006-07-09", "Italy", "France", "Olympiastadion, Berlin", "modern", "night", ITA, k(WHITE, WHITE, WHITE, FRB, number=FRB), "check", ""),
-    2010: ("2010-07-11", "Spain", "Netherlands", "Soccer City", "modern", "night", k(NAVY, NAVY, NAVY, RED), k(ORA, WHITE, ORA, BLACK, number=BLACK), "check", ""),
-    2014: ("2014-07-13", "Germany", "Argentina", "Maracana", "modern", "day", k(WHITE, WHITE, WHITE, RED, number=BLACK), k(NAVY, NAVY, NAVY, SKY), "check", "agent-bridge issue 3 (Argentina navy)"),
-    2018: ("2018-07-15", "France", "Croatia", "Luzhniki Stadium", "modern", "day", k(FRB, WHITE, RED), k(RED, WHITE, "#1d4fa8", WHITE, "checks", WHITE, "#1d3b8c"), "check", "agent-bridge issue 3 (Croatia checks)"),
-    2022: ("2022-12-18", "Argentina", "France", "Lusail Stadium", "modern", "night", ARG(WHITE, WHITE), k(FRB, FRB, RED), "partial", "kitgeek.co.uk (Argentina white shorts and socks)"),
-    2026: ("2026-07-19", "Spain", "Argentina", "MetLife Stadium", "modern", "day", k(RED, NAVY, NAVY, YEL, number=YEL), ARG(WHITE, WHITE), "sourced", "thedailystar.net, uk.sports.yahoo.com, footyheadlines.com (announced before kick-off)"),
+    2010: ("2010-07-11", "Spain", "Netherlands", "Soccer City", "modern", "night", k(NAVY, NAVY, NAVY, RED), k(ORA, ORA, ORA, BLACK, number=BLACK), "sourced", "FIFA tactical sheet of the match"),
+    2014: ("2014-07-13", "Germany", "Argentina", "Maracana", "modern", "day", k(WHITE, WHITE, WHITE, RED, number=BLACK), k(NAVY, NAVY, NAVY, SKY), "sourced", "match reports, see scripts/finals_research.py"),
+    2018: ("2018-07-15", "France", "Croatia", "Luzhniki Stadium", "modern", "day", k(FRB, FRB, RED), k(RED, WHITE, WHITE, WHITE, "checks", WHITE, "#1d3b8c"), "partial", "agent-bridge issue 3 (Croatia checks)"),
+    2022: ("2022-12-18", "Argentina", "France", "Lusail Stadium", "modern", "night", ARG(WHITE, WHITE), k(FRB, FRB, FRB), "partial", "kitgeek.co.uk (Argentina white shorts and socks)"),
+    2026: ("2026-07-19", "Spain", "Argentina", "MetLife Stadium", "modern", "day", k(RED, NAVY, NAVY, YEL, number=YEL), ARG(WHITE, WHITE), "partial", "thedailystar.net, uk.sports.yahoo.com, footyheadlines.com (announced before kick-off)"),
 }
 CODE = {"Uruguay": "URU", "Argentina": "ARG", "Italy": "ITA", "Czechoslovakia": "TCH", "Hungary": "HUN", "Brazil": "BRA", "West Germany": "FRG", "Germany": "GER", "Sweden": "SWE", "England": "ENG", "Netherlands": "NED", "France": "FRA", "Spain": "ESP", "Croatia": "CRO"}
 

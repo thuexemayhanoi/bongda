@@ -4,6 +4,8 @@ Bộ dựng phim bóng đá người que, tái hiện các trận tranh chức v
 
 Ý tưởng, luật giọng đọc và quy trình: xem [AGENTS.md](AGENTS.md). Điểm chất lượng: xem [qa/QA_REPORT.md](qa/QA_REPORT.md).
 
+Kịch bản và tiêu đề 23 trận: [matches/README.md](matches/README.md). Bảng dữ liệu Excel: [data/world_cup_finals.xlsx](data/world_cup_finals.xlsx).
+
 ![Áo đấu 23 trận](qa/sheets/kits.jpg)
 
 ## Cài đặt
@@ -21,7 +23,8 @@ mkdir -p ~/.fonts && cp assets/fonts/*.ttf ~/.fonts/ && fc-cache -f
 python3 qa/check.py                                  # kiểm dữ liệu, áo, kịch bản, âm thanh
 python3 qa/sheets.py                                 # vẽ lại ảnh kiểm tra
 python3 demo/film.py still 7.9 14.3                  # ảnh tĩnh của trận mẫu
-python3 scripts/check_script.py demo/script.json     # kịch bản có lộ tên MC không
+python3 scripts/build_scripts.py                     # viết lại cả 23 kịch bản
+python3 scripts/check_script.py matches/*/script.json # kịch bản có lộ tên MC hay lộ kết quả không
 python3 scripts/voice.py demo/script.json out/voice  # thu giọng tạm
 python3 demo/mix.py                                  # trộn âm thanh trận mẫu
 ```
@@ -31,6 +34,7 @@ Giọng đọc cần hai file mô hình Kokoro (khoảng 350 MB). Tải từ Git
 ## Nguồn
 
 - Tỷ số và bàn thắng: [martj42/international_results](https://github.com/martj42/international_results), CC0.
+- Đội hình, thẻ, thay người, diễn biến: bài Wikipedia của từng trận và các nguồn trong `scripts/finals_research.py`. Lời bình tự viết.
 - Áo đấu: nguồn từng trận ghi trong `data/finals.json`.
 - Phông chữ Anton và Barlow Condensed: SIL Open Font License, bản giấy phép trong `assets/fonts`.
 
