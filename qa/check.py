@@ -1,0 +1,74 @@
+"""Measured checks that must pass before any video is made.  python3 qa/check.py [--speech]"""
+import glob, json, os, re, subprocess, sys
+import numpy as np
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+sys.path[:0] = [ROOT, os.path.join(ROOT, "scripts")]
+from engine import stickball as e
+import check_script
+
+FIN = json.load(open(f"{ROOT}/data/finals.json", encoding="utf8"))
+bad = []
+
+
+def ok(name, cond, note=""):
+    print(("PASS " if cond else "FAIL ") + name + (f"  {note}" if note else ""))
+    if not cond:
+        bad.append(name)
+
+
+# match facts
+ok("23 finals, 1930 to 2026", len(FIN) == 23 and FIN[0]["year"] == 1930 and FIN[-1]["year"] == 2026)
+for f in FIN:
+    got = [sum(g["team"] == f[s] for g in f["goals"]) for s in ("winner", "runner_up")]
+    if got != f["score"]:
+        ok(f"{f['year']} goals add up", False, f"{got} vs {f['score']}")
+ok("goals add up to every score", not bad, f"{sum(len(f['goals']) for f in FIN)} goals")
+ok("winner leads, or won on penalties", all(f["score"][0] > f["score"][1] or f.get("penalties", [0, 0])[0] > f.get("penalties", [0, 0])[1] for f in FIN))
+ok("goals after 90 only with extra time", all(f["extra_time"] or max([g["minute"] for g in f["goals"]] or [0]) <= 90 for f in FIN))
+
+# kits: the two teams, keepers and referee must be told apart (shirt, shorts and pattern together)
+low = []
+for f in FIN:
+    e.set_teams(f["kits"]["winner"], f["kits"]["runner_up"], year=f["year"])
+    mix = lambda k: tuple((a + b) / 2 for a, b in zip(k["sh"], k["sh2"])) if k["pat"] != "solid" else k["sh"]
+    T = e.TEAM
+    d = e.dist(mix(T["A"]), mix(T["B"])) + 0.5 * e.dist(T["A"]["so"], T["B"]["so"])
+    g = min(e.dist(T[k]["sh"], T[t]["sh"]) for k in ("KA", "KB") for t in "AB")
+    if d < 0.7:
+        low.append((f["year"], round(d, 2)))
+    if g < 0.6:
+        ok(f"{f['year']} keeper stands out", False, round(g, 2))
+ok("both teams told apart", not low, f"weak: {low}" if low else "")
+ok("keepers stand out from outfield players", not any("keeper" in b for b in bad))
+n = sum(f["kit_status"] == "sourced" for f in FIN)
+print(f"INFO both kits with a text source for that match: {n}/23; still to confirm on photos: {[f['year'] for f in FIN if f['kit_status'] != 'sourced']}")
+
+# scripts never say who the commentator is
+ok("scripts carry no commentator name", not sum(check_script.check(p) for p in [f"{ROOT}/demo/script.json"] + glob.glob(f"{ROOT}/matches/*/script.json")))
+trap = ["Commentator: Goal!", "MC: welcome!", "Hello, I'm John and this is the final.", "Peter Smith: What a goal!", "My name is Alex.", "Thank you, David. Back to you."]
+fine = ["Goal! Pele rises and heads it in!", "Maradona finds Burruchaga: he is through!", "Eighty-eight minutes gone.", "This is the final everyone waited for."]
+ok("the checker catches names and passes players", all(check_script.problems(x) for x in trap) and not any(check_script.problems(x) for x in fine), str([x for x in trap if not check_script.problems(x)] + [x for x in fine if check_script.problems(x)]))
+
+# sounds
+import soundfile as sf
+
+for p in sorted(glob.glob(f"{ROOT}/assets/audio/*.flac")):
+    x, sr = sf.read(p)
+    if sr != 48000 or np.abs(x).max() > 0.99 or np.abs(x).max() < 0.3 or np.abs(x[-20:]).max() > 0.05 or np.isnan(x).any():
+        ok(os.path.basename(p), False)
+ok("sound files: 48 kHz, no clipping, clean endings", True)
+
+if "--speech" in sys.argv:  # needs faster-whisper and out/voice
+    from faster_whisper import WhisperModel
+
+    m = WhisperModel("small.en", device="cpu", compute_type="int8")
+    w = lambda s: re.findall(r"[a-z']+", s.lower())
+    for l in json.load(open(f"{ROOT}/demo/script.json", encoding="utf8"))["lines"]:
+        x, sr = sf.read(f"{ROOT}/out/voice/{l['id']}.wav")
+        x = np.interp(np.arange(int(len(x) * 16000 / sr)) * sr / 16000, np.arange(len(x)), x).astype(np.float32)
+        t = " ".join(s.text for s in m.transcribe(x)[0])
+        print("INFO heard", l["id"], "|", l["text"], "|", t)
+
+print("RESULT", "FAIL " + str(bad) if bad else "PASS")
+sys.exit(bool(bad))

@@ -1,0 +1,29 @@
+{
+ "status": "temporary",
+ "note": "Placeholder commentary voices until the owner picks the final ones. Change them here only, never in a script.",
+ "engine": "kokoro-onnx 0.6.1 (Apache-2.0, offline, CPU)",
+ "voices": {
+  "main": {
+   "voice": "bm_george",
+   "lang": "en-gb",
+   "speed": 1.12,
+   "use": "play-by-play"
+  },
+  "second": {
+   "voice": "am_michael",
+   "lang": "en-us",
+   "speed": 1.08,
+   "use": "short reactions and replays"
+  }
+ },
+ "crowd": [
+  "am_adam",
+  "af_bella",
+  "bm_lewis",
+  "am_eric",
+  "bf_emma",
+  "am_fenrir",
+  "af_nova",
+  "bm_daniel"
+ ]
+}
