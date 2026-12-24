@@ -55,7 +55,7 @@ weak = [f["year"] for f in FIN if not (q := ST.get(str(f["year"]))) or not q["so
 ok("23 stadiums with a source, a drawing and lines", not weak and len(ST) == len(stadium.Y) == 23, str(weak) if weak else "")
 
 # scripts never say who the commentator is
-ok("scripts carry no commentator name", not sum(check_script.check(p) for p in [f"{ROOT}/demo/script.json"] + glob.glob(f"{ROOT}/matches/*/script.json")))
+ok("scripts carry no commentator name", not sum(check_script.check(p) for p in glob.glob(f"{ROOT}/demo/*script.json") + glob.glob(f"{ROOT}/matches/*/script.json")))
 trap = ["Commentator: Goal!", "MC: welcome!", "Hello, I'm John and this is the final.", "Peter Smith: What a goal!", "My name is Alex.", "Thank you, David. Back to you."]
 fine = ["Goal! Pele rises and heads it in!", "Maradona finds Burruchaga: he is through!", "Eighty-eight minutes gone.", "This is the final everyone waited for."]
 ok("the checker catches names and passes players", all(check_script.problems(x) for x in trap) and not any(check_script.problems(x) for x in fine), str([x for x in trap if not check_script.problems(x)] + [x for x in fine if check_script.problems(x)]))

@@ -29,6 +29,7 @@ mkdir -p ~/.fonts && cp assets/fonts/*.ttf ~/.fonts/ && fc-cache -f
 python3 qa/check.py                                  # kiểm dữ liệu, áo, sân, kịch bản, động tác, luật, âm thanh
 python3 qa/sheets.py                                 # vẽ lại ảnh kiểm tra, thêm "stadiums", "teams", "moves" hoặc "rules" để chỉ vẽ một loại
 python3 demo/film.py still 7.9 14.3                  # ảnh tĩnh của trận mẫu
+python3 demo/skills_film.py check                    # clip mẫu kỹ năng 20 giây: kiểm tốc độ, va chạm, việt vị (still, seg như trận mẫu)
 python3 scripts/build_scripts.py                     # viết lại cả 23 kịch bản
 python3 scripts/check_script.py matches/*/script.json # kịch bản có lộ tên MC hay lộ kết quả không
 python3 scripts/voice.py demo/script.json out/voice  # thu giọng tạm

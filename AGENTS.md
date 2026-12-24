@@ -90,7 +90,7 @@ Kênh YouTube **tiếng Anh**, tái hiện **toàn bộ các trận tranh chức
 | `data/world_cup_finals.xlsx` | Bảng tổng hợp: 23 trận, bàn thắng, thẻ, đội hình, luân lưu, áo, sân, 1.068 trận World Cup, nguồn. Tạo bằng `scripts/build_workbook.py` |
 | `matches/<năm>/` | Kịch bản từng trận: `script.md` để đọc, `script.json` để thu giọng và dựng hình |
 | `data/voices.json` | Giọng đọc tạm |
-| `demo/` | Trận mẫu 20 giây, hai đội hư cấu |
+| `demo/` | Trận mẫu 20 giây, hai đội hư cấu. `skills_film.py`: clip mẫu 20 giây dùng `skills.Actor`, nối 6 kỹ năng, có quay chậm |
 | `scripts/` | Tạo dữ liệu trận, nghiên cứu (`finals_research.py`), viết và kiểm kịch bản, thu giọng |
 | `qa/` | Ảnh kiểm tra, phép đo, báo cáo điểm. `qa/stadiums/` và `qa/teams/` có ảnh từng sân, từng thẻ đội hình |
 
