@@ -13,6 +13,8 @@ from engine import reel, stickball
 from engine.sound import SR, band, load, slow_boom, whistle, whoosh
 
 LUFS, PEAK = -14.0, 0.84
+STANDS = 0.8  # how loud the people in the stands are, against commentary, ball and music (owner, 25 Dec 2026: 20 % less than before)
+CROWD = ("crowd_", "applause", "stand_drums", "samba", "trumpet_call", "air_horn", "rattle")
 
 
 def lib():
@@ -195,10 +197,11 @@ def mix(year, out, a=0.0, b=None, quiet=False):
             n = min(B, N - i)
             t0 = a + i / SR
             t = t0 + np.arange(n) / SR
-            bed, fx, vo, duck = np.zeros((n, 2), np.float32), np.zeros((n, 2), np.float32), np.zeros(n, np.float32), np.zeros(n + 2 * SR, np.float32)
+            bed, mus, fx, vo, duck = np.zeros((n, 2), np.float32), np.zeros((n, 2), np.float32), np.zeros((n, 2), np.float32), np.zeros(n, np.float32), np.zeros(n + 2 * SR, np.float32)
             for k, g, T, e in beds:
                 x = A[k]
-                bed += x[(int(t0 * SR) + np.arange(n)) % len(x)] * (g * np.interp(t, T, e))[:, None].astype(np.float32)
+                w = bed if k.startswith(CROWD) else mus
+                w += x[(int(t0 * SR) + np.arange(n)) % len(x)] * (g * np.interp(t, T, e))[:, None].astype(np.float32)
             for s, k, g, pan, L in E:
                 x = A[k]
                 m = min(len(x), int(L * SR)) if L else len(x)
@@ -210,7 +213,7 @@ def mix(year, out, a=0.0, b=None, quiet=False):
                 if L and m < len(x) or k in ("samba", "music_walk"):  # cut short: fade
                     f = np.clip(np.minimum(np.arange(p, q) / (0.3 * SR), (m - np.arange(p, q)) / (1.2 * SR)), 0, 1)
                     y = y * f[:, None].astype(np.float32)
-                w = fx if k in ("kick", "net", "slide", "post", "post_wood", "slow_boom", "whoosh", "whoosh_low", "whistle_short", "whistle_long") else bed
+                w = fx if k in ("kick", "net", "slide", "post", "post_wood", "slow_boom", "whoosh", "whoosh_low", "whistle_short", "whistle_long") else bed if k.startswith(CROWD) else mus
                 w[max(0, j) : j + q] += y * np.array([1 - max(0, pan), 1 + min(0, pan)], np.float32)
             for s, v in V:
                 j = int((s - t0) * SR)
@@ -225,13 +228,14 @@ def mix(year, out, a=0.0, b=None, quiet=False):
             du = ((c[SR + w : SR + w + n] - c[SR - w : SR - w + n]) / (2 * w)).astype(np.float32)
             # under the voice the stands step back a little, and as far as it takes to stay 9 dB below it
             bed *= 1.5
+            mus *= 1.5
             k = SR // 20
-            e = np.sqrt(np.add.reduceat((bed**2).mean(1), np.arange(0, n, k)) / k + 1e-9)
+            e = np.sqrt(np.add.reduceat(((bed + mus) ** 2).mean(1), np.arange(0, n, k)) / k + 1e-9)
             e = np.convolve(np.pad(e, 4, "edge"), np.ones(9) / 9, "valid")
             e = np.interp(np.arange(n), np.arange(len(e)) * k + k / 2, e)
             most = 1.3 * 0.16 * 10 ** (-9 / 20)
             g = np.minimum(1 - 0.42 * du, 1 - du + du * np.minimum(1, most / e)).astype(np.float32)
-            bg = bed * g[:, None] + fx * 0.85 * (1 - 0.25 * du)[:, None]
+            bg = (bed * STANDS + mus) * g[:, None] + fx * 0.85 * (1 - 0.25 * du)[:, None]
             o = bg + 1.3 * vo[:, None]
             f = np.clip(np.minimum((t - a) / 0.08, (b - t) / 0.8), 0, 1).astype(np.float32)
             h.write(np.tanh(o * 1.05) * f[:, None])

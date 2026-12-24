@@ -64,7 +64,7 @@ Máy dựng hoạt động thế nào:
 - `engine/reel.py` chọn góc máy, quay chậm, thẻ, bảng, chữ, và cho biết mỗi khung hình có gì. `paint()` vẽ lại bằng bộ vẽ cũ để đối chiếu.
 - `engine/export.py` ghi dữ liệu cho `web/stage.js`. Sân và khán đài lấy thẳng từ `engine/stadium.py`, nên sửa hình sân chỉ sửa ở file đó.
 - `web/stage.js` vẽ bằng three.js (sân, khán đài, khán giả, cỏ) và canvas (cầu thủ, bóng, lưới, chữ). `web/render.mjs` chạy nó không cần màn hình. Máy có card đồ họa: đặt `GPU=1`.
-- `engine/mix.py` đặt tiếng theo sự kiện và trộn cả trận, -14 LUFS. `engine/music.py` là nhạc cụ và nhạc của kênh.
+- `engine/mix.py` đặt tiếng theo sự kiện và trộn cả trận, -14 LUFS. Độ to của khán giả là `STANDS` ở đầu file (0,8: chủ kênh cho giảm 20% ngày 25/12/2026). `engine/music.py` là nhạc cụ và nhạc của kênh.
 
 ## Đúng sự thật
 
