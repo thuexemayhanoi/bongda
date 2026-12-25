@@ -22,7 +22,7 @@ Only the time and the words. Who reads a line, and whether the play in it is sim
 `00:57` In midfield, nineteen, Zito. Six, Didi.  
 `01:00` Up front, eleven, Garrincha. Twenty, Vava. Ten, Pele. Seven, Zagallo.  
 `01:04` So that is a four two four for Brazil.  
-`01:07` Sweden, coached by George Raynor.  
+`01:07` Sweden, coached by Raynor.  
 `01:09` In goal, number one, Svensson.  
 `01:12` In defence, two, Bergmark. Fourteen, Gustavsson. Three, Axbom. Fifteen, Borjesson.  
 `01:17` In midfield, six, Parling. Seven, Hamrin.  
@@ -111,12 +111,12 @@ Only the time and the words. Who reads a line, and whether the play in it is sim
 `08:10` Head up from Didi, and there is a runner. It is Vava.  
 `08:13` There were three to choose from, and he picked the one who was marked.  
 `08:18` Sweden have not lost their heads. That is a good sign.  
-`08:23` In the seat of George Raynor, I would want one more man in the middle.  
+`08:23` In the seat of Raynor, I would want one more man in the middle.  
 `08:29` Before today Brazil had played five matches here, with eleven goals for and two against.  
 `08:37` When Hamrin has it, everybody else starts to run. That tells you something.  
 `08:42` Sweden start again from the back, with Borjesson.  
 `08:45` Zito picks his pocket.  
-`08:49` Sweden's coach is an Englishman, George Raynor. He knows how to spoil a party.  
+`08:49` Sweden's coach is an Englishman, Raynor. He knows how to spoil a party.  
 `08:56` Gilmar takes his time, then finds Orlando.  
 `08:59` And that is the end of that. Borjesson, up and away.  
 `09:02` Sweden need the ball, and Brazil know it.  

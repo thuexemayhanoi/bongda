@@ -85,7 +85,8 @@ for f in FIN:
     for t in LU[str(y)]:
         for q in t["starters"] + t["subs"]:
             if q["name"] not in text: weak.append((y, "never named", q["name"]))
-        if t["coach"].split(" (")[0].split(" / ")[0] not in text: weak.append((y, "coach"))
+        who = t["coach"].split(" (")[0].split(" / ")[0]
+        if (who.split()[-1] if who == "George Raynor" else who) not in text: weak.append((y, "coach"))  # George is a reading voice: the script says Raynor, the card shows the full name
     if d["info"]["referee"].split(" (")[0] not in text: weak.append((y, "referee"))
 ok("scripts match the scores, minutes, players, coaches and referees; 15 to 30 minutes long", not weak, str(weak) if weak else "")
 

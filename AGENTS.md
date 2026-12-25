@@ -21,7 +21,7 @@ Kênh YouTube **tiếng Anh**, tái hiện **toàn bộ các trận tranh chức
 - Ai đọc câu nào chỉ ghi ở trường `voice` (`main` hoặc `second`), không ghi trong `text`, `caption` hay `script.md`.
 - **Không có tên giọng TTS** (George, Michael, Kokoro...) và **không có nhãn hay chỉ dẫn** ("Voice 1", "[excited]", dấu sao, ngoặc) trong bất kỳ bản kịch bản nào, vì giọng đọc đôi khi đọc luôn các chữ đó. Tên người thật trùng tên giọng (trọng tài George Reader...) khai báo trong `PEOPLE` của `scripts/namegate.py`.
 - Đưa kịch bản cho công cụ đọc nào thì dùng `matches/<năm>/read.txt`: chỉ có lời đọc, không có gì khác.
-- **Thu xong phải nghe lại.** `scripts/voice.py` tự cho máy nghe từng câu, câu nào có chữ ngoài kịch bản thì thu lại, vẫn sai thì báo lỗi và dừng. File thu ở nơi khác thì kiểm bằng `python3 scripts/voice.py --listen <script.json> <thư mục>`.
+- **Thu xong phải nghe lại.** `scripts/voice.py` tự cho máy nghe từng câu, câu nào có chữ ngoài kịch bản thì thu lại, vẫn sai thì báo lỗi và dừng. Tên nước ngoài mà giọng đọc sai thì ghi cách đọc vào `say` trong `data/voices.json` (Puc đọc là Pooch), kịch bản và phụ đề giữ chữ đúng. File thu ở nơi khác thì kiểm bằng `python3 scripts/voice.py --listen <script.json> <thư mục>`.
 - **Không nói trước kết quả.** Tiêu đề, thumbnail, mô tả và mọi câu trước giờ bóng lăn không được lộ tỷ số, đội thắng thua, số thẻ vàng, thẻ đỏ. Tên hai đội luôn xếp theo bảng chữ cái, không xếp đội thắng trước.
 - Thẻ, bàn thắng, thay người chỉ được đọc đúng phút xảy ra. Tổng kết để ở cuối video.
 - Mỗi bàn thắng phải có cách ghi bàn và một câu phân tích kỹ thuật dứt điểm (`TECH` trong `scripts/match_extra.py`).
@@ -55,7 +55,7 @@ Mọi việc qua một lệnh, `python3 make.py --help` để xem đủ. Lệnh 
 2. `python3 qa/match_check.py <năm>`: chơi thử cả trận mà không vẽ. Phải ra `OK`.
 3. `python3 make.py stills <năm>`: ảnh các khoảnh khắc chính. Xem kỹ, gửi chủ kênh duyệt. `make.py thumb <năm>` làm ba thumbnail.
 4. Chủ kênh duyệt rồi mới chạy `python3 make.py video <năm>`: thu giọng và nghe lại, trộn âm, vẽ, ghép, phụ đề. Muốn xem trước một đoạn: `--from 1290 --to 1320`.
-5. Cần nhanh: GitHub, tab Actions, "Render a match", chọn năm. 16 máy vẽ cùng lúc, tải phim ở cuối trang chạy. Phim xong máy tự kiểm bằng `qa/film_check.py` và để lại `report-<năm>` (kết quả kiểm, 40 ảnh). Chỉ khởi động bằng tay.
+5. Cần nhanh: GitHub, tab Actions, "Render a match", chọn năm. 16 máy vẽ cùng lúc, tải phim ở cuối trang chạy. Phim xong máy tự kiểm bằng `qa/film_check.py` và để lại `report-<năm>` (kết quả kiểm, 40 ảnh). Chỉ sửa tiếng thì điền thêm số của lần chạy đã vẽ hình vào ô `pieces`, máy không vẽ lại. Chỉ khởi động bằng tay.
 6. Chạy `python3 qa/check.py` (khoảng 5 phút, thêm `--fast` để bỏ phần chơi thử). Phải ra `RESULT PASS`.
 
 Máy dựng hoạt động thế nào:

@@ -8,7 +8,8 @@ recogniser hears every recording; a line with words that are not in the script i
 run fails and names the line. Lines that are already recorded are kept, so a stopped run goes on where it was.
 
 Models (~350 MB, once): kokoro-v1.0.onnx and voices-v1.0.bin from github.com/thewh1teagle/kokoro-onnx (release model-files-v1.0)
-in ~/.cache/kokoro. Listening: faster-whisper, model base.en (~140 MB, once).
+in ~/.cache/kokoro. Listening: faster-whisper, model small.en (~480 MB, once); base.en wrote Jorginho as George and Eckel as Echo.
+"say" in data/voices.json tells the voice how a foreign name sounds; script and subtitles keep the right spelling.
 """
 import difflib, hashlib, json, os, re, subprocess, sys
 import numpy as np, soundfile as sf
@@ -78,7 +79,7 @@ class Ear:
     def __init__(s):
         from faster_whisper import WhisperModel
 
-        s.m = WhisperModel(os.environ.get("EAR", "base.en"), device="cpu", compute_type="int8", cpu_threads=2)
+        s.m = WhisperModel(os.environ.get("EAR", "small.en"), device="cpu", compute_type="int8", cpu_threads=2)
 
     def __call__(s, path):
         import scipy.signal as sg
@@ -115,6 +116,8 @@ def main():
 
             d = os.path.expanduser("~/.cache/kokoro")
             K = Kokoro(f"{d}/kokoro-v1.0.onnx", f"{d}/voices-v1.0.bin")
+        for a, b in cfg.get("say", {}).items():
+            text = re.sub(rf"\b{a}\b", b, text)
         x, sr = K.create(text, voice=voice, lang=lang, speed=speed)
         i = np.where(np.abs(x) > 0.01)[0]
         x = lift(x[max(0, i[0] - sr // 50) : i[-1] + sr // 20], sr, h)
@@ -137,8 +140,10 @@ def main():
         for k, f in enumerate((1.0, 0.96, 1.04, 0.92)):  # another speed is another reading
             if not only:
                 t = say(l["id"], l["text"], v["voice"], v["lang"], v["speed"] * f, h)
-                if t > room:  # speak a little faster rather than run into the next line
-                    t = say(l["id"], l["text"], v["voice"], v["lang"], min(1.35, v["speed"] * f * t / room * 1.03), h)
+                sp, more = v["speed"] * f, t / room * 1.03
+                while t > room and sp < 1.35:  # speak a little faster rather than run into the next line, then in small steps: pauses shrink less than words
+                    sp, more = min(1.35, sp * more), 1.03
+                    t = say(l["id"], l["text"], v["voice"], v["lang"], sp, h)
             else:
                 t = sf.info(p).duration
             if ear is None:

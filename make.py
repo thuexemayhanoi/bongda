@@ -107,7 +107,7 @@ def srt(y, d):
         p = f"{d}/voice/{l['id']}.wav"
         a, b = l["start"], l["start"] + sf.info(p).duration if os.path.exists(p) else l["end"]
         w = l["caption"].split()
-        cut = min(range(1, len(w) + 1), key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))) - (12 if w[k - 1][-1] in ".!?," else 0)) if len(l["caption"]) > 42 else len(w)
+        cut = min(range(1, len(w) + 1), key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))) - (12 if w[k - 1][-1] in ".!?," else -12 if k < len(w) and w[k - 1][0].isupper() and w[k][0].isupper() else 0)) if len(l["caption"]) > 42 else len(w)
         out.append(f"{i + 1}\n{st(a)} --> {st(max(b, a + 0.8))}\n" + "\n".join(filter(None, (" ".join(w[:cut]), " ".join(w[cut:])))) + "\n")
     open(f"{d}/captions.srt", "w", encoding="utf8").write("\n".join(out))
     print(len(out), "subtitles in", f"{d}/captions.srt")

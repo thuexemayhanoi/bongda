@@ -9,7 +9,7 @@ Rules: nothing about the result, the score or the cards is said before it happen
 """
 import collections, datetime, itertools, json, os, random, re, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
-import finals_research as R, stories_a, stories_b, match_extra as X, phrases as P, cues
+import finals_research as R, stories_a, stories_b, match_extra as X, phrases as P, cues, namegate
 
 FIN = json.load(open(f"{ROOT}/data/finals.json", encoding="utf8")); FIN = {m["year"]: m for m in (FIN if isinstance(FIN, list) else FIN["matches"])}
 LINEUPS = {int(k): v for k, v in json.load(open(f"{ROOT}/data/lineups.json")).items()}
@@ -421,6 +421,9 @@ class Match:
     def export(s):
         y, m, r = s.y, s.m, R.BASIC[s.y]; a, c = s.t; title, thumb = X.TITLES[y]; tot = round(s.now, 1)
         s.events.sort(key=lambda e: e["t"]); s.events = [e for e in s.events]
+        for n in [t["coach"] for t in s.t if t["coach"].split()[0] in namegate.ONE]:  # George Raynor: his first name is also that of a reading voice, so he is called Raynor
+            for l in s.lines:
+                l["text"] = l["caption"] = l["text"].replace(n, n.split()[-1])
         desc = (f"{a['team']} against {c['team']}, {asc(m['venue'])}, {m['city']}, {s.country}, {datetime.date.fromisoformat(m['date']):%d %B %Y}. The whole final, minute by minute, played by stick figures.\n"
                 "Goals, chances, bookings and substitutions follow the match record. The passing in between is simulated. No broadcast footage or commentary is used. Voices are AI-generated.")
         return dict(title=title, thumbnail_text=thumb, description=desc, fictional=False, year=y, length_s=tot, teams=[a["team"], c["team"]],
