@@ -42,7 +42,7 @@ Kênh YouTube **tiếng Anh**, tái hiện **toàn bộ các trận tranh chức
 ## Trạng thái
 
 - **Đã có kịch bản đủ 23 trận** ở `matches/`, dài 17 đến 29 phút. Mục lục: `matches/README.md`.
-- **Máy dựng trận tự động đã xong cho cả 23 trận** (`make.py`). Ngày 25/12/2026 chủ kênh yêu cầu **làm video cả 23 trận**, vẽ trên GitHub Actions. Phim nằm ở cuối trang của từng lần chạy (`film-<năm>`, giữ 90 ngày), không để trong repo. Đăng YouTube thì chờ chủ kênh bảo.
+- **Máy dựng trận tự động đã xong cho cả 23 trận** (`make.py`). **Đã làm xong video cả 23 trận** ngày 25/12/2026 theo yêu cầu của chủ kênh, link từng phim ở `matches/FILMS.md` (GitHub giữ đến cuối tháng 3/2027), không để trong repo. Đăng YouTube thì chờ chủ kênh bảo.
 - Tài sản phải đạt QA từ **7 đến 10 điểm** mới được dùng. Điểm hiện tại ở `qa/QA_REPORT.md`.
 - `kit_status`: `sourced` là áo có nguồn cho đúng trận đó (6 trận), `traditional` là áo truyền thống của nước đó (17 trận). Cả hai đều được dựng. Muốn đổi áo thì sửa trong `scripts/build_finals.py`.
 - Tên quốc gia viết đầy đủ phải có trên bảng tỷ số và thẻ đội hình. `set_match()` trong `engine/stickball.py` tự lo việc này.
@@ -111,6 +111,7 @@ Máy dựng hoạt động thế nào:
 | `data/road.json` | Đường vào chung kết và các lần gặp trước ở World Cup. Tạo bằng `scripts/build_road.py` |
 | `data/world_cup_finals.xlsx` | Bảng tổng hợp: 23 trận, bàn thắng, thẻ, đội hình, luân lưu, áo, sân, 1.068 trận World Cup, nguồn. Tạo bằng `scripts/build_workbook.py` |
 | `matches/<năm>/` | Kịch bản từng trận: `script.md` để xem có giờ, `read.txt` chỉ có lời đọc, `script.json` để máy thu giọng và dựng hình |
+| `matches/FILMS.md` | Link tải 23 phim đã xong |
 | `data/voices.json` | Giọng đang dùng, 11 giọng Anh để chọn, giọng khán giả |
 | `demo/` | Trận mẫu 20 giây, hai đội hư cấu. `skills_film.py`: clip mẫu 20 giây dùng `skills.Actor`, nối 6 kỹ năng, có quay chậm |
 | `scripts/` | Tạo dữ liệu trận, nghiên cứu (`finals_research.py`), viết và kiểm kịch bản, thu giọng |
