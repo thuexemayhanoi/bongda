@@ -1,0 +1,50 @@
+# Phone-size 720p copies (under 500 MB) of the finished films in matches/FILMS.md. The originals are not touched.
+name: Phone copies
+on:
+  push:
+    branches: [nen-ban-nhe]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { n: "02", year: "1934", run: "51731579767" }
+          - { n: "03", year: "1938", run: "51731627579" }
+          - { n: "04", year: "1950", run: "51731620428" }
+          - { n: "05", year: "1954", run: "51736277590" }
+          - { n: "06", year: "1958", run: "51731642262" }
+          - { n: "07", year: "1962", run: "51665268929" }
+          - { n: "08", year: "1966", run: "51665259026" }
+          - { n: "09", year: "1970", run: "51731566070" }
+          - { n: "10", year: "1974", run: "51665240697" }
+          - { n: "11", year: "1978", run: "51665231491" }
+          - { n: "12", year: "1982", run: "51665222045" }
+          - { n: "13", year: "1986", run: "51731606574" }
+          - { n: "14", year: "1990", run: "51731600049" }
+          - { n: "15", year: "1994", run: "51731586846" }
+          - { n: "16", year: "1998", run: "51665184388" }
+          - { n: "17", year: "2002", run: "51731559014" }
+          - { n: "18", year: "2006", run: "51731572896" }
+          - { n: "19", year: "2010", run: "51665155396" }
+          - { n: "21", year: "2018", run: "51731593082" }
+          - { n: "22", year: "2022", run: "51665135299" }
+          - { n: "23", year: "2026", run: "51665336976" }
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: "film-${{ matrix.year }}", run-id: "${{ matrix.run }}", github-token: "${{ github.token }}", path: src }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Encode
+        run: |
+          ffmpeg -v error -y -i src/video.mp4 -vf scale=1280:-2:flags=bicubic -c:v libx264 -preset fast -crf 28 -maxrate 1500k -bufsize 3000k -pix_fmt yuv420p -c:a aac -b:a 96k -movflags +faststart ${{ matrix.year }}.mp4
+          a=$(ffprobe -v error -show_entries format=duration -of csv=p=0 src/video.mp4); b=$(ffprobe -v error -show_entries format=duration -of csv=p=0 ${{ matrix.year }}.mp4)
+          echo "$a $b $(stat -c %s ${{ matrix.year }}.mp4)"
+          awk -v a=$a -v b=$b 'BEGIN{ d=a-b; if (d<0) d=-d; exit d>0.5 }'
+          test $(stat -c %s ${{ matrix.year }}.mp4) -lt 500000000
+      - uses: actions/upload-artifact@v4
+        with: { name: "nhe-${{ matrix.n }}-${{ matrix.year }}", path: "${{ matrix.year }}.mp4", retention-days: 7, compression-level: 0, if-no-files-found: error }
