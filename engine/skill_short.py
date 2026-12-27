@@ -15,7 +15,7 @@ from .skills import BASE, MOVES, Actor, ease, flight, solve
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 pi = math.pi
-LOW, HIGH = 30.0, 56.0
+LOW, HIGH, AIM = 30.0, 56.0, 34.5
 JOINT = "pel nk hd shL shR hpL hpR elL elR haL haR knL knR anL anR toL toR".split()
 # where the ball comes from: forward and left of the line to the goal (metres), height, seconds, top of the curve
 COMES = dict(volley=(4, 11, 0.6, 1.15, 3.4), side_volley=(4, 12, 0.6, 1.2, 3.6), bicycle_kick=(-1, 13, 0.6, 1.25, 3.4), scissor=(2, 13, 0.6, 1.25, 3.4), scorpion=(-5, 12, 0.6, 1.2, 2.6), diving_header=(3, 13, 0.5, 1.1, 1.8),
@@ -420,7 +420,7 @@ class Film:
         return f
 
     # ---------- the list of shots
-    def plan(s):
+    def plan(s, slack=0.0):
         L = {l["id"]: l for l in s.lines}
         N, ok, no = s.t["notes"], s.ok, s.no
         v, C = 0.0, []
@@ -432,7 +432,7 @@ class Film:
 
         def line(i, pre, post):
             L[i]["start"] = v + pre
-            return pre + L[i]["dur"] + post
+            return pre + L[i]["dur"] + post + slack
 
         back = "crane" if abs(s.V.get("curl", 0)) >= 1.4 or s.V.get("path") == "wobble" else "behind"
         if s.V["scene"] == "corner":
@@ -471,6 +471,8 @@ class Film:
         # the question
         d = line("q", 0.15, 1.0)
         cut(d, "ask", ok, ok.after + 0.4, 1.0)
+        if v < AIM and not slack:  # a short text: longer pauses
+            return s.plan(min(0.55, (AIM - v) / 8))
         s.cuts, s.len = C, v
         s.n = int(v * FPS)
         s.starts = [q["a"] for q in C]
@@ -729,7 +731,8 @@ def export(i, out, voice=None, at=None, part=None):
     else:
         w = json.load(open(p))
     w.update(names=["", ""], size=[1080, 1920], length=f.len, frames=f.n, chunk=x.CHUNK, title=f.t["title"])
-    json.dump(w, open(p, "w"), separators=(",", ":"))
+    json.dump(w, open(f"{p}.{os.getpid()}", "w"), separators=(",", ":"))  # in one step: two processes may draw parts of one film
+    os.replace(f"{p}.{os.getpid()}", p)
     if at is not None:
         json.dump([x.pack(f.frame(float(v))) for v in at], open(f"{out}/f_00000.json", "w"), separators=(",", ":"))
         return f

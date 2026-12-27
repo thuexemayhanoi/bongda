@@ -913,15 +913,21 @@ def export(i, out, voice=None, at=None, part=None):
 
     f = Film(i, voice)
     os.makedirs(out, exist_ok=True)
+
+    def dump(w):  # in one step: two processes may draw parts of one film
+        q = f"{out}/world.{os.getpid()}"
+        json.dump(w, open(q, "w"), separators=(",", ":"))
+        os.replace(q, f"{out}/world.json")
+
     if not os.path.exists(f"{out}/world.json"):
         w, F = x.world(f.m["year"], f.setup())
         F.tofile(f"{out}/crowd.bin")
         w.update(names=list(f.m["hud"]), size=[1080, 1920], length=f.len, frames=f.n, chunk=x.CHUNK, title=f.t["title"])
-        json.dump(w, open(f"{out}/world.json", "w"), separators=(",", ":"))
+        dump(w)
     else:
         w = json.load(open(f"{out}/world.json"))
         w.update(length=f.len, frames=f.n)
-        json.dump(w, open(f"{out}/world.json", "w"), separators=(",", ":"))
+        dump(w)
     if at is not None:
         json.dump([x.pack(f.frame(float(v))) for v in at], open(f"{out}/f_00000.json", "w"), separators=(",", ":"))
         return f
