@@ -405,7 +405,7 @@ class Film:
                 g = s.K[next(q.n for q in s.K if q.k == s.keep["AB".index(who)] and (not q.fl or "wob" in q.fl or "off" in q.fl or "leg" in q.fl) or q.n == n - 1 and False) if any(q.k == s.keep["AB".index(who)] and (not q.fl or "wob" in q.fl or "off" in q.fl or "leg" in q.fl) for q in s.K) else next(q.n for q in s.K if q.k == s.keep["AB".index(who)])].n
                 wob = next((q.n for q in s.K if q.k == s.keep["AB".index(who)] and "wob" in q.fl), g)
                 v = cut(total * 0.5, "gkface", kick=wob, u0=-5.5, hook=1)
-                v = cut(total * 0.5, "crane", kick=wob, u0=-5.5 + total * 0.5, hook=1)
+                v = cut(total * 0.5, "behind", kick=wob, u0=-5.5 + total * 0.5, hook=1)
             else:
                 v = cut(total * 0.42, "face", kick=who - 1, u0=-s.K[who - 1].T - total, hook=1)
                 v = cut(total * 0.58, "behind", kick=who - 1, u0=-s.K[who - 1].T - total * 0.58 - 0.1, hook=1)
@@ -872,6 +872,7 @@ class Film:
         m = s.m
         if q.get("hook"):
             o["hook"] = [s.t["hook"], v + 0.35]
+            o["hookY"] = 330 if len(s.t["hook"]) < 3 else 240
             o["shade"] = 1
         elif q["cam"] == "ground":
             d = s.t["note"].split(", ")
