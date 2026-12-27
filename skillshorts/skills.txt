@@ -1,0 +1,419 @@
+@ panenka
+T: The Panenka: The Coolest Penalty in Football
+H: CHIP IT / DOWN THE MIDDLE
+V: move=panenka scene=penalty y=0.1 z=1.7 te=1.15 high=1.5 gk=wrong gkt=-0.15
+O: The bravest penalty in football is also the softest one.
+1: Run up like you mean to smash it. The goalkeeper has to believe you. | RUN LIKE A POWER SHOT | hpR | -0.75
+2: On the last step, slow the leg down. Everything happens in the ankle. | SLOW THE LEG | knR | -0.1
+3: Now slide the toes under the ball, and stop. No follow through. | TOES UNDER THE BALL | toR | 0.0
+B: It floats down the middle, while he is flying to the corner. | SLOW AND HIGH | THE BALL TAKES ITS TIME
+M: But if he stays on his feet, he just catches it. And everybody laughs at you. | HE DID NOT MOVE | caught
+X: Antonin Panenka did it first on the biggest stage. The European Championship final, 1976. The last kick.
+Q: Would you dare?
+K: panenka penalty, how to panenka, panenka kick, penalty tricks
+
+@ knuckleball
+T: Why Does a Knuckleball Shot Wobble? Free Kick Physics
+H: IT WOBBLES. / IT HAS NO SPIN.
+V: move=knuckle scene=freekick x=27 y=0 ty=2.6 z=2.1 te=1.15 high=0.7 path=wobble gk=late wall=0
+O: This ball moves because it does not spin.
+1: Run up almost straight. Three to five steps. | STRAIGHT RUN-UP | hpL | -0.9
+2: Hit the exact centre of the ball, with the hard bone on top of your foot. | DEAD CENTRE | ball | 0.0
+3: Then stop your leg. A long follow through gives it spin, and spin kills the trick. | SHORT FOLLOW THROUGH | toR | 0.13
+B: Without spin, the air cannot decide which side to push. So the ball drifts left, then right, then drops. | NO SPIN | 25 TO 35 METRES PER SECOND
+M: Cut across it only a little, and it is just a normal shot. Straight into his arms. | TOO MUCH SPIN | caught
+X: Scientists tested it in a wind tunnel. The goalkeeper is not slow. The ball really does change direction.
+Q: Have you ever hit one by accident?
+K: knuckleball free kick, how to knuckleball, knuckleball soccer, ronaldo knuckleball technique
+
+@ trivela
+T: The Trivela: How to Bend It With the Outside of Your Foot
+H: OUTSIDE OF / THE BOOT
+V: move=trivela scene=open x=33 y=-7 ty=2.9 z=1.7 te=0.95 high=0.6 curl=-2.4 gk=late
+O: Wrong side of the foot. Perfect goal.
+1: Run almost straight at the ball. No big angle needed. | STRAIGHT RUN-UP | hpL | -0.6
+2: Turn the toes in, and point them down. Lock the ankle. | TOES IN, TOES DOWN | toR | -0.05
+3: Brush the inside half of the ball with your three outside toes. | OUTSIDE OF THE BOOT | ball | 0.0
+B: It spins the opposite way. It starts outside the post, and comes home. | OPPOSITE SPIN | IT BENDS AWAY FROM THE KEEPER
+M: Hit it with the tip of the toe, and there is no spin at all. It just keeps going. | NO SPIN, NO BEND | wide
+X: Roberto Carlos hit the most famous one of all, against France in 1997. Thirty-eight metres per second, from thirty-five metres out.
+Q: Who does it best today?
+K: trivela shot, outside foot shot, how to trivela, roberto carlos free kick
+
+@ laces
+T: How to Hit a Power Shot With Your Laces
+H: MAXIMUM / POWER
+V: move=shot_power scene=open x=34 y=2 ty=-3.0 z=2.2 te=0.62 high=0.15 gk=late
+O: A good player can hit the ball at more than a hundred kilometres per hour. Here is how.
+1: Come in at an angle, and make the last step a long one. | LONG LAST STEP | anL | -0.24
+2: Standing foot next to the ball. Knee over the ball. That keeps it low. | KNEE OVER THE BALL | knR | -0.06
+3: Toes down, ankle locked, and hit the middle with your laces. | LACES, DEAD CENTRE | ball | 0.0
+B: First the thigh speeds up, then the shin, then the foot. Like a whip. | 18 TO 35 M/S | MEASURED IN THE LAB
+M: Lean back, and it goes where all bad shots go. Into row Z. | LEANING BACK | over
+X: Think of it on the edge of the box, when a loose ball rolls out to you. No time to be clever.
+Q: How hard can you hit it?
+K: how to shoot with power, power shot soccer, laces shot, shooting technique
+
+@ sidefoot
+T: The Side-Foot Finish: The Boring Shot That Works
+H: THE BORING SHOT / THAT WORKS
+V: move=shot_placed scene=open x=40.5 y=2.5 ty=-3.5 z=0.5 te=0.72 high=0.05 gk=wrong
+O: No power. No curl. And still the goalkeeper has no chance.
+1: Two or three steps. That is all you need. | SHORT RUN-UP | hpL | -0.45
+2: Turn the hip out, until the inside of your foot faces the target. | OPEN THE HIP | hpR | -0.08
+3: Lock the ankle, and push through the middle of the ball. | INSIDE OF THE FOOT | ball | 0.0
+B: The inside of the foot is the biggest flat surface you have. That is why it is the most accurate one. | A PASS INTO THE NET | LOW, INTO THE CORNER
+M: Lean back even a little, and a simple chance flies over the bar. | WEIGHT TOO FAR BACK | over
+X: Alone against the goalkeeper, do not try to break the net. Just pass the ball past him.
+Q: Power or placement? Choose one.
+K: side foot finish, inside foot shot, how to finish in soccer, placement shot
+
+@ curl
+T: How to Curl the Ball Into the Far Corner
+H: BEND IT / AROUND HIM
+V: move=shot_curled scene=open x=35 y=9 ty=-3.4 z=2.2 te=1.0 high=0.7 curl=2.2 gk=late
+O: It is going wide. It is going wide. It is not going wide.
+1: Come at the ball from the side, about forty-five degrees. | 45 DEGREES | hpL | -0.6
+2: Plant your foot a little further away. You need room to swing around it. | ROOM TO SWING | anL | -0.1
+3: Hit the outer half of the ball with the inside of your big toe, and wrap your leg across. | WRAP AROUND IT | toR | 0.08
+B: Now it spins like a top. The air pushes it sideways, all the way back to the corner. | SIDE SPIN | THE MAGNUS EFFECT
+M: Get too far under it, and you have hit a very pretty shot at the clouds. | TOO FAR UNDER | over
+X: That is why right-footed players love to cut in from the left wing.
+Q: Best curler of the ball ever? Name one.
+K: how to curl a soccer ball, curved shot, finesse shot, bend the ball
+
+@ bicycle
+T: The Bicycle Kick, Step by Step
+H: UPSIDE DOWN / AND ON TARGET
+V: move=bicycle_kick scene=open x=42.5 y=1 ty=2.8 z=2.0 te=0.6 high=0.1 gk=late back=1
+O: Back to the goal. Ball above your head. There is only one thing to do.
+1: Jump off your kicking leg, and throw the other knee up first. | OTHER KNEE FIRST | knL | -0.24
+2: Lean back until you are nearly flat. Keep your eyes on the ball. | EYES ON THE BALL | hd | -0.1
+3: Now switch your legs in the air, and hit it with your laces. | SWITCH THE LEGS | toR | 0.0
+B: The switch gives you the speed. The leg going down throws the other one up. | LIKE A PAIR OF SCISSORS | ONE LEG DOWN, ONE LEG UP
+M: Never land on your neck, or on a straight arm. Learn it on something soft first. | SOFT GROUND FIRST | miss
+X: Gareth Bale scored one like this in the Champions League final of 2018. He had been on the pitch for three minutes.
+Q: Best bicycle kick you have ever seen?
+K: bicycle kick tutorial, overhead kick, how to do a bicycle kick, bale bicycle kick
+
+@ toepoke
+T: The Toe Poke: The Ugly Shot Keepers Hate
+H: UGLY. / BUT IT SCORES.
+V: move=toe_poke scene=open x=43 y=-1.5 ty=3.3 z=0.6 te=0.45 high=0.03 gk=still man=1
+O: Every coach tells you never to do this. Then a genius does it, and it goes in.
+1: No run-up. No warning. That is the whole point. | NO RUN-UP | hpR | -0.25
+2: Hardly any backswing. The goalkeeper is still waiting for it. | NO BACKSWING | knR | -0.14
+3: Stiff ankle, toes up a little, and stab through the middle. | STAB IT | ball | 0.0
+B: It is gone before anyone can move. It does not have to be hard. It only has to be early. | TOO EARLY TO SAVE | HE NEVER SAW THE SWING
+M: The toe is a tiny surface. Miss the middle by a centimetre, and it goes anywhere. | ONE CENTIMETRE OFF | wide
+X: Ronaldo of Brazil used it in the World Cup semi-final of 2002. Defenders all around him, one toe, one goal.
+Q: Ugly or beautiful?
+K: toe poke, toe punt soccer, ronaldo toe poke 2002, quick shot soccer
+
+@ chip
+T: How to Chip the Goalkeeper
+H: MAKE HIM / LOOK SMALL
+V: move=lob scene=open x=37 y=1.5 ty=-1.0 z=1.7 te=1.35 high=2.7 gk=rush
+O: He runs out to make himself big. So you go over him.
+1: Look up. Is he off his line? If not, forget it. | LOOK FIRST | hd | -0.6
+2: Get your standing foot close to the ball, and lean back just a little. | CLOSE TO THE BALL | anL | -0.12
+3: Stab your toes under it, like a shovel. And stop there. | LIKE A SHOVEL | toR | 0.0
+B: Backspin holds it in the air. And then it falls down behind him. | BACKSPIN | UP, OVER, AND DOWN
+M: Too soft, and he walks back and picks it up. That one hurts. | TOO SOFT | caught
+X: Karel Poborsky did it at the European Championship in 1996, against Portugal. People still talk about that scoop.
+Q: Chip him, or go round him?
+K: chip shot soccer, how to chip a goalkeeper, lob shot, poborsky chip
+
+@ volley
+T: How to Hit a Volley and Keep It Down
+H: DO NOT LET IT / BOUNCE
+V: move=volley scene=open x=38 y=-5 ty=2.8 z=1.9 te=0.62 high=0.1 gk=late
+O: Do not let it bounce. Do not even think about it.
+1: Watch the ball all the way onto your foot. All the way. | WATCH THE BALL | hd | -0.22
+2: Knee up and over the ball. That is what keeps it down. | KNEE OVER THE BALL | knR | -0.08
+3: Toes down, short swing. The ball brings its own speed. | SHORT SWING | toR | 0.0
+B: You do not have to hit it hard. You have to hit it clean. | CLEAN, NOT HARD | THE BALL IS ALREADY FAST
+M: Lean back, and it is still rising when it leaves the stadium. | LEANING BACK | over
+X: Marco van Basten hit the most famous one, in the European Championship final of 1988. From an angle where nobody shoots.
+Q: Volley, or take a touch first?
+K: how to volley a soccer ball, volley technique, van basten volley 1988
+
+@ stutter
+T: The Stutter-Step Penalty: Make the Keeper Move First
+H: WAIT FOR HIM / TO BLINK
+V: move=penalty scene=penalty y=3.4 z=0.6 te=0.72 high=0.05 gk=wrong gkt=-0.38 warp=1
+O: He is not looking at the ball. He is looking at the goalkeeper's knees.
+1: Start slowly. You are not in a hurry. He is. | START SLOWLY | hpL | -1.0
+2: Slow down again near the ball, and watch him. | WATCH HIS KNEES | hd | -0.5
+3: The moment he leans, roll it into the other corner. | THE OTHER CORNER | toR | 0.0
+B: You do not need power any more. He is already on the ground. | HE MOVED FIRST | NOW IT IS EASY
+M: But be careful. You may slow down in the run. If you stop when the run is over, and fake the kick, it does not count. | FAKE AT THE END: NOT ALLOWED | fake
+X: In Brazil they call it the little stop. Pele was already doing it, a long time ago.
+Q: Clever, or unfair?
+K: stutter step penalty, penalty technique, how to take a penalty, paradinha
+
+@ header
+T: How to Score With a Header: Power and Direction
+H: FOREHEAD. / NOT THE TOP.
+V: move=header scene=open x=45.5 y=0.5 ty=-3.0 z=0.7 te=0.6 high=0.0 gk=late
+O: If it hurts, you are doing it wrong.
+1: Jump early, and hang there. Arms out for balance. | JUMP EARLY | elL | -0.14
+2: Pull your upper body back, like a bow. | LIKE A BOW | nk | -0.08
+3: Eyes open. Mouth shut. Hit it with your forehead, and snap forward. | FOREHEAD | hd | 0.0
+B: To beat a goalkeeper, head it down. The bounce does the rest. | HEAD IT DOWN | THE BOUNCE BEATS HIM
+M: Let it hit the top of your head, and it goes up. Close your eyes, and it goes anywhere. | TOP OF THE HEAD | over
+X: Pele scored one in the World Cup final of 1970. His marker said later that he had thought Pele was made of skin and bone, like everyone else.
+Q: Who is the best in the air today?
+K: how to head a soccer ball, header technique, headed goal, pele header 1970
+
+@ scorpion
+T: The Scorpion Kick: The Craziest Way to Score
+H: HEEL. / BEHIND YOUR / OWN BACK.
+V: move=scorpion scene=open x=44 y=0 ty=1.5 z=2.3 te=0.62 high=0.3 gk=still
+O: The cross is behind him. The chance is gone. Or is it?
+1: The ball comes in behind you. So fall forward, and let it. | FALL FORWARD | nk | -0.2
+2: Throw your back leg up, over your own back. | LEG OVER YOUR BACK | knR | -0.08
+3: Hit it with your heel. You cannot see it. You have to feel it. | THE HEEL | anR | 0.0
+B: You are flying away from the ball, and it still goes in. | NO LOOK | ALL TIMING
+M: A split second too late, and you are just a man lying on the grass. | TOO LATE | miss
+X: Olivier Giroud scored one for Arsenal on New Year's Day, 2017. It won the prize for the best goal of the year.
+Q: Skill, or luck?
+K: scorpion kick, giroud scorpion kick, craziest goals, scorpion kick tutorial
+
+@ halfvolley
+T: The Half-Volley: Hit It the Moment It Bounces
+H: ONE MOMENT / AFTER THE BOUNCE
+V: move=half_volley scene=open x=33 y=3 ty=-3.1 z=1.6 te=0.75 high=0.1 gk=late
+O: One moment too early, or one moment too late. This shot has no middle.
+1: Read the bounce, and get there first. | READ THE BOUNCE | hd | -0.24
+2: Get your body over the ball. Chest down. | CHEST OVER IT | nk | -0.08
+3: Hit it just as it comes up from the grass. | JUST OFF THE GRASS | ball | 0.0
+B: The ground gives you the bounce, and your laces give you the rest. | GROUND PLUS FOOT | LOW AND HARD
+M: Wait too long, and it is already at your knee. Now it goes up. | TOO LATE | over
+X: Steven Gerrard hit one against Olympiacos in 2004. Without it, there is no final in Istanbul.
+Q: Harder than a volley? What do you think?
+K: half volley technique, half volley shot, gerrard olympiacos, how to half volley
+
+@ overwall
+T: Free Kick Over the Wall: Up and Down in One Second
+H: OVER THE WALL. / UNDER THE BAR.
+V: move=free_kick scene=freekick x=31.5 y=3 ty=-3.4 z=2.4 te=1.05 high=1.75 curl=1.4 gk=late wall=5 jump=0
+O: Five men in front of you. One bar behind them. Go over the first, and under the second.
+1: Put the ball down, take a few steps back, and to the side. | COME FROM THE SIDE | hpL | -1.0
+2: Hit it below the middle, and across it. | LOW AND ACROSS | ball | 0.0
+3: Let the leg swing up, and over to the other side. | HIGH FOLLOW THROUGH | toR | 0.1
+B: It has to climb over the wall, and then come down again before the bar. | 9 METRES 15 | THAT IS WHERE THE WALL STANDS
+M: Not enough lift, and it hits somebody in the face. | NO LIFT | wall
+X: That is why the perfect distance is not the shortest one. Too close, and there is no room for it to come down.
+Q: Best free kick taker of all time?
+K: free kick over the wall, how to take a free kick, free kick technique, curling free kick
+
+@ underwall
+T: Free Kick Under the Wall: Shoot Where They Jump
+H: THEY JUMP. / YOU GO UNDER.
+V: move=shot_placed2 scene=freekick x=31.5 y=-2 ty=2.6 z=0.25 te=0.95 high=0.0 gk=still wall=5 jump=1
+O: Everybody in this wall is about to jump. That is exactly what he wants.
+1: Same run-up as always. Look at the top corner. Sell it. | LOOK AT THE CORNER | hd | -0.4
+2: They jump. They always jump. | THEY JUMP | wall | -0.02
+3: And now you roll it along the grass, right under their boots. | ALONG THE GRASS | ball | 0.0
+B: The goalkeeper cannot see a thing. When he does, it is in the net. | HE SEES IT TOO LATE | THE WALL HIDES THE BALL
+M: Today teams know the trick. So one poor man lies down behind the wall. | THE MAN ON THE GRASS | lying
+X: Ronaldinho did it for Barcelona against Werder Bremen in 2006. The wall jumped. The ball did not.
+Q: Would you lie down behind the wall?
+K: free kick under the wall, ronaldinho free kick, low free kick, man behind the wall
+
+@ rabona
+T: The Rabona: Why Would Anyone Kick It Like This?
+H: WHY WOULD / ANYONE / DO THIS?
+V: move=rabona scene=open x=41 y=6 ty=-2.4 z=1.0 te=0.85 high=0.5 gk=late man=1
+O: He could use his other foot. He does not want to.
+1: Plant your standing foot next to the ball, a bit further away than normal. | PLANT IT WIDE | anL | -0.24
+2: Now swing the kicking leg around, behind the standing leg. | BEHIND THE OTHER LEG | knR | -0.08
+3: Hit it with your laces, and lean away to make room. | LEAN AWAY | nk | 0.0
+B: The defender is waiting for the other foot. It never comes. | NOBODY EXPECTS IT | THAT IS THE WHOLE POINT
+M: Plant too close, and you kick your own leg. In front of everybody. | TOO CLOSE | miss
+X: Erik Lamela scored one for Tottenham against Arsenal in 2021. It was voted the best goal in the world that year.
+Q: Useful, or just showing off?
+K: rabona, rabona kick, how to do a rabona, lamela rabona
+
+@ firsttime
+T: The First-Time Finish: No Touch, No Time
+H: NO TOUCH. / NO TIME.
+V: move=first_time scene=open x=42 y=-1 ty=3.4 z=0.6 te=0.55 high=0.05 gk=late man=1
+O: One touch gives the defender a second. So do not take it.
+1: Decide before the ball gets to you. Look at the goal now. | DECIDE EARLY | hd | -0.4
+2: Open your body, so you see the ball and the goal together. | OPEN YOUR BODY | nk | -0.2
+3: Let it come across you, and guide it in with the inside of your foot. | GUIDE IT | ball | 0.0
+B: The goalkeeper is still moving across. You hit it before he has stopped. | BEFORE HE IS SET | SPEED BEATS POWER
+M: Snatch at it, and you hit fresh air. Quick feet, calm head. | SNATCHING AT IT | miss
+X: Carlos Alberto ended the World Cup final of 1970 like this. One pass from Pele, one touch, one of the best goals ever.
+Q: One touch or two?
+K: first time finish, one touch finish, carlos alberto 1970, striker tips
+
+@ sidevolley
+T: The Side Volley: Lean Over and Swing
+H: LEAN OVER / AND SWING
+V: move=side_volley scene=open x=38.5 y=-4 ty=2.9 z=2.2 te=0.62 high=0.1 gk=late
+O: The ball is at your hip. You cannot get over it. So you have to go sideways.
+1: Turn your side to the goal, and lift your arms. | SIDE ON | shL | -0.2
+2: Lean away from the ball. The lower your head, the higher your leg. | LEAN AWAY | hd | -0.06
+3: Swing the leg flat, like a door. | FLAT, LIKE A DOOR | toR | 0.0
+B: A flat swing sends it flat. A rising swing sends it to the fans. | KEEP IT FLAT | HIP HIGH
+M: Stay upright, and you scoop it up into the night. | STANDING TOO STRAIGHT | over
+X: Zinedine Zidane waited for one to drop out of the Glasgow sky, in the Champions League final of 2002. With his weaker foot.
+Q: Greatest final goal ever?
+K: side volley, zidane volley 2002, how to side volley, volley technique
+
+@ divingheader
+T: The Diving Header: Fly First, Think Later
+H: FLY FIRST. / THINK LATER.
+V: move=diving_header scene=open x=43.5 y=1 ty=-2.6 z=0.6 te=0.6 high=0.0 gk=late
+O: Too low for his head. Too high for his foot. So he flies.
+1: Take off from one foot, and go flat. | TAKE OFF | anL | -0.24
+2: Arms forward. You will need them in a second. | ARMS FORWARD | haL | -0.08
+3: Meet it with your forehead, and turn your neck to aim. | FOREHEAD FIRST | hd | 0.0
+B: All your weight is behind the ball. That is why it goes so fast. | YOUR WHOLE BODY | IS THE SHOT
+M: Dive too early, and it goes over you. Then you are just lying there. | TOO EARLY | miss
+X: Robin van Persie flew like this against Spain in 2014. The Flying Dutchman. Over a goalkeeper who had come out too far.
+Q: Brave, or crazy?
+K: diving header, van persie diving header, how to diving header, flying dutchman 2014
+
+@ slide
+T: The Sliding Finish: Get There by One Toe
+H: GET THERE / BY ONE TOE
+V: move=slide_finish scene=open x=46 y=-0.5 ty=1.6 z=0.4 te=0.42 high=0.05 gk=late
+O: The cross goes all the way through. Everybody misses it. Except one toe.
+1: Run to where the ball will be. Not to where it is. | RUN AHEAD OF IT | hpL | -0.4
+2: Go down on your side. One leg bent, one leg long. | ONE LEG LONG | knR | -0.12
+3: Do not swing. Just let the ball hit your foot. | JUST TOUCH IT | toR | 0.0
+B: The cross has all the power you need. You only change its direction. | CHANGE THE DIRECTION | NOTHING ELSE
+M: Go too late, and you will remember it for the rest of your life. | A MOMENT TOO LATE | miss
+X: Ask Paul Gascoigne. The European Championship semi-final of 1996. An open goal, and he was one stud away.
+Q: Who is the king of the tap-in?
+K: sliding finish, tap in goal, gascoigne euro 96, slide shot soccer
+
+@ dipping
+T: The Falling Leaf: How to Make a Shot Dip
+H: IT FALLS / LIKE A LEAF
+V: move=dipper scene=open x=27 y=-2 ty=1.2 z=1.8 te=1.2 high=2.0 path=dip gk=late
+O: It is going over. The goalkeeper relaxes. That is his mistake.
+1: Hit it a little below the middle, with your laces. | BELOW THE MIDDLE | ball | 0.0
+2: Then pull your foot up the back of the ball. | BRUSH IT UPWARDS | toR | 0.07
+3: Finish high. Your boot ends up at the height of your chest. | FINISH HIGH | anR | 0.14
+B: Topspin pushes the ball down. The faster it turns, the harder it drops. | TOPSPIN | IT DROPS LIKE A STONE
+M: No topspin, and he was right to relax. Goal kick. | NO TOPSPIN | over
+X: Didi of Brazil made it famous in the nineteen fifties. They called it folha seca. The dry leaf.
+Q: Have you seen anyone do it better?
+K: dipping shot, topspin shot soccer, folha seca, falling leaf free kick
+
+@ nearpost
+T: Beat the Goalkeeper at His Near Post
+H: SHOOT WHERE / HE IS STANDING
+V: move=shot_power scene=open x=46.5 y=8.5 ty=3.7 z=2.4 te=0.42 high=0.05 gk=near
+O: Shoot at the side where the goalkeeper is standing. No, really.
+1: Everybody expects the pass across the goal. Including him. | HE EXPECTS A CROSS | hd | -0.7
+2: So look inside. Let your eyes tell the lie. | LIE WITH YOUR EYES | hd | -0.3
+3: Then smash it with your laces, high, over his shoulder. | OVER HIS SHOULDER | ball | 0.0
+B: His hands are down by his knees. The ball goes past his ear. | HIGH AND EARLY | HIS HANDS ARE DOWN
+M: Hit it low, and it bounces off his legs. That is where he is strong. | TOO LOW | legs
+X: Maicon scored one for Brazil at the World Cup in 2010. From almost on the goal line. People still ask if he meant it.
+Q: Did he mean it?
+K: near post finish, tight angle goal, maicon goal 2010, striker finishing
+
+@ farpost
+T: Low and Across: The Finish Every Striker Needs
+H: LOW. / ACROSS HIM. / EVERY TIME.
+V: move=shot_placed2 scene=open x=43 y=7.5 ty=-3.6 z=0.35 te=0.7 high=0.0 gk=late
+O: If you learn only one finish in your life, learn this one.
+1: You come in from the side. The goalkeeper covers the near post. | HE COVERS HERE | gk | -0.5
+2: Open your body, and pick the far corner. | FAR CORNER | nk | -0.15
+3: Keep it on the grass. It is a long way down for a tall man. | ON THE GRASS | ball | 0.0
+B: And if he does save it, the ball goes back into the middle. Somebody will be there. | A SECOND CHANCE | THE REBOUND STAYS IN PLAY
+M: Pull it too far, and you are holding your head in your hands. | PULLED WIDE | wide
+X: Thierry Henry made a whole career out of it. From the left, open the body, far corner. Again and again.
+Q: Who does it best right now?
+K: far post finish, how to finish one on one, thierry henry finish, striker training
+
+@ scissor
+T: The Scissor Kick: Switch Your Legs in the Air
+H: SWITCH LEGS / IN THE AIR
+V: move=scissor scene=open x=42 y=-2 ty=2.6 z=2.1 te=0.6 high=0.1 gk=late
+O: Not quite a volley. Not quite a bicycle kick. It is better than both.
+1: Jump sideways, and throw the first leg up. | FIRST LEG UP | knL | -0.26
+2: Now you are lying in the air. Side to the ground. | FLAT IN THE AIR | hpL | -0.1
+3: Pull the first leg down, and the second one comes through like a blade. | SWITCH | toR | 0.0
+B: That is where the name comes from. Two legs, crossing in the air. In Spanish it is called tijera. Scissors. | TIJERA | TWO BLADES
+M: Forget the first leg, and there is no power. You just fall over. | NO FIRST LEG | miss
+X: You use it when the ball is at the height of your shoulder, and there is no time to let it drop.
+Q: Scissor kick or bicycle kick?
+K: scissor kick, scissor kick tutorial, how to scissor kick, acrobatic goals
+
+@ backheel
+T: The Backheel Goal: Score Without Looking
+H: SCORE / WITHOUT / LOOKING
+V: move=backheel scene=open x=47.5 y=0.8 ty=-1.8 z=0.4 te=0.5 high=0.05 gk=still back=1 man=1
+O: His back is to the goal. A defender is behind him. And he scores anyway.
+1: Know where the goal is before the ball comes. You will not see it again. | REMEMBER THE GOAL | hd | -0.36
+2: Step over the ball, so your heel is in front of it. | STEP OVER IT | anR | -0.14
+3: And snap your leg back. Heel through the middle. | HEEL | anR | 0.0
+B: No backswing, no warning. The goalkeeper is looking at your back. | NO WARNING | FROM CLOSE RANGE ONLY
+M: Miss it, and you have just done a little dance. | FRESH AIR | miss
+X: Rabah Madjer did it for Porto in the European Cup final of 1987. In France, a goal like this is still called a Madjer.
+Q: Cheeky, or disrespectful?
+K: backheel goal, madjer backheel, how to backheel, no look goal
+
+@ glancing
+T: The Glancing Header: Just Kiss the Ball
+H: JUST / KISS IT
+V: move=glance scene=open x=47 y=4 ty=-3.0 z=1.3 te=0.6 high=0.05 gk=late
+O: Do not head the ball. Let the ball head past you.
+1: Get in front of your marker at the near post. | GET IN FRONT | nk | -0.3
+2: Do not attack it. Stay loose. | STAY LOOSE | shL | -0.1
+3: Turn your head at the last moment, and let it slide off your forehead. | TURN YOUR HEAD | hd | 0.0
+B: The cross is already fast. You only change the angle, and nobody can follow it. | A NEW ANGLE | SAME SPEED
+M: Hit it too hard, and it goes back where it came from. | TOO MUCH HEAD | back
+X: Watch any corner to the near post. This is what they are all trying to do.
+Q: Power header or glancing header?
+K: glancing header, near post header, flick on header, corner kick goal
+
+@ turn
+T: Shot on the Turn: Back to Goal, Then Bang
+H: BACK TO GOAL. / THEN BANG.
+V: move=shot_placed scene=open x=43 y=1 ty=3.4 z=0.6 te=0.55 high=0.05 gk=late pre=half_turn man=1
+O: He cannot see the goal. He does not have to. He knows where it is.
+1: Feel where the defender is, before the ball arrives. | FEEL HIM | shR | -1.7
+2: Let the ball run across your body, and turn with it. | LET IT RUN | hpL | -1.0
+3: Shoot straight out of the turn. Do not take another touch. | NO EXTRA TOUCH | ball | 0.0
+B: The defender needs half a second to turn around. That is all you need. | HALF A SECOND | THAT IS THE WHOLE GAME
+M: Turn into the defender, and you shoot straight at his legs. | WRONG SIDE | block
+X: Dennis Bergkamp turned one way, and sent the ball the other way. Newcastle, 2002. The defender is still looking for it.
+Q: Best turn and finish ever?
+K: shot on the turn, turn and shoot, bergkamp newcastle, striker moves
+
+@ olimpico
+T: The Olimpico: A Goal Straight From the Corner
+H: STRAIGHT FROM / THE CORNER
+V: move=corner_kick scene=corner ty=2.6 z=2.2 te=1.75 high=3.2 curl=-6.5 gk=still
+O: No pass. No header. Just a corner, and a goal.
+1: Take a run-up with a wide angle. You need a lot of spin. | WIDE ANGLE | hpL | -0.8
+2: Hit it low on the outside, and whip your foot around. | WHIP IT | ball | 0.0
+3: Aim for the far post, not for the near one. | AIM FAR | toR | 0.08
+B: It goes out, over the goalkeeper, and then it bends back into the goal. | OUT AND BACK IN | A LOT OF SIDE SPIN
+M: Too flat, and the first defender heads it away. Every time. | TOO FLAT | short
+X: It has been allowed since 1924. That year an Argentine scored one against Uruguay, the Olympic champions. That is where the name comes from.
+Q: On purpose, or a bad cross?
+K: olimpico goal, goal from corner kick, gol olimpico, direct corner goal
+
+@ longrange
+T: How to Score From 30 Metres
+H: 30 METRES. / WHY NOT?
+V: move=drive_long scene=open x=23 y=1 ty=3.2 z=2.2 te=1.1 high=0.9 gk=late
+O: Everybody shouts, do not shoot. And then everybody shouts something else.
+1: Push the ball out of your feet first. You need space to run. | PUSH IT AHEAD | anR | -1.2
+2: Big last step, big backswing. | BIG BACKSWING | anR | -0.2
+3: Hit through the ball, and land on your kicking foot. | LAND ON THIS FOOT | anR | 0.22
+B: At thirty metres per second, the goalkeeper has about one second. Give him a step the wrong way, and that is not enough. | ONE SECOND | FROM 30 METRES
+M: Try to hit it too hard, and you lose the ball, and your balance. | TRYING TOO HARD | over
+X: It works best when the defenders drop back, and nobody comes out to you.
+Q: Shoot, or pass?
+K: long range shot, how to shoot from distance, long shots goals, 30 yard goal

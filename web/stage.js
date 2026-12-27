@@ -47,14 +47,14 @@ void main(){ vec3 c=shirt; float a=clamp((0.21-seg(q,vec2(0.0,0.28),vec2(0.0,-0.
 
 export class Stage {
   // world: world.json, crowd: Float32Array, cards: {name: image}, scale: 1 = Full HD
-  constructor(world, crowd, cards, { scale = 1, aa = false, canvas } = {}) {
+  constructor(world, crowd, cards, { scale = 1, aa = false, canvas, gs = 1 } = {}) { // gs: the 3D layer may be drawn smaller and stretched, a computer without a graphics card saves a third
     if (world.size) [W, H] = world.size;
-    Object.assign(this, { w: world, cards, scale });
+    Object.assign(this, { w: world, cards, scale, gls: scale * gs });
     this.out = canvas || document.createElement('canvas');
     this.out.width = Math.round(W * scale); this.out.height = Math.round(H * scale);
     this.c = this.out.getContext('2d', { alpha: false, willReadFrequently: false });
     this.gl = new THREE.WebGLRenderer({ antialias: aa, preserveDrawingBuffer: true, alpha: false });
-    this.gl.setPixelRatio(1); this.gl.setSize(this.out.width, this.out.height, false);
+    this.gl.setPixelRatio(1); this.gl.setSize(Math.round(W * scale * gs), Math.round(H * scale * gs), false);
     this.gl.outputColorSpace = THREE.LinearSRGBColorSpace; this.gl.autoClear = false;
     this.shade = document.createElement('canvas'); this.shade.width = this.out.width; this.shade.height = this.out.height; this.sc = this.shade.getContext('2d');
     this.kits = world.kits.map(k => ({ ...k, sh_: css(k.sh), sh2_: css(k.sh2), so_: css(k.so), sk_: css(k.sk), trim_: css(k.trim), nu_: css(k.nu) }));
@@ -141,7 +141,7 @@ export class Stage {
     const wc = document.createElement('canvas'); wc.width = 1600; wc.height = 400; this.wall = wc; this.wallTex = new THREE.CanvasTexture(wc); this.wallTex.colorSpace = THREE.NoColorSpace;
     this.stageWall = new THREE.Mesh(new THREE.PlaneGeometry(17, 4.6), new THREE.MeshBasicMaterial({ map: this.wallTex })); this.stageWall.rotation.x = PI / 2; this.stageWall.position.set(0, 4.2, 2.3); this.stageWall.renderOrder = 4e4; this.stageWall.frustumCulled = false;
     // blur for a soft background
-    const o = { type: THREE.UnsignedByteType, depthBuffer: true, colorSpace: THREE.NoColorSpace }; const hw = this.out.width >> 1, hh = this.out.height >> 1;
+    const o = { type: THREE.UnsignedByteType, depthBuffer: true, colorSpace: THREE.NoColorSpace }; const hw = this.gl.domElement.width >> 1, hh = this.gl.domElement.height >> 1;
     this.rt = [new THREE.WebGLRenderTarget(hw, hh, o), new THREE.WebGLRenderTarget(hw, hh, { ...o, depthBuffer: false })];
     this.bu = { t: { value: null }, d: { value: new THREE.Vector2() } };
     this.quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ uniforms: this.bu, depthTest: false, depthWrite: false, vertexShader: 'varying vec2 u; void main(){u=uv; gl_Position=vec4(position.xy,0.,1.);}', fragmentShader: 'varying vec2 u; uniform sampler2D t; uniform vec2 d; void main(){ vec3 c=texture2D(t,u).rgb*0.375; if(d.x+d.y>0.0){ c+=(texture2D(t,u+d).rgb+texture2D(t,u-d).rgb)*0.25+(texture2D(t,u+d*2.0).rgb+texture2D(t,u-d*2.0).rgb)*0.0625; gl_FragColor=vec4(c,1.);} else gl_FragColor=vec4(c/0.375,1.); }' }));
@@ -166,7 +166,7 @@ export class Stage {
 
   world(q) {
     const [px, py] = this.p, soft = q.c[7] > 0, G = this.gl;
-    this.cu.T.value = q.t; this.cu.energy.value = q.e; this.cu.soft.value = soft ? 1 : 0; this.cu.F.value = this.f * this.scale * (soft ? 0.5 : 1);
+    this.cu.T.value = q.t; this.cu.energy.value = q.e; this.cu.soft.value = soft ? 1 : 0; this.cu.F.value = this.f * this.gls * (soft ? 0.5 : 1);
     for (const s of this.panels) {
       const v = s.g.visible = (px - s.c[0]) * s.o[0] + (py - s.c[1]) * s.o[1] < 0; if (!v) continue;
       const k = -Math.hypot(px - s.c[0], py - s.c[1]) * 4; s.m.renderOrder = k; if (s.f) s.f.renderOrder = k + 1;
@@ -179,7 +179,7 @@ export class Stage {
     this.front.remove(this.dugout, this.stageWall); if (q.g === 2) this.front.add(this.dugout); if (q.g === 1) { this.paintWall(q); this.front.add(this.stageWall); }
     if (soft) {
       this.back.add(this.boards); this.front.remove(this.boards); if (near) this.back.add(this.nearBoards);
-      const [A, B] = this.rt, s = q.c[7] * this.scale * 0.42; // steps for a blur of this many pixels, at half size
+      const [A, B] = this.rt, s = q.c[7] * this.gls * 0.42; // steps for a blur of this many pixels, at half size
       G.setRenderTarget(A); G.clear(); G.render(this.back, this.cam3);
       this.bu.t.value = A.texture; this.bu.d.value.set(s / A.width, 0); G.setRenderTarget(B); G.render(this.qs, this.qc);
       this.bu.t.value = B.texture; this.bu.d.value.set(0, s / A.height); G.setRenderTarget(null); G.clear(); G.render(this.qs, this.qc);
@@ -423,13 +423,13 @@ export class Stage {
     this.cur = q; const c = this.c, o = q.o, T = q.t, F = this.scale; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1;
     const card = o.png && this.cards[o.png];
     if (card) { const z = o.zoom || 1, w = this.out.width * z, h = this.out.height * z; c.imageSmoothingQuality = 'high'; c.drawImage(card, (this.out.width - w) / 2, (this.out.height - h) / 2, w, h); c.setTransform(F, 0, 0, F, 0, 0); if (o.cap && o.png !== 'teams') this.caption(o.cap, o.png === 'ground' ? 190 : 0); return this.out; }
-    this.look(q.c); this.world(q); c.drawImage(this.gl.domElement, 0, 0); c.setTransform(F, 0, 0, F, 0, 0); c.lineCap = c.lineJoin = 'round';
+    this.look(q.c); this.world(q); c.drawImage(this.gl.domElement, 0, 0, this.out.width, this.out.height); c.setTransform(F, 0, 0, F, 0, 0); c.lineCap = c.lineJoin = 'round';
     this.lines(); const M = this.men(q), b = q.b && q.b.map(v => v / 1000), hit = q.h && q.h.map(v => v / 1000);
     if (!q.g) { this.goal(1, false, hit, q.n || 0); this.goal(-1, false, hit, q.n || 0); }
     this.shadows(M);
     if (b) { const l = this.lb || b; this.spin = (this.spin || 0) + Math.min(0.9, Math.hypot(b[0] - l[0], b[1] - l[1]) * 2.2) * Math.sign(b[0] - l[0] || 1); this.lb = b; }
     const L = M.map(m => [m.d, () => this.player(m, T)]); if (b) L.push([this.depth(...b), () => this.ball(b, q.r && q.r.map(v => v / 1000), T)]);
-    if (!q.g) { const ny = this.p[1] < 0 ? -GY : GY; for (const e of [1, -1]) L.push([this.depth(GX * e, ny, 1), () => this.goal(e, true, hit, q.n || 0)]); for (const x of [-52.5, 52.5]) for (const y of [-34, 34]) L.push([this.depth(x, y, 1), () => this.corner(x, y)]); }
+    if (!q.g) { const ny = this.p[1] < 0 ? -GY : GY; for (const e of [1, -1]) L.push([this.depth(GX * e, ny, 1), () => this.goal(e, true, hit, q.n || 0)]); if (!(o.v && o.v.noflag)) for (const x of [-52.5, 52.5]) for (const y of [-34, 34]) L.push([this.depth(x, y, 1), () => this.corner(x, y)]); }
     L.sort((a, b) => b[0] - a[0]); for (const [d, f] of L) if (d > 0.6) f();
     if (this.w.rain) { const r = this.rn || (this.rn = Array.from({ length: 420 }, (() => { const g = rng(1); return () => [g() * W, g() * H, 1300 + g() * 500]; })())); c.strokeStyle = 'rgba(255,255,255,.34)'; c.lineWidth = 1.2; c.beginPath(); for (const [x, y0, v] of r) { const y = (y0 + v * T) % H; c.moveTo(x, y); c.lineTo(x - 5, y + 24); } c.stroke(); }
     this.words(o, T); return this.out;

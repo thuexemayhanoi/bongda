@@ -7,7 +7,7 @@ const q = new URLSearchParams(location.search), dir = q.get('dir'), img = u => n
 await fonts('/assets/fonts/');
 const world = await (await fetch(dir + 'world.json')).json(), crowd = new Float32Array(await (await fetch(dir + 'crowd.bin')).arrayBuffer());
 const cards = {}; for (const n of (q.get('cards') || '').split(',').filter(Boolean)) cards[n] = await img(`${dir}cards/${n}.png`);
-const stage = new Stage(world, crowd, cards, { scale: +(q.get('scale') || 1), aa: q.get('aa') === '1' });
+const stage = new Stage(world, crowd, cards, { scale: +(q.get('scale') || 1), aa: q.get('aa') === '1', gs: +(q.get('gs') || 1) });
 let chunk = -1, F = null;
 const load = async i => { if (i !== chunk) { F = await (await fetch(`${dir}f_${String(i).padStart(5, '0')}.json`)).json(); chunk = i; } return F; };
 const blob = (c, k) => new Promise(ok => c.toBlob(ok, 'image/jpeg', k));

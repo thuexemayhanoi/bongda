@@ -15,6 +15,8 @@ os.chdir(ROOT)
 sys.path[:0] = [ROOT, f"{ROOT}/scripts"]
 from engine import shootout as S, tallsound as Z
 
+DONE, SPEED = "out/pens/done", 0.95
+
 
 def ids():
     return list(S.load())
@@ -31,8 +33,8 @@ def film(i):
 
 def voice(i):
     L = S.scripts()[i]["lines"]
-    last = [l["id"] for l in L if l["part"] == "call"][-1:]
-    H, bad = Z.voice(L, d(i), last)
+    last = [l["id"] for l in L if l.get("part") == "call"][-1:]
+    H, bad = Z.voice(L, d(i), last, SPEED)
     f = film(i)
     print(i, "voice", round(sum(q["dur"] for q in H.values()), 1), "s in", len(L), "lines; film", round(f.len, 1), "s; bad", len(bad), flush=True)
     if bad or not S.LOW <= f.len <= S.HIGH:
@@ -44,7 +46,7 @@ def draw(i, part=0, of=1):
     n = math.ceil(f.n / 300)
     mine = [c for c in range(n) if c % of == part]
     S.export(i, d(i), json.load(open(f"{d(i)}/voice.json")), part=mine)
-    subprocess.run(["node", "web/render.mjs", "chunk", d(i), *map(str, mine)], check=True)
+    subprocess.run(["node", "web/render.mjs", "chunk", d(i), *map(str, mine)], check=True, env={"PRESET": "veryfast", "CRF": "25", "RATE": "6.5", **os.environ})  # about 45 MB a minute
 
 
 def sound(i):
@@ -86,8 +88,8 @@ def join(i):
     miss = [v for v in V if not os.path.exists(v)]
     assert not miss, miss
     open(f"{o}/list.txt", "w").write("".join(f"file '{os.path.basename(v)}'\n" for v in V))
-    os.makedirs("out/pens/done", exist_ok=True)
-    p = f"out/pens/done/{name(i)}"
+    os.makedirs(DONE, exist_ok=True)
+    p = f"{DONE}/{name(i)}"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{o}/list.txt", "-i", f"{o}/sound.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{f.n / 30:.3f}", "-movflags", "+faststart", p + ".mp4"], check=True)
     Z.srt(f, p + ".srt")
     q = seo(i, f)
@@ -118,7 +120,7 @@ def qa(i):
     import difflib
     import numpy as np, soundfile as sf
 
-    p = f"out/pens/done/{name(i)}.mp4"
+    p = f"{DONE}/{name(i)}.mp4"
     r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", p, "-vf", "scale=108:-1,blackdetect=d=0.2:pix_th=0.06,freezedetect=n=0.0003:d=1.5", "-af", "silencedetect=n=-45dB:d=0.8,ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
     hole = [l.split("] ")[-1] for l in r.splitlines() if "black_start" in l or "freeze_start" in l or "silence_start" in l]
     loud = [l for l in r.splitlines() if " I:" in l][-1].split()[1]
@@ -133,14 +135,13 @@ def qa(i):
         sys.exit("not good")
 
 
-if __name__ == "__main__":
-    a = sys.argv[1:]
+def main(a, doc=__doc__):
     if not a:
-        sys.exit(__doc__)
+        sys.exit(doc)
     if a[0] == "list":
         for i in ids():
             f = film(i)
-            print(i, round(f.short, 1), round(f.len, 1), f.t["title"])
+            print(i, round(f.len, 1), f.t["title"])
     elif a[0] == "all":
         for q in (voice, sound, draw, join, qa):
             q(a[1])
@@ -148,3 +149,7 @@ if __name__ == "__main__":
         draw(a[1], *map(int, a[2:4]))
     else:
         dict(voice=voice, sound=sound, join=join, qa=qa, thumb=lambda i: thumb(i, f"{d(i)}/thumb.jpg"))[a[0]](a[1])
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

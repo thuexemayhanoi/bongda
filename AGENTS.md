@@ -122,3 +122,7 @@ Tọa độ sân tính bằng mét: x dọc sân (-52.5 đến 52.5), y ngang s�
 ## Tall films: penalty shoot-outs
 
 `shootout.py`, `engine/shootout.py`, `engine/spot.py`, `engine/tallsound.py`, `web/tall.js` and `shootouts/` make 1080 x 1920 films of 30 famous shoot-outs (owner's order, 28 Dec 2026: every new video is upright). All rules above hold for them too; what is special is in `shootouts/README.md`. Channel: Stickman Goals.
+
+## Ways of shooting: Shorts
+- `python3 skillshort.py all panenka` makes one vertical Short of 30 to 56 seconds with .srt, .json and .jpg in `out/skills/done/`. Words and settings: `skillshorts/skills.txt` (format in `skillshorts/README.md`), director: `engine/skill_short.py`, extra moves: `engine/shots.py`. All of them on GitHub: workflow "Shooting technique Shorts".
+- The players and kits are invented. A real goal is only told, never "shown": the picture is the same simulated shot again. Tell only goals that are well documented.

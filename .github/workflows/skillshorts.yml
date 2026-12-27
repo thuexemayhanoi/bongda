@@ -1,0 +1,54 @@
+# Makes the Shorts about ways of shooting, five on each machine. Actions > Shooting technique Shorts > Run workflow.
+name: Shooting technique Shorts
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: Names from skillshorts/skills.txt separated by a space, or all
+        default: all
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          python3 - <<'P' >> "$GITHUB_OUTPUT"
+          import json, os
+          order = [l[1:].strip() for l in open("skillshorts/skills.txt", encoding="utf8") if l[0] == "@"]
+          want = os.environ.get("IDS", "").split() or ["all"]
+          ids = order if want == ["all"] else [i for i in order if i in want]
+          assert ids
+          print("ids=" + json.dumps([" ".join(ids[i : i + 5]) for i in range(0, len(ids), 5)]))
+          P
+  film:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    env:
+      ID: ${{ matrix.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/cache@v4
+        with: { path: "~/.cache/kokoro\n~/.cache/huggingface", key: voice-models-2 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig libcairo2
+      - run: pip install -q -r requirements.txt
+      - run: python3 make.py setup
+      - run: R=0; for i in $ID; do python3 skillshort.py all "$i" || R=1; done; exit $R
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "shorts-${{ strategy.job-index }}", path: "out/skills/done/*", retention-days: 30, compression-level: 0 }

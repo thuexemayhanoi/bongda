@@ -112,6 +112,62 @@ def heart():
     return (x * np.minimum(1, t / 0.004)).astype(np.float32)
 
 
+def tick():
+    "a small bell: look here"
+    t = np.arange(int(0.5 * SR)) / SR
+    x = np.sin(2 * np.pi * 1318.5 * t) * np.exp(-t * 11) + 0.5 * np.sin(2 * np.pi * 1975.5 * t) * np.exp(-t * 15) + 0.25 * np.sin(2 * np.pi * 3951 * t) * np.exp(-t * 26)
+    return (0.6 * x * np.minimum(1, t / 0.002)).astype(np.float32)
+
+
+def wrong():
+    "two low notes going down: that was a mistake"
+    t = np.arange(int(0.55 * SR)) / SR
+    n = lambda t0, f: np.where(t >= t0, np.tanh(3 * np.sin(2 * np.pi * f * (t - t0))) * np.exp(-np.clip(t - t0, 0, None) * 9), 0)
+    x = n(0, 196.0) + n(0.17, 138.6)
+    return (0.3 * x * np.minimum(1, t / 0.003)).astype(np.float32)
+
+
+def beat(bpm=100, bars=8):
+    "eight bars of drums, bass and short chords, made here"
+    r = np.random.default_rng(7)
+    q = 60 / bpm
+    N = int(bars * 4 * q * SR)
+    o = np.zeros((N + SR, 2), np.float32)
+
+    def put(x, t, g=1.0, pan=0.0):
+        i = int(t * SR)
+        o[i : i + len(x)] += (x * g)[: len(o) - i, None] * np.array([1 - max(0, pan), 1 + min(0, pan)], np.float32)
+
+    T = lambda d: np.arange(int(d * SR)) / SR
+    t = T(0.32)
+    kick = np.sin(2 * np.pi * (48 * t + 70 * (1 - np.exp(-t * 32)) / 32)) * np.exp(-t * 10)
+    t = T(0.2)
+    hiss = r.normal(size=len(t))
+    clap = np.convolve(hiss, [1, -0.6, -0.3], "same") * (np.exp(-t * 24) + 0.6 * np.exp(-((t - 0.018) * 300) ** 2)) * 0.32
+    t = T(0.06)
+    hat = np.diff(r.normal(size=len(t) + 1)) * np.exp(-t * 85) * 0.16
+    pluck = lambda f, d: (lambda t: (np.sin(2 * np.pi * f * t) + 0.45 * np.sin(4 * np.pi * f * t) * np.exp(-t * 12) + 0.2 * np.sin(6 * np.pi * f * t) * np.exp(-t * 20)) * np.exp(-t * 7) * np.minimum(1, t / 0.004))(T(d))
+    note = lambda n: 440 * 2 ** ((n - 69) / 12)
+    chords = [(45, (57, 60, 64)), (41, (57, 60, 65)), (48, (55, 60, 64)), (43, (55, 59, 62))]
+    for b in range(bars):
+        root, ch = chords[(b // 1) % 4]
+        t0 = b * 4 * q
+        for k in (0, 1.5, 2.5) if b % 2 else (0, 2, 2.75):
+            put(kick, t0 + k * q, 0.85)
+        for k in (1, 3):
+            put(clap, t0 + k * q, 0.8)
+        for k in range(8):
+            put(hat, t0 + (k / 2 + (0.08 if k % 2 else 0)) * q, 1.0 if k % 2 else 0.55, 0.3 if k % 2 else -0.3)
+        for k in (0, 0.75, 1.5, 2.5, 3.25):
+            put(pluck(note(root - 12 + (12 if k == 3.25 else 0)), 0.4), t0 + k * q, 0.5)
+        for k in (0.5, 1.75, 3):
+            for j, n in enumerate(ch):
+                put(pluck(note(n + 12), 0.45), t0 + k * q, 0.13, (-0.4, 0, 0.4)[j])
+    o[: SR] += o[N : N + SR]  # the tail goes round to the start
+    o = o[:N]
+    return (o / np.abs(o).max() * 0.6).astype(np.float32)
+
+
 def lib():
     A = {}
     for f in glob.glob(f"{ROOT}/assets/audio/*"):
@@ -119,6 +175,7 @@ def lib():
         A[os.path.basename(f).split(".")[0]] = x if x.ndim == 2 else np.stack([x, x], 1)
     st = lambda x: np.stack([x, x], 1).astype(np.float32)
     A["whistle_short"], A["heart"], A["whoosh_low"] = st(whistle(0.28)), st(heart()), st(whoosh(1.2, 150, 900))
+    A["tick"], A["wrong"], A["beat"] = st(tick()), st(wrong()), beat()
     return A
 
 
@@ -154,7 +211,7 @@ def mix(film, out):
         if L and m < len(x):
             f = np.clip(np.minimum(np.arange(p, q) / (0.2 * SR), (m - np.arange(p, q)) / (0.8 * SR)), 0, 1)
             y = y * f[:, None].astype(np.float32)
-        w = bed if k.startswith(CROWD) else mus if k.startswith(("music", "sting", "trumpet")) else fx
+        w = bed if k.startswith(CROWD) else mus if k.startswith(("music", "sting", "trumpet", "beat")) else fx
         w[max(0, j) : j + q] += y * np.array([1 - max(0, pan), 1 + min(0, pan)], np.float32)
     for l in film.lines:
         v = polish(load(f"{out}/voice/{l['id']}.wav"))
