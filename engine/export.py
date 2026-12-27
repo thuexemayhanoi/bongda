@@ -38,10 +38,10 @@ class Quiet:
         return lambda *a, **k: 0
 
 
-def world(year):
+def world(year, f=None):
     """The ground as coloured polygons. Runs the painter of engine/stadium.py from the middle of the pitch with a camera
     that does not project, so there is one description of every ground, not two."""
-    f = next(q for q in reel.load("finals") if q["year"] == year)
+    f = f or next(q for q in reel.load("finals") if q["year"] == year)
     e.set_match(f)
     st, mode, cam, c = e.STADIUM, f["light"], Flat(), Quiet()
     out, fans, lamps, bag = {}, [], [], []

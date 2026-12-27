@@ -118,3 +118,7 @@ Máy dựng hoạt động thế nào:
 | `qa/` | Ảnh kiểm tra, phép đo, báo cáo điểm. `match_check.py` chơi thử cả trận và đo. `film_check.py` kiểm phim đã xong: độ dài, độ to, hình đen hay đứng, phụ đề. `qa/stadiums/` và `qa/teams/` có ảnh từng sân, từng thẻ đội hình |
 
 Tọa độ sân tính bằng mét: x dọc sân (-52.5 đến 52.5), y ngang sân (-34 đến 34), z là độ cao. Máy quay chính ở phía y âm.
+
+## Tall films: penalty shoot-outs
+
+`shootout.py`, `engine/shootout.py`, `engine/spot.py`, `engine/tallsound.py`, `web/tall.js` and `shootouts/` make 1080 x 1920 films of 30 famous shoot-outs (owner's order, 28 Dec 2026: every new video is upright). All rules above hold for them too; what is special is in `shootouts/README.md`. Channel: Stickman Goals.

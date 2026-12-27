@@ -15,7 +15,9 @@ KOKORO = "Adam Alice Alloy Aoede Bella Daniel Echo Emma Eric Fable Fenrir George
 VIENEU = ["Adam bựa", "Trúc Ly", "Thiện Minh", "Anh Khôi", "Mai Anh", "Hải Đăng", "Minh Quân", "Thùy Dung", "Thiền Tâm Đức", "Ngọc Huyền", "Quang Sơn", "Ngọc Trân", "Minh Đức", "Phạm Tuyên", "Thái Sơn", "Xuân Vĩnh",
           "Thanh Bình", "Ngọc Linh", "Đoan Trang", "Thục Đoan", "Minh Triết", "Mỹ Duyên", "Quỳnh Anh", "Đức Trí", "Kim Thanh", "Quốc Tuấn", "Mạnh Dũng"]
 # real people and places of the matches that share a name with a voice
-PEOPLE = {"George Reader", "George Raynor", "Michael Ballack", "Eric Garcia", "Santa Ursula", "River Plate"}
+PEOPLE = {"George Reader", "George Raynor", "Michael Ballack", "Eric Garcia", "Santa Ursula", "River Plate",
+          # the penalty shoot-outs
+          "Eric Dier", "Liam Brady", "Michael Owen", "Michael Umana", "Michael Carrick", "Michael Ballack", "Daniel Timofte", "Daniel Solsona"}
 
 
 def plain(s):

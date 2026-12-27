@@ -347,7 +347,7 @@ def set_match(f):
     set_teams({**f["kits"][w[a]], "numbers": n}, {**f["kits"][w[b]], "numbers": n}, year=f["year"])
     NAMES = (a.upper(), b.upper())
     BALL = f["ball"]
-    set_stadium(f["year"], 0.85 if a.endswith(f["country"]) else 0.15 if b.endswith(f["country"]) else 0.5)
+    set_stadium(f.get("ground", f["year"]), 0.85 if a.endswith(f["country"]) else 0.15 if b.endswith(f["country"]) else 0.5)
     return a, b
 
 

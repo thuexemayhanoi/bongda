@@ -2,10 +2,12 @@
 // three.js draws the world (ground, stands, crowd, boards, grass). The people, the ball, the goals and the words are ink on
 // a 2D canvas above it, stroke for stroke the look of engine/stickball.py.
 import * as THREE from 'three';
+import { tall } from './tall.js';
 
 THREE.ColorManagement.enabled = false;
 const INK = '#12121c', CREAM = '#fff2db', WHITE = '#ffffff', YELLOW = '#ffdb33', PI = Math.PI;
-const GX = 52.5, GY = 4.4, GH = 3.0, GD = 2.4, W = 1920, H = 1080;
+const GX = 52.5, GY = 4.4, GH = 3.0, GD = 2.4;
+let W = 1920, H = 1080; // size of the picture; world.json may ask for another one: "size": [1080, 1920] is a tall phone screen
 const css = (c, a = 1) => `rgba(${Math.round(c[0] * 255)},${Math.round(c[1] * 255)},${Math.round(c[2] * 255)},${a})`;
 const lum = c => 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2];
 const inkOn = c => (lum(c) > 0.55 ? INK : WHITE);
@@ -46,6 +48,7 @@ void main(){ vec3 c=shirt; float a=clamp((0.21-seg(q,vec2(0.0,0.28),vec2(0.0,-0.
 export class Stage {
   // world: world.json, crowd: Float32Array, cards: {name: image}, scale: 1 = Full HD
   constructor(world, crowd, cards, { scale = 1, aa = false, canvas } = {}) {
+    if (world.size) [W, H] = world.size;
     Object.assign(this, { w: world, cards, scale });
     this.out = canvas || document.createElement('canvas');
     this.out.width = Math.round(W * scale); this.out.height = Math.round(H * scale);
@@ -144,7 +147,7 @@ export class Stage {
     this.quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), new THREE.ShaderMaterial({ uniforms: this.bu, depthTest: false, depthWrite: false, vertexShader: 'varying vec2 u; void main(){u=uv; gl_Position=vec4(position.xy,0.,1.);}', fragmentShader: 'varying vec2 u; uniform sampler2D t; uniform vec2 d; void main(){ vec3 c=texture2D(t,u).rgb*0.375; if(d.x+d.y>0.0){ c+=(texture2D(t,u+d).rgb+texture2D(t,u-d).rgb)*0.25+(texture2D(t,u+d*2.0).rgb+texture2D(t,u-d*2.0).rgb)*0.0625; gl_FragColor=vec4(c,1.);} else gl_FragColor=vec4(c/0.375,1.); }' }));
     this.quad.frustumCulled = false; this.qs = new THREE.Scene(); this.qs.add(this.quad); this.qc = new THREE.OrthographicCamera(-1, 1, 1, -1, 0, 1);
     // sky
-    const sk = w.rain ? [[0, [0.46, 0.51, 0.57]], [0.62, [0.76, 0.79, 0.81]]] : night ? [[0, [0.05, 0.07, 0.2]], [0.341, [0.2, 0.18, 0.42]], [0.62, [0.86, 0.44, 0.35]]] : [[0, [0.2, 0.55, 0.9]], [0.62, [0.8, 0.93, 1]]];
+    const sk = w.rain && night ? [[0, [0.05, 0.06, 0.13]], [0.62, [0.24, 0.26, 0.36]]] : w.rain ? [[0, [0.46, 0.51, 0.57]], [0.62, [0.76, 0.79, 0.81]]] : night ? [[0, [0.05, 0.07, 0.2]], [0.341, [0.2, 0.18, 0.42]], [0.62, [0.86, 0.44, 0.35]]] : [[0, [0.2, 0.55, 0.9]], [0.62, [0.8, 0.93, 1]]];
     const sc = document.createElement('canvas'); sc.width = 4; sc.height = 512; const s2 = sc.getContext('2d'), sg = s2.createLinearGradient(0, 0, 0, 512); sk.forEach(([a, c]) => sg.addColorStop(a, css(c))); s2.fillStyle = sg; s2.fillRect(0, 0, 4, 512);
     const st = new THREE.CanvasTexture(sc); st.colorSpace = THREE.NoColorSpace; S.background = st;
   }
@@ -358,6 +361,7 @@ export class Stage {
 
   // ---------- words and boards
   words(o, T) {
+    if (o.v) return tall(this, o.v, T, { W, H, INK, WHITE, YELLOW, inkOn, ease });
     const c = this.c, K = this.kits, N = this.w.names;
     if (o.tags) for (const [x, y, name, n, t] of o.tags) { const p = this.P(x / 1000, y / 1000, 0); if (p[2] < 1) continue; const s = 34; c.font = `700 ${s}px "Barlow Condensed"`; const nn = n ? n + '  ' : '', w = c.measureText(nn + name).width + 28, X = p[0] - w / 2, Y = p[1] + 22; c.fillStyle = 'rgba(13,13,23,.88)'; c.fillRect(X, Y, w, 46); c.fillStyle = K[t].sh_; c.fillRect(X, Y + 46, w, 6); c.textAlign = 'left'; c.fillStyle = YELLOW; c.fillText(nn, X + 14, Y + 34); const a = c.measureText(nn).width; c.fillStyle = WHITE; c.fillText(name, X + 14 + a, Y + 34); }
     if (o.confetti) this.confetti(...o.confetti);

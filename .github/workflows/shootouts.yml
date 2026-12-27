@@ -1,0 +1,58 @@
+# Makes tall films of penalty shoot-outs, one machine for each. Actions > Shoot-out films > Run workflow, or a push to a branch
+# "render-..." that changes shootouts/run.json ({"ids": ["c1-2005", ...]}).
+name: Shoot-out films
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: Matches separated by a space, or all
+        default: all
+  push:
+    branches: ["render-**"]
+    paths: [shootouts/run.json]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          python3 - <<'P' >> "$GITHUB_OUTPUT"
+          import json, os
+          order = json.load(open("shootouts/order.json"))
+          want = os.environ.get("IDS", "").split() or json.load(open("shootouts/run.json"))["ids"]
+          ids = order if want == ["all"] else [i for i in order if i in want]
+          assert ids
+          print("ids=" + json.dumps(ids))
+          P
+  film:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    env:
+      ID: ${{ matrix.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/cache@v4
+        with: { path: "~/.cache/kokoro\n~/.cache/huggingface", key: voice-models-2 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig libcairo2
+      - run: pip install -q -r requirements.txt
+      - run: python3 make.py setup
+      - run: python3 shootout.py all "$ID"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "pens-${{ matrix.id }}", path: "out/pens/done/*\nout/pens/*/voice.json", retention-days: 30, compression-level: 0 }
