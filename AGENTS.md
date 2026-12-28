@@ -126,3 +126,7 @@ Tọa độ sân tính bằng mét: x dọc sân (-52.5 đến 52.5), y ngang s�
 ## Ways of shooting: Shorts
 - `python3 skillshort.py all panenka` makes one vertical Short of 30 to 56 seconds with .srt, .json and .jpg in `out/skills/done/`. Words and settings: `skillshorts/skills.txt` (format in `skillshorts/README.md`), director: `engine/skill_short.py`, extra moves: `engine/shots.py`. All of them on GitHub: workflow "Shooting technique Shorts".
 - The players and kits are invented. A real goal is only told, never "shown": the picture is the same simulated shot again. Tell only goals that are well documented.
+
+## Thị trấn Offside: series hài hư cấu
+
+`offside/` là series tiếng Anh riêng (100 chủ đề, phép thuật và luật kỳ lạ, phim nào cũng có quả bóng), không phải trận thật. Tài sản đã dựng đủ 2.189 món, đọc `offside/README.md` trước khi dùng. Điểm từng món ở `offside/qa/qa.json`.
