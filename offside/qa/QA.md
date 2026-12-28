@@ -34,7 +34,7 @@
 
 ## Nên nghe thử trước
 
-`sound/out/`: FAT-124 phấn viết, FAT-060 bịch bao tải, FAT-046 súp sôi, FAT-024 két mở, FAT-101 đất ngáp, FTC-023 nền sa mạc. Đây là các tiếng máy nhận ra kém chắc nhất.
+`sound/files/`: FAT-124 phấn viết, FAT-060 bịch bao tải, FAT-046 súp sôi, FAT-024 két mở, FAT-101 đất ngáp, FTC-023 nền sa mạc. Đây là các tiếng máy nhận ra kém chắc nhất.
 
 ## Bảng ảnh
 

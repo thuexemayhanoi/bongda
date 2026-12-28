@@ -11,7 +11,7 @@ Trạng thái ngày 29/12/2026: **đã dựng đủ 2.189 món tài sản, món 
 | `topics.json` | 100 chủ đề cho máy đọc, kèm mã tài sản từng phim |
 | `assets.json` | 2.189 món tài sản: mã, tên, nhóm, đợt, phim nào dùng |
 | `kit/` | 1.846 món hình, vẽ bằng code (Canvas 2D), nét nào cũng phóng to được không vỡ |
-| `sound/out/` | 343 file tiếng và nhạc `.ogg`, 48 kHz: 212 tiếng riêng, 53 tiếng chung, 28 nhạc nền, 50 nhạc phim |
+| `sound/files/` | 343 file tiếng và nhạc `.ogg`, 48 kHz: 212 tiếng riêng, 53 tiếng chung, 28 nhạc nền, 50 nhạc phim |
 | `qa/` | Điểm từng món (`qa.json`), báo cáo (`QA.md`), 23 bảng ảnh |
 
 ## Tài sản hình

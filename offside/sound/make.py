@@ -1,4 +1,4 @@
-"""python3 offside/sound/make.py [FAT FTC FNH FND] [--check]   makes the sounds of the series in offside/sound/out as .ogg, and measures them."""
+"""python3 offside/sound/make.py [FAT FTC FNH FND] [--check]   makes the sounds of the series in offside/sound/files as .ogg, and measures them."""
 import json, os, sys
 import numpy as np
 import soundfile as sf
@@ -50,7 +50,7 @@ def measure(x, loop):
 
 if __name__ == "__main__":
     want = [a for a in sys.argv[1:] if a in SETS] or list(SETS)
-    out = os.path.join(HERE, "out")
+    out = os.path.join(HERE, "files")
     os.makedirs(out, exist_ok=True)
     rep = os.path.join(HERE, "measured.json")
     R = json.load(open(rep)) if os.path.exists(rep) else {}
