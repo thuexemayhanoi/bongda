@@ -12,10 +12,10 @@ pin: What would you hit if you aimed at something else? 🚩
 # 13
 v11 | baz.kick.grit@-22 ball@-10,46^fly=50,100,30,.6^at=.35 p196@36,54*50 | Baz aims at the goal. ~c33 (.3) He hits the clock. ~a205
 v11 | til.kick.grit@-22,48 ball@-10,46^fly=-50,110,30,.6^at=.35 -baz | Tilly aims at the goal. ~c33 (.3) She hits a cow. ~c44 There's no cow in this stadium. It was a long way.
-cu=pip | ! pip.kick.grit@0 | Pip aims at the goal. (.4) We don't know what he hit. It hasn't come down yet.
+cu=pip | ! pip.kick.grit@0 | Pip aims at the goal. (.4) We don't know what he hit. It hasn't come down yet. An airport has written to us.
 # 1
 v6 | law"MISS_IT?/AIM_AT_SOMETHING_ELSE!":1 bog.think.doubt@0 | This is Offside, and football is the law. We've lost forty matches in a row. Not because we can't shoot. Only because we never hit what we're aiming at.
-61 | bog.think.focus@-8 p164@28,60*30^b | So Coach Boggle sat in his office for three nights. He didn't sleep. He ate a lot of cheese. (.3) And on the fourth morning... ~c40
+61 | bog.think.focus@-8 p164@28,60*30^b | So Coach Boggle sat in his office for three nights. He didn't sleep. He ate a lot of cheese. He tried to throw the paper into the bin, and he hit the lamp. Every time. (.3) And on the fourth morning... ~c40
 cu=bog! | bog.up.joy f9@-8,104 | bog"If they always miss what they aim at... (.4) then they mustn't aim at the GOAL!"
 # 26
 9 | bog.point.joy@-22 til.stand.blank@6,48 pip.stand.blank@26 p198@-2,98*22 | bog"From today, you aim at the corner flag." til"But... (.2) we don't want to hit the corner flag." bog"Exactly! (.3) And you won't."
@@ -25,7 +25,7 @@ auto | baz.up.jaw | baz"Sorry! (.2) I'll hit it next time!" ~c37
 v2 wide | til.kick.focus@-30,48 ball@-20,48^fly=36,70,20,.6^at=.3 pip.up.joy@-4 bog.up.joy@24 "6_-_0".y@0,126^at=.7 | Two-nil. Three-nil. Tilly aims at the hot dog man. Four-nil! ~a16 Pip aims at the Moon. Post, and in! ~a14 Six-nil!
 44 | bog.hold.joy@0,56 "11_WINS".y@0,118 | They win eleven matches in a row. Nobody understands how. Not even us. ~c47
 # 3
-160 | n84.stand.angry@-18 n83.stand.focus@20 | But there's another coach. He's got a better team, a bigger bus, and a bush. n84"Find out what they're doing."
+160 | n84.stand.angry@-18 n83.stand.focus@20 | But there's another coach. He's got a better team, a bigger bus, and a bush. The bush isn't a plant. n84"Find out what they're doing."
 71 | p127@14,50*30^f n83.stand.focus@14,56 | It's a spy. ~a59 He sits next to our pitch for six days. He's the only bush with binoculars. ~a59
 as=14,50,60 | p59@14,82*8^f | He writes down everything. (.4) "They're aiming at the flag." He writes it three times. ~a95 He can't believe it, either.
 72 | n84.point.shout@-24 n104.kick.focus@4 p196@36,54*50 ball@14,46 | And so the best team in the country starts to aim at the flag. n84"Harder! (.2) At the flag! At the FLAG!"

@@ -15,18 +15,18 @@ v10 | pip.cheer.joy@-20 ref.up.quiver@16 | Fourteen all! (.4) There's only one t
 cu=ref | ref.stand.fear | ref"Has anybody... (.4) seen the ball?" ~a18
 # 1
 v6 | law"NO_BALL?/KEEP_PLAYING!":1 ref.book.quiver@0 | This is Offside, and football is the law. And the law says that you must play until the whistle. (.4) It doesn't say with what.
-v10 | ref.stand.calm@0 pip.stand.focus@-26 n104.stand.focus@26 | It started at three o'clock. The referee put the ball down in the middle of the pitch. He looked at his watch. He looked back. ~c44
+v10 | ref.stand.calm@0 pip.stand.focus@-26 n104.stand.focus@26 | It started at three o'clock. The referee put the ball down in the middle of the pitch. He looked at his watch. He looked back. That's all it took. One second. ~c44
 as=0,48,60 | ref.stand.blank@0 | And there was nothing there. ~a18 Just grass. (.4) But the whistle was already in his mouth. ~c50
 # 13
 v14 | n104.run.focus@-30^to=20 n115.stand.doubt@34 pip.stand.doubt@-40 | The first striker thought that he was the only one who couldn't see it. (.3) So he just ran.
-cu=n104 | n104.run.grit | You don't want to be the one who asks. (.3) So he dribbled. He looked down a lot. He was very convincing.
+cu=n104 | n104.run.grit | You don't want to be the one who asks. (.3) So he dribbled. He looked down a lot. He was very convincing. He even lost it once, and he had to run after it.
 v10 | n115.(r_62_hy_10_lL_-10_10_lR_-20_0).grit@10 n104.(r_-70_hy_16).pain@-14 | And the defender saw a man who was dribbling. So he tackled him. ~c31 ref"Foul!" ~c50 The referee was so happy that somebody had seen it.
 v2 | c31 pip.kick.grit@-24 gus:1.keep.focus@28 | A free kick! It goes over the wall. It bends to the left. Everybody turns their head to the left. ~a48
 cu=gus:1 | gus:1.up.smug@28 | gus"I nearly had that one." ~c37
 # 26
-16 | n80.up.shout@-14 n57.up.shout@16 | Forty thousand people see it as well. n57"It was over the line!" n80"It was never over the line!" (.3) They nearly start a fight about it.
+16 | n80.up.shout@-14 n57.up.shout@16 | Forty thousand people see it as well. n57"It was over the line!" n80"It was never over the line!" (.3) They nearly start a fight about it. They nearly start two.
 28 | n66.show.shout@-16 n96.hold.blank@16 | On the radio it's the best match for years. n66"Oh, what a pass! What a wonderful... round... pass!" ~c44
-13 | til.point.focus@-20 n34.stand.fear@18 p24@0,96*34^b | Then they ask the video room. ~a21 They look at it from nine sides. They draw a line. The line goes through the grass, and through a small bird. n34"It's very close."
+13 | til.point.focus@-20 n34.stand.fear@18 p24@0,96*34^b | Then they ask the video room. ~a21 They look at it from nine sides. They draw a line. They draw another line, to be fair. The line goes through the grass, and through a small bird. n34"It's very close."
 # 2
 v10 | baz.kick.joy@-20 pip.up.joy@10 "10_-_10".y@0,118^at=.2 "12_-_12".o@0,118^at=.6 | And it's a very good game, actually! Nobody has cold feet. Nobody has missed. Ten all. Eleven all. Twelve all! ~a63
 cu=pip | pip.stand.joy | Pip has scored six. It's the best match of his life. (.4) He's a little bit worried about why. ~c40

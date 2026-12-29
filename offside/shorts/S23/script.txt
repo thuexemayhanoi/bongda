@@ -16,7 +16,7 @@ as=16,50,60 | b6@16,48*1.7 p99@34,70*10 | It rings the bell. ~a140 (.5) It has g
 auto! | b6@14,46*1.6^fly=-10,66,8,.3^at=.2 n17.scared.jaw@-16 | {{BONK!}}:r ~a12 And it ticks a box. ~c40
 # 1
 v6 | law"THE_BALL/NEVER_FORGETS":1 til.book.calm@-18 b6@10,46*1.8 | This is Offside, and football is the law. This ball remembers every person who's ever kicked it. And now it's giving the kicks back. All of them. One by one.
-as=10,50,70 | p36@10,72*30^pop | The list is nine metres long. ~a95 It goes by date.
+as=10,50,70 | p36@10,72*30^pop | The list is nine metres long. ~a95 It goes by date. The oldest name on it is a man called Arthur, and he's a hundred and one. He says that it was worth it.
 # 13
 26 | n26.stand.calm@-14 b6@20,48*1.4^fly=-8,70,10,.35^at=.6 | The bus driver got his on Tuesday. ~a12 The judge got hers in court. ~a15 ~a12
 48 | n48.hold.love@14 n47.hold.love@-14 b6@40,60*1.4^fly=16,72,10,.35^at=.6 | One man got his in the middle of his wedding. b6"The second of June. The beach. It was a volley." ~a12
@@ -31,7 +31,7 @@ as=0,50,70 | p37:2@0,50*52 | It's quiet. You can hear eleven people trying not t
 v33 | b6@-34,48*1.6^roll=-10,2 p37:2@16,50*52 -p37:1 -p37:3 | The door opens. ~a28 And it knocks on the first locker. ~a29 b6"Good evening. Is this Gus?"
 cu=p37:2 | p37:2@16^shake | gus"No. (.4) There's no one in here. It's just coats."
 v33 auto! | p37:2@16,50*52 b6@-10^fly=14,70,10,.35 | Coats don't say ouch. ~a12 (.4) ~a12 (.4) ~a12 (.5)
-18 | baz.w(top:coat,n,k,shut_hat:straw,n).run.fear@-40^to=30 p39@-20,72*8 b6@-56,46*1.6^roll=6,3 | Baz runs. He wears a beard. He wears a hat. He tells everybody that he's a plumber from Pickle Town. ~a136
+18 | baz.w(top:coat,n,k,shut_hat:straw,n).run.fear@-40^to=30 p39@-20,72*8 b6@-56,46*1.6^roll=6,3 | Baz runs. He wears a beard. He wears a hat. He tells everybody that he's a plumber from Pickle Town. Three people ask him to look at their sink. ~a136
 v27 | p40@4,50*36 b6@-22,46*1.5 | He hides in a bin. ~a62 He stays there for a day and a half. (.4) b6"Four thousand, sir. Shall we begin?" 
 # 11
 19 | baz.scared.cry@20 b6@-16,46*1.6 | baz"Why only me? What about Pip? Pip kicks you every day!" (.4) And the ball stops. ~c40

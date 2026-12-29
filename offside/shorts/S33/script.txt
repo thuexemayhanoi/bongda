@@ -15,7 +15,7 @@ v13 | gus.run.cry@4^to=34,50,1.4 ball@-10,90^fly=36,64,20,1.1 -n104 | He runs. H
 as=34,50,60 | gus.stand.pain@34 ball@34,62^fly=10,50,16,.5 f3@34,100 | and it hits him in the back. ~c35 What a save! ~a16
 # 1
 v6 | law"THE_BALL/FINDS_GUS":1 gus.stand.quiver@-16 b7@14,46*1.7 | This is Offside, and football is the law. But there's another law in this town. It doesn't matter where Gus goes. (.3) The ball finds him.
-61 | bog.book.calm@-20 "212_MATCHES".w@8,122 "0_GOALS".g@8,109 | Two hundred and twelve matches. Not one goal against us. Coach Boggle doesn't know why. He's afraid to ask.
+61 | bog.book.calm@-20 "212_MATCHES".w@8,122 "0_GOALS".g@8,109 | Two hundred and twelve matches. Not one goal against us. Coach Boggle doesn't know why. He's afraid to ask. He just waters him, and leaves him in the sun.
 # 13
 3 | gus.scared.fear@24,56 p122@24,54*52^b n115.kick.grit@-24 ball@-12,46^fly=22,96,16,.4^at=.45 | On Saturday, Gus climbed onto the bar. ~c33 It hit him in the trousers. ~a12
 v14 | p43@20,50*32^f gus.scared.quiver@20,52 ball@-40,60^fly=20,74,20,.6^at=.5 | On Sunday, he hid behind a plant. ~c33 It hit the post, it hit the roof, it hit a bird... ~a14 (.2) ~a12 and it hit the plant.
@@ -26,7 +26,7 @@ v1 wide | p44@14,46*24^f gus.scared.fear@14,46*.6 ball@-40,90^fly=14,66,30,.7^at
 v57 | gus.sit.sad@0 | But at night, Gus isn't happy. (.4) He has two hundred and twelve medals. (.3) And he thinks that he's a coward. ~a67
 v27 | gus.stand.quiver@-14 "COURAGE_CLASS/MONDAYS_AT_7".y@6,116^pop | And then he sees a sign. (.4) Courage. For beginners. Mondays, at seven. ~c40
 # 25
-20 | n19.point.shout@-24 n20.stand.fear@20,56 gus.stand.fear@4,46 | It's a small class. Nobody dares to sit in the front row. n19"Look at your fear! (.3) And now say hello to it!"
+20 | n19.point.shout@-24 n20.stand.fear@20,56 gus.stand.fear@4,46 | It's a small class. Nobody dares to sit in the front row. Nobody dares to say so. n19"Look at your fear! (.3) And now say hello to it!"
 20 | gus.stand.focus@8 p46@-8,46*22 n19.show.smile@-28 | In week one, he looks at a round cushion. In week two, he touches it. In week three, he hits it. (.2) He says sorry to it. ~c34
 as=0,50,70 | gus.up.grit@6 n19.up.joy@-24 p47@20,86*16^pop -p46 | And in week eight, he gets a piece of paper. n19"Gus! You're not afraid any more!" ~a16
 # 9
@@ -38,7 +38,7 @@ v2 | gus.stand.jaw@22 "0_-_1".r@0,122^at=.05 "0_-_5".r@0,122^at=.4 "0_-_9".r@0,1
 9 | bog.sit.cry@-22 baz.sit.sad@4 gus.stand.sad@26 | It's quiet in the dressing room. ~a67 baz"Gus. (.3) Could you be scared again? (.3) Please?"
 cu=gus | gus.shrug.sad | gus"I can't. I've got the certificate."
 # 3
-v13 | til.think.focus@-20 | They try everything. They shout boo. They show him a tax letter. They tell him about spiders. (.3) Nothing. He's as calm as a cow. 
+v13 | til.think.focus@-20 | They try everything. They shout boo. They show him a tax letter. They tell him about spiders. Baz sings. (.3) Nothing. He's as calm as a cow. 
 as=0,50,70 | til.show.smile@-18 gus.stand.calm@14 | Then Tilly has an idea. (.4) til"Gus? Do you know how many people are watching you?" gus"No?" til"Forty thousand." ~c44
 cu=gus+ | gus.stand.quiver | gus"And... they can all SEE me?" ~a113
 auto! | gus.scared.shout | And he's back! ~a13 {{HE'S BACK!}}:g (.8)

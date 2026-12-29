@@ -11,13 +11,13 @@ pin: What's the biggest thing in your house? Would you throw it? 🎹
 ---
 # 9
 v5 | til.up.grit@-10 p485@-10,130*16 | Tilly takes the throw-in. (.3) With a slipper. ~a13
-v5 | baz.stand.blank@14 p485@14,110*14^fly=14,96,2,.4^at=.2 | It hits Baz on the head. ~a65 (.3) The referee thinks about it. (.2) ref"Play on!" ~a14
+v5 | baz.stand.blank@14 p485@14,110*14^fly=14,96,2,.4^at=.2 | It hits Baz on the head. ~a65 (.3) The referee thinks about it. (.2) ref"Play on!" ~a14 And he gives the slipper a very long look.
 # 1
 v6 | law"THROW_IN/ANYTHING_YOU_LIKE":1 ref.book.doubt@0 | It's a mistake, of course. They wanted to write, throw in the BALL. But the man at the printer was hungry, and the page was full. And in Offside, football is the law. (.3) Throw in. (.2) Anything.
 81 | bog.think.smug@-16 p488@18,50*44 | So on Sunday, everybody comes with a little trolley. Bog has emptied his garage. His wife has been asking him for nine years. ~c33
 # 26
 v5 wide | n65@-22,50 p395@14,100*30^fly=20,50,30,.9^spin=.3^at=.4 | A sofa comes in from the left! ~a50 ~a54 It's a lovely long throw. It's a three-seater. gus"Is it OFFSIDE?" (.3) No. But it's comfortable.
-v5 | gus.sit.love@10 p395@10,46*26 p43@36,48*28 | Gus tries it. (.3) gus"Oh, that's nice. (.4) Can we have a lamp?" ~c40
+v5 | gus.sit.love@10 p395@10,46*26 p43@36,48*28 | Gus tries it. (.3) gus"Oh, that's nice. (.4) Can we have a lamp?" He takes his boots off. ~c40
 v5 wide | n84.up.grit@-26 p486@10,120*26^fly=16,48,20,1^spin=.2^at=.4 p487@36,48*46 | The Lemon Rovers throw a bath. ~a54 With the water in it. (.2) With the uncle in it! ~a50 n77"Shut the DOOR!"
 # 13
 65 | n57.show.joy@-20 pip.think.doubt@14 p43@34,50*24 | By now there's a market behind the corner flag. You can buy something heavy, and they wrap it up for you. pip"Have you got anything smaller?" n57"We've got a horse."
@@ -25,7 +25,7 @@ v5 | bog.shout.point@-20 ref.up.fear@14 | bog"What else have we got? (.3) What E
 v5 wide | ref.(r_60_aL_-130_-10_aR_130_10_lL_-30_20_lR_30_-20).shout@-10,60^fly=40,60,60,1.4^spin=.7 | And there he goes! ~a13 {{WHEEE!}}:y Fourteen metres! He gives himself a corner while he's in the air. ~a14
 # 5
 cu=til | ! til.stand.focus@0 | And Tilly doesn't say anything. (.3) She's looking at the road. There's a lorry. (.3) It's got a piano in it.
-v5 wide | c108 til.up.shout@-34 | til"HEEEEEEAVE!" ~a50 Over the wall! Over the bench! Over the sofa! It turns round slowly in the sun... (.4)
+v5 wide | c108 til.up.shout@-34 | til"HEEEEEEAVE!" ~a50 Over the wall! Over the bench! Over the sofa! A pigeon moves to one side. It turns round slowly in the sun... (.4)
 v5 wide! | ! p484@0,50*56^drop | Look out! ~a170 {{PLONNNK!}}:r (.5) That's the biggest noise that we've ever had. It's still going on. ~a171
 # 2
 224 | pip.point.jaw@-18 p487@22,50*44 p43@36,48*24 | You can't see the grass any more. There are curtains in the penalty box! ~c47 An old couple's walking round. They want to know if the goal is oak.
