@@ -1,0 +1,45 @@
+id: S45
+title: The Ball Never Stops Talking 🗣️⚽ Funny Football Cartoon
+alt: It Told Them Our Whole Plan / We Taped the Ball's Mouth
+thumb: BE QUIET,/BALL!
+hook: BE QUIET,/BALL!
+rule: THE BALL CAN TALK
+poster: 3 | b41@4,46*4 til.point.angry@-30 p231@34,60*18
+desc: The football has learned to talk, and it can't stop. It tells the other team every pass, it has an opinion about everybody's shoes, and it knows why Bog's wife is on holiday. So both teams tape its mouth. And then something much worse happens.
+tags: talking ball, talking football, what if football, football comedy, funny football story, weird football, football parody
+pin: If your ball could talk, what would it tell everybody? 🗣️
+---
+# 6
+v10 | til.run.focus@-22 b41@2,46*1.7 | b41"She's going LEFT! (.2) Everybody! She's looking right, but she's going left!" ~a71
+cu=til | til.stand.angry | til"Be QUIET!" b41"She always goes left. (.3) It's her good foot. Her other one's got a hole in the sock."
+# 1
+v6 | law"THE_BALL/CAN_TALK_NOW":1 b41@0,46*2 | What if the ball could talk? In Offside, somebody wrote it into the law, because football's the law here. We thought that it might say something nice. (.4) It hasn't stopped since Tuesday.
+9 | bog.point.focus@-22 pip.sit.calm@8 b41@32,46*1.5 | We've got a secret plan. Bog whispers it. bog"Pip pretends to fall over. (.3) Then we shoot." Everybody understands. It's a very good plan. It took him all winter. ~c43
+v10 wide | c40 b41@0,46*1.8 | b41"PIP'S GOING TO PRETEND TO FALL OVER! (.3) THEN THEY SHOOT!" ~a16
+v10 | pip.sit.blush@-10 n104.fold.smug@18 n115.fold.smug@36 | Pip's already on the grass. (.4) pip"My leg?" n104"No." ~c44
+# 13
+v10 as=0,50,60 | -n104 -n115 baz.stand.doubt@-14 b41@14,46*1.8 | And it's got opinions. b41"New boots? (.3) Hm. (.4) No, no. They're... (.3) brave. My uncle had a pair like that. He was a bin."
+v10 as=0,50,60 | -baz gus.keep.jaw@-14 b41@14,46*1.8 | b41"Hello, Gus! Don't get up. You never do."
+26 | n97@-8,50*.8 b41@30,48*1.5 | It knows everything about everybody. It lies in people's gardens! b41"Number nine paints his grass. And the lady at number four doesn't have a cat. (.3) SHE does the meowing." ~a37
+# 26
+v16 | bog.sit.jaw@-10 b41@24,46*1.6 | b41"And Bog's wife isn't on holiday! (.3) She's at her sister's. (.2) Because of the whistle." ~a14 (.3) bog"I only wear it at NIGHT."
+v10 wide | til.point.angry@-24 n104.point.angry@24 b41@0,46*1.6 | til"STOP!" So both teams have a meeting. It's the first thing that they've ever agreed on.
+v10 as=0,54,60 | ! p231@-16,64*18 b41@6,46*2 til.point.grit@34 | They've got chewing gum. They've got a sock. They've got tape. b41"You wouldn't DARE. I know what you did on the bus in Mal..." ~a72 (.4)
+# 11
+v10 as=0,50,50 | -p231 -til -b41 x3@0,46*46 | And it's done. (.4) It looks at everybody. (.3) Mm. Mm-mm. ~c40
+# 11
+v10 wide | -x3 x3@0,46*24 baz.up.joy@-28 n104.up.joy@28 | Finally! Peace and quiet! ~a16 The referee blows his whistle, and off we go. A normal match! (.4)
+v10 wide | baz.stand.blank@-30 n104.stand.blank@30 | Well. (.5) It's a bit quiet. ~a150 (.4) You can hear the grass. You can hear forty thousand people, trying not to cough.
+v10 | -baz -n104 -x3 pip.run.jaw@-20^to=0 x3@16,46*24 | Pip runs with the ball. Nobody says that he's going to fall over. (.3) So he falls over. ~c31 Nobody says anything about that, either.
+v10 | ! til.think.doubt@-14 x3@16,46*24 | til"Am I going left? (.3) I don't KNOW if I'm going left. (.3) Nobody's told me!" ~c37
+# 24
+v18 wide | gus.sit.cry@-20 pip.sit.sad@4 n115.sit.cry@30 | They all sit down. It's nil-nil. It's going to be nil-nil for ever. gus"It used to say hello to me. (.4) Every single time."
+v10 as=0,50,56 | ! x3@0,46*46 til.bow.sad@-24 | til"Please. (.4) Say something. (.2) Say something about my sock." ~a67
+v10 as=0,50,56 | x3@0,46*46 til.bow.quiver@-24 | She takes the tape off, very gently. ~a72 {{RIIIP!}}:r (.4)
+cu=b41 | ! b41@0,46*3 | b41"Malta! (.2) It was in MALTA! With the sandwich, and the nun!" ~a16
+# 9
+v10 wide | c40 b41@0,46*1.8 til.up.joy@-28 n104.up.joy@28 | They're so happy! They cry! They sing! ~a63 Somebody hugs the tape. b41"She's going left! He's going to miss! Your shoelace is undone! (.2) Oh, I've MISSED you!"
+v10 wide | til.run2.joy@-30 b41@-8,46*1.6^fly=30,60,20,.8^at=.5 f22@0,110 | And she goes left, and she scores! ~a16 {{GOAL!}}:g Everybody knew that she would. Nobody could stop it. (.3) They were all listening.
+46 | pip.T1.lie.sleepy@-10 b41@24,48*1.6 | It sleeps in Pip's room now. b41"Are you asleep? (.4) Pip? (.4) Do you know what the fridge thinks about you?" ~a14
+# 1
+5 mid | ger.blank.feet@14*1.6 b41@-14,46*1.7 | b41"This one's still watching. (.2) They haven't brushed their teeth." ~c44 (.3) Sorry. It does that.

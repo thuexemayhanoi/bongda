@@ -36,7 +36,7 @@ cu=pip | pip.stand.quiver | Pip only has one good toe left. (.4) He closes his e
 v1 as=0,60,110! | pip.kick.shout@-24 b38@-14^fly=16,80,60,1.2^spin=.5^at=.3 | And he kicks it, from underneath, as high as he can! ~a65 ~a13 It goes up. It turns. And it turns. And it turns... ~a66
 as=16,60,60 | b38@16,110*1.8^fly=16,50,4,.5^spin=.4 | It lands on top of the wall. It rolls over the edge. ~a66 (.2) It falls down on the other side. Over the line. ~c31 {{GOAL!}}:g
 # 23
-as=16,50,40 | b38@16,50*2.4 | And then it lies there, very quietly. (.4) And everybody sees the top of it.
+as=16,50,60 | ! c37 | And then it lies there, very quietly. (.4) And everybody sees the top of it.
 cu=til | ! til.up.jaw@0 f9@0,104 | There are dots on it. (.3) til"It's got a SIX on it. (.3) It's not a ball. (.3) It's a DICE!" ~c40
 v1 | ref.up.dizzy@0 | ref"So that goal counts... (.4) six times." ~a66 (.2) Six-one!
 # 9

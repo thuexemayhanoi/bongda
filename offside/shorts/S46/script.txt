@@ -1,0 +1,43 @@
+id: S46
+title: What If the Goal Was One Mile Wide? 🥅⚽ Funny Football Cartoon
+alt: The Goalkeeper Took the Bus / He Still Missed It
+thumb: ONE MILE/WIDE!
+hook: AND HE STILL/MISSED IT!
+rule: THE GOAL IS A MILE WIDE
+poster: 25 | pip.point.jaw@-18 ball@16,46*2.6
+desc: What if a football goal was one mile wide? The goalkeeper needs a bus to get from one post to the other, the crowd needs binoculars, and nobody can possibly miss. There's just one man left who hasn't had a try. His name is Pip.
+tags: what if football, one mile goal, goalkeeper funny, football comedy, funny football story, weird football, football fail
+pin: Could YOU miss it? Be honest. 🥅
+---
+# 11
+25 wide | gus.run2.jaw@-20^to=20 | Gus is running along his goal line. ~a50 (.3) He started before breakfast.
+25 | gus.stand.pain@0 | gus"Which one... (.3) is the other post?" ~a18
+# 1
+v6 | law"THE_GOAL_IS/ONE_MILE_WIDE":1 til.show.joy@0 | What if the goal was one mile wide? Everybody in Offside was tired of missing. So the council has built a new one. In this town, football's the law. And now, nobody can miss. (.3) Nobody.
+3 | n27@0,50*.7 p13@30,62*20 | Three men measured it. ~c40 One of them's still out there. He sends postcards.
+27 | p59@24,56*20 til.point.jaw@-10 | You can't see the second post from the first one. On a clear day, you can see that it's raining there. ~a18
+# 26
+26 | gus.sit.focus@-14 n26@22,50 p58@-30,64*12 | So Gus takes the bus. ~a17 (.3) He's got a season ticket, and a lunch box. n26"Left post! Next stop, the penalty spot. Change here for the corner flag!"
+v24 | p57@6,50*44^to=-4 til.kick.joy@-34 | Tilly shoots into the right corner. ~a13 Gus sees it from the bus. gus"STOP! That was MY ball!" n26"You have to press the button, sir." ~a17
+v16 | "88_-_91".y@0,120*1.4 til.up.joy@-18 baz.up.joy@16 | Everybody scores! Baz scores with his eyes closed. Bog scores with a pie in his hand. ~a63 It's eighty-eight - ninety-one, and we haven't had half-time yet.
+cu=baz | baz.stand.smug@16 | baz"I missed it on purpose, to see what happens. (.3) It went in."
+# 24
+16 | til.think.doubt@-16 baz.think.sleepy@16 | But after a week, it's a bit boring. ~a67 Nobody shouts any more. A man in row four has started knitting. (.3) He's finished a tent.
+3 | bog.stand.jaw@-20 pip.stand.blush@14 | bog"Is there ANYBODY who hasn't scored?" (.4) They all look round. ~c44 (.3) Pip's hiding behind a bottle of water.
+cu=pip | pip.stand.blush | pip"I didn't want to waste your time."
+# 7
+v9 wide | pip.stand.quiver@0 ball@14,46*1.2 | So they put the ball down for him. One metre from the line. (.3) In the middle. There's half a mile on the left. There's half a mile on the right.
+v16 | bog.sit.love@-18 nan.up.joy@14 | And suddenly, the whole town is awake again. They've closed the shops. The dentist has stopped in the middle of a tooth. Nana has brought a flag. ~a138
+26 | gus.shrug.calm@-10 n26@22,50 | And Gus? He's at the other post. He's having his soup. gus"I'll never get there in time. (.3) Good for him." ~c33
+v9 as=6,50,50 | pip.think.focus@-6 ball@16,46*1.4 | He puts the ball down again. He checks the wind. ~a18 He's never had a chance like this. He can't miss it. Nobody can miss it.
+# 27
+cu=pip | pip.stand.grit@-6 | pip"Just... (.3) kick it... (.3) forward." ~a113
+v9 wide! | pip.kick.shout@-20 ball@-8,46*1.2^fly=-44,100,60,1.2^spin=1^at=.3 | He runs! He shoots! ~a13 And it... (.4) ~a48 goes up. It goes backwards.
+v21 | ball@-10,60*1.4^fly=20,120,30,2.5^spin=.6 | Look at it go! ~a18 It flies over the stand. It flies over the bus. A pilot waves. It flies past the first post, on the wrong side... (.3)
+27 | ball@30,90*1.2^fly=10,48,10,1^spin=.4 n27@-24,50*.6 | And it comes down, very softly, one mile away. (.3) Next to the man who's measuring. ~a50
+# 12
+v9 | pip.shrug.blank@0 | Oh. (.5) {{MISSED}}:r Nobody says anything. (.4) They've never seen anything so difficult.
+v16 wide | bog.up.love@-28 nan.up.joy@0 til.up.joy@28 f22@0,110 | And then they stand up! ~a16 ~a63 bog"He MISSED it! (.2) Did you SEE that? He missed a MILE!" It's the loudest cheer of the year!
+v24 | pip.hold.love@-8 p57@20,50*40 | They've built him a statue. It's facing the wrong way. ~c33 And the bus stops there now.
+# 1
+5 mid | ger.smug.feet@14*1.6 pip.stand.blush@-14 | So, could YOU miss it? (.3) Go on. Try it at home. It's harder than it looks.

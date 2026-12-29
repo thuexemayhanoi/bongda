@@ -1,0 +1,47 @@
+id: S44
+title: Every Fan Has a Controller 🎮⚽ Funny Football Cartoon
+alt: Ten Fans Were Steering His Leg / Nana Had His Controller
+thumb: WHO'S/CONTROLLING/ME?
+hook: WHO'S MOVING/MY LEG?!
+rule: EVERY FAN HAS A CONTROLLER
+poster: 16 | pip.(aL_-160_20_aR_60_-90_lL_-70_30_lR_10_10).jaw@-18 p224@22,60*44
+desc: Every fan in the stadium gets a controller, and every button moves a real player. Ten people share one leg, the whole defence starts to dance, and nobody will press shoot. But somebody very special has Pip's controller, and she only presses one button.
+tags: controller football, football game funny, gaming cartoon, football comedy, funny football story, grandma funny, football parody
+pin: Which button would your grandma press? 🎮
+---
+# 14
+v12 | pip.(lL_-70_20_lR_10_10_aL_-120_-20_aR_120_20).jaw@0 | Pip's left leg goes up. ~a69 (.3) Pip didn't do that. pip"Who's that? (.3) WHO'S MOVING MY LEG?"
+16 | n94@0,52*.55 p224@34,54*20 | Forty thousand people ~a69 look up from their hands. ~a69
+# 1
+v6 | law"EVERY_FAN/GETS_A_CONTROLLER":1 bog.book.doubt@0 | In Offside, football is the law. And this year's law is a present for the fans. No more shouting! You buy a ticket, you get a controller, and one of the players is yours.
+79 | n81.show.smug@-20 p229@16,50*34 | Mr. Bigwallet has built a room for it. He sells batteries. (.3) He only sells three at a time. The controllers need four. ~c47
+16 | n94@0,52*.55 "10_FANS,_1_LEG".r@14,108 | But there are twenty-two players, and forty thousand fans. (.3) So you don't get a whole player. You get a bit. ~a69 Ten people have got Pip's left leg.
+# 26
+v12 | pip.(lL_-80_40_lR_30_-40_aL_-150_40_aR_20_-90).dizzy@0 p225@20,50*26 | One wants to run. One wants to pass. One just wants to see what happens. ~a69 pip"It's going to come OFF!" ~c37
+v12 wide | n111.up.dizzy@-32 bog.shrug.fear@34 baz.run2.jaw@-10 til.up.angry@12 | And somebody's little brother has sat on the defence. ~a69 (.2) So they all jump. They turn round. They clap twice. ~c43 til"I hate this! I really HATE it!"
+cu=til | til.up.angry | til"And I'm so GOOD at it!"
+# 13
+v16 | n95@-16,48 p228@20,60*40 | The best player in the town is nine years old. He's got the goalkeeper. ~a69 He's never lost a ball. He's never blinked. He's had a cheese sandwich in his hair since Tuesday.
+v12 | gus.keep.jaw@10 ball@-20,60*1.3^fly=6,80,10,.4^at=.3 | Gus is having the match of his life. ~a14 He saves it with his foot. He saves it with his ear. gus"I'm so TIRED! What does he EAT?"
+v12 as=0,50,80! | gus.lie.sleepy@0 | Then his battery goes flat. ~a70 (.3) {{LOW BATTERY}}:r He falls over, and he hums.
+# 2
+v12 wide | -ball -gus b40@0,46*2 baz.shrug.blank@-26 til.shrug.blank@26 | And here's the big problem. The ball's in front of the goal. It's two metres from the line. ~a50 (.3) And nobody presses shoot.
+as=0,50,46 | b40@0,46*2.4 | b40"Press A! (.4) Somebody! (.3) PLEASE press A!"
+16 | n94@0,52*.55 | They're all reading the instructions. ~a95 (.3) It's four hundred pages. Page one says well done.
+# 5
+v12 | pip.stand.blank@0 | But it's quiet around Pip. (.4) His legs have stopped. His arms have stopped. He's just standing there, all alone, in the middle of the match.
+cu=pip | pip.stand.sad | pip"Hello? (.5) Is anybody... (.3) playing me?"
+v12 | til.point.jaw@20 pip.stand.sad@-10 | til"Somebody's got you. Look at the light. (.3) You've only got ONE player. (.3) Row Z. The very last seat."
+# 24
+57 | nan.sit.focus@-6 p224@16,58*18 p62@34,60*16 | It isn't the last seat. (.3) It's a kitchen, two streets away. ~a138 It's Nana. She got it by post. She's got two pairs of glasses on. (.3) She's found one button.
+cu=nan | nan.stand.focus | nan"This one looks nice." ~a69
+# 10
+v12 | pip.stand.jaw@0 p226@0,100*20^fly=0,60,4,.8 | And on the pitch, in the eighty-ninth minute, a coat falls out of the sky. ~c33 And Pip puts it on.
+cu=pip | -p226 pip.w(top:coat,o,w,shut_bot:trousers,k_on:scarf,y,w).stand.blush | pip"It's thirty DEGREES!" ~a69 (.2) He does it up. ~a69 (.2) Right up to the top.
+v12 wide | pip.w(top:coat,o,w,shut_bot:trousers,k_on:scarf,y,w).run.fear@-34^to=-6 n115.run2.angry@20 n104.run2.angry@36 | And now he's walking home. nan"It's five o'clock. It's getting dark." He walks straight through the defence! They can't tackle him. ~c44 He's got a scarf on!
+v12 as=8,50,80! | pip.w(top:coat,o,w,shut_bot:trousers,k_on:scarf,y,w).walk.fear@-6 b40@10,46*1.8^fly=50,60,10,.7^at=.6 | nan"And don't leave your ball lying in the road, darling!" ~a69 He gives it a little push with his foot... (.4) ~a13
+# 9
+v12 wide | pip.w(top:coat,o,w,shut_bot:trousers,k_on:scarf,y,w).up.jaw@-10 f22@0,110 | It's in! ~a16 {{GOAL!}}:g One-nil! ~a63 Forty thousand people throw away the instructions!
+57 | nan.show.love@-14 pip.w(top:coat,o,w,shut_bot:trousers,k_on:scarf,y,w).sit.love@14 | nan"I didn't see any football, dear. (.3) But you were lovely and warm." ~a67
+# 1
+v26 mid | ger.smug.feet@14*1.6 pip.w(top:coat,o,w,shut_bot:trousers,k_on:scarf,y,w).(lL_-70_20).jaw@-14 | So, who's got YOUR controller? (.3) ~a69 Go on. Put your coat on.
