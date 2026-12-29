@@ -48,9 +48,9 @@ cu=pip | pip.quiver@-24 | (.3) I've been waiting for this my whole life. (.2) An
 127 wide | ! n147.walk.focus@0 b63@-20,60*1.6 | And on Monday morning, it came round the corner. ~a111 (.4) And nobody said anything. (.3) You'd think that they'd cheer. They didn't. (.2) Four thousand people took their hats off.
 89 | ! b63@0,60*2.4 | (.3) It's smaller than you think. (.4) It's a bit battered. It's got a scratch on it, down one side. (.2) That's from the man on the island. (.3) And it's just a ball. And it's the best thing that I've ever seen.
 # 2 .9
-89 | ! til.kick.focus@-10 b44@4,46*1.8^fly=60,80,46,1.2 | And Tilly went first. (.2) And she didn't think about it! ~c33 And it went like a rocket, and it went round the clock, and it came BACK! (.3) And she did a little nod. (.2) And then she went behind a tree, and she cried for an hour.
+89 | ! til.kick.focus@-10 ball@4,46*2.29^fly=60,80,46,1.2 | And Tilly went first. (.2) And she didn't think about it! ~c33 And it went like a rocket, and it went round the clock, and it came BACK! (.3) And she did a little nod. (.2) And then she went behind a tree, and she cried for an hour.
 89 | ! baz.think.smug@0 b63@10,46*1.8 | Baz did his trick. He put his foot on it. (.2) He looked left. (.2) He looked right. (.3) n151"Time," said the lady. (.4) baz"That was part ONE," said Baz.
-89 | ! gus.hold.love@0 b44@0,80*1.6 | And Gus picked it up. (.3) And he held it. (.2) And he closed his eyes. (.4) gus"Hello," he said. (.5) And everybody in the whole square was very quiet. (.2) gus"It's WARM," said Gus.
+89 | ! gus.hold.love@0 ball@0,80*2.03 | And Gus picked it up. (.3) And he held it. (.2) And he closed his eyes. (.4) gus"Hello," he said. (.5) And everybody in the whole square was very quiet. (.2) gus"It's WARM," said Gus.
 89 | ! n148.stand.quiver@0 b63@24,46*1.8 n151.show.smile@50 | And then the lady stood up. (.2) She NEVER stands up. n151"Mr Finch," she said. (.3) n151"It's today." (.5) And he looked behind him, in case there was another one.
 89 | ! n148.stand.love@-10 b63@4,46*1.8 | And he walked out. And his shirt was so white that it hurt your eyes. (.3) And he put his foot on it, very gently. (.2) And he rolled it, about this far. (.3) And he rolled it back. (.4) n148"Yes," he said. (.3) n148"That's what I thought."
 # 1 .9
@@ -72,16 +72,16 @@ cu=n149 | n149.sad@20 | (.4) And she looked for his name. And there was a line t
 75 | ! "2".r@0,96*5 | ~a113 (.3) Two.
 128 cu=pip | ! pip.calm@0 | (.4) And I thought about it. (.3) And then I did what Tilly says. (.3) I didn't.
 75 | ! "1".r@0,96*5 | ~a113 One.
-128 wide | ! pip.kick.smile@-30 b44@-20,46*1.6^to=40,46,1.6 n149.stand.jaw@46 | (.3) And I passed it. (.5) It was just along the floor. (.2) It wasn't very hard. (.4) It went past my mum, and it went past the band. (.2) And it went right to his feet.
+128 wide | ! pip.kick.smile@-30 ball@-20,46*2.03^to=40,46,1.6 n149.stand.jaw@46 | (.3) And I passed it. (.5) It was just along the floor. (.2) It wasn't very hard. (.4) It went past my mum, and it went past the band. (.2) And it went right to his feet.
 128 | ! n151.stand.jaw@10 | And nobody breathed. (.3) n151"That's..." said the lady. (.3) She'd gone white. n151"That's not a kick. (.2) That's a PASS." (.4) And she looked in the book. (.3) n151"If it's a pass," she said, very slowly, (.2) n151"then it isn't finished. Until somebody's GOT it."
-128 | ! n149.stand.quiver@20 b44@10,46*1.8 | (.3) And everybody looked at him. (.4) And he looked at the ball. (.3) n149"Is it me?" he said. (.3) And four thousand people said, YES.
-128 | ! n149.kick.joy@20 b44@14,46*1.8^to=-30,46,1.4 pip.stand.love@-40 | (.3) And he passed it back. (.6)
+128 | ! n149.stand.quiver@20 ball@10,46*2.29 | (.3) And everybody looked at him. (.4) And he looked at the ball. (.3) n149"Is it me?" he said. (.3) And four thousand people said, YES.
+128 | ! n149.kick.joy@20 ball@14,46*2.29^to=-30,46,1.4 pip.stand.love@-40 | (.3) And he passed it back. (.6)
 # 10 .9
 == It never stopped
-128 | ! n150.up.joy@0 b44@20,46*1.6^to=-30,46,2 | And I'd HAD it! I'd had my go! But it wasn't finished! So I passed it to Tilly! ~a106 And Tilly passed it to Gus, and Gus gave it a hug, and he passed it to Mr Finch! (.2) And NONE of it was finished!
+128 | ! n150.up.joy@0 ball@20,46*2.03^to=-30,46,2 | And I'd HAD it! I'd had my go! But it wasn't finished! So I passed it to Tilly! ~a106 And Tilly passed it to Gus, and Gus gave it a hug, and he passed it to Mr Finch! (.2) And NONE of it was finished!
 129 | ! n151.up.joy@0 | And the lady got her pencil. (.2) She'd got eight billion names there. (.3) And she looked at them all. (.3) And she snapped it in half. (.4) n151"Oh, I've wanted to do that," she said, (.2) n151"since I was nineteen."
 128 wide | ! c66@0,60 | And that pass is still going. (.3) It went out of the town, and over the bridge. It went up in the snow, and it went over the sand. (.2) It's been round twice. And nobody's ever stopped it. (.3) Because then it'd be over.
-133 wide | ! b44@0,60*1.6^to=20,46,2 | The man on the island had it again. (.3) He passed it into the sea. (.4) He's not very good. (.2) But he's happy.
-128 | ! n149.stand.joy@16 pip.stand.joy@-16 b44@0,46*1.8 | And that boy comes to see us now, on a Sunday. (.2) He gets the EARLY bus. (.3) And we go out in the road, and we pass a bit of paper about. (.2) And I'll tell you something. (.4) It's better with two.
+133 wide | ! ball@0,60*2.03^to=20,46,2 | The man on the island had it again. (.3) He passed it into the sea. (.4) He's not very good. (.2) But he's happy.
+128 | ! n149.stand.joy@16 pip.stand.joy@-16 ball@0,46*2.29 | And that boy comes to see us now, on a Sunday. (.2) He gets the EARLY bus. (.3) And we go out in the road, and we pass a bit of paper about. (.2) And I'll tell you something. (.4) It's better with two.
 5 | ! pip.stand.smile@-14 | And some days, there's a sort of a rumble. (.2) And everybody comes out. And it comes round the corner, all on its own. (.3) And it's my turn again. (.4) And you know what to do.
-5 | pip.kick.joy@-14 b44@0,46*1.8^to=60,46,1 | (.3) pip"HERE!" (.4) pip"It's YOURS!"
+5 | pip.kick.joy@-14 ball@0,46*2.29^to=60,46,1 | (.3) pip"HERE!" (.4) pip"It's YOURS!"
