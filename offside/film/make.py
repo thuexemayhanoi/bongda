@@ -40,6 +40,8 @@ def gate(i, P, soft=False):
     T = [(f"line {b['line']}", s["text"]) for b in P["beats"] for s in b["segs"]]
     for w, t in T:
         bad += [f"{w}: {q}: {t}" for q in problems(t)]
+        if re.search(r'[@~^|<>{}_]|:\S|[a-z]\d*"\S', t):
+            bad.append(f"{w}: a sign that must not be read aloud: {t}")
     read = [("title", H["title"]), ("thumb", H["thumb"].replace("/", " ")), ("hook", H["hook"].replace("/", " ")), ("desc", H["desc"]), ("tags", H["tags"]), ("pin", H["pin"]), ("rule", H["rule"])]
     read += [(f"line {b['line']}", o["text"].replace("/", " ")) for b in P["beats"] for o in b["cast"] if o.get("text")] + [(f"line {b['line']}", m["text"]) for b in P["beats"] for m in b["items"] if m["kind"] == "pop"]
     for w, t in read:

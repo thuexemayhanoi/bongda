@@ -22,6 +22,10 @@ KIDS, WOMEN = {2, 5, 33, 35, 100}, {1, 4, 31, 42, 46, 47}
 def part(who):
     if not who:
         return 0.0, 1.0
+    who, two = who.split(":")[0], ":" in who
+    if two:  # a second one of the same kind sounds a little different
+        up, tempo = part(who)
+        return up + (2 if up < 2 else -2), tempo * 0.98
     if who in CAST:
         return CAST[who]
     n = int(re.sub(r"\D", "", who) or 0)

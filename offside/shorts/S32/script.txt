@@ -1,0 +1,47 @@
+id: S32
+title: Our Coach Taught Us to Aim Away from the Goal 🚩⚽ Funny Football Cartoon
+alt: They Aim at the Flag and Win 6-0 / The Spy Copied the Wrong Trick
+thumb: AIM AT/THE FLAG!
+hook: DON'T AIM AT/THE GOAL!
+rule: AIM AT SOMETHING ELSE
+poster: 3 | bog.point.shout@-20 p196@20,50*64 b34@2,52*1.8
+desc: Offside always miss the goal. So Coach Boggle has the strangest idea of his life. If you miss everything that you aim at, then aim at the corner flag. They win six-nil. The other team sends a spy to steal the trick, and it does not work for them at all.
+tags: football tactics, football coach funny, corner flag, football comedy, funny football story, spy funny, football fail
+pin: What would you hit if you aimed at something else? 🚩
+---
+# 13
+3 | baz.kick.grit@-22 ball@-10,46^fly=50,100,30,.6^at=.35 p196@36,54*50 | Baz aims at the goal. ~c33 (.3) He hits the clock. ~a205
+3 | til.kick.grit@-22,48 ball@-10,46^fly=-50,110,30,.6^at=.35 -baz | Tilly aims at the goal. ~c33 (.3) She hits a cow. ~c44 There's no cow in this stadium. It was a long way.
+cu=pip | ! pip.kick.grit@0 | Pip aims at the goal. (.4) We don't know what he hit. It hasn't come down yet.
+# 1
+v6 | law"MISS_IT?/AIM_AT_SOMETHING_ELSE!":1 bog.think.doubt@0 | This is Offside, and football is the law. We've lost forty matches in a row. Not because we can't shoot. Only because we never hit what we're aiming at.
+61 | bog.think.focus@-8 p164@28,60*30^b | So Coach Boggle sat in his office for three nights. He didn't sleep. He ate a lot of cheese. (.3) And on the fourth morning... ~c40
+cu=bog! | bog.up.joy f9@-8,104 | bog"If they always miss what they aim at... (.4) then they mustn't aim at the GOAL!"
+# 26
+9 | bog.point.joy@-22 til.stand.blank@6,48 pip.stand.blank@26 p198@-2,98*22 | bog"From today, you aim at the corner flag." til"But... (.2) we don't want to hit the corner flag." bog"Exactly! (.3) And you won't."
+3 | p196@-34,54*50 baz.l.kick.focus@4 ball@-6,46^fly=34,66,16,.7^at=.4^trail gus:1.keep.jaw@40 | Baz aims at the flag. He really, really wants to hit that flag. ~c33 And the ball goes... (.4) into the top corner. {{GOAL!}}:g ~a16
+auto | baz.up.jaw | baz"Sorry! (.2) I'll hit it next time!" ~c37
+# 2
+v2 wide | til.kick.focus@-30,48 ball@-20,48^fly=36,70,20,.6^at=.3 pip.up.joy@-4 bog.up.joy@24 "6_-_0".y@0,126^at=.7 | Two-nil. Three-nil. Tilly aims at the hot dog man. Four-nil! ~a16 Pip aims at the Moon. Post, and in! ~a14 Six-nil!
+44 | bog.hold.joy@0,56 "11_WINS".y@0,118 | They win eleven matches in a row. Nobody understands how. Not even us. ~c47
+# 3
+160 | n84.stand.angry@-18 n83.stand.focus@20 | But there's another coach. He's got a better team, a bigger bus, and a bush. n84"Find out what they're doing."
+71 | p127@14,50*30^f n83.stand.focus@14,56 | It's a spy. ~a59 He sits next to our pitch for six days. He's the only bush with binoculars. ~a59
+as=14,50,60 | p59@14,82*8^f | He writes down everything. (.4) "They're aiming at the flag." He writes it three times. ~a95 He can't believe it, either.
+72 | n84.point.shout@-24 n104.kick.focus@4 p196@36,54*50 ball@14,46 | And so the best team in the country starts to aim at the flag. n84"Harder! (.2) At the flag! At the FLAG!"
+# 13
+v9 wide | n104.kick.grit@-20 ball@-10,48^fly=36,90,16,.5^at=.4 p196@36,54*50 gus.stand.blank@4 | Sunday. The big match. They shoot. ~c33 ~a58 It hits the flag. They shoot again. ~c33 ~a58 It hits the flag.
+v9 | n84.hands.jaw@-16 "0_-_0".w@14,122 "40_FLAGS".r@14,109^at=.4 | Forty shots. Forty flags. ~a58 They're just too good. When they aim at something, they hit it. ~c40
+cu=n84 | n84.stand.cry@-16 | n84"It's a trick. (.3) It's a very, very stupid trick."
+# 5
+9 | bog.hold.calm@-20 pip.stand.jaw@8 baz.stand.jaw@28 | And then it's the final. The last minute. A penalty for us. And Coach Boggle makes the biggest mistake of his life. (.4) bog"It's too important. (.3) This time, aim at the goal."
+v1 | pip.stand.fear@-20 p196@38,54*50 gus:1.keep.focus@14 ball@-8,48 | Everybody goes white. ~c44 Pip hasn't aimed at a goal for eight months. He doesn't know what to do with his eyes.
+cu=pip+ | pip.stand.quiver | He looks at the goal. (.3) It's so big. It's right there. ~a113 His leg is made of soup.
+# 7
+v1 wide | pip.kick.grit@-20 ball@-8^fly=38,80,20,1.1^at=.3^trail p196@38,54*50 gus:1.keep.jaw@10 | He runs. He aims at the goal. He really, truly aims at the goal... ~c33 (.6)
+v1 | p196@38,54*50^shake ball@38,60 pip.stand.jaw@4 | and he hits the flag. ~a58 (.7)
+# 9
+3 | ball@30,76^fly=-30,54,14,.7^at=.3 p196@38,54*50 pip.stand.blank@-4 gus:1.hands.jaw@-34 | The flag bends. It bends all the way back. (.3) ~a115 And it shoots the ball... into the goal! {{GOOOAL!}}:g ~a16
+v5 wide | pip.up.joy@-20 bog.up.joy@4 baz.up.joy@28 f22@0,110 | bog"That was the plan! (.3) That was always the plan!" ~c47 It was not the plan.
+# 1
+5 mid | ger.smug.feet@14*1.6 pip.wave.smile@-14 | So, what would you hit, if you aimed at something else? (.3) Try it with your bin first.

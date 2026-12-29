@@ -1,0 +1,47 @@
+id: S23
+title: This Ball Remembers Everyone Who Kicked It 📋😠 Funny Football Cartoon
+alt: The Ball Has a List and You Are Next / 4,000 Kicks Are Coming Back to Baz
+thumb: THE BALL HAS/A LIST
+hook: YOU KICKED IT./NOW IT'S BACK!
+rule: THE BALL NEVER FORGETS
+poster: 18 | b6@-14,48*3.2 baz.scared.fear@20 p36@6,96*16
+desc: One football in Offside has a very good memory. It knows every face that ever kicked it, and now it is giving all the kicks back. Baz has four thousand waiting for him. Only Pip has nothing to fear, and the reason is a little bit embarrassing.
+tags: angry football, funny football, football revenge, football comedy, funny football story, magic football, striker funny
+pin: How many kicks would the ball owe you? 📋
+---
+# 3
+v57 | b6@-30,46*1.7^roll=16,2.6 | It's midnight. It's raining. And something round is rolling down the street. ~a11 It's looking for number twelve.
+as=16,50,60 | b6@16,48*1.7 p99@34,70*10 | It rings the bell. ~a140 (.5) It has glasses. It has a list. And it's not in a good mood.
+5 | n17.stand.sleepy@-16 b6@14,46*1.6 | n17"Yes? (.2) What do you want?" b6"Good evening. The fourth of May. The garden. Left foot."
+auto! | b6@14,46*1.6^fly=-10,66,8,.3^at=.2 n17.scared.jaw@-16 | {{BONK!}}:r ~a12 And it ticks a box. ~c40
+# 1
+v6 | law"THE_BALL/NEVER_FORGETS":1 til.book.calm@-18 b6@10,46*1.8 | This is Offside, and football is the law. This ball remembers every person who's ever kicked it. And now it's giving the kicks back. All of them. One by one.
+as=10,50,70 | p36@10,72*30^pop | The list is nine metres long. ~a95 It goes by date.
+# 13
+26 | n26.stand.calm@-14 b6@20,48*1.4^fly=-8,70,10,.35^at=.6 | The bus driver got his on Tuesday. ~a12 The judge got hers in court. ~a15 ~a12
+48 | n48.hold.love@14 n47.hold.love@-14 b6@40,60*1.4^fly=16,72,10,.35^at=.6 | One man got his in the middle of his wedding. b6"The second of June. The beach. It was a volley." ~a12
+30 | n33.stand.smile@6,48 b6@-14,46*1.6 | It isn't cruel, though. It counts exactly. If you were four years old, it's only a very small bump. ~c33 (.3) And it says, well done.
+# 4
+9 | bog.up.fear@-20 gus.scared.fear@4 baz.hips.smug@28 | But then the news gets to the dressing room. Everybody starts to count. ~a133 Gus has two hundred. Tilly has six hundred.
+cu=baz | baz.stand.blank | And Baz? Baz has played since he was three. He has kicked that ball four thousand times. (.4) All of them very hard.
+237 | til.book.focus@-18 "4,000_x_BONK".r@8,120 baz.sit.pain@20 | Tilly works it out for him. til"If it takes one hour every day... you'll be free in March." baz"Which March?" (.4) ~c44
+# 27
+v33 wide | p37:1@-30,50*52 p37:2@0,50*52 p37:3@30,50*52 | So they hide. The whole team. Every player in his own locker. ~c42 The light goes out. ~a179
+as=0,50,70 | p37:2@0,50*52 | It's quiet. You can hear eleven people trying not to breathe. ~a76
+v33 | b6@-34,48*1.6^roll=-10,2 p37:2@16,50*52 -p37:1 -p37:3 | The door opens. ~a28 And it knocks on the first locker. ~a29 b6"Good evening. Is this Gus?"
+cu=p37:2 | p37:2@16^shake | gus"No. (.4) There's no one in here. It's just coats."
+v33 auto! | p37:2@16,50*52 b6@-10^fly=14,70,10,.35 | Coats don't say ouch. ~a12 (.4) ~a12 (.4) ~a12 (.5)
+18 | baz.w(top:coat,n,k,shut_hat:straw,n).run.fear@-40^to=30 p39@-20,72*8 b6@-56,46*1.6^roll=6,3 | Baz runs. He wears a beard. He wears a hat. He tells everybody that he's a plumber from Pickle Town. ~a136
+v27 | p40@4,50*36 b6@-22,46*1.5 | He hides in a bin. ~a62 He stays there for a day and a half. (.4) b6"Four thousand, sir. Shall we begin?" 
+# 11
+19 | baz.scared.cry@20 b6@-16,46*1.6 | baz"Why only me? What about Pip? Pip kicks you every day!" (.4) And the ball stops. ~c40
+as=-6,50,60 | b6@-16,46*1.6 p36@8,74*20^pop | It looks at the list. A. B. C... P. ~a95 It turns the page. It turns it back again.
+cu=b6 | b6@-16 | b6"There's no Pip."
+auto | pip.stand.blank@24^in=60 baz.stand.jaw@4 -p36 | baz"But he's played for ten years!" b6"Yes. (.3) And in ten years, he has never hit me. (.3) Not even once."
+cu=pip | pip.stand.blush | pip"I got very close, last Thursday." ~c47
+# 10
+59 | pip.sit.smile@-14 b6@12,46*1.7 | The ball rolls up to him. It takes off its glasses. b6"You are the nicest man that I've ever met."
+v59 | pip.hold.smile@-8 b53@10,46*1.7 | They're best friends now. They go for walks. They sit by the river. ~a150 (.3) Pip has never told it the truth.
+3 | pip.kick.joy@-22 b6@-6,46*1.5 baz.w(on:bandage).stand.pain@28 | And in every match, Pip runs up, and he kicks as hard as he can... ~a48 (.3) and he misses. And the ball smiles.
+# 1
+5 mid | ger.glance.feet@14*1.6 pip.wave.smile@-14 | So, how many kicks would you get back? You'd better start counting now. (.4) ~a140 (.6) Was that your door?

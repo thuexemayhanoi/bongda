@@ -1,0 +1,48 @@
+id: S26
+title: Our Football Went on Strike ✊⚽ Funny Football Cartoon
+alt: The Ball Wants 8 Hours of Sleep and a Hug / They Played With a Cabbage Instead
+thumb: BALL ON/STRIKE!
+hook: NO SLEEP?/NO FOOTBALL!
+rule: THE BALL HAS RIGHTS
+poster: 3 | b29@-14,50*3.2 bog.hands.jaw@20 p177@22,86*11
+desc: One Saturday the football sits down in the middle of the pitch and holds up a sign. No headers, eight hours of sleep and one hug a day. The team tries to play with a cabbage, a loaf of bread and a very angry hedgehog. Then everybody has to talk.
+tags: football strike, talking football, funny football, football comedy, funny football story, magic football, hedgehog funny
+pin: If your phone went on strike, what would it ask for? ✊
+---
+# 14
+3 | b29@6,46*2.2 pip.hands.blank@-20 | It's Saturday. It's three o'clock. Forty thousand people are here. (.3) And the ball has sat down. ~c43
+cu=b29 | b29@6 | b29"No." 
+cu=pip | pip.hands.jaw | pip"What do you mean... no?" 
+# 1
+v6 | law"THE_BALL/HAS_RIGHTS":1 b29@0,46*2.4 | This is Offside, where football is the law. And if football is the law... (.4) then the football has a lawyer.
+3 | b29@8,46*2 "NO_HEADERS".w@-18,120^at=.1 "8_HOURS_SLEEP".y@6,108^at=.45 "ONE_HUG_A_DAY".i@-8,96^at=.75 | It has three wishes. No more headers. You have no idea what's in your hair. Eight hours of sleep. And one hug a day.
+cu=bog | ! bog.fold.angry@0 | bog"A hug? (.3) It's a BALL!" ~a53 bog"We don't need it. We can play with anything!"
+# 26
+65 | bog.show.smug@-18 p177@8,64*16 n226.stand.doubt@26 | So he goes to the market, and he buys a cabbage. ~c43 It's green. It's round. It's one euro ninety, and it never asks for anything.
+3 | baz.kick.focus@-20 p177@-6,46*14^fly=26,66,20,.6^at=.4 gus:1.keep.fear@30 | Baz takes the first free kick. It's a very good free kick. It goes over the wall, and it turns to the left. ~a54 (.3) By the time it gets to the goal, it's a salad.
+cu=gus:1 | gus:1.keep.smile@30 | Gus saves most of it. ~a57
+3 | n104.kick.pain@-10 c29 | Then they try a long loaf of bread. It curves beautifully. Then the birds come. ~a150 Then a melon. ~a62 Nobody wants to talk about the melon.
+v14 | n73@2*14 pip.stand.fear@-22 baz.stand.fear@24 | And then somebody finds something round in the bushes. It's small, it's brown, and it's asleep. ~c40
+auto | pip.point.jaw n73@2*14 | It's a hedgehog. (.4) It's not asleep any more.
+cu=baz | baz.stand.quiver | baz"I'm not heading that."
+v14 auto! | n73@-30*13^to=40,50,1.6 n104.run.pain@-10,56^to=60,56,1.6 baz.run.pain@10,60^to=80,60,1.6 | The hedgehog wins the second half. On its own. ~a136 Three-nil. ~a34
+# 5
+v26 wide | n74@-14*44 n75.book.joy@30 | And outside the stadium, it's getting bigger. ~a53 Two tennis balls. A basketball. A very old bowling ball that can't walk very well, but it's come anyway.
+15 | n75.show.joy@-20 b29@14,56*2 p28@2,76*12 | n75"What do you say to the fans?" b29"I love the fans. (.2) I just don't love their heads."
+# 24
+66 | bog.sit.angry@-22 b29@20,56*1.8 p181@0,48*30^b | So on Monday, they sit down at a table. On one side, Coach Boggle. On the other side, the ball. And between them, a biscuit. Nobody wants to be the first to take it.
+auto | bog.point.shout | bog"Six hours of sleep!" b29"Nine." bog"That's more than before!" b29"I'm getting tired."
+cu=b29 | b29@20 | b29"Do you know how many people have kicked me? (.3) And do you know how many have said thank you?" ~a67
+cu=bog | bog.stand.blank | Coach Boggle looks at his shoes. ~c44
+# 10
+66 | bog.show.blush@-14 b29@12,56*1.8 | He gets up. He walks around the table. And he does something that he hasn't done since 1987. (.4)
+as=6,56,56 | bog.wide.love@0 b29@8,56*1.9 | He hugs it. (.5) It's not a good hug. His arms are too short. But he means it. ~a42
+auto | p178@0,72*20^pop p179@16,84*12^pop^at=.4 | So they sign. ~a112 No headers before lunch. A pillow. A hug from every player, and one from the referee on Sundays.
+# 9
+v2 wide | pip.kick.joy@-24 b29@-10,56*1.2^fly=30,76,18,.6^at=.4 gus:1.keep.joy@36 f22@20,96^at=.7 | And on Saturday, it flies like it's never flown before! {{GOAL!}}:g ~a16
+v5 wide | pip.hold.joy@-16 b29@4,60*1.4 baz.up.joy@24 | Pip picks it up, and he says thank you. (.3) And it goes a little bit red. ~c47
+# 13
+59 | b30@-10,50*2 b20@20,46*1.8 | There's just one more thing in the contract. (.4) Now the ball has a substitute. It can sleep on Tuesdays.
+cu=b30 | b30@-10 p176@10,50*30^pop^at=.5 | It's young. It's fast. It's been here for two days. (.3) ~c31 And it's already painting a sign.
+# 1
+5 mid | ger.smug.feet@14*1.6 pip.hold.smile@-14 | So imagine that your phone goes on strike tonight. (.4) What do you think it would ask for?

@@ -1,0 +1,48 @@
+id: S24
+title: This Ball Gets Heavier with Every Excuse ⚓😤 Funny Football Cartoon
+alt: "It Was the Sun!" Now the Ball Weighs 900 Kilos / They Needed a Crane at Half-Time
+thumb: 900 KILOS/OF EXCUSES
+hook: THE BALL WEIGHS/900 KILOS!
+rule: EXCUSES ARE HEAVY
+poster: 3 | pip.(aL_40_20_aR_60_20_lean_20).pain@-22 b26@12,48*3.6
+desc: Offside has a ball that gets heavier every time somebody makes an excuse. The sun, the shoes, the grass, the noise. By half-time it weighs nine hundred kilos and sinks into the pitch. Then Pip says one honest sentence.
+tags: football excuses, funny excuses, football comedy, funny football story, magic football, football fail, stickman football
+pin: What's your best excuse for missing an open goal? 😤
+---
+# 4
+62 | b26@0,40*2.4 n69.point.focus@-30,56 n111.stand.pain@30,56 | This is not a stone. (.4) It's a football. It weighs nine hundred kilos, and it's still going down. ~a50 On Saturday morning you could throw it with one hand.
+cu=n69 | n69.hands.quiver | n69"Nobody say anything! (.3) Not one word!" ~c44
+# 1
+v6 | law"EXCUSES/ARE_HEAVY":1 pip.stand.smile@-16 ball@14,46*1.6 | In Offside, football is the law. And this ball has one little problem. When somebody makes an excuse... it gets a bit heavier. Nobody read the label.
+3 | baz.kick.focus@-24 ball@-12,46^fly=40,96,26,.7^at=.4 gus:1.keep.calm@32 | It started on Saturday, in the first minute. Baz had a good chance. ~c33 He missed it.
+cu=baz | baz.point.angry | baz"The sun was in my eyes!" ~a50 (.3) It was raining. It had been raining since Wednesday.
+as=0,50,70 | ball@0,46*1.2 p165@0,44*14^b baz.stand.doubt@-24 "+2_KG".r@14,96^pop | Two kilos. That's not much. Nobody noticed. ~c40
+# 26
+auto | til.point.doubt@22 -"+2KG" "+5_KG".r@14,100^pop^at=.5 | til"The grass is too long!" ~a50 Five kilos. gus"It's these gloves!" ~a50 Eight.
+v14 | bog.up.shout@-20 ball@10,46*2.2 "+40_KG".r@10,108^pop^at=.6 | Then the coach stood up. (.3) bog"The other pitch was better! The bus was cold! And who can play football on a Saturday?" ~a50 ~a50
+3 | n104.kick.pain@-14 ball@4,46*2.6 | At a quarter past three, a man from the other team tried to take a corner. ~c32 He's still in hospital. (.3) He says that it's the hospital's fault. ~a50
+# 13
+16 | n57.up.shout@-14 n80.up.shout@16 | Then the crowd joined in. It's the referee! ~a50 It's the wind! ~a50 It's always on a Tuesday! ~a50
+3 | ref.scared.pain@-20 ball@10,42*3.6 "340_KG".o@10,112 | And the referee said that he couldn't see it, because somebody was standing in front of him. (.3) That was a very heavy one. ~a186
+61 | bog.show.smug@-14 p168@14,62*20 | In his office, Coach Boggle has a book. One Hundred Reasons Why We Lost. (.4) He's writing the second one. ~a50
+# 5
+v2 wide | b26@0,34*3 c27 pip.stand.fear@-30 gus.stand.fear@30 | By half-time, it isn't rolling any more. It's sinking. ~a50 The centre circle is a hole. ~a81 The groundsman says that it was like this when he came. ~a50
+62 | p19@24,56*60^b n68.wave.smile@-28,56 b26@0,40*2 | So they call a man with a crane. n68"No problem! I've lifted bigger things." ~a49 The chain gets tight. ~a169 (.4)
+auto! | p19@24,56*60^shake n68.hands.jaw | {{CRACK!}}:r ~a62 The crane falls over. n68"It's the chain! They sold me a cheap chain!" ~a50 ~a50
+cu=n69 | ! n69.scared.jaw@0 | n69"STOP IT!" ~a186
+# 11
+as=0,60,90 | b26@0,36*2.6 pip.stand.sad@-26,56 | Two metres deep. Three metres deep. They could hear it touch something. ~c43 It was the hotel under the pitch. Nobody knew that there was one.
+v2 | baz.fold.angry@-28 til.fold.angry@-4 gus.shrug.fear@24 | And up on the pitch, everybody's shouting. It's your fault! No, it's yours! It's the crane! It's the hole! ~a50 ~a50 ~a50
+# 10
+v2 | pip.stand.quiver@0,46 -baz -til -gus | And then Pip puts up his hand. Very slowly. (.5)
+cu=pip | pip.stand.sad | pip"I missed twice, too. (.4) It wasn't the sun. It wasn't my shoes. (.5) I'm just not very good."
+cu=pip+ | pip.stand.quiver | It's very, very quiet. ~a67 (.4)
+as=0,50,80! | b26@0,36*2 pip.stand.jaw@-26 | And in the hole, something moves. ~a99
+auto | b26@0,36*2^fly=0,96,1,2.4 p169@12,90*18^pop^at=.5 | The ball comes up. As light as a balloon. ~a202 It floats out of the hole, and it stops right next to him. ~c40
+# 9
+3 | pip.hold.smile@-14 ball@0,72*1.2^float baz.stand.blush@28 | baz"It wasn't the sun, really. (.2) I looked at the camera." ~c40 And it goes up a little bit more.
+v5 wide | bog.up.joy@-24 til.up.joy@0 gus.up.joy@24 ball@0,120*1.2^float=6 | til"I tripped!" gus"I had my eyes closed!" bog"I don't know the rules!" ~a99 It has never flown so well. ~a16
+auto | pip.kick.joy@-4,44 ball@0,120*1.2^fly=60,110,20,1^at=.3 | And Pip runs, and he shoots, and it's so light... (.4) that it goes over the stadium. ~a48
+cu=pip | pip.show.joy | pip"That one was me!" ~c37
+# 1
+5 mid | ger.smile.feet@14*1.6 pip.sit.smile@-14 | So what's your best excuse? Be careful. (.4) This one's sitting right here. ~a50

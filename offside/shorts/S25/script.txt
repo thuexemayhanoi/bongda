@@ -1,0 +1,50 @@
+id: S25
+title: We Kicked the Ball Up and the Moon Came Down 🌙⚽ Funny Football Cartoon
+alt: Pip Kicked a Football and the Moon Fell Down / There Is a Football in the Sky Tonight
+thumb: WRONG/MOON!
+hook: THE MOON FELL/ON THE PITCH!
+rule: WHAT GOES UP MUST COME DOWN
+poster: 41 | pip.hands.jaw@-20 b27@14,48*3.6
+desc: Pip kicks a ball into the night sky, and what comes down is the Moon. Now there is a football up there, the sea is coming into the goal and a wolf is very confused. Somebody has to kick the Moon back, and there is only one ball and one bad striker.
+tags: moon funny, football moon, funny football story, football comedy, magic football, space football, stickman football
+pin: What would you do if the Moon landed in your garden? 🌙
+---
+# 15
+41 | pip.kick.joy@-20 ball@-8^fly=20,190,10,1.1^at=.5^trail | It's late. It's dark. Pip is on the pitch, all alone, and he kicks the ball as high as he can. ~a48
+as=0,60,90 | -ball pip.up.smile@-10 | He waits for it. (.4) He waits a little longer. (.4) And then it comes down again. ~a48
+41 auto! | b27@14,190*2.4^fly=16,48,2,.35 pip.hands.jaw@-20 | Boom! ~a62 {{BOOM!}}:y (.3) But that's not a ball.
+cu=b27 | b27@16 | It's round. It's grey. It has holes. (.4) b27"Ow."
+cu=pip | pip.scared.jaw | Pip looks at the thing on the grass. And then, very slowly, he looks up. ~a91
+s5 wide | b28@14,150*2.6 | And in the sky, where the Moon should be... (.4) there's a football. ~c40
+# 1
+v6 | law"UP_GOES_THE_BALL/DOWN_COMES_THE_MOON":1 pip.shrug.fear@-16 b27@14,46*2 | This is Offside. Football is the law, but this was not in the book. Something went up, so something had to come down. It's only fair.
+# 26
+237 | til.book.fear@-18 p170@20,50*44 | Tilly looks through her telescope. til"It's got black patches. (.3) And it says, do not kick on hard ground."
+63 | n70.sit.love@0 b28@20,170*1.6 p172@0,44*16 | On the hill, two people are holding hands. n70"The Moon is beautiful tonight." (.4) n70"Is it... rolling?" ~c40
+v56 | n55.up.joy@-16 b28@16,160*1.4 p125@6,84*10 | A thousand people take a photo of it. ~a36 Nobody can say what's different. ~c40 They think that it's had a haircut.
+41 | n71@-18*34 b27@16,46*1.8 | And then there's the wolf. He wants to howl at the Moon. He looks up. He looks at the pitch. He sits down between them. ~a51 (.6) He does half and half.
+# 4
+41 wide | gus.scared.fear@24 c28 | But the sea has a bigger problem. (.3) The sea follows the Moon. It always has. And the Moon is lying in the penalty box. ~a52
+v1 wide | gus.up.fear@10 p171@10,60*18^f p174@-24,46*20 baz.up.smug@-24,60 | So the tide comes in. ~a52 Right into the goal. Gus is wearing a rubber ring. Baz has brought a surfboard. ~a126
+cu=gus | gus.hold.quiver | gus"There's a crab in my glove." ~c40 (.3) gus"It's nice. (.2) It's holding my hand."
+# 5
+41 | bog.point.shout@-24 n72.hands.fear@20 b27@0,46*2 | n72"The Moon has to go back before the morning! If not, there won't be a tomorrow. There'll only be a very long today." 
+as=0,50,80 | bog.up.shout b27@0 | bog"So somebody has to kick it. Up there. Four hundred thousand kilometres." ~a67 (.4) bog"Who's our best shooter?"
+41 | baz.kick.pain@-14 b27@0,46*2 | Baz tries it first. ~c32 (.3) Baz has to sit down for a while.
+auto | til.point.doubt@22 baz.sit.pain | til"You can't aim at a star. You can't aim at a cloud. It has to be somebody... (.3) who always kicks too high."
+# 11
+cu=pip | ! pip.stand.blank@0 | And everybody looks at Pip. ~c44
+41 | pip.stand.sad@-18 b27@4,46*2 | He has never hit a goal. He's never hit a post. Last year he missed the training ground. pip"I'll only miss again."
+auto | til.show.smile@28^in=60 | til"Pip. (.4) Your target is the sky. (.4) The WHOLE sky." 
+cu=pip+ | pip.think.sparkle | Pip thinks about that. (.5) It's quite big. ~a99
+# 27
+41 wide | pip.walk.focus@-40^to=-20 b27@0,46*1.8 | He walks back. Ten steps. Twenty steps. b27"Not in the face, please." (.3) pip"Sorry."
+auto! | pip.kick.grit@-10 b27@0,46*1.8^fly=20,190,10,1^at=.4^trail | And he runs, and he kicks, and he does what he always does! ~c33 ~a48
+# 9
+s5 wide! | b28@14,150*2.6^fly=-60,20,10,1.2^at=.4 b27@0,20*2^fly=14,150,10,.9 | It goes over the goal. It goes over the stadium. It goes over everything... (.5) and it fits! {{CLICK!}}:g ~a99
+63 | n70.sit.love@0 n71@34*28 | The sea goes home. ~a52 The wolf howls. ~a51 And two people on a hill say, that's better.
+41 | pip.cheer.joy@-6 til.cheer.joy@20 baz.cheer.joy@-34 f22@0,110 | Pip has scored! It's the first time in his life! ~a16 Four hundred thousand kilometres. Top corner.
+# 10
+41 | pip.sit.smile@-14 ball@14,46^drop | And at the end, the ball comes down as well. ~c33 (.3) It has seen everything now. It doesn't want to be kicked for a week.
+# 1
+5 mid | ger.smile.feet@14*1.6 pip.up.smile@-14 | So, what would you do if the Moon landed in your garden? (.4) And please, be careful with your next free kick.

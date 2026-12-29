@@ -1,0 +1,45 @@
+id: S29
+title: The Ball Came Back from the Past with a Bite Mark 🦖⚽ Funny Football Cartoon
+alt: He Kicked It So Hard It Went Back in Time / Who Bit the Football?
+thumb: WHO/BIT IT?
+hook: THE BALL WENT/BACK IN TIME!
+rule: KICK HARD, KICK BACK IN TIME
+poster: 101 | n76@14*78 b31@-22,50*2.6
+desc: Baz kicks the ball so hard that it flies into the past, and a minute later it comes back. The first time there is an arrow in it. The second time it wears a knight's helmet. The third time something has bitten it. The fourth time there is a letter.
+tags: time travel, dinosaur funny, dinosaur football, football comedy, funny football story, knight funny, magic football
+pin: If you could send a football into the past, who should find it? 🦖
+---
+# 2
+v11 | baz.kick.shout@-20 ball@-8^fly=40,120,40,.6^at=.35^trail | Baz kicks the ball. ~c33 He kicks it really, really hard. (.3) ~a48 And it doesn't come down.
+v11 wide | baz.stand.smug@-20 c30 | There's a flash. There's a hole in the sky. ~a56 And the ball goes in. ~c40
+auto | baz.up.blank pip.up.blank@8 | One minute. (.4) ~a132 Pip looks at his watch. Then the hole opens again... (.3)
+as=0,50,80! | baz.scared.jaw@-20 pip.scared.jaw@16 ball@0,190^fly=0,46,2,.4 p182@2,62*20^rot=30^at=.45 | and there it is. ~c33 With an arrow in it. A real one, with feathers. {{AN ARROW?!}}:y
+# 1
+v6 | law"TOO_HARD?/INTO_THE_PAST!":1 baz.hips.smug@-16 ball@14,46*1.8 | This is Offside, and football is the law. If you kick too hard, the ball doesn't leave the pitch. (.2) It leaves the century.
+237 | til.point.focus@-20 p182@6,60*30^rot=20 p146@22,76*12 | Tilly looks at the arrow. til"It's six hundred years old." baz"It's from ten minutes ago!" til"Both."
+v11 | baz.kick.joy@-20 ball@-8^fly=40,120,40,.6^at=.4^trail pip.hands.fear@20 | pip"So maybe we shouldn't kick it so..." ~c33 ~a56 (.4) baz"What?"
+# 19
+68 | n77.up.jaw@-20 n77:2.point.l.fear@22 ball@0,110^fly=0,50,2,.6 | Meanwhile, in the year 1412... ~c31 (.3) two knights are having a fight about a sheep. And something lands between them.
+as=0,50,80 | n77.think.doubt n77:2.think.doubt ball@0,46*1.4 | n77"Is it an egg?" n77:2"Is it a head?" (.4) The first knight gives it a little kick. ~c33 (.3) And nobody ever asked about the sheep again.
+v11 | pip.stand.jaw@16 baz.stand.smile@-20 ball@0,46*1.7^drop p183@0,58*16^drop | The second time, it comes back with a helmet. ~a98 It's got a little dent in it. Somebody scored, and somebody was in the way.
+# 4
+v11 | baz.kick.shout@-20 ball@-8^fly=40,130,40,.5^at=.5^trail pip.stand.pain@18 til.up.shout@36 | til"Don't kick it any harder!" (.3) So Baz kicks it harder. ~c33 ~a48 ~a56
+101 wide | n76@6*76 ball@-30,150^fly=-14,50,10,.8 | Sixty-six million years ago... (.4) ~a55
+as=0,56,96 | n76@10*76 ball@-22,46*1.5 | A very large animal looks at a very small ball. It has never seen anything so round. (.4) It smells it. It pushes it. (.3)
+cu=n76 | n76@10 | And it's happy. (.3) It's got tiny little arms. It could never throw anything. But nobody had ever told it that you're allowed to use your FEET. ~a55
+101 as=0,60,110! | n76@20*76^hop=6 ball@-22,46*1.5^fly=40,90,20,.8^at=.4 | It plays all afternoon. It's quite good. It only stops when the ball looks tasty. ~a57
+# 5
+v11 | pip.scared.jaw@-24 baz.scared.jaw@22 b31@0,46*2.2^drop | The third time, the ball comes back with teeth marks. {{WHO BIT IT?}}:r Big ones. ~c44
+as=0,50,50 | b31@0,46*2.2 p187@18,46*12^pop | There's a tooth in it. It's as long as Gus's arm. gus"I'm going home." ~c29
+9 | n53.point.calm@24 baz.shrug.blush@-14 n180.book.joy@4,58 | A professor comes. He is very excited. n180"This changes everything! We always thought that they died because of a stone." (.4) baz"It was a very good shot."
+# 15
+v11 | baz.stand.doubt@-20 ball@-4 pip.fold.angry@20 | pip"That's it. No more." baz"Just one. A gentle one. (.3) For my mother." ~c33 (.3) ~a56 (.3) It's a small hole this time. It's only seventy years away.
+36 | n79.stand.jaw@-14 ball@14,110^fly=14,46,2,.6 | A garden. A summer evening. (.3) A little girl is sitting on the grass, all alone. ~a150 And a ball falls out of the sky. ~c33
+cu=n79 | n79.stand.sparkle | Nobody ever plays with her. (.3) They say that football is not for girls. She looks up. She looks at the ball. ~c40
+36 | n79.kick.joy@-14 ball@-2^fly=36,60,10,.5^at=.3 p186@20,46*8 | And she kicks it. (.2) ~c33 And again. ~c33 (.2) And again. ~c33 Until it gets dark, and somebody calls her for dinner. ~a185
+# 10
+v11 | pip.stand.quiver@-22 baz.stand.quiver@24 ball@0,46*1.6^drop p188@0,72*18^pop^at=.6 | And then it's back. ~a56 There's nothing in it. There's nothing on it. (.4) There's only a piece of paper.
+as=0,60,50 | p188@0,64*26 | In very big, very crooked letters. ~a95 "Nice shot. Thank you. (.4) Dot. Aged seven."
+41 | nan.T24.stand.smile@20 pip.stand.cry@-20 baz.stand.cry@-2 | They look up at the stands. (.4) And Nana Dot winks. ~c40 nan"It took you long enough, dear."
+# 1
+5 mid | ger.smile.feet@14*1.6 nan.hold.smile@-14 | So if you could send a football into the past... (.3) who should find it?
