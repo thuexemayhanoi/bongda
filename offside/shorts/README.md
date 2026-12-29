@@ -36,7 +36,7 @@ Mỗi thư mục có kịch bản `script.txt`, phụ đề `.srt`, thumbnail `.
 | [S30](S30/) | We Played a Whole Match Without a Ball 👻🍿 Funny Football Cartoon | 2:31 | invisible ball | WHERE IS THE BALL? |
 | [S31](S31/) | The Worst Player Gets the Highest Salary 💰🤦 Funny Football Cartoon | 2:32 | football salary | WORST = RICHEST |
 | [S32](S32/) | Our Coach Taught Us to Aim Away from the Goal 🚩⚽ Funny Football Cartoon | 2:31 | football tactics | AIM AT THE FLAG! |
-| [S33](S33/) | The Worst Goalkeeper Alive Has Never Conceded 🧤😱 Funny Football Cartoon | 2:30 | funny goalkeeper | 212 MATCHES 0 GOALS |
+| [S33](S33/) | The Worst Goalkeeper Alive Has Never Conceded 🧤😱 Funny Football Cartoon | 2:30 | goalkeeper save | 212 MATCHES 0 GOALS |
 | [S34](S34/) | We Hired a Thief as Our Goalkeeper 🦹🥅 Funny Football Cartoon | 2:32 | funny thief | HE STOLE THE GOAL! |
 | [S35](S35/) | The Team That Keeps the Ball Loses 🎁😢 Funny Football Cartoon | 2:31 | sad football | PLEASE TAKE IT! |
 | [S36](S36/) | If the Ball Won't Go to the Goal, Move the Goal 🥅🏃 Funny Football Cartoon | 2:30 | moving goal | PUSH THE GOAL! |
