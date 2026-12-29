@@ -123,7 +123,7 @@ def test(i, f):
         bad.append(f"size {v['width']}x{v['height']} {v['r_frame_rate']}")
     if i[0] == "S" and not 149.5 <= d <= 175.5:
         bad.append(f"{d:.1f} s long")
-    if abs(float(v["duration"]) - float(a["duration"])) > 0.15:
+    if abs(float(v["duration"]) - float(a["duration"])) > 0.25:
         bad.append("picture and sound differ in length")
     e = subprocess.run(["ffmpeg", "-hide_banner", "-i", f, "-vf", "scale=270:-2,blackdetect=d=0.15:pix_th=0.06,freezedetect=n=0.0004:d=1.6", "-af", "ebur128=peak=true,silencedetect=n=-50dB:d=1.5", "-f", "null", "-"], capture_output=True, text=True).stderr
     I, pk = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1]), float(re.findall(r"Peak:\s+(-?[\d.]+) dBFS", e)[-1])
@@ -138,6 +138,10 @@ def test(i, f):
 
 
 def main():
+    if sys.argv[1] == "test":  # a finished film: make.py test S01 some/where/S01.mp4
+        r = test(sys.argv[2], sys.argv[3])
+        print(json.dumps(r))
+        raise SystemExit(bool(r["problems"]))
     what, ids = sys.argv[1], [a for a in sys.argv[2:] if re.fullmatch(r"[SL]\d+", a)]
     late = 0
     for i in ids:

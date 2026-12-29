@@ -131,7 +131,7 @@ def main():
     sf.write(f"{d}/raw.wav", np.clip(y * 0.7, -1, 1), SR, subtype="PCM_16")
     q = subprocess.run(["ffmpeg", "-hide_banner", "-i", f"{d}/raw.wav", "-af", "loudnorm=I=-14:TP=-1.2:LRA=9:print_format=json", "-f", "null", "-"], capture_output=True, text=True).stderr
     m = json.loads(q[q.rindex("{") : q.rindex("}") + 1])
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f"{d}/raw.wav", "-af", f"loudnorm=I=-14:TP=-1.2:LRA=9:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true", "-ar", "48000", f"{d}/sound.wav"], check=True)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", f"{d}/raw.wav", "-af", f"loudnorm=I=-14:TP=-1.2:LRA=9:measured_I={m['input_i']}:measured_TP={m['input_tp']}:measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:linear=true,aresample=48000,alimiter=limit=0.84:level=disabled", "-ar", "48000", f"{d}/sound.wav"], check=True)
     print("sound", round(T["end"], 1), "s, before", m["input_i"], "LUFS")
 
 
