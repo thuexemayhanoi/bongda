@@ -1,0 +1,44 @@
+id: S49
+title: Your Shirt Number Is Your Age! 👶⚽ Funny Football Cartoon
+alt: Our Goalkeeper Is a Baby Now / Grandma Wears Number 10
+thumb: GRANDMA,/AGE 10!
+hook: YOUR NUMBER/IS YOUR AGE!
+rule: YOUR NUMBER IS YOUR AGE
+poster: v5 | n100.w(top:shirt,b,w_n:10).up.joy@-16,50 b42@18,46*3.4
+desc: What if your shirt number was your age for the day? The goalkeeper wears number one, so he's a baby. The new boy wears ninety-nine, and he takes a corner with a walking stick. Then Nana finds number ten in the washing. She scores five goals, and she won't give it back.
+tags: what if football, grandma football, baby goalkeeper, football comedy, funny football story, funny grandma cartoon, shirt number
+pin: Which number would you wear tomorrow? 👕
+---
+# 8
+v9 | n98.smile@0,46 | This is our goalkeeper. ~a73 (.4) He's one. (.3) Not number one. (.2) One.
+v9 as=0,48,60 | n98.joy@-10,46 b42@14,46*1.8 | He can't see over the ball. ~a73 He thinks that the ball is a friend.
+# 1
+v6 | law"YOUR_NUMBER/IS_YOUR_AGE":1 ref.show.calm@0 | What if your shirt number was your age? Offside voted for it on Monday. Here, football's the law. You put on a number, and that's how old you are. (.3) All day. Until you take it off.
+9 | p239@20,50*44 til.T1.point.doubt@-18 | So the dressing room's gone very quiet. Everybody looks at the shirts. ~a67 Nobody wants the big ones. Nobody wants the small ones. There's a fight about number twenty-four. Bog hides number sixty-one behind the radiator.
+# 26
+v9 | til.w(top:shirt,b,w_n:7_bd:tiny).cheer.joy@-20 pip.w(top:shirt,b,w_n:11).stand.smile@12 | Tilly's seven. She's lost two teeth, and she's never been faster. Pip's eleven. (.3) Nothing has changed. He was hoping for something. ~c44
+v9 | ! n115.sit.blank@0 | Number three stops in the middle of his run. He sits down. He eats some grass. ~a121 (.3) He was marking somebody.
+v9 | ! n99@-10,48 ball@16,46*1.3 | And the new boy got the last shirt. He's nineteen. (.4) He WAS nineteen. ~a74 He's ninety-nine. n99"In my day... (.3) a minute ago... (.3) I could run!"
+v9 wide | n99@-24,50 ball@-14,46*1.2^fly=30,56,6,3^at=1 p237@-34,48*16 | He takes the corner. ~a74 (.4) It takes twenty minutes. He tells it a story first. ~c40
+80 | n98.sleepy@-14,46 p238@18,50*24 | At half-time, half the team needs a nap. ~a73 The other half needs a biscuit. bog"Who's changing the goalkeeper?" (.3) They all look at the ceiling. ~c44
+# 2
+v9 wide | ! n98.joy@0,46 b42@-30,48*1.2^to=-4,46,2 | And the other team keeps shooting! It rolls through his legs. ~a73 He claps. ~a73 (.2) It's five-nil. He's having a lovely day. He's eaten his glove.
+cu=bog | ! bog.stand.cry@0 | bog"We need somebody who isn't too old. Who isn't too young. (.4) Who can kick a ball!"
+# 5
+57 | nan.stand.calm@-14 p239@18,50*36 | Nana does the washing for the team. ~a138 There's one shirt left in the basket. (.3) It's number ten.
+cu=nan | nan.stand.smug | nan"I'll just see if it's dry." ~c40
+57 | nan.w(top:shirt,b,w_n:10).up.jaw@-14 | It's a bit big. (.2) Then it fits. (.2) Then her glasses fall off. ~c33 {{POP!}}:y
+# 23
+v5 | n100.w(top:shirt,b,w_n:10).joy@0,48 | n100"Oh! (.3) My KNEES work!" ~a16
+v5 wide | n100.w(top:shirt,b,w_n:10).joy@-30,48^to=20,48,1.6 baz.lie.dizzy@24 n104.lie.dizzy@38 | Nana is ten! And look at her go! ~a50 She goes past one. She goes past two. She goes between number three's legs, and she wipes his nose! ~c43
+v5 wide | n100.w(top:shirt,b,w_n:10).joy@-6,48 b42@4,46*1^fly=40,70,24,.6^at=.3 "5_-_1".g@0,120*1.4^at=1 | Bang! ~a13 {{GOAL!}}:g She learned that one in nineteen fifty-three! There weren't any shoes! There wasn't any grass!
+v5 wide | n100.w(top:shirt,b,w_n:10).joy@0,48 "5_-_5".g@0,120*1.6^pop | Two! ~a63 Three! ~a63 Four! ~a63 FIVE! ~a16 It's five all! And it isn't even teatime!
+v16 | bog.up.love@-16 til.up.joy@14 | bog"Who IS that girl? (.3) Get her a contract! (.2) And a biscuit!"
+# 24
+v5 | ref.show.calm@-18 n100.w(top:shirt,b,w_n:10).joy@14,48 | The whistle goes. ~a14 ref"Shirts back, please." Tilly gives hers back. The baby gives his back. He's thirty-four again, and he's still got a dummy. ~c44 (.3) n100"No."
+cu=n100 | n100.w(top:shirt,b,w_n:10).joy@14 | n100"I've got a hundred things to do, (.2) and I've been tired since nineteen eighty. (.4) No."
+v5 wide | n100.w(top:shirt,b,w_n:10).joy@-20,48^to=34,48,1.5 ref.run2.shout@-34^to=14,1.5 bog.run2.shout@-44^to=2,1.5 | And she runs! ~a50 ref"Come BACK! That's club property!" They can't catch her. Nobody can catch her! She's got no bad hip, and no bus to wait for! ~a63
+# 10
+v3 | n100.w(top:shirt,b,w_n:10).joy@0,48 pip.sit.smile@-26 | It's nine o'clock. She's still outside, playing in the street. (.3) pip"Nana! It's getting dark! Put a coat on!" (.4) n100"FIVE more minutes!" ~c33
+# 1
+v26 mid | ger.smile.feet@14*1.6 nan.stand.smug@-14 | So, which number would YOU wear tomorrow? (.4) Wash it first. ~a138

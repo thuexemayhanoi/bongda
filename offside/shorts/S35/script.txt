@@ -10,15 +10,15 @@ tags: sad football, football pass, funny football, football comedy, funny footba
 pin: Would you have kept the ball? 🎁
 ---
 # 26
-3 | pip.show.fear@-22 ball@-2,46 n104.hands.fear@22 | pip"Please. (.2) It's yours." n104"No, no! We couldn't possibly!" pip"I insist!" (.3) They're talking about the ball. They've been doing this for half an hour.
+v8 | pip.show.fear@-22 ball@-2,46 n104.hands.fear@22 | pip"Please. (.2) It's yours." n104"No, no! We couldn't possibly!" pip"I insist!" (.3) They're talking about the ball. They've been doing this for half an hour.
 auto | pip.kick.fear ball@-2,46^fly=20,50,8,.4^at=.15 n104.kick.fear | It's never been so easy to get the ball. (.3) And it's never been so hard to get rid of it.
 # 1
 v6 | law"KEEP_THE_BALL/LOSE_A_POINT":1 bog.show.pain@-16 ref.up.calm@18 | This is Offside, and football is the law. In this match, you lose one point for every second that you've got the ball. (.3) Every single second. ~a132
-3 | baz.stand.blank@-14 ball@-4,46 "-12".r@10,118^at=.2 "-30".r@10,118^at=.6 | Baz stopped to look at the camera. ~a36 It cost us thirty points. He says that it was worth it.
+v8 | baz.stand.blank@-14 ball@-4,46 "-12".r@10,118^at=.2 "-30".r@10,118^at=.6 | Baz stopped to look at the camera. ~a36 It cost us thirty points. He says that it was worth it.
 # 13
 v2 | til.kick.smile@-22 ball@-8^fly=30,58,20,.6^at=.4 n115.run.fear@16^to=50 | So everybody tries to give it away. We pass to them. They run away. They pass to us. We hide behind the referee. The referee hides behind a small flag. ~a136
 217 | n235.hold.smile@20 pip.show.quiver@-18 b88@2,50*1.6^at=.45 p469@-2,84*10 | Then Tilly has an idea. You can't say no to a present. ~a164 So they wrap it up. With a ribbon. ~a72
-3 | til.show.joy@-20 b88@2,46*1.6 n104.hold.cry@22 | til"Happy birthday!" n104"It's not my birthday." til"Happy almost birthday!" (.4) ~a132 Ninety points.
+v8 | til.show.joy@-20 b88@2,46*1.6 n104.hold.cry@22 | til"Happy birthday!" n104"It's not my birthday." til"Happy almost birthday!" (.4) ~a132 Ninety points.
 216 | n46.hold.calm@-20 b88@8,52*1.5 p321@28,66*12 | They sent it back by post. Express. ~a112 With a card. ~a95 "Thank you so much. We already have one."
 v26 | n46.walk.sad@-40^to=30 b88@-24,50*1.4^roll=44,3 | The postman carries it from one goal to the other. Eleven times. (.3) He's got minus four hundred points now. And he isn't even playing. ~c38
 # 5
@@ -40,6 +40,6 @@ v2 wide | pip.hold.smile@0 b53@0,64*1.2^f ref.up.sad@24 "-400".r@0,124*1.4 | He 
 # 9
 v27 | pip.walk.smile@-34^to=8 b53@-50,46*1.4^roll=-6,3 | And that evening, Pip walks home. And something round is walking behind him. ~c34 He stops. It stops. (.4) He walks. It walks. ~c40
 v46 | pip.T1.sit.sleepy@-12 b20@12,48*1.6 | It sleeps at the end of his bed now. It snores a bit. ~a64
-3 | pip.kick.joy@-24 b53@-10,46*1.2^fly=30,70,16,.6^at=.4^trail gus:1.keep.joy@36 | And here's the funny thing. (.3) Every other player has to chase the ball. ~c33 But Pip's? {{GOAL!}}:g ~a16 It always comes back.
+v8 | pip.kick.joy@-24 b53@-10,46*1.2^fly=30,70,16,.6^at=.4^trail gus:1.keep.joy@36 | And here's the funny thing. (.3) Every other player has to chase the ball. ~c33 But Pip's? {{GOAL!}}:g ~a16 It always comes back.
 # 1
 5 mid | ger.blush.feet@14*1.6 pip.hold.smile@-14 | So, minus four hundred points. (.4) Would you have kept it?

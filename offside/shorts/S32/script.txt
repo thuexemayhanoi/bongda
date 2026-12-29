@@ -4,14 +4,14 @@ alt: They Aim at the Flag and Win 6-0 / The Spy Copied the Wrong Trick
 thumb: AIM AT/THE FLAG!
 hook: DON'T AIM AT/THE GOAL!
 rule: AIM AT SOMETHING ELSE
-poster: 3 | bog.point.shout@-20 p196@20,50*64 b34@2,52*1.8
+poster: v11 | bog.point.shout@-20 p196@20,50*64 b34@2,52*1.8
 desc: Offside always miss the goal. So Coach Boggle has the strangest idea of his life. If you miss everything that you aim at, then aim at the corner flag. They win six-nil. The other team sends a spy to steal the trick, and it does not work for them at all.
 tags: football tactics, football coach funny, corner flag, football comedy, funny football story, spy funny, football fail
 pin: What would you hit if you aimed at something else? 🚩
 ---
 # 13
-3 | baz.kick.grit@-22 ball@-10,46^fly=50,100,30,.6^at=.35 p196@36,54*50 | Baz aims at the goal. ~c33 (.3) He hits the clock. ~a205
-3 | til.kick.grit@-22,48 ball@-10,46^fly=-50,110,30,.6^at=.35 -baz | Tilly aims at the goal. ~c33 (.3) She hits a cow. ~c44 There's no cow in this stadium. It was a long way.
+v11 | baz.kick.grit@-22 ball@-10,46^fly=50,100,30,.6^at=.35 p196@36,54*50 | Baz aims at the goal. ~c33 (.3) He hits the clock. ~a205
+v11 | til.kick.grit@-22,48 ball@-10,46^fly=-50,110,30,.6^at=.35 -baz | Tilly aims at the goal. ~c33 (.3) She hits a cow. ~c44 There's no cow in this stadium. It was a long way.
 cu=pip | ! pip.kick.grit@0 | Pip aims at the goal. (.4) We don't know what he hit. It hasn't come down yet.
 # 1
 v6 | law"MISS_IT?/AIM_AT_SOMETHING_ELSE!":1 bog.think.doubt@0 | This is Offside, and football is the law. We've lost forty matches in a row. Not because we can't shoot. Only because we never hit what we're aiming at.
@@ -19,7 +19,7 @@ v6 | law"MISS_IT?/AIM_AT_SOMETHING_ELSE!":1 bog.think.doubt@0 | This is Offside,
 cu=bog! | bog.up.joy f9@-8,104 | bog"If they always miss what they aim at... (.4) then they mustn't aim at the GOAL!"
 # 26
 9 | bog.point.joy@-22 til.stand.blank@6,48 pip.stand.blank@26 p198@-2,98*22 | bog"From today, you aim at the corner flag." til"But... (.2) we don't want to hit the corner flag." bog"Exactly! (.3) And you won't."
-3 | p196@-34,54*50 baz.l.kick.focus@4 ball@-6,46^fly=34,66,16,.7^at=.4^trail gus:1.keep.jaw@40 | Baz aims at the flag. He really, really wants to hit that flag. ~c33 And the ball goes... (.4) into the top corner. {{GOAL!}}:g ~a16
+v11 | p196@-34,54*50 baz.l.kick.focus@4 ball@-6,46^fly=34,66,16,.7^at=.4^trail gus:1.keep.jaw@40 | Baz aims at the flag. He really, really wants to hit that flag. ~c33 And the ball goes... (.4) into the top corner. {{GOAL!}}:g ~a16
 auto | baz.up.jaw | baz"Sorry! (.2) I'll hit it next time!" ~c37
 # 2
 v2 wide | til.kick.focus@-30,48 ball@-20,48^fly=36,70,20,.6^at=.3 pip.up.joy@-4 bog.up.joy@24 "6_-_0".y@0,126^at=.7 | Two-nil. Three-nil. Tilly aims at the hot dog man. Four-nil! ~a16 Pip aims at the Moon. Post, and in! ~a14 Six-nil!
@@ -41,7 +41,7 @@ cu=pip+ | pip.stand.quiver | He looks at the goal. (.3) It's so big. It's right 
 v1 wide | pip.kick.grit@-20 ball@-8^fly=38,80,20,1.1^at=.3^trail p196@38,54*50 gus:1.keep.jaw@10 | He runs. He aims at the goal. He really, truly aims at the goal... ~c33 (.6)
 v1 | p196@38,54*50^shake ball@38,60 pip.stand.jaw@4 | and he hits the flag. ~a58 (.7)
 # 9
-3 | ball@30,76^fly=-30,54,14,.7^at=.3 p196@38,54*50 pip.stand.blank@-4 gus:1.hands.jaw@-34 | The flag bends. It bends all the way back. (.3) ~a115 And it shoots the ball... into the goal! {{GOOOAL!}}:g ~a16
+v11 | ball@30,76^fly=-30,54,14,.7^at=.3 p196@38,54*50 pip.stand.blank@-4 gus:1.hands.jaw@-34 | The flag bends. It bends all the way back. (.3) ~a115 And it shoots the ball... into the goal! {{GOOOAL!}}:g ~a16
 v5 wide | pip.up.joy@-20 bog.up.joy@4 baz.up.joy@28 f22@0,110 | bog"That was the plan! (.3) That was always the plan!" ~c47 It was not the plan.
 # 1
 5 mid | ger.smug.feet@14*1.6 pip.wave.smile@-14 | So, what would you hit, if you aimed at something else? (.3) Try it with your bin first.

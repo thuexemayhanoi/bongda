@@ -10,17 +10,17 @@ tags: invisible ball, football referee, var funny, football comedy, funny footba
 pin: Did you spot the ball before they did? 🍿
 ---
 # 2
-3 wide | pip.kick.grit@-24 gus:1.(r_-70_hy_16).grit@30 n104.run.shout@0 | What a match! Pip shoots! The goalkeeper flies! It's off the post! ~c37 It's in! {{GOAL!}}:g ~a16
-3 | pip.cheer.joy@-20 ref.up.quiver@16 | Fourteen all! (.4) There's only one thing. (.3)
+v10 wide | pip.kick.grit@-24 gus:1.(r_-70_hy_16).grit@30 n104.run.shout@0 | What a match! Pip shoots! The goalkeeper flies! It's off the post! ~c37 It's in! {{GOAL!}}:g ~a16
+v10 | pip.cheer.joy@-20 ref.up.quiver@16 | Fourteen all! (.4) There's only one thing. (.3)
 cu=ref | ref.stand.fear | ref"Has anybody... (.4) seen the ball?" ~a18
 # 1
 v6 | law"NO_BALL?/KEEP_PLAYING!":1 ref.book.quiver@0 | This is Offside, and football is the law. And the law says that you must play until the whistle. (.4) It doesn't say with what.
-3 | ref.stand.calm@0 pip.stand.focus@-26 n104.stand.focus@26 | It started at three o'clock. The referee put the ball down in the middle of the pitch. He looked at his watch. He looked back. ~c44
+v10 | ref.stand.calm@0 pip.stand.focus@-26 n104.stand.focus@26 | It started at three o'clock. The referee put the ball down in the middle of the pitch. He looked at his watch. He looked back. ~c44
 as=0,48,60 | ref.stand.blank@0 | And there was nothing there. ~a18 Just grass. (.4) But the whistle was already in his mouth. ~c50
 # 13
 v14 | n104.run.focus@-30^to=20 n115.stand.doubt@34 pip.stand.doubt@-40 | The first striker thought that he was the only one who couldn't see it. (.3) So he just ran.
 cu=n104 | n104.run.grit | You don't want to be the one who asks. (.3) So he dribbled. He looked down a lot. He was very convincing.
-3 | n115.(r_62_hy_10_lL_-10_10_lR_-20_0).grit@10 n104.(r_-70_hy_16).pain@-14 | And the defender saw a man who was dribbling. So he tackled him. ~c31 ref"Foul!" ~c50 The referee was so happy that somebody had seen it.
+v10 | n115.(r_62_hy_10_lL_-10_10_lR_-20_0).grit@10 n104.(r_-70_hy_16).pain@-14 | And the defender saw a man who was dribbling. So he tackled him. ~c31 ref"Foul!" ~c50 The referee was so happy that somebody had seen it.
 v2 | c31 pip.kick.grit@-24 gus:1.keep.focus@28 | A free kick! It goes over the wall. It bends to the left. Everybody turns their head to the left. ~a48
 cu=gus:1 | gus:1.up.smug@28 | gus"I nearly had that one." ~c37
 # 26
@@ -28,7 +28,7 @@ cu=gus:1 | gus:1.up.smug@28 | gus"I nearly had that one." ~c37
 28 | n66.show.shout@-16 n96.hold.blank@16 | On the radio it's the best match for years. n66"Oh, what a pass! What a wonderful... round... pass!" ~c44
 13 | til.point.focus@-20 n34.stand.fear@18 p24@0,96*34^b | Then they ask the video room. ~a21 They look at it from nine sides. They draw a line. The line goes through the grass, and through a small bird. n34"It's very close."
 # 2
-3 | baz.kick.joy@-20 pip.up.joy@10 "10_-_10".y@0,118^at=.2 "12_-_12".o@0,118^at=.6 | And it's a very good game, actually! Nobody has cold feet. Nobody has missed. Ten all. Eleven all. Twelve all! ~a63
+v10 | baz.kick.joy@-20 pip.up.joy@10 "10_-_10".y@0,118^at=.2 "12_-_12".o@0,118^at=.6 | And it's a very good game, actually! Nobody has cold feet. Nobody has missed. Ten all. Eleven all. Twelve all! ~a63
 cu=pip | pip.stand.joy | Pip has scored six. It's the best match of his life. (.4) He's a little bit worried about why. ~c40
 # 5
 v7 wide | ref.scared.fear@0 n84.point.angry@30 bog.point.shout@-30 | Minute ninety. Fourteen all. Both coaches say that they've won. The referee has to decide. And his knees are shaking. ~a138
@@ -40,7 +40,7 @@ v17 | n216.stand.doubt@0,54 | Row nine. A man with a scarf. A woman with a dog. 
 16 | b32@0,50*2.4 | a football. (.5) In seat fourteen. With popcorn. ~a57
 cu=b32 | b32@0 | It's been there since three o'clock. b32"Don't stop! (.3) It's just getting good!" ~c40
 # 9
-3 | b32@20,46*1.6 pip.point.jaw@-20 ref.hands.jaw@0 | pip"But you're supposed to be DOWN HERE!" b32"For sixty years, I've been in every match. (.4) And I've never once SEEN one." ~a67
+v10 | b32@20,46*1.6 pip.point.jaw@-20 ref.hands.jaw@0 | pip"But you're supposed to be DOWN HERE!" b32"For sixty years, I've been in every match. (.4) And I've never once SEEN one." ~a67
 v5 wide | b32@0,60*1.6 pip.sit.smile@-22 baz.sit.smile@22 n201.cheer.joy@0,66*.6 | So they gave it the seat for the whole season. And on Sundays, they still play one without it. (.3) It claps very nicely. ~c49
 # 1
 5 mid | ger.smug.feet@14*1.6 pip.think.doubt@-14 | Now be honest. (.3) When did YOU notice that there was no ball?

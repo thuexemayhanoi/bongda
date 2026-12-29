@@ -1,0 +1,45 @@
+id: S50
+title: Everything the TV Man Says Comes True! 📺⚽ Funny Football Cartoon
+alt: "The Goalkeeper Is a Wall!" / He Said It, and It Happened
+thumb: HE'S/A WALL!
+hook: HE SAYS IT,/IT HAPPENS!
+rule: BE CAREFUL WHAT YOU SAY
+poster: 3 | p63@14,50*70 n28.shout@-24,46 b10@-24,120*2.4
+desc: Everything that the man on TV says comes true, word for word. The goalkeeper is a wall. The ball has wings. The crowd goes bananas. So he gets very frightened, and he whispers that nothing is happening. And after that, nothing happens. Ever.
+tags: what if football, football sayings, idioms funny, football comedy, funny football story, weird football, wordplay cartoon
+pin: What's the most dangerous thing you've ever said? 📺
+---
+# 14
+28 | n28@0,46 | n28"And the goalkeeper is a WALL today!" (.4) ~a19 ~a19 (.3) Oh.
+v11 | p63@0,50*60^drop | He is. (.3) ~a19 He's got a window. gus"Hello? (.3) Why can't I feel my legs?"
+# 1
+v6 | law"WHAT_HE_SAYS/COMES_TRUE":1 til.think.doubt@0 | What if everything the man on TV said came true? In Offside, football is the law. And last night, by mistake, somebody gave the microphone the law as well. (.3) So now, please. Choose your words.
+28 | n28@-12,46 n29@20,46 | He doesn't know it yet. He's very excited. n28"What a pass! (.2) The ball's got WINGS!" ~a16
+v11 wide | b10@-20,60*2^fly=30,130,20,1.6 til.up.jaw@0 | And off it goes. ~a48 {{FLAP FLAP!}}:y It sits on the roof. (.3) It's looking for a wife. ~c40
+# 26
+v11 | baz.stand.blank@0 p65@24,46*12 | n28"And Baz has got two left feet!" ~c37 (.3) baz"I've got WHAT?" (.3) He looks down. (.2) He walks in a circle until Thursday.
+28 | n28@-12,46 n29@20,46 | n28"The defence is asleep! The striker's on fire! (.2) And the crowd is going BANANAS!"
+v11 wide | n115.lie.sleepy@-34 n104.lie.sleepy@-6 c10 | They're snoring. ~c33 ~a13 ~a48 Somebody's looking for a bucket. (.3)
+16 | n30@0,50*46 p64@24,100*20^drop | And forty thousand people have become monkeys. ~a63 It's raining fruit. (.3) They've never been happier. They've got seats. They've got snacks. One of them has bought a season ticket.
+# 2
+28 | n29@16,46 n28.jaw@-14,46 | His helper pulls his sleeve. n29"Sir. (.3) I think that it's you." He looks out of the window. The wall waves. A monkey waves back. ~c44
+cu=n28 | n28.fear@-14 | n28"Don't be silly. (.2) If that was true, (.2) pigs would FLY!" (.4) ~a48
+28 | n28.fear@-14,46 n29@16,46 | Something pink goes past the window. ~a48 (.3) And another one. (.3) They're in formation. The last one's got a scarf.
+# 13
+28 | n28.fear@-14,46 n29.jaw@16,46 | n28"Oh, sorry! Sorry! My heart's in my MOUTH!" ~a2 (.2) n28"No! I mean... my head's in the CLOUDS!" (.3) Every time he opens his mouth, it's worse.
+28 | n29.shout@16,46 n28.shout@-14,46 | n29"Say something normal!" n28"I can't! My brain's gone to SLEEP!" (.4) ~a14 (.3) n29"Oh, WELL done."
+cu=n29 | n29@16 | She shakes him. She writes it down for him, on a little piece of paper. (.3) One sentence. A very, very safe one. ~a95
+# 11
+28 | n28.fear@-12,46 p28@8,60*20 | He holds on to the microphone with both hands. (.3) He takes a deep breath. And he whispers. (.4)
+cu=n28 | n28@-12 | n28"Nothing... (.4) is happening." (.5)
+# 24
+v11 wide | ! p63@30,50*30 til.stand.blank@-26 pip.stand.blank@0 | And it stops. ~a67 The wall's a goalkeeper again. The pigs land. The ball comes down, and it folds its wings. (.4) It's so peaceful.
+v11 | ! til.stand.blank@-24 pip.stand.blank@0 gus.stand.blank@26 | One minute. (.3) Five minutes. (.3) Pip would like to kick the ball. (.2) He can't. (.4) Nothing's happening.
+v16 | bog.sit.blank@-14 nan.sit.blank@16 | An hour. ~a150 (.3) Nobody goes home. Nobody goes to the toilet. (.3) A cup of tea is falling off a table. It's still up there.
+v11 | pip.stand.blank@0 b16@16,100*1.2 | It's been three weeks now. (.4) pip"Could somebody... (.3) say something?"
+# 23
+28 | n29.jaw@16,46 n28.jaw@-14,46 | n29"Say it again! Say something GOOD!" He looks at the whole town. He's very, very careful. (.4) n28"And... (.3) Pip SCORES."
+v11 wide | ! pip.kick.jaw@-10 ball@0,46*1.2^fly=36,70,30,.7^at=.2 f22@0,110^at=.8 | He does! ~a13 ~a16 {{GOAL!}}:g He SCORES! (.2) It's the first time in his life! He doesn't know what to do with his arms! ~a63
+v3 | n28.love@-12,46 n29@16,46 | They go home together. (.3) It's a warm evening. He's so tired. n28"Well. (.3) That's my work done. (.4) I could eat a horse." ~c44
+# 1
+5 mid | ger.fear.feet@14*1.6 | So. What was the last thing YOU said? (.4) Look behind you. ~a161

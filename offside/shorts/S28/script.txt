@@ -4,25 +4,25 @@ alt: The Ball Shows What Happens in 5 Seconds / Everybody Celebrated Too Early
 thumb: GOAL IN/5 SECONDS
 hook: IT SHOWS THE/FUTURE!
 rule: THE BALL SEES 5 SECONDS AHEAD
-poster: 3 | b87@0,48*3.8 gus.keep.jaw@-26 pip.hands.sparkle@26
+poster: v8 | b87@0,48*3.8 gus.keep.jaw@-26 pip.hands.sparkle@26
 desc: By mistake the team takes a fortune teller's crystal ball to the match. It shows everything five seconds before it happens. Gus dives before anybody shoots, and the crowd celebrates goals that are not there yet. Then the ball shows Pip scoring.
 tags: fortune teller, magic football, crystal ball, funny football, football comedy, funny football story, own goal
 pin: If you could see 5 seconds into the future, what would you use it for? 🔮
 ---
 # 6
-3 | gus.(r_-70_hy_16).grit@-10 n104.stand.blank@24 ball@14 | Gus dives. ~c31 It's a beautiful dive, high and long, with both hands. (.4) There's only one thing. Nobody has shot yet.
+v8 | gus.(r_-70_hy_16).grit@-10 n104.stand.blank@24 ball@14 | Gus dives. ~c31 It's a beautiful dive, high and long, with both hands. (.4) There's only one thing. Nobody has shot yet.
 as=6,50,80 | gus.stand.smile@-20 n104.kick.focus@18 ball@8,46^fly=-20,60,10,.4^at=.5 | One. Two. Three. Four. (.2) ~c33 And there's the shot. He's already waiting for it.
 # 1
 v6 | law"IT_SEES/5_SECONDS_AHEAD":1 pip.shrug.blush@-18 b87@12,46*2 | This is Offside, where football is the law. And this ball knows what's going to happen. (.3) It's not a football. It was a small mistake.
 215 | n233.show.calm@-20 b87@4,66*1.6 n234@30*12 p289@-6,64*10 | Last night, Pip was at Madame Lucky's. She's a fortune teller. n233"I see... (.3) a tall, dark striker." pip"Is it me?" n233"No." (.2) She looks again, to be nice. n233"No." ~a163
 215 | pip.walk.smile@-10^to=30 ball@4,66*1.6 n233.stand.blank@-24 | And when he left, he took the wrong ball. ~c40 (.4) Madame Lucky didn't say anything. She'd seen it coming.
 # 26
-3 | til.hold.focus@-16 b87@6,50*2.4 | It works like this. You look into it, and you see the next five seconds. ~a163 Not more. Just five.
+v8 | til.hold.focus@-16 b87@6,50*2.4 | It works like this. You look into it, and you see the next five seconds. ~a163 Not more. Just five.
 as=6,56,56 | b87@6,50*2.4 c103 | Look. There's Baz. He's going to fall over. ~c40
 v14 | baz.stand.smug@-6 | baz"I never fall over." (.5) ~c36 ~c31
 # 2
 16 | n57.up.joy@-14 n80.up.joy@16 f22@0,110 | And then the crowd finds out. They can see it on the big screen. {{GOAL!}}:g ~a16 They cheer! They hug! They kiss people that they've never met. (.3) Then they stop.
-3 | n104.stand.blank@20 ball@10 gus.keep.fear@-26 | Down on the pitch, nobody has done anything. (.5) The striker looks up. n104"Did I... score?" (.3) n57"In a minute!"
+v8 | n104.stand.blank@20 ball@10 gus.keep.fear@-26 | Down on the pitch, nobody has done anything. (.5) The striker looks up. n104"Did I... score?" (.3) n57"In a minute!"
 v2 | ref.up.angry@-20 n115.stand.jaw@16 | The referee gives a yellow card for a foul. n115"But I haven't done anything!" ref"Just wait." ~c50 (.5) ~c31 n115"Oh."
 # 13
 58 | n227.up.joy@0 p456@22,50*34 | The man with the hot dogs loves it. He hands them out before people are hungry. He gives the change before they pay. ~a159 n227"Mustard. (.2) You'll say mustard."
@@ -32,14 +32,14 @@ v1 wide | pip.stand.quiver@-30 baz.stand.doubt@0 til.stand.focus@28 b87@14,48*1.
 as=14,50,60 | b87@14,48*2.4 | It's Pip. (.3) Pip is running. Pip is shooting. Pip is scoring! He's got his arms in the air! ~a16
 cu=pip | pip.scared.sparkle | pip"Me? (.4) In five seconds?" 
 # 2
-3 wide | til.kick.shout@-46 baz.kick.shout@-20 pip.run.fear@10^to=30 ball@-40^fly=20,56,10,1.2^at=.3 | til"Give it to Pip!" baz"GIVE IT TO PIP!" Everybody passes to Pip. In ten years, nobody has ever passed to Pip. The defenders pass to Pip. The other team passes to Pip. ~a48 ~c33
+v8 wide | til.kick.shout@-46 baz.kick.shout@-20 pip.run.fear@10^to=30 ball@-40^fly=20,56,10,1.2^at=.3 | til"Give it to Pip!" baz"GIVE IT TO PIP!" Everybody passes to Pip. In ten years, nobody has ever passed to Pip. The defenders pass to Pip. The other team passes to Pip. ~a48 ~c33
 auto | pip.run.grit@-40^to=20 ball@-30,46^roll=30,1.4 | Five. He runs. ~a136 Four. He closes his eyes. Three. He kicks. Two. (.3)
 cu=pip! | pip.kick.shout@20 | One! (.3) ~c33
 # 9
 v5 wide | pip.cheer.joy@0,46 n201.cheer.joy@0,58*.7 f22@0,110 | {{GOOOAL!}}:g ~a16 It's true! It's all true! His arms are in the air! It's exactly like in the picture!
 # 23
 cu=gus | ! gus.stand.blank@0 | And then somebody touches his shoulder. It's Gus. ~c44
-3 | gus.stand.blank@20 pip.cheer.joy@-14 | gus"Pip. (.5) This is our goal."
+v8 | gus.stand.blank@20 pip.cheer.joy@-14 | gus"Pip. (.5) This is our goal."
 cu=pip | pip.up.blank | Nobody had looked at the goalkeeper in the picture. ~c38
 # 13
 215 | n233.fold.smug@-18 pip.sit.cry@16 b87@2,66*1.6 n234@36*12 | He takes the ball back the same night. n233"I saw that." pip"Why didn't you SAY something?" n233"You didn't ask who the goal was for." ~a163

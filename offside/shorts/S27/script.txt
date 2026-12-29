@@ -4,21 +4,21 @@ alt: The Coach Is Now a Dog and We're Winning / Who Am I? The Body Swap Football
 thumb: WHO/AM I?
 hook: TOUCH THE BALL/SWAP BODIES!
 rule: ONE TOUCH = NEW BODY
-poster: 3 | pip.hips.smug@-20 baz.scared.cry@20 b86@0,50*2.6
+poster: v12 | pip.hips.smug@-20 baz.scared.cry@20 b86@0,50*2.6
 desc: There is a football in Offside that swaps people. If you touch it, you change bodies with the last person who touched it. The goalkeeper is stuck in the striker, the coach is stuck in the ball boy, and then a dog runs onto the pitch.
 tags: body swap, funny dog, dog football, football comedy, funny football story, magic football, football coach funny
 pin: Who would you swap bodies with for one match? 🔄
 ---
 # 6
-3 | pip.hands.jaw@-20 baz.scared.cry@20 b86@0,46*1.8 | This is Pip. (.3) No, wait. That's Baz. Baz is in there. (.3) And over there, that tall one, that's Pip. He's crying, because he can see so far. ~c40
+v12 | pip.hands.jaw@-20 baz.scared.cry@20 b86@0,46*1.8 | This is Pip. (.3) No, wait. That's Baz. Baz is in there. (.3) And over there, that tall one, that's Pip. He's crying, because he can see so far. ~c40
 as=0,50,80 | pip.fold.angry baz.wave.joy | It happened four minutes ago. ~a160
 # 1
 v6 | law"ONE_TOUCH/NEW_BODY":1 til.show.fear@-16 b86@12,46*1.8 | This is Offside, and football is the law. There's something wrong with this ball. If you touch it, you swap bodies with the last person who touched it.
-3 | pip.kick.focus@-26 b86@-14,46*1.4^fly=16,54,16,.6^at=.35 baz.stand.smug@20 | So Pip passes to Baz. It's a normal pass. (.3) ~a160
+v12 | pip.kick.focus@-26 b86@-14,46*1.4^fly=16,54,16,.6^at=.35 baz.stand.smug@20 | So Pip passes to Baz. It's a normal pass. (.3) ~a160
 cu=baz | baz.stand.jaw c102 | baz"Oh no. (.3) Why is everything so far down?"
 cu=pip | pip.stand.angry | pip"Where's my hair? (.4) WHERE'S MY HAIR?" ~a13
 # 2
-3 | baz.kick.joy@-20 b86@-8,46*1.4^fly=26,66,14,.5^at=.4 gus.keep.fear@30 | And then it goes very fast. Baz shoots, who is Pip. Gus saves it, who was Gus. ~a160
+v12 | baz.kick.joy@-20 b86@-8,46*1.4^fly=26,66,14,.5^at=.4 gus.keep.fear@30 | And then it goes very fast. Baz shoots, who is Pip. Gus saves it, who was Gus. ~a160
 cu=gus | gus.cheer.joy | gus"I'm big! (.3) Look at my hands! They're green!" ~a160
 v14 | baz.scared.quiver@-20 b86@4,46*1.4 til.hands.jaw@24 | So now the goalkeeper is stuck in the striker. gus"I don't want to go near the goal!" (.3) That's normal. But he's nine metres in front of it.
 59 | bog.up.shout@-20 n81.hold.smile@14 b86@34,46*1.4^roll=16,1 | The ball rolls off the pitch. The ball boy picks it up. He throws it to the coach. ~a160 And there it goes again.
@@ -29,7 +29,7 @@ cu=bog | bog.wave.joy | bog"Mum! Look! I've got a moustache!" ~a73
 49 | n49.book.dizzy@-18 gus.sit.smile@18 | The doctor listens to somebody's heart. n49"It's beating very fast." gus"It's not mine." ~a113
 # 4
 v1 wide | baz.walk.fear@-40^to=-10 pip.walk.smug@-20^to=20 gus.run.joy@20^to=44 | It's nil-two. Nobody knows which way to run. Half of our team is in the other team. ~c49 One of them has gone home with the wrong wife.
-3 | n104.stand.dizzy@-20 ref.stand.dizzy@16 | Even the referee has touched it. He's a full-back now. He showed himself a yellow card, and then he argued with it. ~c50
+v12 | n104.stand.dizzy@-20 ref.stand.dizzy@16 | Even the referee has touched it. He's a full-back now. He showed himself a yellow card, and then he argued with it. ~c50
 # 13
 v14 | n9@-40*24^to=6,50,1.8 b86@14,46*1.4 | And then a dog runs onto the pitch. ~a161 There's always a dog. It's got the ball. It's having a lovely time.
 as=6,50,70 | n9@6*24 n81.run.shout@50^to=30 | n81"NO! Bad dog! Don't touch..." ~a160 (.5) ~a161
@@ -37,7 +37,7 @@ cu=n81 | n81.stand.sparkle@30 | The ball boy sits down in the grass. He looks ve
 cu=n9 | n9@6 | And the dog stands up straight. (.5) It looks at the pitch. It looks at the board. ~c44
 # 2
 59 | n9@-10*30 p464@14,50*34 | And it begins to point. ~a161 (.4) ~a161 (.3) Everybody understands. For the first time in nineteen years, everybody understands what the coach wants.
-3 wide | pip.run.grit@-44^to=0 baz.run.grit@-54^to=-14 gus.run.grit@-60^to=-30 b86@10,46*1.2^roll=40,2.4 | They pass! They move! They run when he barks, and they sit when he sits! ~a136 ~a161
+v12 wide | pip.run.grit@-44^to=0 baz.run.grit@-54^to=-14 gus.run.grit@-60^to=-30 b86@10,46*1.2^roll=40,2.4 | They pass! They move! They run when he barks, and they sit when he sits! ~a136 ~a161
 v2 | baz.kick.joy@-22 b86@-8,46*1.4^fly=28,68,14,.5^at=.3^trail f22@20,90^at=.6 | {{GOAL!}}:g One-two! Two-two! ~a16 Three-two!
 # 9
 v5 wide | pip.up.joy@-24 baz.up.joy@0 gus.up.joy@24 n9@44*24 f22@0,110 | It's the best second half that this club has ever played! ~a161 And nobody had to eat a single plate of tactics.
