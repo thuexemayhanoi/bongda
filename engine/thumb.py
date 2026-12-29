@@ -32,6 +32,10 @@ def frames(r):
     # two backs, two numbers, the whole ground in front of them
     F.append(dict(base, cam=((0, -5.6, 1.6), (0, 0, 1.22), 1640, 2.6), ball=(0, 0.6, 0.2), o=big,
                   men=[man(0, a, -1.05, 0, math.pi / 2, emo="focus", move="hands_on_hips", t=0.8), man(1, b, 1.05, 0, math.pi / 2, emo="focus", move="hands_on_hips", t=0.8)]))
+    if isinstance(r.y, films.Film):  # the strip with the two names is wide: heads stay under it
+        for f, up, zoom in zip(F, (0.25, 0.17, 0.15), (0.96, 0.96, 0.96)):
+            eye, to, size, z = f["cam"]
+            f["cam"] = (eye, (*to[:2], to[2] + up), size * zoom, z)
     return F
 
 
