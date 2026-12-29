@@ -110,6 +110,7 @@ Máy dựng hoạt động thế nào:
 | `data/laws.json` | 44 luật: năm áp dụng, thẻ hiển thị, câu bình luận, nguồn |
 | `data/road.json` | Đường vào chung kết và các lần gặp trước ở World Cup. Tạo bằng `scripts/build_road.py` |
 | `data/world_cup_finals.xlsx` | Bảng tổng hợp: 23 trận, bàn thắng, thẻ, đội hình, luân lưu, áo, sân, 1.068 trận World Cup, nguồn. Tạo bằng `scripts/build_workbook.py` |
+| `data/next_matches.xlsx` | Matrix 100 phim dài sắp làm: Cúp C1, Euro, giải Anh. Tiêu đề, thứ tự đăng, dữ kiện, từng bàn thắng, mức kiểm chứng, sân cần vẽ. Sửa trực tiếp file này, điền cột Trạng thái khi làm. Trận ghi CHƯA ĐỦ NGUỒN thì tra thêm trước khi dựng |
 | `matches/<năm>/` | Kịch bản từng trận: `script.md` để xem có giờ, `read.txt` chỉ có lời đọc, `script.json` để máy thu giọng và dựng hình |
 | `matches/FILMS.md` | Link tải 23 phim đã xong |
 | `data/voices.json` | Giọng đang dùng, 11 giọng Anh để chọn, giọng khán giả |

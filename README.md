@@ -4,7 +4,7 @@ Bộ dựng phim bóng đá người que, tái hiện các trận tranh chức v
 
 Ý tưởng, luật giọng đọc và quy trình: xem [AGENTS.md](AGENTS.md). Điểm chất lượng: xem [qa/QA_REPORT.md](qa/QA_REPORT.md).
 
-Kịch bản và tiêu đề 23 trận: [matches/README.md](matches/README.md). Bảng dữ liệu Excel: [data/world_cup_finals.xlsx](data/world_cup_finals.xlsx).
+Kịch bản và tiêu đề 23 trận: [matches/README.md](matches/README.md). Bảng dữ liệu Excel: [data/world_cup_finals.xlsx](data/world_cup_finals.xlsx). Matrix 100 phim tiếp theo (Cúp C1, Euro, giải Anh): [data/next_matches.xlsx](data/next_matches.xlsx).
 
 ![23 sân đấu](qa/sheets/stadiums_air.jpg)
 
