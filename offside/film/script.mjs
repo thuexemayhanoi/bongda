@@ -9,7 +9,7 @@ const COL = 'r R b B y Y g G w W k K n N o O p P i I s S t T c C l L e E m M'.sp
 export function idOf(a) { if (WHO[a]) return WHO[a]; if (a === 'ball') return 'ball'; const m = /^([npdbtacfgx])(\d+)$/.exec(a); return m ? KIND[m[1]] + '-' + m[2].padStart(3, '0') : null; }
 const num = (v, w) => { if (v === undefined || v === '' || !isFinite(+v)) throw Error('number? ' + w); return +v; };
 const WORN = ['top', 'bot', 'so', 'sl', 'sl2', 'sh', 'n', 'hat', 'gl', 'on', 'belt']; // other clothes on the same person: .W53 those of FNV-053, .w(top:shirt,r,w_n:7) these
-export function dress(spec, other, all) { const t = s => s.split('|')[0].trim().split(/\s+/), k = v => v.split(':')[0], O = t(other).filter(v => WORN.includes(k(v))), has = new Set(O.map(k)); return [...t(spec).filter(v => !(all ? WORN.includes(k(v)) || k(v) === 'in' : has.has(k(v)))), ...O].join(' '); }
+export function dress(spec, other, all) { const t = s => s.split('|')[0].trim().split(/\s+/), k = v => v.split(':')[0], O = t(other).filter(v => WORN.includes(k(v))), has = new Set(O.map(k)); return [...t(spec).filter(v => !(all ? WORN.includes(k(v)) || k(v) === 'in' : has.has(k(v)) || k(v) === 'in' && /(^|\s)in:(\s|$)/.test(other))), ...O].join(' '); }
 function actor(tok) { // pip.run.joy:2@-20,50*1.2^to=30^at=1
   const m = /^("[^"]*"|law"[^"]*"|[a-z]+\d*)(:[a-z0-9]+)?((?:\.(?:w?\([^)]*\)|[A-Za-z_0-9\-]+))*)(@-?[\d.]+(?:,-?[\d.]+)?)?(\*[\d.]+)?((?:\^[a-z]+(?:=[-\d.,]+)?)*)$/.exec(tok); if (!m) throw Error('cannot read "' + tok + '"');
   const [, who, key = '', mods, at, size, attrs] = m, o = { key: who + key }; let words = (mods || '').match(/w?\([^)]*\)|[A-Za-z_0-9\-]+/g) || [];

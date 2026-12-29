@@ -53,7 +53,7 @@ pin: câu hỏi ghim
 - Ai: `pip til gus baz bog ref nan ger`, `n77` (`FNV-077`), `p` `d` đồ vật, `b` hoặc `ball` quả bóng, `x1` món riêng trong `film/extra.js`. Người thứ hai cùng loại viết `gus:1`.
 - Dáng: stand hips wave cheer hold both show point up fold back shy run run2 kick sit keep bow think carry salute shrug scared walk wide book drive lie hands. Tự đặt khớp: `(r_60_lL_-10_10)`.
 - Mặt: focus calm smile joy shout fear sad cry angry pain blush doubt smug blank sparkle dizzy sleepy jaw grit quiver love.
-- Đồ mặc: `.T5` trang phục `FTP-005`, `.W53` đồ của `FNV-053`, `.w(top:shirt,b,w_n:10)` tự đặt.
+- Đồ mặc: `.T5` trang phục `FTP-005`, `.W53` đồ của `FNV-053`, `.w(top:shirt,b,w_n:10)` tự đặt, `.w(in:)` bỏ món đang cầm.
 - Cỡ: người và nhóm người ghép từ module là số nhân (`*.6`). Con vật và đồ vật ghi từ 4 trở lên là chiều cao.
 - Chuyển động: `^to=x,y,giây`, `^fly=x,caođỉnh,yđáp,giây^spin=.5`, `^drop`, `^pop`, `^at=.4` là bắt đầu lúc 40% câu.
 - Người ở lại cho tới khi đổi cảnh. `-pip` bỏ một người, `!` bỏ hết.
