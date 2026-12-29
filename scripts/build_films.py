@@ -340,6 +340,7 @@ def main(only):
         a, c = [t["code"] for t in T]; got = f"{mt.score[a]}-{mt.score[c]}"
         if want != got: print("SCORE", k, want, got); bad += 1
         if only and k[:3] not in only: continue
+        if d.get("done") and os.path.exists(f"{ROOT}/matches/{k}/script.json"): continue  # this film is made: its words never change again
         json.dump(s, open(f"{ROOT}/matches/{k}/script.json", "w", encoding="utf8"), ensure_ascii=False, indent=1); open(f"{ROOT}/matches/{k}/script.md", "w", encoding="utf8").write(B.markdown(s)); open(f"{ROOT}/matches/{k}/read.txt", "w", encoding="utf8").write("\n".join(l["text"] for l in s["lines"]) + "\n")
         L = s["lines"]; talk = sum(l["end"] - l["start"] for l in L); sim = sum(l["basis"] == "simulated" for l in L)
         real = sum(e["type"] not in ("law", "background") for e in s["events"]); P_ = [(l["text"], q) for l in L for q in check_script.problems(l["text"])]

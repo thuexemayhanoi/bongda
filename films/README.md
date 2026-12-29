@@ -33,6 +33,13 @@ Sau đó là diễn biến có thật: `@54 goal LIV Gerrard (Riise)`, các lo�
 - `~ s ...` hoặc `~ m ...` là chuyện bên lề có thật, máy tự xếp vào chỗ trống; `~48 m ...` là đúng phút đó.
 - `: pre`, `: ht`, `: ft`, `: end`, `: last` là trước trận, giờ nghỉ, hết giờ, sau trận, câu cuối.
 - `slow 2 90 95 22` là từ phút 90 đến 95 của hiệp 2, mỗi phút trận dài 22 giây phim thay vì 10, để kể kịp khi bàn thắng dồn dập. `bias 0-1.5` là số bàn một đội còn thiếu cho mục tiêu của mình (trận quyết định ngôi vô địch), để lời bình không khen nhầm đội.
+- `V ...` ngay dưới dòng `@`: **ai có mặt trong tình huống, bắt buộc**, để hình không phải đoán từ lời bình.
+  - Cú sút (`save chance woodwork clearance block disallowed free kick`): `V Người sút (Người chuyền) < Người cản`, thêm `| head`, `| foot`, `| bicycle` khi câu chữ dễ hiểu nhầm.
+  - Lỗi (`penalty appeal collision`): `V Người bị phạm lỗi < Người phạm lỗi | cách`, cách là `trip slide hold hand`, thêm `wait` (trọng tài chờ trợ lý), `screen` (xem VAR rồi mới cho), `point` (chỉ còn chỉ tay vào chấm, lỗi đã xảy ra từ trước), `other` (thổi ngược lại).
+  - Đau, chuột rút (`injury`): `V Tên`, không ai đốn anh ta.
+  - `V screen` dưới `@.. story`: trọng tài dừng trận, đi xem màn hình.
+  - Từ lúc cho phạt đền tới lúc sút không ai đá bóng, máy cũng không chèn lời bình.
+- `done yes` khi phim đã dựng: máy không viết lại `script.json` của phim đó nữa. Kho câu dùng chung cho mọi phim, nên sửa một phim là lời tự động của các phim sau đổi theo.
 - `change Câu cũ. => Câu mới.` đổi đúng một câu máy viết trong phim đó (khi giọng đọc làm máy nghe ra tên giọng, hay câu dở), câu mới không dài hơn câu cũ, các câu khác giữ nguyên.
 - `skip 44 Tên` bỏ một cú sút có trong biên bản, `skip 44 all` bỏ cả phút đó.
 - `pen MIL Serginho 27 over | ...` là từng quả luân lưu.

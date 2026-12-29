@@ -700,9 +700,11 @@ class Reel:
         if c == "rest":
             nm = q.get("at", 0)
             i = next((i for i, p in enumerate(m.per) if p["end"] >= nm), 0)
-            o["board"] = ["HALF-TIME" if i == 0 else "FULL TIME, 90 MINUTES" if i == 1 else "EXTRA TIME", *s.score(v)]
+            kicks = m.film and getattr(m, "pens", None) and v > m.pens[0]["e"]["t"]  # between two kicks the row of kicks stays, and no board
+            if not kicks:
+                o["board"] = ["HALF-TIME" if i == 0 else "FULL TIME, 90 MINUTES" if i == 1 else "AFTER EXTRA TIME" if m.film and i == len(m.per) - 1 else "EXTRA TIME", *s.score(v)]
             o.pop("hud", None)
-        if getattr(m, "pens", None) and v > m.per[-1]["end"] + 0.2 and c not in ("rest",):
+        if getattr(m, "pens", None) and v > m.per[-1]["end"] + 0.2 and (c not in ("rest",) or kicks):
             K = [[], []]
             for a in m.pens:
                 if a["e"]["t"] + 0.6 <= v:

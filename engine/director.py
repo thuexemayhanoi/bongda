@@ -470,7 +470,7 @@ class Match:
                     dd = float(np.linalg.norm(np.array(c["p"]) - q))
                     sp = 9.5 if c.get("high") else 16 if not c.get("parry") else 20
                     arrive = c["t0"] if MOVES[c["skill"]].bi is not None and c["skill"] in TOUCH else c["tc"] if c["skill"] in ("header", "volley", "half_volley", "slide_finish", "diving_header") or i == len(C) - 1 and len(C) > 1 and C[i - 1]["k"] != c["k"] and c["skill"] in KICKS else c["t0"] - 0.1
-                    t = arrive - max(0.55, dd / sp) - (0.35 if c.get("parry") else 0)
+                    t = arrive - max(0.55, dd / sp) - ((0.95 if s.film else 0.35) if c.get("parry") else 0)
         return fl
 
     # ---------- one period
@@ -550,6 +550,11 @@ class Match:
         for A in s.acts:
             if A and A[-1].t1 > t:
                 A[-1].t1 = t
+
+    def forget(s, t):
+        "a kick that was planned for later is not taken any more: something else happens now"
+        while len(s.seg) > 1 and s.seg[-1]["t0"] > t:
+            s.seg.pop()
 
     def leave(s, tc):
         s.seg[-1]["t1"] = min(s.seg[-1]["t1"], tc)
@@ -988,6 +993,10 @@ class Match:
         gk = (1 - side) * 11
         own = bool(e.get("own_goal"))
         shooter = C[-1]["k"]
+        if s.film:
+            s.forget(t)
+            if x["dead"]:
+                s.assign = {}
         s.leave(t)
         mates = [k for k in s.up(t) if k // 11 == side and k % 11]
         foes = [k for k in s.up(t) if k // 11 != side and k % 11]
@@ -1156,7 +1165,12 @@ class Match:
                 s.add("fly", tc, tm, p=(*b, 0.9), high=0.2)
                 s.add("fly", tm, arrive, high=0.5)
                 sd = "R" if (b[1] - s.pos[gk][1]) * w < 0 else "L"
-                s.do(gk, tm - 0.46, "gk_dive_low", math.pi if w > 0 else 0.0, sd)
+                dive = lambda q: s.do(gk, tm - 0.46, "gk_dive_low", math.pi if w > 0 else 0.0, sd)
+                if s.film:  # he waits on his line until the ball is struck
+                    s.todo.append((tm - 0.46, dive))
+                    s.todo.sort(key=lambda q: q[0])
+                else:
+                    dive(t)
             else:
                 s.add("fly", tc, arrive, high=hi, curl=0.6 if hi else 0.0)
             s.add("hold", arrive, nxt["tc"], k=nxt["k"]) if nxt["skill"] in TOUCH else None
@@ -1171,7 +1185,9 @@ class Match:
         right_way = out in ("save",) or "right way" in low or "fingertips" in low or "hand to it" in low or s.r.random() < 0.7
         if x["dead"] == "penalty" and re.search(r"wrong way|other way|as \w+ dives", low):
             right_way = False
-        if "empty net" in low or "open goal" in low or out in ("cleared",) or s.busy_act(gk, t):
+        if s.film and out == "save":
+            pass  # whatever he was doing, he gets there
+        elif "empty net" in low or "open goal" in low or out in ("cleared",) or s.busy_act(gk, t):
             return
         face = math.pi if w > 0 else 0.0
         sign = np.sign(dy) or 1
@@ -1364,6 +1380,7 @@ class Match:
         w = s.way(side * 11)
         todo = []
         turn = lambda k, o: math.atan2(*(s.pos[o] - s.pos[k])[::-1])
+        s.forget(t)
         if hurt is None or "point" in act:  # nothing happens to anybody: the game has been stopped
             p = np.clip(s.b[:2], (-40, -24), (40, 24)) if hurt is None else s.spot(side, GX - 15, 3.0)
             s.settle(t, p, side * 11 + 5 if hurt is None else hurt)
