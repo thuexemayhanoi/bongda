@@ -59,9 +59,9 @@ Only the time and the words. Who reads a line, and whether the play in it is sim
 `03:33` Ronaldo goes looking for contact and finds only Miranda and the turf.  
 `03:37` Atletico are happy to sit and wait. It takes patience to break that down.  
 `03:44` Atletico are leaving a lot of room when they lose it. That is a risk.  
-`03:52` Costa puts his hand up. No. It is the same muscle. Nine minutes, and it is over.  
+`03:52` Diego Costa puts his hand up. No. It is the same muscle. Nine minutes, and it is over.  
 `03:57` They gambled, and they have lost one change already. Remember that when it gets late.  
-`04:03` Fresh legs for Atletico. Diego Costa goes off, and Adrian is on.  
+`04:04` Fresh legs for Atletico. Diego Costa goes off, and Adrian is on.  
 `04:12` Courtois does not even belong to Atletico. He belongs to Chelsea. They have only borrowed him.  
 `04:20` Adrian has tried the outside. I think he will try the inside next.  
 `04:28` Adrian gives it to Raul Garcia. Right foot, from outside the box!  
