@@ -345,6 +345,10 @@ def set_match(f):
     a, b = sorted(w)
     n = f["shirt_numbers"]
     set_teams({**f["kits"][w[a]], "numbers": n}, {**f["kits"][w[b]], "numbers": n}, year=f["year"])
+    far = lambda h: min(dist(rgb(h), TEAM[k]["sh"]) for k in "AB")
+    if hasattr(f["year"], "key") and min(dist(TEAM["R"]["sh"], TEAM[k]["sh"]) for k in "AB") < 0.45:  # films: a referee in black next to a team in dark blue
+        h = max(["#22222a", "#f2d21b", "#ff7ab0", "#46c7d6", "#f07c1e"], key=lambda h: min(far(h), dist(rgb(h), (0.2, 0.55, 0.25)), *(dist(rgb(h), TEAM[k]["sh"]) + 0.3 for k in ("KA", "KB"))))
+        TEAM["R"] = kit(dict(shirt=h, shorts="#22222a", socks="#22222a", numbers=False))
     NAMES = (a.upper(), b.upper())
     BALL = f["ball"]
     g, h = f.get("ground", f["year"]), f["home"] if "home" in f else f["country"]  # a name such as "anfield": a film of films/*.txt
