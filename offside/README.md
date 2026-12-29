@@ -2,7 +2,7 @@
 
 Series tiếng Anh mới của kênh: phép thuật, giả tưởng, luật kỳ lạ, tư duy ngược. Chuyện xảy ra ở thị trấn hư cấu Offside, nơi luật bóng đá là luật đời sống. **Phim nào cũng phải có quả bóng.**
 
-Trạng thái ngày 29/12/2026: **đã dựng đủ 2.189 món tài sản, món nào cũng từ 7 điểm** (`qa/QA.md`, có bảng ảnh để xem). **Lô 1 xong: 50 Shorts S01 đến S50**, khung dọc, 2:30 đến 2:46. Kịch bản, phụ đề, thumbnail và SEO của từng phim ở `shorts/Sxx/`, danh sách ở `shorts/README.md`. File MP4 gửi thẳng cho chủ kênh, không để trong repo. Tiếp theo là lô 2: 50 phim dài L01 đến L50. Đăng YouTube thì chờ chủ kênh bảo.
+Trạng thái ngày 29/12/2026: **đã dựng đủ 2.189 món tài sản, món nào cũng từ 7 điểm** (`qa/QA.md`, có bảng ảnh để xem). **Xong 50 phim dài L01 đến L50**, đã lên kênh và hẹn giờ 23/1 đến 17/2/2027, link ở `offside/films/youtube.json`, thumbnail riêng gắn sau vì YouTube giới hạn số lần mỗi ngày. **Lô 1 xong: 50 Shorts S01 đến S50**, khung dọc, 2:30 đến 2:46. Kịch bản, phụ đề, thumbnail và SEO của từng phim ở `shorts/Sxx/`, danh sách ở `shorts/README.md`. File MP4 gửi thẳng cho chủ kênh, không để trong repo. Tiếp theo là lô 2: 50 phim dài L01 đến L50. Đăng YouTube thì chờ chủ kênh bảo.
 
 | Đường dẫn | Nội dung |
 |---|---|
