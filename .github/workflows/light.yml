@@ -53,4 +53,4 @@ jobs:
           mb = os.path.getsize('light.mp4') / 1048576; print(mb, q('video.mp4'), q('light.mp4'), $K)
           assert mb < 498 and abs(q('video.mp4') - q('light.mp4')) < 0.2"
       - uses: actions/upload-artifact@v4
-        with: { name: "light-${{ matrix.key }}", path: light.mp4, retention-days: 30, compression-level: 0 }
+        with: { name: "light-${{ matrix.key }}", path: "light.mp4\ncaptions.srt", retention-days: 30, compression-level: 0 }
