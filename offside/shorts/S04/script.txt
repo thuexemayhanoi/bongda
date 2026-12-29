@@ -1,0 +1,51 @@
+id: S04
+title: In This Town, Babies Are Named After the Score 👶⚽ Funny Football Cartoon
+alt: 19 Children in This Class Are Called Nil-Nil / His Name Is Abandoned Due to Rain
+thumb: HELLO,/NIL-NIL!
+hook: MEET BABY/NIL-NIL!
+rule: YOUR NAME IS THE SCORE
+poster: 1 | n3.cheer.smile@6,48*1.1 n1.hands.jaw@-32,54
+desc: In Offside a baby gets the score of the match on the day it is born. One class has nineteen children called Nil-Nil. And one boy at the back has the worst name in town, until he finds out it is the best one.
+tags: funny names, football score, own goal, funny school story, football comedy, baby names funny, weird laws
+pin: What was the score on the day you were born? That's your name now. 👶⚽
+---
+# 10
+2 mid | n4.hold.smile@-18 n5.cry@14,58 p1@14,48*30^f | This baby was born on a Saturday. ~a1 And on Saturday, the match ended four-one.
+as=6,50,62 | n4.point.joy "FOUR-ONE".y@14,104^drop | So this is Four-One. Hello, Four-One. ~a73
+# 1
+5 | law"YOUR_NAME_IS/THE_SCORE":1 n97.stand.smile@-22 n114.stand.smile@24 | In Offside, football is the law. The day you are born, somebody checks the score. That's your name, forever.
+auto | n35.wave.joy@4,46 "PENNY".c.no@4,100^at=.75 | Four-One has a sister. She was born during a shoot-out. Her name is Three-All, Five-Four on Penalties. At home they call her Penny.
+# 25
+1 | n1.book.focus@-24 n2.stand.calm@14,47 n35.stand.smile@34,46 p2@-38,82*14^f | Monday morning. School. The teacher opens the big book. n1"Two-Two?" n35"Here!"
+auto | n1.book.doubt n35.stand.blank -p2 | n1"Three-Two After Extra Time?"
+auto | n116.run.quiver@48^to=20 -n35 -n2 | n116"Here, miss! Sorry I'm late!" ~c47
+cu=n1+ | n1.book.fear | The teacher takes a deep breath. ~a85 She knows what is coming. n1"Nil-Nil?"
+1 wide! | n1.scared.jaw@-34 n3:1.cheer.shout@4,56 n3:2.cheer.shout@34,48 | And nineteen children jump up at the same time. ~a2 {{HERE!!!}}:y
+auto | n3:1.stand.smile n3:2.stand.smile n1.hips.sleepy -n3:2 | Nineteen of them! It was a very, very boring winter.
+# 13
+4 | n53.up.shout@-28 n3.run.smile@50^to=16 | If you shout Nil-Nil in the playground, nineteen heads turn around. Then nineteen children come. ~c29
+2 | n4.hold.focus@-20 n3.stand.quiver@16 p465@0,84*12 | If the nurse calls Nil-Nil for one small injection... well. Somebody gets it. It's never the right one.
+v26 | n114.walk.smile@-40^to=-6 n116.walk.blank@-54^to=-24 p6@-24,56*12 | Nil-Nil number seven went home with the wrong family last Tuesday. Nobody noticed. He likes it there. They have a dog.
+# 11
+1 | n2.sit.sad@6,46 n1.stand.calm@-30,58 | And then there is the boy at the back. (.3) On the day he was born, it rained. A lot.
+s6 | n10.stand.pain@-24 n115.stand.pain@24 b43@0,48*1.6^float f15@0,48 | After twelve minutes the ball began to swim. So they stopped the match.
+cu=n2 | ! n2.stand.sad@0,46 "ABANDONED/DUE_TO/RAIN".b@0,94*1.2 | So that is his name. n2"Abandoned Due to Rain."
+v52 | n1.book.calm@-22 n2.hold.sad@16,46 p6@28,46*20 | His school bag needs three lines. When his mother calls him for dinner, the dinner is cold before she finishes. ~a185
+v58 | n3.hold.joy@12 n2.stand.sad@-32,46 b43@-20,46*1.1 | Everybody in this town keeps the ball from their own match. The other children have dry ones. His still makes a noise when you put it down. ~a139
+94 | n2.hands.quiver@-20,46 ref.fold.calm@20 | So he goes to see the referee. n2"Please. I want a new name." ref"Only if they play the match again."
+auto | n2.think.doubt "TEAM_A:_RETIRED".r@0,122^at=.35 "GOALKEEPER:_BAKER".y@0,109^at=.6 | It was nine years ago. Both teams have retired. One goalkeeper is a baker now.
+# 3
+v58 | n2.sit.sad@-22,46 n3.stand.angry@16 p109@16,86*18^at=.4 | So he sits down and watches the Nil-Nils. One birthday, and nineteen of them want to blow out the candles.
+auto | n3.point.shout p7@-6,92*12^at=.2 | They fight about every letter, every sandwich and every pair of shoes. The tooth fairy came once, saw the list, and went home. ~c47
+cu=n2+ | n2.think.doubt -p109 -p7 | And slowly, he starts to think. Nobody ever took his injection. Nobody ever wore his coat. Nobody ever ate his cake.
+cu=n2 | n2.up.smug f9@0,102 | If somebody shouts Abandoned Due to Rain, only one person in the whole world turns around. ~c40
+# 9
+4 | n2.cheer.joy@-14,46 b43@8,46*1.2 n3.stand.jaw@28 p3@-14,92*16 | So he writes it on his bag again. Bigger. He's not one of nineteen. He is the only one. The one and only!
+# 5
+v1 wide | n10.stand.focus@-20 n115.stand.focus@20 | Then comes Friday night. Big match. Two babies on the way. And in the twelfth minute... ~a193 a drop.
+v59 low=n2 | n2.stand.fear@0,48 | n2"No. No, no, no, no."
+# 11
+2 | n4.hold.joy@0 n5:1.cry@-22,58 n5:2.cry@22,58 p1:1@-22,48*28^f p1:2@22,48*28^f | n4"Twins! This is Abandoned Due to Rain. And this is Abandoned Due to Rain." ~a1
+# 10
+v24 | n2.hold.smile@0,47 p4:1@-20,56*30 p4:2@20,56*30 n5:1.smile@-20,46 n5:2.smile@20,46 | But the boy brings two umbrellas. One for each. n2"Don't worry. You get used to it."
+5 mid | ger.smile.feet@14*1.5 n2.wave.smile@-14,46 | So go and look it up. What was the score on the day that you were born? That's your name now.

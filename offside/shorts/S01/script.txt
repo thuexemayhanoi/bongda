@@ -1,0 +1,53 @@
+id: S01
+title: In This Town, You Pay for Everything with Goals 🥖⚽ Funny Football Cartoon
+thumb: BREAD/= 1 GOAL
+hook: BREAD COSTS/ONE GOAL?!
+rule: GOALS ARE MONEY
+poster: 45 | n41.hips.smug@-20 pip.shrug.quiver@20 p93@0,62*17^rot=-14
+desc: In the town of Offside there is no money, only goals. Bread costs one goal, rent costs thirty, and Pip has never scored in his life. Even worse, the bank also counts own goals. Then the richest person in town walks in, and it is the last one anybody expects.
+tags: football comedy, funny football cartoon, stickman football, stickman animation, soccer comedy, funny soccer animation, goalkeeper joke, own goal, strange rules, animated short story, football story, what if football
+pin: What would you buy with one goal? 🥖⚽
+---
+# 26
+45 mid | n41.hips.smile@-20 pip.shrug.quiver@20 p93@0,66*16^float | In this town, a loaf of bread costs one goal.
+cu=pip | pip.(aL_40_-10_aR_-40_10).blank | Pip checks his pockets. ~c45 Pip has zero goals.
+auto | pip.shrug.doubt n41.fold.smug | Not zero dollars. Zero goals. That is worse. You can borrow a dollar.
+# 1
+5 wide | law"GOALS_ARE/MONEY":1 pip.walk.smile@-34^to=2 n46.walk@50,54^to=24 ger.joy@14,46^hop | This is Offside, where football is the law. ~a33 There is no money here. Only goals.
+45 | ! p92@0,74*1.2 n41.point.smile@-28 "SANDWICH_1".y@26,120^at=.12 "SOFA_6".c@26,104^at=.3 "RENT_30".r@26,88^at=.55 | A sandwich is one goal. A sofa is six. Rent is thirty goals a month, and the landlord does not accept crossbars.
+5 mid | baz.cheer.smug@-16 pip.stand.doubt@20 f17@-16,104^at=.6 | Last week, Baz scored a hat trick. ~c40 So Baz bought a hat. And a trick.
+# 3
+37 | pip.walk.fear@-40^to=-20 n42.both.smile@12 p91@44 | And Pip? Nine years of football. Not one goal. He once missed a goal that was lying on the floor. So Pip goes to the bank and asks for a loan.
+as=8,50,64 | n42.book.focus | The lady at the bank counts for a long time. ~a26 (.7) A very long time. Then she looks at him over her glasses.
+cu=pip+ | n42.hips.calm pip.stand.fear | n42"You have minus fourteen, dear." pip"Minus?!"
+as=0,50,76! | n42.hold.calm p94@-3,84*20^pop pip.hands.jaw | n42"Own goals. We count those too." {{-14!}}:r
+# 8
+3 | ! pip.keep.pain@-8 ball@30,58^fly=-8,84,8,.4 | Fourteen own goals. Pip remembers every one. One went in off his face. ~c35
+48 | n47.hands.jaw@-22 n48.hands.jaw@22 pip.kick.fear@0,46 | One was at a wedding. He was not invited to the wedding.
+37 | n42.up.shout@28 pip.M50@-14 "-15".r.no@28,112*2^at=.7 | And on the way out he sneezes, ~a20 kicks a ball by accident, and now it's minus fifteen.
+30 | n43.point.angry@22 pip.sit.sad@-20 p97@0,84*32^pop^at=.5 | At home, the landlord is waiting. n43"Thirty goals. Today!"
+auto | pip.show.quiver n43.fold.doubt | pip"I can offer you... one very nice pass." n43"Passes are just goals for other people."
+cu=pip- | pip.stand.cry p96@15,58*15^pop | So Pip packs his things. That is one sock, and an empty wallet. ~c38
+# 13
+5 wide | pip.walk.sad@-30^to=-14 n46.hands.jaw@24,56 n31.hands.jaw@40,54 | And then the whole street goes quiet.
+45 | n41.hands.jaw@-26 gus.hold.calm@14^in=80 p93:1@6,64*14 p93:2@14,70*14 p93:3@22,76*14 p93:4@16,82*14 | Somebody walks into the bakery and buys everything. ~c40 Every loaf. He doesn't even look at the price.
+cu=gus+ | gus.wave.quiver | It's Gus. Gus, the goalkeeper. Gus, who has never scored a goal, because he is scared of the other half of the pitch.
+auto | -p93:1 -p93:2 -p93:3 -p93:4 pip.hands.jaw@-14^in=-60 gus.shrug.fear@18 | pip"Gus! How are you rich?!" gus"I don't know! I just stand there!"
+# 24
+37 | n42.up.smug@-18 gus.shy.blush@16 pip.think.doubt@38 | So the lady at the bank explains it, very slowly. What does a goalkeeper make? (.4) Saves.
+auto! | n42.cheer.joy f9@-18,106 pip.hands.jaw gus.both.blank | And what is a save? (.5) {{SAVINGS!}}:y ~a27 It goes straight into his savings account.
+3 | ! gus.scared.fear@0 ball:1@-40,60^fly=-8,82,14,.5 ball:2@40,64^fly=8,80,20,.5^at=.45 ball:3@-30,90^fly=0,70,10,.5^at=.7 | And Gus is so afraid of the ball that he has been hiding behind his own hands for eleven years. ~c35
+38 wide | gus.stand.blush@-22 n42.show.joy@20 b14:1@0,60*1.4 b14:2@8,72*1.4 b14:3@-6,84*1.4 f25@0,90 | Nine thousand saves. With interest. ~a26 The bank had to build a second vault. The vault is also called Gus.
+# 1
+30 | gus.show.smile@-18 n43.cheer.cry@20 pip.stand.sparkle@0,56 | That night, Gus pays Pip's rent. The landlord cries. He buys the baker a second bakery, just to be polite.
+19 | pip.kick.focus@-30 gus.keep.fear@26 ball@-22^fly=26,72,20,.6^trail^at=.45 | And Pip gets a job. He shoots at Gus, one hundred times a day.
+auto | pip.kick.grit ball@-22,50^fly=24,64,8,.35^at=.1 "+1".g.no@30,104*1.6^at=.35 "+1":2.g.no@38,114*1.6^at=.55 "+1":3.g.no@26,122*1.6^at=.72 | Ninety go over the fence. Ten hit Gus. Save. ~a40 Save. ~a40 Save. ~a40
+cu=pip | -"+1" -"+1":2 -"+1":3 pip.hips.smug | So the worst striker in town turns out to be the best thing that ever happened to the economy.
+# 7
+19 as=0,50,96! | pip.(lL_60_-20_lR_30_10_r_-70_hy_16).jaw@-24 gus.stand.calm@30,56 ball@-10,54^fly=0,92,30,.8^at=.35 | Then, on Friday, Pip slips. ~c36 The ball hits a lamp post, a window, and a very surprised pigeon...
+auto! | pip.cheer.jaw gus.cheer.jaw ball@0,60^fly=26,56,10,.4 f22@0,80 | and goes in. {{GOAL!}}:g ~a16 The first goal of his life!
+# 2
+45 | pip.run.joy@-46^to=-14 n41.stand.calm@20 | He runs to the bakery. He slams his goal on the counter. ~c31 pip"One bread, please!"
+cu=n41 | n41.shrug.smug | n41"That is two goals now."
+auto! | pip.hands.jaw n41.point.calm "BREAD_2".r@3,108^drop | pip"Two?! Why?!" n41"Inflation." ~a26
+5 mid | pip.sit.blank@-14 ger.joy.feet@16*1.6 p93@2,42*14 | So be honest. If you had one single goal in your pocket... what would you buy?

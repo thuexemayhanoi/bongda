@@ -1,0 +1,130 @@
+// The director and the painter of the films. frame(second) draws one picture of 1080 x 1920 on ctx.
+import { Pen, STORE, INK, MOODS, colour, compile } from '../kit/pen.js';
+import { STANCE, pose, person } from '../kit/person.js';
+import { poseAt } from '../kit/moves.js';
+for (const [k, m] of Object.entries(MOODS)) if (!['shut', 'arc', 'tight', 'spiral', 'hearts'].includes(m[1])) MOODS[k + '~'] = [m[0], 'shut', ...m.slice(2)]; // the same face with closed eyes, for blinking
+export const W = 1080, H = 1920, FPS = 30;
+const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), ease = k => { k = cl(k); return k * k * (3 - 2 * k); }, out = k => 1 - (1 - cl(k)) ** 3, back = k => { k = cl(k); return 1 + 2.4 * (k - 1) ** 3 + 1.4 * (k - 1) ** 2; }, mx = (a, b, k) => a + (b - a) * k, R = s => { const v = Math.sin(s * 127.1) * 43758.5453; return v - Math.floor(v); };
+const RUN = [pose(STANCE.run), pose(STANCE.run2)], WALK = [pose(STANCE.walk), pose('aL -22 10 aR 24 16 lL 20 -8 lR -20 -8')], REST = { aL: [-14, 4], aR: [14, -4], lL: [-6, 0], lR: [6, 0] };
+const lerpPose = (a, b, k) => { const o = {}; for (const q of new Set([...Object.keys(a), ...Object.keys(b)])) { if (q === 'm') continue; const z = REST[q] || (q === 'sx' || q === 'sy' ? 1 : 0), A = a[q] ?? (q === 'hy' ? undefined : z), B = b[q] ?? (q === 'hy' ? undefined : z); if (q === 'hy' && (A === undefined || B === undefined)) { if (k > .5 ? B !== undefined : A !== undefined) o[q] = k > .5 ? B : A; continue; } o[q] = Array.isArray(A) ? A.map((v, i) => mx(v, B[i], k)) : mx(A, B, k); } return o; };
+const SAY = { '': '#ffffff', pip: '#8fd6ff', til: '#ffb27d', nan: '#e2b8ff', ger: '#ffe45c', gus: '#b9f06a', baz: '#ffd27a', bog: '#8df0a8', ref: '#ff9d9d' };
+const DEF = { man: .31, beast: .31, ger: .15, ball: .11, look: .14, fx: .31, thing: 1, trick: 1, sign: 1 };
+const tall = o => (o.type === 'man' ? (STORE[o.id].tall || 150) * .31 : o.type === 'thing' || o.type === 'beast' ? (STORE[o.id].cm || 60) / 3.2 : o.type === 'sign' ? 12 : 14) * (o.size ?? 1);
+const wide = o => (o.type === 'man' ? 13 * Math.max(1, (STORE[o.id].spec.split(' & ').length) * .75) : o.type === 'beast' ? (STORE[o.id].cm || 60) / 5.4 : o.type === 'thing' ? (STORE[o.id].cm || 60) / 6.4 : o.type === 'sign' ? Math.max(...o.text.split('/').map(s => s.length)) * 1.45 : 7) * (o.size ?? 1);
+export function build(plan, time, lines) {
+  const B = plan.beats, T = time.beats, end = time.end; let last = null;
+  B.forEach((b, i) => { b.t0 = T[i].t0; b.t1 = T[i].t1; b.d = b.t1 - b.t0; b.words = T[i].words; b.segs = T[i].segs; b.items = T[i].items; b.marks = {}; for (const m of b.items) if (m.kind === 'mark') b.marks[m.n] = m.t - b.t0; b.prev = b.fresh ? null : last; last = b;
+    for (const o of b.cast) { o.t = o.mark !== undefined ? (b.marks[o.mark] ?? (() => { throw Error(`line ${b.line}: no mark <${o.mark}>`); })()) : o.at.at ? (o.at.at[0] < 1 ? o.at.at[0] * b.d : o.at.at[0]) : 0; o.y ??= o.type === 'sign' ? 128 : 50; o.x ??= 0; o.size ??= 1; if ((o.type === 'thing' || o.type === 'beast') && o.size >= 4) o.size = o.size * 3.2 / (STORE[o.id].cm || 60); o.p = o.stance ? pose(STANCE[o.stance]) : pose(STANCE.stand); if (o.raw) o.p = pose(o.raw, o.p); o.old = b.prev ? b.prev.cast.find(q => q.key === o.key) : null; } });
+  B.forEach((b, i) => { b.view = lines && b.cam === 'auto' ? posterOf(b, lines) : frameOf(b, i); });
+  // captions: up to four words, never over the end of a sentence
+  const C = []; for (const b of B) { let c = null; for (const w of b.words) { const n = c ? c.w.reduce((a, q) => a + q[0].length + 1, 0) + w[0].length : 0; if (!c || c.w.length >= 4 || n > 19 || c.who !== w[3] || /[.!?,;:…]["”]?$/.test(c.w[c.w.length - 1][0]) || w[1] - c.w[c.w.length - 1][2] > .45) { c = { w: [], who: w[3] }; C.push(c); } c.w.push(w); } }
+  C.forEach((c, i) => { c.t0 = c.w[0][1] - .03; const z = c.w[c.w.length - 1][2], n = C[i + 1]; c.t1 = n ? Math.min(n.w[0][1] - .03, z + .5) : z + .7; });
+  return { plan, B, C, end, loud: time.loud };
+}
+function posterOf(b, lines) { // people as large as possible under the words
+  const L = b.cast.filter(o => !['fx', 'law', 'trick'].includes(o.type) && !o.at.bg); let a = 1e9, z = -1e9, f = 1e9, t = -1e9; for (const o of L) { a = Math.min(a, o.x - wide(o)); z = Math.max(z, o.x + wide(o)); if (o.type === 'sign') continue; f = Math.min(f, o.y); t = Math.max(t, o.y + tall(o)); }
+  const top = lines + 24, foot = 1770, k = Math.min(1010 / (z - a), (foot - top) / (t - f)), w = Math.min(112.5, W / k); return [(a + z) / 2, f, w, foot];
+}
+function frameOf(b, i) { // the part of the set that is seen: [middle x, foot line y, width]
+  const men = b.cast.filter(o => ['man', 'beast', 'ger', 'look', 'ball'].includes(o.type) && !o.at.bg), all = b.cast.filter(o => !['fx', 'law', 'trick'].includes(o.type) && !o.at.bg), on = b.on ? b.on.split(',') : null; let w, x, y;
+  const xy = o => o.at.fly ? [[o.x, o.y], [o.at.fly[0], o.at.fly[1] ?? o.y]] : o.at.to ? [[cl(o.x, -56, 56), o.y], [cl(o.at.to[0], -56, 56), o.at.to[1] ?? o.y]] : o.at.roll ? [[o.x, o.y], [o.at.roll[0], o.y]] : [[o.x, o.y]];
+  const box = L => { let a = 1e9, z = -1e9, f = 1e9, t = -1e9; for (const o of L) for (const [X, Y] of xy(o)) { a = Math.min(a, X - wide(o)); z = Math.max(z, X + wide(o)); if (o.type !== 'sign') f = Math.min(f, Y); t = Math.max(t, Y + tall(o)); } return [a, z, f === 1e9 ? 50 : f, t]; };
+  if (b.cam === 'wide' || !all.length) return [b.on && isFinite(+on[0]) ? +on[0] : 0, null, 112.5];
+  if (b.cam === 'as') return [+on[0], +on[1], +on[2]];
+  if (b.cam === 'cu') { const o = b.cast.find(q => q.key === (on ? on[0] : men[0]?.key)); if (!o) throw Error(`line ${b.line}: cu of whom?`); const h = tall(o), k = o.type === 'man' || o.type === 'beast'; w = k ? Math.max(30, Math.min(58, h * .74)) : Math.max(24, h * 2.1, wide(o) * 2.6); return [o.at.to ? o.at.to[0] : o.x, k ? o.y + h * .4 : o.y - w * .12, w]; }
+  const L = on ? b.cast.filter(o => on.includes(o.key)) : all, [a, z, f, t] = box(L); w = Math.max((z - a) / .86, (t - f) / .5 * .5625, b.cam === 'mid' ? 78 : 40) ; if (b.cam === 'auto' && !on) w *= [1, .94, 1.06, .97][i % 4]; w = Math.min(112.5, w); return [(a + z) / 2, f, w];
+}
+const rect = ([x, f, w, foot]) => { const h = w * H / W; let y = f === null ? 0 : f - h * (foot ? 1 - foot / H : .315); y = cl(y, 0, 200 - h); x = cl(x, -100 + w / 2, 100 - w / 2); return [x - w / 2, y, w, h]; };
+export class Stage {
+  constructor(ctx, film) { this.c = ctx; Object.assign(this, film); }
+  beatAt(t) { const B = this.B; let i = B.length - 1; while (i > 0 && B[i].t0 > t) i--; return i; }
+  camera(i, t) {
+    const b = this.B[i], p = t - b.t0, V = b.view, c2 = b.cam2; let v = [...V]; const q = b.prev, foc = v[1] === null ? 60 : v[1];
+    if (q && !c2.includes('=')) { const Z = this.endView(q), r = Z[2] / V[2]; if (r < 1.55 && r > .65 || c2.includes('~')) { const k = ease(p / .5); v = [mx(Z[0], V[0], k), mx(Z[1] ?? 0, V[1] ?? 0, k), mx(Z[2], V[2], k)]; if (V[1] === null && Z[1] === null) v[1] = null; else if (V[1] === null) v[1] = mx(Z[1], 63, k); else if (Z[1] === null) v[1] = mx(63, V[1], k); } }
+    v = this.drift(b, v, p); let [x, y, w, h] = rect(v); const shake = c2.includes('!') ? Math.exp(-p * 3) * 2.4 + .25 : 0, hit = b.items.filter(m => m.kind === 'pop' && m.hit).reduce((s, m) => s + (t > m.t ? Math.exp(-(t - m.t) * 9) : 0), 0) + (this.kicks || []).reduce((s, k) => s + (t > k ? Math.exp(-(t - k) * 9) * .6 : 0), 0);
+    const s = (shake + hit * 1.4) * w / 80; return [x + Math.sin(t * 61) * s, y + Math.cos(t * 47) * s, w, h, c2.includes('<') ? -4 * ease(p / b.d) : c2.includes('>') ? 4 * ease(p / b.d) : 0];
+  }
+  drift(b, v, p) { if (v[3]) return v; const k = cl(p / b.d), c = b.cam2, m = b.punch ??= this.cutOf(b), z = (c.includes('+') ? mx(1, .8, ease(k)) : c.includes('-') ? mx(.8, 1.02, ease(k)) : mx(1, .955, k)) * (m && p > m ? .87 : 1); const w = v[2] * z, f = v[1] === null ? null : v[1] + (v[2] - w) * .18 * (H / W) * .6; return [v[0], f === null && z < 1 ? 63 * (1 - z) * 3.2 * .5 : f, w].map((q, i) => (i === 1 && v[1] === null ? null : q)); }
+  endView(b) { return this.drift(b, [...b.view], b.d); }
+  cutOf(b) { if (b.d < 4.2 || /[=+\-~]/.test(b.cam2) || b.cam === 'wide' || b.cam === 'as') return 0; let best = 0; b.words.forEach((w, i) => { if (/[.!?]["”]?$/.test(w[0]) && b.words[i + 1]) { const t = b.words[i + 1][1] - b.t0 - .04; if (t > 1.5 && b.d - t > 1.2 && (!best || Math.abs(t - b.d * .55) < Math.abs(best - b.d * .55))) best = t; } }); return best; }
+  frame(t) {
+    const c = this.c, i = this.beatAt(t), b = this.B[i]; c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = INK; c.fillRect(0, 0, W, H); const D = .34, p = t - b.t0, tr = b.fresh && i > 0 && p < D;
+    this.scene(i, t); if (tr) this.wipe(i, t, p / D);
+    this.over(i, t);
+  }
+  scene(i, t) {
+    const c = this.c, b = this.B[i], [x, y, w, h, tilt] = this.camera(i, t), k = W / w; c.save(); if (tilt) { c.translate(W / 2, H / 2); c.rotate(tilt * Math.PI / 180); c.scale(1.12, 1.12); c.translate(-W / 2, -H / 2); }
+    c.transform(k, 0, 0, k, -x * k, (y + h) * k); const g = new Pen(c, { t, lw: .55 }); g.draw(`U ${b.set} 0 0 1`); this.cast(g, i, t); c.restore();
+  }
+  wipe(i, t, k) { // the old picture goes away behind a rolling ball
+    const c = this.c, n = i % 3, e = ease(k); if (n === 0) { const X = mx(-420, W + 420, e); c.save(); c.beginPath(); c.rect(X, 0, W * 2, H); c.clip(); this.scene(i - 1, this.B[i].t0 - .001); c.restore(); c.save(); c.translate(X, H * .52); c.scale(8, 8); const g = new Pen(c, { t, lw: 1.6 }); g.draw(`{0 0 1 1 ${-e * 900}; B 0 0 48; }`); c.restore(); }
+    else if (n === 1) { c.save(); c.translate(-W * e, 0); c.beginPath(); c.rect(0, 0, W, H); c.clip(); this.scene(i - 1, this.B[i].t0 - .001); c.restore(); c.fillStyle = INK; c.fillRect(W - W * e - 9, 0, 18, H); }
+    else { const r = (1 - e) * H * .72; c.save(); c.beginPath(); c.arc(W / 2, H * .5, Math.max(1, r), 0, 7); c.clip(); this.scene(i - 1, this.B[i].t0 - .001); c.restore(); c.lineWidth = 16; c.strokeStyle = INK; c.beginPath(); c.arc(W / 2, H * .5, Math.max(1, r), 0, 7); c.stroke(); }
+  }
+  cast(g, i, t) {
+    const b = this.B[i], p = t - b.t0, star = b.cam === 'cu' ? (b.on ? b.on.split(',')[0] : b.cast.find(o => ['man', 'beast', 'ger'].includes(o.type))?.key) : 0, L = b.cast.map((o, j) => [o, j]).sort((a, z) => (a[0].at.f ? 2 : a[0].key === star ? 1 : 0) - (z[0].at.f ? 2 : z[0].key === star ? 1 : 0) || (z[0].at.b ? 1 : 0) - (a[0].at.b ? 1 : 0) || z[0].y - a[0].y || a[1] - z[1]);
+    for (const [o] of L) this.one(g, b, o, t, p);
+    if (b.prev) for (const o of b.prev.cast) if (!b.cast.some(q => q.key === o.key) && ['man', 'beast', 'thing', 'sign', 'look', 'ger', 'ball'].includes(o.type) && p < .2 && !o.at.out) { g.c.save(); g.c.globalAlpha = 1 - p / .2; this.one(g, b.prev, { ...o, at: { ...o.at, to: undefined } }, b.t0 - .001, b.prev.d); g.c.restore(); }
+  }
+  one(g, b, o, t, p) {
+    const q = p - o.t, A = o.at, c = g.c, fresh = !o.old; if (fresh && q < 0 || A.till && p > (A.till[0] < 1 ? A.till[0] * b.d : A.till[0])) return; if (o.type === 'law') return;
+    let { x, y, size: s, left } = o, turn = 0, rise = 0, sx = 1, sy = 1, moving = 0, P = o.p; const old = o.old, seed = R(o.key.length * 7 + o.key.charCodeAt(1) * 3 + (+o.key.replace(/\D/g, '') || 0));
+    if (o.type === 'trick') { const it = STORE[o.id], d = it.dur || 3, T = A.w ? q : Math.min(q * (A.slow ? A.slow[0] : 1), d * .995), l = g.t; g.t = T; c.save(); c.translate(o.x, 0); if (s !== 1) { c.translate(0, -50); c.scale(s, s); c.translate(0, 50); } it.draw(g, 'bare'); c.restore(); g.t = l; return; }
+    if (old && !A.pop && !A.drop && !A.in) { const k = ease((q) / .42); if (q < 0) { x = old.at.to ? old.at.to[0] : old.at.fly ? old.at.fly[0] : old.at.roll ? old.at.roll[0] : old.x; y = old.y; s = old.size; } else { const X = old.at.to ? old.at.to[0] : old.at.fly ? old.at.fly[0] : old.at.roll ? old.at.roll[0] : old.x, Y = old.at.to?.[1] ?? old.at.fly?.[1] ?? old.y; if (!A.to && !A.fly && Math.abs(X - x) > .5) { moving = k < 1 ? Math.sign(x - X) : 0; } if (k < 1 && !(X === x && Y === y)) { x = mx(X, x, k); y = mx(Y, y, k); } s = mx(old.size * (old.at.grow ? old.at.grow[0] : 1), s, k); } }
+    const Q = Math.max(0, q), n = 1 / Math.max(.05, b.d - o.t);
+    if (A.to) { const [X, Y = y, d = Math.min(b.d - o.t, Math.max(.7, Math.abs(X - x) / (o.run ? 62 : 30)))] = A.to, k = o.run || o.walk ? cl(Q / d) : ease(Q / d); if (q >= 0 && k < 1) moving = Math.sign(X - x) || 1; x = mx(x, X, k); y = mx(y, Y, k); if (k >= 1 && (o.run || o.walk)) P = pose(STANCE.stand); }
+    if (A.fly) { const [X, Y = y, hgt = 34, d = .75] = A.fly, k = cl(Q / d); if (A.trail && k > 0 && k < 1) for (let j = 1; j < 9; j++) { const u = Math.max(0, k - j * .035); c.beginPath(); c.arc(mx(x, X, u), -(mx(y, Y, u) + Math.sin(u * Math.PI) * hgt + 4), 3.2 * (1 - j / 9), 0, 7); c.fillStyle = `rgba(255,255,255,${.6 - j * .06})`; c.fill(); } turn -= k * 720; const x0 = x; x = mx(x, X, k); y = mx(y, Y, k) + Math.sin(k * Math.PI) * hgt; }
+    if (A.roll) { const [X, d = b.d - o.t] = A.roll, k = cl(Q / d), x0 = x; x = mx(x, X, k); turn -= (x - x0) / 6 * 57; }
+    if (A.jump) rise += Math.max(0, Math.sin(cl(Q / .55) * Math.PI)) * (A.jump[0] || 14); if (A.hop) rise += Math.abs(Math.sin(t * 7 + seed * 3)) * (A.hop[0] || 5); if (A.float) rise += 4 + Math.sin(t * 2 + seed * 6) * (A.float[0] || 2.5);
+    if (A.shake) x += Math.sin(t * 55 + seed * 9) * (A.shake[0] || .7); if (A.spin) turn -= Q * 360 / (A.spin[0] || 1); if (A.swing) turn += Math.sin(t * 3.4 + seed) * (A.swing[0] || 8); if (A.rot) turn += A.rot[0]; if (A.flip) turn += 180;
+    if (A.grow) { const k = ease(Q / Math.min(1.2, b.d * .5)); s *= mx(1, A.grow[0], k); } if (A.pulse) { const k = 1 + Math.sin(t * 9) * .05 * (A.pulse[0] || 1); sx *= k; sy *= k; } if (A.blink && Math.floor(t * 5) % 2) return;
+    if (A.drop) { const k = cl(Q / .38); rise += (1 - k * k) * 130; if (k >= 1) { const e = Math.exp(-(Q - .38) * 9) * Math.cos((Q - .38) * 26); sy *= 1 - .22 * e; sx *= 1 + .18 * e; } }
+    if (A.in) { const k = out(Q / .45); x += (1 - k) * (A.in[0] || (x < 0 ? -90 : 90)); moving = k < .9 ? -Math.sign(A.in[0] || (x < 0 ? -1 : 1)) : 0; } if (A.out) { const k = ease(Q / .6); x += k * (A.out[0] || (x < 0 ? -110 : 110)); moving = k > 0 ? Math.sign(A.out[0] || (x < 0 ? -1 : 1)) : 0; }
+    const popped = fresh && (A.pop || (b.prev || o.t > .05) && !A.drop && !A.in && !A.fly && !A.roll && !(A.to && o.t < .05)); if (popped) { const k = back(Q / .28); if (Q < .28) { sx *= Math.max(.01, k); sy *= Math.max(.01, k); } }
+    const face = moving || (left ? -1 : 1), z = (o.type === 'beast' ? (STORE[o.id].cm || 60) / 320 : DEF[o.type] ?? 1) * s; c.save(); c.translate(x, -(y + rise)); if (o.type === 'ball' || o.type === 'look' || o.type === 'ger') { if (rise < 25 && !A.w && y < 78) { c.fillStyle = 'rgba(18,18,40,.22)'; c.beginPath(); c.ellipse(0, rise + .4, 42 * z * (1 - rise / 60), 8 * z, 0, 0, 7); c.fill(); } }
+    else if (['man', 'beast'].includes(o.type) && !A.w && y < 78) { c.fillStyle = 'rgba(18,18,40,.2)'; c.beginPath(); c.ellipse(0, rise + .3, wide(o) * .72, 1.9 * s, 0, 0, 7); c.fill(); }
+    const mid = o.type === 'man' ? 0 : o.type === 'thing' ? 0 : 50 * z; if (turn) { c.translate(0, -mid); c.rotate(-turn * Math.PI / 180); c.translate(0, mid); } if (sx !== 1 || sy !== 1) c.scale(sx, sy);
+    if (o.type === 'beast') { const T = this.talks(b, o, t), n = moving ? Math.abs(Math.sin(t * 11)) * 4 : 0; c.translate(0, -n * z); c.scale(face * z * (1 - T * .03), z * (1 + T * .09 + Math.sin(t * 4 + o.x) * .008)); const l = g.lw; g.lw = Math.max(.8, l / z); g.draw(STORE[o.id].code); g.lw = l; }
+    else if (o.type === 'man') this.man(g, b, o, t, p, q, P, face, moving, z);
+    else if (o.type === 'ger') { const T = this.talks(b, o, t), m = o.mood || 'smile', bb = T > .1 ? 1 + T * .05 : 1 + Math.sin(t * 5) * .012; c.scale(face * z, z * bb); g.lw /= z; g.draw(`${o.feet ? '@feet; ' : ''}@ger ${T > .3 && !['shout', 'jaw', 'cry', 'joy'].includes(m) ? 'shout' : m}${o.hands ? '; @hands' : ''}`); g.lw *= z; }
+    else if (o.type === 'ball') { c.scale(z, z); g.lw /= z; g.draw('B 0 50 46'); g.lw *= z; }
+    else if (o.type === 'look') { c.scale(z, z); g.lw /= z; const it = STORE[o.id]; it.draw ? it.draw(g) : g.draw(it.code); g.lw *= z; }
+    else if (o.type === 'fx') { const l = g.t, d = STORE[o.id].dur || 1; g.t = A.w ? Math.min(Q, d * .98) : Q; if (!A.solo || Q < d) { c.scale(z, z); g.lw /= z; STORE[o.id].draw(g); g.lw *= z; } g.t = l; }
+    else if (o.type === 'sign') { const L2 = o.text.split('/'), zt = 7 * s, W2 = Math.max(...L2.map(v => v.length)) * zt * .245 + zt * .5, col = o.col || 'w', dark = 'wyletcvsWiTE'.includes(col), hh = L2.length * zt * 1.12 + zt * .5; const l = g.lw; g.lw = .9; if (!o.bare) g.draw(`R ${-W2} 0 ${W2 * 2} ${hh} ${col} 2`); g.halo = o.bare; g.draw(`T 0 ${hh / 2} ${zt} ${o.bare ? col : dark ? 'k_' : 'w_'} ${o.text}`); g.halo = false; g.lw = l; }
+    else { g.lw = .55; if (face < 0 && left) c.scale(-1, 1); if (o.id.startsWith('FDX')) { const k = (STORE[o.id].cm || 60) / 320 * s; c.scale(k, k); g.lw = .55 / k; g.draw(STORE[o.id].code); g.lw = .55; c.restore(); return; } const n2 = +o.id.slice(4), sh = o.id.startsWith('FDN'); g.draw(`I ${sh ? 'N' + String(n2).padStart(3, '0') : n2} 0 0 ${s}`); }
+    c.restore();
+  }
+  talks(b, o, t) { const m = o.key; let on = b.segs.find(s => s[0] && (s[0] === m || s[0] === m.split(':')[0]) && t >= s[1] && t <= s[2]); if (!on && o.talk) on = b.segs.find(s => !s[0] && t >= s[1] && t <= s[2]); return on ? cl((this.loud[Math.round(t * 60)] || 0) * .95) : 0; }
+  man(g, b, o, t, p, q, P, face, moving, z) {
+    const c = g.c, T = this.talks(b, o, t), old = o.old; let ps = P, m = o.mood || (old && old.mood) || undefined;
+    if (o.move) { c.scale(face * z, z); g.lw /= z; const l = g.t; g.t = t - b.t0; STORE[o.move].draw(g, o.id); g.t = l; g.lw *= z; return; }
+    if (moving || o.run || o.walk) { const F = o.run ? RUN : WALK, k = .5 + .5 * Math.sin(t * (o.run ? 17 : 10) + o.key.length * 2); if (moving || !o.at.to) { ps = lerpPose(F[0], F[1], k); ps.y = Math.abs(Math.cos(t * (o.run ? 17 : 10) + o.key.length * 2)) * (o.run ? 7 : 2.4); } }
+    else if (old && old.p && !old.move && q < .24 && q >= 0) ps = lerpPose(old.p, P, ease(q / .24));
+    ps = { ...ps }; if (q >= 0 && q < .3 && old && (old.stance !== o.stance || old.mood !== o.mood)) { const e = Math.sin(q / .3 * Math.PI); ps.sy = (ps.sy || 1) * (1 + .05 * e); ps.sx = (ps.sx || 1) * (1 - .03 * e); }
+    if (T > .04) { ps.talk = T; ps.head = (ps.head || 0) + Math.sin(t * 8) * 3.2; if (ps.aR && !moving) ps.aR = [ps.aR[0] + Math.sin(t * 5) * 6, ps.aR[1] + Math.sin(t * 6 + 1) * 9]; }
+    if (o.at.shake) ps.head = Math.sin(t * 40) * 4; const mm = m || STORE[o.id].spec?.match(/\bm:(\w+)/)?.[1] || 'smile'; ps.m = mm; const ph = R(o.key.charCodeAt(0) * 3.7 + o.key.length + (+o.key.replace(/\D/g, '') || 0)) * 6.3; // alive: breathing, small swings, blinking, looking at whoever speaks
+    if (!moving && !o.raw) { ps.sy = (ps.sy || 1) * (1 + Math.sin(t * 2.6 + ph) * .011); ps.head = (ps.head || 0) + Math.sin(t * 1.5 + ph) * 2.6; ps.lean = (ps.lean || 0) + Math.sin(t * 1.1 + ph * 2) * 1.1; if (ps.aL) ps.aL = [ps.aL[0] + Math.sin(t * 1.8 + ph) * 2.2, ps.aL[1] + Math.sin(t * 2.1 + ph) * 4]; if (ps.aR && T < .04) ps.aR = [ps.aR[0] - Math.sin(t * 1.7 + ph) * 2.2, ps.aR[1] - Math.sin(t * 2.3 + ph) * 4]; }
+    if (MOODS[mm + '~'] && T < .5 && (t + ph) % (2.6 + ph * .25) < .11) ps.m = mm + '~';
+    const sp = b.segs.find(s => s[0] && t >= s[1] && t <= s[2]); if (sp && sp[0] !== o.key.split(':')[0] && !ps.look) { const w = b.cast.find(c => c.key === sp[0]); if (w) { const d = ((w.at.to?.[0] ?? w.x) - (o.at.to?.[0] ?? o.x)) * face; ps.look = cl(d / 14, -1, 1); } }
+    c.scale(face * z, z); g.lw /= z; if (o.spec) person(g, o.spec, ps); else STORE[o.id].draw(g, ps); g.lw *= z;
+  }
+  text(s, x, y, z, fill, w = z * .2, stroke = INK, font = 'Anton') { const c = this.c; c.font = `${z}px ${font}`; c.lineJoin = 'round'; c.lineWidth = w; c.strokeStyle = stroke; if (w) c.strokeText(s, x, y); c.fillStyle = fill; c.fillText(s, x, y); }
+  low(z) { if (this.lowK === undefined) { const c = this.c, f = c.font; c.font = '200px Anton'; const m = c.measureText('HE'); this.lowK = (m.actualBoundingBoxAscent - m.actualBoundingBoxDescent) / 400; c.font = f; } return z * this.lowK; } // how far down capitals go to sit in the middle
+  big(L) { const c = this.c; c.textAlign = 'center'; c.textBaseline = 'middle'; let y = 96; L.forEach((s, i) => { c.font = '100px Anton'; const z = Math.min(L.length > 2 ? 190 : 236, 86000 / c.measureText(s).width), h = z * 1.3; c.font = `${z}px Anton`; const w = c.measureText(s).width + z * .5; c.save(); c.translate(W / 2, y + h / 2); c.rotate((i % 2 ? 1.3 : -1.6) * Math.PI / 180); c.fillStyle = INK; c.beginPath(); c.roundRect(-w / 2 - 4, -h / 2 + 12, w + 18, h + 10, 24); c.fill(); c.fillStyle = i % 2 ? '#ffffff' : '#ffdb33'; c.strokeStyle = INK; c.lineWidth = 13; c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 22); c.fill(); c.stroke(); c.fillStyle = i % 2 ? '#e5342f' : INK; c.fillText(s, 0, this.low(z)); c.restore(); y += h + 14; }); return y; }
+  strip(L, y, z, k = 1) { const c = this.c; c.textAlign = 'center'; c.textBaseline = 'middle'; L.forEach((s, i) => { c.font = `${z}px Anton`; let q = z; while (c.measureText(s).width > 930 && q > 40) { q -= 4; c.font = `${q}px Anton`; } const w = c.measureText(s).width + q * .62, h = q * 1.34, e = back((k * 1.4 - i * .3)); if (e <= .02) return; c.save(); c.translate(W / 2, y + i * z * 1.42); c.rotate((i % 2 ? 1.4 : -1.8) * Math.PI / 180); c.scale(e, e); c.fillStyle = INK; c.beginPath(); c.roundRect(-w / 2 - 2, -h / 2 + 8, w + 14, h + 8, 20); c.fill(); c.fillStyle = i % 2 ? '#ffffff' : '#ffdb33'; c.strokeStyle = INK; c.lineWidth = 9; c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 18); c.fill(); c.stroke(); c.fillStyle = i % 2 ? '#e5342f' : INK; c.fillText(s, 0, this.low(q)); c.restore(); }); }
+  over(i, t) {
+    const c = this.c, b = this.B[i]; c.setTransform(1, 0, 0, 1, 0, 0); c.textAlign = 'center'; c.textBaseline = 'middle';
+    const hk = this.plan.head.hook.split('/'); if (t < 2.9) this.strip(hk, 300, 118, Math.min(out(t / .3) * 1.3 + .4, (2.9 - t) / .14));
+    for (const o of b.cast) if (o.type === 'law') this.law(o, t - b.t0 - o.t, b.t1 - t);
+    for (const B of this.B.slice(Math.max(0, i - 1), i + 1)) for (const m of B.items) if (m.kind === 'pop') { const q = t - m.t, D = Math.max(1.05, m.text.length * .075); if (q < 0 || q > D || t < 2.9) continue; const k = back(q / .2) * (q > D - .12 ? (D - q) / .12 : 1), L = m.text.toUpperCase().split('/'); let z = 150; c.font = `${z}px Anton`; const w = Math.max(...L.map(s => c.measureText(s).width)); if (w > 900) z *= 900 / w; c.save(); c.translate(W / 2, 372 - (L.length - 1) * z * .1); c.rotate(-.05 + Math.sin(q * 30) * .02 * Math.exp(-q * 5)); c.scale(Math.max(.01, k), Math.max(.01, k)); L.forEach((s, j) => this.text(s, 0, (j - (L.length - 1) / 2) * z * 1.16, z, colour(m.col), z * .24)); c.restore(); }
+    const C = this.C.find(q => t >= q.t0 && t < q.t1); if (C) this.caption(C, t);
+    if (t > this.end - 1.9 && this.plan.head.card !== 'no') this.badge(t - (this.end - 1.9));
+  }
+  law(o, q, left) { if (q < 0) return; const c = this.c, k = Math.min(back(q / .3), left < .15 ? left / .15 : 1), L = o.text.split('/'); c.save(); c.translate(W / 2, 330); c.scale(Math.max(.01, k), Math.max(.01, k)); c.rotate(Math.sin(q * 3) * .012); c.font = '92px Anton'; let z = 92; const mw = Math.max(...L.map(s => c.measureText(s).width)); if (mw > 800) z *= 800 / mw; const w = Math.max(520, Math.min(800, mw) + 90), h = L.length * z * 1.2 + 128; c.fillStyle = INK; c.beginPath(); c.roundRect(-w / 2 + 6, -h / 2 + 14, w, h, 30); c.fill(); c.fillStyle = '#23753a'; c.strokeStyle = INK; c.lineWidth = 11; c.beginPath(); c.roundRect(-w / 2, -h / 2, w, h, 28); c.fill(); c.stroke(); c.strokeStyle = '#fff'; c.lineWidth = 6; c.beginPath(); c.roundRect(-w / 2 + 16, -h / 2 + 16, w - 32, h - 32, 18); c.stroke(); c.font = '50px Anton'; c.fillStyle = '#ffdb33'; c.fillText(o.col === 'r' ? 'MATCH RULE' : o.col === 'b' ? 'WHAT IF' : o.col === 'p' ? 'THE BALL' : 'TOWN LAW', 0, -h / 2 + 56 + this.low(50)); c.font = `${z}px Anton`; c.fillStyle = '#fff'; L.forEach((s, i) => c.fillText(s, 0, -h / 2 + 98 + z * .58 + this.low(z) + i * z * 1.2)); c.restore(); }
+  caption(C, t) {
+    const c = this.c, z0 = 92, y = 1452, k = Math.min(1, .9 + (t - C.t0) * 1.6), S = C.w.map(w => w[0].replace(/^["“]+|["”]+$/g, '').replace(/[,;:.]$/, '')).map(s => s.toUpperCase()); c.font = `${z0}px Anton`; const g = c.measureText('A').width * .62, ws = S.map(s => c.measureText(s).width); let sum = ws.reduce((a, v) => a + v, 0) + g * (S.length - 1), L = [[...S.keys()]];
+    if (sum > 960) { let best = 1, bd = 1e9, a = 0; for (let i = 1; i < S.length; i++) { a += ws[i - 1] + g; const d = Math.abs(a - sum / 2); if (d < bd) { bd = d; best = i; } } L = [[...S.keys()].slice(0, best), [...S.keys()].slice(best)]; }
+    c.save(); c.translate(W / 2, y); c.scale(k, k); c.textAlign = 'left'; L.forEach((ix, r) => { const w = ix.reduce((a, i) => a + ws[i], 0) + g * (ix.length - 1), f = Math.min(1, 980 / w); let x = -w / 2; c.save(); c.scale(f, f); const Y = (r - (L.length - 1) / 2) * 112; for (const i of ix) { const on = t >= C.w[i][1] - .02 && t < (C.w[i + 1] ? C.w[i + 1][1] - .02 : 1e9); this.text(S[i], x, Y, z0, on ? '#ffdb33' : SAY[C.who] || '#c8f4ff', 24); x += ws[i] + g; } c.restore(); }); c.restore(); c.textAlign = 'center';
+  }
+  badge(q) { const c = this.c, k = back(q / .35); c.save(); c.translate(W / 2, 250); c.scale(k, k); c.font = '74px Anton'; const s = 'OFFSIDE', w = c.measureText(s).width; c.fillStyle = INK; c.beginPath(); c.roundRect(-w / 2 - 128, -62, w + 176, 132, 34); c.fill(); c.fillStyle = '#ffdb33'; c.textAlign = 'left'; c.fillText(s, -w / 2 + 10, 4 + this.low(74)); c.translate(-w / 2 - 56, 48); c.scale(1.05, 1.05); new Pen(c, { t: q, lw: 4 }).draw('@ger smile'); c.restore(); }
+}

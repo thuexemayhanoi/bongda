@@ -1,0 +1,55 @@
+id: S09
+title: Your Shirt Number Decides Who Goes First 🔢🐻 Funny Football Cartoon
+alt: He Wears Number 4,218 and Waits for Everything / Number 1 Goes First, Even Into the Bear Cave
+thumb: NUMBER/4,218!
+hook: HE IS NUMBER/4,218!
+rule: LOW NUMBERS GO FIRST
+poster: 207 | pip.w(n:4218).shrug.sad@18 n223.hips.smug@-18 b83@0,50*1.6
+desc: In Offside your shirt number decides who goes first. Pip wears number 4,218, so he has never had ice cream. Everybody wants to be number one, until first also means first on the new bridge, first to eat the mushroom and first into the bear cave.
+tags: shirt number, football number, funny queue, funny bear, football comedy, funny football story, weird laws
+pin: What number would you wear in this town, and why? 🔢
+---
+# 11
+207 wide | n216:1.stand.smile@-38,58 n216:2.stand.calm@0,54 pip.w(n:4218).stand.sad@42,46 | This is a queue for ice cream. (.3) Pip is at the end of it. He's been at the end of it since he was six.
+cu=pip | pip.show.blank | Look at his shirt. Number four thousand, two hundred and eighteen.
+# 1
+5 | law"LOW_NUMBERS/GO_FIRST":1 n223.hips.smug@-18 pip.w(n:4218).fold.sad@20 | This is Offside. Football is the law, and your shirt number decides who goes first. In everything.
+cu=n223 | n223.up.smug | This is Number One. He goes first. First on the bus, first in the shower, first at the dentist. ~c38 He didn't think about the dentist.
+v60 | pip.w(n:4218).run.shout@-40^to=20 | The bus leaves at eight. Pip gets on at a quarter past four. ~a17
+49 | pip.w(n:4218).sit.dizzy@-14 n49.book.blank@22 p107@4,90*13 | He once had a cold. By the time they called his number... ~a157 it was a different cold.
+207 | n225.shrug.sad@22 pip.w(n:4218).hold.smile@-18 p552@22,92*12 | And when he gets to the ice cream, there's always the same flavour left. n225"Spoon."
+# 13
+v26 | n8.up.shout@-26 n97.up.shout@14 "1?".y@-20,126^at=.2 "1!".r@14,126^at=.4 | So everybody wants a low number. People trade their cars for a seven. Somebody sold his grandmother for a two.
+cu=nan | ! nan.fold.smug@0 | It was Nana Dot. She sold herself. She's fine. She got a very good price.
+44 | n223.cheer.smug@0,56 p275@0,86*12 f22@0,100 | But there is only one Number One. He has a little step to stand on. He practises his wave.
+# 5
+208 | bog.show.smile@-28,58 n223.hips.smug@8,54 | Then, one morning, the town opens a new bridge. It's a rope bridge. It's made by Coach Boggle. bog"So! Who wants to go first?"
+cu=n223 | n223.stand.fear | (.5) Everybody looks at Number One. ~a61
+auto | n223.scared.cry@20,60^shake p453@-4,48*16^drop^at=.5 bog.up.joy | He crosses it. Very slowly. With his eyes closed. ~a165 Two boards fall into the river, and one of his shoes.
+210 | n216.stand.doubt@22,56 n223.hold.fear@-16 p451@-4,72*14 | On Tuesday they find a new mushroom. It's purple. It has dots. Is it good to eat? Well. Who eats first?
+auto! | n223.stand.dizzy^shake f16@-16,100 -p451 "BLUE?".c.no@-16,118^at=.4 | He's fine. (.3) His ears are blue, and he can hear Wednesday. ~a87
+# 23
+209 | n216.stand.fear@34,58 n223.point.fear@6 | And on Friday, they find a cave. From inside the cave comes a sound. ~a156
+as=0,50,80 | n216.point.focus | Somebody has to knock. (.4) Four thousand people take one step back.
+cu=n223+ | n223.stand.cry | Number One looks behind him. There is nobody behind him. There is only a very long queue, and it's very happy to wait.
+# 3
+v27 | n223.run.shout@-44^to=0 pip.w(n:4218).stand.smile@24 | So Number One runs. He runs past number nine, past number ninety, past number nine hundred. He runs for an hour.
+v28 | n223.sit.cry@-14 pip.w(n:4218).stand.blank@14 | He finds Pip at the very end, eating a sandwich in the sun. n223"Please. Please! Swap shirts with me!"
+cu=pip | pip.think.doubt | pip"Number one? (.3) Me?" He has dreamed about this since he was six.
+auto | n223.w(n:4218).cheer.joy pip.w(n:1).cheer.sparkle f17@14,90 | He puts it on. ~a155 It's warm. It has a small burn on the back. ~c39
+# 24
+209 | pip.w(n:1).walk.joy@-40^to=0 n216.stand.smug@38,58 | So Pip walks all the way to the front. Everybody claps. Everybody smiles. Why is everybody smiling?
+low=pip | pip.stand.quiver | And there is the cave. ~a156
+# 27
+as=8,50,84 | pip.bow.fear@-6 n224@26,52*46^at=.6 | Pip breathes in. He knocks. ~a29 And something very, very big comes out.
+cu=n224 | n224@26 | It looks at the number on his shirt. It looks at the queue. And then the bear says... (.5) n224"Is this for the ice cream?"
+# 2
+auto | pip.stand.jaw n224@22,50*46 "NUMBER_0".b@22,112^pop | He was here before the town was. He's Number Zero. He has waited longer than anybody. ~c40
+# 13
+v26 | pip.show.smile@-10 n216.stand.jaw@26,56 | And then Pip has a very clever idea. pip"Everybody... turn around."
+as=0,50,100! | n216.stand.dizzy pip.point.joy c99 | The whole queue turns. ~a155 The first are last now. And the last are first.
+# 10
+207 | n225.hold.smile@30 n224@-26,54*44 pip.up.joy@6 b83@6,96*1.4^drop^at=.7 | So Number Zero gets the ice cream. Two scoops. And Pip gets the last thing in the shop. A football. ~c33
+auto | n223.w(n:4218).hold.love@-4,46^in=-60 -b83 | And at the very end, in the sun, a man with a new shirt eats a sandwich. He has never been so happy.
+# 1
+5 mid | ger.smile.feet@16*1.6 pip.hips.smile@-14 | So, which number would you wear in this town? And think about the bear before you say one.

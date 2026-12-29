@@ -1,0 +1,50 @@
+id: S11
+title: Every Goal Makes Your Shoes One Size Bigger 👟📈 Funny Football Cartoon
+alt: His Football Boots Are Size 88 / Own Goals Make Your Shoes Smaller
+thumb: SHOE SIZE/88!
+hook: HIS SHOES ARE/SIZE 88!
+rule: ONE GOAL = ONE SHOE SIZE
+poster: 10 | n10.hips.smug@-20 pip.stand.jaw@24 p15@2,46*52^b
+desc: In Offside your boots grow one size with every goal you score. The captain has scored forty times and parks his shoes in the car park. In the final nobody can lift a foot, and then somebody remembers what an own goal does.
+tags: football boots, big shoes funny, own goal, football comedy, funny football story, weird laws, funny soccer
+pin: How big would your shoes be by now? 👟
+---
+# 13
+10 | n10.walk.smug@-44^to=-20 p15@14,46*50^drop^at=.3 p21@30,58*14^pop^at=.75 | This man has just parked his shoes. ~c31 They need two spaces and a ticket. The red one has a baby seat.
+auto | pip.stand.jaw@30^in=60 n10.hips.smug | He's the captain of Offside. Forty goals this season. Shoe size: eighty-eight. ~a5
+# 1
+5 | law"ONE_GOAL/ONE_SIZE":1 pip.stand.smile@-20 baz.hips.smug@18 p15@34,48*26^f | This is Offside, and football is the law. Every time you score a goal, your shoes get one size bigger. Yes, while you are wearing them. ~a117
+cu=pip | pip.show.blank | Pip has never scored. His shoes fit perfectly. He's a bit sad about it. Everybody else at the bus stop needs three seats.
+12 | n11.hold.quiver@-20 baz.sit.smug@14 p17@-12,72*20 p20@16,46*18 | Baz scores twice a week. So twice a week, he buys new shoes. The man in the shoe shop has three houses now. ~c43
+auto | p16@6,50*46^b baz.stand.smug@34 n11.show.joy | The boxes come by ship. ~a126 Last week a family moved into one.
+# 3
+30 | baz.stand.smile@20 pip.scared.fear@-20 p15@8,48*34^f | It isn't easy to be a great striker. Baz can't use the stairs. He can't use the car. ~a6
+47 | baz.sit.blank@6 p18@24,50*24 | His laces are so long that he starts to tie them on Monday. By Wednesday he has one bow.
+v47 | baz.(r_-84_hy_10).sleepy@-10,50 p15@30,50*42^b | He sleeps with his shoes on. And the shoes sleep outside. ~a64
+58 | n10.walk.pain@-40^to=0 p19@26,50*56^b p15@12,60*24^swing | And the captain comes to every match with a crane. ~a49
+# 5
+v1 wide | n10.stand.grit@-22 baz.stand.grit@20 p15:1@-22,46*30^f p15:2@20,46*30^f | Then comes the final. Offside have the best ten strikers in the country. They all have enormous shoes.
+auto! | n10.kick.pain baz.kick.pain f4@-22,104 | The whistle goes. ~c50 And nobody moves. Nobody can lift a foot! ~a165
+3 | ball@0,46*.7 p15:1@-20,46*46 p15:2@22,46*46^f | The ball is somewhere between the shoes. Nobody has seen it since the start. ~a151
+81 wide | n104.run.joy@-50^to=30 n115.run.joy@-60^to=10 | The other team walks around them. One-nil. Two-nil. It's like playing against a car park. ~c47
+59 | bog.hands.jaw@-20 til.point.shout@8,48 pip.sit.fear@32,46 | On the bench there is one player left. One player whose shoes fit. (.4) Everybody looks at Pip.
+cu=pip+ | pip.stand.quiver | pip"No. No, no. I'm for emergencies."
+# 27
+3 | pip.run.fear@-46^to=-6 ball@2,46 p15@34,46*40^b | So Pip runs on. He can run! He runs between the shoes, like a mouse in a shoe shop. ~a136
+auto | pip.kick.grit@-6 ball@4^fly=-40,58,18,.7^at=.35^trail | He gets the ball. He turns. He shoots. He forgets one small thing. ~c33
+cu=gus | ! gus.keep.jaw@0 | It's the wrong goal. ~c38
+v2 | pip.sit.cry@-20 n10.stand.angry@22 p15@22,46*36^f "OWN_GOAL".r@0,120 | An own goal. Three-nil. Pip wants to be under the grass. He looks at the captain. The captain looks down.
+# 7
+as=20,46,64 | p15@20,46*36^grow=.35 n10.stand.jaw c3 | And the captain's shoes are getting smaller! ~a118 {{SIZE 87?!}}:y
+cu=til | ! til.up.jaw@0 f9@0,102 | A goal makes them bigger. So an own goal... (.4) til"Everybody! Score! Score at home!"
+# 2
+3 | n10.kick.shout@-22 baz.kick.shout@4 til.kick.shout@30,46 gus.scared.jaw@46,60 ball:1@-10^fly=46,66,16,.5^at=.2 ball:2@10^fly=46,74,12,.5^at=.45 ball:3@30^fly=46,60,8,.4^at=.7 | So the ten best strikers in the country turn around, and shoot at their own goalkeeper. ~c33
+cu=gus! | gus.keep.cry@0 | Nobody told Gus. ~a46
+41 wide | n104.sit.blank@-14 n115.sit.blank@16 "0_-_31".y@0,116*2.2^at=.4 | Nine-nil. Nineteen-nil. Thirty-one-nil. The other team sits down to watch. ~a57 They have never won so much in their lives, and they're not sure if they like it.
+3 | n10.up.joy@-22 baz.up.joy@4 til.up.joy@28 | And then... everybody's shoes fit. ~a99
+# 9
+v5 wide | n10.run.joy@-40^to=30 baz.run.joy@-52^to=12 til.run.joy@-60^to=-6 f1@-30,48 | They run! They jump! They dance around the corner flag! ~a16 It is the best they've felt for years. They lose thirty-one to nil.
+44 | n104.hold.blank@0,56 p90@0,84*18 p15@24,50*34^f | The other team gets the cup. But they scored thirty-one goals today. (.3) So now they can't get off the pitch. ~a5
+# 1
+12 | n11.sit.cry@0 p396@30,60*30^b | And the man in the shoe shop had to sell one of his houses. ~a86
+5 mid | ger.smile.feet@16*1.6 pip.show.smug@-14 | Now be honest. With all the goals that you have scored... how big would your shoes be?

@@ -1,0 +1,51 @@
+id: S14
+title: Our Referee Is a Goose 🪿🟥 Funny Football Cartoon
+alt: One Honk Is a Foul and Two Honks Nobody Knows / They Checked VAR and Found 3 More Geese
+thumb: THE REFEREE/IS A GOOSE!
+hook: THE REFEREE/SAYS HONK!
+rule: THE GOOSE IS ALWAYS RIGHT
+poster: 3 | n12@14*54 pip.scared.fear@-22 p23@20,103*6
+desc: The best referee in Offside is a goose. One honk is a foul, two honks nobody understands, and the red card is a bite. Nobody may argue. Then the team asks for a video check, and there are three more geese behind the door.
+tags: football referee, funny goose, goose funny, var funny, red card, football comedy, weird football
+pin: What do you think two honks means? 🪿
+---
+# 2
+3 | n12@14*36 pip.show.quiver@-18 ball@-2 | This is our referee. ~a7 (.9) Yes. It's a goose.
+cu=pip | pip.stand.blank | pip"Foul?" ~a7 (.8) pip"For me, or for them?" ~a7 (.8) pip"Okay. Thank you."
+# 1
+v6 | law"THE_GOOSE_IS/ALWAYS_RIGHT":1 ref.sit.sad@-24 n12@14*38 | This is Offside. Football is the law, and one day our old referee was ill. A goose walked onto the pitch. And it was better. It never got tired, and it couldn't be bribed. Not with money.
+auto | n12@14*38 ref.sit.blush "9_YEARS".y@14,104^pop | It's been nine years. ~c40
+as=0,50,90 | -"9YEARS" ref.stand.calm "1_HONK_=_FOUL".w@0,122^at=.15 "2_HONKS_=_???".y@0,108^at=.55 n12@14*36 | One honk is a foul. ~a7 (.8) Two honks... ~a7 (.5) ~a7 (.9) well. Nobody knows what two honks means. But everybody stops, just to be safe.
+# 4
+3 | n104.point.angry@-22 n12@12*36 | And you can't argue with it. One player tried. n104"That was never a foul!"
+auto! | n104.run.shout@-22^to=50,50,1.4 n12@-46*34^to=30,50,1.5 | {{RED CARD!}}:r ~a13 The red card is a bite. ~a12 You don't have to ask where.
+9 | n104.(r_80_hy_16_lL_-10_10).cry@4,52 bog.hands.fear@-24 | He can't sit down until Thursday. ~a42
+# 13
+28 | n66.show.joy@-20 n12@14*30 p28@2,68*12 | After the match, everybody wants to know why. The goose answers every question. ~a7 (.8) ~a7 (.8) It's very clear about it.
+15 | n75.book.blank@-24 n12@12,60*28 | They write it all down. H, O, N, K. It's in the newspaper every Monday.
+14 wide | n12@14,46*26 n14@-6,44*12 b4@26,46 | At home it is a normal goose. It has a pond. It has children. It takes the match ball home every Saturday, and nobody has asked for it back. ~a8
+# 24
+3 wide | pip.kick.grit@-26 ball@-14^fly=30,66,14,.5^at=.4 gus.keep.fear@34 n12@6,60*26 | And then comes the big match. Last minute. Pip shoots. It's in! It's in! {{GOAL!}}:g ~a16
+auto | n12@6,56*32 pip.cheer.joy | And the goose says... (.4) ~a7 (.6) ~a7 (1)
+cu=pip | pip.stand.jaw | Two honks. (.4) No. Not two honks! Not now! ~c38
+as=0,50,100 | bog.point.shout@-28 pip.hands.fear@-6 n84.point.shout@30 n12@10,58*28 | Is it a goal? Is it not a goal? Coach Boggle says yes. The other coach says no. The goose is eating the grass. ~a57
+# 5
+v2 | ref.up.focus@-20 bog.show.shout@14 | So for the first time in nine years, somebody asks for the video room. ~a21
+11 | bog.walk.focus@-30^to=-6 pip.walk.fear@-46^to=-26 til.walk.focus@-54^to=-44,48 | They walk down the long corridor. It's dark. It smells like bread. (.4) Why does it smell like bread?
+as=0,50,84 | bog.stand.quiver@-4 pip.scared.fear@-24 | There's a light under the door. They can hear somebody pressing buttons. ~a69 Coach Boggle opens the door... ~a28
+# 7
+13 auto! | n13@6*40^at=.2 p24@0,96*30^b | {{THREE MORE!}}:r Three more geese! ~a7 With headsets!
+cu=n13 | n13@6 | They watch it again. ~a22 They watch it slowly. ~a22 One of them draws a line. One of them has a sandwich.
+13 | bog.stand.fear@-32 n13@10*36 | Nobody breathes. The first one looks at the second one. The second one looks at the third one. The third one stands up.
+cu=bog | bog.stand.quiver | It opens its beak. ~a7 (.9) Please. Please, only one. (.3) ~a7 (.9)
+auto | n13@10*36 til.up.focus@-10,46 bog.stand.fear | Two honks. ~c40 It's two honks AGAIN.
+# 10
+v1 | til.think.doubt@-20 n12@16,56*34 p25@0,46*16 | But Tilly looks at the goose. She looks at its feet. And she looks at the basket next to the goal.
+cu=til | til.up.smug f9@0,104 | til"Two honks isn't a rule. (.4) It's hungry." ~c40
+auto | til.bow.smile p93@-2,60*12 n12@14,54*36 | She gives it a piece of bread. ~a57 The goose eats it. Everybody waits.
+cu=n12 | n12@14 | And then... (.7) ~a7 {{ONE HONK!}}:g (1) One honk. Only one!
+# 9
+v5 wide | pip.up.joy@-22 bog.up.joy@4 til.up.joy@30 f22@0,90 n12@40,46*24 | It's a goal! Offside win! ~a16 Four thousand people shout for joy. ~a7 One goose, too.
+15 | bog.show.sad@-14 n66.hold.doubt@22 p27@4,70*14 | There's just one little problem. In nine years, that's one hundred and eighty times two honks. (.4) It was never about football. It was always lunch.
+# 1
+5 mid | n12@16*28 ger.quiver.feet@-14*1.5 | So what would you do? Would you tell the goose that it's wrong? (.2) ~a7 (.9) No. Me neither.
