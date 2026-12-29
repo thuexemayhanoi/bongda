@@ -84,14 +84,14 @@ Only the time and the words. Who reads a line, and whether the play in it is sim
 `05:26` I like the look of Man City when they play it forward early.  
 `05:35` There is news from Sunderland. Wayne Rooney has scored for United. As it stands, City must win this match.  
 `05:41` You can hear a goal go round a stadium, even when it is a hundred miles away.  
-`05:49` Hart, to Zabaleta, to Nasri. Easy.  
+`05:49` From Hart to Zabaleta, to Nasri.  
 `05:51` Silva threads it between two of them.  
 `05:54` Tevez cannot keep it in.  
 `05:58` Taiwo and Hill have hardly put a foot wrong.  
 `06:01` Taiwo drives it along the ground to Zamora.  
 `06:04` Silva blocks the pass, and it spins away to nobody.  
 `06:11` Cisse, from outside the box, just to say hello!  
-`06:15` Hart catches it.  
+`06:15` Safe with Hart.  
 `06:21` Nasri to Aguero, in the middle of the box! He shoots!  
 `06:25` A leg, a hip, something. QPR block it.  
 `06:31` Here is Silva, with time to lift his head.  
@@ -139,7 +139,7 @@ Only the time and the words. Who reads a line, and whether the play in it is sim
 
 ## Second half
 
-`10:26` Hart has nothing to do and everything to think about.  
+`10:26` Nothing for Hart to do, everything to think about.  
 `10:31` Clichy crosses, Aguero, six yards out!  
 `10:34` Kenny throws up a hand and saves!  
 `10:41` Nasri tries his luck from outside the box!  
