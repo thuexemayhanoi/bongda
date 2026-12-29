@@ -1,0 +1,56 @@
+# A lighter copy of finished films, Full HD still, under 500 MB each: what fits in a chat or a phone.  Started by hand only.
+name: Lighter copies
+on:
+  workflow_dispatch:
+    inputs:
+      keys:
+        description: Keys of the films with spaces between them
+        required: true
+      run:
+        description: Number of the run that made them
+        required: true
+permissions:
+  contents: read
+  actions: read
+run-name: Lighter copies
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      keys: ${{ steps.k.outputs.keys }}
+    env:
+      KEYS: ${{ inputs.keys }}
+      RUN: ${{ inputs.run }}
+    steps:
+      - id: k
+        run: |
+          [[ "$KEYS" =~ ^[0-9a-z\ -]+$ && "$RUN" =~ ^[0-9]+$ ]] || { echo "keys or run not valid"; exit 1; }
+          echo "keys=$(jq -cn --arg k "$KEYS" '$k | split(" ") | map(select(. != ""))')" >> "$GITHUB_OUTPUT"
+  light:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        key: ${{ fromJSON(needs.list.outputs.keys) }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: "film-${{ matrix.key }}", run-id: "${{ inputs.run }}", github-token: "${{ github.token }}" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Two passes, so that every megabyte goes where the picture needs it
+        run: |
+          set -e
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video.mp4)
+          K=$(python3 -c "print(int(478 * 8388.608 / $D - 160))")
+          X="-c:v libx264 -preset medium -b:v ${K}k -maxrate 7000k -bufsize 14000k"
+          ffmpeg -y -v error -i video.mp4 -an $X -pass 1 -f mp4 /dev/null
+          ffmpeg -y -v error -i video.mp4 $X -pass 2 -c:a aac -b:a 160k -movflags +faststart light.mp4
+          python3 -c "
+          import json, os, subprocess
+          q = lambda f: float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout)
+          mb = os.path.getsize('light.mp4') / 1048576; print(mb, q('video.mp4'), q('light.mp4'), $K)
+          assert mb < 498 and abs(q('video.mp4') - q('light.mp4')) < 0.2"
+      - uses: actions/upload-artifact@v4
+        with: { name: "light-${{ matrix.key }}", path: light.mp4, retention-days: 30, compression-level: 0 }
