@@ -156,6 +156,8 @@ def draw(y, d, chunks, jobs):
 
 
 def join(d, chunks, sound, out, cut=None):
+    if gone := [i for i in chunks if not os.path.exists(f"{d}/v_{i:05d}.mp4")]:
+        sys.exit(f"{len(gone)} of {len(chunks)} picture files are missing, the first is v_{gone[0]:05d}.mp4: nothing was joined")
     open(f"{d}/list.txt", "w").write("".join(f"file 'v_{i:05d}.mp4'\n" for i in chunks))
     sh("ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", 0, "-i", f"{d}/list.txt", "-i", sound, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart", out)
     q = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,duration,width,height,nb_frames", "-of", "json", out], capture_output=True, text=True).stdout)["streams"]
