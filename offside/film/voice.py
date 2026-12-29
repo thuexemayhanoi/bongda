@@ -155,7 +155,7 @@ def guess(text, who, speed):
     return np.zeros(int(t * SR), np.float32), dict(words=out, heard="", extra=[])
 
 
-def lay(plan, M, speed):
+def lay(plan, M, speed, air=0.0):  # air: seconds of extra quiet after every beat, half of it at every pause inside one
     t, track, B, bad = 0.25, [], [], []
     for b in plan["beats"]:
         t += next((i["s"] for i in b["items"] if i["kind"] == "lead"), 0)
@@ -168,7 +168,8 @@ def lay(plan, M, speed):
             track.append((t, x))
             words += [[w, round(t + a, 3), round(t + e, 3), s["who"]] for w, a, e in m["words"]]
             S.append([s["who"], round(t, 3), round(t + len(x) / SR, 3)])
-            t += len(x) / SR + s.get("rest", 0.1 if s is not b["segs"][-1] else 0)
+            r = s.get("rest", 0.1 if s is not b["segs"][-1] else 0)
+            t += len(x) / SR + r + (air / 2 if r >= 0.2 else 0)
         its = []
         for i in b["items"]:
             if i["kind"] == "lead":
@@ -176,6 +177,7 @@ def lay(plan, M, speed):
             k = i["at"]
             its.append(dict(i, t=round(words[k - 1][2] + 0.03 + i["gap"] if k and (i.get("hold") or i.get("gap")) else words[k][1] - 0.04 if k < len(words) else words[-1][2] + 0.03, 3)))
         gap = 0.22 if b["segs"][-1]["text"].rstrip()[-1:] in ".!?" else 0.08
+        gap += air
         B.append(dict(t0=round(t0, 3), t1=0, words=words, segs=S, items=its))
         t += gap
     for i, b in enumerate(B):
@@ -189,6 +191,7 @@ def main():
     plan, out = json.load(open(sys.argv[1])), sys.argv[2]
     if plan["head"]["id"][0] == "L":
         LOW, HIGH = 602.0, 900.0
+        plan["head"].setdefault("speed", 0.93)
     os.makedirs(out, exist_ok=True)
     M = guess if "--guess" in sys.argv else Mouth(os.path.join(out, "say"))
     speed = float(plan["head"].get("speed", 0.96))
@@ -200,6 +203,14 @@ def main():
         print(f"speed {speed:.3f}: {end:.1f} s, {len(bad)} doubtful", flush=True)
         if LOW <= end <= HIGH or M is guess:
             break
+        if end < LOW and plan.get("close"):  # a long film that is a little short gets longer pauses, not a second recording
+            room = len(plan["beats"]) - 1 + sum(q.get("rest", 0) >= 0.2 for b in plan["beats"][:-1] for q in b["segs"]) / 2
+            air = (LOW + 2 - end) / room
+            if air <= 0.55:
+                t, track, B, bad = lay(plan, M, speed, air)
+                end = B[-1]["t0"] + 20
+                print(f"{air:.2f} s more quiet after every beat: {end:.1f} s", flush=True)
+                break
         s2 = min(1.18, max(0.9, speed * end / (LOW + 3 if end < LOW else HIGH - 3)))
         if abs(s2 - speed) < 0.004:
             break
