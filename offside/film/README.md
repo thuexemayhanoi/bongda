@@ -71,3 +71,13 @@ Short phải từ 2:30 đến 2:55. Số từ cộng ba lần số giây nghỉ 
 - Thu xong máy nghe lại từng câu, có chữ ngoài kịch bản thì thu lại.
 - Tiếng -14 LUFS, đỉnh dưới -0,8 dB, hình và tiếng lệch không quá 0,25 giây.
 - Hai phim liền nhau không mở cùng bối cảnh, một bối cảnh mở tối đa 5 phim.
+
+## Phim dài (L01 đến L50)
+
+- Khung ngang 1920×1080, 10 đến 15 phút, file ở `offside/films/Lxx/`: `script.txt`, và sau khi dựng có `.srt`, `.jpg` (thumbnail), `.json` (SEO). Phim MP4 không để trong repo.
+- `make.py check` đòi: số từ + 3 × số giây nghỉ từ 1.980 đến 2.900, ít nhất 3 chương (`== Tên chương`). Thực tế cần khoảng 50 cảnh, mỗi cảnh khoảng 36 từ, chừng 1.900 từ.
+- `alt:` là tiêu đề dự phòng, `thumb:` là chữ thumbnail (dấu `/` xuống dòng), `poster:` là hình thumbnail: nhân vật đặt ở x từ 40 trở lên vì chữ nằm bên trái.
+- 20 giây cuối là màn hình kết thúc: chừa chỗ cho nút đăng ký, video phù hợp nhất với người xem và danh sách phát.
+- Mặt đất ở y = 46. Bóng rơi thì cho `^to=x,46,giây`, để y nhỏ hơn là bóng ra khỏi khung.
+- Bóng thường là `ball@x,y*1.6`. Đọc `Ball in... Ball in...` liền nhau máy nghe dễ báo sai chữ, nên viết khác đi.
+- Dựng: `gh workflow run "Offside films" --ref main -f ids="L38"`, mỗi phim một máy, khoảng 35 đến 45 phút.

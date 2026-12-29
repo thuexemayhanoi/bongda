@@ -73,6 +73,6 @@ g.draw('U FBC-003 0 0 1; U FCH-001 -20 50 .31 0 run m joy; U FCH-002 6 50 .05 0 
 
 ## Chờ chủ kênh chốt
 
-1. **Khung hình phim dài.** Ma trận đang ghi phim dài là khung ngang 1920×1080, còn `AGENTS.md` ghi lệnh ngày 28/12/2026 là mọi video mới làm khung dọc. Tài sản dùng được cả hai.
+1. **Khung hình phim dài: ngang 1920×1080** (chủ kênh chốt ngày 29/12/2026). Shorts vẫn khung dọc.
 2. **Giọng phụ** cho Nana Dot và Gerald. Luật đang là một giọng duy nhất.
 3. **Nghe tiếng.** Chưa có tai người nghe 343 file âm thanh, xem mục "Nên nghe thử trước" trong `qa/QA.md`.
