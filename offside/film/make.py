@@ -53,6 +53,10 @@ def gate(i, P, soft=False):
     n = P["words"] + int(3 * P["rests"])  # a second of silence is as long as three words
     if i[0] == "S" and not 460 <= n <= 575:
         bad.append(f"{P['words']} words and {P['rests']} s of pauses = {n}; a Short needs 460 to 575")
+    if i[0] == "L" and not 1880 <= n <= 2900:
+        bad.append(f"{P['words']} words and {P['rests']} s of pauses = {n}; a long film needs 1880 to 2900")
+    if i[0] == "L" and sum(1 for b in P["beats"] if b.get("chapter")) < 3:
+        bad.append("a long film needs three chapters or more")
     if len(H["thumb"].split("/")) > 3 or max(map(len, H["thumb"].split("/"))) > 14:
         bad.append("thumbnail: up to three lines of 14 letters")
     if bad:
@@ -77,7 +81,7 @@ def srt(i):
     for k, w in enumerate(W):
         c = C[-1] if C else None
         n = sum(len(q[0]) + 1 for q in c) + len(w[0]) if c else 0
-        if not c or n > 56 or c[-1][3] != w[3] or re.search(r"[.!?][\"”]?$", c[-1][0]) and n > 14 or w[1] - c[-1][2] > 0.8 or w[2] - c[0][1] > 4.2:
+        if not c or n > (72 if i[0] == "L" else 56) or c[-1][3] != w[3] or re.search(r"[.!?][\"”]?$", c[-1][0]) and n > 14 or w[1] - c[-1][2] > 0.8 or w[2] - c[0][1] > (5 if i[0] == "L" else 4.2):
             C.append([])
         C[-1].append(w)
     st = lambda t: f"{int(t // 3600):02d}:{int(t // 60) % 60:02d}:{int(t) % 60:02d},{int(round(t * 1000)) % 1000:03d}"
@@ -86,7 +90,7 @@ def srt(i):
         a, z = c[0][1], c[-1][2]
         z = min(z + 0.35, C[k + 1][0][1] - 0.02) if k + 1 < len(C) else z + 0.6
         s = " ".join(q[0] for q in c)
-        if len(s) > 30:
+        if len(s) > (40 if i[0] == "L" else 30):
             m = min((q.start() for q in re.finditer(" ", s)), key=lambda q: abs(q - len(s) / 2))
             s = s[:m] + "\n" + s[m + 1 :]
         L.append(f"{k + 1}\n{st(a)} --> {st(max(z, a + 0.3))}\n{s}\n")
@@ -101,12 +105,16 @@ def seo(i, P):
     hs = (["#shorts"] if i[0] == "S" else []) + ["#football", "#animation", "#funny"] + own
     hs = list(dict.fromkeys(hs))[:6]
     title = re.sub(r"\s+", " ", H["title"])
-    body = f"{H['desc']}\n\n{H['pin']}\n\nThis is Offside, a small town where football is the law. Every film is one strange rule, one very bad day and one football.\n\nEverything here is made up: the town, the people, the rules and the scores. Drawn with code, with an AI voice. No real players, clubs or competitions.\n\n{' '.join(hs)}"
+    ch = [(b["chapter"], t["t0"]) for b, t in zip(P["beats"], T["beats"]) if b.get("chapter")]
+    if ch:
+        ch[0] = (ch[0][0], 0)
+    chap = "".join(f"{int(t) // 60}:{int(t) % 60:02d} {c}\n" for c, t in ch) + "\n" if ch else ""
+    body = f"{H['desc']}\n\n{H['pin']}\n\n{chap}This is Offside, a small town where football is the law. Every film is one strange rule, one very bad day and one football.\n\nEverything here is made up: the town, the people, the rules and the scores. Drawn with code, with an AI voice. No real players, clubs or competitions.\n\n{' '.join(hs)}"
     d = dict(id=i, series="Offside, the town where football is the law", title=title, title_alternatives=[q.strip() for q in H.get("alt", "").split("/") if q.strip()], description=body, main_keyword=g[0], keywords=g[:8], tags=g, hashtags=hs,
              category="Comedy", category_id="23", language="en", default_audio_language="en-US", hook=H["hook"].replace("/", " "), town_law=H["rule"], pinned_comment=H["pin"],
              video=f"{i}.mp4", thumbnail=f"{i}.jpg", thumbnail_text=H["thumb"].replace("/", " "), subtitles=f"{i}.srt",
-             format="1080x1920, 30 fps", seconds=round(T["end"], 1), words=P["words"], ai_voice=True, made_for_kids=None, made_for_kids_note="The owner decides this when uploading.",
-             upload=dict(privacy="private until the owner says so", playlist="Offside: The Town Where Football Is the Law", comments="on"))
+             format="1920x1080, 30 fps" if i[0] == "L" else "1080x1920, 30 fps", seconds=round(T["end"], 1), words=P["words"], ai_voice=True, made_for_kids=None, made_for_kids_note="The owner decides this when uploading.",
+             chapters=[dict(at=round(t), title=c) for c, t in ch], end_screen=dict(start=round(T["end"] - 20, 2), end=round(T["end"], 2), elements=["subscribe", "video: best for viewer", "playlist"]) if P.get("close") else None, upload=dict(privacy="private until the owner says so", playlist="Offside: The Town Where Football Is the Law", comments="on"))
     json.dump(d, open(f"{home(i)}/{i}.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
 
 
@@ -119,9 +127,11 @@ def test(i, f):
     q = json.loads(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration,size:stream=codec_type,width,height,r_frame_rate,duration", "-of", "json", f], capture_output=True, text=True, check=True).stdout)
     v, a = [next(s for s in q["streams"] if s["codec_type"] == k) for k in ("video", "audio")]
     d, bad = float(q["format"]["duration"]), []
-    if (v["width"], v["height"], v["r_frame_rate"]) != (1080, 1920, "30/1"):
+    if (v["width"], v["height"], v["r_frame_rate"]) != ((1920, 1080, "30/1") if i[0] == "L" else (1080, 1920, "30/1")):
         bad.append(f"size {v['width']}x{v['height']} {v['r_frame_rate']}")
     if i[0] == "S" and not 149.5 <= d <= 175.5:
+        bad.append(f"{d:.1f} s long")
+    if i[0] == "L" and not 600 <= d <= 901:
         bad.append(f"{d:.1f} s long")
     if abs(float(v["duration"]) - float(a["duration"])) > 0.25:
         bad.append("picture and sound differ in length")

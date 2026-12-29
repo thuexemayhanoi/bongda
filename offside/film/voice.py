@@ -185,13 +185,18 @@ def lay(plan, M, speed):
 
 
 def main():
+    global LOW, HIGH
     plan, out = json.load(open(sys.argv[1])), sys.argv[2]
+    if plan["head"]["id"][0] == "L":
+        LOW, HIGH = 602.0, 900.0
     os.makedirs(out, exist_ok=True)
     M = guess if "--guess" in sys.argv else Mouth(os.path.join(out, "say"))
     speed = float(plan["head"].get("speed", 0.96))
     for k in range(4):
         t, track, B, bad = lay(plan, M, speed)
-        end = t + 1.0
+        end = B[-1]["t0"] + 20 if plan.get("close") else t + 1.0  # the end card stands 20 seconds, the longest that YouTube allows
+        if plan.get("close") and t > end - 2:
+            sys.exit("the last words are longer than the end card")
         print(f"speed {speed:.3f}: {end:.1f} s, {len(bad)} doubtful", flush=True)
         if LOW <= end <= HIGH or M is guess:
             break
@@ -208,7 +213,7 @@ def main():
     if end < LOW:
         if end < LOW - 4 and M is not guess:
             sys.exit(f"{end:.1f} s: too short, write more words")
-        end = LOW
+        end = end if plan.get("close") else LOW
     n = int(end * SR)
     v = np.zeros(n, np.float32)
     for a, x in track:

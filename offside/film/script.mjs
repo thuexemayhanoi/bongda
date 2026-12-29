@@ -36,10 +36,12 @@ function speech(s) { // -> { segs: [{ who, up, text }], items: [{ kind, at: word
 }
 export function read(file) { const p = parse(fs.readFileSync(file, 'utf8'), file); if (p.head.poster) { const q = parse(`id: x\ntitle: x\nthumb: x\nhook: x\ndesc: x\ntags: x\npin: x\nrule: x\n---\n${p.head.poster} | x`, file + ' poster'); p.bad.push(...q.bad); p.poster = q.beats[0]; } else p.bad.push(`${file}: no poster:`); return p; }
 function parse(text, file) {
-  const L = text.split('\n'), H = {}, B = [], bad = []; let i = 0, music = null, set = null, cast = new Map(), n = 0;
+  const L = text.split('\n'), H = {}, B = [], bad = []; let chapter = '', i = 0, music = null, set = null, cast = new Map(), n = 0;
   for (; i < L.length && L[i].trim() !== '---'; i++) { const k = L[i].indexOf(':'); if (k > 0) H[L[i].slice(0, k).trim()] = L[i].slice(k + 1).trim(); }
+  if (H.end) L.push('# 1 .9', `${H.endset || 3} wide | pip.wave.joy@-9,46 til.wave.joy@9,46 | ${H.end}`);
   for (i++; i < L.length; i++) { const s = L[i].trim(); if (!s || s.startsWith('//')) continue; try {
     if (s[0] === '#') { const [id, vol] = s.slice(1).trim().split(/\s+/); music = { id: /^\d+$/.test(id) ? 'FNH-' + id.padStart(3, '0') : id, vol: +(vol || 1) }; if (!fs.existsSync(new URL(`../sound/files/${music.id}.ogg`, import.meta.url))) throw Error('no music ' + id); continue; }
+    if (s.startsWith('== ')) { chapter = s.slice(3).trim(); if (chapter.length > 40) throw Error('chapter longer than 40'); continue; }
     const P = s.split('|').map(v => v.trim()); if (P.length !== 3) throw Error('three parts: set and camera | cast | words');
     const b = { n: ++n, line: i + 1, cam: 'auto', cam2: '' }; let fresh = false;
     for (const w of P[0].split(/\s+/).filter(Boolean)) { const q = /^(?:([a-z]?)(\d{1,3}))$/.exec(w); if (q) { const id = (q[1] === 'v' ? 'FBV-' : q[1] === 's' ? 'FTR-' : 'FBC-') + q[2].padStart(3, '0'); if (!STORE[id]) throw Error('no set ' + w); if (id !== set) { fresh = true; set = id; } } else { const c = /^(wide|mid|auto|cu|top|low|as)(?:=(-?[a-z0-9":.]+(?:,-?[a-z\d.:]+)*))?([+\-!=<>~]*)$/.exec(w); if (!c) throw Error('camera? ' + w); b.cam = c[1]; if (c[2]) b.on = c[2]; b.cam2 = c[3] || ''; } }
@@ -48,11 +50,12 @@ function parse(text, file) {
     for (const [k, v] of cast) if (v.at.out) next.delete(k);
     for (const t of split(P[1])) { if (t === '!') { next.clear(); continue; } if (t[0] === '-') { const k = t[1] === '"' ? t.slice(1).replace(/^("[^"]*")/, v => v.replace(/[^A-Za-z0-9"]/g, '')) : t.slice(1); if (!next.has(k)) throw Error('not here: ' + k); next.delete(k); continue; } const o = actor(t), old = next.get(o.key); if (o.x === undefined && !old && !['trick', 'law'].includes(o.type)) throw Error('where does it stand? ' + t);
       if (old) { const { at, ...r } = o; const c = { ...old, ...r, id: o.spec || o.id !== idOf(o.key.split(':')[0]) ? o.id : old.id, at: { ...old.at, ...at }, was: 1 }; if (o.stance || o.raw || o.move) { if (!o.move) delete c.move; if (!o.raw) delete c.raw; if (!o.run) c.run = 0; if (!o.walk) c.walk = 0; if (!o.stance && o.move) c.stance = undefined; } if (!o.left && (o.stance || o.x !== undefined || o.mood === undefined)) c.left = /\.l(\.|@|\^|\*|$)/.test(t) ? 1 : o.x !== undefined || o.stance ? 0 : old.left; c.talk = o.talk || 0; next.set(o.key, c); } else next.set(o.key, o); }
-    cast = next; b.cast = [...next.values()].map(v => ({ ...v })); Object.assign(b, speech(P[2])); if (!b.segs.length) throw Error('nobody says anything'); b.music = music; B.push(b);
+    cast = next; b.cast = [...next.values()].map(v => ({ ...v })); Object.assign(b, speech(P[2])); if (!b.segs.length) throw Error('nobody says anything'); b.music = music; if (chapter) { b.chapter = chapter; chapter = ''; } B.push(b);
     for (const it of b.items) if (it.kind === 'sfx' && !fs.existsSync(new URL(`../sound/files/${it.id}.ogg`, import.meta.url))) throw Error('no sound ' + it.id);
   } catch (e) { bad.push(`${file}:${i + 1}: ${e.message}`); } }
+  if (H.id?.[0] === 'L' && !H.end) bad.push(`${file}: no end:`);
   for (const k of ['id', 'title', 'thumb', 'hook', 'desc', 'tags', 'pin', 'rule']) if (!H[k]) bad.push(`${file}: no ${k}:`);
   if (H.title && H.title.length > 95) bad.push(`${file}: title longer than 95`);
-  return { head: H, beats: B, bad, words: B.reduce((a, b) => a + b.words, 0), rests: +B.reduce((a, b) => a + b.segs.reduce((q, x) => q + (x.rest || 0), 0), 0).toFixed(1) };
+  return { head: H, close: !!H.end, beats: B, bad, words: B.reduce((a, b) => a + b.words, 0), rests: +B.reduce((a, b) => a + b.segs.reduce((q, x) => q + (x.rest || 0), 0), 0).toFixed(1) };
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) { let e = 0; for (const f of process.argv.slice(2).filter(a => a.endsWith('.txt'))) { const p = read(f), o = process.argv.slice(2).find(a => a.endsWith('.json')); if (p.bad.length) { console.log(p.bad.join('\n')); e = 1; } else if (o) fs.writeFileSync(o, JSON.stringify(p)); console.log(p.head.id, p.beats.length, 'beats', p.words, 'words', p.rests, 's of pauses', new Set(p.beats.map(b => b.set)).size, 'sets'); } process.exit(e); }
