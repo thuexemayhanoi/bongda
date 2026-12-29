@@ -113,7 +113,16 @@ def sounds(text, say, phon):
     return re.sub("\x01(\\d+)\x02", lambda m: hold[int(m[1])], ipa)
 
 
-def signature(l, v, h, say={}):
+def settings(S):
+    "voices and the reading of names for one script; club and Euro films (key 001-...) add the names of the shoot-out films and their own list"
+    load = lambda f: json.load(open(os.path.join(HERE, "..", f), encoding="utf8"))
+    cfg = load("data/voices.json")
+    if re.match(r"\d{3}-", str(S.get("key", ""))):
+        cfg["say"] = cfg.get("say", {}) | load("shootouts/say.json") | load("films/say.json")
+    return cfg
+
+
+def signature(l, v, h, say):
     "a line is recorded again when its words, its voice, its room or the reading of a name in it change"
     q = [l["text"], {k: v[k] for k in ("voice", "lang", "speed")}, round(l["end"] - l["start"], 2), HEAT[h]]
     if n := {a: b for a, b in say.items() if re.search(rf"\b{re.escape(a)}\b", l["text"])}:
@@ -127,12 +136,9 @@ def main():
     script, out = argv
     if check(script):
         sys.exit("script rejected, nothing was recorded")
-    cfg = json.load(open(os.path.join(HERE, "..", "data", "voices.json"), encoding="utf8"))
     S = json.load(open(script, encoding="utf8"))
-    if re.match(r"\d{3}-", str(S.get("key", ""))):  # club and Euro films: names from the shoot-out films and their own list
-        for f in ("shootouts/say.json", "films/say.json"):
-            cfg["say"] = cfg["say"] | json.load(open(os.path.join(HERE, "..", f), encoding="utf8"))
-        print(len(cfg["say"]), "names are read from the lists", flush=True)
+    cfg = settings(S)
+    print(len(cfg.get("say", {})), "names are read from the lists", flush=True)
     lines, goals = S["lines"], [e["t"] for e in S.get("events", []) if e["type"] == "goal"]
     os.makedirs(out, exist_ok=True)
     log = f"{out}/heard.json"

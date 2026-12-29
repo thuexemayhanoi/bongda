@@ -92,10 +92,10 @@ def screen_hits(r):
 
 def made_hits(year, out):
     "recordings and subtitles: every line must have been listened to, in the voice that is chosen now"
-    from voice import heat, signature
+    from voice import heat, settings, signature
 
     d = json.load(open(f"{ROOT}/matches/{year}/script.json", encoding="utf8"))
-    cfg = json.load(open(f"{ROOT}/data/voices.json", encoding="utf8"))["voices"]
+    cfg = settings(d)
     goals = [e["t"] for e in d.get("events", []) if e["type"] == "goal"]
     p, bad = f"{out}/voice/heard.json", []
     H = json.load(open(p, encoding="utf8")) if os.path.exists(p) else {}
@@ -103,7 +103,7 @@ def made_hits(year, out):
         q = H.get(l["id"], {})
         if not q.get("ok") or not q.get("heard"):
             bad.append((l["id"], ["not listened to"], l["text"][:60]))
-        elif q["sig"] != signature(l, cfg[l["voice"]], heat(l, goals)):
+        elif q["sig"] != signature(l, cfg["voices"][l["voice"]], heat(l, goals), cfg.get("say", {})):
             bad.append((l["id"], ["an old recording"], l["text"][:60]))
         elif set(names(q["heard"])) - set(names(l["text"])):
             bad.append((l["id"], names(q["heard"]), q["heard"][:90]))
