@@ -1085,7 +1085,7 @@ class Match:
             if s.cuts and abs(s.cuts[-1] - t) < 0.02:
                 s.pos[m] = target[:2] - np.array([w * 2.0, 2.5 * (1 if pts[-1][1] > target[1] else -1)])
         # one defender goes with the scorer
-        if foes and len(C) > 1:
+        if foes and len(C) > 1 and not (s.film and x["dead"] == "penalty"):  # at a penalty everybody waits outside the box
             m = min((k for k in foes if k != s.find(e.get("by"), t)), key=lambda k: np.hypot(*(s.pos[k] - pts[-1])))
             s.assign[m] = (pts[-1] + G((1.8, 1.4 * (1 if pts[-1][1] * w < 0 else -1))) * np.array([1, 1]), C[-1]["t0"])
         # the ball after the shot
