@@ -277,7 +277,7 @@ def record(d):
     T = sorted(d["teams"], key=lambda t: t["team"]); w = d["winner"]; l = next(t["team"] for t in T if t["team"] != w); y = Film(d["key"], int(d["date"][:4])); g = GROUNDS[d["ground"]]; goals = []
     kits = {("winner" if t["team"] == w else "runner_up"): t["kit"] for t in T}
     m = dict(year=int(y), key=d["key"], comp=d["comp"], date=d["date"], winner=w, runner_up=l, codes=[t["code"] for t in sorted(T, key=lambda t: t["team"] != w)], extra_time=bool(d["pens"]) or any(e["m"] > 90 for e in d["ev"]), venue=g["name"], city=g["city"], country=g["country"],
-             home=None if d.get("home", "-") == "-" else d["home"], ground=d["ground"], light=d["light"], ball=d.get("ball", "modern"), shirt_numbers=True, cup=d.get("cup", "yes") == "yes", kits=kits, kit_status=d.get("kits", "traditional"))
+             home=None if d.get("home", "-") == "-" else d["home"], ground=d["ground"], light=d["light"], ball=d.get("ball", "modern"), shirt_numbers=d.get("numbers", "yes") == "yes", cup=d.get("cup", "yes") == "yes", kits=kits, kit_status=d.get("kits", "traditional"))
     if d.get("agg"): m["agg"] = [int(q) for q in d["agg"].split("-")]
     if d.get("through"): m["through"] = d["through"]
     return y, m, T
