@@ -1,0 +1,49 @@
+id: S13
+title: Foul Someone, and You're Best Friends for a Week 🤝😅 Funny Football Cartoon
+alt: He Fouled Pip and Got a Best Friend / Seven Days With the Most Annoying Man in Town
+thumb: FOUL =/BEST FRIENDS
+hook: FOUL HIM?/BE HIS FRIEND!
+rule: FOUL = BEST FRIENDS
+poster: 32 | baz.T16.sit.blank@-18 pip.T1.hands.joy@18 b20@0,44*1.5
+desc: In Offside, if you foul somebody you must be best friends for seven days. Baz kicks Pip on Saturday, and by Sunday they share one scarf and one ball. Baz counts every hour. Then the week is over, and his foot does something strange.
+tags: football foul, funny friends, best friends comedy, football comedy, funny football story, weird laws, striker funny
+pin: Who would you foul just to get a week with them? 🤝
+---
+# 4
+3 | pip.run.joy@-6 baz.run.angry@-46^to=-16,46,1.2 ball@8,46 | Baz is late for the ball. So Baz takes the ball, and the leg, and most of Pip. ~c31
+auto! | pip.(r_-84_hy_8).dizzy@12,46 baz.stand.blank@-20 f3@12,70 ref.up.calm@36,56^in=60 | Foul! ~c50 And everybody in the stadium goes "Oooh". ~c48 Not because of Pip. They're sorry for Baz.
+cu=ref | ref.hips.smug | ref"Seven days." baz"No. Please. Give me the red card!"
+# 1
+5 | law"FOUL_=/BEST_FRIENDS":1 pip.wave.joy@-14 baz.stand.pain@14 | In Offside, football is the law. If you foul somebody, you have to be best friends for one week. Real best friends.
+auto | c21 pip.hold.love baz.stand.sleepy p128@0,76*20^pop^at=.6 | The town gives you one scarf. For two people. ~a155 You do everything together. You eat together, you walk together, and you laugh at bad jokes.
+# 13
+30 | pip.M55.joy@-18 baz.sit.pain@18 p251@34,112*14 | Day one. Pip sings. He sings all day long. In the kitchen, in the garden, through the bathroom door. He only knows one song, and he only knows half of it. ~a38
+cu=baz | baz.stand.quiver "6_DAYS_LEFT".r@0,96^at=.5 | Baz looks at the clock. ~a132 A hundred and sixty-one hours to go.
+57 | nan.M57.calm@-24 baz.sit.fear@10 n24@10,72*14 pip.hold.joy@36,46 | Day two. They look after Nana Dot's cat. The cat has never liked anybody. It bit the postman through the letterbox. She sits down on Baz. ~a105 For four hours.
+as=10,50,60 | baz.sit.blank n24@10,72*14 | He needs the toilet. (.4) He doesn't move. ~c40
+v53 | nan.show.smile@-22 baz.M57.grit@4 pip.M57.joy@30,46 | Day three. Knitting. Pip makes a scarf. Baz makes a knot. It's a very big knot. He's strangely proud of it. ~a135
+19 | pip.show.joy@-20 baz.show.pain@16 p131@-2,66*18 | Day four. One milkshake. Two straws. Everybody from the team walks past. ~c47 All of them. Twice. Somebody brings a camera. ~a36
+# 15
+32 | baz.T16.(r_-84_hy_10).blank@-8,54 pip.T1.(r_84_hy_10).sleepy@10,46 b20@0,50*1.4 | Best friends also share a ball at night. (.4) That's in the rules, too. ~a64
+cu=baz | baz.T16.stand.blank | Pip talks in his sleep. He says pass. He says, "Pass, Baz. Pass." (.5) And nobody ever says that to Baz. They always say shoot.
+# 3
+v28 | baz.think.doubt@-14 pip.sit.smile@16 | Day five. They sit on the bridge. pip"What do you do, when you're not the best?" baz"I'm always the best."
+cu=baz | baz.stand.quiver | (.5) baz"I practise. (.3) At night. So nobody sees." ~a67
+auto | pip.show.smile@16 | pip"I practise in front of everybody. It's much worse." ~c47
+cu=baz+ | baz.stand.joy | And Baz laughs. A real one. He sounds like a small goat. He covers his mouth. ~a154
+# 10
+v59 | baz.kick.joy@-22 ball@-10^fly=20,64,20,.7^at=.3 pip.keep.joy@24,46 | Day six. They play in the park until it's dark. No scores. No crowd. Baz passes the ball eleven times.
+31 | n56.hands.jaw@-28 baz.stand.blush@4 pip.hold.joy@28,46 | His mum asks if he's ill. He says please, and she calls the doctor.
+# 11
+5 | ref.show.calm@0 baz.stand.blank@-22 pip.stand.sad@24 p128@0,76*18 | And then it's Saturday. Day seven. The referee takes the scarf back. ~a164 ref"That's it. You're free." 
+cu=pip | pip.wave.smile | pip"Okay. Bye, Baz. It was my favourite foul." ~c40
+33 | baz.sit.sad@0 | Baz goes home. It's a big house. It's a clean house. (.4) It's a very quiet house. ~a67
+as=0,50,56 | baz.sit.quiver p251@18,96*14 | He looks at the clock. ~a132 He starts to sing. Half of a song.
+# 4
+3 | pip.stand.smile@6 baz.walk.calm@-40^to=-18 ball@34 | On Sunday, there's another match. Pip is standing in the middle of the pitch. The ball is on the other side. Nobody's near.
+cu=baz | baz.stand.glance | Baz looks left. He looks right. He walks up to Pip, very slowly...
+auto! | baz.kick.smug@-16 pip.sit.jaw@8 f7@8,96 | and he kicks him, very gently, on the foot. ~c35 {{FOUL!}}:r ~c50
+cu=baz | baz.hands.smug | baz"Oh no. (.4) How terrible. (.4) Seven more days."
+# 1
+v25 | pip.hold.love@-12 baz.hold.smile@12 p128@0,76*20 | He has already brought the scarf. ~a38
+5 mid | ger.smile.feet@16*1.6 pip.wave.joy@-14 | Now it's your turn. Who would you foul, only to get one more week with them?

@@ -1,0 +1,54 @@
+id: S05
+title: You Can Get a Red Card at Your Own Birthday 🟥🎂 Funny Football Cartoon
+alt: Sent Off From His Own Birthday Party / The Whole Town Wants a Red Card
+thumb: SENT OFF/FROM HIS PARTY
+hook: RED CARD AT/YOUR OWN PARTY!
+rule: A RED CARD WORKS ANYWHERE
+poster: 50 | ref.up.angry@-20 pip.shrug.cry@18 p113@-10,96*24 p110@18,99*13 p109@0,46*20^f
+desc: In Offside a red card works everywhere. Mum is sent out of the kitchen, the teacher out of the classroom, and Pip out of his own birthday party. They all have to stand on one lawn. And that lawn turns out to be the best place in town.
+tags: red card, football referee, birthday comedy, funny referee, football comedy, weird laws, funny football story
+pin: What would YOU get a red card for in your own house? 🟥
+---
+# 2
+50 | pip.bow.joy@-6,44^f p109@14,43*26^f p110@-4,90*13^f n51.cheer.joy@44 ref.stand.angry@-34 | It is Pip's birthday. He takes a big breath, he blows out the candles... ~a168
+auto! | pip.hands.jaw ref.up.angry p113@-24,94*22^pop -p110 | and the referee sends him off! ~a32 {{RED CARD!}}:r
+cu=ref | ref.point.angry | ref"Time-wasting! You waited until they finished the song!"
+# 1
+5 | law"A_RED_CARD/WORKS_ANYWHERE":1 ref.hips.focus@0 | This is Offside, where football is the law. A red card works everywhere. You must leave, and you can't come back until midnight.
+# 13
+31 | n31.hold.joy@-16 p115@4,78*16 ref.up.angry@28 p113@20,96*18^pop^at=.6 | Pip's mum got one on Tuesday. In her own kitchen. Dangerous play, with a pancake. ~a159
+1 | n50.point.shout@-22 ref.up.angry@22 "YELLOW".y@-10,122^at=.35 "YELLOW":2.y@-6,108^at=.7 | The maths teacher got two yellows. One for shouting. And one for asking who shouted.
+47 | n307.hands.jaw@4 p102@4,64*18^f ref.up.calm@-28 | One man was sent off from his own bath. ~a131 Nobody talks about that. Especially not the man.
+v25 | n12.up@16 ref.up.angry@-20 p113@-10,96*18^pop^at=.4 | And the town goose was sent off for bad language. ~a7
+# 11
+v27 | pip.walk.sad@-34^to=20 | So where do you go, when you can't go home? There is one place in Offside with no rules at all.
+51 | pip.stand.sad@-20 n31.sit.sad@14 p115@28,58*14 | It is just some grass behind the car park. And sitting on the grass is Pip's mum, with her pan.
+51 wide | n50.sit.sad@-38 n307.stand.blank@42 p102@42,62*16^f n12@6,42 pip.stand.blank@-16 n31.sit.sad@22 | The maths teacher is there, too. And the goose. And the man from the bath. He has a towel. Thank goodness.
+auto | n31.sit.calm n50.sit.blank | Nobody says anything. ~a67 It's a little bit embarrassing.
+# 10
+cu=n31 | n31.think.doubt | Then Mum looks at her pan. She looks at the hungry faces. ~c40
+51 | n31.hold.joy@0 p115@16,78*18 f27@16,92 pip.cheer.joy@-24 n50.cheer.joy@40 -n12 -n307 | And she makes pancakes. Dangerous ones. She throws them very high, and she doesn't care who is watching. ~a159
+# 1
+51 wide | ball@-20,56^fly=16,90,24,.8 pip.kick.joy@-30 n307.up.joy@34 p102@34,62*16^f n50.up.focus@8,56 n12@-6,44 -n31 -p115 | Somebody finds a ball. The teacher counts the goals. He gets it wrong, and nobody sends him off. The goose plays in defence. The goose is excellent. ~a7
+# 15
+50 | n51.stand.blank@0 p114@-34,52*18 p169@34,70*28 | And the birthday party? There is still music. There is still cake. But there is nobody to sing to.
+auto | n51.think.doubt f8@0,104 | Then, one by one, the guests look over the fence. That looks like fun. How do you get in there?
+cu=n51+ | n51.up.shout | You have to be sent off. ~c39
+# 4
+v26 auto! | n41.kick.shout@-24 ref.scared.jaw@16 p109@-14,74*16^fly=14,96,20,.6^at=.4 | So now the whole town wants a red card. People who were good all their lives. The baker throws a cake. ~c31
+5 | nan.(r_62_hy_10_lL_-10_10_lR_-20_0).grit@-40,48^to=26,48,.8 p119@30,50*36^shake | Nana Dot slides into a postbox. Both feet. ~a130
+22 | n21.up.joy@-10,58 ref.up.quiver@24 "RED".r@-26,126^at=.3 "RED":2.r@0,116^at=.45 "RED":3.r@26,126^at=.6 | The judge sends himself a rude letter. Red! Red! Red!
+cu=ref | -"RED" -"RED":2 -"RED":3 ref.up.dizzy "x40".y.no@16,98^at=.5 | Ref Crumb has never worked so hard. His arm hurts. His whistle is empty. ~a109
+# 9
+v59 wide | n201.cheer.joy@0,54*.8 n12@-30,44 b17@20,46 n31.hold.joy@36 | By six o'clock, everybody is on the grass. Four thousand one hundred and twelve people, and a goose.
+# 11
+18 | ref.stand.sad@0 | And the referee stands alone in an empty town. (.4) He blows his whistle. ~c50 Nobody is there to hear it.
+auto | ref.stand.quiver@-10 p113@14,52*12 | Far away, he can see the lights. He can hear them laughing. ~c47
+cu=ref | ref.shy.glance | He looks left. He looks right. He takes a very deep breath. ~a85
+# 27
+18 auto! | ref.up.angry@0 p113@12,96*22^pop | ref"That was a terrible decision, Crumb!" ~a32 And he shows himself the red card.
+auto | ref.point.shout | Then he argues with himself about it. So he gets another one. ~c40
+# 10
+51 | ref.stand.blush@-24 n31.show.smile@4 p115@18,80*16 pip.cheer.joy@30,56 | They kept him a pancake. It is still warm. Nobody laughs, and everybody moves over a little.
+v5 wide | n201.cheer.joy@0,56*.8 b17@0,46 | At midnight all the red cards end, and everybody may go home. (.4) Nobody goes home.
+51 | ger.joy.feet@-14*1.6 p110@-14,72*12 pip.hips.smile@16 | So tell me. What would you get a red card for, in your own house?

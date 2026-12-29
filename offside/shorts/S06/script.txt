@@ -1,0 +1,52 @@
+id: S06
+title: They Add Stoppage Time to Everything Here ⏱️😂 Funny Football Cartoon
+alt: This Maths Lesson Has 9 Extra Minutes / Nobody Wants This Dinner to End
+thumb: MATHS/+9 MINUTES
+hook: MATHS LESSON/+9 MINUTES?!
+rule: EVERYTHING GETS EXTRA TIME
+poster: 1 | n218.up.calm@-20 pip.hands.jaw@20 "+9".k@2,70*1.7
+desc: In Offside every minute you waste is added at the end. A bath gets four extra minutes, a meeting gets nine, and a wedding gets forty-five. Everybody hates the man with the board, until he sits down at Nana Dot's table.
+tags: stoppage time, added time football, funny football story, football comedy, funny school story, football rules, weird laws
+pin: What in your life needs more stoppage time? ⏱️
+---
+# 25
+1 | n50.point.calm@-26 pip.sit.sleepy@8,46 p251@22,114*16 | The maths lesson is over. ~a153 Pip has his bag. Pip has his coat. Pip is almost at the door.
+auto! | n218.up.calm@34^in=60 "+9".k@30,102*1.9^pop pip.hands.jaw@4 | And a man walks in with a board. {{+9!}}:r
+cu=pip | pip.stand.blank | Nine more minutes. Of maths. ~c38
+# 1
+v28 | law"EXTRA_TIME/FOR_EVERYTHING":1 n218.up.smug@0 "+?".k@7,102*1.7 | This is Offside. Football is the law here, and in football, lost time comes back at the end. Always.
+47 | baz.stand.joy@8 p441@8,100*26^b f16@8,96 n218.up.calm@-28 "+4".k@-20,102*1.7^pop^at=.55 | Baz sings in the shower, so his shower gets four extra minutes. The hot water does not. ~a131
+cu=baz | baz.scared.jaw f30@8,70 | That is a very cold song. ~a71
+204 | n219.point.shout@-24 n218.up.calm@28 "+9".k@32,102*1.7^pop^at=.5 n236.sit.sleepy@6,52 | At work, the boss told one joke. So the meeting gets nine minutes. For explaining the joke. ~c38
+# 21
+48 | n47.hold.love@-14 n48.hold.love@14 n218.up.calm@42,56 p440@38,104*18^pop^at=.6 | And the wedding? The bride was late. The ring was in the wrong pocket. The priest sneezed. {{+45!}}:r ~a20
+auto | n47.sit.sleepy n48.sit.sleepy | After forty-five extra minutes, two of the guests got married as well. They had nothing else to do.
+# 13
+5 | n218.walk.calm@-40^to=30 n97.scared.fear@16 p440@30,98*18 | Nobody knows the man's name. Nobody likes him. When he walks down the street, people start to hurry.
+v60 | n8.stand.fear@0 n218.up.calm@38 "NO_TALKING".r@-10,122 | They eat fast. They talk fast. They say hello so fast that it's only one letter. n8"H!" ~a48
+# 4
+v52 | n50.point.shout@-24 til.up.doubt@20 "+1".r.no@28,112*1.5^at=.7 | At school it gets worse. Tilly asks how long it will take. That question took one minute. So... plus one.
+auto | n50.hands.pain pip.point.angry@38,46 "+2".r.no@28,122*1.5^at=.6 -"+1" | Pip says that's not fair. Plus two. The teacher says be quiet, Pip. Plus three.
+cu=pip+ | pip.sit.cry | They have been in this lesson since Wednesday, and today is Friday. ~a132 Pip has grown out of his shoes.
+# 27
+v52 | til.hands.focus@14 b81@-8,46*1.6 n50.stand.sleepy@-34 pip.stand.doubt@36,46 | But Tilly knows her football. The last play must finish. n50"When the ball is out... you may go."
+auto! | til.kick.grit b81@-2,46^fly=-50,96,10,.4^at=.3 pip.run.joy@36^to=52 | So she kicks the ball out of the window. ~a205 And the class is out before the glass lands.
+# 3
+18 | n218.sit.sad@0 p440@20,50*22 p251@-30,112*16 | That evening, the man with the board sits alone. (.3) It's his job. All day long, he gives people time.
+cu=n218 | n218.sit.quiver | And nobody has ever given him one minute.
+v53 | nan.wave.smile@-20 n218.stand.blank@20^in=70 p440@30,50*20 | A window opens. nan"You there! With the board! Have you eaten, dear?"
+# 10
+57 mid | nan.hold.joy@-24 n218.sit.blush@6 p156@-12,52*20 p399@6,46*24^f | So he sits down at Nana's table. There's soup. There is bread. There is a chair with a cushion. ~a46
+as=0,50,70 | n218.sit.smile nan.sit.joy | She asks him how his day was. Nobody ever asks him that. It takes him twenty minutes to answer.
+cu=n218+ | n218.sit.love | He looks at the clock. ~a132 It's time to go home. He looks at the soup.
+57 | n218.up.blush@8 "+10".k@16,102*1.8^pop -p399 | And very, very slowly, he puts up the board. {{+10!}}:g ~c40
+# 1
+auto | n218.sit.joy pip.sit.joy@34,46 nan.hold.joy -"+10" | Pip comes by to say hello. Plus ten. Baz comes by, because he's cold. Plus ten.
+v53 wide | n97.sit.joy@-20,54 n8.stand.joy@24,58 nan.hold.joy@0,46 "+240".g@0,122^at=.6 | The boss comes, and tells the joke again. This time, everybody laughs. ~c47 Plus two hundred and forty.
+v61 | n201.cheer.joy@0,54*.8 | By midnight the whole street is in Nana's kitchen. It's full. It's loud. And not one single person looks at the clock.
+# 11
+57 | n218.stand.calm@-14 nan.hold.sleepy@18 | Then the man stands up. Nana is tired. Every match must end. He puts his whistle in his mouth...
+cu=nan | nan.show.smile | nan"One more bowl, dear?"
+auto! | n218.up.shout@-14 "+90".k@-8,102*1.9^pop | He puts up the board. {{+90!}}:g He never even took a breath. ~a16
+# 1
+5 mid | ger.smile.feet@14*1.6 n218.wave.smile@-16 p440@-32,50*18 | So here is my question. What part of your day would you give ten more minutes? And what would you stop right now?

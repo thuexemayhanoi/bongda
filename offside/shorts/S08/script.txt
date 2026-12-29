@@ -1,0 +1,55 @@
+id: S08
+title: You Swap Shirts with Everyone You Meet Here 👕🐐 Funny Football Cartoon
+alt: A Goat Is Wearing His Lucky Shirt / He Lost His Lucky Shirt to 14 People
+thumb: WHO HAS/MY SHIRT?
+hook: A GOAT HAS/HIS LUCKY SHIRT!
+rule: SWAP SHIRTS WITH EVERYONE
+poster: 205 | x2@-14*48 pip.T1.hands.jaw@22
+desc: In Offside you swap shirts with every person you meet, like players after a match. Pip swaps his lucky shirt by mistake and has to follow it through a cook, a bride, a fireman and a scarecrow. In the end it is on a goat. And the goat keeps winning.
+tags: shirt swap, football shirt, funny goat, goat football, football comedy, funny football story, weird laws
+pin: Who in your street has the best shirt, and what would you swap for it? 👕
+---
+# 14
+205 | x2@-40*30^to=30,50,3 ball@-20,50^to=44,50,3 pip.T1.run.shout@-54^to=6,50,3 | This goat is wearing Pip's lucky shirt. ~a154 And this goat has won six matches in a row.
+auto | pip.sit.cry@-14 x2@24*36 | Pip wants it back. The goat says no. ~a154
+# 1
+5 | law"SWAP_SHIRTS/WITH_EVERYONE":1 pip.wave.smile@-20 n97.wave.smile@24,54 | It starts on Monday. This is Offside, and football is the law. When you meet somebody, you swap shirts. Every time.
+v26 | nan.show.smile@-22 n41.show.smile@20 p445@-20,76*20 | You buy one bread, and you go home dressed as a baker. ~a155 You go to the bank, and you come back in a tie.
+cu=pip | ! pip.hips.smug@0 | Pip has one rule. He never, ever swaps the blue one. With that shirt on, he once nearly scored. ~c40
+# 13
+5 | pip.walk.smile@-40^to=-10 n53.walk.calm@44,50^to=16 | But on Monday he walks around a corner, and he meets a policeman. And you can't say no to a policeman.
+auto! | n53.show.calm@16 pip.show.blank@-12 x1@2,84*18^fly=16,82,10,.6^at=.3 | Swap. ~a155 {{THE SHIRT!}}:r It was so fast that he said thank you.
+cu=pip+ | -x1 pip.W53.stand.jaw | Then he looks down. ~c38 He is wearing a police jacket. A dog salutes him.
+# 24
+42 | n38.fold.calm@24 pip.W53.point.quiver@-18 | He runs to the police station. pip"My shirt! Who has it?" n38"We swapped it. With a cook. At ten o'clock."
+65 | n177.shrug.calm@20 pip.W38.hands.sad@-18 | He finds the cook. n177"The blue one? I had it for six minutes. I met a fireman."
+# 4
+v28 | n222.up.focus@22 pip.W177.hands.fear@-16 f10@22,108 | He finds the fireman. He's up a ladder. n222"Blue? With a patch? I gave it to a lady in white."
+48 | n48.stand.jaw@18 n47.w(top:shirt,b,w_n:11).hold.joy@-14 pip.W222.scared.jaw@44,46 | He runs into the church. And there she is, on her wedding day, in his lucky shirt. ~a30
+cu=n47 | n47.show.smile | She says it's very comfortable. But she kissed the groom, and that counts as a meeting. ~c40
+auto | n48.w(top:shirt,b,w_n:11).show.blush n47.W48.stand.smile | So now the groom has it. Then the groom shakes hands with his new father-in-law.
+# 27
+v26 auto! | n32.wave.smile@-30 n97.stand.smile@0,56 n46.wave.smile@32 "9".y.no@-24,110^at=.1 "10".c.no@0,116^at=.3 "11".r.no@26,110^at=.5 | Nine people. Ten people. Eleven. The shirt has seen more of this town in one day than Pip has in his life.
+v28 | pip.W4.sit.dizzy@-10 p448@6,64*40^b p446@24,50*20 | And Pip has to swap as well. He has been a nurse, a diver and half of a horse. ~c31
+# 11
+205 | n284.stand.calm@22 pip.T7.sit.cry@-14 | On Wednesday he meets a farmer. n284"A blue shirt? Yes, I had it. It was cold last night. So I gave it to him."
+auto | n220@-24*56 pip.point.jaw@6 n284.show.calm@34 | He points at a scarecrow. (.3) The scarecrow is wearing a wedding dress.
+cu=n284+ | n284.shrug.blank | n284"Oh. He must have met the goat."
+# 6
+206 | x2@0*38 f21@0,66^b | And there it is. The lucky shirt. On a goat. ~a99 It fits him very well.
+41 | x2@-24*28 b82@-8,50*1.1^fly=34,70,14,.5^at=.5 n104.keep.fear@26 "6_WINS".y@0,124 | But the shirt works! In that shirt the goat scores from everywhere. Left horn. Right horn. Bicycle. ~a16
+v26 | n66.show.joy@-20 x2@14*28 p28@4,74*10 | He has six wins, two sponsors, and a girlfriend in Pickle Town. ~a154
+# 4
+205 | pip.T1.point.grit@-26 x2@22*32 | So Pip offers him a swap. He offers his jacket, his boots, his dinner. The goat eats the offer. ~a57
+auto | pip.stand.focus@-30 x2@-8*32 b82@8,50 "FIRST_TO_THE_GATE".w@4,120^at=.4 | So there's only one way. A race. One ball, one field. The winner gets the shirt.
+# 2
+205 wide! | pip.T1.run.grit@-40^to=30,50,3.4 x2@-52*32^to=38,50,3.4 b82@-30,50^to=48,50,3.4 | They run! Pip is fast. The goat is faster. Pip has never run like this in his life. ~a136
+as=16,50,70 | pip.run.joy@6 x2@30*32 | And halfway, he notices something. (.3) He has the ball. He's flying. And he isn't wearing the shirt.
+cu=pip+ | pip.stand.jaw -x2 -b82 | It was never the shirt. ~c40
+# 10
+auto | pip.hold.smile@-16 x2@16*32 | He stops one step before the gate, and he lets the goat win. pip"Keep it. It looks better on you."
+3 | pip.T1.kick.joy@-26 ball@-16^fly=30,70,12,.5^at=.4 x2@-2,58*26 f22@20,80^at=.6 | On Sunday they play in the same team. The goat scores three. Pip scores one. His first! {{GOAL!}}:g ~a16
+# 7
+auto! | -x2 n221@2*34^at=.62 x2:1@2*34^till=.62 n84.show.smile@32 n84:1.w(top:shirt,b,w_n:11).show.joy@32^at=.62 pip.hands.jaw@-22 | Then the match is over, and the goat walks up to the other coach. And, of course... (.4) they swap shirts. ~a155
+# 1
+5 mid | ger.smile.feet@16*1.6 x2@-16*30 | So who has the best shirt in your street? And what would you swap for it?

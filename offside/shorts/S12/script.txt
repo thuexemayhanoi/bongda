@@ -1,0 +1,51 @@
+id: S12
+title: The Goal Moves When You Look at It 🥅👀 Funny Football Cartoon
+alt: The Goal Is Shy and Runs Away / 22 Players in Blindfolds Look for a Goal
+thumb: DON'T LOOK/AT THE GOAL
+hook: THE GOAL IS/BEHIND YOU!
+rule: THE GOAL IS SHY
+poster: 55 | pip.think.doubt@-20 p122@20,50*44 p127@34,46*26^f
+desc: In Offside the goal is shy. When you look at it, it walks away. Twenty-two players put on blindfolds and look for it, and Gus guards the wrong gate all afternoon. Then Tilly finds out why the goal is hiding.
+tags: funny goal, football cartoon story, football comedy, magic football, shy goal, weird football, funny soccer
+pin: What do you hide when you're embarrassed? 🙈
+---
+# 3
+3 | pip.kick.focus@-24 ball@-12,46 p122@26,56*38 | Pip is in front of the goal. Nobody is near him. All he has to do is look up.
+auto | pip.stand.jaw p122@26,56*38^to=100,56,.9 | He looks up. (.4) ~a35 The goal is leaving.
+cu=pip | -p122 pip.stand.blank | It's not the first time.
+# 1
+v6 | law"THE_GOAL/IS_SHY":1 til.show.calm@-20 pip.fold.sad@16 | This is Offside. Football is the law here, and our goal has one problem. It's shy. When somebody looks at it, it walks away.
+55 | p122@0,50*40 p127@14,46*24^f n97.stand.jaw@-34,58 | On Sunday they found it in the park, behind a bush. ~c40 It was breathing very quietly.
+v26 | p122@14,50*38 n226.stand.calm@-26 p87@14,86*9^f | On Tuesday it stood in the queue for bread. With sunglasses. ~a35
+# 13
+3 wide | n104.stand.doubt@-30 gus.keep.fear@34 | You can't play football like this. Gus has not had a goal behind him since April. He just stands there and guards some air.
+9 | bog.up.shout@-20 pip.stand.blank@4 til.fold.doubt@28 p123@4,98*14^pop^at=.5 | Coach Boggle has a plan. bog"If we can't look at it, then nobody looks!" And he gives everybody a blindfold.
+cu=bog | bog.hips.smug | It's the worst plan that he's ever had. And he once tried to train fish. ~a139
+# 26
+v14 wide | n104.M16.blank@-30 pip.hands.blank@4 baz.walk.blank@30 p123@4,96*13^f | So twenty-two players walk around in the dark. ~c31 With their hands out. ~a65 "Sorry!" ~a65 "Sorry!"
+auto | baz.kick.joy@20 p43@34,50*22^shake^at=.5 | Baz scores! Into a plant. ~c34
+v26 | baz.cheer.joy@0 n41.hands.jaw@28 | He celebrates in the bakery. ~a130 He doesn't know that it's the bakery.
+54 | gus.keep.grit@8 n17.fold.angry@-24 | And Gus is very proud, because he has found a goal! He guards it for three hours. n17"That's my garden gate."
+cu=gus | gus.keep.focus | gus"Nobody gets in!" n17"I live here."
+# 3
+36 | b19@-26,46*1.4^roll=20,3 | Then Tilly has an idea. A dog can find anything with its nose. And the ball has been in that net a thousand times. It knows the smell. ~a183
+auto | til.run.focus@-44^to=-14 b19@20*1.4^roll=44,2 | The ball rolls past the shop. Past the school. Past the bin, for a while. ~c34 It goes back to the bin. ~c40 Then it goes on.
+v59 as=0,50,90 | b19@-10,46*1.4 p122@24,54*34 p127@34,46*24^f | And there it is. Behind the last tree in the park. All alone. It turns its face to the wall.
+# 11
+as=-4,50,80 | til.shy.calm@-26 | Tilly doesn't look. She sits down next to it, and she looks at the ducks. ~c43
+cu=til | til.sit.smile | til"Nice evening." (.6) The goal doesn't say anything. It's a goal.
+auto | p122@20,54*36^to=6,54,2 | But it takes one small step. ~a35 And then she sees it.
+as=6,60,40 | f8@6,96 | In the net, on the left, down at the bottom, there is a hole. ~a127 A big one.
+cu=til+ | til.stand.quiver | It's not shy. It's embarrassed. Every ball goes right through. And everybody was always looking at it.
+# 10
+as=-4,50,76 | til.M57.smile@-14 p122@14,54*36 p124@0,72*12 | So Tilly takes out a needle and some string. She works all night, and she doesn't say one word about it. ~a135
+237 | til.show.joy@-20 p122@16,50*40 f17@16,80 | It takes four hundred knots. In the morning the net is as good as new. Better. There's a small flower in the corner.
+# 2
+3 wide | p122@0,56*44 pip.stand.jaw@-34 gus.hands.jaw@34 | And on Saturday, the whole town looks at the goal. Four thousand people. All at the same time. (.6) And the goal...
+auto! | p122@0,56*44^jump=8 f22@0,90 | ...stands still. ~c37
+56 | n55.up.smile@-24 p122@14,50*42 p125@-14,86*14 | It stands very, very still. ~a36 It turns a little bit to the left. That's its good side. ~a36
+auto | p122@14,50*42^swing=6 f17@14,90 | It wants one from below as well. ~a36 It has asked for a hat.
+3 | pip.kick.joy@-24 ball@-12^fly=20,68,12,.6^at=.35^trail gus.keep.fear@14,58 p122@22,60*42^b | And Pip looks up. He shoots. He scores! {{GOAL!}}:g ~a16 His very first one that the goal stayed for.
+# 13
+v2 wide | p122@30,58*38 pip.hands.blank@-20 n66.up.joy@4 | There's just one new problem. Now it doesn't want to go home. ~c40 It's waiting for the photographers.
+5 mid | ger.smile.feet@16*1.6 p122@-16,50*28 | So what do you hide, when you're a little bit embarrassed? And who has a needle and some string for you?

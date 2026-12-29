@@ -1,0 +1,55 @@
+id: S02
+title: Every Door in This Town Has a Goalkeeper 🚪🧤 Funny Football Cartoon
+alt: He Can't Enter His Own House Until He Scores / The Bathroom Has the Best Goalkeeper in Town
+thumb: NO GOAL/NO TOILET
+hook: LOCKED OUT/BY A GOALKEEPER!
+rule: EVERY DOOR HAS A GOALKEEPER
+poster: 47 | n45.keep.grit@-14 pip.(lL_14_-14_lR_-14_14_aL_30_-60_aR_-30_60).pain@20,46 ball@4,44
+desc: In Offside you cannot just walk into your own house. Every door has a goalkeeper, and you have to score to get in. Pip has been outside for three days. Then he finally gets in, runs to the bathroom, and meets the best goalkeeper in town.
+tags: goalkeeper, funny football story, football comedy, goalkeeper joke, weird laws, stickman football, animated comedy
+pin: Which door in your house would you give to the toughest goalkeeper? 🚪🧤
+---
+# 13
+5 mid | p98@20,54^b n44.keep.grit@17,47 pip.shrug.blank@-20 ball@-6,45 | Pip has been outside his own house for three days. The door is not locked. It isn't even closed properly.
+cu=n44+ | n44.keep.angry | The door has a goalkeeper. ~c40
+# 1
+5 wide | law"NO_GOAL/NO_ENTRY":1^at=.3 pip.sit.sad@-26 | Welcome to Offside, where football is the law. You want to go inside? Beat the keeper.
+46 | n44.keep.focus@-26 n45.keep.focus@0 n164.keep.focus@26 "FRONT".y@-26,112^at=.1 "BACK".c@0,112^at=.22 "FRIDGE".r@26,112^at=.5 | Front doors have one. Back doors have one. Even the fridge has one, and he is always cold.
+5 | p98@20,54^b n44.keep.grit@17,47 baz.kick.smug@-20 ball@-12,46^fly=22,72,8,.35^at=.4^trail | For most people it's one shot. For Baz it's half a shot. The door just gives up. ~a28
+cu=pip | -baz ball@-34,46 pip.kick.grit@-20 | Pip is not most people. ~c33
+# 4
+auto | ball@-10,46^fly=36,92,20,.5 n44.keep.smug p99@38,92*12 | His first shot hits the doorbell. ~a29 Nobody is home. Of course not. He's the one who is supposed to be home.
+36 | ball@-40,90^fly=16,52,40,.8 pip.hands.jaw@-28 "GARDEN_GATE".w@22,108^at=.5 n164.keep.focus@24^at=.5 | His second shot goes over the roof and into the garden. The garden has a gate. And the gate...
+cu=n164 | n164.wave.smile | ...has a goalkeeper. ~c40
+# 15
+v57 | p100@14,50*40 pip.sit.sad@-18 | So the first night, he buys a tent. ~c44 Sadly, the tent also has a door.
+cu=n44:1 | pip.stand.blank@-14 p100@12,50*40 n44:1.keep.grit@13,46*.45^pop | So the tent has a very small goalkeeper.
+auto | n44:1.keep.smug pip.(r_-84_hy_10).sleepy@-24,46 f16@-20,70 | Pip sleeps outside the tent, which is outside the house. He has never been so outside.
+# 13
+5 | p98@20,54^b n44.keep.grit@17,47 n46.walk@-48^to=-22 pip.stand.sad@-2 | The postman comes by. He has the same letter since Tuesday. n46"I'm on the bench until you score, son."
+v24 | p98@20,54^b n44.keep.calm@17,47 pip.(r_-84_hy_10).sleepy@-14,47 ball@-46,110^fly=-10,54,6,.7^at=.35 | And on the third night, in the rain, a ball falls off the roof, bounces off his sleeping face... ~c35
+auto! | p98 n44.hands.jaw ball@-10,54^fly=20,64,10,.35 pip.sit.dizzy@-14 | and goes in. {{GOAL!}}:g ~a16 The door opens. ~a28 He is home!
+# 27
+30 | pip.run.pain@-40^to=30 | He is home, and he needs the toilet. He has needed the toilet since Tuesday.
+46 wide | n44.keep.focus@-32 n164.keep.focus@-6 n45:1.keep.focus@22 pip.stand.fear@44,46 | But a house has more than one door. ~c39
+auto | pip.kick.grit@-34 ball@-26^fly=20,66,14,.4^at=.3 n164.keep.pain@22 -n44 -n45:1 | The living room takes him one shot. The kitchen takes four shots and a vase. The cupboard under the stairs, he scores by mistake. ~a28
+cu=pip | pip.(lL_16_-18_lR_-16_18_aL_20_-50_aR_-20_50).quiver^shake | Then he reaches the last door. The one he really, really needs.
+# 7
+47 low=n45+ | n45.keep.grit@0*1.15 | And in front of the bathroom stands the best goalkeeper in the whole town.
+auto | n45.fold.smug@14 pip.(lL_16_-18_lR_-16_18).quiver@-20 "20_YEARS".y@0,120 "0_GOALS".r@0,106 | Twenty years. Zero goals. The people who lived here before Pip just moved to a house near a river.
+auto | pip.kick.grit ball@-10^fly=12,72,16,.4 n45.up.focus | Pip tries a hard shot. Save. ~c30 He tries a chip. Save. He tries a very sad poem. ~a40
+cu=n45 | n45.show.calm | The poem goes over the bar. ~c47
+# 11
+47 | n45.keep.focus@16 pip.sit.cry@-18 | Pip has nothing left. He can't shoot. He can't run. He can hardly stand still.
+as=0,50,70 | n45.keep.calm pip.point.blank@-10^to=0 | So he does the one thing that nobody in Offside has ever tried. (.6) He knocks. ~a29
+cu=pip | pip.bow.fear | pip"Excuse me. Could I come in, please?"
+cu=n45+ | n45.stand.jaw | It goes very quiet. ~c44 The goalkeeper's lip begins to shake.
+auto! | n45.hands.cry@14 pip.stand.jaw@-16 f5@14,96 | n45"Twenty years! Twenty years, and nobody ever asked!"
+# 10
+auto | n45.wide.cry@-6 pip.stand.quiver@2,46 | He opens the door. He gives Pip a towel. And then he gives him a hug. A very long hug. pip"Please. Not now."
+# 1
+v25 | n97.wave.joy@-24 n44.cry.hands@8 pip.cheer.joy@34 | The news travels fast. By lunchtime the whole street is knocking and saying please. The goalkeepers cry so much that they need to open a window.
+cu=n44 | n44.show.cry | The window has a goalkeeper. ~c40
+5 | p98@20,54^b n44.keep.calm@17,47 pip.bow.smile@-16 | And the next morning, Pip knocks at his own front door. pip"May I come out, please?"
+cu=n44 | n44.fold.smug | n44"Out? Out is two goals."
+v28 mid | pip.stand.blank@-14 ger.joy.feet@16*1.5 | So tell me. Which door in your house needs the toughest goalkeeper? I think it's the fridge.

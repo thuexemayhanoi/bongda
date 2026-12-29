@@ -1,0 +1,55 @@
+id: S10
+title: You Can Be Arrested for Offside While Walking 🚶🚩 Funny Football Cartoon
+alt: The Whole Town Walks in One Straight Line / She Found the Hole in the Offside Rule
+thumb: OFFSIDE/ON A WALK?!
+hook: ARRESTED FOR/WALKING!
+rule: NO WALKING OFFSIDE
+poster: 7 | n6.up.shout@-20 pip.walk.jaw@18 p14@0,50*36^b
+desc: In Offside you can be offside while walking to work. Nobody may walk past the last person in the street, so the whole town moves in one straight line, behind one very slow old man. Then Tilly reads the rule again and finds the hole in it.
+tags: offside rule, offside explained funny, football referee, football comedy, funny football story, weird laws, funny law
+pin: Who is the slowest person in your street, and would you dare to pass them? 🚶
+---
+# 5
+7 | pip.walk.smile@-44^to=6 n6.up.shout@30,56^at=.6 p8@24,96*14^at=.6 | Pip is walking to work. He walks past one old lady. ~a4 And a flag goes up.
+cu=pip | pip.scared.jaw | n6"Offside!" ~c50 pip"I'm going to the bank!"
+42 | pip.sit.sad@-10 p85@-10,70*10 n38.fold.calm@24 | He gets two hours in a cell. His friend in there got four. He overtook a pram. ~a128
+# 1
+5 | law"NO_WALKING/OFFSIDE":1 n6.up.calm@0 p8@12,94*14 | In Offside, football is the law. So on the street, you must never be in front of the last person. Not one step. Not one nose.
+v28 | pip.stand.fear@6 n6.point.focus@32 p71@16,92*12 | They measure noses, by the way. Pip has a very short one. It's the only thing he's good at.
+# 24
+v26 wide | n8.walk.fear@-26 n97.walk.fear@6 n201.walk.fear@38,56*.7 | So this is how our town goes to work. In one straight line. Shoulder to shoulder. All four thousand of them. ~a136
+auto | c2 n8.stand.fear n97.stand.fear -n201 | It looks beautiful from above. It takes three hours to get to the bakery. ~c40
+cu=n99 | ! n99.walk.calm@0 p11@8,50*16 | And this is the last man in the line. Mister Ninety-Nine. He is ninety-one. He walks with a stick. ~a74
+# 13
+6 wide | n99.walk.calm@10,48 n8.stand.sleepy@-30,54 | When Mister Ninety-Nine stops to look at a flower, the whole town stops.
+auto | n99.think.calm f22@20,60 | He likes flowers. ~a150 He likes them a lot.
+204 | n219.point.shout@20 "9:00".w@-10,124 "START_12:40".r@-6,110^at=.5 | Work starts at nine. So, at twenty to one. Everybody goes home at two, because the way home takes three hours as well.
+v60 | n26.hips.sad@0 | The bus drives in the same line. The bus driver is reading his third book. ~a95
+# 4
+8 | p9@4,50*44 n7.hands.fear@-30 | And then it gets serious. ~a3 An ambulance has to get to the hospital. Lights on. Engine on. And right in front of it...
+v27 | n99.walk.calm@6 p11@14,50*16 p9@-34,50*40 | ...Mister Ninety-Nine. ~a74 (.4) He has seen another flower.
+cu=n7 | ! n7.stand.quiver@0 | n7"Sir! Could you walk a little bit faster?" n99"I could, in 1974."
+22 | n21.book.calm@0,58 ref.show.calm@28 n7.point.pain@-26 | They ask the judge. Can an ambulance be offside? (.3) The judge looks in the book. Yes. By a wheel. ~a15
+# 3
+v52 | til.book.focus@0 p286@0,58*20^f | But Tilly has the book as well. Nine hundred pages. She reads it every night, because it is so bad.
+cu=til+ | til.up.jaw f9@0,104 | And on page six hundred and twelve, very small, at the bottom, she finds it. ~c40
+237 | til.point.smug@-20 "BEHIND_THE_BALL?/NOT_OFFSIDE!".y@8,112*1.1 | If you are behind the ball... you can't be offside. {{NOT OFFSIDE!}}:g
+auto | baz.think.blank@22 | baz"So what?" til"So we don't need to be slow. We need a ball."
+# 27
+6 wide | til.stand.focus@-6,58 b2@4,56 n8.stand.doubt@-34,58 p9@-44,56*34^b | She walks to the top of the hill. She puts a football on the road. It's a very steep hill.
+cu=til | til.think.smug | Mister Ninety-Nine is down there. The ambulance is up here. Tilly looks at the ball. (.4) And she gives it a very small kick. ~c33
+# 2
+6 as=0,40,100! | b2@-20,70^roll=60,1.6 til.run.joy@-30,54^to=30,50,2 n8.run.jaw@-54,58^to=6,56,2.4 | The ball rolls. And everybody is behind the ball. So everybody runs! {{GO! GO! GO!}}:y ~a136
+v27 | b2@-20,50^roll=54,2 n97.run.joy@-50^to=14,56,2.6 pip.run.joy@-56^to=30,48,2.6 | They run down the hill, past the bakery, past the bank, past nine years of being late.
+v28 | p9@-50,50*42^to=30,50,1.6 b2@-10,48^roll=60,1.6 n7.cheer.joy@-20,58 | The ambulance goes past them like a rocket. ~a3 It's still behind the ball. It's completely legal.
+7 | n6.up.quiver@-8 n9@24,48*24 b2@34,50 | And the man with the flag stands on the corner. His arm goes up... and down... and up. ~a4 He's never seen anything like it.
+# 10
+8 | n49.show.joy@24 n7.cheer.joy@-20 f22@0,96 | Four minutes. The ambulance needed four minutes. Yesterday it was a day and a half.
+6 | n99.stand.sad@8,48 p11@16,48*16 | And at the bottom of the hill, one person is not running. The street is empty. (.4) Mister Ninety-Nine is alone with his flower.
+cu=n99 | n99.stand.quiver | Then he hears something behind him. ~c34
+auto! | b2@-16,48^roll=0,.9 til.stand.smile@30^in=60 | It's the ball. til"Your turn, sir."
+# 2
+v27 wide | b2@-6,50^roll=50,2.6 n99.run.joy@-34^to=30,48,2.8 til.run.joy@-52^to=8,50,2.8 | And he drops the stick. ~c36 And he goes.
+cu=n99! | n99.up.joy@0 | n99"Offside? Not today!" ~a16
+# 1
+5 mid | ger.joy.feet@14*1.6 n99.sit.smile@-14 | Now tell me. Who's the slowest person in your street? And honestly... would you dare to pass them?

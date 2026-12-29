@@ -1,0 +1,57 @@
+# Makes the films of the town of Offside, one on each machine: film, subtitles, thumbnail, SEO. Actions > Offside films > Run workflow.
+name: Offside films
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: Numbers separated by a space (S01 S02), or S for all Shorts, L for all long films
+        default: S
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          python3 - <<'P' >> "$GITHUB_OUTPUT"
+          import glob, json, os
+          have = sorted(p.split("/")[-2] for k in ("shorts", "films") for p in glob.glob(f"offside/{k}/*/script.txt"))
+          want = os.environ.get("IDS", "").split()
+          ids = [i for i in have if i in want or i[0] in want]
+          assert ids, "no film with that number"
+          print("ids=" + json.dumps(ids))
+          P
+  film:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.plan.outputs.ids) }}
+    env:
+      ID: ${{ matrix.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/cache@v4
+        with: { path: "~/.cache/kokoro\n~/.cache/huggingface", key: voice-models-2 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig
+      - run: pip install -q -r requirements.txt
+      - run: python3 make.py setup
+      - run: npm install --prefix offside --no-audit --no-fund
+      - run: python3 offside/film/make.py film "$ID"
+      - run: mkdir -p done && cp out/offside/$ID.mp4 offside/*/$ID/$ID.srt offside/*/$ID/$ID.jpg offside/*/$ID/$ID.json out/offside/$ID/sheet.jpg out/offside/$ID/test.json done/ || true
+        if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "${{ matrix.id }}", path: "done/*", retention-days: 30, compression-level: 0 }

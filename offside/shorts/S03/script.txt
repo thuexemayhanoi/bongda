@@ -1,0 +1,55 @@
+id: S03
+title: In This Town, Every Argument Ends in Penalties 🍽️⚽ Funny Football Cartoon
+alt: Who Washes the Dishes? Penalties Decide / She Never Lost a Penalty and Nobody Knew Why
+thumb: WHO WASHES UP?/PENALTIES!
+hook: WHO WASHES UP?/PENALTIES!
+rule: ARGUMENTS END IN PENALTIES
+poster: 31 | pip.point.grit@-20 baz.point.l.angry@20 p105@0,50*26 ball@0,80
+desc: In Offside nobody argues. A penalty spot grows out of the floor and five shots decide who is right, in the kitchen, at the doctor's and even at a wedding. Only Nana Dot has never lost. The secret is one very small question.
+tags: penalty shootout, penalty kick funny, funny football story, football comedy, wedding comedy, funny arguments, weird laws
+pin: What was the last silly thing you argued about, and had you eaten? 😅
+---
+# 4
+31 | pip.point.grit@-22 baz.point.l.angry@22 p105@0,50*30 | Who washes the dishes tonight? In this house, that is decided from eleven metres.
+36 wide | pip.kick.grit@-40 ball@-30^fly=46,86,14,.5^at=.4 | The kitchen is only four metres long. So Pip shoots from the neighbour's garden. ~c33
+# 1
+19 | law"PENALTIES/DECIDE":1 baz.fold.smug@-24 pip.fold.angry@24 | This is Offside. Football is the law here, and nobody is allowed to argue. If two people disagree...
+v26 | n8.stand.calm@-28 n97.stand.calm@30 c17 | ...a penalty spot grows out of the floor. ~c39 Five shots each. The winner is right.
+cu=baz | ! baz.hips.smug@0 | Even when he is wrong.
+# 25
+1 | baz.show.smug@-20 n1.hands.blank@24 "EARTH_=_CUBE".b@0,118 | Baz says the Earth is a cube. Baz is very good at penalties. So since March, the Earth is a cube. ~c37
+cu=n1 | n1.shrug.sad | The school had to buy new globes. They don't spin very well. ~c31
+49 | n49.point.focus@22 n57.(r_0_aL_-30_-20).angry@-18 | At the doctor's, it is the same. n49"Your leg is broken." n57"No, it isn't!"
+auto | n57.kick.pain@-22 ball@-12^fly=30,84,12,.45^at=.3 n49.book.calm@24 | The doctor wins, four to two. The patient takes all five shots with the broken leg.
+# 24
+22 | n21.book.calm@0,58 n85.stand.fear@-26 p50@14,86*14 | And in court, the judge stopped reading papers years ago. ~a15 The thief sent it into the top corner. ~c33
+auto | n85.cheer.joy n21.up.smile f22@0,90 | So the thief is innocent. He also got a contract.
+# 21
+48 | n47.hold.love@-13 n48.hold.love@13 | Then, on Saturday, comes the wedding. ~a30 Two people in love. They agree about everything.
+as=0,56,60 | n47.stand.calm@-14 n48.stand.calm@14 p108@0,50*34^pop | Except the cake. n47"Chocolate." n48"Lemon."
+auto! | n47.point.angry n48.point.l.angry -p108 | n47"Chocolate!" n48"Lemon!" {{PENALTIES!}}:r ~a32
+# 27
+auto | n47.kick.grit@-26 n48.keep.focus@24 ball@-14^fly=22,86,10,.4^at=.4 p106@0,100*30^at=.55 | She scores. He scores. She scores. He scores. The bride shoots in white high heels, and it's beautiful.
+48 | n47.(r_12_aL_-30_-10_aR_30_10).dizzy@-20 n48.sit.dizzy@20 "19_-_19".r@0,112*1.6 b16@0,46*1.4 | After three hours it is nineteen all. ~c44 The flowers are dead. The cake has started to lean.
+# 4
+v26 wide | n216.stand.doubt@-20 n52.fold.angry@14 n46.fold.doubt@36 | And outside, there's a queue. The town only has one spot, and everybody needs it. A dentist. Two brothers. A man who is losing to his own parrot.
+auto | n52.point.angry@-2 n46.point.l.angry@28 -n216 | Then two people start to argue about who is next.
+cu=n52 | n52.hands.blank | So they need penalties, to decide who gets the penalties. ~c40
+# 15
+57 | nan.hips.smug@0 "212_WINS".y@-2,118 | Only one person in this town has never lost. Nana Dot. Two hundred and twelve arguments. Two hundred and twelve wins.
+as=0,50,70 | nan.kick.calm@-16 ball@-4^fly=34,58,4,.6^at=.35 | She is eighty-one. She shoots with her handbag on. ~c34 And the ball goes so slowly that you can read the writing on it.
+# 3
+237 | til.book.focus@-22 baz.think.doubt@20 "WIND?".c.no@-28,116^at=.3 "SHOES?".y.no@4,122^at=.45 "HANDBAG?!".r.no@30,112^at=.6 | Baz filmed her. Tilly measured the wind, the shoes and the handbag. ~c40 Nothing.
+cu=gus | ! gus.stand.fear@0 | Then Gus, the goalkeeper, finally tells the truth. gus"It's not the kick. It's what she asks me."
+41 | nan.show.smile@-22 gus.keep.focus@24 ball@-12 | Just before she shoots, she smiles at him, and she says... nan"Have you eaten, dear?"
+cu=gus+ | gus.think.blank | And Gus thinks about it. (.4) He has not eaten.
+auto | gus.think.quiver nan.kick.calm ball@-12^fly=28,56,3,.5 | And while he is thinking about soup, the ball is already in. {{GOAL!}}:g ~a16
+# 10
+48 | n47.point.pain@-24 n48.point.l.pain@24 nan.walk.calm@0,46^in=-60 | So Nana walks into the wedding. She doesn't touch the ball. She looks at the bride. She looks at the groom.
+cu=nan | nan.hold.smile | nan"Have you two eaten?" (.6) They have not. Not since Friday.
+48 | n47.sit.love@-15 n48.sit.love@15 p108@0,46*30 nan.hips.smile@40 | So they sit down and eat the cake. The bottom is chocolate. The top is lemon. ~c40 It was always both.
+cu=nan | nan.show.calm | nan"You weren't angry, dears. You were hungry."
+# 1
+v26 | n97.hold.joy@-26 n216.wave.joy@22 | Now Nana feeds the whole street, and the queue is gone. No arguments. Almost no penalties.
+31 | nan.kick.smug@18 pip.keep.quiver@-20 p105@-2,48*24^b ball@8^fly=-20,66,6,.5^at=.5 | Only one question is left after dinner. Who washes up? (.4) Pip has washed up every night since.
+v42 mid | ger.smile.feet@14*1.5 pip.hold.blank@-16 p105@-16,62*16 | What is the last silly thing you argued about? And be honest. Had you eaten?
