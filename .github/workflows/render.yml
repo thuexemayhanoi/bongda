@@ -12,11 +12,16 @@ on:
       pieces:
         description: Pictures are drawn already, only the sound is new. Number of the run that drew them (at most 7 days old)
         default: ""
+      light:
+        description: Make a copy under 400 MB as well
+        type: boolean
+        default: false
   workflow_call:
     inputs:
       year: { type: string, required: true }
       parts: { type: string, default: "16" }
       pieces: { type: string, default: "" }
+      light: { type: boolean, default: false }
 permissions:
   contents: read
   actions: read
@@ -96,3 +101,16 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: "report-${{ inputs.year }}", path: "out/${{ inputs.year }}/check.txt\nout/${{ inputs.year }}/sheet.jpg\nout/${{ inputs.year }}/captions.srt\nout/${{ inputs.year }}/thumb_*.jpg", retention-days: 90 }
+  light:
+    needs: film
+    if: ${{ !cancelled() && needs.film.result == 'success' && inputs.light }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: "film-${{ inputs.year }}", path: film }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python3 scripts/light.py film/video.mp4 film/light.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: "light-${{ inputs.year }}", path: "film/light.mp4\nfilm/captions.srt", retention-days: 30, compression-level: 0 }

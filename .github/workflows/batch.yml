@@ -6,6 +6,12 @@ on:
       keys:
         description: Keys of the films with spaces between them (001-milan-liverpool-2005 003-barcelona-liverpool-2019)
         required: true
+      pieces:
+        description: Pictures are drawn already, only the sound is new. Number of the run that drew them (at most 7 days old)
+        default: ""
+      together:
+        description: How many films at a time (1 to 9)
+        default: "2"
 permissions:
   contents: read
   actions: read
@@ -17,19 +23,22 @@ jobs:
       keys: ${{ steps.k.outputs.keys }}
     env:
       KEYS: ${{ inputs.keys }}
+      TOGETHER: ${{ inputs.together }}
     steps:
       - id: k
         run: |
-          [[ "$KEYS" =~ ^[0-9a-z\ -]+$ ]] || { echo "keys not valid"; exit 1; }
+          [[ "$KEYS" =~ ^[0-9a-z\ -]+$ && "$TOGETHER" =~ ^[1-9]$ ]] || { echo "keys or number not valid"; exit 1; }
           echo "keys=$(jq -cn --arg k "$KEYS" '$k | split(" ") | map(select(. != ""))')" >> "$GITHUB_OUTPUT"
   film:
     needs: list
     strategy:
       fail-fast: false
-      max-parallel: 2
+      max-parallel: ${{ fromJSON(inputs.together) }}
       matrix:
         key: ${{ fromJSON(needs.list.outputs.keys) }}
     uses: ./.github/workflows/render.yml
     with:
       year: ${{ matrix.key }}
       parts: "8"
+      pieces: ${{ inputs.pieces }}
+      light: true

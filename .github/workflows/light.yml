@@ -36,21 +36,11 @@ jobs:
       matrix:
         key: ${{ fromJSON(needs.list.outputs.keys) }}
     steps:
+      - uses: actions/checkout@v4
+        with: { path: code }
       - uses: actions/download-artifact@v4
         with: { name: "film-${{ matrix.key }}", run-id: "${{ inputs.run }}", github-token: "${{ github.token }}" }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - name: Two passes, so that every megabyte goes where the picture needs it
-        run: |
-          set -e
-          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 video.mp4)
-          K=$(python3 -c "print(int(384 * 8388.608 / $D - 160))")
-          X="-c:v libx264 -preset slow -tune animation -b:v ${K}k -maxrate 6000k -bufsize 12000k"
-          ffmpeg -y -v error -i video.mp4 -an $X -pass 1 -f mp4 /dev/null
-          ffmpeg -y -v error -i video.mp4 $X -pass 2 -c:a aac -b:a 160k -movflags +faststart light.mp4
-          python3 -c "
-          import json, os, subprocess
-          q = lambda f: float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f], capture_output=True, text=True).stdout)
-          mb = os.path.getsize('light.mp4') / 1048576; print(mb, q('video.mp4'), q('light.mp4'), $K)
-          assert mb < 396 and abs(q('video.mp4') - q('light.mp4')) < 0.2"
+      - run: python3 code/scripts/light.py video.mp4 light.mp4
       - uses: actions/upload-artifact@v4
         with: { name: "light-${{ matrix.key }}", path: "light.mp4\ncaptions.srt", retention-days: 30, compression-level: 0 }
