@@ -12,7 +12,7 @@ end: So if you ever lose a ball, (.3) don't give up on it. It might just be busy
 ---
 # 3 .9
 == The best player who never plays
-63 wide | n116.stand.fear@0 f21@46,120*16 | Look at the sky for a second. (.3) No, higher. There's a little light up there, next to the moon. (.3) You see it? (.4) Good. Remember it. ~a91
+63 wide | n116.stand.fear@0 b27@30,100*3 f21@52,108*12 | Look at the sky for a second. (.3) No, higher. There's a little light up there, next to the moon. (.3) You see it? (.4) Good. Remember it. ~a91
 3 | ! n116.run.fear@20^to=60 b44@-10,46*1.2^roll=30,2 pip.run.jaw@-40 | This is Wilf. He's our new player. He's the best that we've ever had. (.3) And he's running away from the ball.
 # 1
 1 | n116.stand.shy.calm@14 n50.show.calm@40 pip.sit.smile@-30 til.sit.think@-50 | He came on a Monday, in the middle of term. He'd got one suitcase, and it was very small. n50"Tell us about yourself," said the teacher. (.3) n116"I'd rather not," said Wilf.
@@ -93,4 +93,4 @@ v11 | ! ref.think.doubt@20 n251.fold.angry@60 n116.stand.fear@-20 | n251"That ca
 27 | ! n116.stand.shy.smile@-14 n99.sit.sleepy@20 b46@0,46*1.1 | And on Sunday, he took the ball home. (.3) His grandad was in the garden. He was in the chair. (.3) n116"Grandad," said Wilf. n116"It's down."
 27 | n99.stand.jaw@20 n116.stand.smile@-14 b46@0,46*1.1 | And the old man looked at the ball for a long time. It was black, and it was bent, and it smelled of the moon. (.4) n99"Well," he said. n99"I TOLD you that it'd be down in a minute."
 27 | ! n99.show.smile@24 n116.stand.doubt@-14 b44@0,46*1.2 | (.2) And he put a new one on the grass. (.3) n99"Go on, then," he said. n99"Give it a kick." (.4) And Wilf looked at it. He looked at the sky. He looked at the shed.
-63 wide | ! n116.stand.smile@0 pip.stand.jaw@-20 til.stand.jaw@20 f21@46,120*16 | (.3) So have a look tonight, if it's clear. Next to the moon. (.3) There's a little light. (.4) It's a new one.
+63 wide | ! n116.stand.smile@0 pip.stand.jaw@-20 til.stand.jaw@20 b27@44,100*3 f21@66,108*12 | (.3) So have a look tonight, if it's clear. Next to the moon. (.3) There's a little light. (.4) It's a new one.
