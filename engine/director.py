@@ -391,7 +391,7 @@ class Match:
         hlp = s.mate(side, t, 0.7, (who,)) if hlp is None else hlp
         C, dead = [], None
         if e.get("penalty") or kind in ("penalty missed",):
-            C = [dict(k=who, skill=skill[0] if kind == "goal" else "penalty", p=(GX - 11 - 3.2, -0.4), ball=(GX - 11, 0), foot="R")]
+            C = [dict(k=who, skill=skill[0] if kind == "goal" else "penalty", p=(GX - 11 - 3.2, -0.4), ball=(GX - 11, 0), foot=foot if s.film else "R")]
             dead = "penalty"
         elif s.film and "rebound" in low and re.search(r"penalty|spot kick", low):  # the kick is saved, the ball comes back to him
             C = [dict(k=who, skill="penalty", p=(GX - 11 - 3.2, -0.4), ball=(GX - 11, 0), foot="R"), dict(k=who, skill=skill[-1], p=(GX - 6.2, 1.8), foot=foot, parry=True)]
