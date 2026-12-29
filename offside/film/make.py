@@ -53,8 +53,8 @@ def gate(i, P, soft=False):
     n = P["words"] + int(3 * P["rests"])  # a second of silence is as long as three words
     if i[0] == "S" and not 460 <= n <= 575:
         bad.append(f"{P['words']} words and {P['rests']} s of pauses = {n}; a Short needs 460 to 575")
-    if i[0] == "L" and not 1880 <= n <= 2900:
-        bad.append(f"{P['words']} words and {P['rests']} s of pauses = {n}; a long film needs 1880 to 2900")
+    if i[0] == "L" and not 1980 <= n <= 2900:
+        bad.append(f"{P['words']} words and {P['rests']} s of pauses = {n}; a long film needs 1980 to 2900")
     if i[0] == "L" and sum(1 for b in P["beats"] if b.get("chapter")) < 3:
         bad.append("a long film needs three chapters or more")
     if len(H["thumb"].split("/")) > 3 or max(map(len, H["thumb"].split("/"))) > 14:
