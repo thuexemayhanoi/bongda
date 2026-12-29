@@ -111,6 +111,10 @@ def measure(year, film=False):
             q = [a for a in m.acts[k] if a.t0 < e["t"] < a.t0 + 3.2] if k is not None else []
             if not any(a.name in D.KICKS | {"slide_finish"} for a in q):
                 bad.append(("scorer does not play the last ball", e["t"], e["player"]))
+    # the man under the card is the man who is booked (coaches and men on the bench of the World Cup films are not on the pitch)
+    for c in m.mark:
+        if c["kind"] == "card" and c["e"].get("player") and m.find(c["e"]["player"], c["t"], c["e"].get("team")) not in (None, c["k"]):
+            bad.append(("the card goes to the wrong man", c["t"], c["e"]["player"], m.person(c["k"], c["t"])[0]))
     # lines that name a man: he plays the ball while they are heard
     miss = [(c["line"], c["skill"]) for c in m.missed]
     n = sum(1 for l in m.d["lines"] if l["basis"] == "simulated" and l.get("player") and l.get("skill"))

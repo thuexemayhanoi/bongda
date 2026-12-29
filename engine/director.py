@@ -1462,6 +1462,8 @@ class Match:
             s.mark.append(dict(t=te, kind="foul" if k0 == "penalty" else k0, k=hurt, bad=bad, from_=t, until=max(te + 3.0, min(tp + 4.0, free))))
         if c := x.get("card"):
             who = s.find(c["player"], t, c.get("team"))
+            if who is None:
+                who = s.find(c["player"], c["t"], c.get("team"))
             sg = c.get("signal") or "yellow_card"
             if who is not None:
                 s.assign[who] = (s.assign.get(22, (s.pos[22], 0))[0] + np.array([w * 2.2, -0.4]), c["t"] - 0.7)
@@ -1481,6 +1483,8 @@ class Match:
         card = k0 in ("card", "yellow", "red")
         words = " ".join(l["text"] for l in s.text(e["t"], 2.5, 5.5))
         bad = s.find(e["player"], t, e.get("team")) if e.get("player") else None
+        if bad is None and e.get("player"):  # he has only just come on
+            bad = s.find(e["player"], e["t"], e.get("team"))
         named = [k for _, k in sorted((words.find(s.person(k, t)[0]), k) for k in range(22) if s.person(k, t)[0] in words)]
         if bad is None and not card:
             hurt = next((k for k in named if k % 11), None)
