@@ -9,6 +9,8 @@ python3 qa/match_check.py 1             # chơi thử cả trận mà không v�
 python3 make.py stills 1                # ảnh để duyệt
 ```
 
+Mô tả, thẻ, mốc chương cho YouTube: `python3 scripts/films_seo.py` ghi vào `films/seo/NNN.json`, câu mở đầu và thẻ lấy từ `films/seo.txt`.
+
 Dựng phim trên GitHub: Actions, "Render a match", ô `year` điền **mã phim đầy đủ** (`001-milan-liverpool-2005`).
 
 ## Viết một phim
@@ -30,6 +32,8 @@ Sau đó là diễn biến có thật: `@54 goal LIV Gerrard (Riise)`, các lo�
 - Bàn thắng phải có `H` (cách ghi bàn, để máy dựng đúng) và `T` (kỹ thuật dứt điểm | câu lúc quay chậm).
 - `~ s ...` hoặc `~ m ...` là chuyện bên lề có thật, máy tự xếp vào chỗ trống; `~48 m ...` là đúng phút đó.
 - `: pre`, `: ht`, `: ft`, `: end`, `: last` là trước trận, giờ nghỉ, hết giờ, sau trận, câu cuối.
+- `slow 2 90 95 22` là từ phút 90 đến 95 của hiệp 2, mỗi phút trận dài 22 giây phim thay vì 10, để kể kịp khi bàn thắng dồn dập. `bias 0-1.5` là số bàn một đội còn thiếu cho mục tiêu của mình (trận quyết định ngôi vô địch), để lời bình không khen nhầm đội.
+- `skip 44 Tên` bỏ một cú sút có trong biên bản, `skip 44 all` bỏ cả phút đó.
 - `pen MIL Serginho 27 over | ...` là từng quả luân lưu.
 
 Sự kiện có thật từng cú sút lấy từ biên bản, nằm ở `films/record/NNN.json`. Lời thì tự viết, không chép câu của ai. Câu nối giữa các diễn biến nằm ở `scripts/phrases_b.py`. Cách đọc tên nước ngoài: `films/say.json`, chuỗi trong dấu `/.../` là ký hiệu âm.
