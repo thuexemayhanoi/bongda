@@ -91,6 +91,29 @@ class Ear:
         return " ".join(q.text for q in s.m.transcribe(np.pad(x, (1600, 4800)), beam_size=1, condition_on_previous_text=False, without_timestamps=True)[0]).strip()
 
 
+def sounds(text, say, phon):
+    """Text as sounds.  A name written as /.../ in the list is the sound itself: it goes where the voice would have said the name its own way."""
+    names = [q for q in sorted(say.items(), key=lambda q: -len(q[0])) if q[1][0] == "/"]
+    ipa, left, hold = phon(text), text, []
+    for a, b in names:
+        n = len(re.findall(rf"\b{re.escape(a)}\b", left))
+        if not n:
+            continue
+        left = re.sub(rf"\b{re.escape(a)}\b", "", left)
+        raw = re.sub("[ˈˌ]", "", phon(a)).strip()
+        body = "[ˈˌ]?" + "[ˈˌ]?".join("[iɪəɐɚ]" if c in "iɪəɐɚ" and j in (0, len(raw) - 1) else r"\s*" if c == " " else re.escape(c) for j, c in enumerate(raw))
+        for edge in ((r"(?<![^\s,.!?;:'-])", r"(?=(?:[zsɹ]|[ɪᵻ]z)?(?:[\s,.!?;:'-]|$))"), ("", "")):
+            hits = list(re.finditer(edge[0] + body + edge[1], ipa))[:n]
+            if hits:
+                break
+        for m in reversed(hits):
+            hold.append(b[1:-1])
+            ipa = ipa[: m.start()] + f"\x01{len(hold) - 1}\x02" + ipa[m.end() :]  # kept apart, so that a shorter name is not looked for inside it
+        if len(hits) < n:
+            print("SAY", a, f"found {len(hits)} of {n} in", ipa, flush=True)
+    return re.sub("\x01(\\d+)\x02", lambda m: hold[int(m[1])], ipa)
+
+
 def signature(l, v, h):
     return hashlib.md5(json.dumps([l["text"], {k: v[k] for k in ("voice", "lang", "speed")}, round(l["end"] - l["start"], 2), HEAT[h]]).encode()).hexdigest()[:12]
 
@@ -122,13 +145,7 @@ def main():
         for a, b in sorted(cfg.get("say", {}).items(), key=lambda q: -len(q[0])):
             if b[0] != "/":
                 text = re.sub(rf"\b{a}\b", b, text)
-        ipa = K.tokenizer.phonemize(text, lang)
-        for a, b in sorted(cfg.get("say", {}).items(), key=lambda q: -len(q[0])):  # /.../ is the sound itself, put where the voice would have said the name its own way
-            if b[0] == "/" and re.search(rf"\b{a}\b", text):
-                raw = re.sub("[ˈˌ]", "", K.tokenizer.phonemize(a, lang)).strip()
-                ipa, n = re.subn("[ˈˌ]?" + "[ˈˌ]?".join("[iɪəɐ]" if j == len(raw) - 1 and c in "iɪəɐ" else re.escape(c) for j, c in enumerate(raw)), b[1:-1], ipa)
-                if not n:
-                    print("SAY", a, "not found in", ipa, flush=True)
+        ipa = sounds(text, cfg.get("say", {}), lambda q: K.tokenizer.phonemize(q, lang))
         x, sr = K.create(ipa, voice=voice, speed=speed, is_phonemes=True)
         i = np.where(np.abs(x) > 0.01)[0]
         x = lift(x[max(0, i[0] - sr // 50) : i[-1] + sr // 20], sr, h)
