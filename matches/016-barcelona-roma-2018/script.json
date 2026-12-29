@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 2018,
  "key": "016-barcelona-roma-2018",
- "length_s": 1213.0,
+ "length_s": 1212.9,
  "teams": [
   "Barcelona",
   "Roma"
@@ -61,8 +61,8 @@
   },
   {
    "name": "second half",
-   "start": 641.09,
-   "end": 1161.09,
+   "start": 640.58,
+   "end": 1160.58,
    "clock_from": 45,
    "clock_to": 93,
    "warp": [
@@ -84,7 +84,16 @@
    "t": 175.17,
    "clock_t": 175.17,
    "type": "save",
-   "minute": "4"
+   "minute": "4",
+   "player": "Sergi Roberto",
+   "helper": "Messi",
+   "head": false,
+   "foot": "R",
+   "team": "BAR",
+   "words": [
+    "Messi waits for the run and finds it! Sergi Roberto is in the box!",
+    "Alisson is behind it. That is one chance for them already."
+   ]
   },
   {
    "t": 203.17,
@@ -110,7 +119,7 @@
    }
   },
   {
-   "t": 227.54,
+   "t": 227.53,
    "clock_t": 227.17,
    "type": "background",
    "minute": "8"
@@ -119,19 +128,48 @@
    "t": 247.17,
    "clock_t": 247.17,
    "type": "chance",
-   "minute": "10"
+   "minute": "10",
+   "player": "Messi",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "BAR",
+   "words": [
+    "Messi opens up his shoulders, from outside the box!",
+    "Messi puts it over, and he knows it at once."
+   ]
   },
   {
    "t": 277.17,
    "clock_t": 277.17,
    "type": "chance",
-   "minute": "13"
+   "minute": "13",
+   "player": "Schick",
+   "helper": "Kolarov",
+   "head": true,
+   "foot": "R",
+   "dist": 3,
+   "team": "ROM",
+   "words": [
+    "Corner from Kolarov, Schick is there, two metres in front of the goal!",
+    "He heads it wide! From there!"
+   ]
   },
   {
    "t": 307.17,
    "clock_t": 307.17,
    "type": "chance",
-   "minute": "16"
+   "minute": "16",
+   "player": "Nainggolan",
+   "helper": "Dzeko",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "ROM",
+   "words": [
+    "Dzeko to Nainggolan, from outside the box. He has a go!",
+    "He pulls it wide."
+   ]
   },
   {
    "t": 367.17,
@@ -143,25 +181,63 @@
    "t": 397.17,
    "clock_t": 397.17,
    "type": "chance",
-   "minute": "25"
+   "minute": "25",
+   "player": "Dzeko",
+   "helper": "Nainggolan",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "ROM",
+   "words": [
+    "Dzeko takes it from Nainggolan, looks up, and shoots from outside the box!",
+    "Over the top. Ter Stegen does not even jump."
+   ]
   },
   {
-   "t": 407.17,
+   "t": 407.36,
    "clock_t": 407.17,
    "type": "block",
-   "minute": "26"
+   "minute": "26",
+   "player": "Kolarov",
+   "head": false,
+   "foot": "R",
+   "flank": "left",
+   "team": "ROM",
+   "words": [
+    "Kolarov comes in from the left, and he hits it as only he can!",
+    "Somebody in light blue has just been very brave."
+   ]
   },
   {
    "t": 437.17,
    "clock_t": 437.17,
    "type": "chance",
-   "minute": "29"
+   "minute": "29",
+   "player": "Schick",
+   "helper": "Fazio",
+   "head": true,
+   "foot": "R",
+   "team": "ROM",
+   "words": [
+    "Fazio puts it on Schick's head!",
+    "Just wide! They are winning every ball in the air. Every single one."
+   ]
   },
   {
    "t": 467.17,
    "clock_t": 467.17,
    "type": "chance",
-   "minute": "32"
+   "minute": "32",
+   "player": "Nainggolan",
+   "helper": "De Rossi",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "ROM",
+   "words": [
+    "De Rossi lays it off, and Nainggolan tries one from outside the box!",
+    "Wide of the goal, and Ter Stegen lets it go."
+   ]
   },
   {
    "t": 487.17,
@@ -174,7 +250,17 @@
    "t": 517.17,
    "clock_t": 517.17,
    "type": "save",
-   "minute": "37"
+   "minute": "37",
+   "player": "Dzeko",
+   "helper": "Florenzi",
+   "head": true,
+   "foot": "R",
+   "act": "head",
+   "team": "ROM",
+   "words": [
+    "Florenzi hangs it up, Dzeko gets above everybody!",
+    "Ter Stegen turns it over the bar!"
+   ]
   },
   {
    "t": 527.37,
@@ -191,7 +277,16 @@
    "t": 557.17,
    "clock_t": 557.17,
    "type": "free kick",
-   "minute": "41"
+   "minute": "41",
+   "player": "Messi",
+   "head": false,
+   "foot": "R",
+   "dist": 25,
+   "team": "BAR",
+   "words": [
+    "Messi has a free kick, twenty-five metres, right in front.",
+    "Over. He looks at the ground as if the ground did it."
+   ]
   },
   {
    "t": 577.17,
@@ -211,27 +306,31 @@
    "signal": "yellow_card"
   },
   {
-   "t": 691.09,
-   "clock_t": 691.09,
+   "t": 690.58,
+   "clock_t": 690.58,
    "type": "background",
    "minute": "50"
   },
   {
-   "t": 741.09,
-   "clock_t": 741.09,
+   "t": 740.58,
+   "clock_t": 740.58,
    "type": "background",
    "minute": "55"
   },
   {
-   "t": 771.09,
-   "clock_t": 771.09,
+   "t": 770.58,
+   "clock_t": 770.58,
    "type": "penalty",
    "minute": "57",
+   "hurt": "Dzeko",
+   "hurt_team": "ROM",
+   "by": "Pique",
+   "act": "hold",
    "signal": "penalty"
   },
   {
-   "t": 774.4,
-   "clock_t": 771.49,
+   "t": 774.58,
+   "clock_t": 770.98,
    "type": "card",
    "minute": "57",
    "team": "BAR",
@@ -241,8 +340,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 791.09,
-   "clock_t": 791.09,
+   "t": 790.58,
+   "clock_t": 790.58,
    "type": "goal",
    "minute": "58",
    "skill": [
@@ -264,8 +363,8 @@
    }
   },
   {
-   "t": 851.29,
-   "clock_t": 851.29,
+   "t": 850.78,
+   "clock_t": 850.78,
    "type": "card",
    "minute": "63",
    "team": "BAR",
@@ -275,39 +374,67 @@
    "signal": "yellow_card"
   },
   {
-   "t": 861.09,
-   "clock_t": 861.09,
+   "t": 860.58,
+   "clock_t": 860.58,
    "type": "background",
    "minute": "64"
   },
   {
-   "t": 881.09,
-   "clock_t": 881.09,
+   "t": 880.58,
+   "clock_t": 880.58,
    "type": "chance",
-   "minute": "66"
+   "minute": "66",
+   "player": "Strootman",
+   "helper": "Florenzi",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "ROM",
+   "words": [
+    "Strootman takes it from Florenzi, looks up, and shoots from outside the box!",
+    "Over the bar."
+   ]
   },
   {
-   "t": 901.09,
-   "clock_t": 901.09,
+   "t": 900.58,
+   "clock_t": 900.58,
    "type": "save",
-   "minute": "68"
+   "minute": "68",
+   "player": "Nainggolan",
+   "helper": "Strootman",
+   "head": false,
+   "foot": "R",
+   "team": "ROM",
+   "words": [
+    "Strootman tees it up, Nainggolan arrives like a train!",
+    "Ter Stegen holds on to it."
+   ]
   },
   {
-   "t": 911.09,
-   "clock_t": 911.09,
+   "t": 910.58,
+   "clock_t": 910.58,
    "type": "chance",
-   "minute": "69"
+   "minute": "69",
+   "player": "De Rossi",
+   "helper": "Fazio",
+   "head": true,
+   "foot": "R",
+   "team": "ROM",
+   "words": [
+    "Fazio crosses, De Rossi heads it, right in front!",
+    "A hand's width past the post! A hand's width!"
+   ]
   },
   {
-   "t": 931.09,
-   "clock_t": 931.09,
+   "t": 930.58,
+   "clock_t": 930.58,
    "type": "law",
    "law": "backpass",
    "minute": "71"
   },
   {
-   "t": 941.29,
-   "clock_t": 941.29,
+   "t": 940.78,
+   "clock_t": 940.78,
    "type": "card",
    "minute": "72",
    "team": "BAR",
@@ -317,8 +444,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 951.39,
-   "clock_t": 951.39,
+   "t": 950.88,
+   "clock_t": 950.88,
    "type": "substitution",
    "minute": "73",
    "team": "ROM",
@@ -333,20 +460,30 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 961.09,
-   "clock_t": 961.09,
+   "t": 960.58,
+   "clock_t": 960.58,
    "type": "save",
-   "minute": "74"
+   "minute": "74",
+   "player": "Messi",
+   "helper": "Iniesta",
+   "head": false,
+   "foot": "R",
+   "dist": 20,
+   "team": "BAR",
+   "words": [
+    "Iniesta to Messi, twenty metres, that is his place!",
+    "Alisson is up there with both hands!"
+   ]
   },
   {
-   "t": 981.09,
-   "clock_t": 981.09,
+   "t": 980.58,
+   "clock_t": 980.58,
    "type": "background",
    "minute": "76"
   },
   {
-   "t": 991.39,
-   "clock_t": 991.39,
+   "t": 990.88,
+   "clock_t": 990.88,
    "type": "substitution",
    "minute": "77",
    "team": "ROM",
@@ -361,14 +498,24 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1011.09,
-   "clock_t": 1011.09,
+   "t": 1010.58,
+   "clock_t": 1010.58,
    "type": "save",
-   "minute": "79"
+   "minute": "79",
+   "player": "El Shaarawy",
+   "helper": "Florenzi",
+   "head": false,
+   "foot": "R",
+   "dist": 5.5,
+   "team": "ROM",
+   "words": [
+    "Florenzi goes to the line, he sends it all the way across! El Shaarawy, at the far post!",
+    "Ter Stegen gets something on it! With the sole of his foot, on the line!"
+   ]
   },
   {
-   "t": 1031.54,
-   "clock_t": 1031.54,
+   "t": 1031.03,
+   "clock_t": 1031.03,
    "type": "substitution",
    "minute": "81",
    "team": "BAR",
@@ -383,8 +530,8 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1046.09,
-   "clock_t": 1046.09,
+   "t": 1045.58,
+   "clock_t": 1045.58,
    "type": "goal",
    "minute": "82",
    "skill": [
@@ -406,14 +553,14 @@
    }
   },
   {
-   "t": 1078.39,
-   "clock_t": 1071.09,
+   "t": 1077.53,
+   "clock_t": 1070.58,
    "type": "background",
    "minute": "84"
   },
   {
-   "t": 1084.39,
-   "clock_t": 1081.39,
+   "t": 1083.56,
+   "clock_t": 1080.88,
    "type": "substitution",
    "minute": "85",
    "team": "BAR",
@@ -434,22 +581,49 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1097.08,
-   "clock_t": 1091.09,
+   "t": 1095.41,
+   "clock_t": 1090.58,
    "type": "save",
-   "minute": "86"
+   "minute": "86",
+   "player": "Messi",
+   "head": false,
+   "foot": "R",
+   "team": "BAR",
+   "words": [
+    "One goal. Barcelona need one goal. Messi, in the middle of the box!",
+    "Alisson has it! He is lying on it, and he is not getting up quickly!"
+   ]
   },
   {
-   "t": 1121.09,
-   "clock_t": 1121.09,
+   "t": 1120.58,
+   "clock_t": 1120.58,
    "type": "block",
-   "minute": "89"
+   "minute": "89",
+   "player": "Suarez",
+   "helper": "Messi",
+   "by": "Fazio",
+   "head": false,
+   "foot": "R",
+   "team": "BAR",
+   "words": [
+    "Messi squares it, Suarez has to score!",
+    "Fazio! He throws his whole body in the way!"
+   ]
   },
   {
-   "t": 1151.09,
-   "clock_t": 1151.09,
+   "t": 1150.58,
+   "clock_t": 1150.58,
    "type": "chance",
-   "minute": "90+2"
+   "minute": "90+2",
+   "player": "Dembele",
+   "head": false,
+   "foot": "R",
+   "dist": 34,
+   "team": "BAR",
+   "words": [
+    "The goalkeeper has come out, Dembele tries it from forty metres!",
+    "It is dropping, it is dropping, and it lands on the roof of the net!"
+   ]
   }
  ],
  "lines": [
@@ -702,69 +876,69 @@
    "id": "l027",
    "voice": "main",
    "start": 133.03,
-   "end": 135.99,
-   "text": "Sergi Roberto clips it up to the head of Suarez.",
-   "caption": "Sergi Roberto clips it up to the head of Suarez.",
-   "basis": "simulated",
-   "skill": "chip_pass",
-   "player": "Sergi Roberto",
-   "team": "BAR"
+   "end": 136.39,
+   "text": "Barcelona have got Roma running towards their own goal.",
+   "caption": "Barcelona have got Roma running towards their own goal.",
+   "basis": "simulated"
   },
   {
    "id": "l028",
    "voice": "main",
-   "start": 136.29,
-   "end": 139.66,
-   "text": "It fizzles out, and Barcelona have to come back for it.",
-   "caption": "It fizzles out, and Barcelona have to come back for it.",
+   "start": 136.69,
+   "end": 139.43,
+   "text": "Florenzi reads the pass before it is played.",
+   "caption": "Florenzi reads the pass before it is played.",
    "basis": "simulated"
   },
   {
    "id": "l029",
    "voice": "second",
-   "start": 139.96,
-   "end": 143.1,
-   "text": "Messi wants to test Fazio early. I would do the same.",
-   "caption": "Messi wants to test Fazio early. I would do the same.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l030",
-   "voice": "main",
-   "start": 146.15,
-   "end": 150.02,
-   "text": "A diagonal from De Rossi, fifty metres, onto the chest of Dzeko.",
-   "caption": "A diagonal from De Rossi, fifty metres, onto the chest of Dzeko.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l031",
-   "voice": "main",
-   "start": 150.32,
-   "end": 152.89,
-   "text": "Semedo slows him down until help arrives.",
-   "caption": "Semedo slows him down until help arrives.",
-   "basis": "simulated",
-   "skill": "jockey",
-   "player": "Semedo",
-   "team": "BAR"
-  },
-  {
-   "id": "l032",
-   "voice": "second",
-   "start": 153.19,
-   "end": 157.19,
+   "start": 139.73,
+   "end": 143.73,
    "text": "Barcelona can take a few more risks now, and that makes them better.",
    "caption": "Barcelona can take a few more risks now, and that makes them better.",
    "basis": "opinion"
   },
   {
+   "id": "l030",
+   "voice": "main",
+   "start": 145.78,
+   "end": 149.03,
+   "text": "Roma have it in the last third, and Dzeko is calling.",
+   "caption": "Roma have it in the last third, and Dzeko is calling.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Dzeko",
+   "team": "ROM"
+  },
+  {
+   "id": "l031",
+   "voice": "main",
+   "start": 149.33,
+   "end": 152.69,
+   "text": "Barcelona have it now, and Busquets is asking for calm.",
+   "caption": "Barcelona have it now, and Busquets is asking for calm.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Busquets",
+   "team": "BAR"
+  },
+  {
+   "id": "l032",
+   "voice": "second",
+   "start": 152.99,
+   "end": 158.08,
+   "text": "The Stadio Olimpico. If you play here on a day like this, you tell your grandchildren.",
+   "caption": "The Stadio Olimpico. If you play here on a day like this, you tell your grandchildren.",
+   "basis": "opinion"
+  },
+  {
    "id": "l033",
    "voice": "second",
-   "start": 159.19,
-   "end": 163.87,
-   "text": "Kolarov has a small job tonight. Follow Sergi Roberto. That is all. Good luck.",
-   "caption": "Kolarov has a small job tonight. Follow Sergi Roberto. That is all. Good luck.",
+   "start": 160.08,
+   "end": 162.99,
+   "text": "I like Alba. No fuss, no hair gel, just passes.",
+   "caption": "I like Alba. No fuss, no hair gel, just passes.",
    "basis": "opinion"
   },
   {
@@ -789,43 +963,31 @@
    "id": "l036",
    "voice": "main",
    "start": 181.72,
-   "end": 184.52,
-   "text": "Ter Stegen takes his time, then finds Semedo.",
-   "caption": "Ter Stegen takes his time, then finds Semedo.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Ter Stegen",
-   "team": "BAR"
+   "end": 184.69,
+   "text": "Barcelona have it, and Iniesta wants it to feet.",
+   "caption": "Barcelona have it, and Iniesta wants it to feet.",
+   "basis": "simulated"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 184.82,
-   "end": 187.21,
-   "text": "Juan Jesus hooks it away, off balance.",
-   "caption": "Juan Jesus hooks it away, off balance.",
+   "start": 184.99,
+   "end": 188.07,
+   "text": "Juan Jesus blocks the road, and Barcelona go home.",
+   "caption": "Juan Jesus blocks the road, and Barcelona go home.",
    "basis": "simulated"
   },
   {
    "id": "l038",
    "voice": "second",
-   "start": 187.51,
-   "end": 190.6,
+   "start": 188.37,
+   "end": 191.45,
    "text": "Roma have not lost their heads. That is a good sign.",
    "caption": "Roma have not lost their heads. That is a good sign.",
    "basis": "opinion"
   },
   {
    "id": "l039",
-   "voice": "second",
-   "start": 192.48,
-   "end": 194.59,
-   "text": "Roma have started on the front foot.",
-   "caption": "Roma have started on the front foot.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l040",
    "voice": "main",
    "start": 198.02,
    "end": 202.52,
@@ -834,7 +996,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l041",
+   "id": "l040",
    "voice": "main",
    "start": 203.27,
    "end": 206.63,
@@ -843,7 +1005,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l042",
+   "id": "l041",
    "voice": "second",
    "start": 206.98,
    "end": 210.41,
@@ -852,7 +1014,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l043",
+   "id": "l042",
    "voice": "main",
    "start": 210.76,
    "end": 214.69,
@@ -861,7 +1023,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l044",
+   "id": "l043",
    "voice": "second",
    "start": 215.04,
    "end": 223.1,
@@ -870,7 +1032,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l045",
+   "id": "l044",
    "voice": "main",
    "start": 223.45,
    "end": 226.19,
@@ -879,25 +1041,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l046",
+   "id": "l045",
    "voice": "main",
-   "start": 227.74,
-   "end": 233.95,
+   "start": 227.73,
+   "end": 233.94,
    "text": "Roma have not been in the semi-final since nineteen eighty-four. That year the final was in this stadium.",
    "caption": "Roma have not been in the semi-final since nineteen eighty-four. That year the final was in this stadium.",
    "basis": "sourced"
   },
   {
-   "id": "l047",
+   "id": "l046",
    "voice": "second",
-   "start": 237.56,
-   "end": 241.79,
-   "text": "I would love to hear what Eusebio Di Francesco says to them at the break.",
-   "caption": "I would love to hear what Eusebio Di Francesco says to them at the break.",
+   "start": 237.85,
+   "end": 241.74,
+   "text": "Dzeko has scored one, and now he wants every ball in the building.",
+   "caption": "Dzeko has scored one, and now he wants every ball in the building.",
    "basis": "opinion"
   },
   {
-   "id": "l048",
+   "id": "l047",
    "voice": "main",
    "start": 243.38,
    "end": 246.52,
@@ -906,7 +1068,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l049",
+   "id": "l048",
    "voice": "main",
    "start": 246.87,
    "end": 249.61,
@@ -915,46 +1077,46 @@
    "basis": "sourced"
   },
   {
+   "id": "l049",
+   "voice": "main",
+   "start": 252.65,
+   "end": 255.79,
+   "text": "On the ball now, Fazio, number twenty, in no hurry.",
+   "caption": "On the ball now, Fazio, number twenty, in no hurry.",
+   "basis": "simulated"
+  },
+  {
    "id": "l050",
    "voice": "main",
-   "start": 253.45,
-   "end": 256.65,
-   "text": "Roma count their passes. Fazio, De Rossi, Strootman.",
-   "caption": "Roma count their passes. Fazio, De Rossi, Strootman.",
-   "basis": "simulated"
+   "start": 256.09,
+   "end": 259.11,
+   "text": "De Rossi drags it back with his studs, and turns.",
+   "caption": "De Rossi drags it back with his studs, and turns.",
+   "basis": "simulated",
+   "skill": "drag_back",
+   "player": "De Rossi",
+   "team": "ROM"
   },
   {
    "id": "l051",
    "voice": "main",
-   "start": 256.95,
-   "end": 260.59,
-   "text": "De Rossi takes it on the run, and does not break his stride.",
-   "caption": "De Rossi takes it on the run, and does not break his stride.",
+   "start": 259.41,
+   "end": 263.63,
+   "text": "He tries to walk it through Umtiti. You do not walk it through Umtiti.",
+   "caption": "He tries to walk it through Umtiti. You do not walk it through Umtiti.",
    "basis": "simulated"
   },
   {
    "id": "l052",
-   "voice": "main",
-   "start": 260.89,
-   "end": 263.92,
-   "text": "Pique gets a head to it, and it drops to Rakitic.",
-   "caption": "Pique gets a head to it, and it drops to Rakitic.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Pique",
-   "team": "BAR"
-  },
-  {
-   "id": "l053",
    "voice": "second",
-   "start": 264.22,
-   "end": 268.5,
-   "text": "Nice and calm from Alisson. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Alisson. A nervous goalkeeper makes a nervous defence.",
+   "start": 263.93,
+   "end": 267.52,
+   "text": "They are not leaving Dzeko alone again. Two men, every time.",
+   "caption": "They are not leaving Dzeko alone again. Two men, every time.",
    "basis": "opinion"
   },
   {
-   "id": "l054",
+   "id": "l053",
    "voice": "main",
    "start": 272.3,
    "end": 276.52,
@@ -963,7 +1125,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l055",
+   "id": "l054",
    "voice": "main",
    "start": 276.87,
    "end": 278.76,
@@ -972,46 +1134,46 @@
    "basis": "sourced"
   },
   {
-   "id": "l056",
+   "id": "l055",
    "voice": "second",
    "start": 282.47,
-   "end": 285.9,
-   "text": "Ter Stegen has nothing to do and everything to think about.",
-   "caption": "Ter Stegen has nothing to do and everything to think about.",
+   "end": 285.33,
+   "text": "Roma are still in this. Very much still in this.",
+   "caption": "Roma are still in this. Very much still in this.",
    "basis": "opinion"
+  },
+  {
+   "id": "l056",
+   "voice": "main",
+   "start": 285.63,
+   "end": 288.03,
+   "text": "Pique finds Busquets, between two men.",
+   "caption": "Pique finds Busquets, between two men.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Busquets",
+   "team": "BAR"
   },
   {
    "id": "l057",
    "voice": "main",
-   "start": 286.2,
-   "end": 289.62,
-   "text": "Pique pushes up ten metres, and nobody asks him to stop.",
-   "caption": "Pique pushes up ten metres, and nobody asks him to stop.",
+   "start": 288.33,
+   "end": 291.86,
+   "text": "Good covering by De Rossi. That could have been a problem.",
+   "caption": "Good covering by De Rossi. That could have been a problem.",
    "basis": "simulated"
   },
   {
    "id": "l058",
-   "voice": "main",
-   "start": 289.92,
-   "end": 293.91,
-   "text": "Suarez goes looking for contact and finds only Fazio and the turf.",
-   "caption": "Suarez goes looking for contact and finds only Fazio and the turf.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Suarez",
-   "team": "BAR"
-  },
-  {
-   "id": "l059",
    "voice": "second",
-   "start": 295.77,
-   "end": 300.97,
-   "text": "Barcelona are letting Juan Jesus have the ball. They have decided he is the one to leave.",
-   "caption": "Barcelona are letting Juan Jesus have the ball. They have decided he is the one to leave.",
+   "start": 294.66,
+   "end": 298.09,
+   "text": "Roma need a calm head, and I think it has to be Strootman.",
+   "caption": "Roma need a calm head, and I think it has to be Strootman.",
    "basis": "opinion"
   },
   {
-   "id": "l060",
+   "id": "l059",
    "voice": "main",
    "start": 303.15,
    "end": 306.52,
@@ -1020,7 +1182,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l061",
+   "id": "l060",
    "voice": "main",
    "start": 306.87,
    "end": 308.07,
@@ -1029,7 +1191,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l062",
+   "id": "l061",
    "voice": "second",
    "start": 308.42,
    "end": 311.22,
@@ -1038,136 +1200,112 @@
    "basis": "opinion"
   },
   {
+   "id": "l062",
+   "voice": "main",
+   "start": 314.28,
+   "end": 318.09,
+   "text": "From one side to the other, Manolas, Fazio, and now Nainggolan.",
+   "caption": "From one side to the other, Manolas, Fazio, and now Nainggolan.",
+   "basis": "simulated"
+  },
+  {
    "id": "l063",
-   "voice": "second",
-   "start": 314.21,
-   "end": 317.58,
-   "text": "Roma need a calm head, and I think it has to be De Rossi.",
-   "caption": "Roma need a calm head, and I think it has to be De Rossi.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 318.39,
+   "end": 321.98,
+   "text": "Nainggolan spreads it wide, and Schick lets it come to him.",
+   "caption": "Nainggolan spreads it wide, and Schick lets it come to him.",
+   "basis": "simulated"
   },
   {
    "id": "l064",
    "voice": "main",
-   "start": 317.88,
-   "end": 321.07,
-   "text": "Nicely stepped in by Manolas, and Roma have it back.",
-   "caption": "Nicely stepped in by Manolas, and Roma have it back.",
-   "basis": "simulated"
+   "start": 322.28,
+   "end": 326.05,
+   "text": "Pique waits for Dzeko to show him the ball, and then takes it.",
+   "caption": "Pique waits for Dzeko to show him the ball, and then takes it.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Pique",
+   "team": "BAR"
   },
   {
    "id": "l065",
-   "voice": "main",
-   "start": 321.37,
-   "end": 324.68,
-   "text": "Not quite the weight on it, and Semedo says thank you.",
-   "caption": "Not quite the weight on it, and Semedo says thank you.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 326.35,
+   "end": 329.43,
+   "text": "Roma want the wide areas. That is where the room is.",
+   "caption": "Roma want the wide areas. That is where the room is.",
+   "basis": "opinion"
   },
   {
    "id": "l066",
    "voice": "second",
-   "start": 326.33,
-   "end": 329.82,
-   "text": "Fazio is giving Messi two metres. I would not give him one.",
-   "caption": "Fazio is giving Messi two metres. I would not give him one.",
+   "start": 332.24,
+   "end": 335.95,
+   "text": "A match like this one, Turpin needs good legs and a thick skin.",
+   "caption": "A match like this one, Turpin needs good legs and a thick skin.",
    "basis": "opinion"
   },
   {
    "id": "l067",
-   "voice": "main",
-   "start": 330.12,
-   "end": 333.88,
-   "text": "Barcelona with a quick one, Pique straight into Sergi Roberto.",
-   "caption": "Barcelona with a quick one, Pique straight into Sergi Roberto.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 337.3,
+   "end": 341.13,
+   "text": "Barcelona have three men round the ball and nobody in front of it.",
+   "caption": "Barcelona have three men round the ball and nobody in front of it.",
+   "basis": "opinion"
   },
   {
    "id": "l068",
    "voice": "main",
-   "start": 334.18,
-   "end": 336.98,
-   "text": "Fazio blocks the road, and Barcelona go home.",
-   "caption": "Fazio blocks the road, and Barcelona go home.",
-   "basis": "simulated"
+   "start": 342.74,
+   "end": 346.5,
+   "text": "Barcelona squeeze up, and Pique wins it near the halfway line.",
+   "caption": "Barcelona squeeze up, and Pique wins it near the halfway line.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Pique",
+   "team": "BAR"
   },
   {
    "id": "l069",
    "voice": "main",
-   "start": 338.64,
-   "end": 341.72,
-   "text": "Manolas swaps it with Juan Jesus, and looks again.",
-   "caption": "Manolas swaps it with Juan Jesus, and looks again.",
+   "start": 346.8,
+   "end": 349.99,
+   "text": "Messi goes outside, then inside, then outside again.",
+   "caption": "Messi goes outside, then inside, then outside again.",
    "basis": "simulated"
   },
   {
    "id": "l070",
    "voice": "main",
-   "start": 342.02,
-   "end": 344.48,
-   "text": "Schick backs into Umtiti, and keeps it.",
-   "caption": "Schick backs into Umtiti, and keeps it.",
-   "basis": "simulated",
-   "skill": "shield",
-   "player": "Schick",
-   "team": "ROM"
+   "start": 350.29,
+   "end": 352.58,
+   "text": "He runs into a crowd of Roma shirts.",
+   "caption": "He runs into a crowd of Roma shirts.",
+   "basis": "simulated"
   },
   {
    "id": "l071",
-   "voice": "main",
-   "start": 344.78,
-   "end": 347.52,
-   "text": "That is where Schick wanted it a second ago.",
-   "caption": "That is where Schick wanted it a second ago.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 352.88,
+   "end": 357.51,
+   "text": "Barcelona have width. What they do not have is somebody arriving in the middle.",
+   "caption": "Barcelona have width. What they do not have is somebody arriving in the middle.",
+   "basis": "opinion"
   },
   {
    "id": "l072",
    "voice": "second",
-   "start": 347.82,
-   "end": 350.73,
-   "text": "Umtiti has got two jobs there, and only two legs.",
-   "caption": "Umtiti has got two jobs there, and only two legs.",
+   "start": 359.42,
+   "end": 362.1,
+   "text": "Manolas is a good size for this kind of match.",
+   "caption": "Manolas is a good size for this kind of match.",
    "basis": "opinion"
   },
   {
    "id": "l073",
-   "voice": "main",
-   "start": 353.06,
-   "end": 355.69,
-   "text": "Alba takes it down on his thigh. No panic.",
-   "caption": "Alba takes it down on his thigh. No panic.",
-   "basis": "simulated",
-   "skill": "thigh_control",
-   "player": "Alba",
-   "team": "BAR"
-  },
-  {
-   "id": "l074",
-   "voice": "main",
-   "start": 355.99,
-   "end": 359.24,
-   "text": "Rakitic hits it long, right across to the other side.",
-   "caption": "Rakitic hits it long, right across to the other side.",
-   "basis": "simulated",
-   "skill": "pass_long",
-   "player": "Rakitic",
-   "team": "BAR"
-  },
-  {
-   "id": "l075",
-   "voice": "main",
-   "start": 359.54,
-   "end": 362.62,
-   "text": "Manolas goes up in the air for it, and gets there.",
-   "caption": "Manolas goes up in the air for it, and gets there.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Manolas",
-   "team": "ROM"
-  },
-  {
-   "id": "l076",
    "voice": "main",
    "start": 366.87,
    "end": 370.46,
@@ -1176,46 +1314,47 @@
    "basis": "sourced"
   },
   {
-   "id": "l077",
+   "id": "l074",
    "voice": "main",
-   "start": 373.62,
-   "end": 377.5,
-   "text": "De Rossi and Rakitic, shoulder to shoulder, and De Rossi has it.",
-   "caption": "De Rossi and Rakitic, shoulder to shoulder, and De Rossi has it.",
+   "start": 374.65,
+   "end": 377.05,
+   "text": "He finds Dzeko, with his back to goal.",
+   "caption": "He finds Dzeko, with his back to goal.",
    "basis": "simulated",
-   "skill": "shield",
-   "player": "Rakitic",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l075",
+   "voice": "main",
+   "start": 377.35,
+   "end": 380.08,
+   "text": "Semedo wins the header, and he wins it well.",
+   "caption": "Semedo wins the header, and he wins it well.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Semedo",
    "team": "BAR"
   },
   {
+   "id": "l076",
+   "voice": "second",
+   "start": 380.38,
+   "end": 383.7,
+   "text": "Alisson has a good voice. You can hear him from up here.",
+   "caption": "Alisson has a good voice. You can hear him from up here.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l077",
+   "voice": "second",
+   "start": 385.36,
+   "end": 390.67,
+   "text": "You do not stop Messi with one man. You slow him down with one man, and stop him with two.",
+   "caption": "You do not stop Messi with one man. You slow him down with one man, and stop him with two.",
+   "basis": "opinion"
+  },
+  {
    "id": "l078",
-   "voice": "main",
-   "start": 377.8,
-   "end": 380.25,
-   "text": "A slip, a bounce, and Rakitic is there.",
-   "caption": "A slip, a bounce, and Rakitic is there.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l079",
-   "voice": "second",
-   "start": 380.55,
-   "end": 384.84,
-   "text": "Ernesto Valverde has set his team up to be patient. You can tell already.",
-   "caption": "Ernesto Valverde has set his team up to be patient. You can tell already.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l080",
-   "voice": "second",
-   "start": 386.48,
-   "end": 390.31,
-   "text": "Barcelona can choose when to run now. That is a nice place to be.",
-   "caption": "Barcelona can choose when to run now. That is a nice place to be.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l081",
    "voice": "main",
    "start": 392.08,
    "end": 396.52,
@@ -1224,7 +1363,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l082",
+   "id": "l079",
    "voice": "main",
    "start": 396.87,
    "end": 399.61,
@@ -1233,7 +1372,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l083",
+   "id": "l080",
    "voice": "second",
    "start": 399.96,
    "end": 402.01,
@@ -1242,64 +1381,71 @@
    "basis": "opinion"
   },
   {
-   "id": "l084",
+   "id": "l081",
    "voice": "main",
-   "start": 403.06,
-   "end": 406.82,
+   "start": 403.45,
+   "end": 407.21,
    "text": "Kolarov comes in from the left, and he hits it as only he can!",
    "caption": "Kolarov comes in from the left, and he hits it as only he can!",
    "basis": "sourced"
   },
   {
-   "id": "l085",
+   "id": "l082",
    "voice": "main",
-   "start": 407.17,
-   "end": 410.14,
+   "start": 407.56,
+   "end": 410.53,
    "text": "Somebody in light blue has just been very brave.",
    "caption": "Somebody in light blue has just been very brave.",
    "basis": "sourced"
   },
   {
-   "id": "l086",
+   "id": "l083",
    "voice": "main",
-   "start": 413.6,
-   "end": 416.8,
-   "text": "Semedo steps in front of Dzeko and takes it off him.",
-   "caption": "Semedo steps in front of Dzeko and takes it off him.",
+   "start": 413.01,
+   "end": 415.81,
+   "text": "Here is Busquets, with time to lift his head.",
+   "caption": "Here is Busquets, with time to lift his head.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l084",
+   "voice": "main",
+   "start": 416.11,
+   "end": 418.51,
+   "text": "A heavy touch, but Messi gets it back.",
+   "caption": "A heavy touch, but Messi gets it back.",
    "basis": "simulated",
-   "skill": "interception",
-   "player": "Semedo",
-   "team": "BAR"
+   "skill": "first_touch"
   },
   {
-   "id": "l087",
+   "id": "l085",
    "voice": "main",
-   "start": 417.1,
-   "end": 421.2,
-   "text": "Sergi Roberto surges through the middle, and De Rossi is hanging on.",
-   "caption": "Sergi Roberto surges through the middle, and De Rossi is hanging on.",
+   "start": 418.81,
+   "end": 421.89,
+   "text": "Barcelona want it too quickly, and it comes apart.",
+   "caption": "Barcelona want it too quickly, and it comes apart.",
    "basis": "simulated"
   },
   {
-   "id": "l088",
-   "voice": "main",
-   "start": 421.5,
-   "end": 425.03,
-   "text": "Good covering by De Rossi. That could have been a problem.",
-   "caption": "Good covering by De Rossi. That could have been a problem.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l089",
+   "id": "l086",
    "voice": "second",
-   "start": 427.41,
-   "end": 432.55,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Busquets working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Busquets working.",
+   "start": 422.19,
+   "end": 426.93,
+   "text": "Look how early Rakitic turns his head. He has the picture before he has the ball.",
+   "caption": "Look how early Rakitic turns his head. He has the picture before he has the ball.",
    "basis": "opinion"
   },
   {
-   "id": "l090",
+   "id": "l087",
+   "voice": "second",
+   "start": 429.33,
+   "end": 433.33,
+   "text": "Schick is playing on the shoulder of Pique. Any slip, and he is in.",
+   "caption": "Schick is playing on the shoulder of Pique. Any slip, and he is in.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l088",
    "voice": "main",
    "start": 434.52,
    "end": 436.52,
@@ -1308,7 +1454,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l091",
+   "id": "l089",
    "voice": "main",
    "start": 436.87,
    "end": 440.97,
@@ -1317,46 +1463,34 @@
    "basis": "sourced"
   },
   {
+   "id": "l090",
+   "voice": "second",
+   "start": 443.25,
+   "end": 446.96,
+   "text": "Everybody in here has an opinion about Schick. Including Pique.",
+   "caption": "Everybody in here has an opinion about Schick. Including Pique.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l091",
+   "voice": "second",
+   "start": 449.31,
+   "end": 453.43,
+   "text": "Schick is pulling them all over the place, and somebody should use it.",
+   "caption": "Schick is pulling them all over the place, and somebody should use it.",
+   "basis": "opinion"
+  },
+  {
    "id": "l092",
-   "voice": "main",
-   "start": 445.38,
-   "end": 447.89,
-   "text": "Juan Jesus plays it short to Nainggolan.",
-   "caption": "Juan Jesus plays it short to Nainggolan.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Juan Jesus",
-   "team": "ROM"
+   "voice": "second",
+   "start": 455.74,
+   "end": 459.23,
+   "text": "Dzeko is playing with a smile. That is bad news for Umtiti.",
+   "caption": "Dzeko is playing with a smile. That is bad news for Umtiti.",
+   "basis": "opinion"
   },
   {
    "id": "l093",
-   "voice": "main",
-   "start": 448.19,
-   "end": 450.59,
-   "text": "Schick is pushed wide, wider, and out.",
-   "caption": "Schick is pushed wide, wider, and out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l094",
-   "voice": "second",
-   "start": 450.89,
-   "end": 454.89,
-   "text": "Schick and Dzeko are too close together. One man can mark them both.",
-   "caption": "Schick and Dzeko are too close together. One man can mark them both.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l095",
-   "voice": "second",
-   "start": 456.94,
-   "end": 460.65,
-   "text": "Barcelona are enjoying this. Look at how they ask for the ball.",
-   "caption": "Barcelona are enjoying this. Look at how they ask for the ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l096",
    "voice": "main",
    "start": 462.42,
    "end": 466.52,
@@ -1365,7 +1499,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l097",
+   "id": "l094",
    "voice": "main",
    "start": 466.87,
    "end": 469.61,
@@ -1374,25 +1508,37 @@
    "basis": "sourced"
   },
   {
+   "id": "l095",
+   "voice": "second",
+   "start": 474.08,
+   "end": 478.71,
+   "text": "Florenzi has a picture in his head, and he is waiting for the others to see it.",
+   "caption": "Florenzi has a picture in his head, and he is waiting for the others to see it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l096",
+   "voice": "main",
+   "start": 479.01,
+   "end": 481.41,
+   "text": "Juan Jesus plays it short to Florenzi.",
+   "caption": "Juan Jesus plays it short to Florenzi.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Juan Jesus",
+   "team": "ROM"
+  },
+  {
+   "id": "l097",
+   "voice": "main",
+   "start": 481.71,
+   "end": 485.24,
+   "text": "Sergi Roberto sticks out a boot, and the move is finished.",
+   "caption": "Sergi Roberto sticks out a boot, and the move is finished.",
+   "basis": "simulated"
+  },
+  {
    "id": "l098",
-   "voice": "second",
-   "start": 473.68,
-   "end": 476.53,
-   "text": "Roma are still in this. Very much still in this.",
-   "caption": "Roma are still in this. Very much still in this.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l099",
-   "voice": "second",
-   "start": 479.51,
-   "end": 483.63,
-   "text": "Manolas has read everything so far. It is like he has seen the script.",
-   "caption": "Manolas has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l100",
    "voice": "main",
    "start": 486.87,
    "end": 492.56,
@@ -1402,34 +1548,34 @@
    "law": "penalty_keeper_side"
   },
   {
+   "id": "l099",
+   "voice": "second",
+   "start": 495.02,
+   "end": 499.53,
+   "text": "Messi is making that defence turn round, and no defender likes to turn round.",
+   "caption": "Messi is making that defence turn round, and no defender likes to turn round.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l100",
+   "voice": "second",
+   "start": 501.52,
+   "end": 505.35,
+   "text": "Good players make time. Busquets has made himself a whole second.",
+   "caption": "Good players make time. Busquets has made himself a whole second.",
+   "basis": "opinion"
+  },
+  {
    "id": "l101",
-   "voice": "main",
-   "start": 495.9,
-   "end": 499.83,
-   "text": "Rakitic puts his foot on the ball. Everybody else takes a breath.",
-   "caption": "Rakitic puts his foot on the ball. Everybody else takes a breath.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 506.86,
+   "end": 510.8,
+   "text": "You do not envy Turpin. Every decision, half the ground disagrees.",
+   "caption": "You do not envy Turpin. Every decision, half the ground disagrees.",
+   "basis": "opinion"
   },
   {
    "id": "l102",
-   "voice": "main",
-   "start": 500.13,
-   "end": 503.38,
-   "text": "Messi makes the run nobody sees, and Rakitic sees it.",
-   "caption": "Messi makes the run nobody sees, and Rakitic sees it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l103",
-   "voice": "main",
-   "start": 503.68,
-   "end": 506.59,
-   "text": "And Florenzi is first again. I am losing count.",
-   "caption": "And Florenzi is first again. I am losing count.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l104",
    "voice": "main",
    "start": 513.5,
    "end": 516.52,
@@ -1438,7 +1584,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l105",
+   "id": "l103",
    "voice": "main",
    "start": 516.87,
    "end": 518.98,
@@ -1447,7 +1593,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l106",
+   "id": "l104",
    "voice": "second",
    "start": 519.33,
    "end": 523.28,
@@ -1456,7 +1602,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l107",
+   "id": "l105",
    "voice": "main",
    "start": 527.07,
    "end": 529.58,
@@ -1465,43 +1611,43 @@
    "basis": "sourced"
   },
   {
+   "id": "l106",
+   "voice": "second",
+   "start": 532.35,
+   "end": 536.91,
+   "text": "De Rossi wins it, gives it, and goes to win it again. That is his whole job.",
+   "caption": "De Rossi wins it, gives it, and goes to win it again. That is his whole job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l107",
+   "voice": "main",
+   "start": 539.76,
+   "end": 543.12,
+   "text": "Three passes, four passes, and Barcelona are moving up.",
+   "caption": "Three passes, four passes, and Barcelona are moving up.",
+   "basis": "simulated"
+  },
+  {
    "id": "l108",
    "voice": "main",
-   "start": 532.46,
-   "end": 536.62,
-   "text": "Strootman plays a one-two with Schick, on the edge of all those legs.",
-   "caption": "Strootman plays a one-two with Schick, on the edge of all those legs.",
+   "start": 543.42,
+   "end": 545.99,
+   "text": "A slip, a bounce, and Strootman is there.",
+   "caption": "A slip, a bounce, and Strootman is there.",
    "basis": "simulated"
   },
   {
    "id": "l109",
-   "voice": "main",
-   "start": 536.92,
-   "end": 540.17,
-   "text": "Busquets sticks out a boot, and the move is finished.",
-   "caption": "Busquets sticks out a boot, and the move is finished.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 546.29,
+   "end": 548.81,
+   "text": "Roma need the ball, and Barcelona know it.",
+   "caption": "Roma need the ball, and Barcelona know it.",
+   "basis": "opinion"
   },
   {
    "id": "l110",
-   "voice": "second",
-   "start": 540.47,
-   "end": 544.41,
-   "text": "Pique would rather be anywhere else than one against one with Dzeko.",
-   "caption": "Pique would rather be anywhere else than one against one with Dzeko.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l111",
-   "voice": "second",
-   "start": 546.27,
-   "end": 550.89,
-   "text": "Barcelona have the scoreline, Roma have the ball. Which would you rather have?",
-   "caption": "Barcelona have the scoreline, Roma have the ball. Which would you rather have?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l112",
    "voice": "main",
    "start": 552.98,
    "end": 556.52,
@@ -1510,7 +1656,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l113",
+   "id": "l111",
    "voice": "main",
    "start": 556.87,
    "end": 560.12,
@@ -1519,25 +1665,43 @@
    "basis": "sourced"
   },
   {
+   "id": "l112",
+   "voice": "main",
+   "start": 563.51,
+   "end": 566.31,
+   "text": "Manolas points where he wants De Rossi to go.",
+   "caption": "Manolas points where he wants De Rossi to go.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Manolas",
+   "team": "ROM"
+  },
+  {
+   "id": "l113",
+   "voice": "main",
+   "start": 566.61,
+   "end": 568.89,
+   "text": "Dzeko backs into Alba, and keeps it.",
+   "caption": "Dzeko backs into Alba, and keeps it.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Dzeko",
+   "team": "ROM"
+  },
+  {
    "id": "l114",
-   "voice": "second",
-   "start": 562.83,
-   "end": 567.57,
-   "text": "Messi has gone looking for the ball. He was not getting it where he was standing.",
-   "caption": "Messi has gone looking for the ball. He was not getting it where he was standing.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 569.19,
+   "end": 572.62,
+   "text": "Alba matches him step for step, and wins it on the line.",
+   "caption": "Alba matches him step for step, and wins it on the line.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Alba",
+   "team": "BAR"
   },
   {
    "id": "l115",
-   "voice": "second",
-   "start": 568.92,
-   "end": 572.86,
-   "text": "Busquets against De Rossi. Whoever wins that one, wins the middle.",
-   "caption": "Busquets against De Rossi. Whoever wins that one, wins the middle.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l116",
    "voice": "second",
    "start": 576.87,
    "end": 583.44,
@@ -1546,7 +1710,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l117",
+   "id": "l116",
    "voice": "main",
    "start": 587.07,
    "end": 589.86,
@@ -1555,43 +1719,64 @@
    "basis": "sourced"
   },
   {
-   "id": "l118",
+   "id": "l117",
    "voice": "second",
-   "start": 593.71,
-   "end": 599.43,
-   "text": "Look at the distance between Semedo and Sergi Roberto. Too big. That is where the trouble starts.",
-   "caption": "Look at the distance between Semedo and Sergi Roberto. Too big. That is where the trouble starts.",
+   "start": 592.79,
+   "end": 597.59,
+   "text": "Suarez has gone looking for the ball. He was not getting it where he was standing.",
+   "caption": "Suarez has gone looking for the ball. He was not getting it where he was standing.",
    "basis": "opinion"
   },
   {
+   "id": "l118",
+   "voice": "main",
+   "start": 597.89,
+   "end": 601.54,
+   "text": "Barcelona bring it out on the right this time, through Alba.",
+   "caption": "Barcelona bring it out on the right this time, through Alba.",
+   "basis": "simulated"
+  },
+  {
    "id": "l119",
-   "voice": "second",
-   "start": 601.95,
-   "end": 605.44,
-   "text": "Ter Stegen has a good voice. You can hear him from up here.",
-   "caption": "Ter Stegen has a good voice. You can hear him from up here.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 601.84,
+   "end": 604.81,
+   "text": "It comes off the knee of Suarez, and it is gone.",
+   "caption": "It comes off the knee of Suarez, and it is gone.",
+   "basis": "simulated"
   },
   {
    "id": "l120",
    "voice": "main",
-   "start": 605.74,
-   "end": 608.48,
-   "text": "Roma drop off, so Alba can bring it forward.",
-   "caption": "Roma drop off, so Alba can bring it forward.",
-   "basis": "simulated"
+   "start": 606.47,
+   "end": 609.55,
+   "text": "Alisson with a short one, and Juan Jesus has time.",
+   "caption": "Alisson with a short one, and Juan Jesus has time.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Alisson",
+   "team": "ROM"
   },
   {
    "id": "l121",
    "voice": "main",
-   "start": 608.78,
-   "end": 611.91,
-   "text": "Almost. Kolarov got the very end of his boot to it.",
-   "caption": "Almost. Kolarov got the very end of his boot to it.",
+   "start": 609.85,
+   "end": 611.79,
+   "text": "Schick flicks it on for Dzeko.",
+   "caption": "Schick flicks it on for Dzeko.",
    "basis": "simulated"
   },
   {
    "id": "l122",
+   "voice": "main",
+   "start": 612.09,
+   "end": 613.92,
+   "text": "One pass too many from Roma.",
+   "caption": "One pass too many from Roma.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l123",
    "voice": "main",
    "start": 617.17,
    "end": 620.59,
@@ -1600,205 +1785,82 @@
    "basis": "sourced"
   },
   {
-   "id": "l123",
+   "id": "l124",
    "voice": "main",
    "start": 620.94,
-   "end": 623.91,
-   "text": "And on aggregate it is Barcelona four, Roma two.",
-   "caption": "And on aggregate it is Barcelona four, Roma two.",
+   "end": 623.39,
+   "text": "On aggregate, Barcelona four, Roma two.",
+   "caption": "On aggregate, Barcelona four, Roma two.",
    "basis": "sourced"
   },
   {
-   "id": "l124",
+   "id": "l125",
    "voice": "second",
-   "start": 624.26,
-   "end": 631.85,
+   "start": 623.74,
+   "end": 631.34,
    "text": "One nil, and Barcelona have been second to everything. If I was Valverde, I would shout. He does not look like a man who shouts.",
    "caption": "One nil, and Barcelona have been second to everything. If I was Valverde, I would shout. He does not look like a man who shouts.",
    "basis": "opinion"
   },
   {
-   "id": "l125",
+   "id": "l126",
    "voice": "main",
-   "start": 632.2,
-   "end": 636.3,
+   "start": 631.69,
+   "end": 635.79,
    "text": "Roma have had twice as many chances. They still need two more goals.",
    "caption": "Roma have had twice as many chances. They still need two more goals.",
    "basis": "sourced"
   },
   {
-   "id": "l126",
+   "id": "l127",
    "voice": "main",
-   "start": 637.86,
-   "end": 640.14,
+   "start": 637.34,
+   "end": 639.63,
    "text": "The teams are back out. Second half.",
    "caption": "The teams are back out. Second half.",
    "basis": "sourced"
   },
   {
-   "id": "l127",
-   "voice": "main",
-   "start": 644.04,
-   "end": 646.84,
-   "text": "Roma have it, and Strootman wants it to feet.",
-   "caption": "Roma have it, and Strootman wants it to feet.",
-   "basis": "simulated"
-  },
-  {
    "id": "l128",
-   "voice": "main",
-   "start": 647.14,
-   "end": 650.1,
-   "text": "Strootman is going to try to do this on his own.",
-   "caption": "Strootman is going to try to do this on his own.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 642.51,
+   "end": 646.11,
+   "text": "Leave Iniesta alone for one second and he will find something.",
+   "caption": "Leave Iniesta alone for one second and he will find something.",
+   "basis": "opinion"
   },
   {
    "id": "l129",
-   "voice": "main",
-   "start": 650.4,
-   "end": 654.05,
-   "text": "That is gone. Dzeko throws his arms up, he wanted it sooner.",
-   "caption": "That is gone. Dzeko throws his arms up, he wanted it sooner.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 648.94,
+   "end": 653.33,
+   "text": "Florenzi has a small job tonight. Follow Iniesta. That is all. Good luck.",
+   "caption": "Florenzi has a small job tonight. Follow Iniesta. That is all. Good luck.",
+   "basis": "opinion"
   },
   {
    "id": "l130",
    "voice": "main",
-   "start": 656.57,
-   "end": 660.11,
-   "text": "Barcelona win the throw, and Alba hurries over to take it.",
-   "caption": "Barcelona win the throw, and Alba hurries over to take it.",
+   "start": 655.69,
+   "end": 659.96,
+   "text": "Sergi Roberto puts his foot on the ball. Everybody else takes a breath.",
+   "caption": "Sergi Roberto puts his foot on the ball. Everybody else takes a breath.",
    "basis": "simulated"
   },
   {
    "id": "l131",
    "voice": "main",
-   "start": 660.41,
-   "end": 663.55,
-   "text": "Messi asks the question. Has Manolas got an answer?",
-   "caption": "Messi asks the question. Has Manolas got an answer?",
+   "start": 660.26,
+   "end": 662.61,
+   "text": "Barcelona keep coming. Iniesta again.",
+   "caption": "Barcelona keep coming. Iniesta again.",
    "basis": "simulated"
   },
   {
    "id": "l132",
    "voice": "main",
-   "start": 663.85,
-   "end": 666.41,
-   "text": "Manolas leans in, and Messi goes nowhere.",
-   "caption": "Manolas leans in, and Messi goes nowhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l133",
-   "voice": "second",
-   "start": 666.71,
-   "end": 670.6,
-   "text": "A good defender makes you do what he wants. Manolas is doing that.",
-   "caption": "A good defender makes you do what he wants. Manolas is doing that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l134",
-   "voice": "second",
-   "start": 672.47,
-   "end": 677.38,
-   "text": "You see how Schick looks over his shoulder? He knows where Umtiti is, all the time.",
-   "caption": "You see how Schick looks over his shoulder? He knows where Umtiti is, all the time.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l135",
-   "voice": "second",
-   "start": 680.19,
-   "end": 683.56,
-   "text": "Roma are too honest. Somebody should try something silly.",
-   "caption": "Roma are too honest. Somebody should try something silly.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l136",
-   "voice": "second",
-   "start": 685.24,
-   "end": 689.24,
-   "text": "You can see Alba counting heads. He wants to know who is behind him.",
-   "caption": "You can see Alba counting heads. He wants to know who is behind him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l137",
-   "voice": "second",
-   "start": 690.79,
-   "end": 695.65,
-   "text": "The empty seats are not empty any more. I do not know where these people came from.",
-   "caption": "The empty seats are not empty any more. I do not know where these people came from.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l138",
-   "voice": "main",
-   "start": 699.41,
-   "end": 701.87,
-   "text": "Manolas to Juan Jesus, no hurry at all.",
-   "caption": "Manolas to Juan Jesus, no hurry at all.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Manolas",
-   "team": "ROM"
-  },
-  {
-   "id": "l139",
-   "voice": "main",
-   "start": 702.17,
-   "end": 705.19,
-   "text": "A lovely touch from Dzeko, and he is facing goal.",
-   "caption": "A lovely touch from Dzeko, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l140",
-   "voice": "main",
-   "start": 705.49,
-   "end": 708.46,
-   "text": "And that is the end of that. Pique, up and away.",
-   "caption": "And that is the end of that. Pique, up and away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l141",
-   "voice": "second",
-   "start": 708.76,
-   "end": 713.39,
-   "text": "Florenzi has a picture in his head, and he is waiting for the others to see it.",
-   "caption": "Florenzi has a picture in his head, and he is waiting for the others to see it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l142",
-   "voice": "second",
-   "start": 716.37,
-   "end": 720.65,
-   "text": "Messi has the legs of Fazio over ten metres. Over thirty, I am not sure.",
-   "caption": "Messi has the legs of Fazio over ten metres. Over thirty, I am not sure.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 720.95,
-   "end": 723.75,
-   "text": "Collected by Alba, just outside his own area.",
-   "caption": "Collected by Alba, just outside his own area.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Alba",
-   "team": "BAR"
-  },
-  {
-   "id": "l144",
-   "voice": "main",
-   "start": 724.05,
-   "end": 727.24,
+   "start": 662.91,
+   "end": 666.1,
    "text": "Fazio stays on his feet, and that is why he wins it.",
    "caption": "Fazio stays on his feet, and that is why he wins it.",
    "basis": "simulated",
@@ -1807,43 +1869,151 @@
    "team": "ROM"
   },
   {
-   "id": "l145",
+   "id": "l133",
+   "voice": "second",
+   "start": 666.4,
+   "end": 670.91,
+   "text": "There is a battle between Iniesta and Nainggolan, and nobody else is invited.",
+   "caption": "There is a battle between Iniesta and Nainggolan, and nobody else is invited.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l134",
    "voice": "main",
-   "start": 728.92,
-   "end": 731.03,
-   "text": "Manolas heads it down to Kolarov.",
-   "caption": "Manolas heads it down to Kolarov.",
+   "start": 672.58,
+   "end": 675.38,
+   "text": "Dzeko comes short, lays it off to Nainggolan.",
+   "caption": "Dzeko comes short, lays it off to Nainggolan.",
    "basis": "simulated",
-   "skill": "header",
-   "player": "Manolas",
+   "skill": "pass_short",
+   "player": "Dzeko",
    "team": "ROM"
   },
   {
-   "id": "l146",
+   "id": "l135",
    "voice": "main",
-   "start": 731.33,
-   "end": 735.04,
-   "text": "Dzeko holds off Alba with one arm and the ball with one foot.",
-   "caption": "Dzeko holds off Alba with one arm and the ball with one foot.",
+   "start": 675.68,
+   "end": 678.36,
+   "text": "A touch from Pique, and the danger is over.",
+   "caption": "A touch from Pique, and the danger is over.",
    "basis": "simulated"
   },
   {
-   "id": "l147",
+   "id": "l136",
+   "voice": "second",
+   "start": 678.66,
+   "end": 682.49,
+   "text": "It is funny, everybody watches the ball. Watch Florenzi instead.",
+   "caption": "It is funny, everybody watches the ball. Watch Florenzi instead.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l137",
+   "voice": "second",
+   "start": 684.8,
+   "end": 688.69,
+   "text": "Suarez has tried the outside. I think he will try the inside next.",
+   "caption": "Suarez has tried the outside. I think he will try the inside next.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l138",
+   "voice": "second",
+   "start": 690.28,
+   "end": 695.14,
+   "text": "The empty seats are not empty any more. I do not know where these people came from.",
+   "caption": "The empty seats are not empty any more. I do not know where these people came from.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l139",
+   "voice": "second",
+   "start": 697.54,
+   "end": 700.79,
+   "text": "Fazio has kept Messi quiet up to now. That is not easy.",
+   "caption": "Fazio has kept Messi quiet up to now. That is not easy.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l140",
+   "voice": "second",
+   "start": 702.57,
+   "end": 705.94,
+   "text": "If you let Sergi Roberto turn, you are running backwards.",
+   "caption": "If you let Sergi Roberto turn, you are running backwards.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l141",
    "voice": "main",
-   "start": 735.34,
-   "end": 738.42,
-   "text": "It drops to Alba, and he puts his foot through it.",
-   "caption": "It drops to Alba, and he puts his foot through it.",
+   "start": 706.24,
+   "end": 709.2,
+   "text": "Sergi Roberto picks up the pieces for Barcelona.",
+   "caption": "Sergi Roberto picks up the pieces for Barcelona.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l142",
+   "voice": "main",
+   "start": 709.5,
+   "end": 713.27,
+   "text": "Messi is caught between two ideas, and Manolas takes the ball.",
+   "caption": "Messi is caught between two ideas, and Manolas takes the ball.",
    "basis": "simulated",
-   "skill": "clearance",
-   "player": "Alba",
+   "skill": "pass_through",
+   "player": "Messi",
    "team": "BAR"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 715.04,
+   "end": 718.91,
+   "text": "A good strong header from Juan Jesus, and Strootman is under it.",
+   "caption": "A good strong header from Juan Jesus, and Strootman is under it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l144",
+   "voice": "main",
+   "start": 719.21,
+   "end": 721.95,
+   "text": "Semedo leaves a leg there, just long enough.",
+   "caption": "Semedo leaves a leg there, just long enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l145",
+   "voice": "second",
+   "start": 722.25,
+   "end": 726.08,
+   "text": "You need one player who is not nervous. For Roma it is Strootman.",
+   "caption": "You need one player who is not nervous. For Roma it is Strootman.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l146",
+   "voice": "second",
+   "start": 729.06,
+   "end": 732.94,
+   "text": "Barcelona go left, right, left, like a man looking for his keys.",
+   "caption": "Barcelona go left, right, left, like a man looking for his keys.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l147",
+   "voice": "second",
+   "start": 735.25,
+   "end": 738.28,
+   "text": "Semedo has a lovely left foot, or a very lucky one.",
+   "caption": "Semedo has a lovely left foot, or a very lucky one.",
+   "basis": "opinion"
   },
   {
    "id": "l148",
    "voice": "main",
-   "start": 740.79,
-   "end": 744.89,
+   "start": 740.28,
+   "end": 744.38,
    "text": "Dzeko nearly left Rome in January. The papers were ready. He stayed.",
    "caption": "Dzeko nearly left Rome in January. The papers were ready. He stayed.",
    "basis": "sourced"
@@ -1851,47 +2021,48 @@
   {
    "id": "l149",
    "voice": "main",
-   "start": 747.89,
-   "end": 750.85,
-   "text": "A throw-in to Barcelona, taken quickly by Pique.",
-   "caption": "A throw-in to Barcelona, taken quickly by Pique.",
+   "start": 747.81,
+   "end": 749.58,
+   "text": "Suarez takes on Juan Jesus.",
+   "caption": "Suarez takes on Juan Jesus.",
    "basis": "simulated",
-   "skill": "throw_in",
-   "player": "Pique",
+   "skill": "body_feint",
+   "player": "Suarez",
    "team": "BAR"
   },
   {
    "id": "l150",
    "voice": "main",
-   "start": 751.15,
-   "end": 754.01,
-   "text": "Suarez drifts inside and nobody goes with him.",
-   "caption": "Suarez drifts inside and nobody goes with him.",
-   "basis": "simulated"
+   "start": 749.88,
+   "end": 752.28,
+   "text": "Roma win it, and now it is their turn.",
+   "caption": "Roma win it, and now it is their turn.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
   },
   {
    "id": "l151",
-   "voice": "main",
-   "start": 754.31,
-   "end": 757.67,
-   "text": "Kolarov gets back, and he had no business getting back.",
-   "caption": "Kolarov gets back, and he had no business getting back.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 752.58,
+   "end": 756.24,
+   "text": "Messi and Suarez understand each other. You cannot coach that.",
+   "caption": "Messi and Suarez understand each other. You cannot coach that.",
+   "basis": "opinion"
   },
   {
    "id": "l152",
    "voice": "second",
-   "start": 757.97,
-   "end": 762.03,
-   "text": "Ernesto Valverde has one pair of eyes, and eleven men to worry about.",
-   "caption": "Ernesto Valverde has one pair of eyes, and eleven men to worry about.",
+   "start": 758.06,
+   "end": 762.87,
+   "text": "Barcelona are defending in one half of the pitch, and they look comfortable there.",
+   "caption": "Barcelona are defending in one half of the pitch, and they look comfortable there.",
    "basis": "opinion"
   },
   {
    "id": "l153",
    "voice": "main",
-   "start": 767.19,
-   "end": 770.44,
+   "start": 766.68,
+   "end": 769.93,
    "text": "Dzeko rolls Pique, and Pique has both arms round him!",
    "caption": "Dzeko rolls Pique, and Pique has both arms round him!",
    "basis": "sourced"
@@ -1899,8 +2070,8 @@
   {
    "id": "l154",
    "voice": "main",
-   "start": 771.19,
-   "end": 773.59,
+   "start": 770.68,
+   "end": 773.08,
    "text": "Penalty! No question! Penalty to Roma!",
    "caption": "Penalty! No question! Penalty to Roma!",
    "basis": "sourced"
@@ -1908,8 +2079,8 @@
   {
    "id": "l155",
    "voice": "main",
-   "start": 774.6,
-   "end": 776.94,
+   "start": 774.78,
+   "end": 777.12,
    "text": "And there is a yellow card for Pique.",
    "caption": "And there is a yellow card for Pique.",
    "basis": "sourced"
@@ -1917,8 +2088,8 @@
   {
    "id": "l156",
    "voice": "main",
-   "start": 784.97,
-   "end": 790.44,
+   "start": 784.46,
+   "end": 789.93,
    "text": "De Rossi. It was his own goal that started it, last week. Now he has the ball under his arm.",
    "caption": "De Rossi. It was his own goal that started it, last week. Now he has the ball under his arm.",
    "basis": "sourced"
@@ -1926,8 +2097,8 @@
   {
    "id": "l157",
    "voice": "main",
-   "start": 791.19,
-   "end": 794.27,
+   "start": 790.68,
+   "end": 793.76,
    "text": "He scores! Two nil! One more! Rome needs one more!",
    "caption": "He scores! Two nil! One more! Rome needs one more!",
    "basis": "sourced"
@@ -1935,8 +2106,8 @@
   {
    "id": "l158",
    "voice": "second",
-   "start": 794.62,
-   "end": 799.19,
+   "start": 794.11,
+   "end": 798.68,
    "text": "Six days ago he put it into the wrong net. Tonight he has found the right one.",
    "caption": "Six days ago he put it into the wrong net. Tonight he has found the right one.",
    "basis": "opinion"
@@ -1944,8 +2115,8 @@
   {
    "id": "l159",
    "voice": "main",
-   "start": 799.54,
-   "end": 804.21,
+   "start": 799.03,
+   "end": 803.7,
    "text": "De Rossi, number sixteen, in the fifty-eighth minute. Barcelona nil, Roma two.",
    "caption": "De Rossi, number sixteen, in the fifty-eighth minute. Barcelona nil, Roma two.",
    "basis": "sourced"
@@ -1953,8 +2124,8 @@
   {
    "id": "l160",
    "voice": "second",
-   "start": 804.56,
-   "end": 811.87,
+   "start": 804.05,
+   "end": 811.36,
    "text": "Ter Stegen goes the right way, and he is quick. But De Rossi has hit it as if he was cross with it. And he is cross with it.",
    "caption": "Ter Stegen goes the right way, and he is quick. But De Rossi has hit it as if he was cross with it. And he is cross with it.",
    "basis": "opinion"
@@ -1962,481 +2133,468 @@
   {
    "id": "l161",
    "voice": "main",
-   "start": 812.22,
+   "start": 811.71,
    "end": 814.79,
-   "text": "On aggregate, Barcelona four, Roma three.",
-   "caption": "On aggregate, Barcelona four, Roma three.",
+   "text": "And on aggregate it is Barcelona four, Roma three.",
+   "caption": "And on aggregate it is Barcelona four, Roma three.",
    "basis": "sourced"
   },
   {
    "id": "l162",
-   "voice": "main",
-   "start": 818.26,
-   "end": 820.49,
-   "text": "Alisson rolls it out to Juan Jesus.",
-   "caption": "Alisson rolls it out to Juan Jesus.",
-   "basis": "simulated",
-   "skill": "gk_roll",
-   "player": "Alisson",
-   "team": "ROM"
-  },
-  {
-   "id": "l163",
-   "voice": "main",
-   "start": 820.79,
-   "end": 823.81,
-   "text": "Schick drops off the front, and Kolarov sees him.",
-   "caption": "Schick drops off the front, and Kolarov sees him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l164",
-   "voice": "main",
-   "start": 824.11,
-   "end": 826.91,
-   "text": "Roma want it too quickly, and it comes apart.",
-   "caption": "Roma want it too quickly, and it comes apart.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l165",
    "voice": "second",
-   "start": 827.21,
-   "end": 831.78,
-   "text": "Umtiti is shouting at everybody. He is allowed to, he has not made a mistake.",
-   "caption": "Umtiti is shouting at everybody. He is allowed to, he has not made a mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l166",
-   "voice": "second",
-   "start": 833.34,
-   "end": 837.46,
-   "text": "Suarez is pulling them all over the place, and somebody should use it.",
-   "caption": "Suarez is pulling them all over the place, and somebody should use it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l167",
-   "voice": "second",
-   "start": 840.19,
-   "end": 844.31,
-   "text": "You want Suarez running at people, not standing with his back to goal.",
-   "caption": "You want Suarez running at people, not standing with his back to goal.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 850.99,
-   "end": 854.3,
-   "text": "The referee has seen enough. Messi gets a yellow card.",
-   "caption": "The referee has seen enough. Messi gets a yellow card.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l169",
-   "voice": "second",
-   "start": 854.65,
-   "end": 856.13,
-   "text": "Even he gets one tonight.",
-   "caption": "Even he gets one tonight.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l170",
-   "voice": "main",
-   "start": 860.79,
-   "end": 866.71,
-   "text": "Barcelona need one goal, and it is over. They have not had a shot at Roma's goal in the second half.",
-   "caption": "Barcelona need one goal, and it is over. They have not had a shot at Roma's goal in the second half.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l171",
-   "voice": "second",
-   "start": 869.05,
-   "end": 872.25,
-   "text": "Rakitic has been the quickest thinker out there so far.",
-   "caption": "Rakitic has been the quickest thinker out there so far.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l172",
-   "voice": "main",
-   "start": 875.88,
-   "end": 880.44,
-   "text": "Strootman takes it from Florenzi, looks up, and shoots from outside the box!",
-   "caption": "Strootman takes it from Florenzi, looks up, and shoots from outside the box!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l173",
-   "voice": "main",
-   "start": 880.79,
-   "end": 881.77,
-   "text": "Over the bar.",
-   "caption": "Over the bar.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l174",
-   "voice": "second",
-   "start": 882.12,
-   "end": 885.83,
-   "text": "That is the kind of miss you see again when you close your eyes.",
-   "caption": "That is the kind of miss you see again when you close your eyes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l175",
-   "voice": "second",
-   "start": 888.69,
-   "end": 891.2,
+   "start": 818.07,
+   "end": 820.58,
    "text": "Roma are still in this, all the way in it.",
    "caption": "Roma are still in this, all the way in it.",
    "basis": "opinion"
   },
   {
+   "id": "l163",
+   "voice": "main",
+   "start": 820.88,
+   "end": 823.28,
+   "text": "Alisson, to Fazio, to Strootman. Easy.",
+   "caption": "Alisson, to Fazio, to Strootman. Easy.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l164",
+   "voice": "main",
+   "start": 823.58,
+   "end": 826.66,
+   "text": "Barcelona have everybody back. There is no way in.",
+   "caption": "Barcelona have everybody back. There is no way in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l165",
+   "voice": "main",
+   "start": 828.87,
+   "end": 831.84,
+   "text": "Iniesta carries it at De Rossi, straight at him.",
+   "caption": "Iniesta carries it at De Rossi, straight at him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l166",
+   "voice": "main",
+   "start": 832.14,
+   "end": 835.05,
+   "text": "Manolas slides, and he takes the ball, cleanly.",
+   "caption": "Manolas slides, and he takes the ball, cleanly.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l167",
+   "voice": "second",
+   "start": 835.35,
+   "end": 838.55,
+   "text": "There is a pass on there, and Iniesta has not seen it.",
+   "caption": "There is a pass on there, and Iniesta has not seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l168",
+   "voice": "second",
+   "start": 840.14,
+   "end": 843.4,
+   "text": "Dzeko likes it to his feet. Give it to him to his feet.",
+   "caption": "Dzeko likes it to his feet. Give it to him to his feet.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l169",
+   "voice": "main",
+   "start": 843.7,
+   "end": 846.49,
+   "text": "Fazio stretches, reaches it, and keeps it in.",
+   "caption": "Fazio stretches, reaches it, and keeps it in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l170",
+   "voice": "main",
+   "start": 846.79,
+   "end": 849.65,
+   "text": "He waits too long, and Umtiti closes the door.",
+   "caption": "He waits too long, and Umtiti closes the door.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l171",
+   "voice": "main",
+   "start": 850.48,
+   "end": 853.79,
+   "text": "The referee has seen enough. Messi gets a yellow card.",
+   "caption": "The referee has seen enough. Messi gets a yellow card.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l172",
+   "voice": "second",
+   "start": 854.14,
+   "end": 855.62,
+   "text": "Even he gets one tonight.",
+   "caption": "Even he gets one tonight.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 860.28,
+   "end": 866.2,
+   "text": "Barcelona need one goal, and it is over. They have not had a shot at Roma's goal in the second half.",
+   "caption": "Barcelona need one goal, and it is over. They have not had a shot at Roma's goal in the second half.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l174",
+   "voice": "second",
+   "start": 870.25,
+   "end": 874.48,
+   "text": "The distances are too big. Iniesta and Messi are in different postcodes.",
+   "caption": "The distances are too big. Iniesta and Messi are in different postcodes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l175",
+   "voice": "main",
+   "start": 875.37,
+   "end": 879.93,
+   "text": "Strootman takes it from Florenzi, looks up, and shoots from outside the box!",
+   "caption": "Strootman takes it from Florenzi, looks up, and shoots from outside the box!",
+   "basis": "sourced"
+  },
+  {
    "id": "l176",
    "voice": "main",
-   "start": 897.13,
-   "end": 900.44,
+   "start": 880.28,
+   "end": 881.26,
+   "text": "Over the bar.",
+   "caption": "Over the bar.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l177",
+   "voice": "second",
+   "start": 881.61,
+   "end": 885.32,
+   "text": "That is the kind of miss you see again when you close your eyes.",
+   "caption": "That is the kind of miss you see again when you close your eyes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l178",
+   "voice": "second",
+   "start": 888.52,
+   "end": 891.55,
+   "text": "Manolas against Suarez. I could watch that all day.",
+   "caption": "Manolas against Suarez. I could watch that all day.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l179",
+   "voice": "main",
+   "start": 896.62,
+   "end": 899.93,
    "text": "Strootman tees it up, Nainggolan arrives like a train!",
    "caption": "Strootman tees it up, Nainggolan arrives like a train!",
    "basis": "sourced"
   },
   {
-   "id": "l177",
+   "id": "l180",
    "voice": "main",
-   "start": 900.79,
-   "end": 902.51,
+   "start": 900.28,
+   "end": 902.0,
    "text": "Ter Stegen holds on to it.",
    "caption": "Ter Stegen holds on to it.",
    "basis": "sourced"
   },
   {
-   "id": "l178",
+   "id": "l181",
    "voice": "main",
-   "start": 907.42,
-   "end": 910.44,
+   "start": 906.91,
+   "end": 909.93,
    "text": "Fazio crosses, De Rossi heads it, right in front!",
    "caption": "Fazio crosses, De Rossi heads it, right in front!",
    "basis": "sourced"
   },
   {
-   "id": "l179",
+   "id": "l182",
    "voice": "main",
-   "start": 910.79,
-   "end": 913.59,
+   "start": 910.28,
+   "end": 913.07,
    "text": "A hand's width past the post! A hand's width!",
    "caption": "A hand's width past the post! A hand's width!",
    "basis": "sourced"
   },
   {
-   "id": "l180",
-   "voice": "main",
-   "start": 916.05,
-   "end": 918.28,
-   "text": "Messi beats Manolas on the outside.",
-   "caption": "Messi beats Manolas on the outside.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 918.58,
-   "end": 922.4,
-   "text": "Manolas sticks to him like chewing gum, and wins it in the end.",
-   "caption": "Manolas sticks to him like chewing gum, and wins it in the end.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Manolas",
-   "team": "ROM"
-  },
-  {
-   "id": "l182",
+   "id": "l183",
    "voice": "second",
-   "start": 922.7,
-   "end": 926.64,
-   "text": "There goes Messi again. If you pay for a ticket, you pay for that.",
-   "caption": "There goes Messi again. If you pay for a ticket, you pay for that.",
+   "start": 917.51,
+   "end": 921.23,
+   "text": "Barcelona are enjoying this. Look at how they ask for the ball.",
+   "caption": "Barcelona are enjoying this. Look at how they ask for the ball.",
    "basis": "opinion"
   },
   {
-   "id": "l183",
+   "id": "l184",
    "voice": "second",
-   "start": 930.79,
-   "end": 937.53,
+   "start": 924.27,
+   "end": 927.92,
+   "text": "Messi needs an early ball. When he waits, they all come back.",
+   "caption": "Messi needs an early ball. When he waits, they all come back.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l185",
+   "voice": "second",
+   "start": 930.28,
+   "end": 937.02,
    "text": "If a defender kicks it back to his goalkeeper on purpose, no hands allowed. You will see him take it with his feet.",
    "caption": "If a defender kicks it back to his goalkeeper on purpose, no hands allowed. You will see him take it with his feet.",
    "basis": "sourced",
    "law": "backpass"
   },
   {
-   "id": "l184",
+   "id": "l186",
    "voice": "main",
-   "start": 940.99,
-   "end": 943.45,
+   "start": 940.48,
+   "end": 942.93,
    "text": "Yellow, for Suarez. He shakes his head.",
    "caption": "Yellow, for Suarez. He shakes his head.",
    "basis": "sourced"
   },
   {
-   "id": "l185",
+   "id": "l187",
    "voice": "main",
-   "start": 951.09,
-   "end": 954.28,
+   "start": 950.58,
+   "end": 953.77,
    "text": "A change for Roma. Schick goes off, and Under is on.",
    "caption": "A change for Roma. Schick goes off, and Under is on.",
    "basis": "sourced"
   },
   {
-   "id": "l186",
+   "id": "l188",
    "voice": "main",
-   "start": 957.3,
-   "end": 960.44,
+   "start": 956.79,
+   "end": 959.93,
    "text": "Iniesta to Messi, twenty metres, that is his place!",
    "caption": "Iniesta to Messi, twenty metres, that is his place!",
    "basis": "sourced"
   },
   {
-   "id": "l187",
+   "id": "l189",
    "voice": "main",
-   "start": 960.79,
-   "end": 963.07,
+   "start": 960.28,
+   "end": 962.56,
    "text": "Alisson is up there with both hands!",
    "caption": "Alisson is up there with both hands!",
    "basis": "sourced"
   },
   {
-   "id": "l188",
-   "voice": "main",
-   "start": 966.29,
-   "end": 969.71,
-   "text": "Nainggolan lifts it over Rakitic, and Dzeko is after it.",
-   "caption": "Nainggolan lifts it over Rakitic, and Dzeko is after it.",
-   "basis": "simulated",
-   "skill": "chip_pass",
-   "player": "Nainggolan",
-   "team": "ROM"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 970.01,
-   "end": 972.92,
-   "text": "A brave header from Umtiti, in among the boots.",
-   "caption": "A brave header from Umtiti, in among the boots.",
-   "basis": "simulated"
-  },
-  {
    "id": "l190",
    "voice": "second",
-   "start": 973.22,
-   "end": 975.91,
-   "text": "Get it into Under, and get people around him.",
-   "caption": "Get it into Under, and get people around him.",
+   "start": 966.39,
+   "end": 969.36,
+   "text": "Roma are putting everything they have into the box.",
+   "caption": "Roma are putting everything they have into the box.",
    "basis": "opinion"
   },
   {
    "id": "l191",
    "voice": "second",
-   "start": 980.79,
-   "end": 985.93,
+   "start": 972.17,
+   "end": 975.83,
+   "text": "Barcelona will keep it in the corner all night if you let them.",
+   "caption": "Barcelona will keep it in the corner all night if you let them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l192",
+   "voice": "second",
+   "start": 980.28,
+   "end": 985.42,
    "text": "Valverde has not made a change yet. He is waiting for his team to wake up by themselves.",
    "caption": "Valverde has not made a change yet. He is waiting for his team to wake up by themselves.",
    "basis": "sourced"
   },
   {
-   "id": "l192",
+   "id": "l193",
    "voice": "main",
-   "start": 991.09,
-   "end": 995.31,
+   "start": 990.58,
+   "end": 994.79,
    "text": "The board goes up for Roma. On comes El Shaarawy. Off goes Nainggolan.",
    "caption": "The board goes up for Roma. On comes El Shaarawy. Off goes Nainggolan.",
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l194",
    "voice": "second",
-   "start": 998.22,
-   "end": 1001.65,
-   "text": "One mistake from Barcelona, and this whole place explodes.",
-   "caption": "One mistake from Barcelona, and this whole place explodes.",
+   "start": 997.69,
+   "end": 1001.12,
+   "text": "Barcelona are counting seconds, Roma are counting chances.",
+   "caption": "Barcelona are counting seconds, Roma are counting chances.",
    "basis": "opinion"
   },
   {
-   "id": "l194",
+   "id": "l195",
    "voice": "main",
-   "start": 1005.2,
-   "end": 1010.44,
+   "start": 1004.69,
+   "end": 1009.93,
    "text": "Florenzi goes to the line, he sends it all the way across! El Shaarawy, at the far post!",
    "caption": "Florenzi goes to the line, he sends it all the way across! El Shaarawy, at the far post!",
    "basis": "sourced"
   },
   {
-   "id": "l195",
+   "id": "l196",
    "voice": "main",
-   "start": 1010.79,
-   "end": 1015.12,
+   "start": 1010.28,
+   "end": 1014.61,
    "text": "Ter Stegen gets something on it! With the sole of his foot, on the line!",
    "caption": "Ter Stegen gets something on it! With the sole of his foot, on the line!",
    "basis": "sourced"
   },
   {
-   "id": "l196",
+   "id": "l197",
    "voice": "second",
-   "start": 1015.47,
-   "end": 1018.27,
+   "start": 1014.96,
+   "end": 1017.76,
    "text": "That was it! How many more of those do you get?",
    "caption": "That was it! How many more of those do you get?",
    "basis": "opinion"
   },
   {
-   "id": "l197",
+   "id": "l198",
    "voice": "second",
-   "start": 1022.03,
-   "end": 1024.72,
-   "text": "Roma have stopped passing and started praying.",
-   "caption": "Roma have stopped passing and started praying.",
+   "start": 1021.55,
+   "end": 1025.5,
+   "text": "The Barcelona fans are looking at their watches more than the pitch.",
+   "caption": "The Barcelona fans are looking at their watches more than the pitch.",
    "basis": "opinion"
   },
   {
-   "id": "l198",
+   "id": "l199",
    "voice": "main",
-   "start": 1031.24,
-   "end": 1034.83,
+   "start": 1030.73,
+   "end": 1034.32,
    "text": "Fresh legs for Barcelona. Andre Gomes comes on for Iniesta.",
    "caption": "Fresh legs for Barcelona. Andre Gomes comes on for Iniesta.",
    "basis": "sourced"
   },
   {
-   "id": "l199",
+   "id": "l200",
    "voice": "main",
-   "start": 1041.05,
-   "end": 1045.44,
+   "start": 1040.54,
+   "end": 1044.93,
    "text": "Under has the corner on the right. He whips it to the near post. Manolas!",
    "caption": "Under has the corner on the right. He whips it to the near post. Manolas!",
    "basis": "sourced"
   },
   {
-   "id": "l200",
+   "id": "l201",
    "voice": "main",
-   "start": 1046.19,
-   "end": 1051.14,
+   "start": 1045.68,
+   "end": 1050.63,
    "text": "It goes in! It goes in at the far post! Manolas! Three nil! Roma are going through!",
    "caption": "It goes in! It goes in at the far post! Manolas! Three nil! Roma are going through!",
    "basis": "sourced"
   },
   {
-   "id": "l201",
+   "id": "l202",
    "voice": "second",
-   "start": 1051.49,
-   "end": 1058.57,
+   "start": 1050.98,
+   "end": 1058.06,
    "text": "Look at him! He is running, and he does not know where! He is shaking his head! He does not believe it, and he did it!",
    "caption": "Look at him! He is running, and he does not know where! He is shaking his head! He does not believe it, and he did it!",
    "basis": "opinion"
   },
   {
-   "id": "l202",
+   "id": "l203",
    "voice": "main",
-   "start": 1058.92,
-   "end": 1063.88,
+   "start": 1058.41,
+   "end": 1063.37,
    "text": "Manolas, number forty-four, in the eighty-second minute. Barcelona nil, Roma three.",
    "caption": "Manolas, number forty-four, in the eighty-second minute. Barcelona nil, Roma three.",
    "basis": "sourced"
   },
   {
-   "id": "l203",
+   "id": "l204",
    "voice": "second",
-   "start": 1064.23,
-   "end": 1074.57,
+   "start": 1063.72,
+   "end": 1074.06,
    "text": "He is the first man to move and the first man there. He only brushes it. The goalkeeper is standing on the near post, and the ball says goodbye to him and goes to the other one.",
    "caption": "He is the first man to move and the first man there. He only brushes it. The goalkeeper is standing on the near post, and the ball says goodbye to him and goes to the other one.",
    "basis": "opinion"
   },
   {
-   "id": "l204",
+   "id": "l205",
    "voice": "main",
-   "start": 1074.92,
-   "end": 1076.81,
+   "start": 1074.41,
+   "end": 1076.3,
    "text": "Over the two legs, four each.",
    "caption": "Over the two legs, four each.",
    "basis": "sourced"
   },
   {
-   "id": "l205",
+   "id": "l206",
    "voice": "main",
-   "start": 1078.59,
-   "end": 1083.6,
+   "start": 1077.73,
+   "end": 1082.74,
    "text": "De Rossi is thirty-four, and he was born here. He has never played for another club.",
    "caption": "De Rossi is thirty-four, and he was born here. He has never played for another club.",
    "basis": "sourced"
   },
   {
-   "id": "l206",
+   "id": "l207",
    "voice": "main",
-   "start": 1084.59,
-   "end": 1091.02,
+   "start": 1083.76,
+   "end": 1090.19,
    "text": "Barcelona make more than one change. On comes Dembele. Off goes Semedo. Busquets goes off, and Alcacer is on.",
    "caption": "Barcelona make more than one change. On comes Dembele. Off goes Semedo. Busquets goes off, and Alcacer is on.",
    "basis": "sourced"
   },
   {
-   "id": "l207",
+   "id": "l208",
    "voice": "main",
-   "start": 1092.88,
-   "end": 1096.93,
+   "start": 1091.22,
+   "end": 1095.26,
    "text": "One goal. Barcelona need one goal. Messi, in the middle of the box!",
    "caption": "One goal. Barcelona need one goal. Messi, in the middle of the box!",
    "basis": "sourced"
   },
   {
-   "id": "l208",
+   "id": "l209",
    "voice": "main",
-   "start": 1097.28,
-   "end": 1101.38,
+   "start": 1095.61,
+   "end": 1099.71,
    "text": "Alisson has it! He is lying on it, and he is not getting up quickly!",
    "caption": "Alisson has it! He is lying on it, and he is not getting up quickly!",
    "basis": "sourced"
   },
   {
-   "id": "l209",
-   "voice": "main",
-   "start": 1104.63,
-   "end": 1108.05,
-   "text": "Barcelona have pulled everybody back, and Pique mops up.",
-   "caption": "Barcelona have pulled everybody back, and Pique mops up.",
-   "basis": "simulated"
-  },
-  {
    "id": "l210",
-   "voice": "main",
-   "start": 1108.35,
-   "end": 1111.89,
-   "text": "It comes to Suarez, number nine, and he has a man to beat.",
-   "caption": "It comes to Suarez, number nine, and he has a man to beat.",
-   "basis": "simulated",
-   "skill": "first_touch"
+   "voice": "second",
+   "start": 1103.18,
+   "end": 1106.73,
+   "text": "Turpin has the best view in the ground, and the hardest job.",
+   "caption": "Turpin has the best view in the ground, and the hardest job.",
+   "basis": "opinion"
   },
   {
    "id": "l211",
-   "voice": "main",
-   "start": 1112.19,
-   "end": 1114.81,
-   "text": "Juan Jesus gets a foot in. Good defending.",
-   "caption": "Juan Jesus gets a foot in. Good defending.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Juan Jesus",
-   "team": "ROM"
+   "voice": "second",
+   "start": 1108.75,
+   "end": 1113.89,
+   "text": "You learn a lot about a player when he does not have the ball. Look at Florenzi working.",
+   "caption": "You learn a lot about a player when he does not have the ball. Look at Florenzi working.",
+   "basis": "opinion"
   },
   {
    "id": "l212",
    "voice": "main",
-   "start": 1118.04,
-   "end": 1120.44,
+   "start": 1117.53,
+   "end": 1119.93,
    "text": "Messi squares it, Suarez has to score!",
    "caption": "Messi squares it, Suarez has to score!",
    "basis": "sourced"
@@ -2444,8 +2602,8 @@
   {
    "id": "l213",
    "voice": "main",
-   "start": 1120.79,
-   "end": 1123.47,
+   "start": 1120.28,
+   "end": 1122.96,
    "text": "Fazio! He throws his whole body in the way!",
    "caption": "Fazio! He throws his whole body in the way!",
    "basis": "sourced"
@@ -2453,136 +2611,151 @@
   {
    "id": "l214",
    "voice": "second",
-   "start": 1125.96,
-   "end": 1130.02,
-   "text": "Alisson has kept them out up to now. He will be counting the minutes.",
-   "caption": "Alisson has kept them out up to now. He will be counting the minutes.",
+   "start": 1126.04,
+   "end": 1129.87,
+   "text": "Rakitic takes the ball in places where other people throw it away.",
+   "caption": "Rakitic takes the ball in places where other people throw it away.",
    "basis": "opinion"
   },
   {
    "id": "l215",
-   "voice": "second",
-   "start": 1132.92,
-   "end": 1136.46,
-   "text": "Turpin has the best view in the ground, and the hardest job.",
-   "caption": "Turpin has the best view in the ground, and the hardest job.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1131.49,
+   "end": 1133.89,
+   "text": "Umtiti heads it down to Sergi Roberto.",
+   "caption": "Umtiti heads it down to Sergi Roberto.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Umtiti",
+   "team": "BAR"
   },
   {
    "id": "l216",
-   "voice": "second",
-   "start": 1139.14,
-   "end": 1142.96,
-   "text": "Under has tried the outside. I think he will try the inside next.",
-   "caption": "Under has tried the outside. I think he will try the inside next.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1134.19,
+   "end": 1137.84,
+   "text": "Fazio takes no chances, and it goes back where it came from.",
+   "caption": "Fazio takes no chances, and it goes back where it came from.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Fazio",
+   "team": "ROM"
   },
   {
    "id": "l217",
+   "voice": "second",
+   "start": 1138.14,
+   "end": 1140.37,
+   "text": "Suarez just needs one to drop for him.",
+   "caption": "Suarez just needs one to drop for him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l218",
    "voice": "main",
-   "start": 1146.56,
-   "end": 1150.44,
+   "start": 1146.05,
+   "end": 1149.93,
    "text": "The goalkeeper has come out, Dembele tries it from forty metres!",
    "caption": "The goalkeeper has come out, Dembele tries it from forty metres!",
    "basis": "sourced"
   },
   {
-   "id": "l218",
+   "id": "l219",
    "voice": "main",
-   "start": 1150.79,
-   "end": 1154.89,
+   "start": 1150.28,
+   "end": 1154.38,
    "text": "It is dropping, it is dropping, and it lands on the roof of the net!",
    "caption": "It is dropping, it is dropping, and it lands on the roof of the net!",
    "basis": "sourced"
   },
   {
-   "id": "l219",
+   "id": "l220",
    "voice": "second",
-   "start": 1155.24,
-   "end": 1157.18,
+   "start": 1154.73,
+   "end": 1156.67,
    "text": "My heart cannot do this any more.",
    "caption": "My heart cannot do this any more.",
    "basis": "opinion"
   },
   {
-   "id": "l220",
+   "id": "l221",
    "voice": "main",
-   "start": 1161.09,
-   "end": 1162.75,
+   "start": 1160.58,
+   "end": 1162.24,
    "text": "And there is the whistle!",
    "caption": "And there is the whistle!",
    "basis": "sourced"
   },
   {
-   "id": "l221",
+   "id": "l222",
    "voice": "main",
-   "start": 1163.1,
-   "end": 1168.85,
+   "start": 1162.59,
+   "end": 1168.34,
    "text": "Roma are in the semi-final! Four four over the two matches, and the goal in Barcelona decides it!",
    "caption": "Roma are in the semi-final! Four four over the two matches, and the goal in Barcelona decides it!",
    "basis": "sourced"
   },
   {
-   "id": "l222",
+   "id": "l223",
    "voice": "second",
-   "start": 1169.2,
-   "end": 1174.97,
+   "start": 1168.69,
+   "end": 1174.45,
    "text": "Dzeko, De Rossi, Manolas. The same three names as last week. Two of them only had to turn round.",
    "caption": "Dzeko, De Rossi, Manolas. The same three names as last week. Two of them only had to turn round.",
    "basis": "opinion"
   },
   {
-   "id": "l223",
+   "id": "l224",
    "voice": "main",
-   "start": 1175.32,
-   "end": 1182.43,
+   "start": 1174.8,
+   "end": 1181.92,
    "text": "The president of the club is going to jump into a fountain tonight, with his clothes on. The city will send him the bill.",
    "caption": "The president of the club is going to jump into a fountain tonight, with his clothes on. The city will send him the bill.",
    "basis": "sourced"
   },
   {
-   "id": "l224",
+   "id": "l225",
    "voice": "main",
-   "start": 1183.58,
-   "end": 1187.85,
+   "start": 1183.07,
+   "end": 1187.34,
    "text": "Goals for Roma. Dzeko, six. De Rossi, fifty-eight. Manolas, eighty-two.",
    "caption": "Goals for Roma. Dzeko, six. De Rossi, fifty-eight. Manolas, eighty-two.",
    "basis": "sourced"
   },
   {
-   "id": "l225",
+   "id": "l226",
    "voice": "main",
-   "start": 1188.2,
-   "end": 1190.71,
+   "start": 1187.69,
+   "end": 1190.2,
    "text": "The count of cards is five yellow cards.",
    "caption": "The count of cards is five yellow cards.",
    "basis": "sourced"
   },
   {
-   "id": "l226",
+   "id": "l227",
    "voice": "second",
-   "start": 1191.06,
-   "end": 1197.35,
+   "start": 1190.55,
+   "end": 1196.84,
    "text": "If you have made a mistake this week, a big one, in front of everybody, watch the last hour of this again.",
    "caption": "If you have made a mistake this week, a big one, in front of everybody, watch the last hour of this again.",
    "basis": "sourced"
   },
   {
-   "id": "l227",
+   "id": "l228",
    "voice": "second",
-   "start": 1197.7,
-   "end": 1204.38,
+   "start": 1197.19,
+   "end": 1203.87,
    "text": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
    "caption": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
    "basis": "sourced"
   },
   {
-   "id": "l228",
+   "id": "l229",
    "voice": "main",
-   "start": 1204.73,
-   "end": 1209.69,
-   "text": "There are more of these nights on the channel. Pick one, and we will see you there.",
-   "caption": "There are more of these nights on the channel. Pick one, and we will see you there.",
+   "start": 1204.22,
+   "end": 1209.52,
+   "text": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
+   "caption": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
    "basis": "opinion"
   }
  ]

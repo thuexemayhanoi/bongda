@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 2019,
  "key": "009-ajax-tottenham-2019",
- "length_s": 1320.4,
+ "length_s": 1318.3,
  "teams": [
   "Ajax",
   "Tottenham"
@@ -61,8 +61,8 @@
   },
   {
    "name": "second half",
-   "start": 651.73,
-   "end": 1261.96,
+   "start": 651.5,
+   "end": 1262.1,
    "clock_from": 45,
    "clock_to": 97,
    "warp": [
@@ -89,7 +89,17 @@
    "t": 173.08,
    "clock_t": 173.08,
    "type": "save",
-   "minute": "4"
+   "minute": "4",
+   "player": "Tadic",
+   "helper": "Ziyech",
+   "head": false,
+   "foot": "R",
+   "flank": "left",
+   "team": "AJX",
+   "words": [
+    "Ziyech opens them up, and Tadic is in on the left!",
+    "Lloris pushes it behind. Four minutes, and it is a flood already."
+   ]
   },
   {
    "t": 183.08,
@@ -115,16 +125,35 @@
    }
   },
   {
-   "t": 214.69,
+   "t": 214.24,
    "clock_t": 201.08,
    "type": "woodwork",
-   "minute": "6"
+   "minute": "6",
+   "player": "Son",
+   "helper": "Alli",
+   "head": false,
+   "foot": "R",
+   "flank": "left",
+   "team": "TOT",
+   "words": [
+    "Tottenham go straight down the other end! Alli to Son, on the left, he hits it hard and low!",
+    "It hits the post! It comes off the post and rolls along in front of the goal!"
+   ]
   },
   {
-   "t": 224.04,
+   "t": 223.13,
    "clock_t": 201.08,
    "type": "chance",
-   "minute": "6"
+   "minute": "6",
+   "player": "Eriksen",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "team": "TOT",
+   "words": [
+    "Eriksen, in the middle of the box! He shoots!",
+    "Not far away at all. Just wide."
+   ]
   },
   {
    "t": 247.08,
@@ -136,7 +165,17 @@
    "t": 267.08,
    "clock_t": 267.08,
    "type": "block",
-   "minute": "11"
+   "minute": "11",
+   "player": "Ziyech",
+   "helper": "Van de Beek",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "AJX",
+   "words": [
+    "Van de Beek lays it off, and Ziyech tries one from outside the box!",
+    "Smothered by Tottenham, two of them at once."
+   ]
   },
   {
    "t": 317.28,
@@ -159,25 +198,62 @@
    "t": 387.08,
    "clock_t": 387.08,
    "type": "save",
-   "minute": "23"
+   "minute": "23",
+   "player": "Son",
+   "helper": "Alli",
+   "head": false,
+   "foot": "R",
+   "team": "TOT",
+   "words": [
+    "Alli finds Son, in front of goal, right foot!",
+    "Onana goes down to his corner and keeps it."
+   ]
   },
   {
    "t": 397.08,
    "clock_t": 397.08,
    "type": "save",
-   "minute": "24"
+   "minute": "24",
+   "player": "Eriksen",
+   "head": false,
+   "foot": "L",
+   "team": "TOT",
+   "words": [
+    "Eriksen now, with the left!",
+    "Onana again. He played better with his feet than some midfielders I know, and now he is using his hands."
+   ]
   },
   {
    "t": 437.08,
    "clock_t": 437.08,
    "type": "chance",
-   "minute": "28"
+   "minute": "28",
+   "player": "Lucas",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "TOT",
+   "words": [
+    "It bounces around, and Lucas gets to it first!",
+    "It is always going away. Wide."
+   ]
   },
   {
    "t": 457.08,
    "clock_t": 457.08,
    "type": "chance",
-   "minute": "30"
+   "minute": "30",
+   "player": "Tadic",
+   "helper": "Ziyech",
+   "foot": "L",
+   "head": false,
+   "dist": 8,
+   "flank": "left",
+   "team": "AJX",
+   "words": [
+    "Ziyech to Tadic, from a tight angle on the left! He shoots!",
+    "Tadic does not get hold of it, and it goes wide."
+   ]
   },
   {
    "t": 477.08,
@@ -216,8 +292,8 @@
    "minute": "40"
   },
   {
-   "t": 662.03,
-   "clock_t": 662.03,
+   "t": 661.8,
+   "clock_t": 661.8,
    "type": "substitution",
    "minute": "46",
    "team": "TOT",
@@ -232,20 +308,20 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 681.73,
-   "clock_t": 681.73,
+   "t": 681.5,
+   "clock_t": 681.5,
    "type": "background",
    "minute": "48"
   },
   {
-   "t": 701.73,
-   "clock_t": 701.73,
+   "t": 701.5,
+   "clock_t": 701.5,
    "type": "background",
    "minute": "50"
   },
   {
-   "t": 706.4,
-   "clock_t": 701.93,
+   "t": 706.62,
+   "clock_t": 701.7,
    "type": "card",
    "minute": "50",
    "team": "AJX",
@@ -255,14 +331,23 @@
    "signal": "yellow_card"
   },
   {
-   "t": 731.73,
-   "clock_t": 731.73,
+   "t": 731.5,
+   "clock_t": 731.5,
    "type": "save",
-   "minute": "53"
+   "minute": "53",
+   "player": "Alli",
+   "helper": "Eriksen",
+   "head": false,
+   "foot": "R",
+   "team": "TOT",
+   "words": [
+    "Eriksen lifts it over them, Alli is free in the middle!",
+    "Onana, up high! What a stop!"
+   ]
   },
   {
-   "t": 759.73,
-   "clock_t": 759.73,
+   "t": 759.5,
+   "clock_t": 759.5,
    "type": "goal",
    "minute": "55",
    "skill": [
@@ -284,14 +369,24 @@
    }
   },
   {
-   "t": 801.73,
-   "clock_t": 801.73,
+   "t": 801.5,
+   "clock_t": 801.5,
    "type": "save",
-   "minute": "58"
+   "minute": "58",
+   "player": "Llorente",
+   "helper": "Trippier",
+   "head": false,
+   "foot": "R",
+   "dist": 3,
+   "team": "TOT",
+   "words": [
+    "Trippier drives it across, Llorente, three metres out!",
+    "Onana! He has stopped it, but he has not got it! It is loose on the ground!"
+   ]
   },
   {
-   "t": 815.73,
-   "clock_t": 815.73,
+   "t": 815.5,
+   "clock_t": 815.5,
    "type": "goal",
    "minute": "59",
    "skill": [
@@ -313,8 +408,8 @@
    }
   },
   {
-   "t": 841.57,
-   "clock_t": 830.15,
+   "t": 841.71,
+   "clock_t": 829.92,
    "type": "substitution",
    "minute": "60",
    "team": "AJX",
@@ -329,20 +424,29 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 846.0,
-   "clock_t": 843.73,
+   "t": 846.94,
+   "clock_t": 843.5,
    "type": "background",
    "minute": "61"
   },
   {
-   "t": 863.73,
-   "clock_t": 863.73,
+   "t": 863.5,
+   "clock_t": 863.5,
    "type": "chance",
-   "minute": "63"
+   "minute": "63",
+   "player": "Ziyech",
+   "helper": "Tadic",
+   "head": false,
+   "foot": "L",
+   "team": "AJX",
+   "words": [
+    "Tadic lays it off, Ziyech, with the left, in the middle of the box!",
+    "Inches wide! The whole stadium was already standing up!"
+   ]
   },
   {
-   "t": 904.03,
-   "clock_t": 904.03,
+   "t": 903.8,
+   "clock_t": 903.8,
    "type": "substitution",
    "minute": "67",
    "team": "AJX",
@@ -357,33 +461,54 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 913.73,
-   "clock_t": 913.73,
+   "t": 913.5,
+   "clock_t": 913.5,
    "type": "background",
    "minute": "68"
   },
   {
-   "t": 923.73,
-   "clock_t": 923.73,
+   "t": 923.5,
+   "clock_t": 923.5,
    "type": "block",
-   "minute": "69"
+   "minute": "69",
+   "player": "Mazraoui",
+   "helper": "Ziyech",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "flank": "right",
+   "team": "AJX",
+   "words": [
+    "Ziyech squares it to Mazraoui. Right foot!",
+    "No way through for Mazraoui."
+   ]
   },
   {
-   "t": 943.73,
-   "clock_t": 943.73,
+   "t": 943.5,
+   "clock_t": 943.5,
    "type": "law",
    "law": "indirect",
    "minute": "71"
   },
   {
-   "t": 973.73,
-   "clock_t": 973.73,
+   "t": 973.5,
+   "clock_t": 973.5,
    "type": "chance",
-   "minute": "74"
+   "minute": "74",
+   "player": "Alderweireld",
+   "helper": "Trippier",
+   "foot": "R",
+   "head": true,
+   "dist": 11,
+   "team": "TOT",
+   "words": [
+    "Trippier whips the cross over, Alderweireld, with his head!",
+    "That is wide."
+   ]
   },
   {
-   "t": 993.93,
-   "clock_t": 993.93,
+   "t": 993.7,
+   "clock_t": 993.7,
    "type": "card",
    "minute": "76",
    "team": "TOT",
@@ -393,8 +518,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1003.93,
-   "clock_t": 1003.93,
+   "t": 1003.7,
+   "clock_t": 1003.7,
    "type": "card",
    "minute": "77",
    "team": "AJX",
@@ -404,20 +529,29 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1023.73,
-   "clock_t": 1023.73,
+   "t": 1023.5,
+   "clock_t": 1023.5,
    "type": "woodwork",
-   "minute": "79"
+   "minute": "79",
+   "player": "Ziyech",
+   "helper": "Van de Beek",
+   "head": false,
+   "foot": "L",
+   "team": "AJX",
+   "words": [
+    "Van de Beek leaves it for Ziyech! Left foot!",
+    "The post! Off the outside of the post! Lloris was nowhere!"
+   ]
   },
   {
-   "t": 1043.73,
-   "clock_t": 1043.73,
+   "t": 1043.5,
+   "clock_t": 1043.5,
    "type": "background",
    "minute": "81"
   },
   {
-   "t": 1050.97,
-   "clock_t": 1044.03,
+   "t": 1050.94,
+   "clock_t": 1043.8,
    "type": "substitution",
    "minute": "81",
    "team": "TOT",
@@ -432,8 +566,8 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1056.65,
-   "clock_t": 1054.03,
+   "t": 1056.36,
+   "clock_t": 1053.8,
    "type": "substitution",
    "minute": "82",
    "team": "TOT",
@@ -448,32 +582,62 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1073.73,
-   "clock_t": 1073.73,
+   "t": 1073.5,
+   "clock_t": 1073.5,
    "type": "background",
    "minute": "84"
   },
   {
-   "t": 1093.73,
-   "clock_t": 1093.73,
+   "t": 1093.5,
+   "clock_t": 1093.5,
    "type": "block",
-   "minute": "86"
+   "minute": "86",
+   "player": "Son",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "flank": "right",
+   "team": "TOT",
+   "words": [
+    "Tottenham work it to Son, on the right side of the box. He lets fly!",
+    "Ajax have somebody in the way. Blocked!"
+   ]
   },
   {
-   "t": 1103.73,
-   "clock_t": 1103.73,
+   "t": 1103.5,
+   "clock_t": 1103.5,
    "type": "woodwork",
-   "minute": "87"
+   "minute": "87",
+   "player": "Vertonghen",
+   "helper": "Llorente",
+   "head": true,
+   "foot": "R",
+   "team": "TOT",
+   "words": [
+    "Corner to Tottenham, Llorente wins it, Vertonghen heads it!",
+    "Against the bar! He gets it back, he shoots, it is blocked on the line!"
+   ]
   },
   {
-   "t": 1117.92,
-   "clock_t": 1103.73,
+   "t": 1117.42,
+   "clock_t": 1103.5,
    "type": "chance",
-   "minute": "87"
+   "minute": "87",
+   "player": "Son",
+   "helper": "Lamela",
+   "foot": "L",
+   "head": false,
+   "dist": 8,
+   "flank": "left",
+   "team": "TOT",
+   "words": [
+    "Lamela finds Son, from a tight angle on the left!",
+    "Too high. That one is for the people behind the goal."
+   ]
   },
   {
-   "t": 1138.21,
-   "clock_t": 1138.21,
+   "t": 1137.98,
+   "clock_t": 1137.98,
    "type": "substitution",
    "minute": "90",
    "team": "AJX",
@@ -488,20 +652,40 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1185.73,
-   "clock_t": 1185.73,
+   "t": 1185.5,
+   "clock_t": 1185.5,
    "type": "save",
-   "minute": "90+3"
+   "minute": "90+3",
+   "player": "Ziyech",
+   "helper": "Sinkgraven",
+   "head": false,
+   "foot": "R",
+   "team": "AJX",
+   "words": [
+    "Sinkgraven sends Ziyech away! He can finish it!",
+    "Lloris saves with his legs! He keeps the door open one more time!"
+   ]
   },
   {
-   "t": 1201.73,
-   "clock_t": 1201.73,
+   "t": 1201.5,
+   "clock_t": 1201.5,
    "type": "block",
-   "minute": "90+4"
+   "minute": "90+4",
+   "player": "Eriksen",
+   "helper": "Lucas",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "flank": "right",
+   "team": "TOT",
+   "words": [
+    "Good work by Lucas, and Eriksen has a sight of goal, on the right side of the box!",
+    "It hits a body and spins clear."
+   ]
   },
   {
-   "t": 1218.05,
-   "clock_t": 1218.05,
+   "t": 1217.82,
+   "clock_t": 1217.82,
    "type": "card",
    "minute": "90+5",
    "team": "AJX",
@@ -511,8 +695,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1233.73,
-   "clock_t": 1233.73,
+   "t": 1233.5,
+   "clock_t": 1233.5,
    "type": "goal",
    "minute": "90+6",
    "skill": [
@@ -802,43 +986,49 @@
    "id": "l029",
    "voice": "main",
    "start": 134.76,
-   "end": 138.01,
-   "text": "A dummy from De Jong, and Wanyama goes the wrong way.",
-   "caption": "A dummy from De Jong, and Wanyama goes the wrong way.",
+   "end": 138.8,
+   "text": "Ziyech leaves it for Dolberg. They did not even look at each other.",
+   "caption": "Ziyech leaves it for Dolberg. They did not even look at each other.",
    "basis": "simulated"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 138.31,
-   "end": 140.02,
-   "text": "Dolberg runs out of grass.",
-   "caption": "Dolberg runs out of grass.",
-   "basis": "simulated"
+   "start": 139.1,
+   "end": 142.01,
+   "text": "Rose goes up in the air for it, and gets there.",
+   "caption": "Rose goes up in the air for it, and gets there.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Rose",
+   "team": "TOT"
   },
   {
    "id": "l031",
    "voice": "second",
-   "start": 140.32,
-   "end": 145.81,
-   "text": "Look at the distance between Mazraoui and De Jong. Too big. That is where the trouble starts.",
-   "caption": "Look at the distance between Mazraoui and De Jong. Too big. That is where the trouble starts.",
+   "start": 142.31,
+   "end": 145.11,
+   "text": "Tottenham are still in this, all the way in it.",
+   "caption": "Tottenham are still in this, all the way in it.",
    "basis": "opinion"
   },
   {
    "id": "l032",
    "voice": "main",
-   "start": 148.13,
-   "end": 151.32,
-   "text": "Sissoko takes it from Alderweireld, and off they go.",
-   "caption": "Sissoko takes it from Alderweireld, and off they go.",
-   "basis": "simulated"
+   "start": 147.43,
+   "end": 150.4,
+   "text": "Won back by Sissoko, and Tottenham can go again.",
+   "caption": "Won back by Sissoko, and Tottenham can go again.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Sissoko",
+   "team": "TOT"
   },
   {
    "id": "l033",
    "voice": "main",
-   "start": 151.62,
-   "end": 154.59,
+   "start": 150.7,
+   "end": 153.66,
    "text": "Ajax double up, and Eriksen has to give it back.",
    "caption": "Ajax double up, and Eriksen has to give it back.",
    "basis": "simulated",
@@ -849,23 +1039,32 @@
   {
    "id": "l034",
    "voice": "second",
-   "start": 154.89,
-   "end": 157.69,
-   "text": "Tottenham are still in this, all the way in it.",
-   "caption": "Tottenham are still in this, all the way in it.",
+   "start": 153.96,
+   "end": 157.11,
+   "text": "Tottenham are still in this. Very much still in this.",
+   "caption": "Tottenham are still in this. Very much still in this.",
    "basis": "opinion"
   },
   {
    "id": "l035",
    "voice": "second",
-   "start": 159.33,
-   "end": 163.27,
-   "text": "Tottenham win it, and they are gone. That is how quickly it turns.",
-   "caption": "Tottenham win it, and they are gone. That is how quickly it turns.",
+   "start": 158.75,
+   "end": 162.52,
+   "text": "I would love to hear what Erik ten Hag says to them at the break.",
+   "caption": "I would love to hear what Erik ten Hag says to them at the break.",
    "basis": "opinion"
   },
   {
    "id": "l036",
+   "voice": "second",
+   "start": 164.21,
+   "end": 167.98,
+   "text": "Van de Beek wants to test Vertonghen early. I would do the same.",
+   "caption": "Van de Beek wants to test Vertonghen early. I would do the same.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l037",
    "voice": "main",
    "start": 169.35,
    "end": 172.43,
@@ -874,7 +1073,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l037",
+   "id": "l038",
    "voice": "main",
    "start": 172.78,
    "end": 176.71,
@@ -883,7 +1082,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l038",
+   "id": "l039",
    "voice": "main",
    "start": 179.46,
    "end": 182.43,
@@ -892,7 +1091,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l039",
+   "id": "l040",
    "voice": "main",
    "start": 183.18,
    "end": 187.51,
@@ -901,7 +1100,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l040",
+   "id": "l041",
    "voice": "second",
    "start": 187.86,
    "end": 191.46,
@@ -910,7 +1109,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l041",
+   "id": "l042",
    "voice": "main",
    "start": 191.81,
    "end": 195.86,
@@ -919,7 +1118,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l042",
+   "id": "l043",
    "voice": "second",
    "start": 196.21,
    "end": 204.61,
@@ -928,7 +1127,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l043",
+   "id": "l044",
    "voice": "main",
    "start": 204.96,
    "end": 207.64,
@@ -937,82 +1136,88 @@
    "basis": "sourced"
   },
   {
-   "id": "l044",
+   "id": "l045",
    "voice": "main",
-   "start": 209.07,
-   "end": 214.54,
+   "start": 208.63,
+   "end": 214.09,
    "text": "Tottenham go straight down the other end! Alli to Son, on the left, he hits it hard and low!",
    "caption": "Tottenham go straight down the other end! Alli to Son, on the left, he hits it hard and low!",
    "basis": "sourced"
   },
   {
-   "id": "l045",
+   "id": "l046",
    "voice": "main",
-   "start": 214.89,
-   "end": 219.5,
+   "start": 214.44,
+   "end": 219.05,
    "text": "It hits the post! It comes off the post and rolls along in front of the goal!",
    "caption": "It hits the post! It comes off the post and rolls along in front of the goal!",
    "basis": "sourced"
   },
   {
-   "id": "l046",
+   "id": "l047",
    "voice": "main",
-   "start": 221.09,
-   "end": 223.89,
+   "start": 220.18,
+   "end": 222.98,
    "text": "Eriksen, in the middle of the box! He shoots!",
    "caption": "Eriksen, in the middle of the box! He shoots!",
    "basis": "sourced"
   },
   {
-   "id": "l047",
+   "id": "l048",
    "voice": "main",
-   "start": 224.24,
-   "end": 226.24,
+   "start": 223.33,
+   "end": 225.33,
    "text": "Not far away at all. Just wide.",
    "caption": "Not far away at all. Just wide.",
    "basis": "sourced"
   },
   {
-   "id": "l048",
+   "id": "l049",
    "voice": "second",
-   "start": 226.59,
-   "end": 229.67,
+   "start": 225.68,
+   "end": 228.76,
    "text": "It was on for a pass there. He did not want to know.",
    "caption": "It was on for a pass there. He did not want to know.",
    "basis": "opinion"
   },
   {
-   "id": "l049",
-   "voice": "main",
-   "start": 232.04,
-   "end": 235.12,
-   "text": "Van de Beek plays it off Trippier and keeps going.",
-   "caption": "Van de Beek plays it off Trippier and keeps going.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Van de Beek",
-   "team": "AJX"
-  },
-  {
    "id": "l050",
    "voice": "main",
-   "start": 235.42,
-   "end": 239.12,
-   "text": "That is gone. Ziyech throws his arms up, he wanted it sooner.",
-   "caption": "That is gone. Ziyech throws his arms up, he wanted it sooner.",
+   "start": 232.55,
+   "end": 234.84,
+   "text": "Now Mazraoui fancies a walk with it.",
+   "caption": "Now Mazraoui fancies a walk with it.",
    "basis": "simulated"
   },
   {
    "id": "l051",
-   "voice": "second",
-   "start": 239.42,
-   "end": 244.39,
-   "text": "Look at Schone before he gets it. Two looks over his shoulder. That is half the job.",
-   "caption": "Look at Schone before he gets it. Two looks over his shoulder. That is half the job.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 235.14,
+   "end": 238.16,
+   "text": "De Jong, still De Jong, he will not let go of it.",
+   "caption": "De Jong, still De Jong, he will not let go of it.",
+   "basis": "simulated"
   },
   {
    "id": "l052",
+   "voice": "main",
+   "start": 238.46,
+   "end": 240.91,
+   "text": "A slip, a bounce, and Sissoko is there.",
+   "caption": "A slip, a bounce, and Sissoko is there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l053",
+   "voice": "second",
+   "start": 241.21,
+   "end": 245.21,
+   "text": "Ajax are waiting for the perfect chance. There is no perfect chance.",
+   "caption": "Ajax are waiting for the perfect chance. There is no perfect chance.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l054",
    "voice": "second",
    "start": 246.78,
    "end": 254.21,
@@ -1021,16 +1226,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l053",
-   "voice": "second",
-   "start": 257.28,
-   "end": 260.65,
-   "text": "Tottenham have not lost their heads. That is a good sign.",
-   "caption": "Tottenham have not lost their heads. That is a good sign.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l054",
+   "id": "l055",
    "voice": "main",
    "start": 262.39,
    "end": 266.43,
@@ -1039,7 +1235,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l055",
+   "id": "l056",
    "voice": "main",
    "start": 266.78,
    "end": 269.52,
@@ -1048,97 +1244,106 @@
    "basis": "sourced"
   },
   {
-   "id": "l056",
-   "voice": "second",
-   "start": 273.44,
-   "end": 276.58,
-   "text": "Tottenham are still in this. Very much still in this.",
-   "caption": "Tottenham are still in this. Very much still in this.",
-   "basis": "opinion"
-  },
-  {
    "id": "l057",
    "voice": "second",
-   "start": 278.46,
-   "end": 282.35,
-   "text": "You do not envy Brych. Every decision, half the ground disagrees.",
-   "caption": "You do not envy Brych. Every decision, half the ground disagrees.",
+   "start": 272.11,
+   "end": 276.17,
+   "text": "There goes Eriksen again. If you pay for a ticket, you pay for that.",
+   "caption": "There goes Eriksen again. If you pay for a ticket, you pay for that.",
    "basis": "opinion"
   },
   {
    "id": "l058",
    "voice": "main",
-   "start": 283.69,
-   "end": 285.98,
-   "text": "Son down the line now, at full pace.",
-   "caption": "Son down the line now, at full pace.",
+   "start": 277.69,
+   "end": 280.83,
+   "text": "Son takes it with his back to Blind, and rolls him.",
+   "caption": "Son takes it with his back to Blind, and rolls him.",
    "basis": "simulated",
-   "skill": "change_of_pace",
+   "skill": "pass_short",
    "player": "Son",
    "team": "TOT"
   },
   {
    "id": "l059",
    "voice": "main",
-   "start": 286.28,
-   "end": 289.75,
-   "text": "Blind matches him step for step, and wins it on the line.",
-   "caption": "Blind matches him step for step, and wins it on the line.",
+   "start": 281.13,
+   "end": 283.13,
+   "text": "Blind nudges it back to safety.",
+   "caption": "Blind nudges it back to safety.",
    "basis": "simulated",
-   "skill": "standing_tackle",
+   "skill": "pass_short",
    "player": "Blind",
    "team": "AJX"
   },
   {
    "id": "l060",
    "voice": "second",
-   "start": 290.05,
-   "end": 293.94,
-   "text": "The space is on the far side. Tottenham have not looked there yet.",
-   "caption": "The space is on the far side. Tottenham have not looked there yet.",
+   "start": 283.43,
+   "end": 286.8,
+   "text": "Tottenham have not lost their heads. That is a good sign.",
+   "caption": "Tottenham have not lost their heads. That is a good sign.",
    "basis": "opinion"
   },
   {
    "id": "l061",
-   "voice": "second",
-   "start": 296.9,
-   "end": 300.84,
-   "text": "Alderweireld is giving Ziyech two metres. I would not give him one.",
-   "caption": "Alderweireld is giving Ziyech two metres. I would not give him one.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 288.25,
+   "end": 291.22,
+   "text": "Ajax work it out from the left, Blind to Schone.",
+   "caption": "Ajax work it out from the left, Blind to Schone.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Blind",
+   "team": "AJX"
   },
   {
    "id": "l062",
    "voice": "main",
-   "start": 301.14,
-   "end": 304.62,
-   "text": "Wanyama dwells on it a second too long. De Jong does not.",
-   "caption": "Wanyama dwells on it a second too long. De Jong does not.",
+   "start": 291.52,
+   "end": 294.66,
+   "text": "And Trippier says no thanks, and thumps it upfield.",
+   "caption": "And Trippier says no thanks, and thumps it upfield.",
    "basis": "simulated"
   },
   {
    "id": "l063",
-   "voice": "main",
-   "start": 304.92,
-   "end": 308.96,
-   "text": "Alderweireld takes no chances, and it goes back where it came from.",
-   "caption": "Alderweireld takes no chances, and it goes back where it came from.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Alderweireld",
-   "team": "TOT"
+   "voice": "second",
+   "start": 294.96,
+   "end": 299.3,
+   "text": "The distances are too big. De Jong and Dolberg are in different postcodes.",
+   "caption": "The distances are too big. De Jong and Dolberg are in different postcodes.",
+   "basis": "opinion"
   },
   {
    "id": "l064",
    "voice": "second",
-   "start": 310.64,
-   "end": 314.36,
-   "text": "Sissoko is pointing where he wants it. He is the boss in there.",
-   "caption": "Sissoko is pointing where he wants it. He is the boss in there.",
+   "start": 301.3,
+   "end": 305.36,
+   "text": "Lucas is pulling them all over the place, and somebody should use it.",
+   "caption": "Lucas is pulling them all over the place, and somebody should use it.",
    "basis": "opinion"
   },
   {
    "id": "l065",
+   "voice": "main",
+   "start": 305.66,
+   "end": 309.47,
+   "text": "Wanyama and Sissoko, the two of them, passing it round De Jong.",
+   "caption": "Wanyama and Sissoko, the two of them, passing it round De Jong.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l066",
+   "voice": "main",
+   "start": 309.77,
+   "end": 312.0,
+   "text": "De Ligt hooks it away, off balance.",
+   "caption": "De Ligt hooks it away, off balance.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l067",
    "voice": "main",
    "start": 316.98,
    "end": 319.61,
@@ -1147,79 +1352,73 @@
    "basis": "sourced"
   },
   {
-   "id": "l066",
-   "voice": "second",
-   "start": 322.89,
-   "end": 326.95,
-   "text": "Lucas is pulling them all over the place, and somebody should use it.",
-   "caption": "Lucas is pulling them all over the place, and somebody should use it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l067",
-   "voice": "main",
-   "start": 327.25,
-   "end": 331.12,
-   "text": "From one side to the other, Alderweireld, Rose, and now Wanyama.",
-   "caption": "From one side to the other, Alderweireld, Rose, and now Wanyama.",
-   "basis": "simulated"
-  },
-  {
    "id": "l068",
    "voice": "main",
-   "start": 331.42,
-   "end": 335.3,
-   "text": "Mazraoui sticks to him like chewing gum, and wins it in the end.",
-   "caption": "Mazraoui sticks to him like chewing gum, and wins it in the end.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Mazraoui",
-   "team": "AJX"
+   "start": 322.25,
+   "end": 326.07,
+   "text": "It is bouncing, it is awkward, but Ziyech has it under control.",
+   "caption": "It is bouncing, it is awkward, but Ziyech has it under control.",
+   "basis": "simulated"
   },
   {
    "id": "l069",
    "voice": "main",
-   "start": 338.31,
-   "end": 341.9,
-   "text": "Sissoko and De Jong both go, and De Jong comes out with it.",
-   "caption": "Sissoko and De Jong both go, and De Jong comes out with it.",
+   "start": 326.37,
+   "end": 329.85,
+   "text": "Lovely football from Ajax, with nothing at the end of it.",
+   "caption": "Lovely football from Ajax, with nothing at the end of it.",
    "basis": "simulated"
   },
   {
    "id": "l070",
-   "voice": "main",
-   "start": 342.2,
-   "end": 344.6,
-   "text": "Van de Beek takes it on the half turn.",
-   "caption": "Van de Beek takes it on the half turn.",
-   "basis": "simulated",
-   "skill": "half_turn",
-   "player": "Van de Beek",
-   "team": "AJX"
+   "voice": "second",
+   "start": 330.15,
+   "end": 333.35,
+   "text": "There is a pass on there, and De Jong has not seen it.",
+   "caption": "There is a pass on there, and De Jong has not seen it.",
+   "basis": "opinion"
   },
   {
    "id": "l071",
    "voice": "main",
-   "start": 344.9,
-   "end": 347.69,
-   "text": "And Rose waits, waits, and takes it from him.",
-   "caption": "And Rose waits, waits, and takes it from him.",
+   "start": 336.43,
+   "end": 339.85,
+   "text": "Tottenham go from right to left, Trippier to Vertonghen.",
+   "caption": "Tottenham go from right to left, Trippier to Vertonghen.",
    "basis": "simulated",
-   "skill": "scan",
-   "player": "Rose",
+   "skill": "pass_short",
+   "player": "Trippier",
    "team": "TOT"
   },
   {
    "id": "l072",
-   "voice": "second",
-   "start": 347.99,
-   "end": 352.45,
-   "text": "Rose is shouting at everybody. He is allowed to, he has not made a mistake.",
-   "caption": "Rose is shouting at everybody. He is allowed to, he has not made a mistake.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 340.15,
+   "end": 343.12,
+   "text": "A brave header from De Ligt, in among the boots.",
+   "caption": "A brave header from De Ligt, in among the boots.",
+   "basis": "simulated"
   },
   {
    "id": "l073",
+   "voice": "second",
+   "start": 343.42,
+   "end": 348.04,
+   "text": "De Ligt is shouting at everybody. He is allowed to, he has not made a mistake.",
+   "caption": "De Ligt is shouting at everybody. He is allowed to, he has not made a mistake.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l074",
+   "voice": "second",
+   "start": 350.8,
+   "end": 354.46,
+   "text": "A match like this one, Brych needs good legs and a thick skin.",
+   "caption": "A match like this one, Brych needs good legs and a thick skin.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l075",
    "voice": "main",
    "start": 356.78,
    "end": 361.85,
@@ -1228,43 +1427,40 @@
    "basis": "sourced"
   },
   {
-   "id": "l074",
-   "voice": "second",
-   "start": 365.11,
-   "end": 368.93,
-   "text": "There goes Son again. If you pay for a ticket, you pay for that.",
-   "caption": "There goes Son again. If you pay for a ticket, you pay for that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l075",
-   "voice": "second",
-   "start": 370.28,
-   "end": 374.56,
-   "text": "Schone has a small job tonight. Follow Wanyama. That is all. Good luck.",
-   "caption": "Schone has a small job tonight. Follow Wanyama. That is all. Good luck.",
-   "basis": "opinion"
-  },
-  {
    "id": "l076",
    "voice": "main",
-   "start": 374.86,
-   "end": 377.66,
-   "text": "Loose ball, and it is Sissoko who gets there.",
-   "caption": "Loose ball, and it is Sissoko who gets there.",
-   "basis": "simulated"
+   "start": 365.83,
+   "end": 369.08,
+   "text": "Schone waits, and waits, and slips it to Van de Beek.",
+   "caption": "Schone waits, and waits, and slips it to Van de Beek.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Schone",
+   "team": "AJX"
   },
   {
    "id": "l077",
    "voice": "main",
-   "start": 377.96,
-   "end": 379.73,
-   "text": "Lucas against two. Two win.",
-   "caption": "Lucas against two. Two win.",
-   "basis": "simulated"
+   "start": 369.38,
+   "end": 372.69,
+   "text": "Taken off him by Wanyama, and Ajax are caught upfield.",
+   "caption": "Taken off him by Wanyama, and Ajax are caught upfield.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Wanyama",
+   "team": "TOT"
   },
   {
    "id": "l078",
+   "voice": "second",
+   "start": 372.99,
+   "end": 376.7,
+   "text": "Ajax can take a few more risks now, and that makes them better.",
+   "caption": "Ajax can take a few more risks now, and that makes them better.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l079",
    "voice": "main",
    "start": 383.64,
    "end": 386.43,
@@ -1273,7 +1469,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l079",
+   "id": "l080",
    "voice": "main",
    "start": 386.78,
    "end": 389.46,
@@ -1282,7 +1478,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l080",
+   "id": "l081",
    "voice": "main",
    "start": 394.66,
    "end": 396.43,
@@ -1291,7 +1487,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l081",
+   "id": "l082",
    "voice": "main",
    "start": 396.78,
    "end": 402.93,
@@ -1300,58 +1496,67 @@
    "basis": "sourced"
   },
   {
-   "id": "l082",
-   "voice": "second",
-   "start": 406.33,
-   "end": 411.59,
-   "text": "The Johan Cruyff Arena. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "The Johan Cruyff Arena. If you play here on a day like this, you tell your grandchildren.",
-   "basis": "opinion"
-  },
-  {
    "id": "l083",
    "voice": "main",
-   "start": 413.53,
-   "end": 416.27,
-   "text": "Mazraoui chests it down and plays it simple.",
-   "caption": "Mazraoui chests it down and plays it simple.",
+   "start": 406.69,
+   "end": 409.71,
+   "text": "Lucas brings it down as if it had a string on it.",
+   "caption": "Lucas brings it down as if it had a string on it.",
    "basis": "simulated",
-   "skill": "chest_control",
-   "player": "Mazraoui",
-   "team": "AJX"
+   "skill": "first_touch",
+   "player": "Lucas",
+   "team": "TOT"
   },
   {
    "id": "l084",
    "voice": "main",
-   "start": 416.57,
-   "end": 419.99,
-   "text": "Tadic and Van de Beek, side by side, both asking for it.",
-   "caption": "Tadic and Van de Beek, side by side, both asking for it.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Van de Beek",
-   "team": "AJX"
-  },
-  {
-   "id": "l085",
-   "voice": "main",
-   "start": 420.29,
-   "end": 423.09,
-   "text": "Tottenham close the middle, and that is that.",
-   "caption": "Tottenham close the middle, and that is that.",
+   "start": 410.01,
+   "end": 412.52,
+   "text": "Not this time. Schone gets back in time.",
+   "caption": "Not this time. Schone gets back in time.",
    "basis": "simulated"
   },
   {
-   "id": "l086",
+   "id": "l085",
    "voice": "second",
-   "start": 423.39,
-   "end": 426.47,
-   "text": "Ajax want the wide areas. That is where the room is.",
-   "caption": "Ajax want the wide areas. That is where the room is.",
+   "start": 412.82,
+   "end": 415.33,
+   "text": "Tottenham need the ball, and Ajax know it.",
+   "caption": "Tottenham need the ball, and Ajax know it.",
    "basis": "opinion"
   },
   {
+   "id": "l086",
+   "voice": "main",
+   "start": 418.37,
+   "end": 422.3,
+   "text": "Lucas is chasing shadows. Tagliafico, Mazraoui, Tagliafico again.",
+   "caption": "Lucas is chasing shadows. Tagliafico, Mazraoui, Tagliafico again.",
+   "basis": "simulated"
+  },
+  {
    "id": "l087",
+   "voice": "main",
+   "start": 422.6,
+   "end": 425.79,
+   "text": "Schone hits it long, right across to the other side.",
+   "caption": "Schone hits it long, right across to the other side.",
+   "basis": "simulated",
+   "skill": "pass_long",
+   "player": "Schone",
+   "team": "AJX"
+  },
+  {
+   "id": "l088",
+   "voice": "main",
+   "start": 426.09,
+   "end": 429.86,
+   "text": "Tottenham shut the gate, with Wanyama the last man through it.",
+   "caption": "Tottenham shut the gate, with Wanyama the last man through it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l089",
    "voice": "main",
    "start": 433.58,
    "end": 436.43,
@@ -1360,7 +1565,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l088",
+   "id": "l090",
    "voice": "main",
    "start": 436.78,
    "end": 438.73,
@@ -1369,7 +1574,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l089",
+   "id": "l091",
    "voice": "second",
    "start": 439.08,
    "end": 442.79,
@@ -1378,16 +1583,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l090",
+   "id": "l092",
    "voice": "second",
-   "start": 446.44,
-   "end": 449.18,
-   "text": "Tadic is on his own up there. He looks lonely.",
-   "caption": "Tadic is on his own up there. He looks lonely.",
+   "start": 446.4,
+   "end": 449.95,
+   "text": "I like the look of Tottenham when they play it forward early.",
+   "caption": "I like the look of Tottenham when they play it forward early.",
    "basis": "opinion"
   },
   {
-   "id": "l091",
+   "id": "l093",
    "voice": "main",
    "start": 452.84,
    "end": 456.43,
@@ -1396,7 +1601,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l092",
+   "id": "l094",
    "voice": "main",
    "start": 456.78,
    "end": 459.75,
@@ -1405,7 +1610,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l093",
+   "id": "l095",
    "voice": "second",
    "start": 460.1,
    "end": 462.15,
@@ -1414,25 +1619,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l094",
-   "voice": "second",
-   "start": 466.46,
-   "end": 469.26,
-   "text": "Tottenham need more people in front of the ball.",
-   "caption": "Tottenham need more people in front of the ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l095",
-   "voice": "second",
-   "start": 471.63,
-   "end": 476.14,
-   "text": "Ajax are defending in one half of the pitch, and they look comfortable there.",
-   "caption": "Ajax are defending in one half of the pitch, and they look comfortable there.",
-   "basis": "opinion"
-  },
-  {
    "id": "l096",
+   "voice": "second",
+   "start": 464.86,
+   "end": 470.12,
+   "text": "The first touch from Lucas has been lovely. It gives him a second that others do not have.",
+   "caption": "The first touch from Lucas has been lovely. It gives him a second that others do not have.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l097",
    "voice": "second",
    "start": 476.78,
    "end": 480.78,
@@ -1442,40 +1638,34 @@
    "law": "offside_throw"
   },
   {
-   "id": "l097",
-   "voice": "main",
-   "start": 484.31,
-   "end": 488.24,
-   "text": "That is a good first touch from Sissoko, and it gives him a yard.",
-   "caption": "That is a good first touch from Sissoko, and it gives him a yard.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Sissoko",
-   "team": "TOT"
-  },
-  {
    "id": "l098",
-   "voice": "main",
-   "start": 488.54,
-   "end": 491.51,
-   "text": "Son comes across, and takes Tagliafico with him.",
-   "caption": "Son comes across, and takes Tagliafico with him.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 484.55,
+   "end": 487.63,
+   "text": "Van de Beek is on his own up there. He looks lonely.",
+   "caption": "Van de Beek is on his own up there. He looks lonely.",
+   "basis": "opinion"
   },
   {
    "id": "l099",
-   "voice": "main",
-   "start": 491.81,
-   "end": 494.83,
-   "text": "Tagliafico puts it out for a throw. Safety first.",
-   "caption": "Tagliafico puts it out for a throw. Safety first.",
-   "basis": "simulated",
-   "skill": "throw_in",
-   "player": "Tagliafico",
-   "team": "AJX"
+   "voice": "second",
+   "start": 490.11,
+   "end": 494.1,
+   "text": "Tottenham are chasing it, and when you chase, you leave doors open.",
+   "caption": "Tottenham are chasing it, and when you chase, you leave doors open.",
+   "basis": "opinion"
   },
   {
    "id": "l100",
+   "voice": "second",
+   "start": 495.84,
+   "end": 499.79,
+   "text": "Lucas is playing on the shoulder of Blind. Any slip, and he is in.",
+   "caption": "Lucas is playing on the shoulder of Blind. Any slip, and he is in.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l101",
    "voice": "main",
    "start": 502.16,
    "end": 506.43,
@@ -1484,7 +1674,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l101",
+   "id": "l102",
    "voice": "main",
    "start": 507.18,
    "end": 510.15,
@@ -1493,7 +1683,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l102",
+   "id": "l103",
    "voice": "second",
    "start": 510.5,
    "end": 513.98,
@@ -1502,7 +1692,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l103",
+   "id": "l104",
    "voice": "main",
    "start": 514.33,
    "end": 519.06,
@@ -1511,7 +1701,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l104",
+   "id": "l105",
    "voice": "second",
    "start": 519.41,
    "end": 527.81,
@@ -1520,52 +1710,55 @@
    "basis": "opinion"
   },
   {
-   "id": "l105",
+   "id": "l106",
    "voice": "main",
    "start": 528.16,
-   "end": 530.96,
-   "text": "Over the two legs, Ajax three, Tottenham nil.",
-   "caption": "Over the two legs, Ajax three, Tottenham nil.",
+   "end": 530.67,
+   "text": "On aggregate, Ajax three, Tottenham nil.",
+   "caption": "On aggregate, Ajax three, Tottenham nil.",
    "basis": "sourced"
   },
   {
-   "id": "l106",
-   "voice": "main",
-   "start": 533.8,
-   "end": 537.56,
-   "text": "Schone and De Jong, the two of them, passing it round Wanyama.",
-   "caption": "Schone and De Jong, the two of them, passing it round Wanyama.",
-   "basis": "simulated"
-  },
-  {
    "id": "l107",
-   "voice": "main",
-   "start": 537.86,
-   "end": 540.43,
-   "text": "Ziyech against Trippier, one against one.",
-   "caption": "Ziyech against Trippier, one against one.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 534.71,
+   "end": 539.39,
+   "text": "You see how Son looks over his shoulder? He knows where Blind is, all the time.",
+   "caption": "You see how Son looks over his shoulder? He knows where Blind is, all the time.",
+   "basis": "opinion"
   },
   {
    "id": "l108",
    "voice": "main",
-   "start": 540.73,
-   "end": 545.17,
-   "text": "He tries to walk it through Trippier. You do not walk it through Trippier.",
-   "caption": "He tries to walk it through Trippier. You do not walk it through Trippier.",
-   "basis": "simulated"
+   "start": 541.29,
+   "end": 545.62,
+   "text": "Lloris claps his hands, wants everybody out, and gives it to Vertonghen.",
+   "caption": "Lloris claps his hands, wants everybody out, and gives it to Vertonghen.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Lloris",
+   "team": "TOT"
   },
   {
    "id": "l109",
-   "voice": "second",
-   "start": 545.47,
-   "end": 549.53,
-   "text": "Wanyama and Schone have run past each other about a hundred times now.",
-   "caption": "Wanyama and Schone have run past each other about a hundred times now.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 545.92,
+   "end": 550.13,
+   "text": "Eriksen and Lucas swap sides. De Ligt is looking for somebody to mark.",
+   "caption": "Eriksen and Lucas swap sides. De Ligt is looking for somebody to mark.",
+   "basis": "simulated"
   },
   {
    "id": "l110",
+   "voice": "main",
+   "start": 550.43,
+   "end": 553.63,
+   "text": "Schone blocks the pass, and it spins away to nobody.",
+   "caption": "Schone blocks the pass, and it spins away to nobody.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l111",
    "voice": "second",
    "start": 556.78,
    "end": 562.67,
@@ -1574,164 +1767,130 @@
    "basis": "sourced"
   },
   {
-   "id": "l111",
-   "voice": "main",
-   "start": 565.89,
-   "end": 570.1,
-   "text": "Rose to Lloris, Lloris to Trippier. They want Ajax to come and get it.",
-   "caption": "Rose to Lloris, Lloris to Trippier. They want Ajax to come and get it.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Rose",
-   "team": "TOT"
-  },
-  {
    "id": "l112",
    "voice": "main",
-   "start": 570.4,
-   "end": 572.8,
-   "text": "Ajax win it, and now it is their turn.",
-   "caption": "Ajax win it, and now it is their turn.",
+   "start": 566.53,
+   "end": 569.72,
+   "text": "Tadic slows down, slows down, and then changes pace.",
+   "caption": "Tadic slows down, slows down, and then changes pace.",
    "basis": "simulated",
-   "skill": "standing_tackle"
-  },
-  {
-   "id": "l113",
-   "voice": "second",
-   "start": 573.1,
-   "end": 577.61,
-   "text": "When Wanyama has it, everybody else starts to run. That tells you something.",
-   "caption": "When Wanyama has it, everybody else starts to run. That tells you something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l114",
-   "voice": "main",
-   "start": 579.14,
-   "end": 581.65,
-   "text": "Schone picks it up in the centre circle.",
-   "caption": "Schone picks it up in the centre circle.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Schone",
+   "skill": "change_of_pace",
+   "player": "Tadic",
    "team": "AJX"
   },
   {
-   "id": "l115",
+   "id": "l113",
    "voice": "main",
-   "start": 581.95,
-   "end": 584.46,
-   "text": "Give and go. De Jong gives, Ziyech goes.",
-   "caption": "Give and go. De Jong gives, Ziyech goes.",
+   "start": 570.02,
+   "end": 572.48,
+   "text": "Dolberg is pushed wide, wider, and out.",
+   "caption": "Dolberg is pushed wide, wider, and out.",
    "basis": "simulated"
+  },
+  {
+   "id": "l114",
+   "voice": "second",
+   "start": 572.78,
+   "end": 576.55,
+   "text": "Dolberg is standing exactly where Alderweireld does not want him.",
+   "caption": "Dolberg is standing exactly where Alderweireld does not want him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l115",
+   "voice": "second",
+   "start": 578.67,
+   "end": 582.56,
+   "text": "Eriksen has gone quiet. That worries me more than when he is loud.",
+   "caption": "Eriksen has gone quiet. That worries me more than when he is loud.",
+   "basis": "opinion"
   },
   {
    "id": "l116",
    "voice": "main",
-   "start": 584.76,
-   "end": 586.36,
-   "text": "Tadic cannot keep it in.",
-   "caption": "Tadic cannot keep it in.",
+   "start": 584.08,
+   "end": 587.45,
+   "text": "Wanyama swings it out to Eriksen, and follows his pass.",
+   "caption": "Wanyama swings it out to Eriksen, and follows his pass.",
    "basis": "simulated"
   },
   {
    "id": "l117",
-   "voice": "second",
-   "start": 586.66,
-   "end": 590.66,
-   "text": "Ziyech has his goal, and he is playing like a man who wants another.",
-   "caption": "Ziyech has his goal, and he is playing like a man who wants another.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 587.75,
+   "end": 590.6,
+   "text": "It is a yard behind Lucas, and he has to stop.",
+   "caption": "It is a yard behind Lucas, and he has to stop.",
+   "basis": "simulated"
   },
   {
    "id": "l118",
-   "voice": "main",
-   "start": 592.04,
-   "end": 595.46,
-   "text": "Tottenham go from right to left, Vertonghen to Trippier.",
-   "caption": "Tottenham go from right to left, Vertonghen to Trippier.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Vertonghen",
-   "team": "TOT"
+   "voice": "second",
+   "start": 590.9,
+   "end": 594.61,
+   "text": "Eriksen keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Eriksen keeps drifting inside. That leaves the whole wing open.",
+   "basis": "opinion"
   },
   {
    "id": "l119",
-   "voice": "main",
-   "start": 595.76,
-   "end": 598.21,
-   "text": "A slip, a bounce, and De Jong is there.",
-   "caption": "A slip, a bounce, and De Jong is there.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 596.91,
+   "end": 600.56,
+   "text": "Vertonghen has kept Dolberg quiet up to now. That is not easy.",
+   "caption": "Vertonghen has kept Dolberg quiet up to now. That is not easy.",
+   "basis": "opinion"
   },
   {
    "id": "l120",
    "voice": "second",
-   "start": 598.51,
-   "end": 600.23,
-   "text": "Ajax do not mind this at all.",
-   "caption": "Ajax do not mind this at all.",
+   "start": 601.9,
+   "end": 605.38,
+   "text": "Brych has the best view in the ground, and the hardest job.",
+   "caption": "Brych has the best view in the ground, and the hardest job.",
    "basis": "opinion"
   },
   {
    "id": "l121",
    "voice": "second",
-   "start": 602.29,
-   "end": 606.34,
-   "text": "Give Ziyech half a yard, and you know what happens. We have seen it.",
-   "caption": "Give Ziyech half a yard, and you know what happens. We have seen it.",
+   "start": 607.43,
+   "end": 612.4,
+   "text": "Look at Schone before he gets it. Two looks over his shoulder. That is half the job.",
+   "caption": "Look at Schone before he gets it. Two looks over his shoulder. That is half the job.",
    "basis": "opinion"
   },
   {
    "id": "l122",
    "voice": "main",
-   "start": 606.64,
-   "end": 608.41,
-   "text": "Ajax again. De Jong has it.",
-   "caption": "Ajax again. De Jong has it.",
-   "basis": "simulated"
+   "start": 615.36,
+   "end": 618.22,
+   "text": "Collected by Blind, just outside his own area.",
+   "caption": "Collected by Blind, just outside his own area.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Blind",
+   "team": "AJX"
   },
   {
    "id": "l123",
    "voice": "main",
-   "start": 608.71,
-   "end": 611.4,
-   "text": "Trippier leans in, and Ziyech goes nowhere.",
-   "caption": "Trippier leans in, and Ziyech goes nowhere.",
+   "start": 618.52,
+   "end": 620.63,
+   "text": "Dolberg spins away from Trippier.",
+   "caption": "Dolberg spins away from Trippier.",
    "basis": "simulated"
   },
   {
    "id": "l124",
    "voice": "main",
-   "start": 613.46,
-   "end": 616.6,
-   "text": "A throw-in to Tottenham, taken quickly by Trippier.",
-   "caption": "A throw-in to Tottenham, taken quickly by Trippier.",
-   "basis": "simulated",
-   "skill": "throw_in",
-   "player": "Trippier",
-   "team": "TOT"
-  },
-  {
-   "id": "l125",
-   "voice": "main",
-   "start": 616.9,
-   "end": 619.47,
-   "text": "Not this time. De Jong gets back in time.",
-   "caption": "Not this time. De Jong gets back in time.",
+   "start": 620.93,
+   "end": 623.95,
+   "text": "It bounces up off his shin, and Sissoko is on it.",
+   "caption": "It bounces up off his shin, and Sissoko is on it.",
    "basis": "simulated"
   },
   {
-   "id": "l126",
-   "voice": "second",
-   "start": 619.77,
-   "end": 624.91,
-   "text": "The first touch from Son has been lovely. It gives him a second that others do not have.",
-   "caption": "The first touch from Son has been lovely. It gives him a second that others do not have.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l127",
+   "id": "l125",
    "voice": "main",
    "start": 627.08,
    "end": 629.76,
@@ -1740,1131 +1899,1099 @@
    "basis": "sourced"
   },
   {
-   "id": "l128",
+   "id": "l126",
    "voice": "main",
    "start": 630.11,
-   "end": 633.14,
-   "text": "And on aggregate it is Ajax three, Tottenham nil.",
-   "caption": "And on aggregate it is Ajax three, Tottenham nil.",
+   "end": 632.91,
+   "text": "Over the two legs, Ajax three, Tottenham nil.",
+   "caption": "Over the two legs, Ajax three, Tottenham nil.",
    "basis": "sourced"
   },
   {
-   "id": "l129",
+   "id": "l127",
    "voice": "second",
-   "start": 633.49,
-   "end": 639.14,
+   "start": 633.26,
+   "end": 638.92,
    "text": "I do not like to say that something is finished. But if somebody else says it, I will not argue.",
    "caption": "I do not like to say that something is finished. But if somebody else says it, I will not argue.",
    "basis": "opinion"
   },
   {
-   "id": "l130",
+   "id": "l128",
    "voice": "main",
-   "start": 639.49,
-   "end": 646.09,
+   "start": 639.27,
+   "end": 645.87,
    "text": "Tottenham need three goals in forty-five minutes. They have not scored one in the first hundred and thirty-five.",
    "caption": "Tottenham need three goals in forty-five minutes. They have not scored one in the first hundred and thirty-five.",
    "basis": "sourced"
   },
   {
-   "id": "l131",
+   "id": "l129",
    "voice": "main",
-   "start": 647.64,
-   "end": 650.78,
+   "start": 647.42,
+   "end": 650.55,
    "text": "Here they come again. The second half is under way.",
    "caption": "Here they come again. The second half is under way.",
    "basis": "sourced"
   },
   {
-   "id": "l132",
+   "id": "l130",
    "voice": "second",
-   "start": 653.64,
-   "end": 657.64,
-   "text": "You can see Rose counting heads. He wants to know who is behind him.",
-   "caption": "You can see Rose counting heads. He wants to know who is behind him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 661.73,
-   "end": 666.12,
-   "text": "A change for Tottenham at half-time. On comes Llorente. Off goes Wanyama.",
-   "caption": "A change for Tottenham at half-time. On comes Llorente. Off goes Wanyama.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l134",
-   "voice": "main",
-   "start": 670.34,
-   "end": 672.79,
-   "text": "Clever feet from Tadic in a tight spot.",
-   "caption": "Clever feet from Tadic in a tight spot.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l135",
-   "voice": "main",
-   "start": 673.09,
-   "end": 675.89,
-   "text": "Ajax want it too quickly, and it comes apart.",
-   "caption": "Ajax want it too quickly, and it comes apart.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l136",
-   "voice": "second",
-   "start": 676.19,
-   "end": 680.42,
-   "text": "I like how Schone always knows where he is going before the ball arrives.",
-   "caption": "I like how Schone always knows where he is going before the ball arrives.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l137",
-   "voice": "main",
-   "start": 681.43,
-   "end": 688.26,
-   "text": "Pochettino has taken off a midfielder and sent on Llorente, who is one metre ninety-three. The plan is not a secret.",
-   "caption": "Pochettino has taken off a midfielder and sent on Llorente, who is one metre ninety-three. The plan is not a secret.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l138",
-   "voice": "second",
-   "start": 691.77,
-   "end": 696.39,
+   "start": 653.65,
+   "end": 658.28,
    "text": "Ajax have the scoreline, Tottenham have the ball. Which would you rather have?",
    "caption": "Ajax have the scoreline, Tottenham have the ball. Which would you rather have?",
    "basis": "opinion"
   },
   {
-   "id": "l139",
+   "id": "l131",
    "voice": "main",
-   "start": 701.43,
-   "end": 705.65,
+   "start": 661.5,
+   "end": 665.89,
+   "text": "A change for Tottenham at half-time. On comes Llorente. Off goes Wanyama.",
+   "caption": "A change for Tottenham at half-time. On comes Llorente. Off goes Wanyama.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l132",
+   "voice": "second",
+   "start": 668.2,
+   "end": 669.91,
+   "text": "Ajax do not mind this at all.",
+   "caption": "Ajax do not mind this at all.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l133",
+   "voice": "second",
+   "start": 671.34,
+   "end": 674.19,
+   "text": "Tottenham are getting closer together. It helps.",
+   "caption": "Tottenham are getting closer together. It helps.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l134",
+   "voice": "second",
+   "start": 675.74,
+   "end": 678.54,
+   "text": "Sissoko does not run much. He does not have to.",
+   "caption": "Sissoko does not run much. He does not have to.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l135",
+   "voice": "main",
+   "start": 681.2,
+   "end": 688.03,
+   "text": "Pochettino has taken off a midfielder and sent on Llorente, who is one metre ninety-three. The plan is not a secret.",
+   "caption": "Pochettino has taken off a midfielder and sent on Llorente, who is one metre ninety-three. The plan is not a secret.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l136",
+   "voice": "second",
+   "start": 691.47,
+   "end": 695.47,
+   "text": "Blind has read everything so far. It is like he has seen the script.",
+   "caption": "Blind has read everything so far. It is like he has seen the script.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l137",
+   "voice": "main",
+   "start": 701.2,
+   "end": 705.42,
    "text": "De Jong has already signed for Barcelona. He goes there in the summer.",
    "caption": "De Jong has already signed for Barcelona. He goes there in the summer.",
    "basis": "sourced"
   },
   {
-   "id": "l140",
+   "id": "l138",
    "voice": "main",
-   "start": 706.6,
-   "end": 708.72,
+   "start": 706.82,
+   "end": 708.93,
    "text": "Yellow card for Dolberg, of Ajax.",
    "caption": "Yellow card for Dolberg, of Ajax.",
    "basis": "sourced"
   },
   {
-   "id": "l141",
+   "id": "l139",
    "voice": "main",
-   "start": 712.93,
-   "end": 716.35,
-   "text": "Lloris sweeps it up with his feet, and finds Vertonghen.",
-   "caption": "Lloris sweeps it up with his feet, and finds Vertonghen.",
+   "start": 711.91,
+   "end": 714.36,
+   "text": "It is lifted into the channel for Alli.",
+   "caption": "It is lifted into the channel for Alli.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 714.66,
+   "end": 718.94,
+   "text": "He cannot find a way through, and Tottenham turn round and start again.",
+   "caption": "He cannot find a way through, and Tottenham turn round and start again.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Lloris",
-   "team": "TOT"
+   "skill": "pass_short"
+  },
+  {
+   "id": "l141",
+   "voice": "second",
+   "start": 719.24,
+   "end": 722.21,
+   "text": "Mazraoui against Alli. I could watch that all day.",
+   "caption": "Mazraoui against Alli. I could watch that all day.",
+   "basis": "opinion"
   },
   {
    "id": "l142",
    "voice": "main",
-   "start": 716.65,
-   "end": 719.16,
-   "text": "A heavy touch, but Eriksen gets it back.",
-   "caption": "A heavy touch, but Eriksen gets it back.",
-   "basis": "simulated",
-   "skill": "first_touch"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 719.46,
-   "end": 722.43,
-   "text": "Tagliafico wins the header, and he wins it well.",
-   "caption": "Tagliafico wins the header, and he wins it well.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Tagliafico",
-   "team": "AJX"
-  },
-  {
-   "id": "l144",
-   "voice": "second",
-   "start": 722.73,
-   "end": 726.5,
-   "text": "Sissoko against Schone. Whoever wins that one, wins the middle.",
-   "caption": "Sissoko against Schone. Whoever wins that one, wins the middle.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l145",
-   "voice": "main",
-   "start": 727.72,
-   "end": 731.08,
+   "start": 727.49,
+   "end": 730.85,
    "text": "Eriksen lifts it over them, Alli is free in the middle!",
    "caption": "Eriksen lifts it over them, Alli is free in the middle!",
    "basis": "sourced"
   },
   {
-   "id": "l146",
+   "id": "l143",
    "voice": "main",
-   "start": 731.43,
-   "end": 733.26,
+   "start": 731.2,
+   "end": 733.03,
    "text": "Onana, up high! What a stop!",
    "caption": "Onana, up high! What a stop!",
    "basis": "sourced"
   },
   {
-   "id": "l147",
+   "id": "l144",
    "voice": "main",
-   "start": 737.79,
-   "end": 741.72,
-   "text": "Schone takes it on the half turn, and he is facing the right way.",
-   "caption": "Schone takes it on the half turn, and he is facing the right way.",
+   "start": 736.6,
+   "end": 739.28,
+   "text": "Blind takes it down on his thigh. No panic.",
+   "caption": "Blind takes it down on his thigh. No panic.",
    "basis": "simulated",
-   "skill": "half_turn",
-   "player": "Schone",
+   "skill": "thigh_control",
+   "player": "Blind",
    "team": "AJX"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 739.58,
+   "end": 741.98,
+   "text": "Inside to De Jong. Outside to Dolberg.",
+   "caption": "Inside to De Jong. Outside to Dolberg.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l146",
+   "voice": "main",
+   "start": 742.28,
+   "end": 745.53,
+   "text": "He looks for Dolberg. Dolberg has gone the other way.",
+   "caption": "He looks for Dolberg. Dolberg has gone the other way.",
+   "basis": "simulated",
+   "skill": "scan"
+  },
+  {
+   "id": "l147",
+   "voice": "second",
+   "start": 747.73,
+   "end": 752.99,
+   "text": "Tottenham are passing it well, but they are passing it in front of Ajax, not behind them.",
+   "caption": "Tottenham are passing it well, but they are passing it in front of Ajax, not behind them.",
+   "basis": "opinion"
   },
   {
    "id": "l148",
    "voice": "main",
-   "start": 742.02,
-   "end": 745.21,
-   "text": "Almost. Llorente got the very end of his boot to it.",
-   "caption": "Almost. Llorente got the very end of his boot to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l149",
-   "voice": "second",
-   "start": 745.51,
-   "end": 749.51,
-   "text": "Simple football is the hardest football. De Jong makes it look easy.",
-   "caption": "Simple football is the hardest football. De Jong makes it look easy.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l150",
-   "voice": "main",
-   "start": 754.92,
-   "end": 759.08,
+   "start": 754.7,
+   "end": 758.85,
    "text": "Rose wins it, Alli carries it. Lucas comes past him like a motorbike!",
    "caption": "Rose wins it, Alli carries it. Lucas comes past him like a motorbike!",
    "basis": "sourced"
   },
   {
-   "id": "l151",
+   "id": "l149",
    "voice": "main",
-   "start": 759.83,
-   "end": 762.46,
+   "start": 759.6,
+   "end": 762.23,
    "text": "Lucas! He is through two of them! Two one!",
    "caption": "Lucas! He is through two of them! Two one!",
    "basis": "sourced"
   },
   {
-   "id": "l152",
+   "id": "l150",
    "voice": "second",
-   "start": 762.81,
-   "end": 768.06,
+   "start": 762.58,
+   "end": 767.84,
    "text": "That is a start. That is only a start, but look at the faces of these young men in white.",
    "caption": "That is a start. That is only a start, but look at the faces of these young men in white.",
    "basis": "opinion"
   },
   {
-   "id": "l153",
+   "id": "l151",
    "voice": "main",
-   "start": 768.41,
-   "end": 773.14,
+   "start": 768.19,
+   "end": 772.91,
    "text": "Lucas, number twenty-seven, in the fifty-fifth minute. Ajax two, Tottenham one.",
    "caption": "Lucas, number twenty-seven, in the fifty-fifth minute. Ajax two, Tottenham one.",
    "basis": "sourced"
   },
   {
-   "id": "l154",
+   "id": "l152",
    "voice": "second",
-   "start": 773.49,
-   "end": 783.26,
+   "start": 773.26,
+   "end": 783.03,
    "text": "He takes the ball away from his own team-mate, more or less. One push, he is between them. One more push, and he slides it under the goalkeeper before the leg comes.",
    "caption": "He takes the ball away from his own team-mate, more or less. One push, he is between them. One more push, and he slides it under the goalkeeper before the leg comes.",
    "basis": "opinion"
   },
   {
-   "id": "l155",
+   "id": "l153",
    "voice": "main",
-   "start": 783.61,
-   "end": 786.12,
-   "text": "On aggregate, Ajax three, Tottenham one.",
-   "caption": "On aggregate, Ajax three, Tottenham one.",
+   "start": 783.38,
+   "end": 786.4,
+   "text": "And on aggregate it is Ajax three, Tottenham one.",
+   "caption": "And on aggregate it is Ajax three, Tottenham one.",
    "basis": "sourced"
   },
   {
-   "id": "l156",
+   "id": "l154",
    "voice": "second",
-   "start": 789.54,
-   "end": 793.2,
-   "text": "Watch Eriksen when he does not have it. He never stops moving.",
-   "caption": "Watch Eriksen when he does not have it. He never stops moving.",
+   "start": 789.94,
+   "end": 792.91,
+   "text": "Alderweireld is a good size for this kind of match.",
+   "caption": "Alderweireld is a good size for this kind of match.",
    "basis": "opinion"
   },
   {
-   "id": "l157",
+   "id": "l155",
    "voice": "main",
-   "start": 797.77,
-   "end": 801.08,
+   "start": 797.55,
+   "end": 800.85,
    "text": "Trippier drives it across, Llorente, three metres out!",
    "caption": "Trippier drives it across, Llorente, three metres out!",
    "basis": "sourced"
   },
   {
-   "id": "l158",
+   "id": "l156",
    "voice": "main",
-   "start": 801.43,
-   "end": 805.93,
+   "start": 801.2,
+   "end": 805.7,
    "text": "Onana! He has stopped it, but he has not got it! It is loose on the ground!",
    "caption": "Onana! He has stopped it, but he has not got it! It is loose on the ground!",
    "basis": "sourced"
   },
   {
-   "id": "l159",
+   "id": "l157",
    "voice": "main",
-   "start": 810.47,
-   "end": 815.08,
+   "start": 810.24,
+   "end": 814.85,
    "text": "Lucas picks it up! There are five people round him! He turns, he turns again!",
    "caption": "Lucas picks it up! There are five people round him! He turns, he turns again!",
    "basis": "sourced"
   },
   {
-   "id": "l160",
+   "id": "l158",
    "voice": "main",
-   "start": 815.83,
-   "end": 820.27,
+   "start": 815.6,
+   "end": 820.05,
    "text": "In the corner! Two each! Lucas has got two! I do not know how he did that!",
    "caption": "In the corner! Two each! Lucas has got two! I do not know how he did that!",
    "basis": "sourced"
   },
   {
-   "id": "l161",
+   "id": "l159",
    "voice": "second",
-   "start": 820.62,
-   "end": 823.37,
+   "start": 820.4,
+   "end": 823.14,
    "text": "That was a telephone box, and he danced in it.",
    "caption": "That was a telephone box, and he danced in it.",
    "basis": "opinion"
   },
   {
-   "id": "l162",
+   "id": "l160",
    "voice": "main",
-   "start": 823.72,
-   "end": 827.93,
+   "start": 823.49,
+   "end": 827.7,
    "text": "Lucas, number twenty-seven, in the fifty-ninth minute. It is two each.",
    "caption": "Lucas, number twenty-seven, in the fifty-ninth minute. It is two each.",
    "basis": "sourced"
   },
   {
-   "id": "l163",
+   "id": "l161",
    "voice": "second",
-   "start": 828.28,
-   "end": 837.54,
+   "start": 828.05,
+   "end": 837.31,
    "text": "The goalkeeper is on the floor with his own defender. Lucas does not shoot yet. He drags it back, he goes round himself, and he finds the only hole there is.",
    "caption": "The goalkeeper is on the floor with his own defender. Lucas does not shoot yet. He drags it back, he goes round himself, and he finds the only hole there is.",
    "basis": "opinion"
   },
   {
-   "id": "l164",
+   "id": "l162",
    "voice": "main",
-   "start": 837.89,
+   "start": 837.66,
    "end": 840.68,
-   "text": "Over the two legs, Ajax three, Tottenham two.",
-   "caption": "Over the two legs, Ajax three, Tottenham two.",
+   "text": "And on aggregate it is Ajax three, Tottenham two.",
+   "caption": "And on aggregate it is Ajax three, Tottenham two.",
    "basis": "sourced"
   },
   {
-   "id": "l165",
+   "id": "l163",
    "voice": "main",
-   "start": 841.77,
-   "end": 845.08,
+   "start": 841.91,
+   "end": 845.21,
    "text": "A change for Ajax. Schone goes off, and Veltman is on.",
    "caption": "A change for Ajax. Schone goes off, and Veltman is on.",
    "basis": "sourced"
   },
   {
-   "id": "l166",
+   "id": "l164",
    "voice": "main",
-   "start": 846.2,
-   "end": 850.76,
+   "start": 847.14,
+   "end": 851.7,
    "text": "Liverpool are waiting in the final. They got there last night, in Liverpool.",
    "caption": "Liverpool are waiting in the final. They got there last night, in Liverpool.",
    "basis": "sourced"
   },
   {
-   "id": "l167",
-   "voice": "second",
-   "start": 853.1,
-   "end": 857.44,
-   "text": "They talk about forwards all week. It is the Ajax midfield doing the work.",
-   "caption": "They talk about forwards all week. It is the Ajax midfield doing the work.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l168",
+   "id": "l165",
    "voice": "main",
-   "start": 859.04,
-   "end": 863.08,
+   "start": 858.81,
+   "end": 862.85,
    "text": "Tadic lays it off, Ziyech, with the left, in the middle of the box!",
    "caption": "Tadic lays it off, Ziyech, with the left, in the middle of the box!",
    "basis": "sourced"
   },
   {
-   "id": "l169",
+   "id": "l166",
    "voice": "main",
-   "start": 863.43,
-   "end": 866.8,
+   "start": 863.2,
+   "end": 866.57,
    "text": "Inches wide! The whole stadium was already standing up!",
    "caption": "Inches wide! The whole stadium was already standing up!",
    "basis": "sourced"
   },
   {
+   "id": "l167",
+   "voice": "main",
+   "start": 870.2,
+   "end": 874.02,
+   "text": "Tottenham on the ball. Llorente is the one who makes them tick.",
+   "caption": "Tottenham on the ball. Llorente is the one who makes them tick.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 874.32,
+   "end": 877.57,
+   "text": "And there is Lucas, number twenty-seven, on the move.",
+   "caption": "And there is Lucas, number twenty-seven, on the move.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l169",
+   "voice": "main",
+   "start": 877.87,
+   "end": 881.24,
+   "text": "It is swept up by Tagliafico, and Ajax can start again.",
+   "caption": "It is swept up by Tagliafico, and Ajax can start again.",
+   "basis": "simulated"
+  },
+  {
    "id": "l170",
-   "voice": "second",
-   "start": 870.41,
-   "end": 874.18,
-   "text": "Son and Alli are too close together. One man can mark them both.",
-   "caption": "Son and Alli are too close together. One man can mark them both.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 883.47,
+   "end": 885.3,
+   "text": "Onana rolls it out to Blind.",
+   "caption": "Onana rolls it out to Blind.",
+   "basis": "simulated",
+   "skill": "gk_roll",
+   "player": "Onana",
+   "team": "AJX"
   },
   {
    "id": "l171",
    "voice": "main",
-   "start": 875.79,
-   "end": 879.5,
-   "text": "Van de Beek presses, Trippier waits, Van de Beek is too late.",
-   "caption": "Van de Beek presses, Trippier waits, Van de Beek is too late.",
+   "start": 885.6,
+   "end": 889.42,
+   "text": "Trippier takes no chances, and it goes back where it came from.",
+   "caption": "Trippier takes no chances, and it goes back where it came from.",
    "basis": "simulated",
-   "skill": "scan",
+   "skill": "clearance",
    "player": "Trippier",
    "team": "TOT"
   },
   {
    "id": "l172",
-   "voice": "main",
-   "start": 879.8,
-   "end": 882.93,
-   "text": "And that is the end of that. Mazraoui, up and away.",
-   "caption": "And that is the end of that. Mazraoui, up and away.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 889.72,
+   "end": 894.0,
+   "text": "Tottenham are narrow, very narrow. Tadic should have chalk on his boots.",
+   "caption": "Tottenham are narrow, very narrow. Tadic should have chalk on his boots.",
+   "basis": "opinion"
   },
   {
    "id": "l173",
    "voice": "second",
-   "start": 883.23,
-   "end": 886.78,
-   "text": "Ajax can choose when to run now. That is a nice place to be.",
-   "caption": "Ajax can choose when to run now. That is a nice place to be.",
+   "start": 895.44,
+   "end": 899.21,
+   "text": "Son and Alli are too close together. One man can mark them both.",
+   "caption": "Son and Alli are too close together. One man can mark them both.",
    "basis": "opinion"
   },
   {
    "id": "l174",
-   "voice": "second",
-   "start": 888.79,
-   "end": 893.53,
-   "text": "Look how early De Jong turns his head. He has the picture before he has the ball.",
-   "caption": "Look how early De Jong turns his head. He has the picture before he has the ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l175",
-   "voice": "second",
-   "start": 895.83,
-   "end": 899.03,
-   "text": "Onana has a good voice. You can hear him from up here.",
-   "caption": "Onana has a good voice. You can hear him from up here.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l176",
    "voice": "main",
-   "start": 903.73,
-   "end": 907.38,
+   "start": 903.5,
+   "end": 907.15,
    "text": "The board goes up for Ajax. Sinkgraven comes on for Dolberg.",
    "caption": "The board goes up for Ajax. Sinkgraven comes on for Dolberg.",
    "basis": "sourced"
   },
   {
-   "id": "l177",
+   "id": "l175",
    "voice": "main",
-   "start": 913.43,
-   "end": 919.35,
+   "start": 913.2,
+   "end": 919.12,
    "text": "So now it is simple. One more goal for Tottenham, and they are in the final. Until then, it is Ajax.",
    "caption": "So now it is simple. One more goal for Tottenham, and they are in the final. Until then, it is Ajax.",
    "basis": "sourced"
   },
   {
-   "id": "l178",
+   "id": "l176",
    "voice": "main",
-   "start": 920.74,
-   "end": 923.36,
+   "start": 920.35,
+   "end": 922.98,
    "text": "Ziyech squares it to Mazraoui. Right foot!",
    "caption": "Ziyech squares it to Mazraoui. Right foot!",
    "basis": "sourced"
   },
   {
-   "id": "l179",
+   "id": "l177",
    "voice": "main",
-   "start": 923.71,
-   "end": 925.55,
+   "start": 923.33,
+   "end": 925.16,
    "text": "No way through for Mazraoui.",
    "caption": "No way through for Mazraoui.",
    "basis": "sourced"
   },
   {
+   "id": "l178",
+   "voice": "second",
+   "start": 928.15,
+   "end": 932.66,
+   "text": "When Sissoko has it, everybody else starts to run. That tells you something.",
+   "caption": "When Sissoko has it, everybody else starts to run. That tells you something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l179",
+   "voice": "main",
+   "start": 932.96,
+   "end": 935.92,
+   "text": "Llorente wriggles free of Veltman, near halfway.",
+   "caption": "Llorente wriggles free of Veltman, near halfway.",
+   "basis": "simulated"
+  },
+  {
    "id": "l180",
    "voice": "main",
-   "start": 929.97,
-   "end": 932.88,
-   "text": "De Ligt stretches, reaches it, and keeps it in.",
-   "caption": "De Ligt stretches, reaches it, and keeps it in.",
-   "basis": "simulated"
+   "start": 936.22,
+   "end": 939.36,
+   "text": "Straight to Veltman. He could not believe his luck.",
+   "caption": "Straight to Veltman. He could not believe his luck.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l181",
    "voice": "main",
-   "start": 933.18,
-   "end": 935.87,
-   "text": "De Jong plays it round the corner to Tadic.",
-   "caption": "De Jong plays it round the corner to Tadic.",
-   "basis": "simulated",
-   "skill": "pass_outside",
-   "player": "De Jong",
-   "team": "AJX"
-  },
-  {
-   "id": "l182",
-   "voice": "main",
-   "start": 936.17,
-   "end": 938.0,
-   "text": "One pass too many from Ajax.",
-   "caption": "One pass too many from Ajax.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l183",
-   "voice": "main",
-   "start": 943.43,
-   "end": 950.54,
+   "start": 943.2,
+   "end": 950.32,
    "text": "When the referee holds one arm straight up, the free kick is indirect. Somebody else has to touch it before it can go in.",
    "caption": "When the referee holds one arm straight up, the free kick is indirect. Somebody else has to touch it before it can go in.",
    "basis": "sourced",
    "law": "indirect"
   },
   {
+   "id": "l182",
+   "voice": "main",
+   "start": 953.88,
+   "end": 956.45,
+   "text": "De Jong comes all the way back to get it.",
+   "caption": "De Jong comes all the way back to get it.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "De Jong",
+   "team": "AJX"
+  },
+  {
+   "id": "l183",
+   "voice": "main",
+   "start": 956.75,
+   "end": 960.0,
+   "text": "A dummy from Veltman, and Sissoko goes the wrong way.",
+   "caption": "A dummy from Veltman, and Sissoko goes the wrong way.",
+   "basis": "simulated"
+  },
+  {
    "id": "l184",
-   "voice": "second",
-   "start": 954.64,
-   "end": 958.41,
-   "text": "It is funny, everybody watches the ball. Watch Sissoko instead.",
-   "caption": "It is funny, everybody watches the ball. Watch Sissoko instead.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 960.3,
+   "end": 963.55,
+   "text": "Trippier makes himself big, and Ajax have to go back.",
+   "caption": "Trippier makes himself big, and Ajax have to go back.",
+   "basis": "simulated"
   },
   {
    "id": "l185",
-   "voice": "second",
-   "start": 960.69,
-   "end": 964.0,
-   "text": "Tottenham need something special, and they need it soon.",
-   "caption": "Tottenham need something special, and they need it soon.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l186",
    "voice": "main",
-   "start": 969.49,
-   "end": 973.08,
+   "start": 969.26,
+   "end": 972.85,
    "text": "Trippier whips the cross over, Alderweireld, with his head!",
    "caption": "Trippier whips the cross over, Alderweireld, with his head!",
    "basis": "sourced"
   },
   {
-   "id": "l187",
+   "id": "l186",
    "voice": "main",
-   "start": 973.43,
-   "end": 974.41,
+   "start": 973.2,
+   "end": 974.18,
    "text": "That is wide.",
    "caption": "That is wide.",
    "basis": "sourced"
   },
   {
+   "id": "l187",
+   "voice": "main",
+   "start": 978.11,
+   "end": 981.53,
+   "text": "Llorente takes one touch to stop it, and one to move it.",
+   "caption": "Llorente takes one touch to stop it, and one to move it.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Llorente",
+   "team": "TOT"
+  },
+  {
    "id": "l188",
    "voice": "main",
-   "start": 977.38,
-   "end": 980.4,
-   "text": "Alderweireld takes a touch and has a look around.",
-   "caption": "Alderweireld takes a touch and has a look around.",
+   "start": 981.83,
+   "end": 984.96,
+   "text": "Llorente drives a low one into the feet of Eriksen.",
+   "caption": "Llorente drives a low one into the feet of Eriksen.",
    "basis": "simulated"
   },
   {
    "id": "l189",
    "voice": "main",
-   "start": 980.7,
-   "end": 983.84,
-   "text": "Eriksen shows for it, and spins away from Mazraoui.",
-   "caption": "Eriksen shows for it, and spins away from Mazraoui.",
+   "start": 985.26,
+   "end": 989.59,
+   "text": "Eriksen is on his own in there, and three Ajax shirts come away with it.",
+   "caption": "Eriksen is on his own in there, and three Ajax shirts come away with it.",
    "basis": "simulated"
   },
   {
    "id": "l190",
    "voice": "main",
-   "start": 984.14,
-   "end": 986.48,
-   "text": "Veltman slides across and pinches it.",
-   "caption": "Veltman slides across and pinches it.",
-   "basis": "simulated",
-   "skill": "slide_tackle",
-   "player": "Veltman",
-   "team": "AJX"
-  },
-  {
-   "id": "l191",
-   "voice": "second",
-   "start": 987.8,
-   "end": 991.4,
-   "text": "Ajax go left, right, left, like a man looking for his keys.",
-   "caption": "Ajax go left, right, left, like a man looking for his keys.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l192",
-   "voice": "main",
-   "start": 993.63,
-   "end": 996.88,
+   "start": 993.4,
+   "end": 996.65,
    "text": "The referee has seen enough. Rose gets a yellow card.",
    "caption": "The referee has seen enough. Rose gets a yellow card.",
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l191",
    "voice": "main",
-   "start": 1003.63,
-   "end": 1006.03,
+   "start": 1003.4,
+   "end": 1005.8,
    "text": "And there is a yellow card for Ziyech.",
    "caption": "And there is a yellow card for Ziyech.",
    "basis": "sourced"
   },
   {
-   "id": "l194",
-   "voice": "main",
-   "start": 1010.09,
-   "end": 1012.09,
-   "text": "Tadic spins away from Trippier.",
-   "caption": "Tadic spins away from Trippier.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l195",
-   "voice": "main",
-   "start": 1012.39,
-   "end": 1014.56,
-   "text": "Trippier nudges it back to safety.",
-   "caption": "Trippier nudges it back to safety.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Trippier",
-   "team": "TOT"
-  },
-  {
-   "id": "l196",
+   "id": "l192",
    "voice": "second",
-   "start": 1014.86,
-   "end": 1017.72,
-   "text": "Trippier plays with his head. It saves his legs.",
-   "caption": "Trippier plays with his head. It saves his legs.",
+   "start": 1009.86,
+   "end": 1013.58,
+   "text": "De Jong is pointing where he wants it. He is the boss in there.",
+   "caption": "De Jong is pointing where he wants it. He is the boss in there.",
    "basis": "opinion"
   },
   {
-   "id": "l197",
+   "id": "l193",
    "voice": "main",
-   "start": 1020.34,
-   "end": 1023.08,
+   "start": 1020.12,
+   "end": 1022.85,
    "text": "Van de Beek leaves it for Ziyech! Left foot!",
    "caption": "Van de Beek leaves it for Ziyech! Left foot!",
    "basis": "sourced"
   },
   {
-   "id": "l198",
+   "id": "l194",
    "voice": "main",
-   "start": 1023.43,
-   "end": 1026.97,
+   "start": 1023.2,
+   "end": 1026.74,
    "text": "The post! Off the outside of the post! Lloris was nowhere!",
    "caption": "The post! Off the outside of the post! Lloris was nowhere!",
    "basis": "sourced"
   },
   {
-   "id": "l199",
+   "id": "l195",
    "voice": "second",
-   "start": 1027.32,
-   "end": 1031.54,
+   "start": 1027.09,
+   "end": 1031.32,
    "text": "One of those has to go in. If one of those goes in, we can all breathe.",
    "caption": "One of those has to go in. If one of those goes in, we can all breathe.",
    "basis": "opinion"
   },
   {
-   "id": "l200",
+   "id": "l196",
    "voice": "second",
-   "start": 1035.54,
-   "end": 1038.11,
-   "text": "Every clearance is worth a goal to Ajax now.",
-   "caption": "Every clearance is worth a goal to Ajax now.",
+   "start": 1034.89,
+   "end": 1038.38,
+   "text": "Ajax are dropping deeper and deeper. That is always a risk.",
+   "caption": "Ajax are dropping deeper and deeper. That is always a risk.",
    "basis": "opinion"
   },
   {
-   "id": "l201",
+   "id": "l197",
    "voice": "main",
-   "start": 1043.43,
-   "end": 1050.15,
+   "start": 1043.2,
+   "end": 1049.92,
    "text": "There is an old rule in this competition. If it is level over two matches, goals scored away from home count more.",
    "caption": "There is an old rule in this competition. If it is level over two matches, goals scored away from home count more.",
    "basis": "sourced"
   },
   {
-   "id": "l202",
+   "id": "l198",
    "voice": "main",
-   "start": 1051.17,
-   "end": 1054.93,
+   "start": 1051.14,
+   "end": 1054.9,
    "text": "The board goes up for Tottenham. Lamela comes on for Trippier.",
    "caption": "The board goes up for Tottenham. Lamela comes on for Trippier.",
    "basis": "sourced"
   },
   {
-   "id": "l203",
+   "id": "l199",
    "voice": "main",
-   "start": 1056.85,
-   "end": 1060.33,
+   "start": 1056.56,
+   "end": 1060.04,
    "text": "Tottenham make a change. Rose goes off, and Davies is on.",
    "caption": "Tottenham make a change. Rose goes off, and Davies is on.",
    "basis": "sourced"
   },
   {
-   "id": "l204",
+   "id": "l200",
    "voice": "second",
-   "start": 1063.23,
-   "end": 1067.51,
-   "text": "De Jong covers for everybody. When one man steps out, he fills the hole.",
-   "caption": "De Jong covers for everybody. When one man steps out, he fills the hole.",
+   "start": 1064.13,
+   "end": 1067.73,
+   "text": "Ajax go left, right, left, like a man looking for his keys.",
+   "caption": "Ajax go left, right, left, like a man looking for his keys.",
    "basis": "opinion"
   },
   {
-   "id": "l205",
+   "id": "l201",
    "voice": "second",
-   "start": 1073.43,
-   "end": 1077.72,
+   "start": 1073.2,
+   "end": 1077.49,
    "text": "This is a very young team, and for the first time tonight you can see it.",
    "caption": "This is a very young team, and for the first time tonight you can see it.",
    "basis": "sourced"
   },
   {
-   "id": "l206",
+   "id": "l202",
    "voice": "second",
-   "start": 1080.6,
-   "end": 1084.6,
-   "text": "Lloris is a long way off his line. I hope he knows what he is doing.",
-   "caption": "Lloris is a long way off his line. I hope he knows what he is doing.",
+   "start": 1081.55,
+   "end": 1085.83,
+   "text": "Van de Beek is not getting much service. He may have to come and find it.",
+   "caption": "Van de Beek is not getting much service. He may have to come and find it.",
    "basis": "opinion"
   },
   {
-   "id": "l207",
+   "id": "l203",
    "voice": "main",
-   "start": 1088.98,
-   "end": 1093.08,
+   "start": 1088.75,
+   "end": 1092.85,
    "text": "Tottenham work it to Son, on the right side of the box. He lets fly!",
    "caption": "Tottenham work it to Son, on the right side of the box. He lets fly!",
    "basis": "sourced"
   },
   {
-   "id": "l208",
+   "id": "l204",
    "voice": "main",
-   "start": 1093.43,
-   "end": 1095.89,
+   "start": 1093.2,
+   "end": 1095.66,
    "text": "Ajax have somebody in the way. Blocked!",
    "caption": "Ajax have somebody in the way. Blocked!",
    "basis": "sourced"
   },
   {
-   "id": "l209",
+   "id": "l205",
    "voice": "main",
-   "start": 1099.49,
-   "end": 1103.08,
+   "start": 1099.26,
+   "end": 1102.85,
    "text": "Corner to Tottenham, Llorente wins it, Vertonghen heads it!",
    "caption": "Corner to Tottenham, Llorente wins it, Vertonghen heads it!",
    "basis": "sourced"
   },
   {
-   "id": "l210",
+   "id": "l206",
    "voice": "main",
-   "start": 1103.43,
-   "end": 1107.7,
+   "start": 1103.2,
+   "end": 1107.48,
    "text": "Against the bar! He gets it back, he shoots, it is blocked on the line!",
    "caption": "Against the bar! He gets it back, he shoots, it is blocked on the line!",
    "basis": "sourced"
   },
   {
-   "id": "l211",
+   "id": "l207",
    "voice": "second",
-   "start": 1108.05,
-   "end": 1113.48,
+   "start": 1107.83,
+   "end": 1113.25,
    "text": "He used to be captain here, in the other shirt. It would have been a very quiet celebration.",
    "caption": "He used to be captain here, in the other shirt. It would have been a very quiet celebration.",
    "basis": "opinion"
   },
   {
-   "id": "l212",
+   "id": "l208",
    "voice": "main",
-   "start": 1114.75,
-   "end": 1117.77,
+   "start": 1114.24,
+   "end": 1117.27,
    "text": "Lamela finds Son, from a tight angle on the left!",
    "caption": "Lamela finds Son, from a tight angle on the left!",
    "basis": "sourced"
   },
   {
-   "id": "l213",
+   "id": "l209",
    "voice": "main",
-   "start": 1118.12,
-   "end": 1121.37,
+   "start": 1117.62,
+   "end": 1120.87,
    "text": "Too high. That one is for the people behind the goal.",
    "caption": "Too high. That one is for the people behind the goal.",
    "basis": "sourced"
   },
   {
-   "id": "l214",
+   "id": "l210",
    "voice": "main",
-   "start": 1124.15,
-   "end": 1127.4,
-   "text": "And Ajax do come. Llorente turns away from all of it.",
-   "caption": "And Ajax do come. Llorente turns away from all of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l215",
-   "voice": "main",
-   "start": 1127.7,
-   "end": 1130.49,
-   "text": "Back to Sissoko, and he tries the other side.",
-   "caption": "Back to Sissoko, and he tries the other side.",
+   "start": 1123.69,
+   "end": 1127.45,
+   "text": "It comes to Van de Beek, number six, and he has a man to beat.",
+   "caption": "It comes to Van de Beek, number six, and he has a man to beat.",
    "basis": "simulated",
-   "skill": "pass_short"
+   "skill": "first_touch"
   },
   {
-   "id": "l216",
+   "id": "l211",
    "voice": "main",
-   "start": 1130.79,
-   "end": 1134.95,
-   "text": "Lucas slips just as he goes to cross it, and Ajax are out of trouble.",
-   "caption": "Lucas slips just as he goes to cross it, and Ajax are out of trouble.",
-   "basis": "simulated"
+   "start": 1127.75,
+   "end": 1130.44,
+   "text": "Tottenham win it, and now it is their turn.",
+   "caption": "Tottenham win it, and now it is their turn.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
   },
   {
-   "id": "l217",
+   "id": "l212",
+   "voice": "second",
+   "start": 1130.74,
+   "end": 1133.71,
+   "text": "Tottenham have stopped passing and started praying.",
+   "caption": "Tottenham have stopped passing and started praying.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l213",
    "voice": "main",
-   "start": 1137.91,
-   "end": 1141.05,
+   "start": 1137.68,
+   "end": 1140.82,
    "text": "Fresh legs for Ajax. Magallan replaces Van de Beek.",
    "caption": "Fresh legs for Ajax. Magallan replaces Van de Beek.",
    "basis": "sourced"
   },
   {
-   "id": "l218",
+   "id": "l214",
+   "voice": "second",
+   "start": 1144.53,
+   "end": 1147.21,
+   "text": "Get it into Lucas, and get people around him.",
+   "caption": "Get it into Lucas, and get people around him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l215",
+   "voice": "second",
+   "start": 1148.98,
+   "end": 1151.56,
+   "text": "Every clearance is worth a goal to Ajax now.",
+   "caption": "Every clearance is worth a goal to Ajax now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l216",
+   "voice": "second",
+   "start": 1153.75,
+   "end": 1157.7,
+   "text": "Lucas has his goal, and he is playing like a man who wants another.",
+   "caption": "Lucas has his goal, and he is playing like a man who wants another.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l217",
    "voice": "main",
-   "start": 1144.77,
-   "end": 1147.8,
-   "text": "A header from Mazraoui, and it drops for Veltman.",
-   "caption": "A header from Mazraoui, and it drops for Veltman.",
+   "start": 1160.18,
+   "end": 1163.72,
+   "text": "Llorente looks over both shoulders before it comes to him.",
+   "caption": "Llorente looks over both shoulders before it comes to him.",
    "basis": "simulated",
-   "skill": "header",
-   "player": "Mazraoui",
-   "team": "AJX"
-  },
-  {
-   "id": "l219",
-   "voice": "main",
-   "start": 1148.1,
-   "end": 1152.31,
-   "text": "Ziyech is moving across the line, left to right, waiting for the pass.",
-   "caption": "Ziyech is moving across the line, left to right, waiting for the pass.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l220",
-   "voice": "main",
-   "start": 1152.61,
-   "end": 1155.81,
-   "text": "He waits too long, and Alderweireld closes the door.",
-   "caption": "He waits too long, and Alderweireld closes the door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l221",
-   "voice": "main",
-   "start": 1157.16,
-   "end": 1160.41,
-   "text": "Alderweireld, number four, on the ball for Tottenham.",
-   "caption": "Alderweireld, number four, on the ball for Tottenham.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l222",
-   "voice": "main",
-   "start": 1160.71,
-   "end": 1164.41,
-   "text": "Lucas goes both ways with his body, and De Ligt has to guess.",
-   "caption": "Lucas goes both ways with his body, and De Ligt has to guess.",
-   "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Lucas",
+   "skill": "scan",
+   "player": "Llorente",
    "team": "TOT"
   },
   {
-   "id": "l223",
+   "id": "l218",
    "voice": "main",
-   "start": 1164.71,
-   "end": 1168.42,
-   "text": "De Ligt reads the one-two and walks through the middle of it.",
-   "caption": "De Ligt reads the one-two and walks through the middle of it.",
+   "start": 1164.02,
+   "end": 1167.38,
+   "text": "It fizzles out, and Tottenham have to come back for it.",
+   "caption": "It fizzles out, and Tottenham have to come back for it.",
    "basis": "simulated"
   },
   {
-   "id": "l224",
+   "id": "l219",
    "voice": "second",
-   "start": 1168.72,
-   "end": 1172.38,
-   "text": "The Ajax fans are looking at their watches more than the pitch.",
-   "caption": "The Ajax fans are looking at their watches more than the pitch.",
+   "start": 1167.68,
+   "end": 1171.11,
+   "text": "Ajax are counting seconds, Tottenham are counting chances.",
+   "caption": "Ajax are counting seconds, Tottenham are counting chances.",
    "basis": "opinion"
   },
   {
-   "id": "l225",
+   "id": "l220",
    "voice": "second",
-   "start": 1174.57,
-   "end": 1178.86,
-   "text": "Sinkgraven is playing on the shoulder of Lamela. Any slip, and he is in.",
-   "caption": "Sinkgraven is playing on the shoulder of Lamela. Any slip, and he is in.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l226",
-   "voice": "main",
-   "start": 1182.17,
-   "end": 1185.08,
-   "text": "Sinkgraven sends Ziyech away! He can finish it!",
-   "caption": "Sinkgraven sends Ziyech away! He can finish it!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l227",
-   "voice": "main",
-   "start": 1185.43,
-   "end": 1189.36,
-   "text": "Lloris saves with his legs! He keeps the door open one more time!",
-   "caption": "Lloris saves with his legs! He keeps the door open one more time!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l228",
-   "voice": "main",
-   "start": 1196.18,
-   "end": 1201.08,
-   "text": "Good work by Lucas, and Eriksen has a sight of goal, on the right side of the box!",
-   "caption": "Good work by Lucas, and Eriksen has a sight of goal, on the right side of the box!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l229",
-   "voice": "main",
-   "start": 1201.43,
-   "end": 1203.43,
-   "text": "It hits a body and spins clear.",
-   "caption": "It hits a body and spins clear.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l230",
-   "voice": "second",
-   "start": 1206.98,
-   "end": 1210.01,
-   "text": "Sinkgraven does his best work before the ball comes.",
-   "caption": "Sinkgraven does his best work before the ball comes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l231",
-   "voice": "second",
-   "start": 1211.55,
-   "end": 1213.84,
+   "start": 1174.19,
+   "end": 1176.47,
    "text": "Ajax are in no hurry over anything now.",
    "caption": "Ajax are in no hurry over anything now.",
    "basis": "opinion"
   },
   {
-   "id": "l232",
+   "id": "l221",
    "voice": "main",
-   "start": 1217.75,
-   "end": 1220.15,
+   "start": 1181.94,
+   "end": 1184.85,
+   "text": "Sinkgraven sends Ziyech away! He can finish it!",
+   "caption": "Sinkgraven sends Ziyech away! He can finish it!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l222",
+   "voice": "main",
+   "start": 1185.2,
+   "end": 1189.14,
+   "text": "Lloris saves with his legs! He keeps the door open one more time!",
+   "caption": "Lloris saves with his legs! He keeps the door open one more time!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l223",
+   "voice": "main",
+   "start": 1195.96,
+   "end": 1200.85,
+   "text": "Good work by Lucas, and Eriksen has a sight of goal, on the right side of the box!",
+   "caption": "Good work by Lucas, and Eriksen has a sight of goal, on the right side of the box!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l224",
+   "voice": "main",
+   "start": 1201.2,
+   "end": 1203.21,
+   "text": "It hits a body and spins clear.",
+   "caption": "It hits a body and spins clear.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l225",
+   "voice": "second",
+   "start": 1205.93,
+   "end": 1209.24,
+   "text": "Tottenham need something special, and they need it soon.",
+   "caption": "Tottenham need something special, and they need it soon.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l226",
+   "voice": "second",
+   "start": 1212.21,
+   "end": 1215.47,
+   "text": "Tottenham are putting everything they have into the box.",
+   "caption": "Tottenham are putting everything they have into the box.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l227",
+   "voice": "main",
+   "start": 1217.52,
+   "end": 1219.92,
    "text": "Yellow, for Onana. He shakes his head.",
    "caption": "Yellow, for Onana. He shakes his head.",
    "basis": "sourced"
   },
   {
-   "id": "l233",
+   "id": "l228",
    "voice": "second",
-   "start": 1220.5,
-   "end": 1224.56,
+   "start": 1220.27,
+   "end": 1224.33,
    "text": "He took one second too long over a goal kick. He wanted to steal ten.",
    "caption": "He took one second too long over a goal kick. He wanted to steal ten.",
    "basis": "sourced"
   },
   {
-   "id": "l234",
+   "id": "l229",
    "voice": "main",
-   "start": 1227.1,
-   "end": 1233.08,
+   "start": 1226.88,
+   "end": 1232.85,
    "text": "Sissoko hits it long, one last time. Llorente gets something on it. Alli touches it round the corner!",
    "caption": "Sissoko hits it long, one last time. Llorente gets something on it. Alli touches it round the corner!",
    "basis": "sourced"
   },
   {
-   "id": "l235",
+   "id": "l230",
    "voice": "main",
-   "start": 1233.83,
-   "end": 1238.9,
+   "start": 1233.6,
+   "end": 1238.67,
    "text": "Lucas! It is in! It is in! Three two! In the last second! Lucas has scored all three!",
    "caption": "Lucas! It is in! It is in! Three two! In the last second! Lucas has scored all three!",
    "basis": "sourced"
   },
   {
-   "id": "l236",
+   "id": "l231",
    "voice": "second",
-   "start": 1239.25,
-   "end": 1242.33,
+   "start": 1239.02,
+   "end": 1242.11,
    "text": "I have dropped my papers. I have dropped everything.",
    "caption": "I have dropped my papers. I have dropped everything.",
    "basis": "opinion"
   },
   {
-   "id": "l237",
+   "id": "l232",
    "voice": "main",
-   "start": 1242.68,
-   "end": 1248.49,
+   "start": 1242.46,
+   "end": 1248.26,
    "text": "Lucas, number twenty-seven, in the ninetieth minute plus stoppage time. Ajax two, Tottenham three.",
    "caption": "Lucas, number twenty-seven, in the ninetieth minute plus stoppage time. Ajax two, Tottenham three.",
    "basis": "sourced"
   },
   {
-   "id": "l238",
+   "id": "l233",
    "voice": "second",
-   "start": 1248.84,
-   "end": 1258.72,
+   "start": 1248.61,
+   "end": 1258.49,
    "text": "De Ligt slides, and he is a toe away. Lucas hits it with his left, his weaker foot, all three of them with his weaker foot. He does not hit it hard. He hits it early.",
    "caption": "De Ligt slides, and he is a toe away. Lucas hits it with his left, his weaker foot, all three of them with his weaker foot. He does not hit it hard. He hits it early.",
    "basis": "opinion"
   },
   {
-   "id": "l239",
+   "id": "l234",
    "voice": "main",
-   "start": 1259.07,
-   "end": 1260.73,
+   "start": 1258.84,
+   "end": 1260.5,
    "text": "On aggregate, three each.",
    "caption": "On aggregate, three each.",
    "basis": "sourced"
   },
   {
-   "id": "l240",
+   "id": "l235",
    "voice": "main",
-   "start": 1261.96,
-   "end": 1264.98,
+   "start": 1262.1,
+   "end": 1265.12,
    "text": "He puts the whistle to his mouth. It is finished!",
    "caption": "He puts the whistle to his mouth. It is finished!",
    "basis": "sourced"
   },
   {
-   "id": "l241",
+   "id": "l236",
    "voice": "main",
-   "start": 1265.33,
-   "end": 1272.96,
+   "start": 1265.47,
+   "end": 1273.1,
    "text": "Tottenham are in the final for the first time in their history! Three each over the two matches, and they scored their three here!",
    "caption": "Tottenham are in the final for the first time in their history! Three each over the two matches, and they scored their three here!",
    "basis": "sourced"
   },
   {
-   "id": "l242",
+   "id": "l237",
    "voice": "second",
-   "start": 1273.31,
-   "end": 1279.94,
+   "start": 1273.45,
+   "end": 1280.07,
    "text": "The Ajax players have fallen where they stood. All eleven of them. It looks as if somebody has switched them off.",
    "caption": "The Ajax players have fallen where they stood. All eleven of them. It looks as if somebody has switched them off.",
    "basis": "opinion"
   },
   {
-   "id": "l243",
+   "id": "l238",
    "voice": "main",
-   "start": 1280.29,
-   "end": 1286.55,
+   "start": 1280.42,
+   "end": 1286.68,
    "text": "Pochettino is on his knees, and he is crying. Ninety-five minutes and one second, that is when it went in.",
    "caption": "Pochettino is on his knees, and he is crying. Ninety-five minutes and one second, that is when it went in.",
    "basis": "sourced"
   },
   {
-   "id": "l244",
+   "id": "l239",
    "voice": "main",
-   "start": 1287.7,
-   "end": 1290.84,
+   "start": 1287.83,
+   "end": 1290.97,
    "text": "Goals for Ajax. De Ligt, five. Ziyech, thirty-five.",
    "caption": "Goals for Ajax. De Ligt, five. Ziyech, thirty-five.",
    "basis": "sourced"
   },
   {
-   "id": "l245",
+   "id": "l240",
    "voice": "main",
-   "start": 1291.19,
-   "end": 1294.95,
+   "start": 1291.32,
+   "end": 1295.08,
    "text": "Goals for Tottenham. Lucas, fifty-five, fifty-nine and ninety.",
    "caption": "Goals for Tottenham. Lucas, fifty-five, fifty-nine and ninety.",
    "basis": "sourced"
   },
   {
-   "id": "l246",
+   "id": "l241",
    "voice": "main",
-   "start": 1295.3,
-   "end": 1297.81,
+   "start": 1295.43,
+   "end": 1297.94,
    "text": "The count of cards is five yellow cards.",
    "caption": "The count of cards is five yellow cards.",
    "basis": "sourced"
   },
   {
-   "id": "l247",
+   "id": "l242",
    "voice": "second",
-   "start": 1298.16,
-   "end": 1303.93,
+   "start": 1298.29,
+   "end": 1304.07,
    "text": "Before the match nobody asked about the other man up front. Now nobody will ask about anybody else.",
    "caption": "Before the match nobody asked about the other man up front. Now nobody will ask about anybody else.",
    "basis": "sourced"
   },
   {
-   "id": "l248",
+   "id": "l243",
    "voice": "second",
-   "start": 1304.28,
-   "end": 1312.11,
-   "text": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
+   "start": 1304.42,
+   "end": 1309.9,
+   "text": "Every goal, every booking and every change is on record. The play that links them is our own.",
+   "caption": "Every goal, every booking and every change is on record. The play that links them is our own.",
    "basis": "sourced"
   },
   {
-   "id": "l249",
+   "id": "l244",
    "voice": "main",
-   "start": 1312.46,
-   "end": 1317.01,
-   "text": "That was one great match. We have plenty more. See you at the next kick-off.",
-   "caption": "That was one great match. We have plenty more. See you at the next kick-off.",
+   "start": 1310.25,
+   "end": 1314.98,
+   "text": "Thank you for watching. Choose the next match, and we will bring the stick men.",
+   "caption": "Thank you for watching. Choose the next match, and we will bring the stick men.",
    "basis": "opinion"
   }
  ]

@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 1999,
  "key": "004-bayern-manunited-1999",
- "length_s": 1236.3,
+ "length_s": 1234.3,
  "teams": [
   "Bayern Munich",
   "Man United"
@@ -55,7 +55,7 @@
   {
    "name": "second half",
    "start": 623.83,
-   "end": 1173.27,
+   "end": 1172.97,
    "clock_from": 45,
    "clock_to": 94,
    "warp": [
@@ -102,7 +102,17 @@
    "clock_t": 305.85,
    "type": "chance",
    "minute": "17",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Cole",
+   "helper": "Yorke",
+   "head": false,
+   "foot": "R",
+   "dist": 5.5,
+   "team": "MUN",
+   "words": [
+    "Yorke knocks it down, Cole has a sight of goal, close in!",
+    "Three silver shirts close the door on him! He cannot get it away!"
+   ]
   },
   {
    "t": 325.85,
@@ -115,7 +125,17 @@
    "clock_t": 405.85,
    "type": "save",
    "minute": "27",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Cole",
+   "helper": "Beckham",
+   "head": true,
+   "foot": "R",
+   "act": "head",
+   "team": "MUN",
+   "words": [
+    "Beckham whips it in, Cole is waiting underneath!",
+    "Kahn comes out and punches it away. He punches as if it had insulted his family."
+   ]
   },
   {
    "t": 425.85,
@@ -129,7 +149,15 @@
    "clock_t": 475.85,
    "type": "free kick",
    "minute": "34",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Basler",
+   "head": false,
+   "foot": "R",
+   "team": "BAY",
+   "words": [
+    "Basler again, another free kick, a little further out this time!",
+    "Past the post, but Schmeichel had to run for it."
+   ]
   },
   {
    "t": 495.85,
@@ -142,20 +170,46 @@
    "clock_t": 515.85,
    "type": "chance",
    "minute": "38",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Zickler",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "BAY",
+   "words": [
+    "Zickler, from the edge of the box!",
+    "Just wide!"
+   ]
   },
   {
    "t": 565.85,
    "clock_t": 565.85,
    "type": "save",
    "minute": "43",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Giggs",
+   "helper": "Cole",
+   "head": true,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Cole crosses from the left, Giggs heads it!",
+    "There is nothing on it. Kahn picks it up."
+   ]
   },
   {
    "t": 633.83,
    "clock_t": 633.83,
    "type": "save",
-   "minute": "46"
+   "minute": "46",
+   "player": "Jancker",
+   "head": false,
+   "foot": "R",
+   "team": "BAY",
+   "words": [
+    "Straight from the restart, Jancker turns and shoots!",
+    "Schmeichel is awake! He keeps it out!"
+   ]
   },
   {
    "t": 653.83,
@@ -168,21 +222,50 @@
    "clock_t": 673.83,
    "type": "chance",
    "minute": "50",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Basler",
+   "head": false,
+   "foot": "R",
+   "dist": 30,
+   "team": "BAY",
+   "words": [
+    "Basler looks up, thirty yards out, and he goes for it!",
+    "Wide, and the goalkeeper was a long way out of his house."
+   ]
   },
   {
    "t": 703.83,
    "clock_t": 703.83,
    "type": "chance",
    "minute": "53",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Babbel",
+   "helper": "Basler",
+   "head": true,
+   "foot": "R",
+   "act": "head",
+   "team": "BAY",
+   "words": [
+    "Basler with the cross, Babbel is free in the middle!",
+    "He misses it! He misses the ball completely!"
+   ]
   },
   {
    "t": 733.83,
    "clock_t": 733.83,
    "type": "chance",
    "minute": "56",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Blomqvist",
+   "helper": "Giggs",
+   "head": false,
+   "foot": "R",
+   "dist": 6,
+   "team": "MUN",
+   "words": [
+    "Giggs puts it over, Blomqvist stretches for it, six yards out!",
+    "Over the bar! That is the best chance they have had all night!"
+   ]
   },
   {
    "t": 753.83,
@@ -237,7 +320,7 @@
    "minute": "71"
   },
   {
-   "t": 890.34,
+   "t": 889.77,
    "clock_t": 884.13,
    "type": "substitution",
    "minute": "71",
@@ -257,13 +340,30 @@
    "clock_t": 903.83,
    "type": "chance",
    "minute": "73",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Effenberg",
+   "helper": "Scholl",
+   "head": false,
+   "foot": "R",
+   "team": "BAY",
+   "words": [
+    "Scholl has just come on, and he sets up Effenberg!",
+    "Narrowly wide!"
+   ]
   },
   {
    "t": 923.83,
    "clock_t": 923.83,
    "type": "save",
-   "minute": "75"
+   "minute": "75",
+   "player": "Effenberg",
+   "head": false,
+   "foot": "R",
+   "team": "BAY",
+   "words": [
+    "Effenberg tries it again!",
+    "Schmeichel tips it over the bar! He is keeping them alive on his own!"
+   ]
   },
   {
    "t": 943.83,
@@ -275,7 +375,16 @@
    "t": 963.83,
    "clock_t": 963.83,
    "type": "woodwork",
-   "minute": "79"
+   "minute": "79",
+   "player": "Scholl",
+   "helper": "Basler",
+   "head": false,
+   "foot": "R",
+   "team": "BAY",
+   "words": [
+    "Basler takes it past two men, he rolls it to Scholl! He chips it!",
+    "It hits the post! It comes back into the arms of Schmeichel!"
+   ]
   },
   {
    "t": 974.13,
@@ -300,7 +409,7 @@
    "minute": "81"
   },
   {
-   "t": 988.09,
+   "t": 988.56,
    "clock_t": 984.13,
    "type": "substitution",
    "minute": "81",
@@ -316,16 +425,33 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 997.32,
+   "t": 997.35,
    "clock_t": 993.83,
    "type": "save",
-   "minute": "82"
+   "minute": "82",
+   "player": "Solskjaer",
+   "head": true,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Solskjaer has only just come on, and he is up for a header!",
+    "Kahn has to dive for it! That is the closest they have been all night!"
+   ]
   },
   {
    "t": 1013.83,
    "clock_t": 1013.83,
    "type": "woodwork",
-   "minute": "84"
+   "minute": "84",
+   "player": "Jancker",
+   "head": false,
+   "foot": "R",
+   "act": "bicycle",
+   "team": "BAY",
+   "words": [
+    "It drops in the middle, and Jancker goes for it over his own head!",
+    "The crossbar! The crossbar! The whole goal is shaking!"
+   ]
   },
   {
    "t": 1044.13,
@@ -347,13 +473,29 @@
    "t": 1053.83,
    "clock_t": 1053.83,
    "type": "save",
-   "minute": "88"
+   "minute": "88",
+   "player": "Sheringham",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Sheringham hits it on the volley!",
+    "Straight at Kahn."
+   ]
   },
   {
    "t": 1063.83,
    "clock_t": 1063.83,
    "type": "save",
-   "minute": "89"
+   "minute": "89",
+   "player": "Solskjaer",
+   "head": true,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Another one in, and Solskjaer gets his head to it!",
+    "Kahn saves again!"
+   ]
   },
   {
    "t": 1073.83,
@@ -385,7 +527,7 @@
    }
   },
   {
-   "t": 1122.56,
+   "t": 1122.89,
    "clock_t": 1121.83,
    "type": "story",
    "minute": "90+2"
@@ -674,72 +816,72 @@
    "voice": "main",
    "start": 137.09,
    "end": 140.34,
-   "text": "Kahn takes a touch with his feet and picks out Linke.",
-   "caption": "Kahn takes a touch with his feet and picks out Linke.",
+   "text": "Tarnat has Giggs on his heels, and still he keeps it.",
+   "caption": "Tarnat has Giggs on his heels, and still he keeps it.",
    "basis": "simulated"
   },
   {
    "id": "l029",
    "voice": "main",
    "start": 140.64,
-   "end": 143.72,
-   "text": "Jancker turns Johnsen one way, and goes the other.",
-   "caption": "Jancker turns Johnsen one way, and goes the other.",
-   "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Jancker",
-   "team": "BAY"
+   "end": 143.38,
+   "text": "Tarnat carries it at Giggs, straight at him.",
+   "caption": "Tarnat carries it at Giggs, straight at him.",
+   "basis": "simulated"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 144.02,
-   "end": 146.98,
-   "text": "It is a yard behind Zickler, and he has to stop.",
-   "caption": "It is a yard behind Zickler, and he has to stop.",
-   "basis": "simulated"
+   "start": 143.68,
+   "end": 146.47,
+   "text": "Giggs throws a leg at it, and that is enough.",
+   "caption": "Giggs throws a leg at it, and that is enough.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Giggs",
+   "team": "MUN"
   },
   {
    "id": "l031",
    "voice": "second",
-   "start": 147.28,
-   "end": 151.62,
-   "text": "Kahn has been a spectator for a while. That is hard as well, you go cold.",
-   "caption": "Kahn has been a spectator for a while. That is hard as well, you go cold.",
+   "start": 146.77,
+   "end": 150.88,
+   "text": "Bayern Munich go left, right, left, like a man looking for his keys.",
+   "caption": "Bayern Munich go left, right, left, like a man looking for his keys.",
    "basis": "opinion"
   },
   {
    "id": "l032",
    "voice": "main",
-   "start": 152.95,
-   "end": 156.42,
-   "text": "Beckham drops his shoulder, and he is past the first one.",
-   "caption": "Beckham drops his shoulder, and he is past the first one.",
+   "start": 152.2,
+   "end": 155.79,
+   "text": "Man United win the throw, and Stam hurries over to take it.",
+   "caption": "Man United win the throw, and Stam hurries over to take it.",
    "basis": "simulated"
   },
   {
    "id": "l033",
    "voice": "main",
-   "start": 156.72,
-   "end": 159.86,
-   "text": "Man United want it too quickly, and it comes apart.",
-   "caption": "Man United want it too quickly, and it comes apart.",
+   "start": 156.09,
+   "end": 158.55,
+   "text": "Nothing there for Man United this time.",
+   "caption": "Nothing there for Man United this time.",
    "basis": "simulated"
   },
   {
    "id": "l034",
    "voice": "second",
-   "start": 160.16,
-   "end": 164.62,
-   "text": "Schmeichel is talking all the time. A good goalkeeper sees everything first.",
-   "caption": "Schmeichel is talking all the time. A good goalkeeper sees everything first.",
+   "start": 158.85,
+   "end": 162.91,
+   "text": "Giggs plays with both feet, so you never know which way he will turn.",
+   "caption": "Giggs plays with both feet, so you never know which way he will turn.",
    "basis": "opinion"
   },
   {
    "id": "l035",
    "voice": "main",
-   "start": 167.6,
-   "end": 171.76,
+   "start": 165.89,
+   "end": 170.04,
    "text": "A quick exchange, Tarnat and Jancker, and they are out of the corner.",
    "caption": "A quick exchange, Tarnat and Jancker, and they are out of the corner.",
    "basis": "simulated"
@@ -747,28 +889,28 @@
   {
    "id": "l036",
    "voice": "main",
-   "start": 172.06,
-   "end": 175.02,
-   "text": "Stam shows him the line, and that is a dead end.",
-   "caption": "Stam shows him the line, and that is a dead end.",
+   "start": 170.34,
+   "end": 172.23,
+   "text": "Zickler against two. Two win.",
+   "caption": "Zickler against two. Two win.",
    "basis": "simulated"
   },
   {
    "id": "l037",
    "voice": "second",
-   "start": 175.32,
-   "end": 178.18,
-   "text": "Jeremies does not run much. He does not have to.",
-   "caption": "Jeremies does not run much. He does not have to.",
+   "start": 172.53,
+   "end": 176.25,
+   "text": "A good defender makes you do what he wants. Stam is doing that.",
+   "caption": "A good defender makes you do what he wants. Stam is doing that.",
    "basis": "opinion"
   },
   {
    "id": "l038",
    "voice": "second",
-   "start": 180.58,
-   "end": 184.07,
-   "text": "Watch Cole when he does not have it. He never stops moving.",
-   "caption": "Watch Cole when he does not have it. He never stops moving.",
+   "start": 178.65,
+   "end": 182.59,
+   "text": "The space is on the far side. Man United have not looked there yet.",
+   "caption": "The space is on the far side. Man United have not looked there yet.",
    "basis": "opinion"
   },
   {
@@ -819,6 +961,15 @@
   {
    "id": "l044",
    "voice": "second",
+   "start": 220.32,
+   "end": 223.4,
+   "text": "How do you answer that? With the ball, and quickly.",
+   "caption": "How do you answer that? With the ball, and quickly.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l045",
+   "voice": "second",
    "start": 225.55,
    "end": 231.03,
    "text": "United flew here from London on Concorde. I came by train. It was fine. It was a long train.",
@@ -826,154 +977,157 @@
    "basis": "sourced"
   },
   {
-   "id": "l045",
-   "voice": "second",
-   "start": 234.72,
-   "end": 237.8,
-   "text": "How do you answer that? With the ball, and quickly.",
-   "caption": "How do you answer that? With the ball, and quickly.",
-   "basis": "opinion"
-  },
-  {
    "id": "l046",
    "voice": "main",
-   "start": 239.99,
-   "end": 243.41,
-   "text": "Yorke bends his run, and it is a good ball from Beckham.",
-   "caption": "Yorke bends his run, and it is a good ball from Beckham.",
-   "basis": "simulated"
+   "start": 233.94,
+   "end": 237.36,
+   "text": "Beckham waits for the traffic to clear, and off he goes.",
+   "caption": "Beckham waits for the traffic to clear, and off he goes.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Beckham",
+   "team": "MUN"
   },
   {
    "id": "l047",
    "voice": "main",
-   "start": 243.71,
-   "end": 247.19,
-   "text": "It comes to nothing, but you can feel Man United growing.",
-   "caption": "It comes to nothing, but you can feel Man United growing.",
-   "basis": "simulated"
+   "start": 237.66,
+   "end": 240.28,
+   "text": "Beckham plays it round the corner to Cole.",
+   "caption": "Beckham plays it round the corner to Cole.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Beckham",
+   "team": "MUN"
   },
   {
    "id": "l048",
-   "voice": "second",
-   "start": 247.49,
-   "end": 251.09,
-   "text": "Collina has the best view in the ground, and the hardest job.",
-   "caption": "Collina has the best view in the ground, and the hardest job.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 240.58,
+   "end": 243.55,
+   "text": "Kuffour gets there with the outside of his boot.",
+   "caption": "Kuffour gets there with the outside of his boot.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Kuffour",
+   "team": "BAY"
   },
   {
    "id": "l049",
-   "voice": "main",
-   "start": 252.74,
-   "end": 254.97,
-   "text": "Bayern Munich again. Tarnat has it.",
-   "caption": "Bayern Munich again. Tarnat has it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 243.85,
+   "end": 246.31,
+   "text": "Man United have started on the front foot.",
+   "caption": "Man United have started on the front foot.",
+   "basis": "opinion"
   },
   {
    "id": "l050",
    "voice": "main",
-   "start": 255.27,
-   "end": 258.52,
-   "text": "Effenberg plays it early, and Jancker is on his bike.",
-   "caption": "Effenberg plays it early, and Jancker is on his bike.",
+   "start": 248.56,
+   "end": 250.9,
+   "text": "Kuffour to Matthaus, no hurry at all.",
+   "caption": "Kuffour to Matthaus, no hurry at all.",
    "basis": "simulated",
    "skill": "pass_short",
-   "player": "Effenberg",
+   "player": "Kuffour",
    "team": "BAY"
   },
   {
    "id": "l051",
    "voice": "main",
-   "start": 258.82,
-   "end": 261.9,
-   "text": "Johnsen goes up in the air for it, and gets there.",
-   "caption": "Johnsen goes up in the air for it, and gets there.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Johnsen",
-   "team": "MUN"
-  },
-  {
-   "id": "l052",
-   "voice": "main",
-   "start": 264.06,
-   "end": 267.48,
-   "text": "Three passes, four passes, and Man United are moving up.",
-   "caption": "Three passes, four passes, and Man United are moving up.",
+   "start": 251.2,
+   "end": 254.28,
+   "text": "And Johnsen says no thanks, and thumps it upfield.",
+   "caption": "And Johnsen says no thanks, and thumps it upfield.",
    "basis": "simulated"
   },
   {
+   "id": "l052",
+   "voice": "second",
+   "start": 254.58,
+   "end": 258.41,
+   "text": "How do Man United react? The next ten minutes will tell us a lot.",
+   "caption": "How do Man United react? The next ten minutes will tell us a lot.",
+   "basis": "opinion"
+  },
+  {
    "id": "l053",
-   "voice": "main",
-   "start": 267.78,
-   "end": 271.71,
-   "text": "Yorke goes looking for contact and finds only Linke and the turf.",
-   "caption": "Yorke goes looking for contact and finds only Linke and the turf.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Yorke",
-   "team": "MUN"
+   "voice": "second",
+   "start": 260.43,
+   "end": 264.66,
+   "text": "Bayern Munich have the goal, and now they can wait and hit on the break.",
+   "caption": "Bayern Munich have the goal, and now they can wait and hit on the break.",
+   "basis": "opinion"
   },
   {
    "id": "l054",
    "voice": "second",
-   "start": 272.01,
-   "end": 275.61,
-   "text": "Giggs is pointing where he wants it. He is the boss in there.",
-   "caption": "Giggs is pointing where he wants it. He is the boss in there.",
+   "start": 267.24,
+   "end": 269.93,
+   "text": "Johnsen is a good size for this kind of match.",
+   "caption": "Johnsen is a good size for this kind of match.",
    "basis": "opinion"
   },
   {
    "id": "l055",
    "voice": "second",
-   "start": 278.31,
-   "end": 281.16,
-   "text": "Man United are still in this, all the way in it.",
-   "caption": "Man United are still in this, all the way in it.",
+   "start": 272.89,
+   "end": 277.18,
+   "text": "In the seat of Ottmar Hitzfeld, I would be quite pleased with that shape.",
+   "caption": "In the seat of Ottmar Hitzfeld, I would be quite pleased with that shape.",
    "basis": "opinion"
   },
   {
    "id": "l056",
    "voice": "main",
-   "start": 283.75,
-   "end": 286.55,
-   "text": "Cole loses it, and Linke is there to tidy up.",
-   "caption": "Cole loses it, and Linke is there to tidy up.",
+   "start": 279.3,
+   "end": 281.81,
+   "text": "Irwin, on the ball, inside his own half.",
+   "caption": "Irwin, on the ball, inside his own half.",
    "basis": "simulated"
   },
   {
    "id": "l057",
    "voice": "main",
-   "start": 286.85,
-   "end": 290.33,
-   "text": "Head up from Babbel, and there is a runner. It is Basler.",
-   "caption": "Head up from Babbel, and there is a runner. It is Basler.",
-   "basis": "simulated"
+   "start": 282.11,
+   "end": 285.59,
+   "text": "Cole, a drop of the shoulder, and he is by the first man.",
+   "caption": "Cole, a drop of the shoulder, and he is by the first man.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Cole",
+   "team": "MUN"
   },
   {
    "id": "l058",
    "voice": "main",
-   "start": 290.63,
-   "end": 293.19,
-   "text": "That is a good, honest tackle from Irwin.",
-   "caption": "That is a good, honest tackle from Irwin.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Irwin",
-   "team": "MUN"
+   "start": 285.89,
+   "end": 289.19,
+   "text": "Bayern Munich have everybody back. There is no way in.",
+   "caption": "Bayern Munich have everybody back. There is no way in.",
+   "basis": "simulated"
   },
   {
    "id": "l059",
    "voice": "second",
-   "start": 293.49,
-   "end": 297.95,
-   "text": "Camp Nou. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "Camp Nou. If you play here on a day like this, you tell your grandchildren.",
+   "start": 291.93,
+   "end": 294.78,
+   "text": "Man United are still in this, all the way in it.",
+   "caption": "Man United are still in this, all the way in it.",
    "basis": "opinion"
   },
   {
    "id": "l060",
+   "voice": "second",
+   "start": 296.27,
+   "end": 299.82,
+   "text": "Bayern Munich would love a second one, just to sleep better.",
+   "caption": "Bayern Munich would love a second one, just to sleep better.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l061",
    "voice": "main",
    "start": 301.72,
    "end": 305.2,
@@ -982,7 +1136,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l061",
+   "id": "l062",
    "voice": "main",
    "start": 305.55,
    "end": 309.48,
@@ -991,37 +1145,40 @@
    "basis": "sourced"
   },
   {
-   "id": "l062",
-   "voice": "second",
-   "start": 313.26,
-   "end": 316.8,
-   "text": "Bayern Munich would love a second one, just to sleep better.",
-   "caption": "Bayern Munich would love a second one, just to sleep better.",
-   "basis": "opinion"
-  },
-  {
    "id": "l063",
    "voice": "main",
-   "start": 317.1,
-   "end": 319.95,
-   "text": "Butt asks for it on his left, and it is there.",
-   "caption": "Butt asks for it on his left, and it is there.",
+   "start": 313.4,
+   "end": 316.6,
+   "text": "Tarnat hits it long, right across to the other side.",
+   "caption": "Tarnat hits it long, right across to the other side.",
    "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Butt",
-   "team": "MUN"
+   "skill": "pass_long",
+   "player": "Tarnat",
+   "team": "BAY"
   },
   {
    "id": "l064",
    "voice": "main",
-   "start": 320.25,
-   "end": 323.11,
-   "text": "A brave header from Linke, in among the boots.",
-   "caption": "A brave header from Linke, in among the boots.",
-   "basis": "simulated"
+   "start": 316.9,
+   "end": 319.52,
+   "text": "Johnsen slows him down until help arrives.",
+   "caption": "Johnsen slows him down until help arrives.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Johnsen",
+   "team": "MUN"
   },
   {
    "id": "l065",
+   "voice": "second",
+   "start": 319.82,
+   "end": 323.54,
+   "text": "Johnsen is giving Jancker two metres. I would not give him one.",
+   "caption": "Johnsen is giving Jancker two metres. I would not give him one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l066",
    "voice": "main",
    "start": 325.55,
    "end": 331.98,
@@ -1030,149 +1187,158 @@
    "basis": "sourced"
   },
   {
-   "id": "l066",
-   "voice": "main",
-   "start": 335.85,
-   "end": 338.87,
-   "text": "Jeremies calls for it early, and Kuffour listens.",
-   "caption": "Jeremies calls for it early, and Kuffour listens.",
-   "basis": "simulated"
-  },
-  {
    "id": "l067",
    "voice": "main",
-   "start": 339.17,
-   "end": 342.77,
-   "text": "Good covering by Blomqvist. That could have been a problem.",
-   "caption": "Good covering by Blomqvist. That could have been a problem.",
+   "start": 335.71,
+   "end": 339.3,
+   "text": "A poor pass by Bayern Munich, and Blomqvist says thank you.",
+   "caption": "A poor pass by Bayern Munich, and Blomqvist says thank you.",
    "basis": "simulated"
   },
   {
    "id": "l068",
-   "voice": "second",
-   "start": 343.07,
-   "end": 346.15,
-   "text": "Neville against Zickler. I could watch that all day.",
-   "caption": "Neville against Zickler. I could watch that all day.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 339.6,
+   "end": 342.62,
+   "text": "Kuffour turns it back to his goalkeeper, no fuss.",
+   "caption": "Kuffour turns it back to his goalkeeper, no fuss.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Kuffour",
+   "team": "BAY"
   },
   {
    "id": "l069",
-   "voice": "main",
-   "start": 349.13,
-   "end": 350.9,
-   "text": "Stam heads it down to Butt.",
-   "caption": "Stam heads it down to Butt.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Stam",
-   "team": "MUN"
+   "voice": "second",
+   "start": 342.92,
+   "end": 346.98,
+   "text": "You want Yorke running at people, not standing with his back to goal.",
+   "caption": "You want Yorke running at people, not standing with his back to goal.",
+   "basis": "opinion"
   },
   {
    "id": "l070",
    "voice": "main",
-   "start": 351.2,
-   "end": 354.11,
-   "text": "Bayern Munich win it, and now it is their turn.",
-   "caption": "Bayern Munich win it, and now it is their turn.",
+   "start": 348.65,
+   "end": 351.9,
+   "text": "Kahn looks long, thinks again, and gives it to Linke.",
+   "caption": "Kahn looks long, thinks again, and gives it to Linke.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Kahn",
+   "team": "BAY"
+  },
+  {
+   "id": "l071",
+   "voice": "main",
+   "start": 352.2,
+   "end": 354.6,
+   "text": "Zickler backs into Stam, and keeps it.",
+   "caption": "Zickler backs into Stam, and keeps it.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Zickler",
+   "team": "BAY"
+  },
+  {
+   "id": "l072",
+   "voice": "main",
+   "start": 354.9,
+   "end": 357.64,
+   "text": "Man United win it, and now it is their turn.",
+   "caption": "Man United win it, and now it is their turn.",
    "basis": "simulated",
    "skill": "standing_tackle"
   },
   {
-   "id": "l071",
-   "voice": "second",
-   "start": 354.41,
-   "end": 357.61,
-   "text": "Johnsen against Jancker is a proper old-fashioned duel.",
-   "caption": "Johnsen against Jancker is a proper old-fashioned duel.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l072",
-   "voice": "second",
-   "start": 360.4,
-   "end": 364.34,
-   "text": "Bayern Munich are enjoying this. Look at how they ask for the ball.",
-   "caption": "Bayern Munich are enjoying this. Look at how they ask for the ball.",
-   "basis": "opinion"
-  },
-  {
    "id": "l073",
    "voice": "second",
-   "start": 365.8,
-   "end": 368.6,
-   "text": "Man United do not need to panic. There is time.",
-   "caption": "Man United do not need to panic. There is time.",
+   "start": 357.94,
+   "end": 361.14,
+   "text": "Man United are still in this. Very much still in this.",
+   "caption": "Man United are still in this. Very much still in this.",
    "basis": "opinion"
   },
   {
    "id": "l074",
-   "voice": "main",
-   "start": 370.44,
-   "end": 373.13,
-   "text": "Here is Babbel, with time to lift his head.",
-   "caption": "Here is Babbel, with time to lift his head.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 363.55,
+   "end": 367.6,
+   "text": "Man United are chasing it, and when you chase, you leave doors open.",
+   "caption": "Man United are chasing it, and when you chase, you leave doors open.",
+   "basis": "opinion"
   },
   {
    "id": "l075",
    "voice": "main",
-   "start": 373.43,
-   "end": 378.1,
-   "text": "Bayern Munich keep it alive on the edge of the area. Jeremies, still Jeremies.",
-   "caption": "Bayern Munich keep it alive on the edge of the area. Jeremies, still Jeremies.",
+   "start": 367.9,
+   "end": 370.13,
+   "text": "Johnsen nods it down for Blomqvist.",
+   "caption": "Johnsen nods it down for Blomqvist.",
    "basis": "simulated"
   },
   {
    "id": "l076",
    "voice": "main",
-   "start": 378.4,
-   "end": 380.91,
-   "text": "Neville gets up early, and gets it away.",
-   "caption": "Neville gets up early, and gets it away.",
-   "basis": "simulated"
+   "start": 370.43,
+   "end": 373.68,
+   "text": "Effenberg arrives like a train, and he gets the ball.",
+   "caption": "Effenberg arrives like a train, and he gets the ball.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Effenberg",
+   "team": "BAY"
   },
   {
    "id": "l077",
-   "voice": "main",
-   "start": 383.91,
-   "end": 386.81,
-   "text": "Schmeichel bowls it out to Neville, on the run.",
-   "caption": "Schmeichel bowls it out to Neville, on the run.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 375.03,
+   "end": 380.17,
+   "text": "Look at Effenberg before he gets it. Two looks over his shoulder. That is half the job.",
+   "caption": "Look at Effenberg before he gets it. Two looks over his shoulder. That is half the job.",
+   "basis": "opinion"
   },
   {
    "id": "l078",
    "voice": "main",
-   "start": 387.11,
-   "end": 389.8,
-   "text": "Yorke pins Kuffour, and waits for the ball.",
-   "caption": "Yorke pins Kuffour, and waits for the ball.",
+   "start": 381.81,
+   "end": 384.83,
+   "text": "A header from Kuffour, and it drops for Jeremies.",
+   "caption": "A header from Kuffour, and it drops for Jeremies.",
    "basis": "simulated",
-   "skill": "shield",
-   "player": "Yorke",
-   "team": "MUN"
+   "skill": "header",
+   "player": "Kuffour",
+   "team": "BAY"
   },
   {
    "id": "l079",
    "voice": "main",
-   "start": 390.1,
-   "end": 393.8,
-   "text": "Kuffour reads the one-two and walks through the middle of it.",
-   "caption": "Kuffour reads the one-two and walks through the middle of it.",
+   "start": 385.13,
+   "end": 388.27,
+   "text": "Zickler drops off the front, and Jeremies sees him.",
+   "caption": "Zickler drops off the front, and Jeremies sees him.",
    "basis": "simulated"
   },
   {
    "id": "l080",
-   "voice": "second",
-   "start": 394.1,
-   "end": 399.41,
-   "text": "Look at the distance between Neville and Giggs. Too big. That is where the trouble starts.",
-   "caption": "Look at the distance between Neville and Giggs. Too big. That is where the trouble starts.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 388.57,
+   "end": 391.99,
+   "text": "Man United are organised again, and the moment has gone.",
+   "caption": "Man United are organised again, and the moment has gone.",
+   "basis": "simulated"
   },
   {
    "id": "l081",
+   "voice": "second",
+   "start": 392.29,
+   "end": 396.4,
+   "text": "Alex Ferguson has set his team up to be patient. You can tell already.",
+   "caption": "Alex Ferguson has set his team up to be patient. You can tell already.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l082",
    "voice": "main",
    "start": 402.23,
    "end": 405.2,
@@ -1181,7 +1347,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l082",
+   "id": "l083",
    "voice": "main",
    "start": 405.55,
    "end": 410.33,
@@ -1190,34 +1356,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l083",
-   "voice": "main",
-   "start": 412.71,
-   "end": 415.68,
-   "text": "Quick feet from Basler, he skips past Blomqvist.",
-   "caption": "Quick feet from Basler, he skips past Blomqvist.",
-   "basis": "simulated"
-  },
-  {
    "id": "l084",
    "voice": "main",
-   "start": 415.98,
-   "end": 420.53,
-   "text": "Basler slips just as he goes to cross it, and Man United are out of trouble.",
-   "caption": "Basler slips just as he goes to cross it, and Man United are out of trouble.",
+   "start": 412.93,
+   "end": 416.41,
+   "text": "There is space behind Matthaus, and Yorke has smelled it.",
+   "caption": "There is space behind Matthaus, and Yorke has smelled it.",
    "basis": "simulated"
   },
   {
    "id": "l085",
-   "voice": "second",
-   "start": 420.83,
-   "end": 424.72,
-   "text": "Basler has tried the outside. I think he will try the inside next.",
-   "caption": "Basler has tried the outside. I think he will try the inside next.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 416.71,
+   "end": 419.56,
+   "text": "Matthaus wins the header, and he wins it well.",
+   "caption": "Matthaus wins the header, and he wins it well.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Matthaus",
+   "team": "BAY"
   },
   {
    "id": "l086",
+   "voice": "second",
+   "start": 419.86,
+   "end": 423.29,
+   "text": "Man United have not lost their heads. That is a good sign.",
+   "caption": "Man United have not lost their heads. That is a good sign.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l087",
    "voice": "second",
    "start": 425.55,
    "end": 429.55,
@@ -1227,94 +1396,88 @@
    "law": "offside_throw"
   },
   {
-   "id": "l087",
+   "id": "l088",
    "voice": "second",
-   "start": 431.92,
-   "end": 435.35,
-   "text": "Man United have not lost their heads. That is a good sign.",
-   "caption": "Man United have not lost their heads. That is a good sign.",
+   "start": 432.41,
+   "end": 436.01,
+   "text": "Basler is playing with a smile. That is bad news for Johnsen.",
+   "caption": "Basler is playing with a smile. That is bad news for Johnsen.",
    "basis": "opinion"
   },
   {
-   "id": "l088",
-   "voice": "main",
-   "start": 437.33,
-   "end": 440.75,
-   "text": "Schmeichel comes to the edge of his area and gathers it.",
-   "caption": "Schmeichel comes to the edge of his area and gathers it.",
-   "basis": "simulated",
-   "skill": "gk_catch_low",
-   "player": "Schmeichel",
-   "team": "MUN"
-  },
-  {
    "id": "l089",
-   "voice": "main",
-   "start": 441.05,
-   "end": 444.53,
-   "text": "There is space behind Matthaus, and Yorke has smelled it.",
-   "caption": "There is space behind Matthaus, and Yorke has smelled it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 437.57,
+   "end": 440.37,
+   "text": "Man United do not need to panic. There is time.",
+   "caption": "Man United do not need to panic. There is time.",
+   "basis": "opinion"
   },
   {
    "id": "l090",
    "voice": "main",
-   "start": 444.83,
-   "end": 447.8,
-   "text": "Matthaus slides, and he takes the ball, cleanly.",
-   "caption": "Matthaus slides, and he takes the ball, cleanly.",
+   "start": 443.27,
+   "end": 446.58,
+   "text": "Beckham loses his footing, and Tarnat is away with it.",
+   "caption": "Beckham loses his footing, and Tarnat is away with it.",
    "basis": "simulated"
   },
   {
    "id": "l091",
-   "voice": "second",
-   "start": 448.1,
-   "end": 450.78,
-   "text": "Cole does his best work before the ball comes.",
-   "caption": "Cole does his best work before the ball comes.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 446.88,
+   "end": 450.18,
+   "text": "Jancker makes the run nobody sees, and Tarnat sees it.",
+   "caption": "Jancker makes the run nobody sees, and Tarnat sees it.",
+   "basis": "simulated"
   },
   {
    "id": "l092",
    "voice": "main",
-   "start": 452.81,
-   "end": 455.55,
-   "text": "Linke drives it along the ground to Jancker.",
-   "caption": "Linke drives it along the ground to Jancker.",
+   "start": 450.48,
+   "end": 454.08,
+   "text": "It fizzles out, and Bayern Munich have to come back for it.",
+   "caption": "It fizzles out, and Bayern Munich have to come back for it.",
    "basis": "simulated"
   },
   {
    "id": "l093",
-   "voice": "main",
-   "start": 455.85,
-   "end": 459.15,
-   "text": "Babbel swings it out to Zickler, and follows his pass.",
-   "caption": "Babbel swings it out to Zickler, and follows his pass.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 455.84,
+   "end": 458.87,
+   "text": "Matthaus has got two jobs there, and only two legs.",
+   "caption": "Matthaus has got two jobs there, and only two legs.",
+   "basis": "opinion"
   },
   {
    "id": "l094",
    "voice": "main",
-   "start": 459.45,
-   "end": 461.23,
-   "text": "Blomqvist picks his pocket.",
-   "caption": "Blomqvist picks his pocket.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Blomqvist",
-   "team": "MUN"
+   "start": 459.17,
+   "end": 460.72,
+   "text": "Butt slows it all down.",
+   "caption": "Butt slows it all down.",
+   "basis": "simulated"
   },
   {
    "id": "l095",
-   "voice": "second",
-   "start": 461.53,
-   "end": 465.7,
-   "text": "You can see Neville counting heads. He wants to know who is behind him.",
-   "caption": "You can see Neville counting heads. He wants to know who is behind him.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 461.02,
+   "end": 463.98,
+   "text": "Matthaus was favourite for that, and he gets it.",
+   "caption": "Matthaus was favourite for that, and he gets it.",
+   "basis": "simulated"
   },
   {
    "id": "l096",
+   "voice": "second",
+   "start": 465.94,
+   "end": 470.22,
+   "text": "The distances are too big. Tarnat and Zickler are in different postcodes.",
+   "caption": "The distances are too big. Tarnat and Zickler are in different postcodes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l097",
    "voice": "main",
    "start": 471.33,
    "end": 475.2,
@@ -1323,7 +1486,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l097",
+   "id": "l098",
    "voice": "main",
    "start": 475.55,
    "end": 478.52,
@@ -1332,31 +1495,22 @@
    "basis": "sourced"
   },
   {
-   "id": "l098",
-   "voice": "main",
-   "start": 483.17,
-   "end": 486.88,
-   "text": "Butt and Beckham, the two of them, passing it round Jeremies.",
-   "caption": "Butt and Beckham, the two of them, passing it round Jeremies.",
-   "basis": "simulated"
-  },
-  {
    "id": "l099",
-   "voice": "main",
-   "start": 487.18,
-   "end": 489.86,
-   "text": "Butt, still Butt, he will not let go of it.",
-   "caption": "Butt, still Butt, he will not let go of it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 481.54,
+   "end": 484.97,
+   "text": "Bayern Munich are playing around the block. Go through it.",
+   "caption": "Bayern Munich are playing around the block. Go through it.",
+   "basis": "opinion"
   },
   {
    "id": "l100",
-   "voice": "main",
-   "start": 490.16,
-   "end": 493.35,
-   "text": "Almost. Jeremies got the very end of his boot to it.",
-   "caption": "Almost. Jeremies got the very end of his boot to it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 486.55,
+   "end": 491.97,
+   "text": "You do not stop Zickler with one man. You slow him down with one man, and stop him with two.",
+   "caption": "You do not stop Zickler with one man. You slow him down with one man, and stop him with two.",
+   "basis": "opinion"
   },
   {
    "id": "l101",
@@ -1370,10 +1524,10 @@
   {
    "id": "l102",
    "voice": "second",
-   "start": 505.79,
-   "end": 509.96,
-   "text": "They are doubling up on Zickler every time he gets it. That is respect.",
-   "caption": "They are doubling up on Zickler every time he gets it. That is respect.",
+   "start": 506.17,
+   "end": 510.06,
+   "text": "Babbel against Blomqvist. Whoever wins that one, wins the middle.",
+   "caption": "Babbel against Blomqvist. Whoever wins that one, wins the middle.",
    "basis": "opinion"
   },
   {
@@ -1406,82 +1560,79 @@
   {
    "id": "l106",
    "voice": "main",
-   "start": 525.22,
-   "end": 526.82,
-   "text": "Tarnat speeds it all up.",
-   "caption": "Tarnat speeds it all up.",
+   "start": 525.17,
+   "end": 528.88,
+   "text": "Bayern Munich with a quick one, Kuffour straight into Babbel.",
+   "caption": "Bayern Munich with a quick one, Kuffour straight into Babbel.",
    "basis": "simulated"
   },
   {
    "id": "l107",
    "voice": "main",
-   "start": 527.12,
-   "end": 529.52,
-   "text": "One-two between Effenberg and Zickler.",
-   "caption": "One-two between Effenberg and Zickler.",
+   "start": 529.18,
+   "end": 531.8,
+   "text": "It is lifted into the channel for Zickler.",
+   "caption": "It is lifted into the channel for Zickler.",
    "basis": "simulated"
   },
   {
    "id": "l108",
    "voice": "main",
-   "start": 529.82,
-   "end": 533.24,
-   "text": "Stam matches him step for step, and wins it on the line.",
-   "caption": "Stam matches him step for step, and wins it on the line.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Stam",
-   "team": "MUN"
+   "start": 532.1,
+   "end": 535.07,
+   "text": "Turned away by Stam, and Man United can breathe.",
+   "caption": "Turned away by Stam, and Man United can breathe.",
+   "basis": "simulated"
   },
   {
    "id": "l109",
    "voice": "second",
-   "start": 535.2,
-   "end": 538.74,
-   "text": "Cole keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Cole keeps drifting inside. That leaves the whole wing open.",
+   "start": 535.37,
+   "end": 539.2,
+   "text": "It is funny, everybody watches the ball. Watch Jeremies instead.",
+   "caption": "It is funny, everybody watches the ball. Watch Jeremies instead.",
    "basis": "opinion"
   },
   {
    "id": "l110",
-   "voice": "second",
-   "start": 541.38,
-   "end": 544.29,
-   "text": "Man United are getting closer together. It helps.",
-   "caption": "Man United are getting closer together. It helps.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l111",
    "voice": "main",
-   "start": 544.59,
-   "end": 548.58,
-   "text": "Man United, patient. Neville to Schmeichel, and out again to Stam.",
-   "caption": "Man United, patient. Neville to Schmeichel, and out again to Stam.",
+   "start": 540.68,
+   "end": 543.02,
+   "text": "A simple ball from Neville into Butt.",
+   "caption": "A simple ball from Neville into Butt.",
    "basis": "simulated",
    "skill": "pass_short",
    "player": "Neville",
    "team": "MUN"
   },
   {
-   "id": "l112",
+   "id": "l111",
    "voice": "main",
-   "start": 548.88,
-   "end": 552.07,
-   "text": "Linke stays on his feet, and that is why he wins it.",
-   "caption": "Linke stays on his feet, and that is why he wins it.",
+   "start": 543.32,
+   "end": 546.74,
+   "text": "Too close to Kuffour, and he does not need asking twice.",
+   "caption": "Too close to Kuffour, and he does not need asking twice.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Linke",
+   "skill": "first_touch",
+   "player": "Kuffour",
    "team": "BAY"
+  },
+  {
+   "id": "l112",
+   "voice": "second",
+   "start": 547.04,
+   "end": 550.69,
+   "text": "Butt saw it. Good players see it. The very good ones play it.",
+   "caption": "Butt saw it. Good players see it. The very good ones play it.",
+   "basis": "opinion"
   },
   {
    "id": "l113",
    "voice": "second",
-   "start": 554.0,
-   "end": 557.2,
-   "text": "Man United are still in this. Very much still in this.",
-   "caption": "Man United are still in this. Very much still in this.",
+   "start": 553.41,
+   "end": 556.78,
+   "text": "Linke has started passing it forward. That is confidence.",
+   "caption": "Linke has started passing it forward. That is confidence.",
    "basis": "opinion"
   },
   {
@@ -1505,70 +1656,67 @@
   {
    "id": "l116",
    "voice": "main",
-   "start": 570.53,
-   "end": 573.89,
-   "text": "A throw-in to Bayern Munich, taken quickly by Matthaus.",
-   "caption": "A throw-in to Bayern Munich, taken quickly by Matthaus.",
+   "start": 570.41,
+   "end": 574.51,
+   "text": "Effenberg takes it on the half turn, and he is facing the right way.",
+   "caption": "Effenberg takes it on the half turn, and he is facing the right way.",
    "basis": "simulated",
-   "skill": "throw_in",
-   "player": "Matthaus",
+   "skill": "half_turn",
+   "player": "Effenberg",
    "team": "BAY"
   },
   {
    "id": "l117",
    "voice": "main",
-   "start": 574.19,
-   "end": 577.21,
-   "text": "Babbel drives a low one into the feet of Jancker.",
-   "caption": "Babbel drives a low one into the feet of Jancker.",
+   "start": 574.81,
+   "end": 577.09,
+   "text": "Low into Basler, and he has company.",
+   "caption": "Low into Basler, and he has company.",
    "basis": "simulated"
   },
   {
    "id": "l118",
    "voice": "main",
-   "start": 577.51,
-   "end": 580.42,
-   "text": "Beckham throws a leg at it, and that is enough.",
-   "caption": "Beckham throws a leg at it, and that is enough.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Beckham",
-   "team": "MUN"
+   "start": 577.39,
+   "end": 580.3,
+   "text": "Man United mop it up, and Neville walks it out.",
+   "caption": "Man United mop it up, and Neville walks it out.",
+   "basis": "simulated"
   },
   {
    "id": "l119",
    "voice": "second",
-   "start": 580.72,
-   "end": 583.87,
-   "text": "Babbel has been the quickest thinker out there so far.",
-   "caption": "Babbel has been the quickest thinker out there so far.",
+   "start": 580.6,
+   "end": 584.43,
+   "text": "Effenberg is pointing where he wants it. He is the boss in there.",
+   "caption": "Effenberg is pointing where he wants it. He is the boss in there.",
    "basis": "opinion"
   },
   {
    "id": "l120",
-   "voice": "second",
-   "start": 586.73,
-   "end": 590.22,
-   "text": "Leave Giggs alone for one second and he will find something.",
-   "caption": "Leave Giggs alone for one second and he will find something.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 587.42,
+   "end": 591.24,
+   "text": "Blomqvist comes between the two centre backs to start this one.",
+   "caption": "Blomqvist comes between the two centre backs to start this one.",
+   "basis": "simulated"
   },
   {
    "id": "l121",
-   "voice": "second",
-   "start": 592.91,
-   "end": 596.86,
-   "text": "Linke would rather be anywhere else than one against one with Yorke.",
-   "caption": "Linke would rather be anywhere else than one against one with Yorke.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 591.54,
+   "end": 594.73,
+   "text": "Matthaus throws himself across, and the ball is his.",
+   "caption": "Matthaus throws himself across, and the ball is his.",
+   "basis": "simulated"
   },
   {
    "id": "l122",
    "voice": "second",
-   "start": 598.29,
-   "end": 602.06,
-   "text": "A match like this one, Collina needs good legs and a thick skin.",
-   "caption": "A match like this one, Collina needs good legs and a thick skin.",
+   "start": 595.03,
+   "end": 598.8,
+   "text": "Blomqvist is the metronome. Take him away, and the music stops.",
+   "caption": "Blomqvist is the metronome. Take him away, and the music stops.",
    "basis": "opinion"
   },
   {
@@ -1627,39 +1775,24 @@
   },
   {
    "id": "l129",
-   "voice": "main",
-   "start": 638.75,
-   "end": 642.12,
-   "text": "Schmeichel sweeps it up with his feet, and finds Irwin.",
-   "caption": "Schmeichel sweeps it up with his feet, and finds Irwin.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Schmeichel",
-   "team": "MUN"
+   "voice": "second",
+   "start": 639.06,
+   "end": 642.6,
+   "text": "Leave Babbel alone for one second and he will find something.",
+   "caption": "Leave Babbel alone for one second and he will find something.",
+   "basis": "opinion"
   },
   {
    "id": "l130",
-   "voice": "main",
-   "start": 642.42,
-   "end": 645.95,
-   "text": "Beckham bends one round the corner, into the path of Cole.",
-   "caption": "Beckham bends one round the corner, into the path of Cole.",
-   "basis": "simulated",
-   "skill": "pass_outside",
-   "player": "Beckham",
-   "team": "MUN"
+   "voice": "second",
+   "start": 645.37,
+   "end": 649.25,
+   "text": "Butt and Tarnat have run past each other about a hundred times now.",
+   "caption": "Butt and Tarnat have run past each other about a hundred times now.",
+   "basis": "opinion"
   },
   {
    "id": "l131",
-   "voice": "main",
-   "start": 646.25,
-   "end": 649.22,
-   "text": "It bounces up off his shin, and Tarnat is on it.",
-   "caption": "It bounces up off his shin, and Tarnat is on it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l132",
    "voice": "main",
    "start": 653.53,
    "end": 658.94,
@@ -1668,16 +1801,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l133",
+   "id": "l132",
    "voice": "second",
-   "start": 661.88,
-   "end": 664.85,
-   "text": "Johnsen has got two jobs there, and only two legs.",
-   "caption": "Johnsen has got two jobs there, and only two legs.",
+   "start": 662.41,
+   "end": 667.09,
+   "text": "A goalkeeper works all the time, even now. Kahn moves up when his team move up.",
+   "caption": "A goalkeeper works all the time, even now. Kahn moves up when his team move up.",
    "basis": "opinion"
   },
   {
-   "id": "l134",
+   "id": "l133",
    "voice": "main",
    "start": 669.88,
    "end": 673.18,
@@ -1686,7 +1819,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l135",
+   "id": "l134",
    "voice": "main",
    "start": 673.53,
    "end": 677.01,
@@ -1695,43 +1828,37 @@
    "basis": "sourced"
   },
   {
+   "id": "l135",
+   "voice": "main",
+   "start": 680.61,
+   "end": 684.94,
+   "text": "Jeremies with his back to play. He turns, and he is away from Blomqvist.",
+   "caption": "Jeremies with his back to play. He turns, and he is away from Blomqvist.",
+   "basis": "simulated",
+   "skill": "half_turn",
+   "player": "Blomqvist",
+   "team": "MUN"
+  },
+  {
    "id": "l136",
    "voice": "main",
-   "start": 679.41,
-   "end": 681.92,
-   "text": "Bayern Munich keep coming. Tarnat again.",
-   "caption": "Bayern Munich keep coming. Tarnat again.",
+   "start": 685.24,
+   "end": 689.85,
+   "text": "Basler is on his own in there, and three Man United shirts come away with it.",
+   "caption": "Basler is on his own in there, and three Man United shirts come away with it.",
    "basis": "simulated"
   },
   {
    "id": "l137",
-   "voice": "main",
-   "start": 682.22,
-   "end": 684.0,
-   "text": "Beckham hustles him off it.",
-   "caption": "Beckham hustles him off it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 690.15,
+   "end": 693.75,
+   "text": "Watch Basler when he does not have it. He never stops moving.",
+   "caption": "Watch Basler when he does not have it. He never stops moving.",
+   "basis": "opinion"
   },
   {
    "id": "l138",
-   "voice": "second",
-   "start": 684.3,
-   "end": 689.32,
-   "text": "You see how Zickler looks over his shoulder? He knows where Neville is, all the time.",
-   "caption": "You see how Zickler looks over his shoulder? He knows where Neville is, all the time.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l139",
-   "voice": "second",
-   "start": 692.35,
-   "end": 696.57,
-   "text": "There, see that? Tarnat lets him have the ball and takes away the pass.",
-   "caption": "There, see that? Tarnat lets him have the ball and takes away the pass.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l140",
    "voice": "main",
    "start": 699.99,
    "end": 703.18,
@@ -1740,7 +1867,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l141",
+   "id": "l139",
    "voice": "main",
    "start": 703.53,
    "end": 706.27,
@@ -1749,7 +1876,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l142",
+   "id": "l140",
    "voice": "second",
    "start": 706.62,
    "end": 710.68,
@@ -1758,35 +1885,34 @@
    "basis": "opinion"
   },
   {
+   "id": "l141",
+   "voice": "second",
+   "start": 712.96,
+   "end": 717.53,
+   "text": "Bayern Munich are happy to sit and wait. It takes patience to break that down.",
+   "caption": "Bayern Munich are happy to sit and wait. It takes patience to break that down.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l142",
+   "voice": "main",
+   "start": 717.83,
+   "end": 720.57,
+   "text": "It is with Blomqvist, over on the left side.",
+   "caption": "It is with Blomqvist, over on the left side.",
+   "basis": "simulated"
+  },
+  {
    "id": "l143",
    "voice": "main",
-   "start": 713.82,
-   "end": 716.9,
-   "text": "Man United bring it out on the left, through Stam.",
-   "caption": "Man United bring it out on the left, through Stam.",
+   "start": 720.87,
+   "end": 723.66,
+   "text": "It is a yard behind Cole, and he has to stop.",
+   "caption": "It is a yard behind Cole, and he has to stop.",
    "basis": "simulated"
   },
   {
    "id": "l144",
-   "voice": "main",
-   "start": 717.2,
-   "end": 720.79,
-   "text": "Man United pull them left, and then hit it right, to Yorke.",
-   "caption": "Man United pull them left, and then hit it right, to Yorke.",
-   "basis": "simulated",
-   "skill": "pass_long"
-  },
-  {
-   "id": "l145",
-   "voice": "main",
-   "start": 721.09,
-   "end": 724.11,
-   "text": "Linke throws himself across, and the ball is his.",
-   "caption": "Linke throws himself across, and the ball is his.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l146",
    "voice": "main",
    "start": 729.42,
    "end": 733.18,
@@ -1795,7 +1921,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l147",
+   "id": "l145",
    "voice": "main",
    "start": 733.53,
    "end": 737.3,
@@ -1804,25 +1930,37 @@
    "basis": "sourced"
   },
   {
+   "id": "l146",
+   "voice": "main",
+   "start": 739.74,
+   "end": 743.16,
+   "text": "Bayern Munich bring it out on the left, through Kuffour.",
+   "caption": "Bayern Munich bring it out on the left, through Kuffour.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l147",
+   "voice": "main",
+   "start": 743.46,
+   "end": 746.42,
+   "text": "Irwin goes up in the air for it, and gets there.",
+   "caption": "Irwin goes up in the air for it, and gets there.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Irwin",
+   "team": "MUN"
+  },
+  {
    "id": "l148",
    "voice": "second",
-   "start": 739.98,
-   "end": 744.04,
-   "text": "Bayern Munich can choose when to run now. That is a nice place to be.",
-   "caption": "Bayern Munich can choose when to run now. That is a nice place to be.",
+   "start": 746.72,
+   "end": 751.24,
+   "text": "Irwin is shouting at everybody. He is allowed to, he has not made a mistake.",
+   "caption": "Irwin is shouting at everybody. He is allowed to, he has not made a mistake.",
    "basis": "opinion"
   },
   {
    "id": "l149",
-   "voice": "second",
-   "start": 746.95,
-   "end": 751.06,
-   "text": "Man United have left the back door open a little. Has anybody noticed?",
-   "caption": "Man United have left the back door open a little. Has anybody noticed?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l150",
    "voice": "second",
    "start": 753.53,
    "end": 760.79,
@@ -1831,16 +1969,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l151",
+   "id": "l150",
    "voice": "second",
-   "start": 764.54,
-   "end": 768.48,
-   "text": "Effenberg saw it. Good players see it. The very good ones play it.",
-   "caption": "Effenberg saw it. Good players see it. The very good ones play it.",
+   "start": 765.3,
+   "end": 768.1,
+   "text": "Beckham does not run much. He does not have to.",
+   "caption": "Beckham does not run much. He does not have to.",
    "basis": "opinion"
   },
   {
-   "id": "l152",
+   "id": "l151",
    "voice": "main",
    "start": 773.73,
    "end": 776.36,
@@ -1849,55 +1987,55 @@
    "basis": "sourced"
   },
   {
+   "id": "l152",
+   "voice": "second",
+   "start": 779.4,
+   "end": 782.94,
+   "text": "Yorke and Cole understand each other. You cannot coach that.",
+   "caption": "Yorke and Cole understand each other. You cannot coach that.",
+   "basis": "opinion"
+  },
+  {
    "id": "l153",
-   "voice": "main",
-   "start": 778.89,
-   "end": 782.53,
-   "text": "Babbel comes between the two centre backs to start this one.",
-   "caption": "Babbel comes between the two centre backs to start this one.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 785.44,
+   "end": 789.61,
+   "text": "Bayern Munich win it, and they are gone. That is how quickly it turns.",
+   "caption": "Bayern Munich win it, and they are gone. That is how quickly it turns.",
+   "basis": "opinion"
   },
   {
    "id": "l154",
    "voice": "main",
-   "start": 782.83,
-   "end": 786.48,
-   "text": "Nice idea. Jancker lets it run through his legs for Zickler.",
-   "caption": "Nice idea. Jancker lets it run through his legs for Zickler.",
+   "start": 792.64,
+   "end": 795.84,
+   "text": "Blomqvist is the free man, and Neville has seen him.",
+   "caption": "Blomqvist is the free man, and Neville has seen him.",
    "basis": "simulated"
   },
   {
    "id": "l155",
    "voice": "main",
-   "start": 786.78,
-   "end": 790.03,
-   "text": "It drops to Johnsen, and he puts his foot through it.",
-   "caption": "It drops to Johnsen, and he puts his foot through it.",
+   "start": 796.14,
+   "end": 799.39,
+   "text": "Cole runs at Kuffour, and the noise goes up a little.",
+   "caption": "Cole runs at Kuffour, and the noise goes up a little.",
    "basis": "simulated",
-   "skill": "clearance",
-   "player": "Johnsen",
+   "skill": "change_of_pace",
+   "player": "Cole",
    "team": "MUN"
   },
   {
    "id": "l156",
-   "voice": "second",
-   "start": 790.33,
-   "end": 794.56,
-   "text": "I like how Babbel always knows where he is going before the ball arrives.",
-   "caption": "I like how Babbel always knows where he is going before the ball arrives.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 799.69,
+   "end": 802.37,
+   "text": "Jeremies was there again. He is everywhere.",
+   "caption": "Jeremies was there again. He is everywhere.",
+   "basis": "simulated"
   },
   {
    "id": "l157",
-   "voice": "second",
-   "start": 796.51,
-   "end": 801.77,
-   "text": "They are going to have to go round Bayern Munich, because they are not going through them.",
-   "caption": "They are going to have to go round Bayern Munich, because they are not going through them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l158",
    "voice": "main",
    "start": 803.53,
    "end": 808.09,
@@ -1906,64 +2044,89 @@
    "basis": "sourced"
   },
   {
+   "id": "l158",
+   "voice": "second",
+   "start": 811.07,
+   "end": 814.83,
+   "text": "Jancker needs an early ball. When he waits, they all come back.",
+   "caption": "Jancker needs an early ball. When he waits, they all come back.",
+   "basis": "opinion"
+  },
+  {
    "id": "l159",
    "voice": "main",
-   "start": 812.26,
-   "end": 815.62,
-   "text": "Man United work it out from the left, Irwin to Beckham.",
-   "caption": "Man United work it out from the left, Irwin to Beckham.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Irwin",
-   "team": "MUN"
+   "start": 817.5,
+   "end": 820.52,
+   "text": "Effenberg turns on the ball, that is nicely done.",
+   "caption": "Effenberg turns on the ball, that is nicely done.",
+   "basis": "simulated"
   },
   {
    "id": "l160",
    "voice": "main",
-   "start": 815.92,
-   "end": 818.95,
-   "text": "A clever little pass inside, and Yorke is moving.",
-   "caption": "A clever little pass inside, and Yorke is moving.",
-   "basis": "simulated"
+   "start": 820.82,
+   "end": 823.33,
+   "text": "He finds Zickler, with his back to goal.",
+   "caption": "He finds Zickler, with his back to goal.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l161",
    "voice": "main",
-   "start": 819.25,
-   "end": 821.65,
-   "text": "A slip, a bounce, and Babbel is there.",
-   "caption": "A slip, a bounce, and Babbel is there.",
-   "basis": "simulated"
+   "start": 823.63,
+   "end": 825.41,
+   "text": "Blomqvist picks his pocket.",
+   "caption": "Blomqvist picks his pocket.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Blomqvist",
+   "team": "MUN"
   },
   {
    "id": "l162",
-   "voice": "second",
-   "start": 821.95,
-   "end": 825.77,
-   "text": "Everybody in here has an opinion about Yorke. Including Matthaus.",
-   "caption": "Everybody in here has an opinion about Yorke. Including Matthaus.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 827.82,
+   "end": 830.79,
+   "text": "Collected by Johnsen, just outside his own area.",
+   "caption": "Collected by Johnsen, just outside his own area.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Johnsen",
+   "team": "MUN"
   },
   {
    "id": "l163",
-   "voice": "second",
-   "start": 828.05,
-   "end": 833.25,
-   "text": "Bayern Munich have the scoreline, Man United have the ball. Which would you rather have?",
-   "caption": "Bayern Munich have the scoreline, Man United have the ball. Which would you rather have?",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 831.09,
+   "end": 833.14,
+   "text": "But Linke reads it and steps in.",
+   "caption": "But Linke reads it and steps in.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Linke",
+   "team": "BAY"
   },
   {
    "id": "l164",
    "voice": "second",
-   "start": 834.61,
-   "end": 838.1,
-   "text": "Basler is playing with a smile. That is bad news for Irwin.",
-   "caption": "Basler is playing with a smile. That is bad news for Irwin.",
+   "start": 833.44,
+   "end": 837.1,
+   "text": "Linke is having the kind of night you tell your children about.",
+   "caption": "Linke is having the kind of night you tell your children about.",
    "basis": "opinion"
   },
   {
    "id": "l165",
+   "voice": "second",
+   "start": 838.43,
+   "end": 842.32,
+   "text": "Everybody in here has an opinion about Jancker. Including Neville.",
+   "caption": "Everybody in here has an opinion about Jancker. Including Neville.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l166",
    "voice": "main",
    "start": 843.83,
    "end": 847.82,
@@ -1972,34 +2135,21 @@
    "basis": "sourced"
   },
   {
-   "id": "l166",
-   "voice": "main",
-   "start": 850.89,
-   "end": 853.63,
-   "text": "Matthaus points where he wants Babbel to go.",
-   "caption": "Matthaus points where he wants Babbel to go.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Matthaus",
-   "team": "BAY"
-  },
-  {
    "id": "l167",
-   "voice": "main",
-   "start": 853.93,
-   "end": 857.18,
-   "text": "He looks for Zickler. Zickler has gone the other way.",
-   "caption": "He looks for Zickler. Zickler has gone the other way.",
-   "basis": "simulated",
-   "skill": "scan"
+   "voice": "second",
+   "start": 852.01,
+   "end": 855.15,
+   "text": "Tarnat has been the quickest thinker out there so far.",
+   "caption": "Tarnat has been the quickest thinker out there so far.",
+   "basis": "opinion"
   },
   {
    "id": "l168",
    "voice": "second",
-   "start": 857.48,
-   "end": 860.28,
-   "text": "Matthaus and Linke have hardly put a foot wrong.",
-   "caption": "Matthaus and Linke have hardly put a foot wrong.",
+   "start": 858.21,
+   "end": 861.12,
+   "text": "Kuffour and Matthaus have hardly put a foot wrong.",
+   "caption": "Kuffour and Matthaus have hardly put a foot wrong.",
    "basis": "opinion"
   },
   {
@@ -2014,14 +2164,23 @@
   {
    "id": "l170",
    "voice": "second",
-   "start": 872.71,
-   "end": 877.23,
-   "text": "Yorke is making that defence turn round, and no defender likes to turn round.",
-   "caption": "Yorke is making that defence turn round, and no defender likes to turn round.",
+   "start": 871.53,
+   "end": 874.67,
+   "text": "Matthaus has a lovely left foot, or a very lucky one.",
+   "caption": "Matthaus has a lovely left foot, or a very lucky one.",
    "basis": "opinion"
   },
   {
    "id": "l171",
+   "voice": "second",
+   "start": 876.35,
+   "end": 879.43,
+   "text": "If you let Jeremies turn, you are running backwards.",
+   "caption": "If you let Jeremies turn, you are running backwards.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l172",
    "voice": "main",
    "start": 883.53,
    "end": 889.0,
@@ -2031,16 +2190,16 @@
    "law": "ten_yards"
   },
   {
-   "id": "l172",
+   "id": "l173",
    "voice": "main",
-   "start": 890.54,
-   "end": 894.02,
+   "start": 889.97,
+   "end": 893.44,
    "text": "Bayern Munich make a change. Scholl comes on for Zickler.",
    "caption": "Bayern Munich make a change. Scholl comes on for Zickler.",
    "basis": "sourced"
   },
   {
-   "id": "l173",
+   "id": "l174",
    "voice": "main",
    "start": 900.1,
    "end": 903.18,
@@ -2049,7 +2208,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l174",
+   "id": "l175",
    "voice": "main",
    "start": 903.53,
    "end": 904.57,
@@ -2058,37 +2217,40 @@
    "basis": "sourced"
   },
   {
-   "id": "l175",
-   "voice": "main",
-   "start": 907.74,
-   "end": 909.4,
-   "text": "Giggs floats one forward.",
-   "caption": "Giggs floats one forward.",
-   "basis": "simulated",
-   "skill": "chip_pass",
-   "player": "Giggs",
-   "team": "MUN"
-  },
-  {
    "id": "l176",
    "voice": "main",
-   "start": 909.7,
-   "end": 912.61,
-   "text": "Kuffour was favourite for that, and he gets it.",
-   "caption": "Kuffour was favourite for that, and he gets it.",
-   "basis": "simulated"
+   "start": 907.26,
+   "end": 910.57,
+   "text": "Matthaus steps in front of Yorke and takes it off him.",
+   "caption": "Matthaus steps in front of Yorke and takes it off him.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Matthaus",
+   "team": "BAY"
   },
   {
    "id": "l177",
-   "voice": "second",
-   "start": 912.91,
-   "end": 917.14,
-   "text": "Kuffour has his sleeves up. Nothing is going past him if he can help it.",
-   "caption": "Kuffour has his sleeves up. Nothing is going past him if he can help it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 910.87,
+   "end": 914.69,
+   "text": "Stam waits for Jancker to show him the ball, and then takes it.",
+   "caption": "Stam waits for Jancker to show him the ball, and then takes it.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Stam",
+   "team": "MUN"
   },
   {
    "id": "l178",
+   "voice": "second",
+   "start": 914.99,
+   "end": 918.99,
+   "text": "Bayern Munich are dropping deeper and deeper. That is always a risk.",
+   "caption": "Bayern Munich are dropping deeper and deeper. That is always a risk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l179",
    "voice": "main",
    "start": 921.52,
    "end": 923.18,
@@ -2097,7 +2259,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l179",
+   "id": "l180",
    "voice": "main",
    "start": 923.53,
    "end": 927.69,
@@ -2106,35 +2268,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l180",
-   "voice": "second",
-   "start": 931.48,
-   "end": 934.63,
-   "text": "Man United are running out of time, and they know it.",
-   "caption": "Man United are running out of time, and they know it.",
-   "basis": "opinion"
-  },
-  {
    "id": "l181",
    "voice": "main",
-   "start": 934.93,
-   "end": 937.49,
-   "text": "It is with Babbel, over on the left side.",
-   "caption": "It is with Babbel, over on the left side.",
+   "start": 931.19,
+   "end": 934.61,
+   "text": "It is with Sheringham, wide on the right, near the line.",
+   "caption": "It is with Sheringham, wide on the right, near the line.",
    "basis": "simulated"
   },
   {
    "id": "l182",
    "voice": "main",
-   "start": 937.79,
-   "end": 940.42,
-   "text": "It is one touch too many, and Stam has it.",
-   "caption": "It is one touch too many, and Stam has it.",
-   "basis": "simulated",
-   "skill": "pass_short"
+   "start": 934.91,
+   "end": 937.71,
+   "text": "Yorke tries to turn Matthaus. He nearly does.",
+   "caption": "Yorke tries to turn Matthaus. He nearly does.",
+   "basis": "simulated"
   },
   {
    "id": "l183",
+   "voice": "main",
+   "start": 938.01,
+   "end": 941.32,
+   "text": "It drops to Matthaus, and he puts his foot through it.",
+   "caption": "It drops to Matthaus, and he puts his foot through it.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Matthaus",
+   "team": "BAY"
+  },
+  {
+   "id": "l184",
    "voice": "main",
    "start": 943.53,
    "end": 947.92,
@@ -2143,16 +2307,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l184",
+   "id": "l185",
    "voice": "second",
-   "start": 950.18,
-   "end": 953.5,
-   "text": "Man United are putting everything they have into the box.",
-   "caption": "Man United are putting everything they have into the box.",
+   "start": 951.7,
+   "end": 955.82,
+   "text": "Nice and calm from Kahn. A nervous goalkeeper makes a nervous defence.",
+   "caption": "Nice and calm from Kahn. A nervous goalkeeper makes a nervous defence.",
    "basis": "opinion"
   },
   {
-   "id": "l185",
+   "id": "l186",
    "voice": "main",
    "start": 959.25,
    "end": 963.18,
@@ -2161,7 +2325,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l186",
+   "id": "l187",
    "voice": "main",
    "start": 963.53,
    "end": 967.18,
@@ -2170,7 +2334,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l187",
+   "id": "l188",
    "voice": "second",
    "start": 967.53,
    "end": 971.47,
@@ -2179,7 +2343,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l188",
+   "id": "l189",
    "voice": "main",
    "start": 973.83,
    "end": 977.08,
@@ -2188,7 +2352,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l189",
+   "id": "l190",
    "voice": "second",
    "start": 983.53,
    "end": 987.02,
@@ -2197,34 +2361,34 @@
    "basis": "sourced"
   },
   {
-   "id": "l190",
+   "id": "l191",
    "voice": "main",
-   "start": 988.29,
-   "end": 991.65,
+   "start": 988.76,
+   "end": 992.13,
    "text": "Fresh legs for Man United. Solskjaer comes on for Cole.",
    "caption": "Fresh legs for Man United. Solskjaer comes on for Cole.",
    "basis": "sourced"
   },
   {
-   "id": "l191",
+   "id": "l192",
    "voice": "main",
-   "start": 993.58,
-   "end": 997.17,
+   "start": 993.61,
+   "end": 997.2,
    "text": "Solskjaer has only just come on, and he is up for a header!",
    "caption": "Solskjaer has only just come on, and he is up for a header!",
    "basis": "sourced"
   },
   {
-   "id": "l192",
+   "id": "l193",
    "voice": "main",
-   "start": 997.52,
-   "end": 1001.74,
+   "start": 997.55,
+   "end": 1001.76,
    "text": "Kahn has to dive for it! That is the closest they have been all night!",
    "caption": "Kahn has to dive for it! That is the closest they have been all night!",
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l194",
    "voice": "main",
    "start": 1009.2,
    "end": 1013.18,
@@ -2233,7 +2397,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l194",
+   "id": "l195",
    "voice": "main",
    "start": 1013.53,
    "end": 1016.84,
@@ -2242,7 +2406,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l195",
+   "id": "l196",
    "voice": "second",
    "start": 1017.19,
    "end": 1023.76,
@@ -2251,39 +2415,30 @@
    "basis": "opinion"
   },
   {
-   "id": "l196",
+   "id": "l197",
    "voice": "second",
-   "start": 1026.32,
-   "end": 1030.38,
-   "text": "Man United are chasing it, and when you chase, you leave doors open.",
-   "caption": "Man United are chasing it, and when you chase, you leave doors open.",
+   "start": 1026.75,
+   "end": 1030.23,
+   "text": "Every pass sideways is a few more seconds for Bayern Munich.",
+   "caption": "Every pass sideways is a few more seconds for Bayern Munich.",
    "basis": "opinion"
   },
   {
-   "id": "l197",
-   "voice": "main",
-   "start": 1030.68,
-   "end": 1032.96,
-   "text": "Now Man United build, through Giggs.",
-   "caption": "Now Man United build, through Giggs.",
-   "basis": "simulated"
-  },
-  {
    "id": "l198",
-   "voice": "main",
-   "start": 1033.26,
-   "end": 1036.57,
-   "text": "Bayern Munich have everybody back. There is no way in.",
-   "caption": "Bayern Munich have everybody back. There is no way in.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1032.55,
+   "end": 1035.64,
+   "text": "Every clearance is worth a goal to Bayern Munich now.",
+   "caption": "Every clearance is worth a goal to Bayern Munich now.",
+   "basis": "opinion"
   },
   {
    "id": "l199",
    "voice": "second",
-   "start": 1037.88,
-   "end": 1041.83,
-   "text": "Basler has scored one, and now he wants every ball in the building.",
-   "caption": "Basler has scored one, and now he wants every ball in the building.",
+   "start": 1038.09,
+   "end": 1040.89,
+   "text": "Bayern Munich are in no hurry over anything now.",
+   "caption": "Bayern Munich are in no hurry over anything now.",
    "basis": "opinion"
   },
   {
@@ -2333,6 +2488,15 @@
   },
   {
    "id": "l205",
+   "voice": "second",
+   "start": 1067.26,
+   "end": 1070.91,
+   "text": "Watch the space behind Neville. That is where I would play it.",
+   "caption": "Watch the space behind Neville. That is where I would play it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l206",
    "voice": "main",
    "start": 1073.53,
    "end": 1082.35,
@@ -2341,16 +2505,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l206",
+   "id": "l207",
    "voice": "second",
-   "start": 1086.27,
-   "end": 1090.16,
-   "text": "Bayern Munich will keep it in the corner all night if you let them.",
-   "caption": "Bayern Munich will keep it in the corner all night if you let them.",
+   "start": 1085.67,
+   "end": 1089.67,
+   "text": "Man United have to throw bodies forward. What have they got to lose?",
+   "caption": "Man United have to throw bodies forward. What have they got to lose?",
    "basis": "opinion"
   },
   {
-   "id": "l207",
+   "id": "l208",
    "voice": "main",
    "start": 1093.65,
    "end": 1097.18,
@@ -2359,7 +2523,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l208",
+   "id": "l209",
    "voice": "main",
    "start": 1097.93,
    "end": 1101.07,
@@ -2368,7 +2532,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l209",
+   "id": "l210",
    "voice": "second",
    "start": 1101.42,
    "end": 1107.76,
@@ -2377,7 +2541,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l210",
+   "id": "l211",
    "voice": "main",
    "start": 1108.11,
    "end": 1113.07,
@@ -2386,7 +2550,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l211",
+   "id": "l212",
    "voice": "second",
    "start": 1113.42,
    "end": 1121.7,
@@ -2395,34 +2559,34 @@
    "basis": "opinion"
   },
   {
-   "id": "l212",
+   "id": "l213",
    "voice": "main",
-   "start": 1122.76,
-   "end": 1127.43,
+   "start": 1123.09,
+   "end": 1127.76,
    "text": "They kick off, United win it straight back, and Solskjaer wins another corner!",
    "caption": "They kick off, United win it straight back, and Solskjaer wins another corner!",
    "basis": "sourced"
   },
   {
-   "id": "l213",
+   "id": "l214",
    "voice": "second",
-   "start": 1127.78,
-   "end": 1131.55,
+   "start": 1128.11,
+   "end": 1131.88,
    "text": "Schmeichel stays at home this time. Somebody has shouted at him.",
    "caption": "Schmeichel stays at home this time. Somebody has shouted at him.",
    "basis": "opinion"
   },
   {
-   "id": "l214",
+   "id": "l215",
    "voice": "second",
-   "start": 1135.9,
-   "end": 1139.96,
-   "text": "Bayern Munich have three men round the ball and nobody in front of it.",
-   "caption": "Bayern Munich have three men round the ball and nobody in front of it.",
+   "start": 1134.94,
+   "end": 1138.14,
+   "text": "If somebody has a rabbit in his hat, this is the time.",
+   "caption": "If somebody has a rabbit in his hat, this is the time.",
    "basis": "opinion"
   },
   {
-   "id": "l215",
+   "id": "l216",
    "voice": "main",
    "start": 1142.22,
    "end": 1145.18,
@@ -2431,7 +2595,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l216",
+   "id": "l217",
    "voice": "main",
    "start": 1145.93,
    "end": 1149.87,
@@ -2440,7 +2604,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l217",
+   "id": "l218",
    "voice": "second",
    "start": 1150.22,
    "end": 1155.82,
@@ -2449,7 +2613,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l218",
+   "id": "l219",
    "voice": "main",
    "start": 1156.17,
    "end": 1162.31,
@@ -2458,7 +2622,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l219",
+   "id": "l220",
    "voice": "second",
    "start": 1162.66,
    "end": 1171.46,
@@ -2467,102 +2631,102 @@
    "basis": "opinion"
   },
   {
-   "id": "l220",
+   "id": "l221",
    "voice": "main",
-   "start": 1173.27,
-   "end": 1175.56,
+   "start": 1172.97,
+   "end": 1175.25,
    "text": "No more time. That is the end of it!",
    "caption": "No more time. That is the end of it!",
    "basis": "sourced"
   },
   {
-   "id": "l221",
+   "id": "l222",
    "voice": "main",
-   "start": 1175.91,
-   "end": 1180.29,
+   "start": 1175.6,
+   "end": 1179.99,
    "text": "Manchester United have won the Treble! The league, the cup, and now this!",
    "caption": "Manchester United have won the Treble! The league, the cup, and now this!",
    "basis": "sourced"
   },
   {
-   "id": "l222",
+   "id": "l223",
    "voice": "second",
-   "start": 1180.64,
-   "end": 1186.65,
+   "start": 1180.34,
+   "end": 1186.34,
    "text": "For ninety minutes they were not the better team. For two minutes they were the best team in the world.",
    "caption": "For ninety minutes they were not the better team. For two minutes they were the best team in the world.",
    "basis": "opinion"
   },
   {
-   "id": "l223",
+   "id": "l224",
    "voice": "main",
-   "start": 1187.0,
-   "end": 1193.6,
+   "start": 1186.69,
+   "end": 1193.29,
    "text": "Collina, the referee, is pulling Bayern players up from the grass. Kuffour is hitting the ground with his fists.",
    "caption": "Collina, the referee, is pulling Bayern players up from the grass. Kuffour is hitting the ground with his fists.",
    "basis": "sourced"
   },
   {
-   "id": "l224",
+   "id": "l225",
    "voice": "main",
-   "start": 1193.95,
-   "end": 1202.08,
+   "start": 1193.64,
+   "end": 1201.78,
    "text": "The president of European football took the lift down to hand the cup to Bayern. He came out of the tunnel and saw the wrong people crying.",
    "caption": "The president of European football took the lift down to hand the cup to Bayern. He came out of the tunnel and saw the wrong people crying.",
    "basis": "sourced"
   },
   {
-   "id": "l225",
+   "id": "l226",
    "voice": "main",
-   "start": 1203.23,
-   "end": 1205.74,
+   "start": 1202.93,
+   "end": 1205.44,
    "text": "The goal for Bayern Munich. Basler, six.",
    "caption": "The goal for Bayern Munich. Basler, six.",
    "basis": "sourced"
   },
   {
-   "id": "l226",
+   "id": "l227",
    "voice": "main",
-   "start": 1206.09,
-   "end": 1209.74,
+   "start": 1205.79,
+   "end": 1209.44,
    "text": "Goals for Man United. Sheringham, ninety. Solskjaer, ninety.",
    "caption": "Goals for Man United. Sheringham, ninety. Solskjaer, ninety.",
    "basis": "sourced"
   },
   {
-   "id": "l227",
+   "id": "l228",
    "voice": "main",
-   "start": 1210.09,
-   "end": 1213.74,
+   "start": 1209.79,
+   "end": 1213.44,
    "text": "And the referee goes home with one yellow card in his notes.",
    "caption": "And the referee goes home with one yellow card in his notes.",
    "basis": "sourced"
   },
   {
-   "id": "l228",
+   "id": "l229",
    "voice": "second",
-   "start": 1214.09,
-   "end": 1219.17,
+   "start": 1213.79,
+   "end": 1218.87,
    "text": "The match is over when the whistle goes. Not one second before. Ask anybody in Munich.",
    "caption": "The match is over when the whistle goes. Not one second before. Ask anybody in Munich.",
    "basis": "sourced"
   },
   {
-   "id": "l229",
+   "id": "l230",
    "voice": "second",
-   "start": 1219.52,
-   "end": 1227.35,
-   "text": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
+   "start": 1219.22,
+   "end": 1225.91,
+   "text": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
+   "caption": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
    "basis": "sourced"
   },
   {
-   "id": "l230",
+   "id": "l231",
    "voice": "main",
-   "start": 1227.7,
-   "end": 1233.0,
-   "text": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
-   "caption": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
+   "start": 1226.26,
+   "end": 1230.98,
+   "text": "Thank you for watching. Choose the next match, and we will bring the stick men.",
+   "caption": "Thank you for watching. Choose the next match, and we will bring the stick men.",
    "basis": "opinion"
   }
  ]

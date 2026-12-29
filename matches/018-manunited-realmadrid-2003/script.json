@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 2003,
  "key": "018-manunited-realmadrid-2003",
- "length_s": 1207.3,
+ "length_s": 1208.3,
  "teams": [
   "Man United",
   "Real Madrid"
@@ -82,7 +82,16 @@
    "t": 180.9,
    "clock_t": 180.9,
    "type": "save",
-   "minute": "5"
+   "minute": "5",
+   "player": "Van Nistelrooy",
+   "head": false,
+   "foot": "R",
+   "flank": "left",
+   "team": "MUN",
+   "words": [
+    "Van Nistelrooy cuts in from the left and shoots!",
+    "Casillas turns it away! A good start, that."
+   ]
   },
   {
    "t": 220.9,
@@ -120,7 +129,7 @@
    "minute": "18"
   },
   {
-   "t": 316.18,
+   "t": 316.6,
    "clock_t": 311.1,
    "type": "card",
    "minute": "18",
@@ -134,13 +143,31 @@
    "t": 330.9,
    "clock_t": 330.9,
    "type": "save",
-   "minute": "20"
+   "minute": "20",
+   "player": "Figo",
+   "helper": "Zidane",
+   "head": false,
+   "foot": "R",
+   "team": "RMA",
+   "words": [
+    "Roberto Carlos to Zidane, Zidane to Figo, and Figo mishits it. It is looping!",
+    "Barthez has to climb for it! He tips it over! I think Figo wanted to cross that."
+   ]
   },
   {
    "t": 340.9,
    "clock_t": 340.9,
    "type": "chance",
-   "minute": "21"
+   "minute": "21",
+   "player": "Helguera",
+   "head": true,
+   "foot": "R",
+   "act": "head",
+   "team": "RMA",
+   "words": [
+    "The corner comes in, and Helguera is free!",
+    "Over the bar! He should do better."
+   ]
   },
   {
    "t": 400.9,
@@ -153,7 +180,16 @@
    "t": 450.9,
    "clock_t": 450.9,
    "type": "chance",
-   "minute": "32"
+   "minute": "32",
+   "player": "Zidane",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "RMA",
+   "words": [
+    "Forty passes, I counted them. Then it comes to the edge of the box, and Zidane hits it!",
+    "Wide. United have not touched the ball for more than a minute."
+   ]
   },
   {
    "t": 480.9,
@@ -165,13 +201,30 @@
    "t": 500.9,
    "clock_t": 500.9,
    "type": "chance",
-   "minute": "37"
+   "minute": "37",
+   "player": "Giggs",
+   "head": false,
+   "foot": "R",
+   "dist": 20,
+   "team": "MUN",
+   "words": [
+    "Giggs picks up a loose one, twenty metres, on his wrong foot!",
+    "Just wide!"
+   ]
   },
   {
    "t": 550.9,
    "clock_t": 550.9,
    "type": "save",
-   "minute": "42"
+   "minute": "42",
+   "player": "Solskjaer",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Solskjaer makes a yard, he shoots between the legs of Hierro!",
+    "Casillas saw it late, but he saw it!"
+   ]
   },
   {
    "t": 560.9,
@@ -197,10 +250,19 @@
    }
   },
   {
-   "t": 593.66,
+   "t": 593.49,
    "clock_t": 580.9,
    "type": "save",
-   "minute": "45"
+   "minute": "45",
+   "player": "Van Nistelrooy",
+   "helper": "Solskjaer",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Solskjaer shoots, Casillas pushes it out, Van Nistelrooy hits the second one!",
+    "Casillas again! He was still on his knees!"
+   ]
   },
   {
    "t": 631.33,
@@ -261,7 +323,7 @@
    }
   },
   {
-   "t": 732.85,
+   "t": 733.56,
    "clock_t": 732.33,
    "type": "background",
    "minute": "54"
@@ -270,13 +332,30 @@
    "t": 752.33,
    "clock_t": 752.33,
    "type": "save",
-   "minute": "56"
+   "minute": "56",
+   "player": "Solskjaer",
+   "helper": "Giggs",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Giggs slips Solskjaer in!",
+    "Casillas comes out to meet him, and he wins!"
+   ]
   },
   {
    "t": 762.33,
    "clock_t": 762.33,
    "type": "save",
-   "minute": "57"
+   "minute": "57",
+   "player": "Veron",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Half cleared, and Veron meets it on the volley!",
+    "What a save! Casillas, flying to his left!"
+   ]
   },
   {
    "t": 782.33,
@@ -302,7 +381,7 @@
    }
   },
   {
-   "t": 814.59,
+   "t": 815.12,
    "clock_t": 802.33,
    "type": "background",
    "minute": "61"
@@ -314,7 +393,7 @@
    "minute": "63"
   },
   {
-   "t": 826.0,
+   "t": 826.39,
    "clock_t": 822.63,
    "type": "substitution",
    "minute": "63",
@@ -333,7 +412,17 @@
    "t": 842.33,
    "clock_t": 842.33,
    "type": "woodwork",
-   "minute": "65"
+   "minute": "65",
+   "player": "Van Nistelrooy",
+   "helper": "Solskjaer",
+   "head": false,
+   "foot": "R",
+   "dist": 20,
+   "team": "MUN",
+   "words": [
+    "Solskjaer rolls it to Van Nistelrooy, twenty metres, low!",
+    "Off the post! The outside of the post!"
+   ]
   },
   {
    "t": 866.33,
@@ -342,7 +431,7 @@
    "minute": "67"
   },
   {
-   "t": 881.56,
+   "t": 881.86,
    "clock_t": 866.75,
    "type": "substitution",
    "minute": "67",
@@ -358,10 +447,19 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 890.13,
+   "t": 890.11,
    "clock_t": 880.33,
    "type": "chance",
-   "minute": "68"
+   "minute": "68",
+   "player": "Solskjaer",
+   "helper": "Beckham",
+   "head": true,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Beckham with his first cross, Solskjaer is all alone!",
+    "He heads it wide! Oh, he never misses those!"
+   ]
   },
   {
    "t": 894.63,
@@ -403,13 +501,13 @@
    }
   },
   {
-   "t": 940.61,
+   "t": 941.45,
    "clock_t": 934.33,
    "type": "background",
    "minute": "73"
   },
   {
-   "t": 946.03,
+   "t": 947.5,
    "clock_t": 934.53,
    "type": "card",
    "minute": "73",
@@ -430,7 +528,16 @@
    "t": 984.33,
    "clock_t": 984.33,
    "type": "chance",
-   "minute": "78"
+   "minute": "78",
+   "player": "Portillo",
+   "helper": "Zidane",
+   "head": false,
+   "foot": "R",
+   "team": "RMA",
+   "words": [
+    "Figo with his heel, Zidane with a step over, and he rolls it to Portillo!",
+    "Just wide! He is twenty-one, and he will think about that for a while."
+   ]
   },
   {
    "t": 994.63,
@@ -458,10 +565,19 @@
    "t": 1024.33,
    "clock_t": 1024.33,
    "type": "chance",
-   "minute": "82"
+   "minute": "82",
+   "player": "Van Nistelrooy",
+   "helper": "Neville",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Neville hangs it up, it comes back out, Van Nistelrooy hits it!",
+    "Well over."
+   ]
   },
   {
-   "t": 1026.01,
+   "t": 1026.2,
    "clock_t": 1024.63,
    "type": "substitution",
    "minute": "82",
@@ -500,10 +616,18 @@
    }
   },
   {
-   "t": 1082.28,
+   "t": 1083.0,
    "clock_t": 1068.33,
    "type": "save",
-   "minute": "86"
+   "minute": "86",
+   "player": "Giggs",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Giggs, from a long clearance!",
+    "Straight at Casillas."
+   ]
   },
   {
    "t": 1088.33,
@@ -512,7 +636,7 @@
    "minute": "88"
   },
   {
-   "t": 1092.64,
+   "t": 1092.86,
    "clock_t": 1088.63,
    "type": "substitution",
    "minute": "88",
@@ -807,25 +931,31 @@
    "id": "l029",
    "voice": "main",
    "start": 137.8,
-   "end": 140.6,
-   "text": "Veron turns on the ball, that is nicely done.",
-   "caption": "Veron turns on the ball, that is nicely done.",
-   "basis": "simulated"
+   "end": 141.11,
+   "text": "Ferdinand steps in front of Guti and takes it off him.",
+   "caption": "Ferdinand steps in front of Guti and takes it off him.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Ferdinand",
+   "team": "MUN"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 140.9,
-   "end": 143.81,
-   "text": "It comes off the knee of Giggs, and it is gone.",
-   "caption": "It comes off the knee of Giggs, and it is gone.",
-   "basis": "simulated"
+   "start": 141.41,
+   "end": 144.89,
+   "text": "McManaman has read the whole story, and he takes it away.",
+   "caption": "McManaman has read the whole story, and he takes it away.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "McManaman",
+   "team": "RMA"
   },
   {
    "id": "l031",
    "voice": "second",
-   "start": 144.11,
-   "end": 147.6,
+   "start": 145.19,
+   "end": 148.68,
    "text": "Real Madrid can sit in their chairs and let Man United come.",
    "caption": "Real Madrid can sit in their chairs and let Man United come.",
    "basis": "opinion"
@@ -833,47 +963,44 @@
   {
    "id": "l032",
    "voice": "main",
-   "start": 149.91,
-   "end": 153.73,
-   "text": "Real Madrid pass it in a triangle, Helguera, McManaman, Hierro.",
-   "caption": "Real Madrid pass it in a triangle, Helguera, McManaman, Hierro.",
+   "start": 150.99,
+   "end": 154.18,
+   "text": "Makelele is the free man, and Helguera has seen him.",
+   "caption": "Makelele is the free man, and Helguera has seen him.",
    "basis": "simulated"
   },
   {
    "id": "l033",
    "voice": "main",
-   "start": 154.03,
-   "end": 157.56,
-   "text": "Zidane bends his run, and it is a good ball from Makelele.",
-   "caption": "Zidane bends his run, and it is a good ball from Makelele.",
+   "start": 154.48,
+   "end": 158.59,
+   "text": "Figo drags Ferdinand out of position, and there is a hole there now.",
+   "caption": "Figo drags Ferdinand out of position, and there is a hole there now.",
    "basis": "simulated"
   },
   {
    "id": "l034",
    "voice": "main",
-   "start": 157.86,
-   "end": 161.57,
-   "text": "Ferdinand clears it into the stand. Nobody in his team minds.",
-   "caption": "Ferdinand clears it into the stand. Nobody in his team minds.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Ferdinand",
-   "team": "MUN"
+   "start": 158.89,
+   "end": 160.55,
+   "text": "Zidane cannot keep it in.",
+   "caption": "Zidane cannot keep it in.",
+   "basis": "simulated"
   },
   {
    "id": "l035",
    "voice": "second",
-   "start": 163.33,
-   "end": 166.52,
-   "text": "Giggs wants to test Hierro early. I would do the same.",
-   "caption": "Giggs wants to test Hierro early. I would do the same.",
+   "start": 162.08,
+   "end": 166.76,
+   "text": "Old Trafford. If you play here on a day like this, you tell your grandchildren.",
+   "caption": "Old Trafford. If you play here on a day like this, you tell your grandchildren.",
    "basis": "opinion"
   },
   {
    "id": "l036",
    "voice": "second",
-   "start": 169.47,
-   "end": 173.58,
+   "start": 169.7,
+   "end": 173.82,
    "text": "Real Madrid can take a few more risks now, and that makes them better.",
    "caption": "Real Madrid can take a few more risks now, and that makes them better.",
    "basis": "opinion"
@@ -909,72 +1036,69 @@
    "id": "l040",
    "voice": "main",
    "start": 188.93,
-   "end": 191.33,
-   "text": "Veron looks for the gap. Is there one?",
-   "caption": "Veron looks for the gap. Is there one?",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Veron",
-   "team": "MUN"
+   "end": 192.13,
+   "text": "A dummy from Veron, and Makelele goes the wrong way.",
+   "caption": "A dummy from Veron, and Makelele goes the wrong way.",
+   "basis": "simulated"
   },
   {
    "id": "l041",
    "voice": "main",
-   "start": 191.63,
-   "end": 195.11,
-   "text": "It comes to nothing, but you can feel Man United growing.",
-   "caption": "It comes to nothing, but you can feel Man United growing.",
-   "basis": "simulated"
+   "start": 192.43,
+   "end": 194.65,
+   "text": "And Makelele tracks back to win it.",
+   "caption": "And Makelele tracks back to win it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Makelele",
+   "team": "RMA"
   },
   {
    "id": "l042",
    "voice": "second",
-   "start": 195.41,
-   "end": 199.24,
-   "text": "I would love to hear what Alex Ferguson says to them at the break.",
-   "caption": "I would love to hear what Alex Ferguson says to them at the break.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l043",
-   "voice": "main",
-   "start": 201.57,
-   "end": 204.71,
-   "text": "Helguera goes past Solskjaer as if he is not there.",
-   "caption": "Helguera goes past Solskjaer as if he is not there.",
-   "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Helguera",
-   "team": "RMA"
-  },
-  {
-   "id": "l044",
-   "voice": "main",
-   "start": 205.01,
-   "end": 208.94,
-   "text": "O'Shea waits for Ronaldo to show him the ball, and then takes it.",
-   "caption": "O'Shea waits for Ronaldo to show him the ball, and then takes it.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "O'Shea",
-   "team": "MUN"
-  },
-  {
-   "id": "l045",
-   "voice": "second",
-   "start": 209.24,
-   "end": 212.44,
+   "start": 194.95,
+   "end": 198.15,
    "text": "Man United are still in this. Very much still in this.",
    "caption": "Man United are still in this. Very much still in this.",
    "basis": "opinion"
   },
   {
+   "id": "l043",
+   "voice": "main",
+   "start": 200.48,
+   "end": 203.51,
+   "text": "A header from Salgado, and it drops for Makelele.",
+   "caption": "A header from Salgado, and it drops for Makelele.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Salgado",
+   "team": "RMA"
+  },
+  {
+   "id": "l044",
+   "voice": "main",
+   "start": 203.81,
+   "end": 205.35,
+   "text": "Figo runs out of grass.",
+   "caption": "Figo runs out of grass.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l045",
+   "voice": "second",
+   "start": 205.65,
+   "end": 209.94,
+   "text": "Man United are narrow, very narrow. Figo should have chalk on his boots.",
+   "caption": "Man United are narrow, very narrow. Figo should have chalk on his boots.",
+   "basis": "opinion"
+  },
+  {
    "id": "l046",
    "voice": "second",
-   "start": 214.06,
-   "end": 219.32,
-   "text": "Real Madrid are letting Silvestre have the ball. They have decided he is the one to leave.",
-   "caption": "Real Madrid are letting Silvestre have the ball. They have decided he is the one to leave.",
+   "start": 212.99,
+   "end": 216.54,
+   "text": "Man United need a calm head, and I think it has to be Keane.",
+   "caption": "Man United need a calm head, and I think it has to be Keane.",
    "basis": "opinion"
   },
   {
@@ -989,23 +1113,14 @@
   {
    "id": "l048",
    "voice": "second",
-   "start": 232.9,
-   "end": 237.02,
-   "text": "The distances are too big. Veron and Giggs are in different postcodes.",
-   "caption": "The distances are too big. Veron and Giggs are in different postcodes.",
+   "start": 233.67,
+   "end": 238.07,
+   "text": "When Keane has it, everybody else starts to run. That tells you something.",
+   "caption": "When Keane has it, everybody else starts to run. That tells you something.",
    "basis": "opinion"
   },
   {
    "id": "l049",
-   "voice": "second",
-   "start": 239.46,
-   "end": 242.94,
-   "text": "Man United need a calm head, and I think it has to be Butt.",
-   "caption": "Man United need a calm head, and I think it has to be Butt.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l050",
    "voice": "main",
    "start": 245.24,
    "end": 250.25,
@@ -1014,7 +1129,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l051",
+   "id": "l050",
    "voice": "main",
    "start": 251.0,
    "end": 256.18,
@@ -1023,7 +1138,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l052",
+   "id": "l051",
    "voice": "second",
    "start": 256.53,
    "end": 259.79,
@@ -1032,7 +1147,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l053",
+   "id": "l052",
    "voice": "main",
    "start": 260.14,
    "end": 264.86,
@@ -1041,7 +1156,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l054",
+   "id": "l053",
    "voice": "second",
    "start": 265.21,
    "end": 273.27,
@@ -1050,85 +1165,88 @@
    "basis": "opinion"
   },
   {
-   "id": "l055",
+   "id": "l054",
    "voice": "main",
    "start": 273.62,
-   "end": 277.04,
-   "text": "And on aggregate it is Real Madrid four, Man United one.",
-   "caption": "And on aggregate it is Real Madrid four, Man United one.",
+   "end": 276.53,
+   "text": "On aggregate, Real Madrid four, Man United one.",
+   "caption": "On aggregate, Real Madrid four, Man United one.",
    "basis": "sourced"
+  },
+  {
+   "id": "l055",
+   "voice": "main",
+   "start": 280.32,
+   "end": 283.97,
+   "text": "Butt lets it run across him. Now he can see the whole pitch.",
+   "caption": "Butt lets it run across him. Now he can see the whole pitch.",
+   "basis": "simulated"
   },
   {
    "id": "l056",
    "voice": "main",
-   "start": 279.74,
-   "end": 283.28,
-   "text": "Solskjaer pulls out to the left, and Hierro has to follow.",
-   "caption": "Solskjaer pulls out to the left, and Hierro has to follow.",
-   "basis": "simulated"
+   "start": 284.27,
+   "end": 287.18,
+   "text": "Veron goes past Makelele with a change of pace.",
+   "caption": "Veron goes past Makelele with a change of pace.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Veron",
+   "team": "MUN"
   },
   {
    "id": "l057",
    "voice": "main",
-   "start": 283.58,
-   "end": 285.01,
-   "text": "Hierro heads it away.",
-   "caption": "Hierro heads it away.",
+   "start": 287.48,
+   "end": 291.24,
+   "text": "Real Madrid double up, and Van Nistelrooy has to give it back.",
+   "caption": "Real Madrid double up, and Van Nistelrooy has to give it back.",
    "basis": "simulated",
-   "skill": "header",
-   "player": "Hierro",
-   "team": "RMA"
+   "skill": "pass_short",
+   "player": "Van Nistelrooy",
+   "team": "MUN"
   },
   {
    "id": "l058",
    "voice": "second",
-   "start": 285.31,
-   "end": 289.82,
-   "text": "Veron has had plenty of the ball already. That is a good sign for Man United.",
-   "caption": "Veron has had plenty of the ball already. That is a good sign for Man United.",
+   "start": 293.85,
+   "end": 297.85,
+   "text": "You can hear Vicente del Bosque from here. He wants Helguera higher.",
+   "caption": "You can hear Vicente del Bosque from here. He wants Helguera higher.",
    "basis": "opinion"
   },
   {
    "id": "l059",
-   "voice": "second",
-   "start": 292.21,
-   "end": 296.04,
-   "text": "Good players make time. Makelele has made himself a whole second.",
-   "caption": "Good players make time. Makelele has made himself a whole second.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 300.8,
+   "end": 303.26,
+   "text": "Hierro is allowed to come, so he comes.",
+   "caption": "Hierro is allowed to come, so he comes.",
+   "basis": "simulated"
   },
   {
    "id": "l060",
    "voice": "main",
-   "start": 298.28,
-   "end": 301.99,
-   "text": "Salgado brings it down on his thigh, and looks for McManaman.",
-   "caption": "Salgado brings it down on his thigh, and looks for McManaman.",
+   "start": 303.56,
+   "end": 305.16,
+   "text": "Silvestre heads it away.",
+   "caption": "Silvestre heads it away.",
    "basis": "simulated",
-   "skill": "thigh_control",
-   "player": "Salgado",
-   "team": "RMA"
+   "skill": "header",
+   "player": "Silvestre",
+   "team": "MUN"
   },
   {
    "id": "l061",
-   "voice": "main",
-   "start": 302.29,
-   "end": 304.52,
-   "text": "One pass too many from Real Madrid.",
-   "caption": "One pass too many from Real Madrid.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l062",
    "voice": "second",
-   "start": 304.82,
-   "end": 309.16,
-   "text": "Nice and calm from Casillas. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Casillas. A nervous goalkeeper makes a nervous defence.",
+   "start": 305.46,
+   "end": 309.69,
+   "text": "Zidane is playing on the shoulder of Silvestre. Any slip, and he is in.",
+   "caption": "Zidane is playing on the shoulder of Silvestre. Any slip, and he is in.",
    "basis": "opinion"
   },
   {
-   "id": "l063",
+   "id": "l062",
    "voice": "main",
    "start": 310.6,
    "end": 315.27,
@@ -1137,16 +1255,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l064",
+   "id": "l063",
    "voice": "main",
-   "start": 316.38,
-   "end": 319.69,
+   "start": 316.8,
+   "end": 320.11,
    "text": "Veron is booked. That is a yellow card for Man United.",
    "caption": "Veron is booked. That is a yellow card for Man United.",
    "basis": "sourced"
   },
   {
-   "id": "l065",
+   "id": "l064",
    "voice": "main",
    "start": 325.64,
    "end": 330.25,
@@ -1155,7 +1273,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l066",
+   "id": "l065",
    "voice": "main",
    "start": 330.6,
    "end": 335.38,
@@ -1164,7 +1282,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l067",
+   "id": "l066",
    "voice": "main",
    "start": 337.62,
    "end": 340.25,
@@ -1173,7 +1291,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l068",
+   "id": "l067",
    "voice": "main",
    "start": 340.6,
    "end": 342.77,
@@ -1182,118 +1300,106 @@
    "basis": "sourced"
   },
   {
+   "id": "l068",
+   "voice": "second",
+   "start": 345.62,
+   "end": 350.02,
+   "text": "Vicente del Bosque has set his team up to be patient. You can tell already.",
+   "caption": "Vicente del Bosque has set his team up to be patient. You can tell already.",
+   "basis": "opinion"
+  },
+  {
    "id": "l069",
    "voice": "main",
-   "start": 345.65,
-   "end": 348.16,
-   "text": "Butt picks up the pieces for Man United.",
-   "caption": "Butt picks up the pieces for Man United.",
+   "start": 350.32,
+   "end": 353.45,
+   "text": "Man United bring it out on the left, through Brown.",
+   "caption": "Man United bring it out on the left, through Brown.",
    "basis": "simulated"
   },
   {
    "id": "l070",
    "voice": "main",
-   "start": 348.46,
-   "end": 351.48,
-   "text": "It is lifted into the channel for Van Nistelrooy.",
-   "caption": "It is lifted into the channel for Van Nistelrooy.",
+   "start": 353.75,
+   "end": 356.89,
+   "text": "And that is the end of that. Helguera, up and away.",
+   "caption": "And that is the end of that. Helguera, up and away.",
    "basis": "simulated"
   },
   {
    "id": "l071",
    "voice": "main",
-   "start": 351.78,
-   "end": 354.24,
-   "text": "Nothing there for Man United this time.",
-   "caption": "Nothing there for Man United this time.",
+   "start": 359.84,
+   "end": 362.64,
+   "text": "Makelele picks up the pieces for Real Madrid.",
+   "caption": "Makelele picks up the pieces for Real Madrid.",
    "basis": "simulated"
   },
   {
    "id": "l072",
-   "voice": "second",
-   "start": 354.54,
-   "end": 356.99,
-   "text": "Man United have started on the front foot.",
-   "caption": "Man United have started on the front foot.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 362.94,
+   "end": 365.96,
+   "text": "Guti drops off the front, and McManaman sees him.",
+   "caption": "Guti drops off the front, and McManaman sees him.",
+   "basis": "simulated"
   },
   {
    "id": "l073",
-   "voice": "second",
-   "start": 358.7,
-   "end": 362.53,
-   "text": "Real Madrid are enjoying this. Look at how they ask for the ball.",
-   "caption": "Real Madrid are enjoying this. Look at how they ask for the ball.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 366.26,
+   "end": 369.29,
+   "text": "Almost. Veron got the very end of his boot to it.",
+   "caption": "Almost. Veron got the very end of his boot to it.",
+   "basis": "simulated"
   },
   {
    "id": "l074",
-   "voice": "main",
-   "start": 362.83,
-   "end": 366.53,
-   "text": "Real Madrid count their passes. Salgado, McManaman, Makelele.",
-   "caption": "Real Madrid count their passes. Salgado, McManaman, Makelele.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 369.59,
+   "end": 372.5,
+   "text": "Silvestre plays with his head. It saves his legs.",
+   "caption": "Silvestre plays with his head. It saves his legs.",
+   "basis": "opinion"
   },
   {
    "id": "l075",
-   "voice": "main",
-   "start": 366.83,
-   "end": 369.63,
-   "text": "Ferdinand is strong, and he shepherds it out.",
-   "caption": "Ferdinand is strong, and he shepherds it out.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 374.55,
+   "end": 379.07,
+   "text": "Roberto Carlos has read everything so far. It is like he has seen the script.",
+   "caption": "Roberto Carlos has read everything so far. It is like he has seen the script.",
+   "basis": "opinion"
   },
   {
    "id": "l076",
    "voice": "second",
-   "start": 371.27,
-   "end": 375.33,
-   "text": "Man United are chasing it, and when you chase, you leave doors open.",
-   "caption": "Man United are chasing it, and when you chase, you leave doors open.",
+   "start": 381.03,
+   "end": 386.74,
+   "text": "Man United are passing it well, but they are passing it in front of Real Madrid, not behind them.",
+   "caption": "Man United are passing it well, but they are passing it in front of Real Madrid, not behind them.",
    "basis": "opinion"
   },
   {
    "id": "l077",
-   "voice": "second",
-   "start": 377.68,
-   "end": 380.65,
-   "text": "Man United need the ball, and Real Madrid know it.",
-   "caption": "Man United need the ball, and Real Madrid know it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 387.04,
+   "end": 390.46,
+   "text": "From one side to the other, O'Shea, Brown, and now Butt.",
+   "caption": "From one side to the other, O'Shea, Brown, and now Butt.",
+   "basis": "simulated"
   },
   {
    "id": "l078",
    "voice": "main",
-   "start": 380.95,
-   "end": 383.58,
-   "text": "Here come Man United. Butt leads them out.",
-   "caption": "Here come Man United. Butt leads them out.",
+   "start": 390.76,
+   "end": 395.54,
+   "text": "Solskjaer slips just as he goes to cross it, and Real Madrid are out of trouble.",
+   "caption": "Solskjaer slips just as he goes to cross it, and Real Madrid are out of trouble.",
    "basis": "simulated"
   },
   {
    "id": "l079",
-   "voice": "main",
-   "start": 383.88,
-   "end": 387.52,
-   "text": "And it will not come down for Giggs. Salgado heads it clear.",
-   "caption": "And it will not come down for Giggs. Salgado heads it clear.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Salgado",
-   "team": "RMA"
-  },
-  {
-   "id": "l080",
-   "voice": "second",
-   "start": 388.98,
-   "end": 392.98,
-   "text": "The space is on the far side. Real Madrid have not looked there yet.",
-   "caption": "The space is on the far side. Real Madrid have not looked there yet.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l081",
    "voice": "main",
    "start": 400.6,
    "end": 407.71,
@@ -1303,83 +1409,73 @@
    "law": "indirect"
   },
   {
-   "id": "l082",
+   "id": "l080",
    "voice": "second",
-   "start": 410.72,
-   "end": 414.49,
-   "text": "McManaman is the metronome. Take him away, and the music stops.",
-   "caption": "McManaman is the metronome. Take him away, and the music stops.",
+   "start": 410.33,
+   "end": 414.33,
+   "text": "The space is on the far side. Real Madrid have not looked there yet.",
+   "caption": "The space is on the far side. Real Madrid have not looked there yet.",
    "basis": "opinion"
+  },
+  {
+   "id": "l081",
+   "voice": "main",
+   "start": 414.63,
+   "end": 418.17,
+   "text": "Makelele drops his shoulder, and he is past the first one.",
+   "caption": "Makelele drops his shoulder, and he is past the first one.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l082",
+   "voice": "main",
+   "start": 418.47,
+   "end": 421.09,
+   "text": "O'Shea is strong, and he shepherds it out.",
+   "caption": "O'Shea is strong, and he shepherds it out.",
+   "basis": "simulated"
   },
   {
    "id": "l083",
    "voice": "main",
-   "start": 414.79,
-   "end": 417.65,
-   "text": "Helguera, a few steps forward, and a few more.",
-   "caption": "Helguera, a few steps forward, and a few more.",
+   "start": 423.14,
+   "end": 427.24,
+   "text": "O'Shea has all the time he wants, and all the pitch in front of him.",
+   "caption": "O'Shea has all the time he wants, and all the pitch in front of him.",
    "basis": "simulated"
   },
   {
    "id": "l084",
    "voice": "main",
-   "start": 417.95,
-   "end": 420.8,
-   "text": "Man United close the middle, and that is that.",
-   "caption": "Man United close the middle, and that is that.",
+   "start": 427.54,
+   "end": 429.6,
+   "text": "One-two between Veron and Giggs.",
+   "caption": "One-two between Veron and Giggs.",
    "basis": "simulated"
   },
   {
    "id": "l085",
    "voice": "main",
-   "start": 422.22,
-   "end": 425.86,
-   "text": "Keane takes it off the toes of Veron and turns up the pitch.",
-   "caption": "Keane takes it off the toes of Veron and turns up the pitch.",
+   "start": 429.9,
+   "end": 432.3,
+   "text": "Helguera slides in and takes it clean.",
+   "caption": "Helguera slides in and takes it clean.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Keane",
-   "team": "MUN"
+   "skill": "slide_tackle",
+   "player": "Helguera",
+   "team": "RMA"
   },
   {
    "id": "l086",
-   "voice": "main",
-   "start": 426.16,
-   "end": 429.53,
-   "text": "Solskjaer tries to turn Roberto Carlos. He nearly does.",
-   "caption": "Solskjaer tries to turn Roberto Carlos. He nearly does.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 434.86,
+   "end": 439.32,
+   "text": "O'Shea has Guti in his pocket for the moment. Pockets have holes, mind you.",
+   "caption": "O'Shea has Guti in his pocket for the moment. Pockets have holes, mind you.",
+   "basis": "opinion"
   },
   {
    "id": "l087",
-   "voice": "main",
-   "start": 429.83,
-   "end": 433.02,
-   "text": "It is one touch too many, and Roberto Carlos has it.",
-   "caption": "It is one touch too many, and Roberto Carlos has it.",
-   "basis": "simulated",
-   "skill": "pass_short"
-  },
-  {
-   "id": "l088",
-   "voice": "second",
-   "start": 433.32,
-   "end": 437.32,
-   "text": "You do not envy Collina. Every decision, half the ground disagrees.",
-   "caption": "You do not envy Collina. Every decision, half the ground disagrees.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l089",
-   "voice": "second",
-   "start": 439.96,
-   "end": 443.91,
-   "text": "Real Madrid can choose when to run now. That is a nice place to be.",
-   "caption": "Real Madrid can choose when to run now. That is a nice place to be.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l090",
    "voice": "main",
    "start": 445.07,
    "end": 450.25,
@@ -1388,7 +1484,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l091",
+   "id": "l088",
    "voice": "main",
    "start": 450.6,
    "end": 454.36,
@@ -1397,46 +1493,46 @@
    "basis": "sourced"
   },
   {
-   "id": "l092",
+   "id": "l089",
    "voice": "main",
-   "start": 458.21,
-   "end": 463.45,
-   "text": "Hierro to Casillas, Casillas to Roberto Carlos. They want Man United to come and get it.",
-   "caption": "Hierro to Casillas, Casillas to Roberto Carlos. They want Man United to come and get it.",
+   "start": 458.82,
+   "end": 462.01,
+   "text": "A little chip from Makelele, down the side of Brown.",
+   "caption": "A little chip from Makelele, down the side of Brown.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Hierro",
+   "skill": "chip_pass",
+   "player": "Makelele",
    "team": "RMA"
   },
   {
-   "id": "l093",
+   "id": "l090",
    "voice": "main",
-   "start": 463.75,
-   "end": 466.72,
-   "text": "And Brown says no thanks, and thumps it upfield.",
-   "caption": "And Brown says no thanks, and thumps it upfield.",
+   "start": 462.31,
+   "end": 467.83,
+   "text": "The last pass is too strong, and Casillas has seen the best of that move from a long way off.",
+   "caption": "The last pass is too strong, and Casillas has seen the best of that move from a long way off.",
    "basis": "simulated"
   },
   {
-   "id": "l094",
+   "id": "l091",
    "voice": "second",
-   "start": 467.02,
-   "end": 471.07,
-   "text": "Ronaldo has his goal, and he is playing like a man who wants another.",
-   "caption": "Ronaldo has his goal, and he is playing like a man who wants another.",
+   "start": 468.13,
+   "end": 471.45,
+   "text": "Casillas has nothing to do and everything to think about.",
+   "caption": "Casillas has nothing to do and everything to think about.",
    "basis": "opinion"
   },
   {
-   "id": "l095",
+   "id": "l092",
    "voice": "second",
-   "start": 473.63,
-   "end": 477.75,
-   "text": "Salgado has read everything so far. It is like he has seen the script.",
-   "caption": "Salgado has read everything so far. It is like he has seen the script.",
+   "start": 473.37,
+   "end": 476.68,
+   "text": "Giggs is standing exactly where Hierro does not want him.",
+   "caption": "Giggs is standing exactly where Hierro does not want him.",
    "basis": "opinion"
   },
   {
-   "id": "l096",
+   "id": "l093",
    "voice": "second",
    "start": 480.6,
    "end": 485.46,
@@ -1445,16 +1541,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l097",
+   "id": "l094",
    "voice": "second",
-   "start": 489.05,
-   "end": 492.77,
-   "text": "Hierro is having the kind of night you tell your children about.",
-   "caption": "Hierro is having the kind of night you tell your children about.",
+   "start": 489.69,
+   "end": 494.15,
+   "text": "Van Nistelrooy has not had a clean look at goal yet. He only ever needs one.",
+   "caption": "Van Nistelrooy has not had a clean look at goal yet. He only ever needs one.",
    "basis": "opinion"
   },
   {
-   "id": "l098",
+   "id": "l095",
    "voice": "main",
    "start": 496.55,
    "end": 500.25,
@@ -1463,7 +1559,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l099",
+   "id": "l096",
    "voice": "main",
    "start": 500.6,
    "end": 501.41,
@@ -1472,97 +1568,97 @@
    "basis": "sourced"
   },
   {
+   "id": "l097",
+   "voice": "main",
+   "start": 504.95,
+   "end": 508.54,
+   "text": "Butt takes it off the toes of Veron and turns up the pitch.",
+   "caption": "Butt takes it off the toes of Veron and turns up the pitch.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Butt",
+   "team": "MUN"
+  },
+  {
+   "id": "l098",
+   "voice": "main",
+   "start": 508.84,
+   "end": 512.6,
+   "text": "Solskjaer peels off Helguera, and points to where he wants it.",
+   "caption": "Solskjaer peels off Helguera, and points to where he wants it.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Helguera",
+   "team": "RMA"
+  },
+  {
+   "id": "l099",
+   "voice": "main",
+   "start": 512.9,
+   "end": 515.3,
+   "text": "Makelele slides across and pinches it.",
+   "caption": "Makelele slides across and pinches it.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Makelele",
+   "team": "RMA"
+  },
+  {
    "id": "l100",
-   "voice": "second",
-   "start": 504.77,
-   "end": 508.88,
-   "text": "In the seat of Alex Ferguson, I would want one more man in the middle.",
-   "caption": "In the seat of Alex Ferguson, I would want one more man in the middle.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 516.91,
+   "end": 519.71,
+   "text": "Guti tries to turn Ferdinand. He nearly does.",
+   "caption": "Guti tries to turn Ferdinand. He nearly does.",
+   "basis": "simulated"
   },
   {
    "id": "l101",
    "voice": "main",
-   "start": 510.2,
-   "end": 513.79,
-   "text": "Veron dinks it over McManaman, for Van Nistelrooy to chase.",
-   "caption": "Veron dinks it over McManaman, for Van Nistelrooy to chase.",
+   "start": 520.01,
+   "end": 523.88,
+   "text": "Man United get bodies round it, and it comes out the other side.",
+   "caption": "Man United get bodies round it, and it comes out the other side.",
    "basis": "simulated"
   },
   {
    "id": "l102",
-   "voice": "main",
-   "start": 514.09,
-   "end": 516.83,
-   "text": "McManaman was there again. He is everywhere.",
-   "caption": "McManaman was there again. He is everywhere.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 524.18,
+   "end": 528.52,
+   "text": "When Real Madrid lose it, count how many run back. That is the real test.",
+   "caption": "When Real Madrid lose it, count how many run back. That is the real test.",
+   "basis": "opinion"
   },
   {
    "id": "l103",
    "voice": "second",
-   "start": 517.13,
-   "end": 521.18,
-   "text": "Real Madrid win it, and they are gone. That is how quickly it turns.",
-   "caption": "Real Madrid win it, and they are gone. That is how quickly it turns.",
+   "start": 530.76,
+   "end": 535.05,
+   "text": "They are doubling up on Solskjaer every time he gets it. That is respect.",
+   "caption": "They are doubling up on Solskjaer every time he gets it. That is respect.",
    "basis": "opinion"
   },
   {
    "id": "l104",
    "voice": "main",
-   "start": 524.03,
-   "end": 526.55,
-   "text": "Real Madrid keep coming. Makelele again.",
-   "caption": "Real Madrid keep coming. Makelele again.",
+   "start": 535.35,
+   "end": 537.97,
+   "text": "Here is Keane, with time to lift his head.",
+   "caption": "Here is Keane, with time to lift his head.",
    "basis": "simulated"
   },
   {
    "id": "l105",
    "voice": "main",
-   "start": 526.85,
-   "end": 530.32,
-   "text": "Brown makes himself big, and Real Madrid have to go back.",
-   "caption": "Brown makes himself big, and Real Madrid have to go back.",
+   "start": 538.27,
+   "end": 541.24,
+   "text": "Roberto Carlos leans in, and Giggs goes nowhere.",
+   "caption": "Roberto Carlos leans in, and Giggs goes nowhere.",
    "basis": "simulated"
   },
   {
    "id": "l106",
-   "voice": "second",
-   "start": 530.62,
-   "end": 533.59,
-   "text": "Real Madrid are getting closer together. It helps.",
-   "caption": "Real Madrid are getting closer together. It helps.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l107",
-   "voice": "main",
-   "start": 535.08,
-   "end": 538.45,
-   "text": "Veron has Makelele on his heels, and still he keeps it.",
-   "caption": "Veron has Makelele on his heels, and still he keeps it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 538.75,
-   "end": 541.94,
-   "text": "Real Madrid have everybody back. There is no way in.",
-   "caption": "Real Madrid have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
-   "voice": "second",
-   "start": 542.24,
-   "end": 545.1,
-   "text": "If you let Butt turn, you are running backwards.",
-   "caption": "If you let Butt turn, you are running backwards.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l110",
    "voice": "main",
    "start": 546.55,
    "end": 550.25,
@@ -1571,7 +1667,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l111",
+   "id": "l107",
    "voice": "main",
    "start": 550.6,
    "end": 552.89,
@@ -1580,7 +1676,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l112",
+   "id": "l108",
    "voice": "main",
    "start": 556.26,
    "end": 560.25,
@@ -1589,7 +1685,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l113",
+   "id": "l109",
    "voice": "main",
    "start": 561.0,
    "end": 564.53,
@@ -1598,7 +1694,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l114",
+   "id": "l110",
    "voice": "second",
    "start": 564.88,
    "end": 568.48,
@@ -1607,7 +1703,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l115",
+   "id": "l111",
    "voice": "main",
    "start": 568.83,
    "end": 573.05,
@@ -1616,7 +1712,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l116",
+   "id": "l112",
    "voice": "second",
    "start": 573.4,
    "end": 583.23,
@@ -1625,7 +1721,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l117",
+   "id": "l113",
    "voice": "main",
    "start": 583.58,
    "end": 587.0,
@@ -1634,25 +1730,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l118",
+   "id": "l114",
    "voice": "main",
-   "start": 588.9,
-   "end": 593.51,
+   "start": 588.73,
+   "end": 593.34,
    "text": "Solskjaer shoots, Casillas pushes it out, Van Nistelrooy hits the second one!",
    "caption": "Solskjaer shoots, Casillas pushes it out, Van Nistelrooy hits the second one!",
    "basis": "sourced"
   },
   {
-   "id": "l119",
+   "id": "l115",
    "voice": "main",
-   "start": 593.86,
-   "end": 596.49,
+   "start": 593.69,
+   "end": 596.32,
    "text": "Casillas again! He was still on his knees!",
    "caption": "Casillas again! He was still on his knees!",
    "basis": "sourced"
   },
   {
-   "id": "l120",
+   "id": "l116",
    "voice": "main",
    "start": 600.9,
    "end": 604.78,
@@ -1661,7 +1757,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l121",
+   "id": "l117",
    "voice": "main",
    "start": 605.13,
    "end": 608.32,
@@ -1670,7 +1766,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l122",
+   "id": "l118",
    "voice": "second",
    "start": 608.67,
    "end": 611.81,
@@ -1679,7 +1775,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l123",
+   "id": "l119",
    "voice": "main",
    "start": 612.16,
    "end": 616.94,
@@ -1688,7 +1784,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l124",
+   "id": "l120",
    "voice": "main",
    "start": 618.49,
    "end": 620.38,
@@ -1697,16 +1793,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l125",
+   "id": "l121",
    "voice": "second",
-   "start": 623.13,
-   "end": 626.9,
-   "text": "Ronaldo is playing with a smile. That is bad news for Ferdinand.",
-   "caption": "Ronaldo is playing with a smile. That is bad news for Ferdinand.",
+   "start": 622.99,
+   "end": 626.76,
+   "text": "McManaman is the metronome. Take him away, and the music stops.",
+   "caption": "McManaman is the metronome. Take him away, and the music stops.",
    "basis": "opinion"
   },
   {
-   "id": "l126",
+   "id": "l122",
    "voice": "main",
    "start": 631.03,
    "end": 635.25,
@@ -1715,25 +1811,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l127",
+   "id": "l123",
    "voice": "second",
-   "start": 639.15,
-   "end": 642.75,
-   "text": "Brown is giving Ronaldo two metres. I would not give him one.",
-   "caption": "Brown is giving Ronaldo two metres. I would not give him one.",
+   "start": 638.47,
+   "end": 642.82,
+   "text": "I like how Makelele always knows where he is going before the ball arrives.",
+   "caption": "I like how Makelele always knows where he is going before the ball arrives.",
    "basis": "opinion"
   },
   {
-   "id": "l128",
+   "id": "l124",
    "voice": "second",
-   "start": 645.37,
-   "end": 649.66,
-   "text": "McManaman plays with both feet, so you never know which way he will turn.",
-   "caption": "McManaman plays with both feet, so you never know which way he will turn.",
+   "start": 645.85,
+   "end": 649.39,
+   "text": "Ferdinand has kept Zidane quiet up to now. That is not easy.",
+   "caption": "Ferdinand has kept Zidane quiet up to now. That is not easy.",
    "basis": "opinion"
   },
   {
-   "id": "l129",
+   "id": "l125",
    "voice": "main",
    "start": 651.03,
    "end": 657.12,
@@ -1742,16 +1838,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l130",
-   "voice": "second",
-   "start": 659.58,
-   "end": 663.35,
-   "text": "Man United have left one side open, and I am not sure they know.",
-   "caption": "Man United have left one side open, and I am not sure they know.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l131",
+   "id": "l126",
    "voice": "main",
    "start": 665.27,
    "end": 670.68,
@@ -1760,7 +1847,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l132",
+   "id": "l127",
    "voice": "main",
    "start": 671.43,
    "end": 674.97,
@@ -1769,7 +1856,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l133",
+   "id": "l128",
    "voice": "second",
    "start": 675.32,
    "end": 682.4,
@@ -1778,7 +1865,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l134",
+   "id": "l129",
    "voice": "main",
    "start": 682.75,
    "end": 687.53,
@@ -1787,7 +1874,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l135",
+   "id": "l130",
    "voice": "second",
    "start": 687.88,
    "end": 695.88,
@@ -1796,7 +1883,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l136",
+   "id": "l131",
    "voice": "main",
    "start": 699.44,
    "end": 704.68,
@@ -1805,7 +1892,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l137",
+   "id": "l132",
    "voice": "main",
    "start": 705.43,
    "end": 710.61,
@@ -1814,7 +1901,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l138",
+   "id": "l133",
    "voice": "second",
    "start": 710.96,
    "end": 714.45,
@@ -1823,7 +1910,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l139",
+   "id": "l134",
    "voice": "main",
    "start": 714.8,
    "end": 719.58,
@@ -1832,7 +1919,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l140",
+   "id": "l135",
    "voice": "second",
    "start": 719.93,
    "end": 728.22,
@@ -1841,34 +1928,34 @@
    "basis": "opinion"
   },
   {
-   "id": "l141",
+   "id": "l136",
    "voice": "main",
    "start": 728.57,
-   "end": 732.1,
-   "text": "And on aggregate it is Real Madrid five, Man United three.",
-   "caption": "And on aggregate it is Real Madrid five, Man United three.",
+   "end": 731.87,
+   "text": "Over the two legs, Real Madrid five, Man United three.",
+   "caption": "Over the two legs, Real Madrid five, Man United three.",
    "basis": "sourced"
   },
   {
-   "id": "l142",
+   "id": "l137",
    "voice": "main",
-   "start": 733.05,
-   "end": 739.43,
+   "start": 733.76,
+   "end": 740.14,
    "text": "Zidane scored the goal that won this cup for Madrid last May, in Glasgow, with his left foot, on the volley.",
    "caption": "Zidane scored the goal that won this cup for Madrid last May, in Glasgow, with his left foot, on the volley.",
    "basis": "sourced"
   },
   {
-   "id": "l143",
+   "id": "l138",
    "voice": "second",
-   "start": 742.81,
-   "end": 747.89,
-   "text": "Look at Makelele before he gets it. Two looks over his shoulder. That is half the job.",
-   "caption": "Look at Makelele before he gets it. Two looks over his shoulder. That is half the job.",
+   "start": 743.46,
+   "end": 746.55,
+   "text": "I think Zidane is one good touch away from something.",
+   "caption": "I think Zidane is one good touch away from something.",
    "basis": "opinion"
   },
   {
-   "id": "l144",
+   "id": "l139",
    "voice": "main",
    "start": 750.02,
    "end": 751.68,
@@ -1877,7 +1964,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l145",
+   "id": "l140",
    "voice": "main",
    "start": 752.03,
    "end": 754.77,
@@ -1886,7 +1973,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l146",
+   "id": "l141",
    "voice": "main",
    "start": 758.77,
    "end": 761.68,
@@ -1895,7 +1982,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l147",
+   "id": "l142",
    "voice": "main",
    "start": 762.03,
    "end": 764.66,
@@ -1904,16 +1991,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l148",
+   "id": "l143",
    "voice": "second",
-   "start": 768.48,
-   "end": 772.43,
-   "text": "O'Shea would rather be anywhere else than one against one with Guti.",
-   "caption": "O'Shea would rather be anywhere else than one against one with Guti.",
+   "start": 768.18,
+   "end": 771.1,
+   "text": "McManaman does not run much. He does not have to.",
+   "caption": "McManaman does not run much. He does not have to.",
    "basis": "opinion"
   },
   {
-   "id": "l149",
+   "id": "l144",
    "voice": "main",
    "start": 776.27,
    "end": 781.68,
@@ -1922,7 +2009,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l150",
+   "id": "l145",
    "voice": "main",
    "start": 782.43,
    "end": 787.5,
@@ -1931,7 +2018,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l151",
+   "id": "l146",
    "voice": "second",
    "start": 787.85,
    "end": 793.9,
@@ -1940,7 +2027,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l152",
+   "id": "l147",
    "voice": "main",
    "start": 794.25,
    "end": 799.32,
@@ -1949,7 +2036,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l153",
+   "id": "l148",
    "voice": "second",
    "start": 799.67,
    "end": 810.24,
@@ -1958,25 +2045,25 @@
    "basis": "opinion"
   },
   {
-   "id": "l154",
+   "id": "l149",
    "voice": "main",
    "start": 810.59,
-   "end": 813.84,
-   "text": "Over the two legs, Real Madrid six, Man United three.",
-   "caption": "Over the two legs, Real Madrid six, Man United three.",
+   "end": 813.56,
+   "text": "On aggregate, Real Madrid six, Man United three.",
+   "caption": "On aggregate, Real Madrid six, Man United three.",
    "basis": "sourced"
   },
   {
-   "id": "l155",
+   "id": "l150",
    "voice": "main",
-   "start": 814.79,
-   "end": 818.67,
+   "start": 815.32,
+   "end": 819.19,
    "text": "So this is the sum. United need four goals now, in half an hour.",
    "caption": "So this is the sum. United need four goals now, in half an hour.",
    "basis": "sourced"
   },
   {
-   "id": "l156",
+   "id": "l151",
    "voice": "second",
    "start": 822.03,
    "end": 825.0,
@@ -1985,25 +2072,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l157",
+   "id": "l152",
    "voice": "main",
-   "start": 826.2,
-   "end": 829.45,
+   "start": 826.59,
+   "end": 829.84,
    "text": "Man United make a change. Beckham comes on for Veron.",
    "caption": "Man United make a change. Beckham comes on for Veron.",
    "basis": "sourced"
   },
   {
-   "id": "l158",
-   "voice": "second",
-   "start": 833.05,
-   "end": 837.05,
-   "text": "Ronaldo has scored one, and now he wants every ball in the building.",
-   "caption": "Ronaldo has scored one, and now he wants every ball in the building.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l159",
+   "id": "l153",
    "voice": "main",
    "start": 838.2,
    "end": 841.68,
@@ -2012,7 +2090,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l160",
+   "id": "l154",
    "voice": "main",
    "start": 842.03,
    "end": 844.43,
@@ -2021,46 +2099,43 @@
    "basis": "sourced"
   },
   {
-   "id": "l161",
+   "id": "l155",
    "voice": "main",
-   "start": 847.1,
-   "end": 850.64,
-   "text": "Casillas looks long, thinks again, and gives it to Hierro.",
-   "caption": "Casillas looks long, thinks again, and gives it to Hierro.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Casillas",
-   "team": "RMA"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 850.94,
-   "end": 853.73,
-   "text": "And Real Madrid are three against three here.",
-   "caption": "And Real Madrid are three against three here.",
+   "start": 847.13,
+   "end": 850.09,
+   "text": "McManaman is going to try to do this on his own.",
+   "caption": "McManaman is going to try to do this on his own.",
    "basis": "simulated"
   },
   {
-   "id": "l163",
+   "id": "l156",
    "voice": "main",
-   "start": 854.03,
-   "end": 858.47,
-   "text": "Figo slips just as he goes to cross it, and Man United are out of trouble.",
-   "caption": "Figo slips just as he goes to cross it, and Man United are out of trouble.",
+   "start": 850.39,
+   "end": 853.53,
+   "text": "Keane blocks the pass, and it spins away to nobody.",
+   "caption": "Keane blocks the pass, and it spins away to nobody.",
    "basis": "simulated"
   },
   {
-   "id": "l164",
+   "id": "l157",
    "voice": "second",
-   "start": 858.77,
-   "end": 861.63,
-   "text": "Makelele does not run much. He does not have to.",
-   "caption": "Makelele does not run much. He does not have to.",
+   "start": 853.83,
+   "end": 857.94,
+   "text": "Man United have left the back door open a little. Has anybody noticed?",
+   "caption": "Man United have left the back door open a little. Has anybody noticed?",
    "basis": "opinion"
   },
   {
-   "id": "l165",
+   "id": "l158",
+   "voice": "second",
+   "start": 859.25,
+   "end": 863.48,
+   "text": "McManaman and Beckham have run past each other about a hundred times now.",
+   "caption": "McManaman and Beckham have run past each other about a hundred times now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l159",
    "voice": "main",
    "start": 866.03,
    "end": 874.05,
@@ -2069,7 +2144,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l166",
+   "id": "l160",
    "voice": "second",
    "start": 874.4,
    "end": 880.35,
@@ -2078,52 +2153,52 @@
    "basis": "opinion"
   },
   {
-   "id": "l167",
+   "id": "l161",
    "voice": "main",
-   "start": 881.76,
-   "end": 885.41,
+   "start": 882.06,
+   "end": 885.71,
    "text": "A change for Real Madrid. On comes Solari. Off goes Ronaldo.",
    "caption": "A change for Real Madrid. On comes Solari. Off goes Ronaldo.",
    "basis": "sourced"
   },
   {
-   "id": "l168",
+   "id": "l162",
    "voice": "main",
-   "start": 886.73,
-   "end": 889.98,
+   "start": 886.71,
+   "end": 889.96,
    "text": "Beckham with his first cross, Solskjaer is all alone!",
    "caption": "Beckham with his first cross, Solskjaer is all alone!",
    "basis": "sourced"
   },
   {
-   "id": "l169",
+   "id": "l163",
    "voice": "main",
-   "start": 890.33,
-   "end": 893.07,
+   "start": 890.31,
+   "end": 893.05,
    "text": "He heads it wide! Oh, he never misses those!",
    "caption": "He heads it wide! Oh, he never misses those!",
    "basis": "sourced"
   },
   {
-   "id": "l170",
+   "id": "l164",
    "voice": "main",
-   "start": 894.33,
-   "end": 898.38,
+   "start": 894.63,
+   "end": 898.68,
    "text": "The board goes up for Real Madrid. Portillo comes on for McManaman.",
    "caption": "The board goes up for Real Madrid. Portillo comes on for McManaman.",
    "basis": "sourced"
   },
   {
-   "id": "l171",
+   "id": "l165",
    "voice": "second",
-   "start": 901.71,
-   "end": 906.22,
-   "text": "Give Van Nistelrooy half a yard, and you know what happens. We have seen it.",
-   "caption": "Give Van Nistelrooy half a yard, and you know what happens. We have seen it.",
+   "start": 901.61,
+   "end": 906.24,
+   "text": "Ferdinand is more of a midfielder than a defender when Man United have the ball.",
+   "caption": "Ferdinand is more of a midfielder than a defender when Man United have the ball.",
    "basis": "opinion"
   },
   {
-   "id": "l172",
+   "id": "l166",
    "voice": "main",
    "start": 907.25,
    "end": 913.68,
@@ -2132,7 +2207,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l173",
+   "id": "l167",
    "voice": "main",
    "start": 914.43,
    "end": 918.08,
@@ -2141,7 +2216,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l174",
+   "id": "l168",
    "voice": "second",
    "start": 918.43,
    "end": 923.68,
@@ -2150,7 +2225,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l175",
+   "id": "l169",
    "voice": "main",
    "start": 924.03,
    "end": 928.19,
@@ -2159,7 +2234,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l176",
+   "id": "l170",
    "voice": "second",
    "start": 928.54,
    "end": 935.97,
@@ -2168,61 +2243,52 @@
    "basis": "opinion"
   },
   {
-   "id": "l177",
+   "id": "l171",
    "voice": "main",
    "start": 936.32,
-   "end": 939.23,
-   "text": "On aggregate, Real Madrid six, Man United four.",
-   "caption": "On aggregate, Real Madrid six, Man United four.",
+   "end": 939.74,
+   "text": "And on aggregate it is Real Madrid six, Man United four.",
+   "caption": "And on aggregate it is Real Madrid six, Man United four.",
    "basis": "sourced"
   },
   {
-   "id": "l178",
+   "id": "l172",
    "voice": "main",
-   "start": 940.81,
-   "end": 945.26,
+   "start": 941.65,
+   "end": 946.09,
    "text": "Ronaldo came to Madrid last summer, two months after he won the World Cup.",
    "caption": "Ronaldo came to Madrid last summer, two months after he won the World Cup.",
    "basis": "sourced"
   },
   {
-   "id": "l179",
+   "id": "l173",
    "voice": "main",
-   "start": 946.23,
-   "end": 948.57,
+   "start": 947.7,
+   "end": 950.05,
    "text": "Yellow, for Figo. He shakes his head.",
    "caption": "Yellow, for Figo. He shakes his head.",
    "basis": "sourced"
   },
   {
-   "id": "l180",
+   "id": "l174",
    "voice": "second",
-   "start": 948.92,
-   "end": 950.12,
+   "start": 950.4,
+   "end": 951.6,
    "text": "That is for talking.",
    "caption": "That is for talking.",
    "basis": "sourced"
   },
   {
-   "id": "l181",
+   "id": "l175",
    "voice": "second",
-   "start": 952.9,
-   "end": 955.7,
-   "text": "Silvestre is playing as a forward now. Why not?",
-   "caption": "Silvestre is playing as a forward now. Why not?",
+   "start": 956.03,
+   "end": 960.09,
+   "text": "The Real Madrid fans are looking at their watches more than the pitch.",
+   "caption": "The Real Madrid fans are looking at their watches more than the pitch.",
    "basis": "opinion"
   },
   {
-   "id": "l182",
-   "voice": "second",
-   "start": 958.29,
-   "end": 962.52,
-   "text": "Man United are sending everybody forward. It leaves Barthez very lonely.",
-   "caption": "Man United are sending everybody forward. It leaves Barthez very lonely.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l183",
+   "id": "l176",
    "voice": "second",
    "start": 964.03,
    "end": 968.03,
@@ -2232,16 +2298,16 @@
    "law": "offside_throw"
   },
   {
-   "id": "l184",
+   "id": "l177",
    "voice": "second",
-   "start": 970.73,
-   "end": 975.36,
-   "text": "Roberto Carlos has his sleeves up. Nothing is going past him if he can help it.",
-   "caption": "Roberto Carlos has his sleeves up. Nothing is going past him if he can help it.",
+   "start": 970.7,
+   "end": 973.5,
+   "text": "Ferdinand is playing as a forward now. Why not?",
+   "caption": "Ferdinand is playing as a forward now. Why not?",
    "basis": "opinion"
   },
   {
-   "id": "l185",
+   "id": "l178",
    "voice": "main",
    "start": 979.3,
    "end": 983.68,
@@ -2250,7 +2316,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l186",
+   "id": "l179",
    "voice": "main",
    "start": 984.03,
    "end": 988.25,
@@ -2259,7 +2325,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l187",
+   "id": "l180",
    "voice": "main",
    "start": 994.33,
    "end": 998.15,
@@ -2268,7 +2334,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l188",
+   "id": "l181",
    "voice": "second",
    "start": 1004.03,
    "end": 1010.03,
@@ -2277,16 +2343,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l189",
+   "id": "l182",
    "voice": "second",
-   "start": 1014.1,
-   "end": 1017.07,
-   "text": "Every clearance is worth a goal to Real Madrid now.",
-   "caption": "Every clearance is worth a goal to Real Madrid now.",
+   "start": 1013.79,
+   "end": 1016.82,
+   "text": "Man United need two. So they need one very quickly.",
+   "caption": "Man United need two. So they need one very quickly.",
    "basis": "opinion"
   },
   {
-   "id": "l190",
+   "id": "l183",
    "voice": "main",
    "start": 1019.86,
    "end": 1023.68,
@@ -2295,7 +2361,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l191",
+   "id": "l184",
    "voice": "main",
    "start": 1024.03,
    "end": 1024.84,
@@ -2304,49 +2370,46 @@
    "basis": "sourced"
   },
   {
-   "id": "l192",
+   "id": "l185",
    "voice": "main",
-   "start": 1026.21,
-   "end": 1029.29,
+   "start": 1026.4,
+   "end": 1029.48,
    "text": "Fresh legs for Man United. Fortune replaces Keane.",
    "caption": "Fresh legs for Man United. Fortune replaces Keane.",
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l186",
    "voice": "main",
-   "start": 1031.99,
-   "end": 1035.3,
-   "text": "Brown, number twenty-four, on the ball for Man United.",
-   "caption": "Brown, number twenty-four, on the ball for Man United.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l194",
-   "voice": "main",
-   "start": 1035.6,
-   "end": 1038.9,
-   "text": "Giggs runs at Salgado, and the noise goes up a little.",
-   "caption": "Giggs runs at Salgado, and the noise goes up a little.",
+   "start": 1033.14,
+   "end": 1035.26,
+   "text": "Ferdinand plays it short to Butt.",
+   "caption": "Ferdinand plays it short to Butt.",
    "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Giggs",
+   "skill": "pass_short",
+   "player": "Ferdinand",
    "team": "MUN"
   },
   {
-   "id": "l195",
+   "id": "l187",
    "voice": "main",
-   "start": 1039.2,
-   "end": 1042.06,
-   "text": "Salgado puts it out for a throw. Safety first.",
-   "caption": "Salgado puts it out for a throw. Safety first.",
-   "basis": "simulated",
-   "skill": "throw_in",
-   "player": "Salgado",
-   "team": "RMA"
+   "start": 1035.56,
+   "end": 1037.56,
+   "text": "Beckham drives forward with it.",
+   "caption": "Beckham drives forward with it.",
+   "basis": "simulated"
   },
   {
-   "id": "l196",
+   "id": "l188",
+   "voice": "main",
+   "start": 1037.86,
+   "end": 1040.65,
+   "text": "Salgado leaves a leg there, just long enough.",
+   "caption": "Salgado leaves a leg there, just long enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l189",
    "voice": "main",
    "start": 1047.02,
    "end": 1053.68,
@@ -2355,7 +2418,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l197",
+   "id": "l190",
    "voice": "main",
    "start": 1054.43,
    "end": 1058.65,
@@ -2364,7 +2427,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l198",
+   "id": "l191",
    "voice": "second",
    "start": 1059.0,
    "end": 1062.88,
@@ -2373,7 +2436,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l199",
+   "id": "l192",
    "voice": "main",
    "start": 1063.23,
    "end": 1068.36,
@@ -2382,7 +2445,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l200",
+   "id": "l193",
    "voice": "second",
    "start": 1068.71,
    "end": 1075.85,
@@ -2391,7 +2454,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l201",
+   "id": "l194",
    "voice": "main",
    "start": 1076.2,
    "end": 1079.11,
@@ -2400,25 +2463,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l202",
+   "id": "l195",
    "voice": "main",
-   "start": 1080.25,
-   "end": 1082.13,
+   "start": 1080.97,
+   "end": 1082.85,
    "text": "Giggs, from a long clearance!",
    "caption": "Giggs, from a long clearance!",
    "basis": "sourced"
   },
   {
-   "id": "l203",
+   "id": "l196",
    "voice": "main",
-   "start": 1082.48,
-   "end": 1083.92,
+   "start": 1083.2,
+   "end": 1084.64,
    "text": "Straight at Casillas.",
    "caption": "Straight at Casillas.",
    "basis": "sourced"
   },
   {
-   "id": "l204",
+   "id": "l197",
    "voice": "main",
    "start": 1088.03,
    "end": 1091.45,
@@ -2427,95 +2490,86 @@
    "basis": "sourced"
   },
   {
-   "id": "l205",
+   "id": "l198",
    "voice": "main",
-   "start": 1092.84,
-   "end": 1096.37,
+   "start": 1093.06,
+   "end": 1096.6,
    "text": "Real Madrid make a change. Figo goes off, and Pavon is on.",
    "caption": "Real Madrid make a change. Figo goes off, and Pavon is on.",
    "basis": "sourced"
   },
   {
-   "id": "l206",
-   "voice": "second",
-   "start": 1098.71,
-   "end": 1102.08,
-   "text": "Every pass sideways is a few more seconds for Real Madrid.",
-   "caption": "Every pass sideways is a few more seconds for Real Madrid.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l207",
-   "voice": "second",
-   "start": 1104.79,
-   "end": 1108.56,
-   "text": "Real Madrid will keep it in the corner all night if you let them.",
-   "caption": "Real Madrid will keep it in the corner all night if you let them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l208",
+   "id": "l199",
    "voice": "main",
-   "start": 1108.86,
-   "end": 1112.17,
-   "text": "It is with Makelele, wide on the right, near the line.",
-   "caption": "It is with Makelele, wide on the right, near the line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l209",
-   "voice": "main",
-   "start": 1112.47,
-   "end": 1114.92,
-   "text": "Ferdinand slides in and takes it clean.",
-   "caption": "Ferdinand slides in and takes it clean.",
-   "basis": "simulated",
-   "skill": "slide_tackle",
-   "player": "Ferdinand",
-   "team": "MUN"
-  },
-  {
-   "id": "l210",
-   "voice": "main",
-   "start": 1117.92,
-   "end": 1120.37,
-   "text": "A simple ball from Ferdinand into Butt.",
-   "caption": "A simple ball from Ferdinand into Butt.",
+   "start": 1099.51,
+   "end": 1104.87,
+   "text": "Helguera to Casillas, Casillas to Roberto Carlos. They want Man United to come and get it.",
+   "caption": "Helguera to Casillas, Casillas to Roberto Carlos. They want Man United to come and get it.",
    "basis": "simulated",
    "skill": "pass_short",
-   "player": "Ferdinand",
-   "team": "MUN"
+   "player": "Helguera",
+   "team": "RMA"
   },
   {
-   "id": "l211",
+   "id": "l200",
    "voice": "main",
-   "start": 1120.67,
-   "end": 1123.98,
-   "text": "Up to Solskjaer, who is all on his own for the moment.",
-   "caption": "Up to Solskjaer, who is all on his own for the moment.",
-   "basis": "simulated",
-   "skill": "pass_short"
-  },
-  {
-   "id": "l212",
-   "voice": "main",
-   "start": 1124.28,
-   "end": 1128.1,
-   "text": "Lovely football from Man United, with nothing at the end of it.",
-   "caption": "Lovely football from Man United, with nothing at the end of it.",
+   "start": 1105.17,
+   "end": 1107.62,
+   "text": "A slip, a bounce, and Beckham is there.",
+   "caption": "A slip, a bounce, and Beckham is there.",
    "basis": "simulated"
   },
   {
-   "id": "l213",
+   "id": "l201",
    "voice": "second",
-   "start": 1128.4,
-   "end": 1131.31,
-   "text": "Get it into Solskjaer, and get people around him.",
-   "caption": "Get it into Solskjaer, and get people around him.",
+   "start": 1107.92,
+   "end": 1111.75,
+   "text": "Real Madrid are enjoying this. Look at how they ask for the ball.",
+   "caption": "Real Madrid are enjoying this. Look at how they ask for the ball.",
    "basis": "opinion"
   },
   {
-   "id": "l214",
+   "id": "l202",
+   "voice": "main",
+   "start": 1113.63,
+   "end": 1117.39,
+   "text": "Brown to Butt. Butt to O'Shea. Man United are happy with that.",
+   "caption": "Brown to Butt. Butt to O'Shea. Man United are happy with that.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Brown",
+   "team": "MUN"
+  },
+  {
+   "id": "l203",
+   "voice": "main",
+   "start": 1117.69,
+   "end": 1121.79,
+   "text": "Man United pull them left, and then hit it right, to Van Nistelrooy.",
+   "caption": "Man United pull them left, and then hit it right, to Van Nistelrooy.",
+   "basis": "simulated",
+   "skill": "pass_long"
+  },
+  {
+   "id": "l204",
+   "voice": "main",
+   "start": 1122.09,
+   "end": 1125.23,
+   "text": "Turned away by Hierro, and Real Madrid can breathe.",
+   "caption": "Turned away by Hierro, and Real Madrid can breathe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l205",
+   "voice": "second",
+   "start": 1127.44,
+   "end": 1131.33,
+   "text": "Real Madrid are dropping deeper and deeper. That is always a risk.",
+   "caption": "Real Madrid are dropping deeper and deeper. That is always a risk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l206",
    "voice": "main",
    "start": 1138.23,
    "end": 1141.65,
@@ -2524,7 +2578,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l215",
+   "id": "l207",
    "voice": "main",
    "start": 1148.33,
    "end": 1150.28,
@@ -2533,7 +2587,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l216",
+   "id": "l208",
    "voice": "main",
    "start": 1150.63,
    "end": 1155.69,
@@ -2542,7 +2596,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l217",
+   "id": "l209",
    "voice": "second",
    "start": 1156.04,
    "end": 1161.01,
@@ -2551,7 +2605,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l218",
+   "id": "l210",
    "voice": "main",
    "start": 1161.36,
    "end": 1167.23,
@@ -2560,7 +2614,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l219",
+   "id": "l211",
    "voice": "main",
    "start": 1168.38,
    "end": 1175.38,
@@ -2569,7 +2623,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l220",
+   "id": "l212",
    "voice": "main",
    "start": 1175.73,
    "end": 1179.43,
@@ -2578,39 +2632,39 @@
    "basis": "sourced"
   },
   {
-   "id": "l221",
+   "id": "l213",
    "voice": "main",
    "start": 1179.78,
-   "end": 1183.09,
-   "text": "In the referee's notebook tonight, three yellow cards.",
-   "caption": "In the referee's notebook tonight, three yellow cards.",
+   "end": 1183.6,
+   "text": "And the referee goes home with three yellow cards in his notes.",
+   "caption": "And the referee goes home with three yellow cards in his notes.",
    "basis": "sourced"
   },
   {
-   "id": "l222",
+   "id": "l214",
    "voice": "second",
-   "start": 1183.44,
-   "end": 1191.38,
+   "start": 1183.95,
+   "end": 1191.89,
    "text": "When they clap you in your own stadium, that is nice. When they clap you in somebody else's, you can stop. It does not get any better.",
    "caption": "When they clap you in your own stadium, that is nice. When they clap you in somebody else's, you can stop. It does not get any better.",
    "basis": "sourced"
   },
   {
-   "id": "l223",
+   "id": "l215",
    "voice": "second",
-   "start": 1191.73,
-   "end": 1197.39,
-   "text": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
-   "caption": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
+   "start": 1192.24,
+   "end": 1200.06,
+   "text": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
+   "caption": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
    "basis": "sourced"
   },
   {
-   "id": "l224",
+   "id": "l216",
    "voice": "main",
-   "start": 1197.74,
-   "end": 1204.0,
-   "text": "If you were there, or if you remember where you watched it, write it down for us. See you at the next one.",
-   "caption": "If you were there, or if you remember where you watched it, write it down for us. See you at the next one.",
+   "start": 1200.41,
+   "end": 1204.97,
+   "text": "That was one great match. We have plenty more. See you at the next kick-off.",
+   "caption": "That was one great match. We have plenty more. See you at the next kick-off.",
    "basis": "opinion"
   }
  ]

@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 2012,
  "key": "005-mancity-qpr-2012",
- "length_s": 1271.6,
+ "length_s": 1270.7,
  "teams": [
   "Man City",
   "QPR"
@@ -55,7 +55,7 @@
   {
    "name": "second half",
    "start": 624.64,
-   "end": 1212.17,
+   "end": 1213.05,
    "clock_from": 45,
    "clock_to": 95,
    "warp": [
@@ -77,13 +77,33 @@
    "t": 195.36,
    "clock_t": 195.36,
    "type": "chance",
-   "minute": "6"
+   "minute": "6",
+   "player": "Toure",
+   "helper": "Tevez",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "MCI",
+   "words": [
+    "Tevez gives it to Toure. Right foot, from outside the box!",
+    "That is wide."
+   ]
   },
   {
    "t": 245.36,
    "clock_t": 245.36,
    "type": "chance",
-   "minute": "11"
+   "minute": "11",
+   "player": "Nasri",
+   "helper": "Toure",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "MCI",
+   "words": [
+    "Nasri takes it from Toure, looks up, and shoots from outside the box!",
+    "Kenny watches it go past his post."
+   ]
   },
   {
    "t": 265.36,
@@ -95,7 +115,16 @@
    "t": 295.36,
    "clock_t": 295.36,
    "type": "save",
-   "minute": "16"
+   "minute": "16",
+   "player": "Silva",
+   "helper": "Tevez",
+   "head": false,
+   "foot": "L",
+   "team": "MCI",
+   "words": [
+    "Tevez lays it off, Silva with the left foot!",
+    "Low, and Kenny gets down and holds it."
+   ]
   },
   {
    "t": 335.36,
@@ -107,13 +136,32 @@
    "t": 375.36,
    "clock_t": 375.36,
    "type": "save",
-   "minute": "24"
+   "minute": "24",
+   "player": "Cisse",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "QPR",
+   "words": [
+    "Cisse, from outside the box, just to say hello!",
+    "Hart catches it."
+   ]
   },
   {
    "t": 385.36,
    "clock_t": 385.36,
    "type": "block",
-   "minute": "25"
+   "minute": "25",
+   "player": "Aguero",
+   "helper": "Nasri",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "team": "MCI",
+   "words": [
+    "Nasri to Aguero, in the middle of the box! He shoots!",
+    "A leg, a hip, something. QPR block it."
+   ]
   },
   {
    "t": 405.36,
@@ -125,7 +173,17 @@
    "t": 425.36,
    "clock_t": 425.36,
    "type": "block",
-   "minute": "29"
+   "minute": "29",
+   "player": "Aguero",
+   "helper": "Silva",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "team": "MCI",
+   "words": [
+    "Silva finds Aguero, in the middle of the box!",
+    "Aguero cannot get it through. Blocked by QPR."
+   ]
   },
   {
    "t": 505.36,
@@ -167,10 +225,13 @@
    "t": 575.36,
    "clock_t": 575.36,
    "type": "injury",
-   "minute": "44"
+   "minute": "44",
+   "hurt": "Toure",
+   "hurt_team": "MCI",
+   "act": ""
   },
   {
-   "t": 581.95,
+   "t": 581.38,
    "clock_t": 575.66,
    "type": "substitution",
    "minute": "44",
@@ -189,16 +250,35 @@
    "t": 634.64,
    "clock_t": 634.64,
    "type": "save",
-   "minute": "46"
+   "minute": "46",
+   "player": "Aguero",
+   "helper": "Clichy",
+   "head": false,
+   "foot": "R",
+   "dist": 6,
+   "team": "MCI",
+   "words": [
+    "Clichy crosses, Aguero, six yards out!",
+    "Kenny throws up a hand and saves!"
+   ]
   },
   {
    "t": 644.64,
    "clock_t": 644.64,
    "type": "chance",
-   "minute": "47"
+   "minute": "47",
+   "player": "Nasri",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "MCI",
+   "words": [
+    "Nasri tries his luck from outside the box!",
+    "High from Nasri, much too high."
+   ]
   },
   {
-   "t": 654.93,
+   "t": 654.64,
    "clock_t": 654.64,
    "type": "goal",
    "minute": "48",
@@ -224,13 +304,32 @@
    "t": 684.64,
    "clock_t": 684.64,
    "type": "block",
-   "minute": "51"
+   "minute": "51",
+   "player": "Tevez",
+   "helper": "Silva",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "team": "MCI",
+   "words": [
+    "Good work by Silva, and Tevez has a sight of goal, in the middle of the box!",
+    "Blocked, and QPR get it away."
+   ]
   },
   {
    "t": 694.64,
    "clock_t": 694.64,
    "type": "chance",
-   "minute": "52"
+   "minute": "52",
+   "player": "Zabaleta",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "MCI",
+   "words": [
+    "They cannot clear their lines! Zabaleta hits it!",
+    "Off target from Zabaleta."
+   ]
   },
   {
    "t": 724.64,
@@ -269,7 +368,17 @@
    "t": 789.64,
    "clock_t": 789.64,
    "type": "save",
-   "minute": "60"
+   "minute": "60",
+   "player": "Aguero",
+   "helper": "Tevez",
+   "head": false,
+   "foot": "R",
+   "dist": 3,
+   "team": "MCI",
+   "words": [
+    "Tevez shoots, Kenny parries, Aguero is there, two metres!",
+    "Kenny again! He saves it with his chest, I think! I do not think he knows!"
+   ]
   },
   {
    "t": 809.64,
@@ -308,13 +417,24 @@
    }
   },
   {
-   "t": 880.39,
+   "t": 880.29,
    "clock_t": 869.64,
    "type": "block",
-   "minute": "68"
+   "minute": "68",
+   "player": "Nasri",
+   "helper": "Tevez",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "flank": "left",
+   "team": "MCI",
+   "words": [
+    "Good work by Tevez, and Nasri has a sight of goal, on the left side of the box!",
+    "It hits a body and spins clear."
+   ]
   },
   {
-   "t": 883.65,
+   "t": 883.8,
    "clock_t": 879.94,
    "type": "substitution",
    "minute": "69",
@@ -333,13 +453,31 @@
    "t": 909.64,
    "clock_t": 909.64,
    "type": "save",
-   "minute": "72"
+   "minute": "72",
+   "player": "Tevez",
+   "head": true,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Corner after corner now. Tevez gets his head to one!",
+    "Kenny touches it onto the bar!"
+   ]
   },
   {
    "t": 929.64,
    "clock_t": 929.64,
    "type": "chance",
-   "minute": "74"
+   "minute": "74",
+   "player": "Tevez",
+   "helper": "Nasri",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "team": "MCI",
+   "words": [
+    "Nasri to Tevez, in the middle of the box! He shoots!",
+    "Wide from Tevez. Kenny has a goal kick."
+   ]
   },
   {
    "t": 949.64,
@@ -348,7 +486,7 @@
    "minute": "76"
   },
   {
-   "t": 956.84,
+   "t": 956.48,
    "clock_t": 949.94,
    "type": "substitution",
    "minute": "76",
@@ -364,7 +502,7 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 962.78,
+   "t": 961.92,
    "clock_t": 949.94,
    "type": "substitution",
    "minute": "76",
@@ -380,7 +518,7 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 967.22,
+   "t": 966.47,
    "clock_t": 959.84,
    "type": "card",
    "minute": "77",
@@ -391,16 +529,34 @@
    "signal": "yellow_card"
   },
   {
-   "t": 975.73,
+   "t": 974.29,
    "clock_t": 969.64,
    "type": "save",
-   "minute": "78"
+   "minute": "78",
+   "player": "Dzeko",
+   "helper": "Aguero",
+   "head": false,
+   "foot": "R",
+   "dist": 5.5,
+   "team": "MCI",
+   "words": [
+    "Aguero saves it from going out, and Dzeko shoots from close in!",
+    "Kenny, with the end of his boot! What a day he is having!"
+   ]
   },
   {
-   "t": 983.14,
+   "t": 982.35,
    "clock_t": 979.64,
    "type": "save",
-   "minute": "79"
+   "minute": "79",
+   "player": "Balotelli",
+   "head": false,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Balotelli hits it as hard as he can!",
+    "Straight into the hands of the goalkeeper."
+   ]
   },
   {
    "t": 1009.64,
@@ -412,13 +568,33 @@
    "t": 1019.64,
    "clock_t": 1019.64,
    "type": "chance",
-   "minute": "83"
+   "minute": "83",
+   "player": "Dzeko",
+   "helper": "Nasri",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "flank": "left",
+   "team": "MCI",
+   "words": [
+    "Nasri finds Dzeko, on the left side of the box!",
+    "It is always going away. Wide."
+   ]
   },
   {
    "t": 1039.64,
    "clock_t": 1039.64,
    "type": "save",
-   "minute": "85"
+   "minute": "85",
+   "player": "Dzeko",
+   "helper": "Nasri",
+   "head": true,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Nasri crosses, Dzeko heads it down!",
+    "Saved! Kenny has got it on the line!"
+   ]
   },
   {
    "t": 1059.64,
@@ -430,7 +606,17 @@
    "t": 1111.64,
    "clock_t": 1111.64,
    "type": "save",
-   "minute": "90+1"
+   "minute": "90+1",
+   "player": "Balotelli",
+   "helper": "Silva",
+   "head": true,
+   "foot": "R",
+   "dist": 3,
+   "team": "MCI",
+   "words": [
+    "Silva swings it in, Balotelli, from two metres, with his head!",
+    "Kenny claws it out! How many is that?"
+   ]
   },
   {
    "t": 1133.64,
@@ -456,7 +642,7 @@
    }
   },
   {
-   "t": 1158.86,
+   "t": 1159.12,
    "clock_t": 1155.64,
    "type": "story",
    "minute": "90+3"
@@ -485,7 +671,7 @@
    }
   },
   {
-   "t": 1204.35,
+   "t": 1204.57,
    "clock_t": 1178.08,
    "type": "card",
    "minute": "90+4",
@@ -764,111 +950,121 @@
    "id": "l029",
    "voice": "main",
    "start": 136.99,
-   "end": 139.67,
-   "text": "He slides it into Tevez, between the lines.",
-   "caption": "He slides it into Tevez, between the lines.",
-   "basis": "simulated",
-   "skill": "pass_through"
+   "end": 140.07,
+   "text": "A clever little pass inside, and Aguero is moving.",
+   "caption": "A clever little pass inside, and Aguero is moving.",
+   "basis": "simulated"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 139.97,
-   "end": 145.27,
-   "text": "The last pass is too strong, and Hart has seen the best of that move from a long way off.",
-   "caption": "The last pass is too strong, and Hart has seen the best of that move from a long way off.",
+   "start": 140.37,
+   "end": 143.85,
+   "text": "It bounces up off his shin, and Wright-Phillips is on it.",
+   "caption": "It bounces up off his shin, and Wright-Phillips is on it.",
    "basis": "simulated"
   },
   {
    "id": "l031",
    "voice": "second",
-   "start": 145.57,
-   "end": 149.57,
-   "text": "Roberto Mancini has one pair of eyes, and eleven men to worry about.",
-   "caption": "Roberto Mancini has one pair of eyes, and eleven men to worry about.",
+   "start": 144.15,
+   "end": 148.61,
+   "text": "QPR are defending in one half of the pitch, and they look comfortable there.",
+   "caption": "QPR are defending in one half of the pitch, and they look comfortable there.",
    "basis": "opinion"
   },
   {
    "id": "l032",
    "voice": "second",
-   "start": 152.2,
-   "end": 157.23,
-   "text": "Wright-Phillips has a picture in his head, and he is waiting for the others to see it.",
-   "caption": "Wright-Phillips has a picture in his head, and he is waiting for the others to see it.",
+   "start": 150.66,
+   "end": 153.69,
+   "text": "QPR want the wide areas. That is where the room is.",
+   "caption": "QPR want the wide areas. That is where the room is.",
    "basis": "opinion"
   },
   {
    "id": "l033",
-   "voice": "main",
-   "start": 159.4,
-   "end": 162.08,
-   "text": "Up in the air, and Barton gets above Toure.",
-   "caption": "Up in the air, and Barton gets above Toure.",
-   "basis": "simulated",
-   "skill": "header"
+   "voice": "second",
+   "start": 156.03,
+   "end": 160.14,
+   "text": "They are doubling up on Zamora every time he gets it. That is respect.",
+   "caption": "They are doubling up on Zamora every time he gets it. That is respect.",
+   "basis": "opinion"
   },
   {
    "id": "l034",
    "voice": "main",
-   "start": 162.38,
-   "end": 164.16,
-   "text": "Toure nicks it off his toe.",
-   "caption": "Toure nicks it off his toe.",
+   "start": 162.03,
+   "end": 164.89,
+   "text": "Kenny goes long this time, looking for Zamora.",
+   "caption": "Kenny goes long this time, looking for Zamora.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Toure",
-   "team": "MCI"
+   "skill": "gk_punt",
+   "player": "Kenny",
+   "team": "QPR"
   },
   {
    "id": "l035",
-   "voice": "second",
-   "start": 164.46,
-   "end": 167.54,
-   "text": "Somewhere there is a trophy with two sets of ribbons.",
-   "caption": "Somewhere there is a trophy with two sets of ribbons.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 165.19,
+   "end": 168.32,
+   "text": "Lescott makes himself big, and QPR have to go back.",
+   "caption": "Lescott makes himself big, and QPR have to go back.",
+   "basis": "simulated"
   },
   {
    "id": "l036",
-   "voice": "main",
-   "start": 169.47,
-   "end": 172.38,
-   "text": "Barry waits, and waits, and slips it to Aguero.",
-   "caption": "Barry waits, and waits, and slips it to Aguero.",
-   "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Barry",
-   "team": "MCI"
+   "voice": "second",
+   "start": 168.62,
+   "end": 172.57,
+   "text": "Simple football is the hardest football. Barton makes it look easy.",
+   "caption": "Simple football is the hardest football. Barton makes it look easy.",
+   "basis": "opinion"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 172.68,
-   "end": 176.21,
-   "text": "Man City lose it, and look how fast QPR get men around it.",
-   "caption": "Man City lose it, and look how fast QPR get men around it.",
-   "basis": "simulated"
+   "start": 174.06,
+   "end": 176.46,
+   "text": "Zabaleta looks up, and he has options.",
+   "caption": "Zabaleta looks up, and he has options.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Zabaleta",
+   "team": "MCI"
   },
   {
    "id": "l038",
-   "voice": "second",
-   "start": 176.51,
-   "end": 179.37,
-   "text": "Everybody has a radio, or a friend with a radio.",
-   "caption": "Everybody has a radio, or a friend with a radio.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 176.76,
+   "end": 179.84,
+   "text": "Aguero knocks it past Ferdinand, and it is a race.",
+   "caption": "Aguero knocks it past Ferdinand, and it is a race.",
+   "basis": "simulated"
   },
   {
    "id": "l039",
-   "voice": "second",
-   "start": 182.38,
-   "end": 186.32,
-   "text": "QPR are waiting for the perfect chance. There is no perfect chance.",
-   "caption": "QPR are waiting for the perfect chance. There is no perfect chance.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 180.14,
+   "end": 183.84,
+   "text": "Ferdinand matches him step for step, and wins it on the line.",
+   "caption": "Ferdinand matches him step for step, and wins it on the line.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Ferdinand",
+   "team": "QPR"
   },
   {
    "id": "l040",
+   "voice": "second",
+   "start": 185.99,
+   "end": 189.76,
+   "text": "QPR are leaving a lot of room when they lose it. That is a risk.",
+   "caption": "QPR are leaving a lot of room when they lose it. That is a risk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l041",
    "voice": "main",
    "start": 191.18,
    "end": 194.71,
@@ -877,7 +1073,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l041",
+   "id": "l042",
    "voice": "main",
    "start": 195.06,
    "end": 196.04,
@@ -886,86 +1082,92 @@
    "basis": "sourced"
   },
   {
-   "id": "l042",
-   "voice": "main",
-   "start": 199.84,
-   "end": 203.14,
-   "text": "Mackie takes one touch to stop it, and one to move it.",
-   "caption": "Mackie takes one touch to stop it, and one to move it.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Mackie",
-   "team": "QPR"
-  },
-  {
    "id": "l043",
    "voice": "main",
-   "start": 203.44,
-   "end": 207.32,
-   "text": "Zabaleta sticks to him like chewing gum, and wins it in the end.",
-   "caption": "Zabaleta sticks to him like chewing gum, and wins it in the end.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Zabaleta",
-   "team": "MCI"
+   "start": 199.73,
+   "end": 203.77,
+   "text": "Wright-Phillips surges through the middle, and Silva is hanging on.",
+   "caption": "Wright-Phillips surges through the middle, and Silva is hanging on.",
+   "basis": "simulated"
   },
   {
    "id": "l044",
-   "voice": "second",
-   "start": 207.62,
-   "end": 209.68,
-   "text": "QPR have started on the front foot.",
-   "caption": "QPR have started on the front foot.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 204.07,
+   "end": 207.21,
+   "text": "QPR have to turn round. Man City left them no door.",
+   "caption": "QPR have to turn round. Man City left them no door.",
+   "basis": "simulated"
   },
   {
    "id": "l045",
-   "voice": "main",
-   "start": 212.45,
-   "end": 216.21,
-   "text": "It is bouncing, it is awkward, but Tevez has it under control.",
-   "caption": "It is bouncing, it is awkward, but Tevez has it under control.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 207.51,
+   "end": 211.11,
+   "text": "A match like this one, Dean needs good legs and a thick skin.",
+   "caption": "A match like this one, Dean needs good legs and a thick skin.",
+   "basis": "opinion"
   },
   {
    "id": "l046",
    "voice": "main",
-   "start": 216.51,
-   "end": 220.73,
-   "text": "He cannot find a way through, and Man City turn round and start again.",
-   "caption": "He cannot find a way through, and Man City turn round and start again.",
+   "start": 213.26,
+   "end": 216.69,
+   "text": "Man City from the throw-in. Silva has come over to help.",
+   "caption": "Man City from the throw-in. Silva has come over to help.",
    "basis": "simulated",
-   "skill": "pass_short"
+   "skill": "throw_in"
   },
   {
    "id": "l047",
-   "voice": "second",
-   "start": 221.03,
-   "end": 224.97,
-   "text": "I would love to hear what Roberto Mancini says to them at the break.",
-   "caption": "I would love to hear what Roberto Mancini says to them at the break.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 216.99,
+   "end": 218.65,
+   "text": "Silva floats one forward.",
+   "caption": "Silva floats one forward.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Silva",
+   "team": "MCI"
   },
   {
    "id": "l048",
-   "voice": "second",
-   "start": 227.12,
-   "end": 230.49,
-   "text": "Taiwo has started passing it forward. That is confidence.",
-   "caption": "Taiwo has started passing it forward. That is confidence.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 218.95,
+   "end": 221.06,
+   "text": "Taiwo hooks it away, off balance.",
+   "caption": "Taiwo hooks it away, off balance.",
+   "basis": "simulated"
   },
   {
    "id": "l049",
-   "voice": "second",
-   "start": 233.37,
-   "end": 237.94,
-   "text": "Clichy is shouting at everybody. He is allowed to, he has not made a mistake.",
-   "caption": "Clichy is shouting at everybody. He is allowed to, he has not made a mistake.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 223.2,
+   "end": 227.42,
+   "text": "Cisse and Zamora swap sides. Zabaleta is looking for somebody to mark.",
+   "caption": "Cisse and Zamora swap sides. Zabaleta is looking for somebody to mark.",
+   "basis": "simulated"
   },
   {
    "id": "l050",
+   "voice": "main",
+   "start": 227.72,
+   "end": 230.74,
+   "text": "Zabaleta does the simple thing, and does it well.",
+   "caption": "Zabaleta does the simple thing, and does it well.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l051",
+   "voice": "second",
+   "start": 231.04,
+   "end": 235.04,
+   "text": "Man City have left the back door open a little. Has anybody noticed?",
+   "caption": "Man City have left the back door open a little. Has anybody noticed?",
+   "basis": "opinion"
+  },
+  {
+   "id": "l052",
    "voice": "main",
    "start": 240.55,
    "end": 244.71,
@@ -974,7 +1176,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l051",
+   "id": "l053",
    "voice": "main",
    "start": 245.06,
    "end": 247.23,
@@ -983,7 +1185,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l052",
+   "id": "l054",
    "voice": "second",
    "start": 247.58,
    "end": 250.67,
@@ -992,61 +1194,19 @@
    "basis": "opinion"
   },
   {
-   "id": "l053",
+   "id": "l055",
    "voice": "main",
-   "start": 253.97,
-   "end": 256.77,
-   "text": "Cisse stands Kompany up, and thinks about it.",
-   "caption": "Cisse stands Kompany up, and thinks about it.",
+   "start": 254.07,
+   "end": 256.41,
+   "text": "Tevez against Taiwo, one against one.",
+   "caption": "Tevez against Taiwo, one against one.",
    "basis": "simulated"
   },
   {
-   "id": "l054",
-   "voice": "main",
-   "start": 257.07,
-   "end": 260.32,
-   "text": "Barry has read the whole story, and he takes it away.",
-   "caption": "Barry has read the whole story, and he takes it away.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Barry",
-   "team": "MCI"
-  },
-  {
-   "id": "l055",
-   "voice": "second",
-   "start": 260.62,
-   "end": 263.93,
-   "text": "Man City have not lost their heads. That is a good sign.",
-   "caption": "Man City have not lost their heads. That is a good sign.",
-   "basis": "opinion"
-  },
-  {
    "id": "l056",
-   "voice": "second",
-   "start": 265.06,
-   "end": 270.03,
-   "text": "Three men in the QPR side used to play for City. Onuoha, Wright-Phillips and Barton.",
-   "caption": "Three men in the QPR side used to play for City. Onuoha, Wright-Phillips and Barton.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l057",
    "voice": "main",
-   "start": 272.96,
-   "end": 275.93,
-   "text": "Collected by Lescott, just outside his own area.",
-   "caption": "Collected by Lescott, just outside his own area.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Lescott",
-   "team": "MCI"
-  },
-  {
-   "id": "l058",
-   "voice": "main",
-   "start": 276.23,
-   "end": 279.2,
+   "start": 256.71,
+   "end": 259.67,
    "text": "Well held up by Taiwo, until his friends arrive.",
    "caption": "Well held up by Taiwo, until his friends arrive.",
    "basis": "simulated",
@@ -1055,25 +1215,64 @@
    "team": "QPR"
   },
   {
-   "id": "l059",
+   "id": "l057",
    "voice": "second",
-   "start": 279.5,
-   "end": 283.55,
-   "text": "Barry plays with both feet, so you never know which way he will turn.",
-   "caption": "Barry plays with both feet, so you never know which way he will turn.",
+   "start": 259.97,
+   "end": 263.97,
+   "text": "Aguero is playing on the shoulder of Taiwo. Any slip, and he is in.",
+   "caption": "Aguero is playing on the shoulder of Taiwo. Any slip, and he is in.",
    "basis": "opinion"
+  },
+  {
+   "id": "l058",
+   "voice": "second",
+   "start": 265.06,
+   "end": 270.03,
+   "text": "Three men in the QPR side used to play for City. Onuoha, Wright-Phillips and Barton.",
+   "caption": "Three men in the QPR side used to play for City. Onuoha, Wright-Phillips and Barton.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l059",
+   "voice": "main",
+   "start": 272.96,
+   "end": 275.93,
+   "text": "Ferdinand goes past Tevez as if he is not there.",
+   "caption": "Ferdinand goes past Tevez as if he is not there.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Ferdinand",
+   "team": "QPR"
   },
   {
    "id": "l060",
-   "voice": "second",
-   "start": 285.84,
-   "end": 290.81,
-   "text": "Look at Barton before he gets it. Two looks over his shoulder. That is half the job.",
-   "caption": "Look at Barton before he gets it. Two looks over his shoulder. That is half the job.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 276.23,
+   "end": 278.97,
+   "text": "Clichy leaves a leg there, just long enough.",
+   "caption": "Clichy leaves a leg there, just long enough.",
+   "basis": "simulated"
   },
   {
    "id": "l061",
+   "voice": "second",
+   "start": 279.27,
+   "end": 283.44,
+   "text": "Kenny is talking all the time. A good goalkeeper sees everything first.",
+   "caption": "Kenny is talking all the time. A good goalkeeper sees everything first.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l062",
+   "voice": "second",
+   "start": 284.82,
+   "end": 287.67,
+   "text": "Everybody has a radio, or a friend with a radio.",
+   "caption": "Everybody has a radio, or a friend with a radio.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l063",
    "voice": "main",
    "start": 291.97,
    "end": 294.71,
@@ -1082,7 +1281,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l062",
+   "id": "l064",
    "voice": "main",
    "start": 295.06,
    "end": 297.46,
@@ -1091,79 +1290,70 @@
    "basis": "sourced"
   },
   {
-   "id": "l063",
-   "voice": "main",
-   "start": 301.39,
-   "end": 304.08,
-   "text": "Hill swaps it with Onuoha, and looks again.",
-   "caption": "Hill swaps it with Onuoha, and looks again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l064",
-   "voice": "main",
-   "start": 304.38,
-   "end": 308.42,
-   "text": "Zamora drops in, takes two men with him, and sets it back to Derry.",
-   "caption": "Zamora drops in, takes two men with him, and sets it back to Derry.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Zamora",
-   "team": "QPR"
-  },
-  {
    "id": "l065",
-   "voice": "main",
-   "start": 308.72,
-   "end": 311.29,
-   "text": "Nasri reads the pass before it is played.",
-   "caption": "Nasri reads the pass before it is played.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 301.69,
+   "end": 306.83,
+   "text": "Man City are passing it well, but they are passing it in front of QPR, not behind them.",
+   "caption": "Man City are passing it well, but they are passing it in front of QPR, not behind them.",
+   "basis": "opinion"
   },
   {
    "id": "l066",
-   "voice": "second",
-   "start": 314.06,
-   "end": 317.15,
-   "text": "Man City are still in this. Very much still in this.",
-   "caption": "Man City are still in this. Very much still in this.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 307.13,
+   "end": 310.72,
+   "text": "Zabaleta pushes up ten metres, and nobody asks him to stop.",
+   "caption": "Zabaleta pushes up ten metres, and nobody asks him to stop.",
+   "basis": "simulated"
   },
   {
    "id": "l067",
-   "voice": "second",
-   "start": 319.49,
-   "end": 322.75,
-   "text": "Tevez likes it to his feet. Give it to him to his feet.",
-   "caption": "Tevez likes it to his feet. Give it to him to his feet.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 311.02,
+   "end": 313.53,
+   "text": "Hill is strong, and he shepherds it out.",
+   "caption": "Hill is strong, and he shepherds it out.",
+   "basis": "simulated"
   },
   {
    "id": "l068",
    "voice": "main",
-   "start": 323.05,
-   "end": 326.58,
-   "text": "Zabaleta brings it down on his thigh, and looks for Nasri.",
-   "caption": "Zabaleta brings it down on his thigh, and looks for Nasri.",
-   "basis": "simulated",
-   "skill": "thigh_control",
-   "player": "Zabaleta",
-   "team": "MCI"
+   "start": 315.08,
+   "end": 317.82,
+   "text": "Kenny drops it on the toe of Mackie. Lovely.",
+   "caption": "Kenny drops it on the toe of Mackie. Lovely.",
+   "basis": "simulated"
   },
   {
    "id": "l069",
    "voice": "main",
-   "start": 326.88,
-   "end": 329.96,
-   "text": "Tevez looks up, and there is nobody in the middle.",
-   "caption": "Tevez looks up, and there is nobody in the middle.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Tevez",
-   "team": "MCI"
+   "start": 318.12,
+   "end": 321.08,
+   "text": "Cisse shows for it, and spins away from Kompany.",
+   "caption": "Cisse shows for it, and spins away from Kompany.",
+   "basis": "simulated"
   },
   {
    "id": "l070",
+   "voice": "main",
+   "start": 321.38,
+   "end": 325.09,
+   "text": "Kompany reads the one-two and walks through the middle of it.",
+   "caption": "Kompany reads the one-two and walks through the middle of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l071",
+   "voice": "second",
+   "start": 326.69,
+   "end": 330.18,
+   "text": "I like the look of Man City when they play it forward early.",
+   "caption": "I like the look of Man City when they play it forward early.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l072",
    "voice": "main",
    "start": 335.06,
    "end": 341.32,
@@ -1172,7 +1362,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l071",
+   "id": "l073",
    "voice": "second",
    "start": 341.67,
    "end": 346.19,
@@ -1181,49 +1371,64 @@
    "basis": "opinion"
   },
   {
-   "id": "l072",
-   "voice": "main",
-   "start": 349.92,
-   "end": 352.48,
-   "text": "Won back by Barton, and QPR can go again.",
-   "caption": "Won back by Barton, and QPR can go again.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Barton",
-   "team": "QPR"
-  },
-  {
-   "id": "l073",
-   "voice": "main",
-   "start": 352.78,
-   "end": 355.92,
-   "text": "Cisse and Zamora, side by side, both asking for it.",
-   "caption": "Cisse and Zamora, side by side, both asking for it.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Zamora",
-   "team": "QPR"
-  },
-  {
    "id": "l074",
    "voice": "main",
-   "start": 356.22,
-   "end": 359.47,
-   "text": "Silva gets back, and he had no business getting back.",
-   "caption": "Silva gets back, and he had no business getting back.",
+   "start": 349.16,
+   "end": 351.33,
+   "text": "Hart, to Zabaleta, to Nasri. Easy.",
+   "caption": "Hart, to Zabaleta, to Nasri. Easy.",
    "basis": "simulated"
   },
   {
    "id": "l075",
-   "voice": "second",
-   "start": 359.77,
-   "end": 364.74,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Silva working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Silva working.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 351.63,
+   "end": 353.97,
+   "text": "Silva threads it between two of them.",
+   "caption": "Silva threads it between two of them.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Silva",
+   "team": "MCI"
   },
   {
    "id": "l076",
+   "voice": "main",
+   "start": 354.27,
+   "end": 355.87,
+   "text": "Tevez cannot keep it in.",
+   "caption": "Tevez cannot keep it in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l077",
+   "voice": "second",
+   "start": 358.72,
+   "end": 361.29,
+   "text": "Taiwo and Hill have hardly put a foot wrong.",
+   "caption": "Taiwo and Hill have hardly put a foot wrong.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l078",
+   "voice": "main",
+   "start": 361.59,
+   "end": 364.28,
+   "text": "Taiwo drives it along the ground to Zamora.",
+   "caption": "Taiwo drives it along the ground to Zamora.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l079",
+   "voice": "main",
+   "start": 364.58,
+   "end": 367.71,
+   "text": "Silva blocks the pass, and it spins away to nobody.",
+   "caption": "Silva blocks the pass, and it spins away to nobody.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l080",
    "voice": "main",
    "start": 371.8,
    "end": 374.71,
@@ -1232,7 +1437,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l077",
+   "id": "l081",
    "voice": "main",
    "start": 375.06,
    "end": 376.21,
@@ -1241,7 +1446,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l078",
+   "id": "l082",
    "voice": "main",
    "start": 381.46,
    "end": 384.71,
@@ -1250,7 +1455,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l079",
+   "id": "l083",
    "voice": "main",
    "start": 385.06,
    "end": 387.46,
@@ -1259,40 +1464,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l080",
+   "id": "l084",
    "voice": "main",
-   "start": 390.97,
-   "end": 394.17,
-   "text": "Tevez takes it with his back to Hill, and rolls him.",
-   "caption": "Tevez takes it with his back to Hill, and rolls him.",
+   "start": 391.66,
+   "end": 394.29,
+   "text": "Here is Silva, with time to lift his head.",
+   "caption": "Here is Silva, with time to lift his head.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l085",
+   "voice": "main",
+   "start": 394.59,
+   "end": 398.24,
+   "text": "Aguero and Ferdinand have been doing this dance for a while.",
+   "caption": "Aguero and Ferdinand have been doing this dance for a while.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l086",
+   "voice": "main",
+   "start": 398.54,
+   "end": 402.75,
+   "text": "Aguero goes looking for contact and finds only Ferdinand and the turf.",
+   "caption": "Aguero goes looking for contact and finds only Ferdinand and the turf.",
    "basis": "simulated",
    "skill": "pass_short",
-   "player": "Tevez",
+   "player": "Aguero",
    "team": "MCI"
   },
   {
-   "id": "l081",
-   "voice": "main",
-   "start": 394.47,
-   "end": 397.94,
-   "text": "And it will not come down for Tevez. Hill heads it clear.",
-   "caption": "And it will not come down for Tevez. Hill heads it clear.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Hill",
-   "team": "QPR"
-  },
-  {
-   "id": "l082",
-   "voice": "second",
-   "start": 398.24,
-   "end": 403.5,
-   "text": "The first touch from Tevez has been lovely. It gives him a second that others do not have.",
-   "caption": "The first touch from Tevez has been lovely. It gives him a second that others do not have.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l083",
+   "id": "l087",
    "voice": "main",
    "start": 405.06,
    "end": 412.23,
@@ -1301,16 +1503,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l084",
+   "id": "l088",
    "voice": "second",
-   "start": 416.02,
-   "end": 419.84,
-   "text": "Zamora has gone quiet. That worries me more than when he is loud.",
-   "caption": "Zamora has gone quiet. That worries me more than when he is loud.",
+   "start": 416.12,
+   "end": 420.52,
+   "text": "Kenny has been a spectator for a while. That is hard as well, you go cold.",
+   "caption": "Kenny has been a spectator for a while. That is hard as well, you go cold.",
    "basis": "opinion"
   },
   {
-   "id": "l085",
+   "id": "l089",
    "voice": "main",
    "start": 421.91,
    "end": 424.71,
@@ -1319,7 +1521,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l086",
+   "id": "l090",
    "voice": "main",
    "start": 425.06,
    "end": 427.86,
@@ -1328,7 +1530,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l087",
+   "id": "l091",
    "voice": "second",
    "start": 428.21,
    "end": 430.43,
@@ -1337,182 +1539,148 @@
    "basis": "opinion"
   },
   {
-   "id": "l088",
-   "voice": "second",
-   "start": 433.03,
-   "end": 437.72,
-   "text": "Wright-Phillips has had plenty of the ball already. That is a good sign for QPR.",
-   "caption": "Wright-Phillips has had plenty of the ball already. That is a good sign for QPR.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l089",
-   "voice": "main",
-   "start": 438.02,
-   "end": 442.12,
-   "text": "QPR break up the play, and it is Mackie who comes out with the ball.",
-   "caption": "QPR break up the play, and it is Mackie who comes out with the ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l090",
-   "voice": "main",
-   "start": 442.42,
-   "end": 445.05,
-   "text": "Toure saw that coming from a long way off.",
-   "caption": "Toure saw that coming from a long way off.",
-   "basis": "simulated",
-   "skill": "interception",
-   "player": "Toure",
-   "team": "MCI"
-  },
-  {
-   "id": "l091",
-   "voice": "main",
-   "start": 446.82,
-   "end": 449.9,
-   "text": "A little chip from Silva, down the side of Onuoha.",
-   "caption": "A little chip from Silva, down the side of Onuoha.",
-   "basis": "simulated",
-   "skill": "chip_pass",
-   "player": "Silva",
-   "team": "MCI"
-  },
-  {
    "id": "l092",
-   "voice": "main",
-   "start": 450.2,
-   "end": 453.05,
-   "text": "Up goes Onuoha, and it is his ball in the air.",
-   "caption": "Up goes Onuoha, and it is his ball in the air.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Onuoha",
-   "team": "QPR"
+   "voice": "second",
+   "start": 433.72,
+   "end": 437.49,
+   "text": "Mackie saw it. Good players see it. The very good ones play it.",
+   "caption": "Mackie saw it. Good players see it. The very good ones play it.",
+   "basis": "opinion"
   },
   {
    "id": "l093",
-   "voice": "second",
-   "start": 453.35,
-   "end": 456.84,
-   "text": "QPR can choose when to run now. That is a nice place to be.",
-   "caption": "QPR can choose when to run now. That is a nice place to be.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 437.79,
+   "end": 440.36,
+   "text": "Taiwo points where he wants Mackie to go.",
+   "caption": "Taiwo points where he wants Mackie to go.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Taiwo",
+   "team": "QPR"
   },
   {
    "id": "l094",
    "voice": "main",
-   "start": 458.35,
-   "end": 462.05,
-   "text": "Taiwo plays the easy one to Mackie, and moves for the return.",
-   "caption": "Taiwo plays the easy one to Mackie, and moves for the return.",
-   "basis": "simulated"
+   "start": 440.66,
+   "end": 443.74,
+   "text": "Cisse looks up, and there is nobody in the middle.",
+   "caption": "Cisse looks up, and there is nobody in the middle.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Cisse",
+   "team": "QPR"
   },
   {
    "id": "l095",
    "voice": "main",
-   "start": 462.35,
-   "end": 465.49,
-   "text": "Up to Zamora, who is all on his own for the moment.",
-   "caption": "Up to Zamora, who is all on his own for the moment.",
-   "basis": "simulated",
-   "skill": "pass_short"
+   "start": 446.59,
+   "end": 449.73,
+   "text": "A flat pass from Clichy, straight through to Silva.",
+   "caption": "A flat pass from Clichy, straight through to Silva.",
+   "basis": "simulated"
   },
   {
    "id": "l096",
    "voice": "main",
-   "start": 465.79,
-   "end": 468.98,
-   "text": "Zabaleta gets his body in the way, and that is that.",
-   "caption": "Zabaleta gets his body in the way, and that is that.",
+   "start": 450.03,
+   "end": 453.17,
+   "text": "Barton sticks out a boot, and the move is finished.",
+   "caption": "Barton sticks out a boot, and the move is finished.",
    "basis": "simulated"
   },
   {
    "id": "l097",
-   "voice": "main",
-   "start": 471.93,
-   "end": 475.12,
-   "text": "Man City go from right to left, Lescott to Zabaleta.",
-   "caption": "Man City go from right to left, Lescott to Zabaleta.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Lescott",
-   "team": "MCI"
+   "voice": "second",
+   "start": 453.47,
+   "end": 457.52,
+   "text": "Whatever Barton does, he must not let Barry face the goal. Not once.",
+   "caption": "Whatever Barton does, he must not let Barry face the goal. Not once.",
+   "basis": "opinion"
   },
   {
    "id": "l098",
    "voice": "main",
-   "start": 475.42,
-   "end": 479.3,
-   "text": "Hill stays on his feet, waits for it, and then puts his foot in.",
-   "caption": "Hill stays on his feet, waits for it, and then puts his foot in.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Hill",
-   "team": "QPR"
+   "start": 459.29,
+   "end": 462.89,
+   "text": "Mackie is running beyond Zamora, and nobody has told Toure.",
+   "caption": "Mackie is running beyond Zamora, and nobody has told Toure.",
+   "basis": "simulated"
   },
   {
    "id": "l099",
-   "voice": "second",
-   "start": 479.6,
-   "end": 482.34,
-   "text": "Man City need more people in front of the ball.",
-   "caption": "Man City need more people in front of the ball.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 463.19,
+   "end": 465.92,
+   "text": "That is where Zamora wanted it a second ago.",
+   "caption": "That is where Zamora wanted it a second ago.",
+   "basis": "simulated"
   },
   {
    "id": "l100",
-   "voice": "main",
-   "start": 484.89,
-   "end": 488.2,
-   "text": "Derry waits for the traffic to clear, and off he goes.",
-   "caption": "Derry waits for the traffic to clear, and off he goes.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Derry",
-   "team": "QPR"
+   "voice": "second",
+   "start": 466.22,
+   "end": 470.46,
+   "text": "I like how Barton always knows where he is going before the ball arrives.",
+   "caption": "I like how Barton always knows where he is going before the ball arrives.",
+   "basis": "opinion"
   },
   {
    "id": "l101",
-   "voice": "main",
-   "start": 488.5,
-   "end": 491.01,
-   "text": "It is lifted into the channel for Cisse.",
-   "caption": "It is lifted into the channel for Cisse.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 473.51,
+   "end": 478.08,
+   "text": "Aguero is making that defence turn round, and no defender likes to turn round.",
+   "caption": "Aguero is making that defence turn round, and no defender likes to turn round.",
+   "basis": "opinion"
   },
   {
    "id": "l102",
    "voice": "main",
-   "start": 491.31,
-   "end": 493.42,
-   "text": "Kompany nudges it back to safety.",
-   "caption": "Kompany nudges it back to safety.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Kompany",
-   "team": "MCI"
+   "start": 478.38,
+   "end": 481.8,
+   "text": "Nicely stepped in by Lescott, and Man City have it back.",
+   "caption": "Nicely stepped in by Lescott, and Man City have it back.",
+   "basis": "simulated"
   },
   {
    "id": "l103",
-   "voice": "second",
-   "start": 493.72,
-   "end": 496.12,
-   "text": "Man City need the ball, and QPR know it.",
-   "caption": "Man City need the ball, and QPR know it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 482.1,
+   "end": 484.16,
+   "text": "One pass too many from Man City.",
+   "caption": "One pass too many from Man City.",
+   "basis": "simulated"
   },
   {
    "id": "l104",
    "voice": "second",
-   "start": 498.37,
-   "end": 501.8,
-   "text": "Man City need a calm head, and I think it has to be Silva.",
-   "caption": "Man City need a calm head, and I think it has to be Silva.",
+   "start": 486.18,
+   "end": 489.27,
+   "text": "Somewhere there is a trophy with two sets of ribbons.",
+   "caption": "Somewhere there is a trophy with two sets of ribbons.",
    "basis": "opinion"
   },
   {
    "id": "l105",
+   "voice": "second",
+   "start": 491.75,
+   "end": 494.49,
+   "text": "Man City are still in this, all the way in it.",
+   "caption": "Man City are still in this, all the way in it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l106",
+   "voice": "second",
+   "start": 495.96,
+   "end": 499.33,
+   "text": "QPR are enjoying this. Look at how they ask for the ball.",
+   "caption": "QPR are enjoying this. Look at how they ask for the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l107",
    "voice": "main",
    "start": 505.06,
    "end": 511.55,
@@ -1522,7 +1690,16 @@
    "law": "offside_level"
   },
   {
-   "id": "l106",
+   "id": "l108",
+   "voice": "second",
+   "start": 514.53,
+   "end": 518.47,
+   "text": "QPR are waiting for the perfect chance. There is no perfect chance.",
+   "caption": "QPR are waiting for the perfect chance. There is no perfect chance.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l109",
    "voice": "main",
    "start": 519.76,
    "end": 524.71,
@@ -1531,7 +1708,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l107",
+   "id": "l110",
    "voice": "main",
    "start": 525.46,
    "end": 530.93,
@@ -1540,7 +1717,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l108",
+   "id": "l111",
    "voice": "second",
    "start": 531.28,
    "end": 537.22,
@@ -1549,7 +1726,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l109",
+   "id": "l112",
    "voice": "main",
    "start": 537.57,
    "end": 541.95,
@@ -1558,7 +1735,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l110",
+   "id": "l113",
    "voice": "second",
    "start": 542.3,
    "end": 550.19,
@@ -1567,7 +1744,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l111",
+   "id": "l114",
    "voice": "second",
    "start": 555.06,
    "end": 560.09,
@@ -1576,40 +1753,40 @@
    "basis": "sourced"
   },
   {
-   "id": "l112",
+   "id": "l115",
    "voice": "main",
-   "start": 562.83,
-   "end": 566.08,
-   "text": "Man City have won the second ball. It is Barry's now.",
-   "caption": "Man City have won the second ball. It is Barry's now.",
+   "start": 562.82,
+   "end": 566.18,
+   "text": "Nasri and Mackie both go, and Mackie comes out with it.",
+   "caption": "Nasri and Mackie both go, and Mackie comes out with it.",
    "basis": "simulated"
   },
   {
-   "id": "l113",
+   "id": "l116",
    "voice": "main",
-   "start": 566.38,
-   "end": 569.91,
-   "text": "Tevez, a drop of the shoulder, and he is by the first man.",
-   "caption": "Tevez, a drop of the shoulder, and he is by the first man.",
+   "start": 566.48,
+   "end": 569.79,
+   "text": "Zamora stops, and starts, and he is half a yard clear.",
+   "caption": "Zamora stops, and starts, and he is half a yard clear.",
    "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Tevez",
-   "team": "MCI"
-  },
-  {
-   "id": "l114",
-   "voice": "main",
-   "start": 570.21,
-   "end": 572.5,
-   "text": "But Ferdinand reads it and steps in.",
-   "caption": "But Ferdinand reads it and steps in.",
-   "basis": "simulated",
-   "skill": "interception",
-   "player": "Ferdinand",
+   "skill": "change_of_pace",
+   "player": "Zamora",
    "team": "QPR"
   },
   {
-   "id": "l115",
+   "id": "l117",
+   "voice": "main",
+   "start": 570.09,
+   "end": 572.2,
+   "text": "Lescott nudges it back to safety.",
+   "caption": "Lescott nudges it back to safety.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Lescott",
+   "team": "MCI"
+  },
+  {
+   "id": "l118",
    "voice": "main",
    "start": 575.06,
    "end": 580.58,
@@ -1618,43 +1795,34 @@
    "basis": "sourced"
   },
   {
-   "id": "l116",
+   "id": "l119",
    "voice": "main",
-   "start": 582.15,
-   "end": 585.63,
+   "start": 581.58,
+   "end": 585.06,
    "text": "Man City make a change. On comes De Jong. Off goes Toure.",
    "caption": "Man City make a change. On comes De Jong. Off goes Toure.",
    "basis": "sourced"
   },
   {
-   "id": "l117",
-   "voice": "main",
-   "start": 588.36,
-   "end": 591.44,
-   "text": "Man City drop off, so Onuoha can bring it forward.",
-   "caption": "Man City drop off, so Onuoha can bring it forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l118",
-   "voice": "main",
-   "start": 591.74,
-   "end": 595.1,
-   "text": "Cisse pulls out to the left, and Lescott has to follow.",
-   "caption": "Cisse pulls out to the left, and Lescott has to follow.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l119",
-   "voice": "main",
-   "start": 595.4,
-   "end": 598.48,
-   "text": "Nasri sticks out a boot, and the move is finished.",
-   "caption": "Nasri sticks out a boot, and the move is finished.",
-   "basis": "simulated"
-  },
-  {
    "id": "l120",
+   "voice": "second",
+   "start": 588.96,
+   "end": 591.98,
+   "text": "QPR have not lost their heads. That is a good sign.",
+   "caption": "QPR have not lost their heads. That is a good sign.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l121",
+   "voice": "second",
+   "start": 594.93,
+   "end": 597.73,
+   "text": "QPR are still in this. Very much still in this.",
+   "caption": "QPR are still in this. Very much still in this.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l122",
    "voice": "main",
    "start": 605.36,
    "end": 608.72,
@@ -1663,7 +1831,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l121",
+   "id": "l123",
    "voice": "second",
    "start": 609.07,
    "end": 612.84,
@@ -1672,7 +1840,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l122",
+   "id": "l124",
    "voice": "main",
    "start": 613.19,
    "end": 618.77,
@@ -1681,7 +1849,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l123",
+   "id": "l125",
    "voice": "main",
    "start": 620.32,
    "end": 623.69,
@@ -1690,16 +1858,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l124",
+   "id": "l126",
    "voice": "second",
-   "start": 625.93,
-   "end": 628.16,
-   "text": "Aguero just needs one to drop for him.",
-   "caption": "Aguero just needs one to drop for him.",
+   "start": 626.57,
+   "end": 629.66,
+   "text": "Hart has nothing to do and everything to think about.",
+   "caption": "Hart has nothing to do and everything to think about.",
    "basis": "opinion"
   },
   {
-   "id": "l125",
+   "id": "l127",
    "voice": "main",
    "start": 631.59,
    "end": 633.99,
@@ -1708,7 +1876,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l126",
+   "id": "l128",
    "voice": "main",
    "start": 634.34,
    "end": 636.45,
@@ -1717,7 +1885,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l127",
+   "id": "l129",
    "voice": "main",
    "start": 641.36,
    "end": 643.99,
@@ -1726,7 +1894,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l128",
+   "id": "l130",
    "voice": "main",
    "start": 644.34,
    "end": 646.34,
@@ -1735,7 +1903,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l129",
+   "id": "l131",
    "voice": "second",
    "start": 646.69,
    "end": 647.77,
@@ -1744,52 +1912,52 @@
    "basis": "opinion"
   },
   {
-   "id": "l130",
+   "id": "l132",
    "voice": "main",
-   "start": 649.6,
-   "end": 654.78,
+   "start": 649.0,
+   "end": 654.18,
    "text": "A long ball out of nowhere, Lescott wants to head it back, and he heads it straight up!",
    "caption": "A long ball out of nowhere, Lescott wants to head it back, and he heads it straight up!",
    "basis": "sourced"
   },
   {
-   "id": "l131",
+   "id": "l133",
    "voice": "main",
-   "start": 655.13,
-   "end": 658.38,
+   "start": 654.74,
+   "end": 657.99,
    "text": "Cisse is behind him! He hits it first time! One each!",
    "caption": "Cisse is behind him! He hits it first time! One each!",
    "basis": "sourced"
   },
   {
-   "id": "l132",
+   "id": "l134",
    "voice": "second",
-   "start": 658.73,
-   "end": 663.19,
+   "start": 658.34,
+   "end": 662.79,
    "text": "Oh, that is a cold wind. The defender had three seconds and twenty choices.",
    "caption": "Oh, that is a cold wind. The defender had three seconds and twenty choices.",
    "basis": "opinion"
   },
   {
-   "id": "l133",
+   "id": "l135",
    "voice": "main",
-   "start": 663.54,
-   "end": 667.81,
+   "start": 663.14,
+   "end": 667.41,
    "text": "Cisse, number twenty-three, in the forty-eighth minute. It is one each.",
    "caption": "Cisse, number twenty-three, in the forty-eighth minute. It is one each.",
    "basis": "sourced"
   },
   {
-   "id": "l134",
+   "id": "l136",
    "voice": "second",
-   "start": 668.16,
-   "end": 676.33,
+   "start": 667.76,
+   "end": 675.94,
    "text": "He does not wait for the bounce to settle, because Kompany is coming. He hits across the ball, and it goes under Hart before Hart is ready.",
    "caption": "He does not wait for the bounce to settle, because Kompany is coming. He hits across the ball, and it goes under Hart before Hart is ready.",
    "basis": "opinion"
   },
   {
-   "id": "l135",
+   "id": "l137",
    "voice": "main",
    "start": 679.43,
    "end": 683.99,
@@ -1798,7 +1966,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l136",
+   "id": "l138",
    "voice": "main",
    "start": 684.34,
    "end": 686.22,
@@ -1807,7 +1975,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l137",
+   "id": "l139",
    "voice": "main",
    "start": 691.02,
    "end": 693.99,
@@ -1816,7 +1984,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l138",
+   "id": "l140",
    "voice": "main",
    "start": 694.34,
    "end": 696.0,
@@ -1825,43 +1993,49 @@
    "basis": "sourced"
   },
   {
-   "id": "l139",
-   "voice": "main",
-   "start": 700.28,
-   "end": 704.27,
-   "text": "Aguero drags Taiwo out of position, and there is a hole there now.",
-   "caption": "Aguero drags Taiwo out of position, and there is a hole there now.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l140",
-   "voice": "main",
-   "start": 704.57,
-   "end": 707.25,
-   "text": "A touch from Taiwo, and the danger is over.",
-   "caption": "A touch from Taiwo, and the danger is over.",
-   "basis": "simulated"
-  },
-  {
    "id": "l141",
-   "voice": "second",
-   "start": 707.55,
-   "end": 710.63,
-   "text": "I like Lescott. No fuss, no hair gel, just passes.",
-   "caption": "I like Lescott. No fuss, no hair gel, just passes.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 698.73,
+   "end": 702.67,
+   "text": "Lescott to Silva. Silva to Kompany. Man City are happy with that.",
+   "caption": "Lescott to Silva. Silva to Kompany. Man City are happy with that.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Lescott",
+   "team": "MCI"
   },
   {
    "id": "l142",
-   "voice": "second",
-   "start": 713.29,
-   "end": 716.89,
-   "text": "They are not leaving Cisse alone again. Two men, every time.",
-   "caption": "They are not leaving Cisse alone again. Two men, every time.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 702.97,
+   "end": 705.82,
+   "text": "QPR double up, and Aguero has to give it back.",
+   "caption": "QPR double up, and Aguero has to give it back.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Aguero",
+   "team": "MCI"
   },
   {
    "id": "l143",
+   "voice": "second",
+   "start": 706.12,
+   "end": 710.86,
+   "text": "Wright-Phillips covers for everybody. When one man steps out, he fills the hole.",
+   "caption": "Wright-Phillips covers for everybody. When one man steps out, he fills the hole.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l144",
+   "voice": "second",
+   "start": 713.12,
+   "end": 718.44,
+   "text": "Look at the distance between Onuoha and Mackie. Too big. That is where the trouble starts.",
+   "caption": "Look at the distance between Onuoha and Mackie. Too big. That is where the trouble starts.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l145",
    "voice": "main",
    "start": 724.34,
    "end": 732.07,
@@ -1870,7 +2044,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l144",
+   "id": "l146",
    "voice": "second",
    "start": 732.42,
    "end": 739.68,
@@ -1879,16 +2053,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l145",
+   "id": "l147",
    "voice": "second",
-   "start": 742.16,
-   "end": 745.47,
-   "text": "QPR are too honest. Somebody should try something silly.",
-   "caption": "QPR are too honest. Somebody should try something silly.",
+   "start": 743.87,
+   "end": 748.32,
+   "text": "When Mackie has it, everybody else starts to run. That tells you something.",
+   "caption": "When Mackie has it, everybody else starts to run. That tells you something.",
    "basis": "opinion"
   },
   {
-   "id": "l146",
+   "id": "l148",
    "voice": "main",
    "start": 750.34,
    "end": 755.75,
@@ -1897,34 +2071,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l147",
-   "voice": "second",
-   "start": 759.39,
-   "end": 763.33,
-   "text": "Cisse has his goal, and he is playing like a man who wants another.",
-   "caption": "Cisse has his goal, and he is playing like a man who wants another.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l148",
-   "voice": "second",
-   "start": 765.62,
-   "end": 768.59,
-   "text": "Kompany against Cisse. I could watch that all day.",
-   "caption": "Kompany against Cisse. I could watch that all day.",
-   "basis": "opinion"
-  },
-  {
    "id": "l149",
-   "voice": "second",
-   "start": 771.2,
-   "end": 774.8,
-   "text": "A match like this one, Dean needs good legs and a thick skin.",
-   "caption": "A match like this one, Dean needs good legs and a thick skin.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 759.23,
+   "end": 762.65,
+   "text": "Derry and Barry, shoulder to shoulder, and Derry has it.",
+   "caption": "Derry and Barry, shoulder to shoulder, and Derry has it.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Barry",
+   "team": "MCI"
   },
   {
    "id": "l150",
+   "voice": "main",
+   "start": 762.95,
+   "end": 766.09,
+   "text": "Lescott shows him the line, and that is a dead end.",
+   "caption": "Lescott shows him the line, and that is a dead end.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l151",
+   "voice": "second",
+   "start": 766.39,
+   "end": 771.13,
+   "text": "Cisse has gone looking for the ball. He was not getting it where he was standing.",
+   "caption": "Cisse has gone looking for the ball. He was not getting it where he was standing.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l152",
    "voice": "main",
    "start": 776.73,
    "end": 779.58,
@@ -1933,7 +2110,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l151",
+   "id": "l153",
    "voice": "main",
    "start": 785.51,
    "end": 788.99,
@@ -1942,7 +2119,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l152",
+   "id": "l154",
    "voice": "main",
    "start": 789.34,
    "end": 793.78,
@@ -1951,25 +2128,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l153",
-   "voice": "second",
-   "start": 796.7,
-   "end": 800.24,
-   "text": "QPR go left, right, left, like a man looking for his keys.",
-   "caption": "QPR go left, right, left, like a man looking for his keys.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l154",
-   "voice": "second",
-   "start": 802.68,
-   "end": 806.68,
-   "text": "Man City have left the back door open a little. Has anybody noticed?",
-   "caption": "Man City have left the back door open a little. Has anybody noticed?",
-   "basis": "opinion"
-  },
-  {
    "id": "l155",
+   "voice": "second",
+   "start": 796.51,
+   "end": 800.96,
+   "text": "Hill has Aguero in his pocket for the moment. Pockets have holes, mind you.",
+   "caption": "Hill has Aguero in his pocket for the moment. Pockets have holes, mind you.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l156",
+   "voice": "second",
+   "start": 803.74,
+   "end": 808.26,
+   "text": "QPR have the scoreline, Man City have the ball. Which would you rather have?",
+   "caption": "QPR have the scoreline, Man City have the ball. Which would you rather have?",
+   "basis": "opinion"
+  },
+  {
+   "id": "l157",
    "voice": "second",
    "start": 809.34,
    "end": 815.45,
@@ -1978,16 +2155,34 @@
    "basis": "sourced"
   },
   {
-   "id": "l156",
+   "id": "l158",
    "voice": "second",
-   "start": 817.96,
-   "end": 822.7,
-   "text": "A goalkeeper works all the time, even now. Kenny moves up when his team move up.",
-   "caption": "A goalkeeper works all the time, even now. Kenny moves up when his team move up.",
+   "start": 819.17,
+   "end": 823.34,
+   "text": "Ferdinand would rather be anywhere else than one against one with Tevez.",
+   "caption": "Ferdinand would rather be anywhere else than one against one with Tevez.",
    "basis": "opinion"
   },
   {
-   "id": "l157",
+   "id": "l159",
+   "voice": "main",
+   "start": 823.64,
+   "end": 825.81,
+   "text": "Now Man City build, through Nasri.",
+   "caption": "Now Man City build, through Nasri.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l160",
+   "voice": "main",
+   "start": 826.11,
+   "end": 828.62,
+   "text": "Not this time. Mackie gets back in time.",
+   "caption": "Not this time. Mackie gets back in time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l161",
    "voice": "second",
    "start": 829.34,
    "end": 836.08,
@@ -1997,16 +2192,16 @@
    "law": "backpass"
   },
   {
-   "id": "l158",
+   "id": "l162",
    "voice": "second",
-   "start": 838.89,
-   "end": 842.55,
-   "text": "Zamora keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Zamora keeps drifting inside. That leaves the whole wing open.",
+   "start": 838.86,
+   "end": 841.38,
+   "text": "QPR are getting closer together. It helps.",
+   "caption": "QPR are getting closer together. It helps.",
    "basis": "opinion"
   },
   {
-   "id": "l159",
+   "id": "l163",
    "voice": "main",
    "start": 843.92,
    "end": 848.99,
@@ -2015,7 +2210,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l160",
+   "id": "l164",
    "voice": "main",
    "start": 849.74,
    "end": 853.95,
@@ -2024,7 +2219,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l161",
+   "id": "l165",
    "voice": "second",
    "start": 854.3,
    "end": 860.82,
@@ -2033,7 +2228,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l162",
+   "id": "l166",
    "voice": "main",
    "start": 861.17,
    "end": 865.5,
@@ -2042,7 +2237,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l163",
+   "id": "l167",
    "voice": "second",
    "start": 865.85,
    "end": 874.08,
@@ -2051,76 +2246,52 @@
    "basis": "opinion"
   },
   {
-   "id": "l164",
+   "id": "l168",
    "voice": "main",
-   "start": 875.51,
-   "end": 880.24,
+   "start": 875.41,
+   "end": 880.14,
    "text": "Good work by Tevez, and Nasri has a sight of goal, on the left side of the box!",
    "caption": "Good work by Tevez, and Nasri has a sight of goal, on the left side of the box!",
    "basis": "sourced"
   },
   {
-   "id": "l165",
+   "id": "l169",
    "voice": "main",
-   "start": 880.59,
-   "end": 882.59,
+   "start": 880.49,
+   "end": 882.49,
    "text": "It hits a body and spins clear.",
    "caption": "It hits a body and spins clear.",
    "basis": "sourced"
   },
   {
-   "id": "l166",
+   "id": "l170",
    "voice": "main",
-   "start": 883.85,
-   "end": 887.22,
+   "start": 884.0,
+   "end": 887.36,
    "text": "A change for Man City. Barry goes off, and Dzeko is on.",
    "caption": "A change for Man City. Barry goes off, and Dzeko is on.",
    "basis": "sourced"
   },
   {
-   "id": "l167",
-   "voice": "main",
-   "start": 890.07,
-   "end": 893.6,
-   "text": "Hill strokes it across to Onuoha, who has nobody near him.",
-   "caption": "Hill strokes it across to Onuoha, who has nobody near him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 893.9,
-   "end": 897.15,
-   "text": "QPR have it in the last third, and Traore is calling.",
-   "caption": "QPR have it in the last third, and Traore is calling.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Traore",
-   "team": "QPR"
-  },
-  {
-   "id": "l169",
-   "voice": "main",
-   "start": 897.45,
-   "end": 900.48,
-   "text": "Dzeko arrives like a train, and he gets the ball.",
-   "caption": "Dzeko arrives like a train, and he gets the ball.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Dzeko",
-   "team": "MCI"
-  },
-  {
-   "id": "l170",
+   "id": "l171",
    "voice": "second",
-   "start": 900.78,
-   "end": 904.49,
-   "text": "Derry takes the ball in places where other people throw it away.",
-   "caption": "Derry takes the ball in places where other people throw it away.",
+   "start": 891.41,
+   "end": 894.95,
+   "text": "QPR have more of the ball. That is a statistic, not a goal.",
+   "caption": "QPR have more of the ball. That is a statistic, not a goal.",
    "basis": "opinion"
   },
   {
-   "id": "l171",
+   "id": "l172",
+   "voice": "second",
+   "start": 896.34,
+   "end": 900.91,
+   "text": "They talk about forwards all week. It is the Man City midfield doing the work.",
+   "caption": "They talk about forwards all week. It is the Man City midfield doing the work.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l173",
    "voice": "main",
    "start": 905.79,
    "end": 908.99,
@@ -2129,7 +2300,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l172",
+   "id": "l174",
    "voice": "main",
    "start": 909.34,
    "end": 911.28,
@@ -2138,25 +2309,40 @@
    "basis": "sourced"
   },
   {
-   "id": "l173",
-   "voice": "second",
-   "start": 914.12,
-   "end": 916.8,
-   "text": "Get it into Tevez, and get people around him.",
-   "caption": "Get it into Tevez, and get people around him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l174",
-   "voice": "second",
-   "start": 919.1,
-   "end": 922.01,
-   "text": "Man City have stopped passing and started praying.",
-   "caption": "Man City have stopped passing and started praying.",
-   "basis": "opinion"
-  },
-  {
    "id": "l175",
+   "voice": "main",
+   "start": 914.8,
+   "end": 917.09,
+   "text": "Taiwo kills it with his first touch.",
+   "caption": "Taiwo kills it with his first touch.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Taiwo",
+   "team": "QPR"
+  },
+  {
+   "id": "l176",
+   "voice": "main",
+   "start": 917.39,
+   "end": 921.26,
+   "text": "Wright-Phillips spreads it wide, and Traore lets it come to him.",
+   "caption": "Wright-Phillips spreads it wide, and Traore lets it come to him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l177",
+   "voice": "main",
+   "start": 921.56,
+   "end": 923.45,
+   "text": "De Jong nicks it off his toe.",
+   "caption": "De Jong nicks it off his toe.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "De Jong",
+   "team": "MCI"
+  },
+  {
+   "id": "l178",
    "voice": "main",
    "start": 925.79,
    "end": 928.99,
@@ -2165,7 +2351,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l176",
+   "id": "l179",
    "voice": "main",
    "start": 929.34,
    "end": 931.79,
@@ -2174,35 +2360,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l177",
-   "voice": "main",
-   "start": 934.72,
-   "end": 937.34,
-   "text": "Quick, quick, quick. Silva, Tevez, Aguero.",
-   "caption": "Quick, quick, quick. Silva, Tevez, Aguero.",
-   "basis": "simulated",
-   "skill": "pass_short"
-  },
-  {
-   "id": "l178",
-   "voice": "main",
-   "start": 937.64,
-   "end": 939.99,
-   "text": "QPR mop it up, and Hill walks it out.",
-   "caption": "QPR mop it up, and Hill walks it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l179",
+   "id": "l180",
    "voice": "second",
-   "start": 940.29,
-   "end": 944.17,
-   "text": "Man City have to throw bodies forward. What have they got to lose?",
-   "caption": "Man City have to throw bodies forward. What have they got to lose?",
+   "start": 934.97,
+   "end": 937.54,
+   "text": "The clock is the best defender QPR have got.",
+   "caption": "The clock is the best defender QPR have got.",
    "basis": "opinion"
   },
   {
-   "id": "l180",
+   "id": "l181",
+   "voice": "second",
+   "start": 940.43,
+   "end": 943.45,
+   "text": "Man City are running out of time, and they know it.",
+   "caption": "Man City are running out of time, and they know it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l182",
    "voice": "main",
    "start": 949.34,
    "end": 955.14,
@@ -2211,106 +2387,118 @@
    "basis": "sourced"
   },
   {
-   "id": "l181",
+   "id": "l183",
    "voice": "main",
-   "start": 957.04,
-   "end": 961.09,
+   "start": 956.68,
+   "end": 960.73,
    "text": "The board goes up for Man City. On comes Balotelli. Off goes Tevez.",
    "caption": "The board goes up for Man City. On comes Balotelli. Off goes Tevez.",
    "basis": "sourced"
   },
   {
-   "id": "l182",
+   "id": "l184",
    "voice": "main",
-   "start": 962.98,
-   "end": 965.71,
+   "start": 962.12,
+   "end": 964.86,
    "text": "QPR make a change. Bothroyd replaces Zamora.",
    "caption": "QPR make a change. Bothroyd replaces Zamora.",
    "basis": "sourced"
   },
   {
-   "id": "l183",
+   "id": "l185",
    "voice": "main",
-   "start": 967.42,
-   "end": 970.1,
+   "start": 966.67,
+   "end": 969.35,
    "text": "Bothroyd goes into the book. A yellow card.",
    "caption": "Bothroyd goes into the book. A yellow card.",
    "basis": "sourced"
   },
   {
-   "id": "l184",
+   "id": "l186",
    "voice": "main",
-   "start": 971.76,
-   "end": 975.58,
+   "start": 970.33,
+   "end": 974.14,
    "text": "Aguero saves it from going out, and Dzeko shoots from close in!",
    "caption": "Aguero saves it from going out, and Dzeko shoots from close in!",
    "basis": "sourced"
   },
   {
-   "id": "l185",
+   "id": "l187",
    "voice": "main",
-   "start": 975.93,
-   "end": 979.41,
+   "start": 974.49,
+   "end": 977.97,
    "text": "Kenny, with the end of his boot! What a day he is having!",
    "caption": "Kenny, with the end of his boot! What a day he is having!",
    "basis": "sourced"
   },
   {
-   "id": "l186",
+   "id": "l188",
    "voice": "main",
-   "start": 980.7,
-   "end": 982.99,
+   "start": 979.92,
+   "end": 982.2,
    "text": "Balotelli hits it as hard as he can!",
    "caption": "Balotelli hits it as hard as he can!",
    "basis": "sourced"
   },
   {
-   "id": "l187",
+   "id": "l189",
    "voice": "main",
-   "start": 983.34,
-   "end": 985.96,
+   "start": 982.55,
+   "end": 985.18,
    "text": "Straight into the hands of the goalkeeper.",
    "caption": "Straight into the hands of the goalkeeper.",
    "basis": "sourced"
   },
   {
-   "id": "l188",
-   "voice": "main",
-   "start": 990.12,
-   "end": 993.71,
-   "text": "Balotelli closes him down, but Taiwo is out the other side.",
-   "caption": "Balotelli closes him down, but Taiwo is out the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 994.01,
-   "end": 997.26,
-   "text": "QPR have got Man City running towards their own goal.",
-   "caption": "QPR have got Man City running towards their own goal.",
-   "basis": "simulated"
-  },
-  {
    "id": "l190",
    "voice": "main",
-   "start": 997.56,
-   "end": 1001.15,
-   "text": "Man City shut the gate, with Silva the last man through it.",
-   "caption": "Man City shut the gate, with Silva the last man through it.",
-   "basis": "simulated"
+   "start": 987.34,
+   "end": 990.42,
+   "text": "Aguero brings it down as if it had a string on it.",
+   "caption": "Aguero brings it down as if it had a string on it.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Aguero",
+   "team": "MCI"
   },
   {
    "id": "l191",
-   "voice": "second",
-   "start": 1001.45,
-   "end": 1004.36,
-   "text": "Every pass sideways is a few more seconds for QPR.",
-   "caption": "Every pass sideways is a few more seconds for QPR.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 990.72,
+   "end": 992.95,
+   "text": "Wright-Phillips hustles him off it.",
+   "caption": "Wright-Phillips hustles him off it.",
+   "basis": "simulated"
   },
   {
    "id": "l192",
+   "voice": "second",
+   "start": 993.25,
+   "end": 996.16,
+   "text": "Get it into Balotelli, and get people around him.",
+   "caption": "Get it into Balotelli, and get people around him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l193",
+   "voice": "second",
+   "start": 998.59,
+   "end": 1001.11,
+   "text": "Every clearance is worth a goal to QPR now.",
+   "caption": "Every clearance is worth a goal to QPR now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l194",
+   "voice": "second",
+   "start": 1002.66,
+   "end": 1005.58,
+   "text": "Man City need two. So they need one very quickly.",
+   "caption": "Man City need two. So they need one very quickly.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l195",
    "voice": "main",
    "start": 1009.34,
    "end": 1013.15,
@@ -2319,7 +2507,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l196",
    "voice": "main",
    "start": 1016.08,
    "end": 1018.99,
@@ -2328,7 +2516,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l194",
+   "id": "l197",
    "voice": "main",
    "start": 1019.34,
    "end": 1021.28,
@@ -2337,34 +2525,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l195",
+   "id": "l198",
    "voice": "main",
-   "start": 1024.84,
-   "end": 1028.2,
-   "text": "Balotelli makes the run nobody sees, and Silva sees it.",
-   "caption": "Balotelli makes the run nobody sees, and Silva sees it.",
+   "start": 1024.47,
+   "end": 1027.55,
+   "text": "Won back by Wright-Phillips, and QPR can go again.",
+   "caption": "Won back by Wright-Phillips, and QPR can go again.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Wright-Phillips",
+   "team": "QPR"
+  },
+  {
+   "id": "l199",
+   "voice": "main",
+   "start": 1027.85,
+   "end": 1030.76,
+   "text": "Lescott slides, and he takes the ball, cleanly.",
+   "caption": "Lescott slides, and he takes the ball, cleanly.",
    "basis": "simulated"
   },
   {
-   "id": "l196",
-   "voice": "main",
-   "start": 1028.5,
-   "end": 1031.75,
-   "text": "Hill makes himself big, and Man City have to go back.",
-   "caption": "Hill makes himself big, and Man City have to go back.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l197",
+   "id": "l200",
    "voice": "second",
-   "start": 1032.05,
-   "end": 1035.99,
-   "text": "Man City are sending everybody forward. It leaves Hart very lonely.",
-   "caption": "Man City are sending everybody forward. It leaves Hart very lonely.",
+   "start": 1031.06,
+   "end": 1033.97,
+   "text": "I like Hill. No fuss, no hair gel, just passes.",
+   "caption": "I like Hill. No fuss, no hair gel, just passes.",
    "basis": "opinion"
   },
   {
-   "id": "l198",
+   "id": "l201",
    "voice": "main",
    "start": 1036.76,
    "end": 1038.99,
@@ -2373,7 +2564,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l199",
+   "id": "l202",
    "voice": "main",
    "start": 1039.34,
    "end": 1041.62,
@@ -2382,34 +2573,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l200",
-   "voice": "second",
-   "start": 1044.05,
-   "end": 1046.28,
-   "text": "QPR are in no hurry over anything now.",
-   "caption": "QPR are in no hurry over anything now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l201",
-   "voice": "second",
-   "start": 1048.81,
-   "end": 1052.69,
-   "text": "Traore has tried the outside. I think he will try the inside next.",
-   "caption": "Traore has tried the outside. I think he will try the inside next.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l202",
-   "voice": "second",
-   "start": 1054.29,
-   "end": 1058.52,
-   "text": "They are doubling up on Bothroyd every time he gets it. That is respect.",
-   "caption": "They are doubling up on Bothroyd every time he gets it. That is respect.",
-   "basis": "opinion"
-  },
-  {
    "id": "l203",
+   "voice": "main",
+   "start": 1045.55,
+   "end": 1048.46,
+   "text": "Kompany, number four, on the ball for Man City.",
+   "caption": "Kompany, number four, on the ball for Man City.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l204",
+   "voice": "main",
+   "start": 1048.76,
+   "end": 1051.05,
+   "text": "Balotelli takes it on the half turn.",
+   "caption": "Balotelli takes it on the half turn.",
+   "basis": "simulated",
+   "skill": "half_turn",
+   "player": "Balotelli",
+   "team": "MCI"
+  },
+  {
+   "id": "l205",
+   "voice": "main",
+   "start": 1051.35,
+   "end": 1054.77,
+   "text": "Good covering by Mackie. That could have been a problem.",
+   "caption": "Good covering by Mackie. That could have been a problem.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l206",
    "voice": "main",
    "start": 1059.34,
    "end": 1062.87,
@@ -2418,85 +2612,85 @@
    "basis": "sourced"
   },
   {
-   "id": "l204",
-   "voice": "second",
-   "start": 1066.8,
-   "end": 1070.0,
-   "text": "Kenny has a good voice. You can hear him from up here.",
-   "caption": "Kenny has a good voice. You can hear him from up here.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l205",
-   "voice": "main",
-   "start": 1070.3,
-   "end": 1074.24,
-   "text": "Mackie is in the hole between the lines, and here comes the ball.",
-   "caption": "Mackie is in the hole between the lines, and here comes the ball.",
-   "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Mackie",
-   "team": "QPR"
-  },
-  {
-   "id": "l206",
-   "voice": "main",
-   "start": 1074.54,
-   "end": 1077.67,
-   "text": "QPR have to turn round. Man City left them no door.",
-   "caption": "QPR have to turn round. Man City left them no door.",
-   "basis": "simulated"
-  },
-  {
    "id": "l207",
-   "voice": "second",
-   "start": 1080.54,
-   "end": 1083.85,
-   "text": "QPR are counting seconds, Man City are counting chances.",
-   "caption": "QPR are counting seconds, Man City are counting chances.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1065.77,
+   "end": 1068.23,
+   "text": "Onuoha is allowed to come, so he comes.",
+   "caption": "Onuoha is allowed to come, so he comes.",
+   "basis": "simulated"
   },
   {
    "id": "l208",
    "voice": "main",
-   "start": 1086.66,
-   "end": 1089.57,
-   "text": "Silva lifts it over one man, down to Balotelli.",
-   "caption": "Silva lifts it over one man, down to Balotelli.",
-   "basis": "simulated",
-   "skill": "chip_pass",
-   "player": "Silva",
-   "team": "MCI"
-  },
-  {
-   "id": "l209",
-   "voice": "main",
-   "start": 1089.87,
-   "end": 1092.89,
-   "text": "He waits too long, and Ferdinand closes the door.",
-   "caption": "He waits too long, and Ferdinand closes the door.",
+   "start": 1068.53,
+   "end": 1073.88,
+   "text": "The last pass is too strong, and Kenny has seen the best of that move from a long way off.",
+   "caption": "The last pass is too strong, and Kenny has seen the best of that move from a long way off.",
    "basis": "simulated"
   },
   {
-   "id": "l210",
+   "id": "l209",
    "voice": "second",
-   "start": 1093.19,
-   "end": 1095.71,
-   "text": "Every clearance is worth a goal to QPR now.",
-   "caption": "Every clearance is worth a goal to QPR now.",
+   "start": 1074.18,
+   "end": 1077.27,
+   "text": "I think Traore is one good touch away from something.",
+   "caption": "I think Traore is one good touch away from something.",
    "basis": "opinion"
+  },
+  {
+   "id": "l210",
+   "voice": "main",
+   "start": 1079.06,
+   "end": 1081.74,
+   "text": "Loose ball, and it is Nasri who gets there.",
+   "caption": "Loose ball, and it is Nasri who gets there.",
+   "basis": "simulated"
   },
   {
    "id": "l211",
-   "voice": "second",
-   "start": 1097.87,
-   "end": 1100.44,
-   "text": "The clock is the best defender QPR have got.",
-   "caption": "The clock is the best defender QPR have got.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1082.04,
+   "end": 1085.58,
+   "text": "Man City have it in the last third, and Aguero is calling.",
+   "caption": "Man City have it in the last third, and Aguero is calling.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Aguero",
+   "team": "MCI"
   },
   {
    "id": "l212",
+   "voice": "main",
+   "start": 1085.88,
+   "end": 1089.81,
+   "text": "Aguero is caught between two ideas, and Ferdinand takes the ball.",
+   "caption": "Aguero is caught between two ideas, and Ferdinand takes the ball.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Aguero",
+   "team": "MCI"
+  },
+  {
+   "id": "l213",
+   "voice": "second",
+   "start": 1091.97,
+   "end": 1097.4,
+   "text": "If Bothroyd and Traore stay close, they are dangerous. If they stay apart, they are lonely.",
+   "caption": "If Bothroyd and Traore stay close, they are dangerous. If they stay apart, they are lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l214",
+   "voice": "second",
+   "start": 1099.25,
+   "end": 1103.36,
+   "text": "There goes Bothroyd again. If you pay for a ticket, you pay for that.",
+   "caption": "There goes Bothroyd again. If you pay for a ticket, you pay for that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l215",
    "voice": "main",
    "start": 1107.22,
    "end": 1110.99,
@@ -2505,7 +2699,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l213",
+   "id": "l216",
    "voice": "main",
    "start": 1111.34,
    "end": 1113.68,
@@ -2514,40 +2708,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l214",
-   "voice": "main",
-   "start": 1116.78,
-   "end": 1119.29,
-   "text": "Silva gives it away, straight to Mackie.",
-   "caption": "Silva gives it away, straight to Mackie.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Silva",
-   "team": "MCI"
-  },
-  {
-   "id": "l215",
-   "voice": "main",
-   "start": 1119.59,
-   "end": 1122.44,
-   "text": "Traore tries to turn Zabaleta. He nearly does.",
-   "caption": "Traore tries to turn Zabaleta. He nearly does.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l216",
-   "voice": "main",
-   "start": 1122.74,
-   "end": 1125.65,
-   "text": "Zabaleta puts it out for a throw. Safety first.",
-   "caption": "Zabaleta puts it out for a throw. Safety first.",
-   "basis": "simulated",
-   "skill": "throw_in",
-   "player": "Zabaleta",
-   "team": "MCI"
-  },
-  {
    "id": "l217",
+   "voice": "second",
+   "start": 1116.63,
+   "end": 1120.68,
+   "text": "Bothroyd is asking questions. Zabaleta does not have all the answers.",
+   "caption": "Bothroyd is asking questions. Zabaleta does not have all the answers.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l218",
+   "voice": "second",
+   "start": 1122.12,
+   "end": 1126.35,
+   "text": "Good players make time. Wright-Phillips has made himself a whole second.",
+   "caption": "Good players make time. Wright-Phillips has made himself a whole second.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l219",
    "voice": "main",
    "start": 1129.45,
    "end": 1132.99,
@@ -2556,7 +2735,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l218",
+   "id": "l220",
    "voice": "main",
    "start": 1133.74,
    "end": 1138.29,
@@ -2565,7 +2744,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l219",
+   "id": "l221",
    "voice": "second",
    "start": 1138.64,
    "end": 1143.84,
@@ -2574,7 +2753,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l220",
+   "id": "l222",
    "voice": "main",
    "start": 1144.19,
    "end": 1148.86,
@@ -2583,7 +2762,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l221",
+   "id": "l223",
    "voice": "second",
    "start": 1149.21,
    "end": 1157.49,
@@ -2592,16 +2771,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l222",
+   "id": "l224",
    "voice": "main",
-   "start": 1159.06,
-   "end": 1165.83,
+   "start": 1159.32,
+   "end": 1166.09,
    "text": "It is over at Sunderland. United have won. The United players are standing on the pitch, waiting to hear from here.",
    "caption": "It is over at Sunderland. United have won. The United players are standing on the pitch, waiting to hear from here.",
    "basis": "sourced"
   },
   {
-   "id": "l223",
+   "id": "l225",
    "voice": "main",
    "start": 1171.41,
    "end": 1176.99,
@@ -2610,7 +2789,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l224",
+   "id": "l226",
    "voice": "main",
    "start": 1177.74,
    "end": 1183.32,
@@ -2619,7 +2798,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l225",
+   "id": "l227",
    "voice": "second",
    "start": 1183.67,
    "end": 1187.49,
@@ -2628,7 +2807,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l226",
+   "id": "l228",
    "voice": "main",
    "start": 1187.84,
    "end": 1193.31,
@@ -2637,7 +2816,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l227",
+   "id": "l229",
    "voice": "second",
    "start": 1193.66,
    "end": 1203.2,
@@ -2646,118 +2825,118 @@
    "basis": "opinion"
   },
   {
-   "id": "l228",
+   "id": "l230",
    "voice": "main",
-   "start": 1204.55,
-   "end": 1207.01,
+   "start": 1204.77,
+   "end": 1207.22,
    "text": "Yellow, for Aguero. He shakes his head.",
    "caption": "Yellow, for Aguero. He shakes his head.",
    "basis": "sourced"
   },
   {
-   "id": "l229",
+   "id": "l231",
    "voice": "second",
-   "start": 1207.36,
-   "end": 1210.96,
+   "start": 1207.57,
+   "end": 1211.17,
    "text": "He has taken his shirt off. He can pay that one with a smile.",
    "caption": "He has taken his shirt off. He can pay that one with a smile.",
    "basis": "sourced"
   },
   {
-   "id": "l230",
+   "id": "l232",
    "voice": "main",
-   "start": 1212.17,
-   "end": 1214.52,
+   "start": 1213.05,
+   "end": 1215.39,
    "text": "The whistle goes, and it is all over!",
    "caption": "The whistle goes, and it is all over!",
    "basis": "sourced"
   },
   {
-   "id": "l231",
+   "id": "l233",
    "voice": "main",
-   "start": 1214.87,
-   "end": 1219.71,
+   "start": 1215.74,
+   "end": 1220.58,
    "text": "Manchester City are champions of England! For the first time in forty-four years!",
    "caption": "Manchester City are champions of England! For the first time in forty-four years!",
    "basis": "sourced"
   },
   {
-   "id": "l232",
+   "id": "l234",
    "voice": "second",
-   "start": 1220.06,
-   "end": 1227.03,
+   "start": 1220.93,
+   "end": 1227.91,
    "text": "The clock said ninety-three minutes and twenty seconds. In this part of Manchester they will put that number on scarves.",
    "caption": "The clock said ninety-three minutes and twenty seconds. In this part of Manchester they will put that number on scarves.",
    "basis": "opinion"
   },
   {
-   "id": "l233",
+   "id": "l235",
    "voice": "main",
-   "start": 1227.38,
-   "end": 1234.49,
+   "start": 1228.26,
+   "end": 1235.37,
    "text": "And QPR are safe as well. Bolton have only drawn. So everybody on this pitch is smiling, except the one who was sent off.",
    "caption": "And QPR are safe as well. Bolton have only drawn. So everybody on this pitch is smiling, except the one who was sent off.",
    "basis": "sourced"
   },
   {
-   "id": "l234",
+   "id": "l236",
    "voice": "main",
-   "start": 1234.84,
-   "end": 1238.32,
+   "start": 1235.72,
+   "end": 1239.2,
    "text": "In Sunderland, somebody has just told the United players.",
    "caption": "In Sunderland, somebody has just told the United players.",
    "basis": "sourced"
   },
   {
-   "id": "l235",
+   "id": "l237",
    "voice": "main",
-   "start": 1239.47,
-   "end": 1243.86,
+   "start": 1240.35,
+   "end": 1244.73,
    "text": "Goals for Man City. Zabaleta, thirty-nine. Dzeko, ninety. Aguero, ninety.",
    "caption": "Goals for Man City. Zabaleta, thirty-nine. Dzeko, ninety. Aguero, ninety.",
    "basis": "sourced"
   },
   {
-   "id": "l236",
+   "id": "l238",
    "voice": "main",
-   "start": 1244.21,
-   "end": 1247.46,
+   "start": 1245.08,
+   "end": 1248.33,
    "text": "Goals for QPR. Cisse, forty-eight. Mackie, sixty-six.",
    "caption": "Goals for QPR. Cisse, forty-eight. Mackie, sixty-six.",
    "basis": "sourced"
   },
   {
-   "id": "l237",
+   "id": "l239",
    "voice": "main",
-   "start": 1247.81,
-   "end": 1250.95,
+   "start": 1248.68,
+   "end": 1251.82,
    "text": "The count of cards is two yellow cards and one red.",
    "caption": "The count of cards is two yellow cards and one red.",
    "basis": "sourced"
   },
   {
-   "id": "l238",
+   "id": "l240",
    "voice": "second",
-   "start": 1251.3,
-   "end": 1255.69,
+   "start": 1252.17,
+   "end": 1256.57,
    "text": "Never leave early. I know you want to beat the traffic. Never leave early.",
    "caption": "Never leave early. I know you want to beat the traffic. Never leave early.",
    "basis": "sourced"
   },
   {
-   "id": "l239",
+   "id": "l241",
    "voice": "second",
-   "start": 1256.04,
-   "end": 1263.35,
-   "text": "What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.",
-   "caption": "What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.",
+   "start": 1256.92,
+   "end": 1262.4,
+   "text": "Every goal, every booking and every change is on record. The play that links them is our own.",
+   "caption": "Every goal, every booking and every change is on record. The play that links them is our own.",
    "basis": "sourced"
   },
   {
-   "id": "l240",
+   "id": "l242",
    "voice": "main",
-   "start": 1263.7,
-   "end": 1268.26,
+   "start": 1262.75,
+   "end": 1267.31,
    "text": "That was one great match. We have plenty more. See you at the next kick-off.",
    "caption": "That was one great match. We have plenty more. See you at the next kick-off.",
    "basis": "opinion"

@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 2024,
  "key": "014-england-spain-2024",
- "length_s": 1165.7,
+ "length_s": 1169.0,
  "teams": [
   "England",
   "Spain"
@@ -78,13 +78,32 @@
    "t": 263.29,
    "clock_t": 263.29,
    "type": "chance",
-   "minute": "13"
+   "minute": "13",
+   "player": "Le Normand",
+   "helper": "Rodri",
+   "head": false,
+   "foot": "R",
+   "team": "ESP",
+   "words": [
+    "Corner to Spain, Rodri wins it, and it drops for Le Normand!",
+    "He tries to hook it over his shoulder. Not today."
+   ]
   },
   {
    "t": 303.29,
    "clock_t": 303.29,
    "type": "block",
-   "minute": "17"
+   "minute": "17",
+   "player": "Rice",
+   "helper": "Saka",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "ENG",
+   "words": [
+    "Saka goes outside, he pulls it back for Rice, on the edge!",
+    "Blocked."
+   ]
   },
   {
    "t": 323.29,
@@ -114,7 +133,16 @@
    "t": 413.29,
    "clock_t": 413.29,
    "type": "save",
-   "minute": "28"
+   "minute": "28",
+   "player": "Ruiz",
+   "helper": "Carvajal",
+   "head": false,
+   "foot": "R",
+   "team": "ESP",
+   "words": [
+    "Carvajal rolls it back, Ruiz, in the box, with his right!",
+    "Pickford picks it up. It is the first shot on target, and it is not much of one."
+   ]
   },
   {
    "t": 443.49,
@@ -131,7 +159,17 @@
    "t": 483.29,
    "clock_t": 483.29,
    "type": "block",
-   "minute": "35"
+   "minute": "35",
+   "player": "Olmo",
+   "helper": "Yamal",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "ESP",
+   "words": [
+    "Yamal gives it to Olmo. Right foot, from outside the box!",
+    "England close the door just in time. Blocked!"
+   ]
   },
   {
    "t": 503.29,
@@ -149,19 +187,48 @@
    "t": 563.29,
    "clock_t": 563.29,
    "type": "block",
-   "minute": "43"
+   "minute": "43",
+   "player": "Morata",
+   "by": "Guehi",
+   "head": false,
+   "foot": "R",
+   "team": "ESP",
+   "words": [
+    "Morata has turned Stones, he is in the box!",
+    "Guehi goes to ground in front of him! What a tackle!"
+   ]
   },
   {
    "t": 583.29,
    "clock_t": 583.29,
    "type": "block",
-   "minute": "45"
+   "minute": "45",
+   "player": "Kane",
+   "helper": "Bellingham",
+   "by": "Rodri",
+   "head": false,
+   "foot": "R",
+   "team": "ENG",
+   "words": [
+    "Bellingham wins it back high up, he finds Kane!",
+    "Rodri slides in and blocks it! And look, Rodri has hurt himself there."
+   ]
   },
   {
    "t": 593.29,
    "clock_t": 593.29,
    "type": "save",
-   "minute": "45+1"
+   "minute": "45+1",
+   "player": "Foden",
+   "helper": "Rice",
+   "head": false,
+   "foot": "R",
+   "dist": 5.5,
+   "team": "ENG",
+   "words": [
+    "A deep free kick from Rice, Foden is alone at the far post!",
+    "Simon has him covered at the near side! No angle!"
+   ]
   },
   {
    "t": 635.9,
@@ -180,7 +247,7 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 647.12,
+   "t": 647.44,
    "clock_t": 645.6,
    "type": "goal",
    "minute": "47",
@@ -203,10 +270,19 @@
    }
   },
   {
-   "t": 678.86,
+   "t": 679.09,
    "clock_t": 665.6,
    "type": "chance",
-   "minute": "49"
+   "minute": "49",
+   "player": "Olmo",
+   "helper": "Williams",
+   "head": false,
+   "foot": "R",
+   "team": "ESP",
+   "words": [
+    "Williams gives it to Olmo now, right in front of goal!",
+    "Wide! That was nearly two in two minutes!"
+   ]
   },
   {
    "t": 705.6,
@@ -215,7 +291,7 @@
    "minute": "53"
   },
   {
-   "t": 712.72,
+   "t": 712.66,
    "clock_t": 705.8,
    "type": "card",
    "minute": "53",
@@ -229,13 +305,31 @@
    "t": 725.6,
    "clock_t": 725.6,
    "type": "chance",
-   "minute": "55"
+   "minute": "55",
+   "player": "Morata",
+   "helper": "Yamal",
+   "head": false,
+   "foot": "R",
+   "team": "ESP",
+   "words": [
+    "Yamal sends Morata through! He goes round, he shoots!",
+    "Past the far post! Stones clears up behind him."
+   ]
   },
   {
    "t": 735.6,
    "clock_t": 735.6,
    "type": "chance",
-   "minute": "56"
+   "minute": "56",
+   "player": "Williams",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "ESP",
+   "words": [
+    "Williams, from outside, he bends it!",
+    "Just wide! Pickford was not getting that one."
+   ]
   },
   {
    "t": 755.6,
@@ -250,7 +344,7 @@
    "minute": "61"
   },
   {
-   "t": 799.71,
+   "t": 799.08,
    "clock_t": 785.9,
    "type": "substitution",
    "minute": "61",
@@ -269,19 +363,47 @@
    "t": 815.6,
    "clock_t": 815.6,
    "type": "chance",
-   "minute": "64"
+   "minute": "64",
+   "player": "Bellingham",
+   "head": false,
+   "foot": "L",
+   "dist": 19,
+   "team": "ENG",
+   "words": [
+    "Bellingham turns away from two men, left foot, from outside!",
+    "Just past the post! That is better from England!"
+   ]
   },
   {
    "t": 835.6,
    "clock_t": 835.6,
    "type": "save",
-   "minute": "66"
+   "minute": "66",
+   "player": "Yamal",
+   "helper": "Olmo",
+   "head": false,
+   "foot": "L",
+   "team": "ESP",
+   "words": [
+    "Olmo to Yamal, he has the goal in front of him, left foot!",
+    "Pickford! Full stretch, with one hand! He has kept England alive!"
+   ]
   },
   {
    "t": 845.6,
    "clock_t": 845.6,
    "type": "block",
-   "minute": "67"
+   "minute": "67",
+   "player": "Laporte",
+   "helper": "Williams",
+   "foot": "R",
+   "head": true,
+   "dist": 11,
+   "team": "ESP",
+   "words": [
+    "Williams crosses, Laporte heads it!",
+    "Smothered by England, two of them at once."
+   ]
   },
   {
    "t": 855.9,
@@ -303,10 +425,19 @@
    "t": 875.6,
    "clock_t": 875.6,
    "type": "block",
-   "minute": "70"
+   "minute": "70",
+   "player": "Watkins",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "ENG",
+   "words": [
+    "England have run out of ideas, so Watkins shoots from outside the box!",
+    "Blocked! Simon did not have to do anything."
+   ]
   },
   {
-   "t": 878.91,
+   "t": 878.88,
    "clock_t": 875.9,
    "type": "substitution",
    "minute": "70",
@@ -325,7 +456,18 @@
    "t": 895.6,
    "clock_t": 895.6,
    "type": "save",
-   "minute": "72"
+   "minute": "72",
+   "player": "Oyarzabal",
+   "helper": "Zubimendi",
+   "foot": "L",
+   "head": false,
+   "dist": 11,
+   "flank": "left",
+   "team": "ESP",
+   "words": [
+    "It bounces around, and Oyarzabal gets to it first!",
+    "A low one, and Pickford saves it."
+   ]
   },
   {
    "t": 905.6,
@@ -351,7 +493,7 @@
    }
   },
   {
-   "t": 932.37,
+   "t": 932.67,
    "clock_t": 925.6,
    "type": "background",
    "minute": "75"
@@ -373,7 +515,16 @@
    "t": 995.6,
    "clock_t": 995.6,
    "type": "save",
-   "minute": "82"
+   "minute": "82",
+   "player": "Yamal",
+   "helper": "Williams",
+   "head": false,
+   "foot": "R",
+   "team": "ESP",
+   "words": [
+    "Williams finds Yamal again, in the middle of the box!",
+    "Pickford again! He is having the match of his life!"
+   ]
   },
   {
    "t": 1005.9,
@@ -424,16 +575,34 @@
    "t": 1071.6,
    "clock_t": 1071.6,
    "type": "save",
-   "minute": "89"
+   "minute": "89",
+   "player": "Rice",
+   "helper": "Palmer",
+   "head": true,
+   "foot": "R",
+   "team": "ENG",
+   "words": [
+    "Corner to England! Palmer swings it in, Rice heads it!",
+    "Simon beats it out! Guehi, with his head, he has a whole goal to aim at!"
+   ]
   },
   {
-   "t": 1076.95,
+   "t": 1077.02,
    "clock_t": 1071.6,
    "type": "clearance",
-   "minute": "89"
+   "minute": "89",
+   "player": "Guehi",
+   "by": "Olmo",
+   "head": true,
+   "foot": "R",
+   "team": "ENG",
+   "words": [
+    "",
+    "Off the line! Olmo is standing on the line, and he heads it away! Olmo has saved Spain with his head!"
+   ]
   },
   {
-   "t": 1089.04,
+   "t": 1089.34,
    "clock_t": 1072.08,
    "type": "substitution",
    "minute": "89",
@@ -449,7 +618,7 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1093.71,
+   "t": 1094.6,
    "clock_t": 1072.08,
    "type": "substitution",
    "minute": "89",
@@ -465,13 +634,21 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1100.55,
+   "t": 1101.7,
    "clock_t": 1087.6,
    "type": "chance",
-   "minute": "90"
+   "minute": "90",
+   "player": "Rice",
+   "head": true,
+   "foot": "R",
+   "team": "ENG",
+   "words": [
+    "It comes back to Rice, with his head again!",
+    "Over!"
+   ]
   },
   {
-   "t": 1103.8,
+   "t": 1104.16,
    "clock_t": 1103.8,
    "type": "card",
    "minute": "90+1",
@@ -759,181 +936,183 @@
    "id": "l030",
    "voice": "main",
    "start": 135.58,
-   "end": 139.0,
-   "text": "Nicely stepped in by Le Normand, and Spain have it back.",
-   "caption": "Nicely stepped in by Le Normand, and Spain have it back.",
+   "end": 137.81,
+   "text": "Ruiz picks up the pieces for Spain.",
+   "caption": "Ruiz picks up the pieces for Spain.",
    "basis": "simulated"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 139.3,
-   "end": 142.95,
-   "text": "A diagonal from Ruiz, fifty metres, onto the chest of Yamal.",
-   "caption": "A diagonal from Ruiz, fifty metres, onto the chest of Yamal.",
+   "start": 138.11,
+   "end": 141.87,
+   "text": "Spain keep it alive on the edge of the area. Ruiz, still Ruiz.",
+   "caption": "Spain keep it alive on the edge of the area. Ruiz, still Ruiz.",
    "basis": "simulated"
   },
   {
    "id": "l032",
    "voice": "main",
-   "start": 143.25,
-   "end": 146.44,
-   "text": "Spain have to turn round. England left them no door.",
-   "caption": "Spain have to turn round. England left them no door.",
+   "start": 142.17,
+   "end": 144.45,
+   "text": "Olmo is pushed wide, wider, and out.",
+   "caption": "Olmo is pushed wide, wider, and out.",
    "basis": "simulated"
   },
   {
    "id": "l033",
    "voice": "second",
-   "start": 146.74,
-   "end": 150.4,
-   "text": "Ruiz takes the ball in places where other people throw it away.",
-   "caption": "Ruiz takes the ball in places where other people throw it away.",
+   "start": 144.75,
+   "end": 149.04,
+   "text": "Gareth Southgate has set his team up to be patient. You can tell already.",
+   "caption": "Gareth Southgate has set his team up to be patient. You can tell already.",
    "basis": "opinion"
   },
   {
    "id": "l034",
    "voice": "second",
-   "start": 152.36,
-   "end": 155.38,
-   "text": "Walker has a lovely left foot, or a very lucky one.",
-   "caption": "Walker has a lovely left foot, or a very lucky one.",
+   "start": 150.99,
+   "end": 155.28,
+   "text": "Shaw has had plenty of the ball already. That is a good sign for England.",
+   "caption": "Shaw has had plenty of the ball already. That is a good sign for England.",
    "basis": "opinion"
   },
   {
    "id": "l035",
    "voice": "main",
-   "start": 157.95,
-   "end": 161.43,
-   "text": "Mainoo and Ruiz, shoulder to shoulder, and Mainoo has it.",
-   "caption": "Mainoo and Ruiz, shoulder to shoulder, and Mainoo has it.",
+   "start": 157.85,
+   "end": 161.33,
+   "text": "Stones brings it down on his thigh, and looks for Mainoo.",
+   "caption": "Stones brings it down on his thigh, and looks for Mainoo.",
    "basis": "simulated",
-   "skill": "shield",
-   "player": "Ruiz",
-   "team": "ESP"
+   "skill": "thigh_control",
+   "player": "Stones",
+   "team": "ENG"
   },
   {
    "id": "l036",
    "voice": "main",
-   "start": 161.73,
-   "end": 164.75,
-   "text": "A dummy from Mainoo, and Ruiz goes the wrong way.",
-   "caption": "A dummy from Mainoo, and Ruiz goes the wrong way.",
+   "start": 161.63,
+   "end": 164.37,
+   "text": "Kane drifts inside and nobody goes with him.",
+   "caption": "Kane drifts inside and nobody goes with him.",
    "basis": "simulated"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 165.05,
-   "end": 168.36,
-   "text": "It comes to nothing, but you can feel England growing.",
-   "caption": "It comes to nothing, but you can feel England growing.",
+   "start": 164.67,
+   "end": 167.63,
+   "text": "Almost. Ruiz got the very end of his boot to it.",
+   "caption": "Almost. Ruiz got the very end of his boot to it.",
    "basis": "simulated"
   },
   {
    "id": "l038",
    "voice": "second",
-   "start": 168.66,
-   "end": 171.86,
-   "text": "Kane likes it to his feet. Give it to him to his feet.",
-   "caption": "Kane likes it to his feet. Give it to him to his feet.",
+   "start": 167.93,
+   "end": 171.76,
+   "text": "Watch the space behind Le Normand. That is where I would play it.",
+   "caption": "Watch the space behind Le Normand. That is where I would play it.",
    "basis": "opinion"
   },
   {
    "id": "l039",
-   "voice": "second",
-   "start": 174.31,
-   "end": 177.11,
-   "text": "Cucurella is a good size for this kind of match.",
-   "caption": "Cucurella is a good size for this kind of match.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 173.79,
+   "end": 176.7,
+   "text": "A long throw from Simon, and Rodri is on to it.",
+   "caption": "A long throw from Simon, and Rodri is on to it.",
+   "basis": "simulated",
+   "skill": "gk_throw",
+   "player": "Simon",
+   "team": "ESP"
   },
   {
    "id": "l040",
    "voice": "main",
-   "start": 177.41,
-   "end": 181.51,
-   "text": "Cucurella lets it roll across his body, and the whole side opens up.",
-   "caption": "Cucurella lets it roll across his body, and the whole side opens up.",
-   "basis": "simulated"
+   "start": 177.0,
+   "end": 179.28,
+   "text": "Ruiz threads it between two of them.",
+   "caption": "Ruiz threads it between two of them.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Ruiz",
+   "team": "ESP"
   },
   {
    "id": "l041",
    "voice": "main",
-   "start": 181.81,
-   "end": 184.66,
-   "text": "Up goes Stones, and it is his ball in the air.",
-   "caption": "Up goes Stones, and it is his ball in the air.",
+   "start": 179.58,
+   "end": 182.32,
+   "text": "Stones leaves a leg there, just long enough.",
+   "caption": "Stones leaves a leg there, just long enough.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l042",
+   "voice": "main",
+   "start": 184.0,
+   "end": 187.88,
+   "text": "Stones to Mainoo. Mainoo to Walker. England are happy with that.",
+   "caption": "Stones to Mainoo. Mainoo to Walker. England are happy with that.",
    "basis": "simulated",
-   "skill": "header",
+   "skill": "pass_short",
    "player": "Stones",
    "team": "ENG"
   },
   {
-   "id": "l042",
-   "voice": "second",
-   "start": 186.65,
-   "end": 190.36,
-   "text": "Good players make time. Mainoo has made himself a whole second.",
-   "caption": "Good players make time. Mainoo has made himself a whole second.",
-   "basis": "opinion"
-  },
-  {
    "id": "l043",
    "voice": "main",
-   "start": 190.66,
-   "end": 193.57,
-   "text": "Pickford with a short one, and Walker has time.",
-   "caption": "Pickford with a short one, and Walker has time.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Pickford",
-   "team": "ENG"
+   "start": 188.18,
+   "end": 190.69,
+   "text": "Foden against Carvajal, one against one.",
+   "caption": "Foden against Carvajal, one against one.",
+   "basis": "simulated"
   },
   {
    "id": "l044",
    "voice": "main",
-   "start": 193.87,
-   "end": 196.33,
-   "text": "Spain win it, and now it is their turn.",
-   "caption": "Spain win it, and now it is their turn.",
-   "basis": "simulated",
-   "skill": "standing_tackle"
+   "start": 190.99,
+   "end": 193.73,
+   "text": "Carvajal is strong, and he shepherds it out.",
+   "caption": "Carvajal is strong, and he shepherds it out.",
+   "basis": "simulated"
   },
   {
    "id": "l045",
    "voice": "second",
-   "start": 198.96,
-   "end": 203.3,
-   "text": "England are narrow, very narrow. Williams should have chalk on his boots.",
-   "caption": "England are narrow, very narrow. Williams should have chalk on his boots.",
+   "start": 194.03,
+   "end": 198.6,
+   "text": "Pickford has been a spectator for a while. That is hard as well, you go cold.",
+   "caption": "Pickford has been a spectator for a while. That is hard as well, you go cold.",
    "basis": "opinion"
   },
   {
    "id": "l046",
-   "voice": "main",
-   "start": 203.6,
-   "end": 206.56,
-   "text": "A poor pass by England, and Ruiz says thank you.",
-   "caption": "A poor pass by England, and Ruiz says thank you.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 201.35,
+   "end": 204.55,
+   "text": "Yamal wants to test Stones early. I would do the same.",
+   "caption": "Yamal wants to test Stones early. I would do the same.",
+   "basis": "opinion"
   },
   {
    "id": "l047",
-   "voice": "main",
-   "start": 206.86,
-   "end": 210.4,
-   "text": "Walker covers the run, Mainoo takes the ball. Nicely done.",
-   "caption": "Walker covers the run, Mainoo takes the ball. Nicely done.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 206.19,
+   "end": 210.53,
+   "text": "In the seat of Gareth Southgate, I would be quite pleased with that shape.",
+   "caption": "In the seat of Gareth Southgate, I would be quite pleased with that shape.",
+   "basis": "opinion"
   },
   {
    "id": "l048",
    "voice": "second",
-   "start": 212.91,
-   "end": 217.3,
-   "text": "Rodri wins it, gives it, and goes to win it again. That is his whole job.",
-   "caption": "Rodri wins it, gives it, and goes to win it again. That is his whole job.",
+   "start": 212.13,
+   "end": 217.15,
+   "text": "The Olympiastadion. If you play here on a day like this, you tell your grandchildren.",
+   "caption": "The Olympiastadion. If you play here on a day like this, you tell your grandchildren.",
    "basis": "opinion"
   },
   {
@@ -947,63 +1126,54 @@
   },
   {
    "id": "l050",
-   "voice": "main",
-   "start": 231.08,
-   "end": 233.54,
-   "text": "Here come England. Rice leads them out.",
-   "caption": "Here come England. Rice leads them out.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 230.89,
+   "end": 236.03,
+   "text": "If Olmo and Yamal stay close, they are dangerous. If they stay apart, they are lonely.",
+   "caption": "If Olmo and Yamal stay close, they are dangerous. If they stay apart, they are lonely.",
+   "basis": "opinion"
   },
   {
    "id": "l051",
-   "voice": "main",
-   "start": 233.84,
-   "end": 236.8,
-   "text": "Bellingham drags it back, turns, and goes again.",
-   "caption": "Bellingham drags it back, turns, and goes again.",
-   "basis": "simulated",
-   "skill": "drag_back",
-   "player": "Bellingham",
-   "team": "ENG"
+   "voice": "second",
+   "start": 237.83,
+   "end": 241.43,
+   "text": "Watch Morata when he does not have it. He never stops moving.",
+   "caption": "Watch Morata when he does not have it. He never stops moving.",
+   "basis": "opinion"
   },
   {
    "id": "l052",
    "voice": "main",
-   "start": 237.1,
-   "end": 240.24,
-   "text": "Rodri blocks the pass, and it spins away to nobody.",
-   "caption": "Rodri blocks the pass, and it spins away to nobody.",
+   "start": 243.6,
+   "end": 247.02,
+   "text": "Morata skips inside, and three of them come to meet him.",
+   "caption": "Morata skips inside, and three of them come to meet him.",
    "basis": "simulated"
   },
   {
    "id": "l053",
-   "voice": "second",
-   "start": 242.02,
-   "end": 245.97,
-   "text": "England have left the back door open a little. Has anybody noticed?",
-   "caption": "England have left the back door open a little. Has anybody noticed?",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 247.32,
+   "end": 250.17,
+   "text": "Up goes Stones, and it is his ball in the air.",
+   "caption": "Up goes Stones, and it is his ball in the air.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Stones",
+   "team": "ENG"
   },
   {
    "id": "l054",
    "voice": "second",
-   "start": 247.76,
-   "end": 251.59,
-   "text": "Shaw is walking a thin line there. One bad step and Ruiz is gone.",
-   "caption": "Shaw is walking a thin line there. One bad step and Ruiz is gone.",
+   "start": 250.47,
+   "end": 253.96,
+   "text": "Ruiz against Rice. Whoever wins that one, wins the middle.",
+   "caption": "Ruiz against Rice. Whoever wins that one, wins the middle.",
    "basis": "opinion"
   },
   {
    "id": "l055",
-   "voice": "second",
-   "start": 253.77,
-   "end": 257.25,
-   "text": "Ruiz is the metronome. Take him away, and the music stops.",
-   "caption": "Ruiz is the metronome. Take him away, and the music stops.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l056",
    "voice": "main",
    "start": 258.99,
    "end": 262.64,
@@ -1012,7 +1182,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l057",
+   "id": "l056",
    "voice": "main",
    "start": 262.99,
    "end": 266.02,
@@ -1021,70 +1191,52 @@
    "basis": "sourced"
   },
   {
+   "id": "l057",
+   "voice": "second",
+   "start": 269.71,
+   "end": 273.76,
+   "text": "A good defender makes you do what he wants. Le Normand is doing that.",
+   "caption": "A good defender makes you do what he wants. Le Normand is doing that.",
+   "basis": "opinion"
+  },
+  {
    "id": "l058",
    "voice": "second",
-   "start": 268.91,
-   "end": 271.6,
-   "text": "Kane is on his own up there. He looks lonely.",
-   "caption": "Kane is on his own up there. He looks lonely.",
+   "start": 276.49,
+   "end": 281.23,
+   "text": "Bellingham has the legs of Carvajal over ten metres. Over thirty, I am not sure.",
+   "caption": "Bellingham has the legs of Carvajal over ten metres. Over thirty, I am not sure.",
    "basis": "opinion"
   },
   {
    "id": "l059",
-   "voice": "second",
-   "start": 273.35,
-   "end": 276.37,
-   "text": "There is a pass on there, and Ruiz has not seen it.",
-   "caption": "There is a pass on there, and Ruiz has not seen it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 281.53,
+   "end": 285.58,
+   "text": "Guehi has all the time he wants, and all the pitch in front of him.",
+   "caption": "Guehi has all the time he wants, and all the pitch in front of him.",
+   "basis": "simulated"
   },
   {
    "id": "l060",
-   "voice": "second",
-   "start": 277.76,
-   "end": 281.82,
-   "text": "They are doubling up on Yamal every time he gets it. That is respect.",
-   "caption": "They are doubling up on Yamal every time he gets it. That is respect.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 285.88,
+   "end": 289.81,
+   "text": "It is a little bit in front of Foden, and a little bit is enough.",
+   "caption": "It is a little bit in front of Foden, and a little bit is enough.",
+   "basis": "simulated"
   },
   {
    "id": "l061",
-   "voice": "main",
-   "start": 283.35,
-   "end": 284.95,
-   "text": "Rodri slows it all down.",
-   "caption": "Rodri slows it all down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l062",
-   "voice": "main",
-   "start": 285.25,
-   "end": 288.21,
-   "text": "Rodri and Ruiz work it across, looking, looking.",
-   "caption": "Rodri and Ruiz work it across, looking, looking.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l063",
-   "voice": "main",
-   "start": 288.51,
-   "end": 293.87,
-   "text": "The last pass is too strong, and Simon has seen the best of that move from a long way off.",
-   "caption": "The last pass is too strong, and Simon has seen the best of that move from a long way off.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l064",
    "voice": "second",
-   "start": 294.17,
-   "end": 298.34,
-   "text": "Ruiz has had plenty of the ball already. That is a good sign for Spain.",
-   "caption": "Ruiz has had plenty of the ball already. That is a good sign for Spain.",
+   "start": 292.26,
+   "end": 295.17,
+   "text": "Stones has got two jobs there, and only two legs.",
+   "caption": "Stones has got two jobs there, and only two legs.",
    "basis": "opinion"
   },
   {
-   "id": "l065",
+   "id": "l062",
    "voice": "main",
    "start": 299.11,
    "end": 302.64,
@@ -1093,7 +1245,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l066",
+   "id": "l063",
    "voice": "main",
    "start": 302.99,
    "end": 303.69,
@@ -1102,43 +1254,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l067",
-   "voice": "main",
-   "start": 307.75,
-   "end": 310.2,
-   "text": "Stones is allowed to come, so he comes.",
-   "caption": "Stones is allowed to come, so he comes.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l068",
-   "voice": "main",
-   "start": 310.5,
-   "end": 314.72,
-   "text": "Rice, on the outside, and Bellingham has gone inside to make the room.",
-   "caption": "Rice, on the outside, and Bellingham has gone inside to make the room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l069",
-   "voice": "main",
-   "start": 315.02,
-   "end": 317.98,
-   "text": "Carvajal was favourite for that, and he gets it.",
-   "caption": "Carvajal was favourite for that, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l070",
+   "id": "l064",
    "voice": "second",
-   "start": 318.28,
-   "end": 322.06,
-   "text": "You can hear Gareth Southgate from here. He wants Stones higher.",
-   "caption": "You can hear Gareth Southgate from here. He wants Stones higher.",
+   "start": 307.4,
+   "end": 312.2,
+   "text": "Watch how Morata uses his body. Stones can see the ball, but he cannot get to it.",
+   "caption": "Watch how Morata uses his body. Stones can see the ball, but he cannot get to it.",
    "basis": "opinion"
   },
   {
-   "id": "l071",
+   "id": "l065",
+   "voice": "second",
+   "start": 313.71,
+   "end": 317.54,
+   "text": "Shaw is walking a thin line there. One bad step and Ruiz is gone.",
+   "caption": "Shaw is walking a thin line there. One bad step and Ruiz is gone.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l066",
    "voice": "main",
    "start": 322.99,
    "end": 329.03,
@@ -1147,115 +1281,106 @@
    "basis": "sourced"
   },
   {
-   "id": "l072",
+   "id": "l067",
    "voice": "main",
-   "start": 333.46,
-   "end": 336.08,
-   "text": "Here is Rodri, with time to lift his head.",
-   "caption": "Here is Rodri, with time to lift his head.",
+   "start": 333.3,
+   "end": 336.5,
+   "text": "Rodri has a look round first. Now he wants the ball.",
+   "caption": "Rodri has a look round first. Now he wants the ball.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Rodri",
+   "team": "ESP"
+  },
+  {
+   "id": "l068",
+   "voice": "main",
+   "start": 336.8,
+   "end": 339.48,
+   "text": "Olmo stands Walker up, and thinks about it.",
+   "caption": "Olmo stands Walker up, and thinks about it.",
    "basis": "simulated"
   },
   {
-   "id": "l073",
+   "id": "l069",
    "voice": "main",
-   "start": 336.38,
-   "end": 339.75,
-   "text": "Two touches from Yamal, and he is facing the right way.",
-   "caption": "Two touches from Yamal, and he is facing the right way.",
+   "start": 339.78,
+   "end": 342.97,
+   "text": "It comes to nothing, but you can feel Spain growing.",
+   "caption": "It comes to nothing, but you can feel Spain growing.",
    "basis": "simulated"
+  },
+  {
+   "id": "l070",
+   "voice": "main",
+   "start": 345.92,
+   "end": 349.74,
+   "text": "Shaw plays a one-two with Foden, on the edge of all those legs.",
+   "caption": "Shaw plays a one-two with Foden, on the edge of all those legs.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l071",
+   "voice": "main",
+   "start": 350.04,
+   "end": 353.86,
+   "text": "Laporte sticks to him like chewing gum, and wins it in the end.",
+   "caption": "Laporte sticks to him like chewing gum, and wins it in the end.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Laporte",
+   "team": "ESP"
+  },
+  {
+   "id": "l072",
+   "voice": "second",
+   "start": 354.16,
+   "end": 358.16,
+   "text": "Shaw plays with both feet, so you never know which way he will turn.",
+   "caption": "Shaw plays with both feet, so you never know which way he will turn.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l073",
+   "voice": "second",
+   "start": 361.02,
+   "end": 364.9,
+   "text": "Olmo has not had a clean look at goal yet. He only ever needs one.",
+   "caption": "Olmo has not had a clean look at goal yet. He only ever needs one.",
+   "basis": "opinion"
   },
   {
    "id": "l074",
    "voice": "main",
-   "start": 340.05,
-   "end": 342.56,
-   "text": "Saka reads the pass before it is played.",
-   "caption": "Saka reads the pass before it is played.",
+   "start": 365.2,
+   "end": 367.89,
+   "text": "Laporte brings it out of defence for Spain.",
+   "caption": "Laporte brings it out of defence for Spain.",
    "basis": "simulated"
   },
   {
    "id": "l075",
-   "voice": "second",
-   "start": 342.86,
-   "end": 347.77,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Saka working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Saka working.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l076",
    "voice": "main",
-   "start": 350.72,
-   "end": 354.09,
-   "text": "Foden takes it with his back to Laporte, and rolls him.",
-   "caption": "Foden takes it with his back to Laporte, and rolls him.",
+   "start": 368.19,
+   "end": 371.95,
+   "text": "Morata is caught between two ideas, and Stones takes the ball.",
+   "caption": "Morata is caught between two ideas, and Stones takes the ball.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Foden",
-   "team": "ENG"
-  },
-  {
-   "id": "l077",
-   "voice": "main",
-   "start": 354.39,
-   "end": 357.75,
-   "text": "Spain shut the gate, with Ruiz the last man through it.",
-   "caption": "Spain shut the gate, with Ruiz the last man through it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l078",
-   "voice": "second",
-   "start": 358.05,
-   "end": 363.08,
-   "text": "The Olympiastadion. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "The Olympiastadion. If you play here on a day like this, you tell your grandchildren.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l079",
-   "voice": "main",
-   "start": 364.86,
-   "end": 367.48,
-   "text": "Simon takes his time, then finds Carvajal.",
-   "caption": "Simon takes his time, then finds Carvajal.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Simon",
+   "skill": "pass_through",
+   "player": "Morata",
    "team": "ESP"
   },
   {
-   "id": "l080",
-   "voice": "main",
-   "start": 367.78,
-   "end": 370.69,
-   "text": "Walker gets there with the outside of his boot.",
-   "caption": "Walker gets there with the outside of his boot.",
-   "basis": "simulated",
-   "skill": "pass_outside",
-   "player": "Walker",
-   "team": "ENG"
-  },
-  {
-   "id": "l081",
+   "id": "l076",
    "voice": "second",
-   "start": 370.99,
-   "end": 375.11,
-   "text": "You want Morata running at people, not standing with his back to goal.",
-   "caption": "You want Morata running at people, not standing with his back to goal.",
+   "start": 374.61,
+   "end": 378.84,
+   "text": "Cucurella has read everything so far. It is like he has seen the script.",
+   "caption": "Cucurella has read everything so far. It is like he has seen the script.",
    "basis": "opinion"
   },
   {
-   "id": "l082",
-   "voice": "second",
-   "start": 377.54,
-   "end": 381.88,
-   "text": "Luis de la Fuente has set his team up to be patient. You can tell already.",
-   "caption": "Luis de la Fuente has set his team up to be patient. You can tell already.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l083",
+   "id": "l077",
    "voice": "main",
    "start": 383.19,
    "end": 385.31,
@@ -1264,7 +1389,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l084",
+   "id": "l078",
    "voice": "main",
    "start": 392.99,
    "end": 399.48,
@@ -1274,16 +1399,16 @@
    "law": "offside_level"
   },
   {
-   "id": "l085",
+   "id": "l079",
    "voice": "second",
-   "start": 403.48,
-   "end": 407.08,
-   "text": "It is funny, everybody watches the ball. Watch Rice instead.",
-   "caption": "It is funny, everybody watches the ball. Watch Rice instead.",
+   "start": 403.18,
+   "end": 405.87,
+   "text": "Spain defend as if every ball is the last one.",
+   "caption": "Spain defend as if every ball is the last one.",
    "basis": "opinion"
   },
   {
-   "id": "l086",
+   "id": "l080",
    "voice": "main",
    "start": 409.16,
    "end": 412.64,
@@ -1292,7 +1417,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l087",
+   "id": "l081",
    "voice": "main",
    "start": 412.99,
    "end": 417.78,
@@ -1301,7 +1426,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l088",
+   "id": "l082",
    "voice": "second",
    "start": 418.13,
    "end": 423.5,
@@ -1310,49 +1435,47 @@
    "basis": "opinion"
   },
   {
-   "id": "l089",
-   "voice": "main",
-   "start": 426.42,
-   "end": 429.27,
-   "text": "Walker goes past Morata as if he is not there.",
-   "caption": "Walker goes past Morata as if he is not there.",
-   "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Walker",
-   "team": "ENG"
+   "id": "l083",
+   "voice": "second",
+   "start": 426.76,
+   "end": 429.51,
+   "text": "Walker and Stones have hardly put a foot wrong.",
+   "caption": "Walker and Stones have hardly put a foot wrong.",
+   "basis": "opinion"
   },
   {
-   "id": "l090",
+   "id": "l084",
    "voice": "main",
-   "start": 429.57,
-   "end": 432.08,
-   "text": "Foden backs into Carvajal, and keeps it.",
-   "caption": "Foden backs into Carvajal, and keeps it.",
+   "start": 431.39,
+   "end": 434.81,
+   "text": "England from the throw-in. Mainoo has come over to help.",
+   "caption": "England from the throw-in. Mainoo has come over to help.",
+   "basis": "simulated",
+   "skill": "throw_in"
+  },
+  {
+   "id": "l085",
+   "voice": "main",
+   "start": 435.11,
+   "end": 438.19,
+   "text": "Foden puts his body between Carvajal and the ball.",
+   "caption": "Foden puts his body between Carvajal and the ball.",
    "basis": "simulated",
    "skill": "shield",
    "player": "Foden",
    "team": "ENG"
   },
   {
-   "id": "l091",
+   "id": "l086",
    "voice": "main",
-   "start": 432.38,
-   "end": 435.4,
-   "text": "Carvajal does the simple thing, and does it well.",
-   "caption": "Carvajal does the simple thing, and does it well.",
+   "start": 438.49,
+   "end": 441.34,
+   "text": "It is a yard behind Foden, and he has to stop.",
+   "caption": "It is a yard behind Foden, and he has to stop.",
    "basis": "simulated"
   },
   {
-   "id": "l092",
-   "voice": "second",
-   "start": 435.7,
-   "end": 439.19,
-   "text": "Spain have left one side open, and I am not sure they know.",
-   "caption": "Spain have left one side open, and I am not sure they know.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l093",
+   "id": "l087",
    "voice": "main",
    "start": 443.19,
    "end": 445.53,
@@ -1361,77 +1484,74 @@
    "basis": "sourced"
   },
   {
-   "id": "l094",
+   "id": "l088",
    "voice": "main",
-   "start": 450.08,
-   "end": 452.76,
-   "text": "Cucurella points where he wants Ruiz to go.",
-   "caption": "Cucurella points where he wants Ruiz to go.",
+   "start": 449.86,
+   "end": 453.17,
+   "text": "Laporte shapes to go long, and then rolls it to Rodri.",
+   "caption": "Laporte shapes to go long, and then rolls it to Rodri.",
    "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Cucurella",
+   "skill": "gk_roll",
+   "player": "Laporte",
    "team": "ESP"
   },
   {
-   "id": "l095",
+   "id": "l089",
    "voice": "main",
-   "start": 453.06,
-   "end": 456.37,
-   "text": "Head up from Ruiz, and there is a runner. It is Yamal.",
-   "caption": "Head up from Ruiz, and there is a runner. It is Yamal.",
+   "start": 453.47,
+   "end": 456.2,
+   "text": "Rodri is going to try to do this on his own.",
+   "caption": "Rodri is going to try to do this on his own.",
    "basis": "simulated"
   },
   {
-   "id": "l096",
+   "id": "l090",
    "voice": "main",
-   "start": 456.67,
-   "end": 458.5,
-   "text": "Mainoo nicks it off his toe.",
-   "caption": "Mainoo nicks it off his toe.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Mainoo",
-   "team": "ENG"
-  },
-  {
-   "id": "l097",
-   "voice": "second",
-   "start": 458.8,
-   "end": 462.68,
-   "text": "There goes Olmo again. If you pay for a ticket, you pay for that.",
-   "caption": "There goes Olmo again. If you pay for a ticket, you pay for that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 464.81,
-   "end": 467.49,
-   "text": "Rice is going to try to do this on his own.",
-   "caption": "Rice is going to try to do this on his own.",
+   "start": 456.5,
+   "end": 459.41,
+   "text": "Walker does the simple thing, and does it well.",
+   "caption": "Walker does the simple thing, and does it well.",
    "basis": "simulated"
   },
   {
-   "id": "l099",
+   "id": "l091",
    "voice": "main",
-   "start": 467.79,
-   "end": 470.82,
-   "text": "Straight to Rodri. He could not believe his luck.",
-   "caption": "Straight to Rodri. He could not believe his luck.",
+   "start": 461.47,
+   "end": 464.55,
+   "text": "Up to Foden, who is all on his own for the moment.",
+   "caption": "Up to Foden, who is all on his own for the moment.",
    "basis": "simulated",
    "skill": "pass_short"
   },
   {
-   "id": "l100",
+   "id": "l092",
+   "voice": "main",
+   "start": 464.85,
+   "end": 467.81,
+   "text": "He waits too long, and Carvajal closes the door.",
+   "caption": "He waits too long, and Carvajal closes the door.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l093",
    "voice": "second",
-   "start": 471.12,
-   "end": 474.83,
-   "text": "Cucurella is giving Foden two metres. I would not give him one.",
-   "caption": "Cucurella is giving Foden two metres. I would not give him one.",
+   "start": 468.11,
+   "end": 471.94,
+   "text": "Carvajal is having the kind of night you tell your children about.",
+   "caption": "Carvajal is having the kind of night you tell your children about.",
    "basis": "opinion"
   },
   {
-   "id": "l101",
+   "id": "l094",
+   "voice": "second",
+   "start": 473.8,
+   "end": 478.37,
+   "text": "Walker is shouting at everybody. He is allowed to, he has not made a mistake.",
+   "caption": "Walker is shouting at everybody. He is allowed to, he has not made a mistake.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l095",
    "voice": "main",
    "start": 479.16,
    "end": 482.64,
@@ -1440,7 +1560,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l102",
+   "id": "l096",
    "voice": "main",
    "start": 482.99,
    "end": 485.79,
@@ -1449,7 +1569,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l103",
+   "id": "l097",
    "voice": "second",
    "start": 486.14,
    "end": 487.97,
@@ -1458,25 +1578,25 @@
    "basis": "opinion"
   },
   {
-   "id": "l104",
+   "id": "l098",
    "voice": "second",
-   "start": 490.98,
-   "end": 493.78,
-   "text": "England defend as if every ball is the last one.",
-   "caption": "England defend as if every ball is the last one.",
+   "start": 490.94,
+   "end": 494.6,
+   "text": "Spain have more of the ball. That is a statistic, not a goal.",
+   "caption": "Spain have more of the ball. That is a statistic, not a goal.",
    "basis": "opinion"
   },
   {
-   "id": "l105",
+   "id": "l099",
    "voice": "second",
-   "start": 496.38,
-   "end": 501.07,
-   "text": "Olmo has gone looking for the ball. He was not getting it where he was standing.",
-   "caption": "Olmo has gone looking for the ball. He was not getting it where he was standing.",
+   "start": 495.92,
+   "end": 500.03,
+   "text": "There, see that? Shaw lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Shaw lets him have the ball and takes away the pass.",
    "basis": "opinion"
   },
   {
-   "id": "l106",
+   "id": "l100",
    "voice": "main",
    "start": 502.99,
    "end": 508.57,
@@ -1485,76 +1605,67 @@
    "basis": "sourced"
   },
   {
+   "id": "l101",
+   "voice": "second",
+   "start": 510.94,
+   "end": 515.17,
+   "text": "Mainoo is on tiptoe, waiting to nip in. He loves that part of the game.",
+   "caption": "Mainoo is on tiptoe, waiting to nip in. He loves that part of the game.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l102",
+   "voice": "second",
+   "start": 517.72,
+   "end": 520.75,
+   "text": "Ruiz has been the quickest thinker out there so far.",
+   "caption": "Ruiz has been the quickest thinker out there so far.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l103",
+   "voice": "second",
+   "start": 523.09,
+   "end": 526.91,
+   "text": "Simple football is the hardest football. Ruiz makes it look easy.",
+   "caption": "Simple football is the hardest football. Ruiz makes it look easy.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l104",
+   "voice": "second",
+   "start": 528.33,
+   "end": 531.98,
+   "text": "Le Normand has started passing it forward. That is confidence.",
+   "caption": "Le Normand has started passing it forward. That is confidence.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l105",
+   "voice": "main",
+   "start": 532.28,
+   "end": 535.53,
+   "text": "Spain work it out from the left, Le Normand to Rodri.",
+   "caption": "Spain work it out from the left, Le Normand to Rodri.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Le Normand",
+   "team": "ESP"
+  },
+  {
+   "id": "l106",
+   "voice": "main",
+   "start": 535.83,
+   "end": 539.14,
+   "text": "Cut out by Guehi, who has had a very tidy game so far.",
+   "caption": "Cut out by Guehi, who has had a very tidy game so far.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Guehi",
+   "team": "ENG"
+  },
+  {
    "id": "l107",
-   "voice": "main",
-   "start": 510.88,
-   "end": 513.28,
-   "text": "Rodri looks for the gap. Is there one?",
-   "caption": "Rodri looks for the gap. Is there one?",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Rodri",
-   "team": "ESP"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 513.58,
-   "end": 516.89,
-   "text": "It is swept up by Walker, and England can start again.",
-   "caption": "It is swept up by Walker, and England can start again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
-   "voice": "second",
-   "start": 517.19,
-   "end": 519.07,
-   "text": "England do not mind this at all.",
-   "caption": "England do not mind this at all.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l110",
-   "voice": "main",
-   "start": 521.07,
-   "end": 524.43,
-   "text": "Rice swings it out to Bellingham, and follows his pass.",
-   "caption": "Rice swings it out to Bellingham, and follows his pass.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l111",
-   "voice": "main",
-   "start": 524.73,
-   "end": 528.33,
-   "text": "Laporte matches him step for step, and wins it on the line.",
-   "caption": "Laporte matches him step for step, and wins it on the line.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Laporte",
-   "team": "ESP"
-  },
-  {
-   "id": "l112",
-   "voice": "second",
-   "start": 528.63,
-   "end": 530.57,
-   "text": "England have found a rhythm here.",
-   "caption": "England have found a rhythm here.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l113",
-   "voice": "second",
-   "start": 532.99,
-   "end": 535.61,
-   "text": "Spain are getting closer together. It helps.",
-   "caption": "Spain are getting closer together. It helps.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l114",
    "voice": "second",
    "start": 542.99,
    "end": 549.22,
@@ -1563,16 +1674,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l115",
+   "id": "l108",
    "voice": "second",
-   "start": 552.38,
-   "end": 556.27,
-   "text": "Mainoo and Ruiz have run past each other about a hundred times now.",
-   "caption": "Mainoo and Ruiz have run past each other about a hundred times now.",
+   "start": 553.63,
+   "end": 557.63,
+   "text": "Whatever Ruiz does, he must not let Mainoo face the goal. Not once.",
+   "caption": "Whatever Ruiz does, he must not let Mainoo face the goal. Not once.",
    "basis": "opinion"
   },
   {
-   "id": "l116",
+   "id": "l109",
    "voice": "main",
    "start": 559.96,
    "end": 562.64,
@@ -1581,7 +1692,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l117",
+   "id": "l110",
    "voice": "main",
    "start": 562.99,
    "end": 566.19,
@@ -1590,16 +1701,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l118",
+   "id": "l111",
    "voice": "second",
-   "start": 569.75,
-   "end": 574.14,
-   "text": "Simon has been a spectator for a while. That is hard as well, you go cold.",
-   "caption": "Simon has been a spectator for a while. That is hard as well, you go cold.",
+   "start": 570.87,
+   "end": 575.04,
+   "text": "Rodri covers for everybody. When one man steps out, he fills the hole.",
+   "caption": "Rodri covers for everybody. When one man steps out, he fills the hole.",
    "basis": "opinion"
   },
   {
-   "id": "l119",
+   "id": "l112",
    "voice": "main",
    "start": 579.73,
    "end": 582.64,
@@ -1608,7 +1719,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l120",
+   "id": "l113",
    "voice": "main",
    "start": 582.99,
    "end": 587.21,
@@ -1617,7 +1728,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l121",
+   "id": "l114",
    "voice": "main",
    "start": 589.05,
    "end": 592.64,
@@ -1626,7 +1737,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l122",
+   "id": "l115",
    "voice": "main",
    "start": 592.99,
    "end": 596.02,
@@ -1635,7 +1746,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l123",
+   "id": "l116",
    "voice": "main",
    "start": 603.29,
    "end": 607.39,
@@ -1644,7 +1755,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l124",
+   "id": "l117",
    "voice": "second",
    "start": 607.74,
    "end": 614.94,
@@ -1653,7 +1764,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l125",
+   "id": "l118",
    "voice": "main",
    "start": 615.29,
    "end": 620.3,
@@ -1662,7 +1773,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l126",
+   "id": "l119",
    "voice": "main",
    "start": 621.85,
    "end": 624.65,
@@ -1671,16 +1782,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l127",
+   "id": "l120",
    "voice": "second",
-   "start": 627.05,
-   "end": 630.25,
-   "text": "Guehi has kept Olmo quiet up to now. That is not easy.",
-   "caption": "Guehi has kept Olmo quiet up to now. That is not easy.",
+   "start": 627.77,
+   "end": 633.03,
+   "text": "The first touch from Foden has been lovely. It gives him a second that others do not have.",
+   "caption": "The first touch from Foden has been lovely. It gives him a second that others do not have.",
    "basis": "opinion"
   },
   {
-   "id": "l128",
+   "id": "l121",
    "voice": "main",
    "start": 635.6,
    "end": 639.76,
@@ -1689,112 +1800,106 @@
    "basis": "sourced"
   },
   {
-   "id": "l129",
+   "id": "l122",
    "voice": "main",
-   "start": 640.99,
-   "end": 646.97,
+   "start": 641.31,
+   "end": 647.29,
    "text": "They have not even warmed up again! Yamal, past Shaw, he comes inside, he waits, he slides it across!",
    "caption": "They have not even warmed up again! Yamal, past Shaw, he comes inside, he waits, he slides it across!",
    "basis": "sourced"
   },
   {
-   "id": "l130",
+   "id": "l123",
    "voice": "main",
-   "start": 647.32,
-   "end": 652.04,
+   "start": 647.64,
+   "end": 652.37,
    "text": "Williams! First time! One nil to Spain! The second half is hardly a minute old!",
    "caption": "Williams! First time! One nil to Spain! The second half is hardly a minute old!",
    "basis": "sourced"
   },
   {
-   "id": "l131",
+   "id": "l124",
    "voice": "second",
-   "start": 652.39,
-   "end": 658.05,
+   "start": 652.72,
+   "end": 658.37,
    "text": "One is seventeen, and the other one was twenty-two on Friday. I have socks older than these two.",
    "caption": "One is seventeen, and the other one was twenty-two on Friday. I have socks older than these two.",
    "basis": "opinion"
   },
   {
-   "id": "l132",
+   "id": "l125",
    "voice": "main",
-   "start": 658.4,
-   "end": 663.18,
+   "start": 658.72,
+   "end": 663.51,
    "text": "Williams, number seventeen, in the forty-seventh minute. England nil, Spain one.",
    "caption": "Williams, number seventeen, in the forty-seventh minute. England nil, Spain one.",
    "basis": "sourced"
   },
   {
-   "id": "l133",
+   "id": "l126",
    "voice": "second",
-   "start": 663.53,
-   "end": 673.47,
+   "start": 663.86,
+   "end": 673.79,
    "text": "Look at Olmo. He runs into the middle, and he takes the full back with him. He does not get the ball, he does not get the goal. But without that run, there is no goal.",
    "caption": "Look at Olmo. He runs into the middle, and he takes the full back with him. He does not get the ball, he does not get the goal. But without that run, there is no goal.",
    "basis": "opinion"
   },
   {
-   "id": "l134",
+   "id": "l127",
    "voice": "main",
-   "start": 675.4,
-   "end": 678.71,
+   "start": 675.64,
+   "end": 678.94,
    "text": "Williams gives it to Olmo now, right in front of goal!",
    "caption": "Williams gives it to Olmo now, right in front of goal!",
    "basis": "sourced"
   },
   {
-   "id": "l135",
+   "id": "l128",
    "voice": "main",
-   "start": 679.06,
-   "end": 681.62,
+   "start": 679.29,
+   "end": 681.86,
    "text": "Wide! That was nearly two in two minutes!",
    "caption": "Wide! That was nearly two in two minutes!",
    "basis": "sourced"
   },
   {
-   "id": "l136",
-   "voice": "main",
-   "start": 685.38,
-   "end": 688.35,
-   "text": "Le Normand takes it down on his thigh. No panic.",
-   "caption": "Le Normand takes it down on his thigh. No panic.",
-   "basis": "simulated",
-   "skill": "thigh_control",
-   "player": "Le Normand",
-   "team": "ESP"
-  },
-  {
-   "id": "l137",
-   "voice": "main",
-   "start": 688.65,
-   "end": 691.56,
-   "text": "Williams stands Walker up, and thinks about it.",
-   "caption": "Williams stands Walker up, and thinks about it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l138",
-   "voice": "main",
-   "start": 691.86,
-   "end": 695.85,
-   "text": "Walker stays on his feet, waits for it, and then puts his foot in.",
-   "caption": "Walker stays on his feet, waits for it, and then puts his foot in.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Walker",
-   "team": "ENG"
-  },
-  {
-   "id": "l139",
+   "id": "l129",
    "voice": "second",
-   "start": 698.8,
-   "end": 702.69,
-   "text": "England are chasing it, and when you chase, you leave doors open.",
-   "caption": "England are chasing it, and when you chase, you leave doors open.",
+   "start": 684.96,
+   "end": 687.59,
+   "text": "England do not need to panic. There is time.",
+   "caption": "England do not need to panic. There is time.",
    "basis": "opinion"
   },
   {
-   "id": "l140",
+   "id": "l130",
+   "voice": "main",
+   "start": 690.22,
+   "end": 693.58,
+   "text": "Olmo closes him down, but Stones is out the other side.",
+   "caption": "Olmo closes him down, but Stones is out the other side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l131",
+   "voice": "main",
+   "start": 693.88,
+   "end": 697.53,
+   "text": "Shaw is running beyond Bellingham, and nobody has told Ruiz.",
+   "caption": "Shaw is running beyond Bellingham, and nobody has told Ruiz.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l132",
+   "voice": "main",
+   "start": 697.83,
+   "end": 701.71,
+   "text": "Le Normand reads the one-two and walks through the middle of it.",
+   "caption": "Le Normand reads the one-two and walks through the middle of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l133",
    "voice": "main",
    "start": 705.3,
    "end": 711.16,
@@ -1803,16 +1908,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l141",
+   "id": "l134",
    "voice": "main",
-   "start": 712.92,
-   "end": 715.32,
+   "start": 712.86,
+   "end": 715.26,
    "text": "And there is a yellow card for Stones.",
    "caption": "And there is a yellow card for Stones.",
    "basis": "sourced"
   },
   {
-   "id": "l142",
+   "id": "l135",
    "voice": "main",
    "start": 721.7,
    "end": 724.95,
@@ -1821,7 +1926,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l143",
+   "id": "l136",
    "voice": "main",
    "start": 725.3,
    "end": 728.21,
@@ -1830,7 +1935,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l144",
+   "id": "l137",
    "voice": "main",
    "start": 732.67,
    "end": 734.95,
@@ -1839,7 +1944,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l145",
+   "id": "l138",
    "voice": "main",
    "start": 735.3,
    "end": 738.1,
@@ -1848,34 +1953,38 @@
    "basis": "sourced"
   },
   {
-   "id": "l146",
+   "id": "l139",
    "voice": "second",
-   "start": 742.16,
-   "end": 745.25,
+   "start": 740.76,
+   "end": 743.85,
    "text": "Spain would love a second one, just to sleep better.",
    "caption": "Spain would love a second one, just to sleep better.",
    "basis": "opinion"
   },
   {
-   "id": "l147",
+   "id": "l140",
    "voice": "main",
-   "start": 745.55,
-   "end": 748.34,
-   "text": "Shaw, number three, wants it, and he gets it.",
-   "caption": "Shaw, number three, wants it, and he gets it.",
-   "basis": "simulated"
+   "start": 744.15,
+   "end": 747.0,
+   "text": "Carvajal heads it on, Zubimendi runs after it.",
+   "caption": "Carvajal heads it on, Zubimendi runs after it.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Carvajal",
+   "team": "ESP"
   },
   {
-   "id": "l148",
+   "id": "l141",
    "voice": "main",
-   "start": 748.64,
-   "end": 751.33,
-   "text": "Le Normand gets up early, and gets it away.",
-   "caption": "Le Normand gets up early, and gets it away.",
-   "basis": "simulated"
+   "start": 747.3,
+   "end": 750.32,
+   "text": "He looks for Yamal. Yamal has gone the other way.",
+   "caption": "He looks for Yamal. Yamal has gone the other way.",
+   "basis": "simulated",
+   "skill": "scan"
   },
   {
-   "id": "l149",
+   "id": "l142",
    "voice": "second",
    "start": 755.3,
    "end": 759.13,
@@ -1884,52 +1993,55 @@
    "basis": "sourced"
   },
   {
-   "id": "l150",
+   "id": "l143",
+   "voice": "main",
+   "start": 762.96,
+   "end": 765.19,
+   "text": "Stones finds Saka, between two men.",
+   "caption": "Stones finds Saka, between two men.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Saka",
+   "team": "ENG"
+  },
+  {
+   "id": "l144",
+   "voice": "main",
+   "start": 765.49,
+   "end": 769.42,
+   "text": "A diagonal from Saka, fifty metres, onto the chest of Bellingham.",
+   "caption": "A diagonal from Saka, fifty metres, onto the chest of Bellingham.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 769.72,
+   "end": 773.37,
+   "text": "Lovely football from England, with nothing at the end of it.",
+   "caption": "Lovely football from England, with nothing at the end of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l146",
    "voice": "second",
-   "start": 762.85,
-   "end": 765.53,
+   "start": 773.67,
+   "end": 776.35,
    "text": "England are still in this, all the way in it.",
    "caption": "England are still in this, all the way in it.",
    "basis": "opinion"
   },
   {
-   "id": "l151",
+   "id": "l147",
    "voice": "second",
-   "start": 767.21,
-   "end": 770.35,
-   "text": "Le Normand and Cucurella have hardly put a foot wrong.",
-   "caption": "Le Normand and Cucurella have hardly put a foot wrong.",
+   "start": 777.77,
+   "end": 781.14,
+   "text": "Laporte against Bellingham is a proper old-fashioned duel.",
+   "caption": "Laporte against Bellingham is a proper old-fashioned duel.",
    "basis": "opinion"
   },
   {
-   "id": "l152",
-   "voice": "main",
-   "start": 772.44,
-   "end": 775.75,
-   "text": "Zubimendi snaps into Shaw, and comes up with the ball.",
-   "caption": "Zubimendi snaps into Shaw, and comes up with the ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l153",
-   "voice": "main",
-   "start": 776.05,
-   "end": 778.73,
-   "text": "Guehi leaves a leg there, just long enough.",
-   "caption": "Guehi leaves a leg there, just long enough.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l154",
-   "voice": "second",
-   "start": 779.03,
-   "end": 783.6,
-   "text": "Spain have the scoreline, England have the ball. Which would you rather have?",
-   "caption": "Spain have the scoreline, England have the ball. Which would you rather have?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l155",
+   "id": "l148",
    "voice": "main",
    "start": 785.3,
    "end": 791.9,
@@ -1938,7 +2050,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l156",
+   "id": "l149",
    "voice": "second",
    "start": 792.25,
    "end": 798.25,
@@ -1947,16 +2059,25 @@
    "basis": "opinion"
   },
   {
-   "id": "l157",
+   "id": "l150",
    "voice": "main",
-   "start": 799.91,
-   "end": 802.87,
+   "start": 799.28,
+   "end": 802.25,
    "text": "A change for England. Watkins comes on for Kane.",
    "caption": "A change for England. Watkins comes on for Kane.",
    "basis": "sourced"
   },
   {
-   "id": "l158",
+   "id": "l151",
+   "voice": "second",
+   "start": 806.1,
+   "end": 810.27,
+   "text": "Nice and calm from Simon. A nervous goalkeeper makes a nervous defence.",
+   "caption": "Nice and calm from Simon. A nervous goalkeeper makes a nervous defence.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l152",
    "voice": "main",
    "start": 811.3,
    "end": 814.95,
@@ -1965,7 +2086,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l159",
+   "id": "l153",
    "voice": "main",
    "start": 815.3,
    "end": 818.27,
@@ -1974,25 +2095,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l160",
+   "id": "l154",
    "voice": "second",
-   "start": 821.77,
-   "end": 824.79,
-   "text": "England are still in this. Very much still in this.",
-   "caption": "England are still in this. Very much still in this.",
+   "start": 822.25,
+   "end": 827.74,
+   "text": "There is so much happening away from the ball. Williams has just run forty metres for nothing.",
+   "caption": "There is so much happening away from the ball. Williams has just run forty metres for nothing.",
    "basis": "opinion"
   },
   {
-   "id": "l161",
-   "voice": "second",
-   "start": 826.26,
-   "end": 830.09,
-   "text": "Carvajal is having the kind of night you tell your children about.",
-   "caption": "Carvajal is having the kind of night you tell your children about.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l162",
+   "id": "l155",
    "voice": "main",
    "start": 831.42,
    "end": 834.95,
@@ -2001,7 +2113,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l163",
+   "id": "l156",
    "voice": "main",
    "start": 835.3,
    "end": 839.23,
@@ -2010,7 +2122,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l164",
+   "id": "l157",
    "voice": "main",
    "start": 842.72,
    "end": 844.95,
@@ -2019,7 +2131,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l165",
+   "id": "l158",
    "voice": "main",
    "start": 845.3,
    "end": 847.93,
@@ -2028,7 +2140,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l166",
+   "id": "l159",
    "voice": "main",
    "start": 855.6,
    "end": 858.96,
@@ -2037,16 +2149,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l167",
+   "id": "l160",
    "voice": "second",
-   "start": 861.92,
-   "end": 864.89,
-   "text": "Spain can sit in their chairs and let England come.",
-   "caption": "Spain can sit in their chairs and let England come.",
+   "start": 861.75,
+   "end": 865.35,
+   "text": "Spain can choose when to run now. That is a nice place to be.",
+   "caption": "Spain can choose when to run now. That is a nice place to be.",
    "basis": "opinion"
   },
   {
-   "id": "l168",
+   "id": "l161",
    "voice": "main",
    "start": 870.73,
    "end": 874.95,
@@ -2055,7 +2167,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l169",
+   "id": "l162",
    "voice": "main",
    "start": 875.3,
    "end": 877.98,
@@ -2064,25 +2176,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l170",
+   "id": "l163",
    "voice": "main",
-   "start": 879.11,
-   "end": 882.41,
+   "start": 879.08,
+   "end": 882.39,
    "text": "The board goes up for England. Palmer replaces Mainoo.",
    "caption": "The board goes up for England. Palmer replaces Mainoo.",
    "basis": "sourced"
   },
   {
-   "id": "l171",
+   "id": "l164",
    "voice": "second",
-   "start": 886.01,
-   "end": 888.64,
-   "text": "England do not need to panic. There is time.",
-   "caption": "England do not need to panic. There is time.",
+   "start": 885.25,
+   "end": 888.5,
+   "text": "England have not lost their heads. That is a good sign.",
+   "caption": "England have not lost their heads. That is a good sign.",
    "basis": "opinion"
   },
   {
-   "id": "l172",
+   "id": "l165",
    "voice": "main",
    "start": 891.87,
    "end": 894.95,
@@ -2091,7 +2203,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l173",
+   "id": "l166",
    "voice": "main",
    "start": 895.3,
    "end": 897.41,
@@ -2100,7 +2212,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l174",
+   "id": "l167",
    "voice": "main",
    "start": 900.28,
    "end": 904.95,
@@ -2109,7 +2221,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l175",
+   "id": "l168",
    "voice": "main",
    "start": 905.7,
    "end": 908.89,
@@ -2118,7 +2230,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l176",
+   "id": "l169",
    "voice": "second",
    "start": 909.24,
    "end": 915.59,
@@ -2127,7 +2239,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l177",
+   "id": "l170",
    "voice": "main",
    "start": 915.94,
    "end": 920.27,
@@ -2136,7 +2248,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l178",
+   "id": "l171",
    "voice": "second",
    "start": 920.62,
    "end": 930.96,
@@ -2145,46 +2257,46 @@
    "basis": "opinion"
   },
   {
-   "id": "l179",
+   "id": "l172",
    "voice": "second",
-   "start": 932.57,
-   "end": 937.02,
+   "start": 932.87,
+   "end": 937.32,
    "text": "Cucurella gets whistled every time he touches it. He has decided to like it.",
    "caption": "Cucurella gets whistled every time he touches it. He has decided to like it.",
    "basis": "sourced"
   },
   {
-   "id": "l180",
+   "id": "l173",
    "voice": "second",
-   "start": 941.64,
-   "end": 946.04,
-   "text": "Zubimendi is on tiptoe, waiting to nip in. He loves that part of the game.",
-   "caption": "Zubimendi is on tiptoe, waiting to nip in. He loves that part of the game.",
+   "start": 941.35,
+   "end": 945.18,
+   "text": "A match like this one, Letexier needs good legs and a thick skin.",
+   "caption": "A match like this one, Letexier needs good legs and a thick skin.",
    "basis": "opinion"
   },
   {
-   "id": "l181",
+   "id": "l174",
    "voice": "main",
-   "start": 946.34,
-   "end": 949.08,
-   "text": "England keep it. Guehi, Rice, back to Guehi.",
-   "caption": "England keep it. Guehi, Rice, back to Guehi.",
+   "start": 945.48,
+   "end": 949.3,
+   "text": "Ruiz with his back to play. He turns, and he is away from Saka.",
+   "caption": "Ruiz with his back to play. He turns, and he is away from Saka.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Rice",
+   "skill": "half_turn",
+   "player": "Saka",
    "team": "ENG"
   },
   {
-   "id": "l182",
+   "id": "l175",
    "voice": "main",
-   "start": 949.38,
-   "end": 952.51,
-   "text": "It bounces up off his shin, and Zubimendi is on it.",
-   "caption": "It bounces up off his shin, and Zubimendi is on it.",
+   "start": 949.6,
+   "end": 952.45,
+   "text": "Yamal lets it run too far, and Stones mops up.",
+   "caption": "Yamal lets it run too far, and Stones mops up.",
    "basis": "simulated"
   },
   {
-   "id": "l183",
+   "id": "l176",
    "voice": "main",
    "start": 955.3,
    "end": 958.72,
@@ -2193,25 +2305,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l184",
+   "id": "l177",
    "voice": "second",
-   "start": 962.34,
-   "end": 966.51,
-   "text": "Give Williams half a yard, and you know what happens. We have seen it.",
-   "caption": "Give Williams half a yard, and you know what happens. We have seen it.",
+   "start": 962.32,
+   "end": 966.43,
+   "text": "Spain are happy to sit and wait. It takes patience to break that down.",
+   "caption": "Spain are happy to sit and wait. It takes patience to break that down.",
    "basis": "opinion"
   },
   {
-   "id": "l185",
+   "id": "l178",
    "voice": "second",
-   "start": 969.59,
-   "end": 973.36,
-   "text": "They are not leaving Williams alone again. Two men, every time.",
-   "caption": "They are not leaving Williams alone again. Two men, every time.",
+   "start": 968.38,
+   "end": 971.06,
+   "text": "England need more people in front of the ball.",
+   "caption": "England need more people in front of the ball.",
    "basis": "opinion"
   },
   {
-   "id": "l186",
+   "id": "l179",
    "voice": "second",
    "start": 975.3,
    "end": 980.38,
@@ -2221,16 +2333,16 @@
    "law": "throw_in"
   },
   {
-   "id": "l187",
+   "id": "l180",
    "voice": "second",
-   "start": 983.55,
-   "end": 988.23,
-   "text": "England are defending in one half of the pitch, and they look comfortable there.",
-   "caption": "England are defending in one half of the pitch, and they look comfortable there.",
+   "start": 984.02,
+   "end": 988.37,
+   "text": "Pickford is talking all the time. A good goalkeeper sees everything first.",
+   "caption": "Pickford is talking all the time. A good goalkeeper sees everything first.",
    "basis": "opinion"
   },
   {
-   "id": "l188",
+   "id": "l181",
    "voice": "main",
    "start": 991.7,
    "end": 994.95,
@@ -2239,7 +2351,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l189",
+   "id": "l182",
    "voice": "main",
    "start": 995.3,
    "end": 998.44,
@@ -2248,7 +2360,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l190",
+   "id": "l183",
    "voice": "main",
    "start": 1005.6,
    "end": 1008.68,
@@ -2257,7 +2369,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l191",
+   "id": "l184",
    "voice": "main",
    "start": 1015.3,
    "end": 1022.24,
@@ -2266,7 +2378,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l192",
+   "id": "l185",
    "voice": "main",
    "start": 1029.83,
    "end": 1034.95,
@@ -2275,7 +2387,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l186",
    "voice": "main",
    "start": 1035.7,
    "end": 1039.97,
@@ -2284,7 +2396,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l194",
+   "id": "l187",
    "voice": "second",
    "start": 1040.32,
    "end": 1044.32,
@@ -2293,7 +2405,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l195",
+   "id": "l188",
    "voice": "main",
    "start": 1044.67,
    "end": 1049.51,
@@ -2302,7 +2414,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l196",
+   "id": "l189",
    "voice": "second",
    "start": 1049.86,
    "end": 1061.11,
@@ -2311,7 +2423,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l197",
+   "id": "l190",
    "voice": "main",
    "start": 1067.64,
    "end": 1070.95,
@@ -2320,7 +2432,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l198",
+   "id": "l191",
    "voice": "main",
    "start": 1071.3,
    "end": 1075.63,
@@ -2329,70 +2441,70 @@
    "basis": "sourced"
   },
   {
-   "id": "l199",
+   "id": "l192",
    "voice": "main",
-   "start": 1077.15,
-   "end": 1083.13,
+   "start": 1077.22,
+   "end": 1083.2,
    "text": "Off the line! Olmo is standing on the line, and he heads it away! Olmo has saved Spain with his head!",
    "caption": "Off the line! Olmo is standing on the line, and he heads it away! Olmo has saved Spain with his head!",
    "basis": "sourced"
   },
   {
-   "id": "l200",
+   "id": "l193",
    "voice": "second",
-   "start": 1083.48,
-   "end": 1087.7,
+   "start": 1083.55,
+   "end": 1087.77,
    "text": "He is a playmaker! He is the smallest one there! And he is on the line!",
    "caption": "He is a playmaker! He is the smallest one there! And he is on the line!",
    "basis": "opinion"
   },
   {
-   "id": "l201",
+   "id": "l194",
    "voice": "main",
-   "start": 1089.24,
-   "end": 1092.66,
+   "start": 1089.54,
+   "end": 1092.96,
    "text": "Fresh legs for England. Foden goes off, and Toney is on.",
    "caption": "Fresh legs for England. Foden goes off, and Toney is on.",
    "basis": "sourced"
   },
   {
-   "id": "l202",
+   "id": "l195",
    "voice": "main",
-   "start": 1093.91,
-   "end": 1096.59,
+   "start": 1094.8,
+   "end": 1097.49,
    "text": "Spain make a change. Merino replaces Yamal.",
    "caption": "Spain make a change. Merino replaces Yamal.",
    "basis": "sourced"
   },
   {
-   "id": "l203",
+   "id": "l196",
    "voice": "main",
-   "start": 1097.72,
-   "end": 1100.4,
+   "start": 1098.87,
+   "end": 1101.55,
    "text": "It comes back to Rice, with his head again!",
    "caption": "It comes back to Rice, with his head again!",
    "basis": "sourced"
   },
   {
-   "id": "l204",
+   "id": "l197",
    "voice": "main",
-   "start": 1100.75,
-   "end": 1101.27,
+   "start": 1101.9,
+   "end": 1102.43,
    "text": "Over!",
    "caption": "Over!",
    "basis": "sourced"
   },
   {
-   "id": "l205",
+   "id": "l198",
    "voice": "main",
-   "start": 1103.5,
-   "end": 1106.75,
+   "start": 1104.36,
+   "end": 1107.61,
    "text": "Watkins is booked. That is a yellow card for England.",
    "caption": "Watkins is booked. That is a yellow card for England.",
    "basis": "sourced"
   },
   {
-   "id": "l206",
+   "id": "l199",
    "voice": "main",
    "start": 1113.6,
    "end": 1116.17,
@@ -2401,7 +2513,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l207",
+   "id": "l200",
    "voice": "main",
    "start": 1116.52,
    "end": 1121.64,
@@ -2410,7 +2522,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l208",
+   "id": "l201",
    "voice": "second",
    "start": 1121.99,
    "end": 1128.05,
@@ -2419,7 +2531,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l209",
+   "id": "l202",
    "voice": "main",
    "start": 1128.4,
    "end": 1134.6,
@@ -2428,7 +2540,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l210",
+   "id": "l203",
    "voice": "main",
    "start": 1135.75,
    "end": 1138.49,
@@ -2437,7 +2549,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l211",
+   "id": "l204",
    "voice": "main",
    "start": 1138.84,
    "end": 1142.6,
@@ -2446,39 +2558,39 @@
    "basis": "sourced"
   },
   {
-   "id": "l212",
+   "id": "l205",
    "voice": "main",
    "start": 1142.95,
-   "end": 1145.46,
-   "text": "The count of cards is four yellow cards.",
-   "caption": "The count of cards is four yellow cards.",
+   "end": 1146.2,
+   "text": "In the referee's notebook tonight, four yellow cards.",
+   "caption": "In the referee's notebook tonight, four yellow cards.",
    "basis": "sourced"
   },
   {
-   "id": "l213",
+   "id": "l206",
    "voice": "second",
-   "start": 1145.81,
-   "end": 1151.41,
+   "start": 1146.55,
+   "end": 1152.15,
    "text": "The best man on that goal line was a number ten. Do your homework, and then do somebody else's.",
    "caption": "The best man on that goal line was a number ten. Do your homework, and then do somebody else's.",
    "basis": "sourced"
   },
   {
-   "id": "l214",
+   "id": "l207",
    "voice": "second",
-   "start": 1151.76,
-   "end": 1157.42,
-   "text": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
-   "caption": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
+   "start": 1152.5,
+   "end": 1160.33,
+   "text": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
+   "caption": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
    "basis": "sourced"
   },
   {
-   "id": "l215",
+   "id": "l208",
    "voice": "main",
-   "start": 1157.77,
-   "end": 1162.33,
-   "text": "That was one great match. We have plenty more. See you at the next kick-off.",
-   "caption": "That was one great match. We have plenty more. See you at the next kick-off.",
+   "start": 1160.68,
+   "end": 1165.63,
+   "text": "There are more of these nights on the channel. Pick one, and we will see you there.",
+   "caption": "There are more of these nights on the channel. Pick one, and we will see you there.",
    "basis": "opinion"
   }
  ]

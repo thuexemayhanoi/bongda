@@ -221,6 +221,9 @@ class Reel:
             elif kind == "shot":
                 a, sh = q["from_"], q["shot"]
                 w = 1 if m.ball(t)[0] > 0 else -1
+                if q.get("kick"):  # a penalty and the rebound in one picture
+                    sh = q["kick"] + 0.5
+                    a = sh - 1.2
                 if sh - a > 2.2:
                     want(4, a - 0.3, sh - 1.15, cam="follow")
                 goal = q["out"] == "goal"
@@ -248,13 +251,24 @@ class Reel:
                 want(5, a, min(a + 2.5, t - 0.6), cam="duel", k=k)
                 want(6, t - 0.6, t + 2.8, cam="ref", k=k)
                 last_close = t + 3
+            elif kind == "screen":
+                want(5, q["from_"], q["until"], cam="ref", k=k)
+                last_close = q["until"]
+            elif kind in ("foul", "injury", "collision", "appeal") and q.get("until"):
+                want(5, q["from_"], q["from_"] + 2.6, cam="duel", k=k)
+                want(5, q["from_"] + 2.6, q["until"], cam="ref", k=k)
+                last_close = q["until"]
             elif kind in ("foul", "injury", "collision", "appeal"):
                 want(5, q["from_"], q["from_"] + 2.4, cam="duel", k=k)
                 want(5, q["from_"] + 2.4, t + 3.0, cam="ref", k=k)
                 last_close = t + 3
             elif kind in ("penalty", "corner", "free kick"):
                 e = q["end"]
-                if e - t > 5:
+                if q.get("gk") is not None and e - t > 7.5:  # the man, the goalkeeper, then the kick
+                    want(4, t, t + 2.8, cam="face", k=k)
+                    want(4, t + 2.8, t + 5.2, cam="face", k=q["gk"], front=1)
+                    want(4, t + 5.2, e - 0.9, cam="behind", k=k)
+                elif e - t > 5:
                     want(4, t, t + 2.6, cam="face", k=k)
                     want(4, t + 2.6, e - 0.9, cam="behind" if kind != "corner" else "crowdbox", k=k)
                 else:
@@ -422,6 +436,9 @@ class Reel:
         if c in ("track", "face"):
             p = steady(q["k"])
             gap = 8.8 if c == "track" else 5.6
+            if q.get("front"):  # a goalkeeper on his line: from the pitch, or the post hides him
+                w = 1 if p[0] > 0 else -1
+                return (p[0] - w * 6.2, p[1] - 2.2 + 0.6 * u, 1.75), (p[0], p[1] + 0.2, 1.55), 1500, 2.2
             if c == "face" and p[1] - gap < -37.6:  # by the near touchline: from inside the pitch
                 w = -1 if p[0] > 0 else 1
                 return (p[0] + w * 3.6, p[1] + gap, 1.75), (p[0], p[1], 1.7), 1350, 2.2

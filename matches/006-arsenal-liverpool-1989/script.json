@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 1989,
  "key": "006-arsenal-liverpool-1989",
- "length_s": 1227.4,
+ "length_s": 1228.2,
  "teams": [
   "Arsenal",
   "Liverpool"
@@ -55,7 +55,7 @@
   {
    "name": "second half",
    "start": 620.47,
-   "end": 1176.72,
+   "end": 1176.17,
    "clock_from": 45,
    "clock_to": 92,
    "warp": [
@@ -78,7 +78,17 @@
    "clock_t": 210.39,
    "type": "clearance",
    "minute": "7",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Bould",
+   "helper": "Thomas",
+   "by": "Nicol",
+   "head": true,
+   "foot": "R",
+   "team": "ARS",
+   "words": [
+    "Thomas crosses from the right, Bould is up there, and he heads it!",
+    "Nicol gets in the way and puts it over his own bar! Corner to Arsenal!"
+   ]
   },
   {
    "t": 230.39,
@@ -110,14 +120,27 @@
    "clock_t": 420.39,
    "type": "chance",
    "minute": "28",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Rush",
+   "helper": "Aldridge",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "LIV",
+   "words": [
+    "Aldridge knocks it back, and Rush hits it from outside the box!",
+    "Not on target. And look, Rush is holding the top of his leg."
+   ]
   },
   {
    "t": 450.39,
    "clock_t": 450.39,
    "type": "injury",
    "minute": "31",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "hurt": "Rush",
+   "hurt_team": "LIV",
+   "act": ""
   },
   {
    "t": 460.69,
@@ -183,7 +206,7 @@
    }
   },
   {
-   "t": 722.89,
+   "t": 722.99,
    "clock_t": 714.47,
    "type": "story",
    "minute": "53"
@@ -239,7 +262,16 @@
    "t": 945.47,
    "clock_t": 945.47,
    "type": "save",
-   "minute": "74"
+   "minute": "74",
+   "player": "Thomas",
+   "helper": "Richardson",
+   "head": false,
+   "foot": "R",
+   "team": "ARS",
+   "words": [
+    "Richardson pokes it through, and Thomas is all alone! Near the penalty spot!",
+    "Oh, he has rolled it into the arms of Grobbelaar! He had time to write a letter!"
+   ]
   },
   {
    "t": 965.47,
@@ -248,7 +280,7 @@
    "minute": "76"
   },
   {
-   "t": 969.53,
+   "t": 968.95,
    "clock_t": 965.77,
    "type": "substitution",
    "minute": "76",
@@ -274,7 +306,15 @@
    "clock_t": 1015.47,
    "type": "chance",
    "minute": "81",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Houghton",
+   "head": false,
+   "foot": "R",
+   "team": "LIV",
+   "words": [
+    "Now Arsenal are open at the back, and Houghton has room!",
+    "He slices it wide from the edge of the box!"
+   ]
   },
   {
    "t": 1035.47,
@@ -288,13 +328,25 @@
    "type": "disallowed",
    "minute": "85",
    "minute_estimated": true,
+   "player": "Aldridge",
+   "helper": "Barnes",
+   "head": false,
+   "foot": "R",
+   "team": "LIV",
+   "words": [
+    "Barnes slips Aldridge in, and Aldridge puts it away!",
+    "No! The whistle had gone a long time before! Offside!"
+   ],
    "signal": "flag_offside"
   },
   {
    "t": 1105.47,
    "clock_t": 1105.47,
    "type": "injury",
-   "minute": "89"
+   "minute": "89",
+   "hurt": "Richardson",
+   "hurt_team": "ARS",
+   "act": ""
   },
   {
    "t": 1125.47,
@@ -603,40 +655,35 @@
    "id": "l030",
    "voice": "main",
    "start": 149.24,
-   "end": 152.2,
-   "text": "Lukic with a short one, and Winterburn has time.",
-   "caption": "Lukic with a short one, and Winterburn has time.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Lukic",
-   "team": "ARS"
+   "end": 151.35,
+   "text": "Now Dixon fancies a walk with it.",
+   "caption": "Now Dixon fancies a walk with it.",
+   "basis": "simulated"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 152.5,
-   "end": 156.04,
-   "text": "Thomas takes it on the run, and does not break his stride.",
-   "caption": "Thomas takes it on the run, and does not break his stride.",
+   "start": 151.65,
+   "end": 154.67,
+   "text": "Merson hugs the line, and the ball sticks to him.",
+   "caption": "Merson hugs the line, and the ball sticks to him.",
    "basis": "simulated"
   },
   {
    "id": "l032",
    "voice": "main",
-   "start": 156.34,
-   "end": 157.71,
-   "text": "Nicol heads it away.",
-   "caption": "Nicol heads it away.",
+   "start": 154.97,
+   "end": 157.66,
+   "text": "It is one touch too many, and Nicol has it.",
+   "caption": "It is one touch too many, and Nicol has it.",
    "basis": "simulated",
-   "skill": "header",
-   "player": "Nicol",
-   "team": "LIV"
+   "skill": "pass_short"
   },
   {
    "id": "l033",
    "voice": "second",
-   "start": 158.01,
-   "end": 160.87,
+   "start": 157.96,
+   "end": 160.81,
    "text": "Everybody has a radio, or a friend with a radio.",
    "caption": "Everybody has a radio, or a friend with a radio.",
    "basis": "opinion"
@@ -644,47 +691,44 @@
   {
    "id": "l034",
    "voice": "second",
-   "start": 162.26,
-   "end": 166.83,
-   "text": "When Houghton has it, everybody else starts to run. That tells you something.",
-   "caption": "When Houghton has it, everybody else starts to run. That tells you something.",
+   "start": 162.2,
+   "end": 167.17,
+   "text": "O'Leary does not dive in. He stands up and makes Rush think. That is good defending.",
+   "caption": "O'Leary does not dive in. He stands up and makes Rush think. That is good defending.",
    "basis": "opinion"
   },
   {
    "id": "l035",
    "voice": "main",
-   "start": 167.13,
-   "end": 169.24,
-   "text": "Ablett heads it down to Houghton.",
-   "caption": "Ablett heads it down to Houghton.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Ablett",
-   "team": "LIV"
+   "start": 167.47,
+   "end": 171.17,
+   "text": "Nicol carries it over the halfway line, and nobody stops him.",
+   "caption": "Nicol carries it over the halfway line, and nobody stops him.",
+   "basis": "simulated"
   },
   {
    "id": "l036",
    "voice": "main",
-   "start": 169.54,
-   "end": 172.45,
-   "text": "And Rocastle is first again. I am losing count.",
-   "caption": "And Rocastle is first again. I am losing count.",
+   "start": 171.47,
+   "end": 174.38,
+   "text": "He waits too long, and O'Leary closes the door.",
+   "caption": "He waits too long, and O'Leary closes the door.",
    "basis": "simulated"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 174.9,
-   "end": 178.21,
-   "text": "Lukic takes a touch with his feet and picks out Adams.",
-   "caption": "Lukic takes a touch with his feet and picks out Adams.",
+   "start": 176.03,
+   "end": 179.85,
+   "text": "Adams strokes it across to Winterburn, who has nobody near him.",
+   "caption": "Adams strokes it across to Winterburn, who has nobody near him.",
    "basis": "simulated"
   },
   {
    "id": "l038",
    "voice": "main",
-   "start": 178.51,
-   "end": 181.65,
+   "start": 180.15,
+   "end": 183.29,
    "text": "Merson and Thomas work it across, looking, looking.",
    "caption": "Merson and Thomas work it across, looking, looking.",
    "basis": "simulated"
@@ -692,26 +736,26 @@
   {
    "id": "l039",
    "voice": "main",
-   "start": 181.95,
-   "end": 186.16,
-   "text": "He tries to walk it through Ablett. You do not walk it through Ablett.",
-   "caption": "He tries to walk it through Ablett. You do not walk it through Ablett.",
+   "start": 183.59,
+   "end": 187.29,
+   "text": "That is gone. Merson throws his arms up, he wanted it sooner.",
+   "caption": "That is gone. Merson throws his arms up, he wanted it sooner.",
    "basis": "simulated"
   },
   {
    "id": "l040",
    "voice": "second",
-   "start": 186.46,
-   "end": 190.01,
-   "text": "You can hear George Graham from here. He wants Adams higher.",
-   "caption": "You can hear George Graham from here. He wants Adams higher.",
+   "start": 187.59,
+   "end": 190.68,
+   "text": "Arsenal are playing around the block. Go through it.",
+   "caption": "Arsenal are playing around the block. Go through it.",
    "basis": "opinion"
   },
   {
    "id": "l041",
    "voice": "second",
-   "start": 192.52,
-   "end": 195.61,
+   "start": 193.19,
+   "end": 196.28,
    "text": "Somewhere there is a trophy with two sets of ribbons.",
    "caption": "Somewhere there is a trophy with two sets of ribbons.",
    "basis": "opinion"
@@ -719,8 +763,8 @@
   {
    "id": "l042",
    "voice": "second",
-   "start": 197.2,
-   "end": 200.46,
+   "start": 197.87,
+   "end": 201.13,
    "text": "Arsenal have not lost their heads. That is a good sign.",
    "caption": "Arsenal have not lost their heads. That is a good sign.",
    "basis": "opinion"
@@ -774,110 +818,113 @@
    "id": "l048",
    "voice": "main",
    "start": 242.44,
-   "end": 244.44,
-   "text": "Hansen nods it down for Whelan.",
-   "caption": "Hansen nods it down for Whelan.",
+   "end": 245.92,
+   "text": "McMahon drops his shoulder, and he is past the first one.",
+   "caption": "McMahon drops his shoulder, and he is past the first one.",
    "basis": "simulated"
   },
   {
    "id": "l049",
    "voice": "main",
-   "start": 244.74,
-   "end": 247.71,
-   "text": "Rush brings it down as if it had a string on it.",
-   "caption": "Rush brings it down as if it had a string on it.",
+   "start": 246.22,
+   "end": 249.41,
+   "text": "McMahon plays it early, and Aldridge is on his bike.",
+   "caption": "McMahon plays it early, and Aldridge is on his bike.",
    "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Rush",
+   "skill": "pass_short",
+   "player": "McMahon",
    "team": "LIV"
   },
   {
    "id": "l050",
    "voice": "main",
-   "start": 248.01,
-   "end": 251.6,
-   "text": "O'Leary covers the run, Merson takes the ball. Nicely done.",
-   "caption": "O'Leary covers the run, Merson takes the ball. Nicely done.",
+   "start": 249.71,
+   "end": 252.22,
+   "text": "Aldridge is pushed wide, wider, and out.",
+   "caption": "Aldridge is pushed wide, wider, and out.",
    "basis": "simulated"
   },
   {
    "id": "l051",
    "voice": "second",
-   "start": 254.36,
-   "end": 258.47,
-   "text": "In the seat of George Graham, I would want one more man in the middle.",
-   "caption": "In the seat of George Graham, I would want one more man in the middle.",
+   "start": 254.99,
+   "end": 258.75,
+   "text": "Look at the shape of Liverpool. Two lines, very close together.",
+   "caption": "Look at the shape of Liverpool. Two lines, very close together.",
    "basis": "opinion"
   },
   {
    "id": "l052",
    "voice": "main",
-   "start": 261.27,
-   "end": 265.03,
-   "text": "From one side to the other, Bould, Winterburn, and now Thomas.",
-   "caption": "From one side to the other, Bould, Winterburn, and now Thomas.",
+   "start": 261.55,
+   "end": 265.14,
+   "text": "Whelan dwells on it a second too long. Richardson does not.",
+   "caption": "Whelan dwells on it a second too long. Richardson does not.",
    "basis": "simulated"
   },
   {
    "id": "l053",
    "voice": "main",
-   "start": 265.33,
-   "end": 267.56,
-   "text": "Smith waits for Thomas to catch up.",
-   "caption": "Smith waits for Thomas to catch up.",
+   "start": 265.44,
+   "end": 268.35,
+   "text": "Richardson picks out Merson, forty metres away.",
+   "caption": "Richardson picks out Merson, forty metres away.",
    "basis": "simulated",
-   "skill": "scan",
-   "player": "Smith",
+   "skill": "pass_long",
+   "player": "Merson",
    "team": "ARS"
   },
   {
    "id": "l054",
    "voice": "main",
-   "start": 267.86,
-   "end": 270.88,
-   "text": "Ablett gets a head to it, and it drops to Whelan.",
-   "caption": "Ablett gets a head to it, and it drops to Whelan.",
+   "start": 268.65,
+   "end": 272.41,
+   "text": "Ablett sticks to him like chewing gum, and wins it in the end.",
+   "caption": "Ablett sticks to him like chewing gum, and wins it in the end.",
    "basis": "simulated",
-   "skill": "first_touch",
+   "skill": "standing_tackle",
    "player": "Ablett",
    "team": "LIV"
   },
   {
    "id": "l055",
    "voice": "second",
-   "start": 271.18,
-   "end": 274.84,
-   "text": "Smith and Merson understand each other. You cannot coach that.",
-   "caption": "Smith and Merson understand each other. You cannot coach that.",
+   "start": 272.71,
+   "end": 276.6,
+   "text": "George Graham has one pair of eyes, and eleven men to worry about.",
+   "caption": "George Graham has one pair of eyes, and eleven men to worry about.",
    "basis": "opinion"
   },
   {
    "id": "l056",
-   "voice": "second",
-   "start": 277.7,
-   "end": 280.1,
-   "text": "Liverpool have started on the front foot.",
-   "caption": "Liverpool have started on the front foot.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 278.87,
+   "end": 282.63,
+   "text": "Barnes lets it run across him. Now he can see the whole pitch.",
+   "caption": "Barnes lets it run across him. Now he can see the whole pitch.",
+   "basis": "simulated"
   },
   {
    "id": "l057",
    "voice": "main",
-   "start": 280.4,
-   "end": 283.25,
-   "text": "Ablett stretches, reaches it, and keeps it in.",
-   "caption": "Ablett stretches, reaches it, and keeps it in.",
-   "basis": "simulated"
+   "start": 282.93,
+   "end": 285.39,
+   "text": "Barnes looks for the gap. Is there one?",
+   "caption": "Barnes looks for the gap. Is there one?",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Barnes",
+   "team": "LIV"
   },
   {
    "id": "l058",
    "voice": "main",
-   "start": 283.55,
-   "end": 288.17,
-   "text": "O'Leary keeps showing him the outside, and in the end there is no pitch left.",
-   "caption": "O'Leary keeps showing him the outside, and in the end there is no pitch left.",
+   "start": 285.69,
+   "end": 287.8,
+   "text": "O'Leary has seen that one before.",
+   "caption": "O'Leary has seen that one before.",
    "basis": "simulated",
-   "skill": "jockey",
+   "skill": "interception",
    "player": "O'Leary",
    "team": "ARS"
   },
@@ -893,50 +940,47 @@
   {
    "id": "l060",
    "voice": "main",
-   "start": 301.22,
-   "end": 304.24,
-   "text": "O'Leary pinches it from Aldridge and strides out.",
-   "caption": "O'Leary pinches it from Aldridge and strides out.",
+   "start": 301.57,
+   "end": 304.43,
+   "text": "Thomas goes past Whelan with a change of pace.",
+   "caption": "Thomas goes past Whelan with a change of pace.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Aldridge",
-   "team": "LIV"
+   "skill": "change_of_pace",
+   "player": "Thomas",
+   "team": "ARS"
   },
   {
    "id": "l061",
    "voice": "main",
-   "start": 304.54,
-   "end": 306.14,
-   "text": "Smith takes on Staunton.",
-   "caption": "Smith takes on Staunton.",
-   "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Smith",
-   "team": "ARS"
+   "start": 304.73,
+   "end": 308.2,
+   "text": "Arsenal lose their patience, and then they lose the ball.",
+   "caption": "Arsenal lose their patience, and then they lose the ball.",
+   "basis": "simulated"
   },
   {
    "id": "l062",
-   "voice": "main",
-   "start": 306.44,
-   "end": 308.44,
-   "text": "One pass too many from Arsenal.",
-   "caption": "One pass too many from Arsenal.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 308.5,
+   "end": 311.93,
+   "text": "Arsenal need a calm head, and I think it has to be Merson.",
+   "caption": "Arsenal need a calm head, and I think it has to be Merson.",
+   "basis": "opinion"
   },
   {
    "id": "l063",
    "voice": "second",
-   "start": 309.95,
-   "end": 313.03,
-   "text": "If you let Houghton turn, you are running backwards.",
-   "caption": "If you let Houghton turn, you are running backwards.",
+   "start": 313.72,
+   "end": 317.32,
+   "text": "Arsenal have left one side open, and I am not sure they know.",
+   "caption": "Arsenal have left one side open, and I am not sure they know.",
    "basis": "opinion"
   },
   {
    "id": "l064",
    "voice": "main",
-   "start": 314.6,
-   "end": 318.02,
+   "start": 318.89,
+   "end": 322.31,
    "text": "Liverpool pass it in a triangle, Hansen, Whelan, Ablett.",
    "caption": "Liverpool pass it in a triangle, Hansen, Whelan, Ablett.",
    "basis": "simulated"
@@ -944,92 +988,83 @@
   {
    "id": "l065",
    "voice": "main",
-   "start": 318.32,
-   "end": 321.57,
-   "text": "Aldridge takes it on his chest with Dixon behind him.",
-   "caption": "Aldridge takes it on his chest with Dixon behind him.",
-   "basis": "simulated",
-   "skill": "chest_control",
-   "player": "Aldridge",
-   "team": "LIV"
+   "start": 322.61,
+   "end": 325.75,
+   "text": "A dummy from Whelan, and Merson goes the wrong way.",
+   "caption": "A dummy from Whelan, and Merson goes the wrong way.",
+   "basis": "simulated"
   },
   {
    "id": "l066",
    "voice": "main",
-   "start": 321.87,
-   "end": 323.42,
-   "text": "Rush runs out of grass.",
-   "caption": "Rush runs out of grass.",
+   "start": 326.05,
+   "end": 329.3,
+   "text": "It is swept up by Dixon, and Arsenal can start again.",
+   "caption": "It is swept up by Dixon, and Arsenal can start again.",
    "basis": "simulated"
   },
   {
    "id": "l067",
    "voice": "main",
-   "start": 325.43,
-   "end": 329.36,
-   "text": "Smith leaves it for Merson. They did not even look at each other.",
-   "caption": "Smith leaves it for Merson. They did not even look at each other.",
-   "basis": "simulated"
+   "start": 331.31,
+   "end": 334.39,
+   "text": "Merson takes three men with him, and still has it.",
+   "caption": "Merson takes three men with him, and still has it.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Merson",
+   "team": "ARS"
   },
   {
    "id": "l068",
    "voice": "main",
-   "start": 329.66,
-   "end": 332.57,
-   "text": "And Hansen waits, waits, and takes it from him.",
-   "caption": "And Hansen waits, waits, and takes it from him.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Hansen",
-   "team": "LIV"
+   "start": 334.69,
+   "end": 337.99,
+   "text": "It comes to nothing, but you can feel Arsenal growing.",
+   "caption": "It comes to nothing, but you can feel Arsenal growing.",
+   "basis": "simulated"
   },
   {
    "id": "l069",
    "voice": "second",
-   "start": 332.87,
-   "end": 337.04,
-   "text": "Simple football is the hardest football. Richardson makes it look easy.",
-   "caption": "Simple football is the hardest football. Richardson makes it look easy.",
+   "start": 338.29,
+   "end": 343.32,
+   "text": "They are going to have to go round Liverpool, because they are not going through them.",
+   "caption": "They are going to have to go round Liverpool, because they are not going through them.",
    "basis": "opinion"
   },
   {
    "id": "l070",
    "voice": "main",
-   "start": 340.06,
-   "end": 343.2,
-   "text": "Aldridge hugs the line, and the ball sticks to him.",
-   "caption": "Aldridge hugs the line, and the ball sticks to him.",
-   "basis": "simulated"
+   "start": 346.34,
+   "end": 349.42,
+   "text": "Aldridge has O'Leary backing off, and backing off.",
+   "caption": "Aldridge has O'Leary backing off, and backing off.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "O'Leary",
+   "team": "ARS"
   },
   {
    "id": "l071",
    "voice": "main",
-   "start": 343.5,
-   "end": 346.46,
-   "text": "Turned away by O'Leary, and Arsenal can breathe.",
-   "caption": "Turned away by O'Leary, and Arsenal can breathe.",
+   "start": 349.72,
+   "end": 352.69,
+   "text": "Smothered. Merson and O'Leary, one on each side.",
+   "caption": "Smothered. Merson and O'Leary, one on each side.",
    "basis": "simulated"
   },
   {
    "id": "l072",
    "voice": "second",
-   "start": 346.76,
-   "end": 350.53,
-   "text": "McMahon against Merson. Whoever wins that one, wins the middle.",
-   "caption": "McMahon against Merson. Whoever wins that one, wins the middle.",
+   "start": 352.99,
+   "end": 356.87,
+   "text": "I would love to hear what Kenny Dalglish says to them at the break.",
+   "caption": "I would love to hear what Kenny Dalglish says to them at the break.",
    "basis": "opinion"
   },
   {
    "id": "l073",
-   "voice": "second",
-   "start": 352.98,
-   "end": 356.98,
-   "text": "Smith and Merson are too close together. One man can mark them both.",
-   "caption": "Smith and Merson are too close together. One man can mark them both.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l074",
    "voice": "second",
    "start": 360.09,
    "end": 363.18,
@@ -1038,76 +1073,73 @@
    "basis": "sourced"
   },
   {
+   "id": "l074",
+   "voice": "main",
+   "start": 367.01,
+   "end": 369.69,
+   "text": "Dixon hooks it over his shoulder to Merson.",
+   "caption": "Dixon hooks it over his shoulder to Merson.",
+   "basis": "simulated"
+  },
+  {
    "id": "l075",
    "voice": "main",
-   "start": 366.58,
-   "end": 369.77,
-   "text": "Merson opens his body, and there is Merson in acres.",
-   "caption": "Merson opens his body, and there is Merson in acres.",
+   "start": 369.99,
+   "end": 371.65,
+   "text": "Merson cannot keep it in.",
+   "caption": "Merson cannot keep it in.",
    "basis": "simulated"
   },
   {
    "id": "l076",
-   "voice": "main",
-   "start": 370.07,
-   "end": 372.98,
-   "text": "Hansen gets there with the outside of his boot.",
-   "caption": "Hansen gets there with the outside of his boot.",
-   "basis": "simulated",
-   "skill": "pass_outside",
-   "player": "Hansen",
-   "team": "LIV"
+   "voice": "second",
+   "start": 371.95,
+   "end": 375.9,
+   "text": "Smith has not had a clean look at goal yet. He only ever needs one.",
+   "caption": "Smith has not had a clean look at goal yet. He only ever needs one.",
+   "basis": "opinion"
   },
   {
    "id": "l077",
-   "voice": "second",
-   "start": 373.28,
-   "end": 377.39,
-   "text": "Whatever Whelan does, he must not let Thomas face the goal. Not once.",
-   "caption": "Whatever Whelan does, he must not let Thomas face the goal. Not once.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 377.59,
+   "end": 381.81,
+   "text": "Aldridge drops in, takes two men with him, and sets it back to Whelan.",
+   "caption": "Aldridge drops in, takes two men with him, and sets it back to Whelan.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Aldridge",
+   "team": "LIV"
   },
   {
    "id": "l078",
    "voice": "main",
-   "start": 379.47,
-   "end": 382.89,
-   "text": "A flat pass from Staunton, straight through to Houghton.",
-   "caption": "A flat pass from Staunton, straight through to Houghton.",
+   "start": 382.11,
+   "end": 383.65,
+   "text": "Rush runs out of grass.",
+   "caption": "Rush runs out of grass.",
    "basis": "simulated"
   },
   {
    "id": "l079",
-   "voice": "main",
-   "start": 383.19,
-   "end": 385.64,
-   "text": "Give and go. Houghton gives, Rush goes.",
-   "caption": "Give and go. Houghton gives, Rush goes.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l080",
-   "voice": "main",
-   "start": 385.94,
-   "end": 389.25,
-   "text": "Too close to Adams, and he does not need asking twice.",
-   "caption": "Too close to Adams, and he does not need asking twice.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Adams",
-   "team": "ARS"
-  },
-  {
-   "id": "l081",
    "voice": "second",
-   "start": 392.27,
-   "end": 397.3,
-   "text": "Liverpool are letting O'Leary have the ball. They have decided he is the one to leave.",
-   "caption": "Liverpool are letting O'Leary have the ball. They have decided he is the one to leave.",
+   "start": 383.95,
+   "end": 388.07,
+   "text": "George Graham has set his team up to be patient. You can tell already.",
+   "caption": "George Graham has set his team up to be patient. You can tell already.",
    "basis": "opinion"
   },
   {
-   "id": "l082",
+   "id": "l080",
+   "voice": "second",
+   "start": 390.14,
+   "end": 394.25,
+   "text": "When Arsenal lose it, count how many run back. That is the real test.",
+   "caption": "When Arsenal lose it, count how many run back. That is the real test.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l081",
    "voice": "second",
    "start": 400.09,
    "end": 406.21,
@@ -1117,16 +1149,16 @@
    "law": "offside_two"
   },
   {
-   "id": "l083",
+   "id": "l082",
    "voice": "second",
-   "start": 409.13,
-   "end": 412.22,
-   "text": "O'Leary has a lovely left foot, or a very lucky one.",
-   "caption": "O'Leary has a lovely left foot, or a very lucky one.",
+   "start": 409.69,
+   "end": 414.94,
+   "text": "The first touch from Smith has been lovely. It gives him a second that others do not have.",
+   "caption": "The first touch from Smith has been lovely. It gives him a second that others do not have.",
    "basis": "opinion"
   },
   {
-   "id": "l084",
+   "id": "l083",
    "voice": "main",
    "start": 415.92,
    "end": 419.74,
@@ -1135,7 +1167,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l085",
+   "id": "l084",
    "voice": "main",
    "start": 420.09,
    "end": 423.74,
@@ -1144,7 +1176,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l086",
+   "id": "l085",
    "voice": "second",
    "start": 424.09,
    "end": 427.8,
@@ -1153,43 +1185,46 @@
    "basis": "opinion"
   },
   {
+   "id": "l086",
+   "voice": "main",
+   "start": 430.47,
+   "end": 433.83,
+   "text": "Arsenal have won the second ball. It is Rocastle's now.",
+   "caption": "Arsenal have won the second ball. It is Rocastle's now.",
+   "basis": "simulated"
+  },
+  {
    "id": "l087",
-   "voice": "second",
-   "start": 430.78,
-   "end": 435.24,
-   "text": "Smith has the legs of Staunton over ten metres. Over thirty, I am not sure.",
-   "caption": "Smith has the legs of Staunton over ten metres. Over thirty, I am not sure.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 434.13,
+   "end": 437.84,
+   "text": "Whelan intercepts, and now Arsenal have to run the other way.",
+   "caption": "Whelan intercepts, and now Arsenal have to run the other way.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Whelan",
+   "team": "LIV"
   },
   {
    "id": "l088",
-   "voice": "main",
-   "start": 435.54,
-   "end": 438.56,
-   "text": "Merson takes it from Winterburn, and off they go.",
-   "caption": "Merson takes it from Winterburn, and off they go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l089",
-   "voice": "main",
-   "start": 438.86,
-   "end": 443.42,
-   "text": "Merson is on his own in there, and three Liverpool shirts come away with it.",
-   "caption": "Merson is on his own in there, and three Liverpool shirts come away with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l090",
    "voice": "second",
-   "start": 444.79,
-   "end": 447.98,
-   "text": "Rush wants to test O'Leary early. I would do the same.",
-   "caption": "Rush wants to test O'Leary early. I would do the same.",
+   "start": 438.14,
+   "end": 441.97,
+   "text": "Liverpool can choose when to run now. That is a nice place to be.",
+   "caption": "Liverpool can choose when to run now. That is a nice place to be.",
    "basis": "opinion"
   },
   {
-   "id": "l091",
+   "id": "l089",
+   "voice": "second",
+   "start": 443.42,
+   "end": 448.16,
+   "text": "Aldridge has the legs of Winterburn over ten metres. Over thirty, I am not sure.",
+   "caption": "Aldridge has the legs of Winterburn over ten metres. Over thirty, I am not sure.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l090",
    "voice": "main",
    "start": 450.09,
    "end": 455.27,
@@ -1198,7 +1233,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l092",
+   "id": "l091",
    "voice": "main",
    "start": 460.39,
    "end": 463.64,
@@ -1207,61 +1242,55 @@
    "basis": "sourced"
   },
   {
+   "id": "l092",
+   "voice": "main",
+   "start": 465.71,
+   "end": 467.71,
+   "text": "Liverpool again. Whelan has it.",
+   "caption": "Liverpool again. Whelan has it.",
+   "basis": "simulated"
+  },
+  {
    "id": "l093",
-   "voice": "second",
-   "start": 466.5,
-   "end": 469.36,
-   "text": "Liverpool are getting closer together. It helps.",
-   "caption": "Liverpool are getting closer together. It helps.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 468.01,
+   "end": 471.09,
+   "text": "Aldridge comes across, and takes O'Leary with him.",
+   "caption": "Aldridge comes across, and takes O'Leary with him.",
+   "basis": "simulated"
   },
   {
    "id": "l094",
    "voice": "main",
-   "start": 469.66,
-   "end": 473.31,
-   "text": "Liverpool win the throw, and Ablett hurries over to take it.",
-   "caption": "Liverpool win the throw, and Ablett hurries over to take it.",
-   "basis": "simulated"
+   "start": 471.39,
+   "end": 474.3,
+   "text": "Up goes O'Leary, and it is his ball in the air.",
+   "caption": "Up goes O'Leary, and it is his ball in the air.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "O'Leary",
+   "team": "ARS"
   },
   {
    "id": "l095",
-   "voice": "main",
-   "start": 473.61,
-   "end": 475.1,
-   "text": "Snuffed out by Thomas.",
-   "caption": "Snuffed out by Thomas.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 474.6,
+   "end": 477.28,
+   "text": "Arsenal need the ball, and Liverpool know it.",
+   "caption": "Arsenal need the ball, and Liverpool know it.",
+   "basis": "opinion"
   },
   {
    "id": "l096",
    "voice": "second",
-   "start": 477.43,
-   "end": 481.37,
-   "text": "Liverpool win it, and they are gone. That is how quickly it turns.",
-   "caption": "Liverpool win it, and they are gone. That is how quickly it turns.",
+   "start": 479.46,
+   "end": 483.97,
+   "text": "Ablett has Smith in his pocket for the moment. Pockets have holes, mind you.",
+   "caption": "Ablett has Smith in his pocket for the moment. Pockets have holes, mind you.",
    "basis": "opinion"
   },
   {
    "id": "l097",
-   "voice": "main",
-   "start": 481.67,
-   "end": 484.35,
-   "text": "Dixon, a few steps forward, and a few more.",
-   "caption": "Dixon, a few steps forward, and a few more.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l098",
-   "voice": "main",
-   "start": 484.65,
-   "end": 486.82,
-   "text": "He wanted Merson, he found Hansen.",
-   "caption": "He wanted Merson, he found Hansen.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l099",
    "voice": "main",
    "start": 490.09,
    "end": 496.75,
@@ -1270,94 +1299,88 @@
    "basis": "sourced"
   },
   {
-   "id": "l100",
+   "id": "l098",
+   "voice": "second",
+   "start": 499.78,
+   "end": 502.75,
+   "text": "Beardsley is on his own up there. He looks lonely.",
+   "caption": "Beardsley is on his own up there. He looks lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l099",
    "voice": "main",
-   "start": 500.64,
-   "end": 504.23,
-   "text": "McMahon takes the throw himself, and gets it straight back.",
-   "caption": "McMahon takes the throw himself, and gets it straight back.",
+   "start": 505.79,
+   "end": 508.82,
+   "text": "Thomas takes it from Winterburn, and off they go.",
+   "caption": "Thomas takes it from Winterburn, and off they go.",
    "basis": "simulated"
   },
   {
-   "id": "l101",
+   "id": "l100",
    "voice": "main",
-   "start": 504.53,
-   "end": 507.61,
-   "text": "It is a yard behind Beardsley, and he has to stop.",
-   "caption": "It is a yard behind Beardsley, and he has to stop.",
-   "basis": "simulated"
+   "start": 509.12,
+   "end": 512.31,
+   "text": "Nicol stays on his feet, and that is why he wins it.",
+   "caption": "Nicol stays on his feet, and that is why he wins it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Nicol",
+   "team": "LIV"
+  },
+  {
+   "id": "l101",
+   "voice": "second",
+   "start": 512.61,
+   "end": 516.49,
+   "text": "Arsenal are chasing it, and when you chase, you leave doors open.",
+   "caption": "Arsenal are chasing it, and when you chase, you leave doors open.",
+   "basis": "opinion"
   },
   {
    "id": "l102",
    "voice": "second",
-   "start": 507.91,
-   "end": 512.02,
-   "text": "There goes Aldridge again. If you pay for a ticket, you pay for that.",
-   "caption": "There goes Aldridge again. If you pay for a ticket, you pay for that.",
+   "start": 518.06,
+   "end": 522.28,
+   "text": "There, see that? Merson lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Merson lets him have the ball and takes away the pass.",
    "basis": "opinion"
   },
   {
    "id": "l103",
    "voice": "main",
-   "start": 513.43,
-   "end": 516.28,
-   "text": "Richardson plays it round the corner to Smith.",
-   "caption": "Richardson plays it round the corner to Smith.",
+   "start": 522.58,
+   "end": 525.55,
+   "text": "Barnes finds a pocket of grass and stands in it.",
+   "caption": "Barnes finds a pocket of grass and stands in it.",
    "basis": "simulated",
-   "skill": "pass_outside",
-   "player": "Richardson",
-   "team": "ARS"
+   "skill": "pass_short",
+   "player": "Barnes",
+   "team": "LIV"
   },
   {
    "id": "l104",
    "voice": "main",
-   "start": 516.58,
-   "end": 519.15,
-   "text": "Hansen slows him down until help arrives.",
-   "caption": "Hansen slows him down until help arrives.",
+   "start": 525.85,
+   "end": 527.22,
+   "text": "Adams heads it away.",
+   "caption": "Adams heads it away.",
    "basis": "simulated",
-   "skill": "jockey",
-   "player": "Hansen",
-   "team": "LIV"
+   "skill": "header",
+   "player": "Adams",
+   "team": "ARS"
   },
   {
    "id": "l105",
    "voice": "second",
-   "start": 519.45,
-   "end": 523.45,
-   "text": "Liverpool can take a few more risks now, and that makes them better.",
-   "caption": "Liverpool can take a few more risks now, and that makes them better.",
+   "start": 529.34,
+   "end": 533.73,
+   "text": "Lukic has been a spectator for a while. That is hard as well, you go cold.",
+   "caption": "Lukic has been a spectator for a while. That is hard as well, you go cold.",
    "basis": "opinion"
   },
   {
    "id": "l106",
-   "voice": "main",
-   "start": 526.38,
-   "end": 528.95,
-   "text": "Whelan picks up the pieces for Liverpool.",
-   "caption": "Whelan picks up the pieces for Liverpool.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l107",
-   "voice": "main",
-   "start": 529.25,
-   "end": 532.45,
-   "text": "Aldridge drops off the front, and Houghton sees him.",
-   "caption": "Aldridge drops off the front, and Houghton sees him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 532.75,
-   "end": 536.11,
-   "text": "It fizzles out, and Liverpool have to come back for it.",
-   "caption": "It fizzles out, and Liverpool have to come back for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
    "voice": "main",
    "start": 540.09,
    "end": 545.67,
@@ -1366,40 +1389,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l110",
+   "id": "l107",
    "voice": "main",
-   "start": 549.1,
-   "end": 552.46,
-   "text": "Houghton loses his footing, and Thomas is away with it.",
-   "caption": "Houghton loses his footing, and Thomas is away with it.",
+   "start": 549.85,
+   "end": 553.72,
+   "text": "Bould lets it roll across his body, and the whole side opens up.",
+   "caption": "Bould lets it roll across his body, and the whole side opens up.",
    "basis": "simulated"
   },
   {
-   "id": "l111",
+   "id": "l108",
    "voice": "main",
-   "start": 552.76,
-   "end": 555.33,
-   "text": "Smith comes short, lays it off to Thomas.",
-   "caption": "Smith comes short, lays it off to Thomas.",
+   "start": 554.02,
+   "end": 555.51,
+   "text": "Merson takes on Nicol.",
+   "caption": "Merson takes on Nicol.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Smith",
+   "skill": "body_feint",
+   "player": "Merson",
    "team": "ARS"
   },
   {
-   "id": "l112",
+   "id": "l109",
    "voice": "main",
-   "start": 555.63,
-   "end": 559.16,
-   "text": "Hansen clears it into the stand. Nobody in his team minds.",
-   "caption": "Hansen clears it into the stand. Nobody in his team minds.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Hansen",
-   "team": "LIV"
+   "start": 555.81,
+   "end": 559.12,
+   "text": "Barnes gets back, and he had no business getting back.",
+   "caption": "Barnes gets back, and he had no business getting back.",
+   "basis": "simulated"
   },
   {
-   "id": "l113",
+   "id": "l110",
    "voice": "second",
    "start": 560.09,
    "end": 568.38,
@@ -1408,55 +1428,82 @@
    "basis": "sourced"
   },
   {
-   "id": "l114",
+   "id": "l111",
    "voice": "main",
    "start": 571.78,
-   "end": 575.94,
-   "text": "Ablett to Houghton. Houghton to Nicol. Liverpool are happy with that.",
-   "caption": "Ablett to Houghton. Houghton to Nicol. Liverpool are happy with that.",
+   "end": 575.43,
+   "text": "Rocastle tries to turn, and Houghton takes it away from him.",
+   "caption": "Rocastle tries to turn, and Houghton takes it away from him.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Ablett",
+   "skill": "standing_tackle",
+   "player": "Houghton",
    "team": "LIV"
   },
   {
-   "id": "l115",
+   "id": "l112",
    "voice": "main",
-   "start": 576.24,
-   "end": 578.75,
-   "text": "Aldridge against Dixon, one against one.",
-   "caption": "Aldridge against Dixon, one against one.",
-   "basis": "simulated"
+   "start": 575.73,
+   "end": 578.87,
+   "text": "Beardsley puts his body between Dixon and the ball.",
+   "caption": "Beardsley puts his body between Dixon and the ball.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Beardsley",
+   "team": "LIV"
+  },
+  {
+   "id": "l113",
+   "voice": "main",
+   "start": 579.17,
+   "end": 582.42,
+   "text": "Arsenal have it now, and Rocastle is asking for calm.",
+   "caption": "Arsenal have it now, and Rocastle is asking for calm.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Rocastle",
+   "team": "ARS"
+  },
+  {
+   "id": "l114",
+   "voice": "second",
+   "start": 582.72,
+   "end": 585.8,
+   "text": "Dixon against Beardsley. I could watch that all day.",
+   "caption": "Dixon against Beardsley. I could watch that all day.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l115",
+   "voice": "second",
+   "start": 588.24,
+   "end": 590.24,
+   "text": "Liverpool do not mind this at all.",
+   "caption": "Liverpool do not mind this at all.",
+   "basis": "opinion"
   },
   {
    "id": "l116",
    "voice": "main",
-   "start": 579.05,
-   "end": 582.81,
-   "text": "Lovely football from Liverpool, with nothing at the end of it.",
-   "caption": "Lovely football from Liverpool, with nothing at the end of it.",
+   "start": 590.54,
+   "end": 593.22,
+   "text": "Here is Merson, with time to lift his head.",
+   "caption": "Here is Merson, with time to lift his head.",
    "basis": "simulated"
   },
   {
    "id": "l117",
-   "voice": "second",
-   "start": 583.11,
-   "end": 587.57,
-   "text": "There is a battle between Houghton and Rocastle, and nobody else is invited.",
-   "caption": "There is a battle between Houghton and Rocastle, and nobody else is invited.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 593.52,
+   "end": 595.92,
+   "text": "Houghton slides across and pinches it.",
+   "caption": "Houghton slides across and pinches it.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Houghton",
+   "team": "LIV"
   },
   {
    "id": "l118",
-   "voice": "second",
-   "start": 590.42,
-   "end": 594.76,
-   "text": "Liverpool are happy to sit and wait. It takes patience to break that down.",
-   "caption": "Liverpool are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l119",
    "voice": "main",
    "start": 600.39,
    "end": 603.64,
@@ -1465,7 +1512,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l120",
+   "id": "l119",
    "voice": "second",
    "start": 603.99,
    "end": 609.42,
@@ -1474,7 +1521,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l121",
+   "id": "l120",
    "voice": "main",
    "start": 609.77,
    "end": 615.18,
@@ -1483,7 +1530,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l122",
+   "id": "l121",
    "voice": "main",
    "start": 616.73,
    "end": 619.52,
@@ -1492,55 +1539,56 @@
    "basis": "sourced"
   },
   {
-   "id": "l123",
+   "id": "l122",
    "voice": "second",
-   "start": 622.37,
-   "end": 625.92,
-   "text": "Watch the space behind Nicol. That is where I would play it.",
-   "caption": "Watch the space behind Nicol. That is where I would play it.",
+   "start": 623.41,
+   "end": 626.38,
+   "text": "Nicol against Smith is a proper old-fashioned duel.",
+   "caption": "Nicol against Smith is a proper old-fashioned duel.",
    "basis": "opinion"
+  },
+  {
+   "id": "l123",
+   "voice": "main",
+   "start": 629.15,
+   "end": 632.17,
+   "text": "Quick, quick, quick. Whelan, Beardsley, Aldridge.",
+   "caption": "Quick, quick, quick. Whelan, Beardsley, Aldridge.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l124",
    "voice": "main",
-   "start": 628.68,
-   "end": 631.25,
-   "text": "Still Arsenal. Merson to Smith, and back.",
-   "caption": "Still Arsenal. Merson to Smith, and back.",
+   "start": 632.47,
+   "end": 635.32,
+   "text": "That is a good, honest tackle from Winterburn.",
+   "caption": "That is a good, honest tackle from Winterburn.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Merson",
+   "skill": "standing_tackle",
+   "player": "Winterburn",
    "team": "ARS"
   },
   {
    "id": "l125",
-   "voice": "main",
-   "start": 631.55,
-   "end": 634.52,
-   "text": "It comes off the knee of Merson, and it is gone.",
-   "caption": "It comes off the knee of Merson, and it is gone.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 635.62,
+   "end": 638.42,
+   "text": "Arsenal defend as if every ball is the last one.",
+   "caption": "Arsenal defend as if every ball is the last one.",
+   "basis": "opinion"
   },
   {
    "id": "l126",
    "voice": "second",
-   "start": 634.82,
-   "end": 639.44,
-   "text": "They talk about forwards all week. It is the Liverpool midfield doing the work.",
-   "caption": "They talk about forwards all week. It is the Liverpool midfield doing the work.",
+   "start": 640.28,
+   "end": 644.73,
+   "text": "There is a battle between Richardson and Whelan, and nobody else is invited.",
+   "caption": "There is a battle between Richardson and Whelan, and nobody else is invited.",
    "basis": "opinion"
   },
   {
    "id": "l127",
-   "voice": "second",
-   "start": 641.3,
-   "end": 644.44,
-   "text": "Whelan has been the quickest thinker out there so far.",
-   "caption": "Whelan has been the quickest thinker out there so far.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l128",
    "voice": "main",
    "start": 650.17,
    "end": 656.09,
@@ -1549,67 +1597,85 @@
    "basis": "sourced"
   },
   {
-   "id": "l129",
+   "id": "l128",
    "voice": "main",
    "start": 659.15,
-   "end": 662.57,
-   "text": "Barnes looks over both shoulders before it comes to him.",
-   "caption": "Barnes looks over both shoulders before it comes to him.",
+   "end": 662.0,
+   "text": "Arsenal keep it. Bould, Merson, back to Bould.",
+   "caption": "Arsenal keep it. Bould, Merson, back to Bould.",
    "basis": "simulated",
-   "skill": "scan",
-   "player": "Barnes",
-   "team": "LIV"
+   "skill": "pass_short",
+   "player": "Merson",
+   "team": "ARS"
+  },
+  {
+   "id": "l129",
+   "voice": "main",
+   "start": 662.3,
+   "end": 665.21,
+   "text": "Merson stands Staunton up, and thinks about it.",
+   "caption": "Merson stands Staunton up, and thinks about it.",
+   "basis": "simulated"
   },
   {
    "id": "l130",
    "voice": "main",
-   "start": 662.87,
-   "end": 666.18,
-   "text": "Aldridge shows for it, and spins away from Winterburn.",
-   "caption": "Aldridge shows for it, and spins away from Winterburn.",
-   "basis": "simulated"
+   "start": 665.51,
+   "end": 668.42,
+   "text": "Staunton puts it out for a throw. Safety first.",
+   "caption": "Staunton puts it out for a throw. Safety first.",
+   "basis": "simulated",
+   "skill": "throw_in",
+   "player": "Staunton",
+   "team": "LIV"
   },
   {
    "id": "l131",
-   "voice": "main",
-   "start": 666.48,
-   "end": 670.07,
-   "text": "Cut out by Winterburn, who has had a very tidy game so far.",
-   "caption": "Cut out by Winterburn, who has had a very tidy game so far.",
-   "basis": "simulated",
-   "skill": "interception",
-   "player": "Winterburn",
-   "team": "ARS"
+   "voice": "second",
+   "start": 668.72,
+   "end": 671.46,
+   "text": "Arsenal are getting closer together. It helps.",
+   "caption": "Arsenal are getting closer together. It helps.",
+   "basis": "opinion"
   },
   {
    "id": "l132",
-   "voice": "second",
-   "start": 670.37,
-   "end": 674.08,
-   "text": "It is funny, everybody watches the ball. Watch Whelan instead.",
-   "caption": "It is funny, everybody watches the ball. Watch Whelan instead.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 674.19,
+   "end": 677.22,
+   "text": "On the ball now, Hansen, number six, in no hurry.",
+   "caption": "On the ball now, Hansen, number six, in no hurry.",
+   "basis": "simulated"
   },
   {
    "id": "l133",
-   "voice": "second",
-   "start": 676.25,
-   "end": 681.5,
-   "text": "If Merson and Smith stay close, they are dangerous. If they stay apart, they are lonely.",
-   "caption": "If Merson and Smith stay close, they are dangerous. If they stay apart, they are lonely.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 677.52,
+   "end": 680.48,
+   "text": "Aldridge drifts inside and nobody goes with him.",
+   "caption": "Aldridge drifts inside and nobody goes with him.",
+   "basis": "simulated"
   },
   {
    "id": "l134",
-   "voice": "second",
-   "start": 683.29,
-   "end": 687.52,
-   "text": "Barnes is on tiptoe, waiting to nip in. He loves that part of the game.",
-   "caption": "Barnes is on tiptoe, waiting to nip in. He loves that part of the game.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 680.78,
+   "end": 683.18,
+   "text": "A slip, a bounce, and Merson is there.",
+   "caption": "A slip, a bounce, and Merson is there.",
+   "basis": "simulated"
   },
   {
    "id": "l135",
+   "voice": "second",
+   "start": 683.48,
+   "end": 687.71,
+   "text": "Merson covers for everybody. When one man steps out, he fills the hole.",
+   "caption": "Merson covers for everybody. When one man steps out, he fills the hole.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l136",
    "voice": "main",
    "start": 689.71,
    "end": 696.82,
@@ -1618,7 +1684,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l136",
+   "id": "l137",
    "voice": "main",
    "start": 697.57,
    "end": 702.58,
@@ -1627,7 +1693,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l137",
+   "id": "l138",
    "voice": "second",
    "start": 702.93,
    "end": 708.07,
@@ -1636,7 +1702,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l138",
+   "id": "l139",
    "voice": "main",
    "start": 708.42,
    "end": 712.92,
@@ -1645,7 +1711,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l139",
+   "id": "l140",
    "voice": "second",
    "start": 713.27,
    "end": 721.38,
@@ -1654,49 +1720,40 @@
    "basis": "opinion"
   },
   {
-   "id": "l140",
+   "id": "l141",
    "voice": "main",
-   "start": 723.09,
-   "end": 729.29,
+   "start": 723.19,
+   "end": 729.4,
    "text": "Yes! The goal stands! The linesman saw nothing wrong with it. Arsenal are one up, and they need one more.",
    "caption": "Yes! The goal stands! The linesman saw nothing wrong with it. Arsenal are one up, and they need one more.",
    "basis": "sourced"
   },
   {
-   "id": "l141",
-   "voice": "main",
-   "start": 732.32,
-   "end": 734.77,
-   "text": "Merson checks back onto his other foot.",
-   "caption": "Merson checks back onto his other foot.",
-   "basis": "simulated"
-  },
-  {
    "id": "l142",
-   "voice": "main",
-   "start": 735.07,
-   "end": 737.98,
-   "text": "Ablett does the simple thing, and does it well.",
-   "caption": "Ablett does the simple thing, and does it well.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
    "voice": "second",
-   "start": 738.28,
-   "end": 740.97,
+   "start": 732.82,
+   "end": 735.5,
    "text": "Arsenal are still in this, all the way in it.",
    "caption": "Arsenal are still in this, all the way in it.",
    "basis": "opinion"
   },
   {
+   "id": "l143",
+   "voice": "main",
+   "start": 735.8,
+   "end": 739.11,
+   "text": "Lukic takes a touch with his feet and picks out Dixon.",
+   "caption": "Lukic takes a touch with his feet and picks out Dixon.",
+   "basis": "simulated"
+  },
+  {
    "id": "l144",
-   "voice": "second",
-   "start": 742.42,
-   "end": 746.02,
-   "text": "Arsenal have left one side open, and I am not sure they know.",
-   "caption": "Arsenal have left one side open, and I am not sure they know.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 739.41,
+   "end": 742.38,
+   "text": "It comes off the knee of Merson, and it is gone.",
+   "caption": "It comes off the knee of Merson, and it is gone.",
+   "basis": "simulated"
   },
   {
    "id": "l145",
@@ -1710,101 +1767,126 @@
   {
    "id": "l146",
    "voice": "main",
-   "start": 757.11,
-   "end": 760.65,
-   "text": "Aldridge skips inside, and three of them come to meet him.",
-   "caption": "Aldridge skips inside, and three of them come to meet him.",
+   "start": 755.56,
+   "end": 757.9,
+   "text": "It breaks to Houghton, and he is off.",
+   "caption": "It breaks to Houghton, and he is off.",
    "basis": "simulated"
   },
   {
    "id": "l147",
    "voice": "main",
-   "start": 760.95,
-   "end": 763.23,
-   "text": "Winterburn has seen that one before.",
-   "caption": "Winterburn has seen that one before.",
-   "basis": "simulated",
-   "skill": "interception",
-   "player": "Winterburn",
-   "team": "ARS"
+   "start": 758.2,
+   "end": 760.89,
+   "text": "O'Leary is strong, and he shepherds it out.",
+   "caption": "O'Leary is strong, and he shepherds it out.",
+   "basis": "simulated"
   },
   {
    "id": "l148",
    "voice": "second",
-   "start": 763.53,
-   "end": 767.59,
-   "text": "You need one player who is not nervous. For Liverpool it is Houghton.",
-   "caption": "You need one player who is not nervous. For Liverpool it is Houghton.",
+   "start": 761.19,
+   "end": 764.79,
+   "text": "Beardsley is standing exactly where O'Leary does not want him.",
+   "caption": "Beardsley is standing exactly where O'Leary does not want him.",
    "basis": "opinion"
   },
   {
    "id": "l149",
-   "voice": "main",
-   "start": 770.35,
-   "end": 772.8,
-   "text": "Merson, and he waves everybody forward.",
-   "caption": "Merson, and he waves everybody forward.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 766.98,
+   "end": 770.3,
+   "text": "Nicol has kept Merson quiet up to now. That is not easy.",
+   "caption": "Nicol has kept Merson quiet up to now. That is not easy.",
+   "basis": "opinion"
   },
   {
    "id": "l150",
    "voice": "main",
-   "start": 773.1,
-   "end": 775.9,
-   "text": "Thomas is going to try to do this on his own.",
-   "caption": "Thomas is going to try to do this on his own.",
+   "start": 772.02,
+   "end": 774.93,
+   "text": "Winterburn drives it along the ground to Smith.",
+   "caption": "Winterburn drives it along the ground to Smith.",
    "basis": "simulated"
   },
   {
    "id": "l151",
    "voice": "main",
-   "start": 776.2,
-   "end": 779.16,
-   "text": "And Nicol says no thanks, and thumps it upfield.",
-   "caption": "And Nicol says no thanks, and thumps it upfield.",
+   "start": 775.23,
+   "end": 779.05,
+   "text": "Arsenal lose it, and look how fast Liverpool get men around it.",
+   "caption": "Arsenal lose it, and look how fast Liverpool get men around it.",
    "basis": "simulated"
   },
   {
    "id": "l152",
-   "voice": "main",
-   "start": 781.19,
-   "end": 784.44,
-   "text": "Beardsley takes three men with him, and still has it.",
-   "caption": "Beardsley takes three men with him, and still has it.",
-   "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Beardsley",
-   "team": "LIV"
+   "voice": "second",
+   "start": 779.35,
+   "end": 782.32,
+   "text": "If you let Merson turn, you are running backwards.",
+   "caption": "If you let Merson turn, you are running backwards.",
+   "basis": "opinion"
   },
   {
    "id": "l153",
    "voice": "main",
-   "start": 784.74,
-   "end": 787.59,
-   "text": "Smothered. Merson and Dixon, one on each side.",
-   "caption": "Smothered. Merson and Dixon, one on each side.",
-   "basis": "simulated"
+   "start": 783.91,
+   "end": 785.97,
+   "text": "Ball over the top for Beardsley.",
+   "caption": "Ball over the top for Beardsley.",
+   "basis": "simulated",
+   "skill": "pass_long"
   },
   {
    "id": "l154",
-   "voice": "second",
-   "start": 787.89,
-   "end": 792.69,
-   "text": "Liverpool have the scoreline, Arsenal have the ball. Which would you rather have?",
-   "caption": "Liverpool have the scoreline, Arsenal have the ball. Which would you rather have?",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 786.27,
+   "end": 787.76,
+   "text": "Snuffed out by Thomas.",
+   "caption": "Snuffed out by Thomas.",
+   "basis": "simulated"
   },
   {
    "id": "l155",
    "voice": "second",
-   "start": 795.32,
-   "end": 799.38,
-   "text": "Smith is pulling them all over the place, and somebody should use it.",
-   "caption": "Smith is pulling them all over the place, and somebody should use it.",
+   "start": 788.06,
+   "end": 791.72,
+   "text": "You can hear Kenny Dalglish from here. He wants Ablett higher.",
+   "caption": "You can hear Kenny Dalglish from here. He wants Ablett higher.",
    "basis": "opinion"
   },
   {
    "id": "l156",
+   "voice": "main",
+   "start": 793.43,
+   "end": 795.89,
+   "text": "Merson, and he waves everybody forward.",
+   "caption": "Merson, and he waves everybody forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l157",
+   "voice": "main",
+   "start": 796.19,
+   "end": 798.59,
+   "text": "Staunton slides in and takes it clean.",
+   "caption": "Staunton slides in and takes it clean.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Staunton",
+   "team": "LIV"
+  },
+  {
+   "id": "l158",
+   "voice": "second",
+   "start": 798.89,
+   "end": 804.03,
+   "text": "You learn a lot about a player when he does not have the ball. Look at Houghton working.",
+   "caption": "You learn a lot about a player when he does not have the ball. Look at Houghton working.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l159",
    "voice": "second",
    "start": 805.17,
    "end": 809.68,
@@ -1813,25 +1895,34 @@
    "basis": "sourced"
   },
   {
-   "id": "l157",
+   "id": "l160",
+   "voice": "main",
+   "start": 812.48,
+   "end": 816.02,
+   "text": "A good strong header from Hansen, and McMahon is under it.",
+   "caption": "A good strong header from Hansen, and McMahon is under it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l161",
+   "voice": "main",
+   "start": 816.32,
+   "end": 820.02,
+   "text": "O'Leary reads the one-two and walks through the middle of it.",
+   "caption": "O'Leary reads the one-two and walks through the middle of it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l162",
    "voice": "second",
-   "start": 812.49,
-   "end": 815.69,
-   "text": "Liverpool can sit in their chairs and let Arsenal come.",
-   "caption": "Liverpool can sit in their chairs and let Arsenal come.",
+   "start": 820.32,
+   "end": 824.55,
+   "text": "They are doubling up on Aldridge every time he gets it. That is respect.",
+   "caption": "They are doubling up on Aldridge every time he gets it. That is respect.",
    "basis": "opinion"
   },
   {
-   "id": "l158",
-   "voice": "second",
-   "start": 818.21,
-   "end": 822.16,
-   "text": "Smith has his goal, and he is playing like a man who wants another.",
-   "caption": "Smith has his goal, and he is playing like a man who wants another.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l159",
+   "id": "l163",
    "voice": "main",
    "start": 825.17,
    "end": 829.33,
@@ -1840,127 +1931,97 @@
    "basis": "sourced"
   },
   {
-   "id": "l160",
-   "voice": "main",
-   "start": 832.47,
-   "end": 835.49,
-   "text": "O'Leary goes past Aldridge as if he is not there.",
-   "caption": "O'Leary goes past Aldridge as if he is not there.",
-   "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "O'Leary",
-   "team": "ARS"
-  },
-  {
-   "id": "l161",
-   "voice": "main",
-   "start": 835.79,
-   "end": 837.91,
-   "text": "Merson takes it on the half turn.",
-   "caption": "Merson takes it on the half turn.",
-   "basis": "simulated",
-   "skill": "half_turn",
-   "player": "Merson",
-   "team": "ARS"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 838.21,
-   "end": 840.49,
-   "text": "Barnes slides across and pinches it.",
-   "caption": "Barnes slides across and pinches it.",
-   "basis": "simulated",
-   "skill": "slide_tackle",
-   "player": "Barnes",
-   "team": "LIV"
-  },
-  {
-   "id": "l163",
-   "voice": "second",
-   "start": 840.79,
-   "end": 843.93,
-   "text": "There is a pass on there, and Merson has not seen it.",
-   "caption": "There is a pass on there, and Merson has not seen it.",
-   "basis": "opinion"
-  },
-  {
    "id": "l164",
    "voice": "second",
-   "start": 846.13,
-   "end": 849.33,
-   "text": "Staunton against Merson is a proper old-fashioned duel.",
-   "caption": "Staunton against Merson is a proper old-fashioned duel.",
+   "start": 832.64,
+   "end": 838.01,
+   "text": "There is so much happening away from the ball. Merson has just run forty metres for nothing.",
+   "caption": "There is so much happening away from the ball. Merson has just run forty metres for nothing.",
    "basis": "opinion"
   },
   {
    "id": "l165",
-   "voice": "main",
-   "start": 849.63,
-   "end": 853.68,
-   "text": "Staunton lets it roll across his body, and the whole side opens up.",
-   "caption": "Staunton lets it roll across his body, and the whole side opens up.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 840.53,
+   "end": 845.73,
+   "text": "Look at Richardson before he gets it. Two looks over his shoulder. That is half the job.",
+   "caption": "Look at Richardson before he gets it. Two looks over his shoulder. That is half the job.",
+   "basis": "opinion"
   },
   {
    "id": "l166",
-   "voice": "main",
-   "start": 853.98,
-   "end": 857.8,
-   "text": "That is gone. Aldridge throws his arms up, he wanted it sooner.",
-   "caption": "That is gone. Aldridge throws his arms up, he wanted it sooner.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 847.32,
+   "end": 849.32,
+   "text": "Rocastle has hardly wasted a ball.",
+   "caption": "Rocastle has hardly wasted a ball.",
+   "basis": "opinion"
   },
   {
    "id": "l167",
-   "voice": "second",
-   "start": 860.86,
-   "end": 865.15,
-   "text": "Liverpool are narrow, very narrow. Smith should have chalk on his boots.",
-   "caption": "Liverpool are narrow, very narrow. Smith should have chalk on his boots.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 849.62,
+   "end": 852.52,
+   "text": "Bould reads the long ball and gets there first.",
+   "caption": "Bould reads the long ball and gets there first.",
+   "basis": "simulated"
   },
   {
    "id": "l168",
    "voice": "main",
-   "start": 865.45,
-   "end": 868.92,
-   "text": "Aldridge presses, Winterburn waits, Aldridge is too late.",
-   "caption": "Aldridge presses, Winterburn waits, Aldridge is too late.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Winterburn",
-   "team": "ARS"
-  },
-  {
-   "id": "l169",
-   "voice": "main",
-   "start": 869.22,
-   "end": 871.85,
-   "text": "Ablett is strong, and he shepherds it out.",
-   "caption": "Ablett is strong, and he shepherds it out.",
+   "start": 852.82,
+   "end": 855.22,
+   "text": "Hansen is not a man to get past twice.",
+   "caption": "Hansen is not a man to get past twice.",
    "basis": "simulated"
   },
   {
-   "id": "l170",
+   "id": "l169",
    "voice": "second",
-   "start": 873.17,
-   "end": 876.14,
-   "text": "O'Leary has got two jobs there, and only two legs.",
-   "caption": "O'Leary has got two jobs there, and only two legs.",
+   "start": 857.08,
+   "end": 861.48,
+   "text": "Ablett is more of a midfielder than a defender when Liverpool have the ball.",
+   "caption": "Ablett is more of a midfielder than a defender when Liverpool have the ball.",
    "basis": "opinion"
+  },
+  {
+   "id": "l170",
+   "voice": "main",
+   "start": 863.36,
+   "end": 867.41,
+   "text": "Nicol has all the time he wants, and all the pitch in front of him.",
+   "caption": "Nicol has all the time he wants, and all the pitch in front of him.",
+   "basis": "simulated"
   },
   {
    "id": "l171",
-   "voice": "second",
-   "start": 877.87,
-   "end": 881.88,
-   "text": "Thomas and Barnes have run past each other about a hundred times now.",
-   "caption": "Thomas and Barnes have run past each other about a hundred times now.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 867.71,
+   "end": 871.64,
+   "text": "A diagonal from Whelan, fifty metres, onto the chest of Aldridge.",
+   "caption": "A diagonal from Whelan, fifty metres, onto the chest of Aldridge.",
+   "basis": "simulated"
   },
   {
    "id": "l172",
+   "voice": "main",
+   "start": 871.94,
+   "end": 875.02,
+   "text": "And that is the end of that. O'Leary, up and away.",
+   "caption": "And that is the end of that. O'Leary, up and away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l173",
+   "voice": "second",
+   "start": 875.32,
+   "end": 879.14,
+   "text": "Aldridge needs an early ball. When he waits, they all come back.",
+   "caption": "Aldridge needs an early ball. When he waits, they all come back.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l174",
    "voice": "second",
    "start": 885.17,
    "end": 890.43,
@@ -1970,16 +2031,37 @@
    "law": "whole_ball"
   },
   {
-   "id": "l173",
+   "id": "l175",
+   "voice": "main",
+   "start": 892.65,
+   "end": 896.07,
+   "text": "Arsenal have it in the last third, and Smith is calling.",
+   "caption": "Arsenal have it in the last third, and Smith is calling.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Smith",
+   "team": "ARS"
+  },
+  {
+   "id": "l176",
+   "voice": "main",
+   "start": 896.37,
+   "end": 898.99,
+   "text": "McMahon was there again. He is everywhere.",
+   "caption": "McMahon was there again. He is everywhere.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l177",
    "voice": "second",
-   "start": 894.56,
-   "end": 898.33,
-   "text": "O'Leary is having the kind of night you tell your children about.",
-   "caption": "O'Leary is having the kind of night you tell your children about.",
+   "start": 899.29,
+   "end": 902.78,
+   "text": "Smith is playing with a smile. That is bad news for Hansen.",
+   "caption": "Smith is playing with a smile. That is bad news for Hansen.",
    "basis": "opinion"
   },
   {
-   "id": "l174",
+   "id": "l178",
    "voice": "main",
    "start": 905.17,
    "end": 908.42,
@@ -1988,64 +2070,56 @@
    "basis": "sourced"
   },
   {
-   "id": "l175",
-   "voice": "second",
-   "start": 911.63,
-   "end": 914.83,
-   "text": "Liverpool are playing around the block. Go through it.",
-   "caption": "Liverpool are playing around the block. Go through it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l176",
+   "id": "l179",
    "voice": "main",
-   "start": 915.13,
-   "end": 917.75,
-   "text": "Houghton comes all the way back to get it.",
-   "caption": "Houghton comes all the way back to get it.",
+   "start": 911.6,
+   "end": 914.68,
+   "text": "Houghton asks for it on his left, and it is there.",
+   "caption": "Houghton asks for it on his left, and it is there.",
    "basis": "simulated",
-   "skill": "pass_short",
+   "skill": "point_and_call",
    "player": "Houghton",
    "team": "LIV"
   },
   {
-   "id": "l177",
-   "voice": "main",
-   "start": 918.05,
-   "end": 919.77,
-   "text": "Merson hustles him off it.",
-   "caption": "Merson hustles him off it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l178",
-   "voice": "second",
-   "start": 922.83,
-   "end": 926.77,
-   "text": "The Liverpool fans are looking at their watches more than the pitch.",
-   "caption": "The Liverpool fans are looking at their watches more than the pitch.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l179",
-   "voice": "main",
-   "start": 927.07,
-   "end": 930.72,
-   "text": "Straight out of Barnes's feet, and Thomas is up and running.",
-   "caption": "Straight out of Barnes's feet, and Thomas is up and running.",
-   "basis": "simulated"
-  },
-  {
    "id": "l180",
    "voice": "main",
-   "start": 931.02,
-   "end": 933.53,
-   "text": "Not this time. Barnes gets back in time.",
-   "caption": "Not this time. Barnes gets back in time.",
+   "start": 914.98,
+   "end": 918.23,
+   "text": "Now the pace goes up. Barnes, Aldridge, Barnes again.",
+   "caption": "Now the pace goes up. Barnes, Aldridge, Barnes again.",
    "basis": "simulated"
   },
   {
    "id": "l181",
+   "voice": "main",
+   "start": 918.53,
+   "end": 921.61,
+   "text": "Straight to Thomas. He could not believe his luck.",
+   "caption": "Straight to Thomas. He could not believe his luck.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l182",
+   "voice": "second",
+   "start": 921.91,
+   "end": 926.31,
+   "text": "Arsenal are narrow, very narrow. Beardsley should have chalk on his boots.",
+   "caption": "Arsenal are narrow, very narrow. Beardsley should have chalk on his boots.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l183",
+   "voice": "second",
+   "start": 928.84,
+   "end": 932.44,
+   "text": "Liverpool are counting seconds, Arsenal are counting chances.",
+   "caption": "Liverpool are counting seconds, Arsenal are counting chances.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l184",
    "voice": "main",
    "start": 935.47,
    "end": 938.33,
@@ -2054,7 +2128,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l182",
+   "id": "l185",
    "voice": "main",
    "start": 940.27,
    "end": 944.82,
@@ -2063,7 +2137,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l183",
+   "id": "l186",
    "voice": "main",
    "start": 945.17,
    "end": 949.96,
@@ -2072,7 +2146,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l184",
+   "id": "l187",
    "voice": "second",
    "start": 950.31,
    "end": 954.7,
@@ -2081,16 +2155,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l185",
+   "id": "l188",
    "voice": "second",
-   "start": 958.64,
-   "end": 963.61,
-   "text": "You see how Aldridge looks over his shoulder? He knows where Bould is, all the time.",
-   "caption": "You see how Aldridge looks over his shoulder? He knows where Bould is, all the time.",
+   "start": 957.25,
+   "end": 959.93,
+   "text": "Get it into Hayes, and get people around him.",
+   "caption": "Get it into Hayes, and get people around him.",
    "basis": "opinion"
   },
   {
-   "id": "l186",
+   "id": "l189",
    "voice": "second",
    "start": 965.17,
    "end": 968.09,
@@ -2099,55 +2173,58 @@
    "basis": "sourced"
   },
   {
-   "id": "l187",
+   "id": "l190",
    "voice": "main",
-   "start": 969.73,
-   "end": 973.61,
+   "start": 969.15,
+   "end": 973.03,
    "text": "The board goes up for Arsenal. Bould goes off, and Groves is on.",
    "caption": "The board goes up for Arsenal. Bould goes off, and Groves is on.",
    "basis": "sourced"
   },
   {
-   "id": "l188",
-   "voice": "main",
-   "start": 976.47,
-   "end": 978.47,
-   "text": "Liverpool again. Barnes has it.",
-   "caption": "Liverpool again. Barnes has it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 978.77,
-   "end": 982.08,
-   "text": "Beardsley has Winterburn backing off, and backing off.",
-   "caption": "Beardsley has Winterburn backing off, and backing off.",
-   "basis": "simulated",
-   "skill": "jockey",
-   "player": "Winterburn",
-   "team": "ARS"
-  },
-  {
-   "id": "l190",
-   "voice": "main",
-   "start": 982.38,
-   "end": 985.4,
-   "text": "Almost. Hayes got the very end of his boot to it.",
-   "caption": "Almost. Hayes got the very end of his boot to it.",
-   "basis": "simulated"
-  },
-  {
    "id": "l191",
-   "voice": "second",
-   "start": 987.08,
-   "end": 991.89,
-   "text": "Liverpool are defending in one half of the pitch, and they look comfortable there.",
-   "caption": "Liverpool are defending in one half of the pitch, and they look comfortable there.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 976.02,
+   "end": 978.7,
+   "text": "Here come Arsenal. Rocastle leads them out.",
+   "caption": "Here come Arsenal. Rocastle leads them out.",
+   "basis": "simulated"
   },
   {
    "id": "l192",
+   "voice": "main",
+   "start": 979.0,
+   "end": 981.63,
+   "text": "Rocastle clips it up to the head of Hayes.",
+   "caption": "Rocastle clips it up to the head of Hayes.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Rocastle",
+   "team": "ARS"
+  },
+  {
+   "id": "l193",
+   "voice": "main",
+   "start": 981.93,
+   "end": 985.23,
+   "text": "Whelan has read the whole story, and he takes it away.",
+   "caption": "Whelan has read the whole story, and he takes it away.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Whelan",
+   "team": "LIV"
+  },
+  {
+   "id": "l194",
+   "voice": "second",
+   "start": 985.53,
+   "end": 989.48,
+   "text": "Lukic has kept them out up to now. He will be counting the minutes.",
+   "caption": "Lukic has kept them out up to now. He will be counting the minutes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l195",
    "voice": "main",
    "start": 995.17,
    "end": 1000.3,
@@ -2156,16 +2233,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l196",
    "voice": "second",
-   "start": 1003.34,
-   "end": 1007.28,
-   "text": "Lukic has kept them out up to now. He will be counting the minutes.",
-   "caption": "Lukic has kept them out up to now. He will be counting the minutes.",
+   "start": 1002.51,
+   "end": 1005.76,
+   "text": "Every pass sideways is a few more seconds for Liverpool.",
+   "caption": "Every pass sideways is a few more seconds for Liverpool.",
    "basis": "opinion"
   },
   {
-   "id": "l194",
+   "id": "l197",
    "voice": "main",
    "start": 1011.4,
    "end": 1014.82,
@@ -2174,7 +2251,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l195",
+   "id": "l198",
    "voice": "main",
    "start": 1015.17,
    "end": 1017.85,
@@ -2183,37 +2260,40 @@
    "basis": "sourced"
   },
   {
-   "id": "l196",
+   "id": "l199",
    "voice": "main",
-   "start": 1021.06,
-   "end": 1024.37,
-   "text": "Thomas snaps into McMahon, and comes up with the ball.",
-   "caption": "Thomas snaps into McMahon, and comes up with the ball.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l197",
-   "voice": "main",
-   "start": 1024.67,
-   "end": 1028.71,
-   "text": "Hayes and Smith swap sides. Ablett is looking for somebody to mark.",
-   "caption": "Hayes and Smith swap sides. Ablett is looking for somebody to mark.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l198",
-   "voice": "main",
-   "start": 1029.01,
-   "end": 1032.15,
-   "text": "Liverpool double up, and Smith has to give it back.",
-   "caption": "Liverpool double up, and Smith has to give it back.",
+   "start": 1021.53,
+   "end": 1024.15,
+   "text": "Hayes gives it away, straight to Houghton.",
+   "caption": "Hayes gives it away, straight to Houghton.",
    "basis": "simulated",
    "skill": "pass_short",
-   "player": "Smith",
+   "player": "Hayes",
    "team": "ARS"
   },
   {
-   "id": "l199",
+   "id": "l200",
+   "voice": "main",
+   "start": 1024.45,
+   "end": 1027.02,
+   "text": "Give and go. Barnes gives, Aldridge goes.",
+   "caption": "Give and go. Barnes gives, Aldridge goes.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l201",
+   "voice": "main",
+   "start": 1027.32,
+   "end": 1030.91,
+   "text": "Cut out by Winterburn, who has had a very tidy game so far.",
+   "caption": "Cut out by Winterburn, who has had a very tidy game so far.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Winterburn",
+   "team": "ARS"
+  },
+  {
+   "id": "l202",
    "voice": "main",
    "start": 1035.17,
    "end": 1042.4,
@@ -2222,16 +2302,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l200",
+   "id": "l203",
    "voice": "second",
-   "start": 1045.24,
-   "end": 1049.3,
-   "text": "A good defender makes you do what he wants. Winterburn is doing that.",
-   "caption": "A good defender makes you do what he wants. Winterburn is doing that.",
+   "start": 1045.62,
+   "end": 1049.05,
+   "text": "One mistake from Liverpool, and this whole place explodes.",
+   "caption": "One mistake from Liverpool, and this whole place explodes.",
    "basis": "opinion"
   },
   {
-   "id": "l201",
+   "id": "l204",
    "voice": "main",
    "start": 1051.63,
    "end": 1054.82,
@@ -2240,7 +2320,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l202",
+   "id": "l205",
    "voice": "main",
    "start": 1055.17,
    "end": 1058.42,
@@ -2249,103 +2329,100 @@
    "basis": "sourced"
   },
   {
-   "id": "l203",
-   "voice": "second",
-   "start": 1061.76,
-   "end": 1065.53,
-   "text": "Beardsley is standing exactly where Winterburn does not want him.",
-   "caption": "Beardsley is standing exactly where Winterburn does not want him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l204",
-   "voice": "main",
-   "start": 1067.55,
-   "end": 1070.46,
-   "text": "Whelan drags it back with his studs, and turns.",
-   "caption": "Whelan drags it back with his studs, and turns.",
-   "basis": "simulated",
-   "skill": "drag_back",
-   "player": "Whelan",
-   "team": "LIV"
-  },
-  {
-   "id": "l205",
-   "voice": "main",
-   "start": 1070.76,
-   "end": 1074.58,
-   "text": "Liverpool lose it, and look how fast Arsenal get men around it.",
-   "caption": "Liverpool lose it, and look how fast Arsenal get men around it.",
-   "basis": "simulated"
-  },
-  {
    "id": "l206",
    "voice": "second",
-   "start": 1074.88,
-   "end": 1078.76,
-   "text": "Beardsley needs an early ball. When he waits, they all come back.",
-   "caption": "Beardsley needs an early ball. When he waits, they all come back.",
+   "start": 1062.53,
+   "end": 1066.47,
+   "text": "Arsenal are sending everybody forward. It leaves Lukic very lonely.",
+   "caption": "Arsenal are sending everybody forward. It leaves Lukic very lonely.",
    "basis": "opinion"
   },
   {
    "id": "l207",
    "voice": "second",
-   "start": 1081.15,
-   "end": 1083.83,
-   "text": "O'Leary is playing as a forward now. Why not?",
-   "caption": "O'Leary is playing as a forward now. Why not?",
+   "start": 1067.89,
+   "end": 1071.03,
+   "text": "Arsenal are putting everything they have into the box.",
+   "caption": "Arsenal are putting everything they have into the box.",
    "basis": "opinion"
   },
   {
    "id": "l208",
    "voice": "main",
-   "start": 1084.13,
-   "end": 1087.56,
-   "text": "And Liverpool do come. Thomas turns away from all of it.",
-   "caption": "And Liverpool do come. Thomas turns away from all of it.",
+   "start": 1071.33,
+   "end": 1074.69,
+   "text": "Beardsley loses it, and Winterburn is there to tidy up.",
+   "caption": "Beardsley loses it, and Winterburn is there to tidy up.",
    "basis": "simulated"
   },
   {
    "id": "l209",
    "voice": "main",
-   "start": 1087.86,
-   "end": 1091.56,
-   "text": "Hayes is caught between two ideas, and Hansen takes the ball.",
-   "caption": "Hayes is caught between two ideas, and Hansen takes the ball.",
-   "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Hayes",
-   "team": "ARS"
+   "start": 1074.99,
+   "end": 1077.0,
+   "text": "One pass too many from Arsenal.",
+   "caption": "One pass too many from Arsenal.",
+   "basis": "simulated"
   },
   {
    "id": "l210",
    "voice": "main",
-   "start": 1093.57,
-   "end": 1096.71,
-   "text": "Aldridge stands Winterburn up, and thinks about it.",
-   "caption": "Aldridge stands Winterburn up, and thinks about it.",
+   "start": 1078.34,
+   "end": 1081.65,
+   "text": "And Arsenal do come. Whelan turns away from all of it.",
+   "caption": "And Arsenal do come. Whelan turns away from all of it.",
    "basis": "simulated"
   },
   {
    "id": "l211",
    "voice": "main",
-   "start": 1097.01,
-   "end": 1100.03,
-   "text": "Hayes holds his ground, and Barnes runs into him.",
-   "caption": "Hayes holds his ground, and Barnes runs into him.",
+   "start": 1081.95,
+   "end": 1083.89,
+   "text": "Barnes drives forward with it.",
+   "caption": "Barnes drives forward with it.",
    "basis": "simulated"
   },
   {
    "id": "l212",
-   "voice": "second",
-   "start": 1100.33,
-   "end": 1103.13,
-   "text": "Arsenal defend as if every ball is the last one.",
-   "caption": "Arsenal defend as if every ball is the last one.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1084.19,
+   "end": 1087.16,
+   "text": "It bounces up off his shin, and Thomas is on it.",
+   "caption": "It bounces up off his shin, and Thomas is on it.",
+   "basis": "simulated"
   },
   {
    "id": "l213",
+   "voice": "main",
+   "start": 1089.36,
+   "end": 1093.52,
+   "text": "Richardson is in the hole between the lines, and here comes the ball.",
+   "caption": "Richardson is in the hole between the lines, and here comes the ball.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Richardson",
+   "team": "ARS"
+  },
+  {
+   "id": "l214",
+   "voice": "main",
+   "start": 1093.82,
+   "end": 1096.5,
+   "text": "McMahon reads the pass before it is played.",
+   "caption": "McMahon reads the pass before it is played.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l215",
+   "voice": "second",
+   "start": 1096.8,
+   "end": 1100.97,
+   "text": "Hansen has his sleeves up. Nothing is going past him if he can help it.",
+   "caption": "Hansen has his sleeves up. Nothing is going past him if he can help it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l216",
    "voice": "main",
    "start": 1105.17,
    "end": 1113.02,
@@ -2354,7 +2431,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l214",
+   "id": "l217",
    "voice": "second",
    "start": 1113.37,
    "end": 1117.14,
@@ -2363,16 +2440,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l215",
-   "voice": "second",
-   "start": 1119.31,
-   "end": 1123.08,
-   "text": "Liverpool are dropping deeper and deeper. That is always a risk.",
-   "caption": "Liverpool are dropping deeper and deeper. That is always a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l216",
+   "id": "l218",
    "voice": "main",
    "start": 1125.17,
    "end": 1131.15,
@@ -2381,7 +2449,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l217",
+   "id": "l219",
    "voice": "second",
    "start": 1131.5,
    "end": 1133.73,
@@ -2390,7 +2458,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l218",
+   "id": "l220",
    "voice": "main",
    "start": 1136.69,
    "end": 1144.82,
@@ -2399,7 +2467,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l219",
+   "id": "l221",
    "voice": "main",
    "start": 1145.57,
    "end": 1150.47,
@@ -2408,7 +2476,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l220",
+   "id": "l222",
    "voice": "second",
    "start": 1150.82,
    "end": 1156.7,
@@ -2417,7 +2485,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l221",
+   "id": "l223",
    "voice": "main",
    "start": 1157.05,
    "end": 1162.52,
@@ -2426,7 +2494,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l222",
+   "id": "l224",
    "voice": "second",
    "start": 1162.87,
    "end": 1175.1,
@@ -2435,84 +2503,84 @@
    "basis": "opinion"
   },
   {
-   "id": "l223",
+   "id": "l225",
    "voice": "main",
-   "start": 1176.72,
-   "end": 1179.29,
+   "start": 1176.17,
+   "end": 1178.74,
    "text": "The referee looks at his watch. He blows!",
    "caption": "The referee looks at his watch. He blows!",
    "basis": "sourced"
   },
   {
-   "id": "l224",
+   "id": "l226",
    "voice": "main",
-   "start": 1179.64,
-   "end": 1187.15,
+   "start": 1179.09,
+   "end": 1186.6,
    "text": "Arsenal are champions! On goals scored! Level on points, level on goal difference, and they are champions with eight goals more!",
    "caption": "Arsenal are champions! On goals scored! Level on points, level on goal difference, and they are champions with eight goals more!",
    "basis": "sourced"
   },
   {
-   "id": "l225",
+   "id": "l227",
    "voice": "second",
-   "start": 1187.5,
-   "end": 1192.3,
+   "start": 1186.95,
+   "end": 1191.75,
    "text": "The last kick of the last match. Put that in a film, and nobody would believe it.",
    "caption": "The last kick of the last match. Put that in a film, and nobody would believe it.",
    "basis": "opinion"
   },
   {
-   "id": "l226",
+   "id": "l228",
    "voice": "main",
-   "start": 1192.65,
-   "end": 1199.31,
+   "start": 1192.1,
+   "end": 1198.76,
    "text": "And listen to this. The Liverpool supporters have not gone home. They have stayed, and they are clapping Arsenal.",
    "caption": "And listen to this. The Liverpool supporters have not gone home. They have stayed, and they are clapping Arsenal.",
    "basis": "sourced"
   },
   {
-   "id": "l227",
+   "id": "l229",
    "voice": "second",
-   "start": 1199.66,
-   "end": 1202.4,
+   "start": 1199.11,
+   "end": 1201.85,
    "text": "That is the best sound of the night, that one.",
    "caption": "That is the best sound of the night, that one.",
    "basis": "opinion"
   },
   {
-   "id": "l228",
+   "id": "l230",
    "voice": "main",
-   "start": 1203.55,
-   "end": 1206.75,
+   "start": 1203.0,
+   "end": 1206.19,
    "text": "Goals for Arsenal. Smith, fifty-two. Thomas, ninety.",
    "caption": "Goals for Arsenal. Smith, fifty-two. Thomas, ninety.",
    "basis": "sourced"
   },
   {
-   "id": "l229",
+   "id": "l231",
    "voice": "second",
-   "start": 1207.1,
-   "end": 1212.41,
+   "start": 1206.54,
+   "end": 1211.85,
    "text": "A football season is ten months long. This one needed all of it, and then one minute more.",
    "caption": "A football season is ten months long. This one needed all of it, and then one minute more.",
    "basis": "sourced"
   },
   {
-   "id": "l230",
+   "id": "l232",
    "voice": "second",
-   "start": 1212.76,
-   "end": 1218.42,
-   "text": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
-   "caption": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
+   "start": 1212.2,
+   "end": 1219.51,
+   "text": "What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.",
+   "caption": "What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.",
    "basis": "sourced"
   },
   {
-   "id": "l231",
+   "id": "l233",
    "voice": "main",
-   "start": 1218.77,
-   "end": 1224.06,
-   "text": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
-   "caption": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
+   "start": 1219.86,
+   "end": 1224.82,
+   "text": "There are more of these nights on the channel. Pick one, and we will see you there.",
+   "caption": "There are more of these nights on the channel. Pick one, and we will see you there.",
    "basis": "opinion"
   }
  ]

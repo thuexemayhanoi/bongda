@@ -54,8 +54,8 @@
   },
   {
    "name": "second half",
-   "start": 627.12,
-   "end": 1235.12,
+   "start": 627.4,
+   "end": 1235.4,
    "clock_from": 45,
    "clock_to": 97,
    "warp": [
@@ -73,15 +73,15 @@
   },
   {
    "name": "extra time, first half",
-   "start": 1251.74,
-   "end": 1434.35,
+   "start": 1252.02,
+   "end": 1434.94,
    "clock_from": 90,
    "clock_to": 108
   },
   {
    "name": "extra time, second half",
-   "start": 1439.57,
-   "end": 1589.57,
+   "start": 1440.16,
+   "end": 1590.16,
    "clock_from": 105,
    "clock_to": 120
   }
@@ -91,7 +91,16 @@
    "t": 165.77,
    "clock_t": 165.77,
    "type": "chance",
-   "minute": "4"
+   "minute": "4",
+   "player": "Benzema",
+   "helper": "Carvajal",
+   "head": true,
+   "foot": "R",
+   "team": "RMA",
+   "words": [
+    "Carvajal puts it on the head of Benzema!",
+    "Over the bar. He does not often waste those."
+   ]
   },
   {
    "t": 195.77,
@@ -111,7 +120,7 @@
    "signal": "yellow_card"
   },
   {
-   "t": 224.53,
+   "t": 225.12,
    "clock_t": 215.97,
    "type": "card",
    "minute": "9",
@@ -122,40 +131,98 @@
    "signal": "yellow_card"
   },
   {
-   "t": 236.58,
+   "t": 237.41,
    "clock_t": 225.77,
    "type": "save",
-   "minute": "10"
+   "minute": "10",
+   "player": "Mahrez",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "MCI",
+   "words": [
+    "Mahrez has seen Courtois off his line, or he thinks he has. He shoots from outside the box!",
+    "Courtois gets both hands up to it. Saved!"
+   ]
   },
   {
-   "t": 247.98,
+   "t": 248.64,
    "clock_t": 245.77,
    "type": "chance",
-   "minute": "12"
+   "minute": "12",
+   "player": "Benzema",
+   "helper": "Valverde",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "team": "RMA",
+   "words": [
+    "Valverde squares it to Benzema. Right foot!",
+    "Too much from Benzema. Over the bar."
+   ]
   },
   {
    "t": 275.77,
    "clock_t": 275.77,
    "type": "save",
-   "minute": "15"
+   "minute": "15",
+   "player": "De Bruyne",
+   "helper": "Foden",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "MCI",
+   "words": [
+    "Foden to De Bruyne, from outside the box. He has a go!",
+    "Courtois holds it. No drama."
+   ]
   },
   {
    "t": 305.77,
    "clock_t": 305.77,
    "type": "chance",
-   "minute": "18"
+   "minute": "18",
+   "player": "Vinicius",
+   "foot": "L",
+   "head": false,
+   "dist": 11,
+   "flank": "left",
+   "team": "RMA",
+   "words": [
+    "It falls kindly for Vinicius, on the left side of the box!",
+    "He leans back, and it goes over."
+   ]
   },
   {
    "t": 325.77,
    "clock_t": 325.77,
    "type": "save",
-   "minute": "20"
+   "minute": "20",
+   "player": "Silva",
+   "helper": "De Bruyne",
+   "head": false,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "De Bruyne drives into the box, Silva takes it off his toes and shoots!",
+    "Courtois, to his right! That was going in!"
+   ]
   },
   {
    "t": 355.77,
    "clock_t": 355.77,
    "type": "chance",
-   "minute": "23"
+   "minute": "23",
+   "player": "Jesus",
+   "helper": "De Bruyne",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "MCI",
+   "words": [
+    "De Bruyne gives it to Jesus. Right foot, from outside the box!",
+    "It shaves the post, and Courtois breathes out."
+   ]
   },
   {
    "t": 375.77,
@@ -167,7 +234,16 @@
    "t": 395.77,
    "clock_t": 395.77,
    "type": "block",
-   "minute": "27"
+   "minute": "27",
+   "player": "Kroos",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "RMA",
+   "words": [
+    "Real Madrid have run out of ideas, so Kroos shoots from outside the box!",
+    "Man City have somebody in the way. Blocked!"
+   ]
   },
   {
    "t": 505.77,
@@ -180,65 +256,133 @@
    "t": 525.77,
    "clock_t": 525.77,
    "type": "save",
-   "minute": "40"
+   "minute": "40",
+   "player": "Foden",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "MCI",
+   "words": [
+    "Foden, from outside, low and hard!",
+    "Courtois again, down at the foot of the post!"
+   ]
   },
   {
    "t": 535.77,
    "clock_t": 535.77,
    "type": "block",
-   "minute": "41"
+   "minute": "41",
+   "player": "Valverde",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "RMA",
+   "words": [
+    "Nobody closes him down, so Valverde shoots from outside the box!",
+    "No way through for Valverde."
+   ]
   },
   {
    "t": 575.77,
    "clock_t": 575.77,
    "type": "block",
-   "minute": "45"
+   "minute": "45",
+   "player": "Casemiro",
+   "helper": "Vinicius",
+   "foot": "L",
+   "head": false,
+   "dist": 11,
+   "team": "RMA",
+   "words": [
+    "Vinicius picks out Casemiro, in the middle of the box. The shot!",
+    "Blocked! A defender throws himself in front of it."
+   ]
   },
   {
    "t": 595.77,
    "clock_t": 595.77,
    "type": "block",
-   "minute": "45+2"
+   "minute": "45+2",
+   "player": "De Bruyne",
+   "helper": "Mahrez",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "MCI",
+   "words": [
+    "Mahrez to De Bruyne, from outside the box. He has a go!",
+    "It is blocked. Good defending."
+   ]
   },
   {
-   "t": 637.12,
-   "clock_t": 637.12,
+   "t": 637.4,
+   "clock_t": 637.4,
    "type": "chance",
-   "minute": "46"
+   "minute": "46",
+   "player": "Vinicius",
+   "helper": "Carvajal",
+   "head": false,
+   "foot": "R",
+   "team": "RMA",
+   "words": [
+    "Straight from the restart! Carvajal goes past two men, he rolls it across, and Vinicius is there!",
+    "Wide! He has missed it! The goal was open, and he has missed it!"
+   ]
   },
   {
-   "t": 677.12,
-   "clock_t": 677.12,
+   "t": 677.4,
+   "clock_t": 677.4,
    "type": "save",
-   "minute": "50"
+   "minute": "50",
+   "player": "Jesus",
+   "helper": "De Bruyne",
+   "foot": "L",
+   "head": false,
+   "dist": 11,
+   "flank": "left",
+   "team": "MCI",
+   "words": [
+    "Good work by De Bruyne, and Jesus has a sight of goal, on the left side of the box!",
+    "Right into the hands of Courtois."
+   ]
   },
   {
-   "t": 697.12,
-   "clock_t": 697.12,
+   "t": 697.4,
+   "clock_t": 697.4,
    "type": "block",
-   "minute": "52"
+   "minute": "52",
+   "player": "Modric",
+   "helper": "Vinicius",
+   "foot": "L",
+   "head": false,
+   "dist": 11,
+   "team": "RMA",
+   "words": [
+    "Vinicius to Modric, in the middle of the box! He shoots!",
+    "Real Madrid have to start again. Man City got the block in."
+   ]
   },
   {
-   "t": 717.12,
-   "clock_t": 717.12,
+   "t": 717.4,
+   "clock_t": 717.4,
    "type": "background",
    "minute": "54"
   },
   {
-   "t": 777.12,
-   "clock_t": 777.12,
+   "t": 777.4,
+   "clock_t": 777.4,
    "type": "background",
    "minute": "60"
   },
   {
-   "t": 827.12,
-   "clock_t": 827.12,
+   "t": 827.4,
+   "clock_t": 827.4,
    "type": "background",
    "minute": "65"
   },
   {
-   "t": 833.57,
-   "clock_t": 827.32,
+   "t": 834.32,
+   "clock_t": 827.6,
    "type": "card",
    "minute": "65",
    "team": "RMA",
@@ -248,8 +392,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 857.42,
-   "clock_t": 857.42,
+   "t": 857.7,
+   "clock_t": 857.7,
    "type": "substitution",
    "minute": "68",
    "team": "RMA",
@@ -264,14 +408,14 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 877.12,
-   "clock_t": 877.12,
+   "t": 877.4,
+   "clock_t": 877.4,
    "type": "background",
    "minute": "70"
   },
   {
-   "t": 897.54,
-   "clock_t": 897.54,
+   "t": 897.82,
+   "clock_t": 897.82,
    "type": "substitution",
    "minute": "72",
    "team": "MCI",
@@ -292,8 +436,8 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 911.12,
-   "clock_t": 911.12,
+   "t": 911.4,
+   "clock_t": 911.4,
    "type": "goal",
    "minute": "73",
    "skill": [
@@ -315,8 +459,8 @@
    }
   },
   {
-   "t": 940.32,
-   "clock_t": 939.54,
+   "t": 940.43,
+   "clock_t": 939.82,
    "type": "substitution",
    "minute": "75",
    "team": "RMA",
@@ -337,14 +481,14 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 981.12,
-   "clock_t": 981.12,
+   "t": 981.4,
+   "clock_t": 981.4,
    "type": "background",
    "minute": "78"
   },
   {
-   "t": 988.31,
-   "clock_t": 981.54,
+   "t": 987.99,
+   "clock_t": 981.82,
    "type": "substitution",
    "minute": "78",
    "team": "MCI",
@@ -359,21 +503,21 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1025.12,
-   "clock_t": 1025.12,
+   "t": 1025.4,
+   "clock_t": 1025.4,
    "type": "background",
    "minute": "82"
   },
   {
-   "t": 1045.12,
-   "clock_t": 1045.12,
+   "t": 1045.4,
+   "clock_t": 1045.4,
    "type": "law",
    "law": "penalty_setup",
    "minute": "84"
   },
   {
-   "t": 1052.43,
-   "clock_t": 1045.32,
+   "t": 1051.9,
+   "clock_t": 1045.6,
    "type": "card",
    "minute": "84",
    "team": "RMA",
@@ -383,8 +527,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1056.29,
-   "clock_t": 1055.42,
+   "t": 1056.13,
+   "clock_t": 1055.7,
    "type": "substitution",
    "minute": "85",
    "team": "MCI",
@@ -399,26 +543,54 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1065.12,
-   "clock_t": 1065.12,
+   "t": 1065.4,
+   "clock_t": 1065.4,
    "type": "save",
-   "minute": "86"
+   "minute": "86",
+   "player": "Cancelo",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "MCI",
+   "words": [
+    "Cancelo lets one go from far out!",
+    "Courtois pushes it round the corner!"
+   ]
   },
   {
-   "t": 1075.12,
-   "clock_t": 1075.12,
+   "t": 1075.4,
+   "clock_t": 1075.4,
    "type": "clearance",
-   "minute": "87"
+   "minute": "87",
+   "player": "Grealish",
+   "by": "Mendy",
+   "head": false,
+   "foot": "R",
+   "dist": 5.5,
+   "flank": "left",
+   "team": "MCI",
+   "words": [
+    "Grealish goes round the keeper on the left, he slides it towards the empty goal!",
+    "Off the line! Mendy has got a toe to it, on the line!"
+   ]
   },
   {
-   "t": 1088.08,
-   "clock_t": 1085.12,
+   "t": 1088.32,
+   "clock_t": 1085.4,
    "type": "save",
-   "minute": "88"
+   "minute": "88",
+   "player": "Grealish",
+   "head": false,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Grealish again, from the same place!",
+    "Courtois! With the studs on the sole of his boot! He has kept it out with his studs!"
+   ]
   },
   {
-   "t": 1105.12,
-   "clock_t": 1105.12,
+   "t": 1105.4,
+   "clock_t": 1105.4,
    "type": "goal",
    "minute": "90",
    "skill": [
@@ -440,8 +612,8 @@
    }
   },
   {
-   "t": 1127.12,
-   "clock_t": 1127.12,
+   "t": 1127.4,
+   "clock_t": 1127.4,
    "type": "goal",
    "minute": "90+1",
    "skill": [
@@ -463,20 +635,37 @@
    }
   },
   {
-   "t": 1171.12,
-   "clock_t": 1171.12,
+   "t": 1171.4,
+   "clock_t": 1171.4,
    "type": "save",
-   "minute": "90+3"
+   "minute": "90+3",
+   "player": "Rodrygo",
+   "head": false,
+   "foot": "R",
+   "flank": "right",
+   "team": "RMA",
+   "words": [
+    "And they want a third! Rodrygo, from the right side!",
+    "Ederson saves! He is the only man in dark blue who knows where he is!"
+   ]
   },
   {
-   "t": 1193.12,
-   "clock_t": 1193.12,
+   "t": 1193.4,
+   "clock_t": 1193.4,
    "type": "chance",
-   "minute": "90+4"
+   "minute": "90+4",
+   "player": "Foden",
+   "head": false,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Foden, off balance, for City!",
+    "Just wide!"
+   ]
   },
   {
-   "t": 1225.32,
-   "clock_t": 1225.32,
+   "t": 1225.6,
+   "clock_t": 1225.6,
    "type": "card",
    "minute": "90+6",
    "team": "RMA",
@@ -486,21 +675,34 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1271.74,
-   "clock_t": 1271.74,
+   "t": 1272.02,
+   "clock_t": 1272.02,
    "type": "save",
-   "minute": "92"
+   "minute": "92",
+   "player": "Benzema",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "RMA",
+   "words": [
+    "Benzema turns and shoots from outside the box!",
+    "Ederson holds it up high."
+   ]
   },
   {
-   "t": 1281.74,
-   "clock_t": 1281.74,
+   "t": 1282.02,
+   "clock_t": 1282.02,
    "type": "penalty",
    "minute": "93",
+   "hurt": "Benzema",
+   "hurt_team": "RMA",
+   "by": "Dias",
+   "act": "trip",
    "signal": "penalty"
   },
   {
-   "t": 1301.74,
-   "clock_t": 1301.74,
+   "t": 1302.02,
+   "clock_t": 1302.02,
    "type": "goal",
    "minute": "95",
    "skill": [
@@ -522,20 +724,30 @@
    }
   },
   {
-   "t": 1332.69,
-   "clock_t": 1331.74,
+   "t": 1333.15,
+   "clock_t": 1332.02,
    "type": "chance",
-   "minute": "98"
+   "minute": "98",
+   "player": "Fernandinho",
+   "helper": "Zinchenko",
+   "foot": "L",
+   "head": false,
+   "dist": 11,
+   "team": "MCI",
+   "words": [
+    "Zinchenko squares it to Fernandinho. Left foot!",
+    "Too high. That one is for the people behind the goal."
+   ]
   },
   {
-   "t": 1340.82,
-   "clock_t": 1331.74,
+   "t": 1340.88,
+   "clock_t": 1332.02,
    "type": "background",
    "minute": "98"
   },
   {
-   "t": 1345.9,
-   "clock_t": 1342.04,
+   "t": 1345.58,
+   "clock_t": 1342.32,
    "type": "substitution",
    "minute": "99",
    "team": "MCI",
@@ -550,8 +762,8 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1361.94,
-   "clock_t": 1361.94,
+   "t": 1362.22,
+   "clock_t": 1362.22,
    "type": "card",
    "minute": "101",
    "team": "MCI",
@@ -561,14 +773,14 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1381.74,
-   "clock_t": 1381.74,
+   "t": 1382.02,
+   "clock_t": 1382.02,
    "type": "background",
    "minute": "103"
   },
   {
-   "t": 1392.04,
-   "clock_t": 1392.04,
+   "t": 1392.32,
+   "clock_t": 1392.32,
    "type": "substitution",
    "minute": "104",
    "team": "RMA",
@@ -583,26 +795,44 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1421.74,
-   "clock_t": 1421.74,
+   "t": 1422.02,
+   "clock_t": 1422.02,
    "type": "save",
-   "minute": "105+2"
+   "minute": "105+2",
+   "player": "Foden",
+   "helper": "Cancelo",
+   "head": true,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Cancelo hangs it up, Foden heads it down!",
+    "Courtois claws it out! It drops for Fernandinho!"
+   ]
   },
   {
-   "t": 1425.41,
-   "clock_t": 1421.74,
+   "t": 1425.58,
+   "clock_t": 1422.02,
    "type": "chance",
-   "minute": "105+2"
+   "minute": "105+2",
+   "player": "Fernandinho",
+   "head": false,
+   "foot": "R",
+   "dist": 3,
+   "team": "MCI",
+   "words": [
+    "",
+    "Wide! Fernandinho, from three metres, and he has put it wide!"
+   ]
   },
   {
-   "t": 1469.57,
-   "clock_t": 1469.57,
+   "t": 1470.16,
+   "clock_t": 1470.16,
    "type": "background",
    "minute": "108"
   },
   {
-   "t": 1519.77,
-   "clock_t": 1519.77,
+   "t": 1520.36,
+   "clock_t": 1520.36,
    "type": "card",
    "minute": "113",
    "team": "MCI",
@@ -612,8 +842,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1539.87,
-   "clock_t": 1539.87,
+   "t": 1540.46,
+   "clock_t": 1540.46,
    "type": "substitution",
    "minute": "115",
    "team": "RMA",
@@ -884,67 +1114,69 @@
    "id": "l027",
    "voice": "main",
    "start": 127.83,
-   "end": 131.99,
-   "text": "Benzema leaves it for Vinicius. They did not even look at each other.",
-   "caption": "Benzema leaves it for Vinicius. They did not even look at each other.",
+   "end": 131.3,
+   "text": "Head up from Kroos, and there is a runner. It is Benzema.",
+   "caption": "Head up from Kroos, and there is a runner. It is Benzema.",
    "basis": "simulated"
   },
   {
    "id": "l028",
    "voice": "main",
-   "start": 132.29,
-   "end": 135.54,
-   "text": "Too close to Dias, and he does not need asking twice.",
-   "caption": "Too close to Dias, and he does not need asking twice.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Dias",
-   "team": "MCI"
+   "start": 131.6,
+   "end": 135.03,
+   "text": "Dias makes himself big, and Real Madrid have to go back.",
+   "caption": "Dias makes himself big, and Real Madrid have to go back.",
+   "basis": "simulated"
   },
   {
    "id": "l029",
    "voice": "second",
-   "start": 135.84,
-   "end": 138.8,
-   "text": "I like Nacho. No fuss, no hair gel, just passes.",
-   "caption": "I like Nacho. No fuss, no hair gel, just passes.",
+   "start": 135.33,
+   "end": 138.7,
+   "text": "Man City can sit in their chairs and let Real Madrid come.",
+   "caption": "Man City can sit in their chairs and let Real Madrid come.",
    "basis": "opinion"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 140.46,
-   "end": 144.16,
-   "text": "Man City win it in midfield, Silva with a good strong tackle.",
-   "caption": "Man City win it in midfield, Silva with a good strong tackle.",
+   "start": 140.35,
+   "end": 143.32,
+   "text": "Man City go from right to left, Cancelo to Dias.",
+   "caption": "Man City go from right to left, Cancelo to Dias.",
    "basis": "simulated",
-   "skill": "standing_tackle"
+   "skill": "pass_short",
+   "player": "Cancelo",
+   "team": "MCI"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 144.46,
-   "end": 146.86,
-   "text": "Mahrez is pushed wide, wider, and out.",
-   "caption": "Mahrez is pushed wide, wider, and out.",
-   "basis": "simulated"
+   "start": 143.62,
+   "end": 145.0,
+   "text": "Mendy heads it away.",
+   "caption": "Mendy heads it away.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Mendy",
+   "team": "RMA"
   },
   {
    "id": "l032",
    "voice": "second",
-   "start": 147.16,
-   "end": 150.99,
-   "text": "You need one player who is not nervous. For Man City it is Rodri.",
-   "caption": "You need one player who is not nervous. For Man City it is Rodri.",
+   "start": 145.3,
+   "end": 150.44,
+   "text": "Real Madrid are letting Cancelo have the ball. They have decided he is the one to leave.",
+   "caption": "Real Madrid are letting Cancelo have the ball. They have decided he is the one to leave.",
    "basis": "opinion"
   },
   {
    "id": "l033",
    "voice": "second",
-   "start": 152.35,
-   "end": 157.55,
-   "text": "Laporte does not dive in. He stands up and makes Vinicius think. That is good defending.",
-   "caption": "Laporte does not dive in. He stands up and makes Vinicius think. That is good defending.",
+   "start": 152.88,
+   "end": 157.1,
+   "text": "In the seat of Carlo Ancelotti, I would want one more man in the middle.",
+   "caption": "In the seat of Carlo Ancelotti, I would want one more man in the middle.",
    "basis": "opinion"
   },
   {
@@ -968,59 +1200,62 @@
   {
    "id": "l036",
    "voice": "main",
-   "start": 170.74,
-   "end": 173.76,
-   "text": "Casemiro lifts it over one man, down to Valverde.",
-   "caption": "Casemiro lifts it over one man, down to Valverde.",
+   "start": 171.97,
+   "end": 176.13,
+   "text": "Courtois claps his hands, wants everybody out, and gives it to Mendy.",
+   "caption": "Courtois claps his hands, wants everybody out, and gives it to Mendy.",
    "basis": "simulated",
-   "skill": "chip_pass",
-   "player": "Casemiro",
+   "skill": "pass_short",
+   "player": "Courtois",
    "team": "RMA"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 174.06,
-   "end": 177.14,
-   "text": "Valverde lets it run too far, and Cancelo mops up.",
-   "caption": "Valverde lets it run too far, and Cancelo mops up.",
+   "start": 176.43,
+   "end": 179.05,
+   "text": "Clever feet from Valverde in a tight spot.",
+   "caption": "Clever feet from Valverde in a tight spot.",
    "basis": "simulated"
   },
   {
    "id": "l038",
-   "voice": "second",
-   "start": 177.44,
-   "end": 182.07,
-   "text": "Carvajal is more of a midfielder than a defender when Real Madrid have the ball.",
-   "caption": "Carvajal is more of a midfielder than a defender when Real Madrid have the ball.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 179.35,
+   "end": 181.7,
+   "text": "A slip, a bounce, and Silva is there.",
+   "caption": "A slip, a bounce, and Silva is there.",
+   "basis": "simulated"
   },
   {
    "id": "l039",
-   "voice": "second",
-   "start": 184.32,
-   "end": 188.15,
-   "text": "Man City have more of the ball. That is a statistic, not a goal.",
-   "caption": "Man City have more of the ball. That is a statistic, not a goal.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 183.33,
+   "end": 186.3,
+   "text": "Foden shows for it, and spins away from Militao.",
+   "caption": "Foden shows for it, and spins away from Militao.",
+   "basis": "simulated"
   },
   {
    "id": "l040",
    "voice": "main",
-   "start": 188.45,
-   "end": 191.13,
-   "text": "Dias brings it out of defence for Man City.",
-   "caption": "Dias brings it out of defence for Man City.",
-   "basis": "simulated"
+   "start": 186.6,
+   "end": 190.48,
+   "text": "Militao waits for Foden to show him the ball, and then takes it.",
+   "caption": "Militao waits for Foden to show him the ball, and then takes it.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Militao",
+   "team": "RMA"
   },
   {
    "id": "l041",
-   "voice": "main",
-   "start": 191.43,
-   "end": 193.26,
-   "text": "Modric, toe first, and away.",
-   "caption": "Modric, toe first, and away.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 190.78,
+   "end": 193.12,
+   "text": "Man City have started on the front foot.",
+   "caption": "Man City have started on the front foot.",
+   "basis": "opinion"
   },
   {
    "id": "l042",
@@ -1035,29 +1270,34 @@
    "id": "l043",
    "voice": "main",
    "start": 205.11,
-   "end": 208.02,
-   "text": "Nacho reads the long ball and gets there first.",
-   "caption": "Nacho reads the long ball and gets there first.",
-   "basis": "simulated"
+   "end": 208.08,
+   "text": "Courtois with a short one, and Militao has time.",
+   "caption": "Courtois with a short one, and Militao has time.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Courtois",
+   "team": "RMA"
   },
   {
    "id": "l044",
    "voice": "main",
-   "start": 208.32,
-   "end": 210.66,
-   "text": "Inside to Modric. Outside to Benzema.",
-   "caption": "Inside to Modric. Outside to Benzema.",
-   "basis": "simulated",
-   "skill": "pass_short"
+   "start": 208.38,
+   "end": 211.23,
+   "text": "Quick feet from Vinicius, he skips past Silva.",
+   "caption": "Quick feet from Vinicius, he skips past Silva.",
+   "basis": "simulated"
   },
   {
    "id": "l045",
    "voice": "main",
-   "start": 210.96,
-   "end": 214.49,
-   "text": "It comes to nothing, but you can feel Real Madrid growing.",
-   "caption": "It comes to nothing, but you can feel Real Madrid growing.",
-   "basis": "simulated"
+   "start": 211.53,
+   "end": 214.56,
+   "text": "Laporte gets a head to it, and it drops to Silva.",
+   "caption": "Laporte gets a head to it, and it drops to Silva.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Laporte",
+   "team": "MCI"
   },
   {
    "id": "l046",
@@ -1071,8 +1311,8 @@
   {
    "id": "l047",
    "voice": "main",
-   "start": 224.73,
-   "end": 227.18,
+   "start": 225.32,
+   "end": 227.78,
    "text": "And there is a yellow card for Laporte.",
    "caption": "And there is a yellow card for Laporte.",
    "basis": "sourced"
@@ -1080,8 +1320,8 @@
   {
    "id": "l048",
    "voice": "second",
-   "start": 227.53,
-   "end": 229.41,
+   "start": 228.13,
+   "end": 230.01,
    "text": "That is one each. Fair is fair.",
    "caption": "That is one each. Fair is fair.",
    "basis": "sourced"
@@ -1089,8 +1329,8 @@
   {
    "id": "l049",
    "voice": "main",
-   "start": 231.02,
-   "end": 236.43,
+   "start": 231.85,
+   "end": 237.26,
    "text": "Mahrez has seen Courtois off his line, or he thinks he has. He shoots from outside the box!",
    "caption": "Mahrez has seen Courtois off his line, or he thinks he has. He shoots from outside the box!",
    "basis": "sourced"
@@ -1098,8 +1338,8 @@
   {
    "id": "l050",
    "voice": "main",
-   "start": 236.78,
-   "end": 239.35,
+   "start": 237.61,
+   "end": 240.18,
    "text": "Courtois gets both hands up to it. Saved!",
    "caption": "Courtois gets both hands up to it. Saved!",
    "basis": "sourced"
@@ -1107,8 +1347,8 @@
   {
    "id": "l051",
    "voice": "second",
-   "start": 239.7,
-   "end": 243.76,
+   "start": 240.53,
+   "end": 244.59,
    "text": "You want your goalkeeper to make the first one. It settles everybody.",
    "caption": "You want your goalkeeper to make the first one. It settles everybody.",
    "basis": "opinion"
@@ -1116,8 +1356,8 @@
   {
    "id": "l052",
    "voice": "main",
-   "start": 245.14,
-   "end": 247.83,
+   "start": 245.81,
+   "end": 248.49,
    "text": "Valverde squares it to Benzema. Right foot!",
    "caption": "Valverde squares it to Benzema. Right foot!",
    "basis": "sourced"
@@ -1125,8 +1365,8 @@
   {
    "id": "l053",
    "voice": "main",
-   "start": 248.18,
-   "end": 250.46,
+   "start": 248.84,
+   "end": 251.12,
    "text": "Too much from Benzema. Over the bar.",
    "caption": "Too much from Benzema. Over the bar.",
    "basis": "sourced"
@@ -1134,32 +1374,47 @@
   {
    "id": "l054",
    "voice": "second",
-   "start": 250.81,
-   "end": 254.58,
+   "start": 251.47,
+   "end": 255.25,
    "text": "His weight was going backwards. You can only go over from there.",
    "caption": "His weight was going backwards. You can only go over from there.",
    "basis": "opinion"
   },
   {
    "id": "l055",
-   "voice": "second",
-   "start": 257.06,
-   "end": 261.0,
-   "text": "Kroos is walking a thin line there. One bad step and Rodri is gone.",
-   "caption": "Kroos is walking a thin line there. One bad step and Rodri is gone.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 258.66,
+   "end": 260.72,
+   "text": "Ederson rolls it out to Laporte.",
+   "caption": "Ederson rolls it out to Laporte.",
+   "basis": "simulated",
+   "skill": "gk_roll",
+   "player": "Ederson",
+   "team": "MCI"
   },
   {
    "id": "l056",
-   "voice": "second",
-   "start": 263.39,
-   "end": 267.1,
-   "text": "The noise here has a weight. You can feel it on your shoulders.",
-   "caption": "The noise here has a weight. You can feel it on your shoulders.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 261.02,
+   "end": 263.82,
+   "text": "Rodri, still Rodri, he will not let go of it.",
+   "caption": "Rodri, still Rodri, he will not let go of it.",
+   "basis": "simulated"
   },
   {
    "id": "l057",
+   "voice": "main",
+   "start": 264.12,
+   "end": 266.97,
+   "text": "Nacho gets there with the outside of his boot.",
+   "caption": "Nacho gets there with the outside of his boot.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Nacho",
+   "team": "RMA"
+  },
+  {
+   "id": "l058",
    "voice": "main",
    "start": 271.82,
    "end": 275.12,
@@ -1168,7 +1423,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l058",
+   "id": "l059",
    "voice": "main",
    "start": 275.47,
    "end": 277.3,
@@ -1177,43 +1432,58 @@
    "basis": "sourced"
   },
   {
-   "id": "l059",
-   "voice": "main",
-   "start": 279.95,
-   "end": 283.77,
-   "text": "De Bruyne is running beyond Mahrez, and nobody has told Modric.",
-   "caption": "De Bruyne is running beyond Mahrez, and nobody has told Modric.",
-   "basis": "simulated"
-  },
-  {
    "id": "l060",
    "voice": "main",
-   "start": 284.07,
-   "end": 287.88,
-   "text": "Real Madrid shut the gate, with Modric the last man through it.",
-   "caption": "Real Madrid shut the gate, with Modric the last man through it.",
-   "basis": "simulated"
+   "start": 280.65,
+   "end": 283.96,
+   "text": "Courtois comes to the edge of his area and gathers it.",
+   "caption": "Courtois comes to the edge of his area and gathers it.",
+   "basis": "simulated",
+   "skill": "gk_catch_low",
+   "player": "Courtois",
+   "team": "RMA"
   },
   {
    "id": "l061",
+   "voice": "main",
+   "start": 284.26,
+   "end": 286.54,
+   "text": "Benzema beats Walker on the outside.",
+   "caption": "Benzema beats Walker on the outside.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l062",
+   "voice": "main",
+   "start": 286.84,
+   "end": 289.41,
+   "text": "Walker slows him down until help arrives.",
+   "caption": "Walker slows him down until help arrives.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Walker",
+   "team": "MCI"
+  },
+  {
+   "id": "l063",
    "voice": "second",
-   "start": 288.18,
-   "end": 292.01,
+   "start": 289.71,
+   "end": 292.85,
+   "text": "Militao against Mahrez is a proper old-fashioned duel.",
+   "caption": "Militao against Mahrez is a proper old-fashioned duel.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l064",
+   "voice": "second",
+   "start": 294.48,
+   "end": 298.31,
    "text": "They have not stopped singing. I do not think they have breathed.",
    "caption": "They have not stopped singing. I do not think they have breathed.",
    "basis": "opinion"
   },
   {
-   "id": "l062",
-   "voice": "second",
-   "start": 294.16,
-   "end": 297.99,
-   "text": "Vinicius needs an early ball. When he waits, they all come back.",
-   "caption": "Vinicius needs an early ball. When he waits, they all come back.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l063",
+   "id": "l065",
    "voice": "main",
    "start": 301.59,
    "end": 305.12,
@@ -1222,7 +1492,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l064",
+   "id": "l066",
    "voice": "main",
    "start": 305.47,
    "end": 307.53,
@@ -1231,37 +1501,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l065",
+   "id": "l067",
    "voice": "main",
-   "start": 311.23,
-   "end": 313.86,
-   "text": "A simple ball from Carvajal into Casemiro.",
-   "caption": "A simple ball from Carvajal into Casemiro.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Carvajal",
-   "team": "RMA"
-  },
-  {
-   "id": "l066",
-   "voice": "main",
-   "start": 314.16,
-   "end": 316.44,
-   "text": "He wanted Vinicius, he found Walker.",
-   "caption": "He wanted Vinicius, he found Walker.",
+   "start": 311.09,
+   "end": 314.0,
+   "text": "De Bruyne calls for it early, and Dias listens.",
+   "caption": "De Bruyne calls for it early, and Dias listens.",
    "basis": "simulated"
   },
   {
-   "id": "l067",
-   "voice": "second",
-   "start": 316.74,
-   "end": 319.26,
-   "text": "Real Madrid have started on the front foot.",
-   "caption": "Real Madrid have started on the front foot.",
-   "basis": "opinion"
+   "id": "l068",
+   "voice": "main",
+   "start": 314.3,
+   "end": 316.92,
+   "text": "Still Man City. Rodri to Mahrez, and back.",
+   "caption": "Still Man City. Rodri to Mahrez, and back.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Rodri",
+   "team": "MCI"
   },
   {
-   "id": "l068",
+   "id": "l069",
+   "voice": "main",
+   "start": 317.22,
+   "end": 320.08,
+   "text": "A touch from Carvajal, and the danger is over.",
+   "caption": "A touch from Carvajal, and the danger is over.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l070",
    "voice": "main",
    "start": 320.91,
    "end": 325.12,
@@ -1270,7 +1540,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l069",
+   "id": "l071",
    "voice": "main",
    "start": 325.47,
    "end": 328.1,
@@ -1279,7 +1549,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l070",
+   "id": "l072",
    "voice": "second",
    "start": 328.45,
    "end": 331.48,
@@ -1288,46 +1558,47 @@
    "basis": "opinion"
   },
   {
-   "id": "l071",
-   "voice": "second",
-   "start": 334.89,
-   "end": 338.09,
-   "text": "Walker against Vinicius is a proper old-fashioned duel.",
-   "caption": "Walker against Vinicius is a proper old-fashioned duel.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l072",
+   "id": "l073",
    "voice": "main",
-   "start": 338.39,
-   "end": 340.96,
-   "text": "Here come Man City. Silva leads them out.",
-   "caption": "Here come Man City. Silva leads them out.",
+   "start": 335.47,
+   "end": 338.44,
+   "text": "Courtois throws it, flat and quick, to Carvajal.",
+   "caption": "Courtois throws it, flat and quick, to Carvajal.",
    "basis": "simulated"
   },
   {
-   "id": "l073",
+   "id": "l074",
    "voice": "main",
-   "start": 341.26,
-   "end": 343.26,
-   "text": "Mendy nudges it back to safety.",
-   "caption": "Mendy nudges it back to safety.",
+   "start": 338.74,
+   "end": 341.88,
+   "text": "Vinicius turns Laporte one way, and goes the other.",
+   "caption": "Vinicius turns Laporte one way, and goes the other.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Mendy",
+   "skill": "body_feint",
+   "player": "Vinicius",
    "team": "RMA"
   },
   {
-   "id": "l074",
+   "id": "l075",
+   "voice": "main",
+   "start": 342.18,
+   "end": 345.54,
+   "text": "He looks for Vinicius. Vinicius has gone the other way.",
+   "caption": "He looks for Vinicius. Vinicius has gone the other way.",
+   "basis": "simulated",
+   "skill": "scan"
+  },
+  {
+   "id": "l076",
    "voice": "second",
-   "start": 346.04,
-   "end": 350.49,
-   "text": "Orsato has been busy with his pocket. Everybody knows where the line is now.",
-   "caption": "Orsato has been busy with his pocket. Everybody knows where the line is now.",
+   "start": 345.84,
+   "end": 349.21,
+   "text": "Some grounds help the home side. This one plays for them.",
+   "caption": "Some grounds help the home side. This one plays for them.",
    "basis": "opinion"
   },
   {
-   "id": "l075",
+   "id": "l077",
    "voice": "main",
    "start": 351.36,
    "end": 355.12,
@@ -1336,7 +1607,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l076",
+   "id": "l078",
    "voice": "main",
    "start": 355.47,
    "end": 358.33,
@@ -1345,7 +1616,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l077",
+   "id": "l079",
    "voice": "second",
    "start": 358.68,
    "end": 362.39,
@@ -1354,32 +1625,13 @@
    "basis": "opinion"
   },
   {
-   "id": "l078",
-   "voice": "main",
-   "start": 364.39,
-   "end": 367.24,
-   "text": "Kroos, number eight, wants it, and he gets it.",
-   "caption": "Kroos, number eight, wants it, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l079",
-   "voice": "main",
-   "start": 367.54,
-   "end": 371.02,
-   "text": "Round the corner goes Vinicius, with Cancelo for company.",
-   "caption": "Round the corner goes Vinicius, with Cancelo for company.",
-   "basis": "simulated",
-   "skill": "pass_outside"
-  },
-  {
    "id": "l080",
-   "voice": "main",
-   "start": 371.32,
-   "end": 374.28,
-   "text": "Cancelo does the simple thing, and does it well.",
-   "caption": "Cancelo does the simple thing, and does it well.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 365.54,
+   "end": 368.45,
+   "text": "Real Madrid are still in this, all the way in it.",
+   "caption": "Real Madrid are still in this, all the way in it.",
+   "basis": "opinion"
   },
   {
    "id": "l081",
@@ -1393,10 +1645,10 @@
   {
    "id": "l082",
    "voice": "second",
-   "start": 383.43,
-   "end": 386.8,
-   "text": "Some grounds help the home side. This one plays for them.",
-   "caption": "Some grounds help the home side. This one plays for them.",
+   "start": 382.71,
+   "end": 385.97,
+   "text": "Real Madrid are still in this. Very much still in this.",
+   "caption": "Real Madrid are still in this. Very much still in this.",
    "basis": "opinion"
   },
   {
@@ -1428,225 +1680,234 @@
   },
   {
    "id": "l086",
-   "voice": "second",
-   "start": 404.49,
+   "voice": "main",
+   "start": 403.87,
    "end": 407.4,
-   "text": "Real Madrid are still in this, all the way in it.",
-   "caption": "Real Madrid are still in this, all the way in it.",
-   "basis": "opinion"
+   "text": "Dias brings it down on his thigh, and looks for De Bruyne.",
+   "caption": "Dias brings it down on his thigh, and looks for De Bruyne.",
+   "basis": "simulated",
+   "skill": "thigh_control",
+   "player": "Dias",
+   "team": "MCI"
   },
   {
    "id": "l087",
    "voice": "main",
    "start": 407.7,
-   "end": 410.84,
-   "text": "Valverde loses it, and Cancelo is there to tidy up.",
-   "caption": "Valverde loses it, and Cancelo is there to tidy up.",
+   "end": 410.73,
+   "text": "A lovely touch from Foden, and he is facing goal.",
+   "caption": "A lovely touch from Foden, and he is facing goal.",
    "basis": "simulated"
   },
   {
    "id": "l088",
    "voice": "main",
-   "start": 411.14,
-   "end": 414.78,
-   "text": "And it will not come down for Jesus. Militao heads it clear.",
-   "caption": "And it will not come down for Jesus. Militao heads it clear.",
+   "start": 411.03,
+   "end": 413.65,
+   "text": "Kroos saw that coming from a long way off.",
+   "caption": "Kroos saw that coming from a long way off.",
    "basis": "simulated",
-   "skill": "header",
-   "player": "Militao",
+   "skill": "interception",
+   "player": "Kroos",
    "team": "RMA"
   },
   {
    "id": "l089",
    "voice": "main",
-   "start": 416.14,
-   "end": 419.34,
-   "text": "Kroos has Rodri on his heels, and still he keeps it.",
-   "caption": "Kroos has Rodri on his heels, and still he keeps it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l090",
-   "voice": "main",
-   "start": 419.64,
-   "end": 422.43,
-   "text": "It is one touch too many, and Laporte has it.",
-   "caption": "It is one touch too many, and Laporte has it.",
-   "basis": "simulated",
-   "skill": "pass_short"
-  },
-  {
-   "id": "l091",
-   "voice": "second",
-   "start": 422.73,
-   "end": 426.96,
-   "text": "Real Madrid are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "Real Madrid are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l092",
-   "voice": "main",
-   "start": 430.0,
-   "end": 432.97,
-   "text": "Jesus hugs the line, and the ball sticks to him.",
-   "caption": "Jesus hugs the line, and the ball sticks to him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l093",
-   "voice": "main",
-   "start": 433.27,
-   "end": 437.31,
-   "text": "Militao stays on his feet, waits for it, and then puts his foot in.",
-   "caption": "Militao stays on his feet, waits for it, and then puts his foot in.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Militao",
-   "team": "RMA"
-  },
-  {
-   "id": "l094",
-   "voice": "second",
-   "start": 437.61,
-   "end": 441.1,
-   "text": "Real Madrid have not lost their heads. That is a good sign.",
-   "caption": "Real Madrid have not lost their heads. That is a good sign.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l095",
-   "voice": "main",
-   "start": 442.58,
-   "end": 445.37,
-   "text": "Valverde plays it off Walker and keeps going.",
-   "caption": "Valverde plays it off Walker and keeps going.",
+   "start": 415.99,
+   "end": 419.47,
+   "text": "Valverde takes it with his back to Walker, and rolls him.",
+   "caption": "Valverde takes it with his back to Walker, and rolls him.",
    "basis": "simulated",
    "skill": "pass_short",
    "player": "Valverde",
    "team": "RMA"
   },
   {
-   "id": "l096",
+   "id": "l090",
    "voice": "main",
-   "start": 445.67,
-   "end": 448.87,
-   "text": "Real Madrid want it too quickly, and it comes apart.",
-   "caption": "Real Madrid want it too quickly, and it comes apart.",
+   "start": 419.77,
+   "end": 423.53,
+   "text": "Man City get bodies round it, and it comes out the other side.",
+   "caption": "Man City get bodies round it, and it comes out the other side.",
    "basis": "simulated"
   },
   {
-   "id": "l097",
+   "id": "l091",
    "voice": "second",
-   "start": 449.17,
-   "end": 452.42,
-   "text": "Real Madrid are still in this. Very much still in this.",
-   "caption": "Real Madrid are still in this. Very much still in this.",
+   "start": 423.83,
+   "end": 428.11,
+   "text": "Man City are happy to sit and wait. It takes patience to break that down.",
+   "caption": "Man City are happy to sit and wait. It takes patience to break that down.",
    "basis": "opinion"
   },
   {
-   "id": "l098",
+   "id": "l092",
    "voice": "second",
-   "start": 455.25,
-   "end": 458.28,
-   "text": "I think Jesus is one good touch away from something.",
-   "caption": "I think Jesus is one good touch away from something.",
+   "start": 430.01,
+   "end": 433.5,
+   "text": "Real Madrid have not lost their heads. That is a good sign.",
+   "caption": "Real Madrid have not lost their heads. That is a good sign.",
    "basis": "opinion"
+  },
+  {
+   "id": "l093",
+   "voice": "second",
+   "start": 435.64,
+   "end": 439.29,
+   "text": "Man City are enjoying this. Look at how they ask for the ball.",
+   "caption": "Man City are enjoying this. Look at how they ask for the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l094",
+   "voice": "main",
+   "start": 439.59,
+   "end": 443.07,
+   "text": "From one side to the other, Dias, Cancelo, and now Rodri.",
+   "caption": "From one side to the other, Dias, Cancelo, and now Rodri.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l095",
+   "voice": "main",
+   "start": 443.37,
+   "end": 445.2,
+   "text": "Modric nicks it off his toe.",
+   "caption": "Modric nicks it off his toe.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Modric",
+   "team": "RMA"
+  },
+  {
+   "id": "l096",
+   "voice": "second",
+   "start": 446.85,
+   "end": 449.82,
+   "text": "I like Nacho. No fuss, no hair gel, just passes.",
+   "caption": "I like Nacho. No fuss, no hair gel, just passes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l097",
+   "voice": "main",
+   "start": 452.02,
+   "end": 455.56,
+   "text": "Valverde bends his run, and it is a good ball from Modric.",
+   "caption": "Valverde bends his run, and it is a good ball from Modric.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l098",
+   "voice": "main",
+   "start": 455.86,
+   "end": 459.56,
+   "text": "And it will not come down for Benzema. Walker heads it clear.",
+   "caption": "And it will not come down for Benzema. Walker heads it clear.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Walker",
+   "team": "MCI"
   },
   {
    "id": "l099",
    "voice": "second",
-   "start": 459.72,
-   "end": 461.55,
-   "text": "Silva has hardly wasted a ball.",
-   "caption": "Silva has hardly wasted a ball.",
+   "start": 459.86,
+   "end": 463.98,
+   "text": "Courtois is a long way off his line. I hope he knows what he is doing.",
+   "caption": "Courtois is a long way off his line. I hope he knows what he is doing.",
    "basis": "opinion"
   },
   {
    "id": "l100",
-   "voice": "main",
-   "start": 463.82,
-   "end": 467.98,
-   "text": "Foden is moving across the line, left to right, waiting for the pass.",
-   "caption": "Foden is moving across the line, left to right, waiting for the pass.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 465.97,
+   "end": 470.43,
+   "text": "Nacho has Foden in his pocket for the moment. Pockets have holes, mind you.",
+   "caption": "Nacho has Foden in his pocket for the moment. Pockets have holes, mind you.",
+   "basis": "opinion"
   },
   {
    "id": "l101",
    "voice": "main",
-   "start": 468.28,
-   "end": 471.93,
-   "text": "It is swept up by Carvajal, and Real Madrid can start again.",
-   "caption": "It is swept up by Carvajal, and Real Madrid can start again.",
+   "start": 470.73,
+   "end": 473.98,
+   "text": "Man City have won the second ball. It is Silva's now.",
+   "caption": "Man City have won the second ball. It is Silva's now.",
    "basis": "simulated"
   },
   {
    "id": "l102",
-   "voice": "second",
-   "start": 472.23,
-   "end": 475.65,
-   "text": "Carvajal has kept Foden quiet up to now. That is not easy.",
-   "caption": "Carvajal has kept Foden quiet up to now. That is not easy.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 474.28,
+   "end": 477.36,
+   "text": "Straight to Modric. He could not believe his luck.",
+   "caption": "Straight to Modric. He could not believe his luck.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l103",
-   "voice": "main",
-   "start": 477.92,
-   "end": 481.0,
-   "text": "Casemiro asks for it on his left, and it is there.",
-   "caption": "Casemiro asks for it on his left, and it is there.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Casemiro",
-   "team": "RMA"
+   "voice": "second",
+   "start": 479.58,
+   "end": 483.92,
+   "text": "Nice and calm from Courtois. A nervous goalkeeper makes a nervous defence.",
+   "caption": "Nice and calm from Courtois. A nervous goalkeeper makes a nervous defence.",
+   "basis": "opinion"
   },
   {
    "id": "l104",
    "voice": "main",
-   "start": 481.3,
-   "end": 484.15,
-   "text": "Casemiro picks out Benzema, forty metres away.",
-   "caption": "Casemiro picks out Benzema, forty metres away.",
+   "start": 484.22,
+   "end": 487.76,
+   "text": "Mahrez chases it back to Courtois, who plays it round him.",
+   "caption": "Mahrez chases it back to Courtois, who plays it round him.",
    "basis": "simulated",
-   "skill": "pass_long",
-   "player": "Benzema",
-   "team": "RMA"
+   "skill": "change_of_pace",
+   "player": "Mahrez",
+   "team": "MCI"
   },
   {
    "id": "l105",
    "voice": "main",
-   "start": 484.45,
-   "end": 486.79,
-   "text": "Dias gets up early, and gets it away.",
-   "caption": "Dias gets up early, and gets it away.",
-   "basis": "simulated"
+   "start": 488.06,
+   "end": 491.93,
+   "text": "Silva intercepts, and now Real Madrid have to run the other way.",
+   "caption": "Silva intercepts, and now Real Madrid have to run the other way.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Silva",
+   "team": "MCI"
   },
   {
    "id": "l106",
-   "voice": "second",
-   "start": 487.09,
-   "end": 491.32,
-   "text": "You want Vinicius running at people, not standing with his back to goal.",
-   "caption": "You want Vinicius running at people, not standing with his back to goal.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 494.35,
+   "end": 495.95,
+   "text": "Rodri slows it all down.",
+   "caption": "Rodri slows it all down.",
+   "basis": "simulated"
   },
   {
    "id": "l107",
-   "voice": "second",
-   "start": 494.17,
-   "end": 498.92,
-   "text": "Jesus has gone looking for the ball. He was not getting it where he was standing.",
-   "caption": "Jesus has gone looking for the ball. He was not getting it where he was standing.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 496.25,
+   "end": 499.16,
+   "text": "Carvajal puts it out for a throw. Safety first.",
+   "caption": "Carvajal puts it out for a throw. Safety first.",
+   "basis": "simulated",
+   "skill": "throw_in",
+   "player": "Carvajal",
+   "team": "RMA"
   },
   {
    "id": "l108",
    "voice": "second",
-   "start": 500.34,
-   "end": 503.99,
-   "text": "Man City are enjoying this. Look at how they ask for the ball.",
-   "caption": "Man City are enjoying this. Look at how they ask for the ball.",
+   "start": 499.46,
+   "end": 503.29,
+   "text": "Everybody in here has an opinion about Foden. Including Carvajal.",
+   "caption": "Everybody in here has an opinion about Foden. Including Carvajal.",
    "basis": "opinion"
   },
   {
@@ -1662,10 +1923,10 @@
   {
    "id": "l110",
    "voice": "second",
-   "start": 515.88,
-   "end": 519.82,
-   "text": "Foden is not getting much service. He may have to come and find it.",
-   "caption": "Foden is not getting much service. He may have to come and find it.",
+   "start": 515.46,
+   "end": 517.81,
+   "text": "Valverde just needs one to drop for him.",
+   "caption": "Valverde just needs one to drop for him.",
    "basis": "opinion"
   },
   {
@@ -1716,58 +1977,55 @@
   {
    "id": "l116",
    "voice": "second",
-   "start": 542.95,
-   "end": 547.29,
-   "text": "Casemiro covers for everybody. When one man steps out, he fills the hole.",
-   "caption": "Casemiro covers for everybody. When one man steps out, he fills the hole.",
+   "start": 542.83,
+   "end": 544.71,
+   "text": "Modric has hardly wasted a ball.",
+   "caption": "Modric has hardly wasted a ball.",
    "basis": "opinion"
   },
   {
    "id": "l117",
-   "voice": "second",
-   "start": 548.98,
-   "end": 553.09,
-   "text": "Militao has read everything so far. It is like he has seen the script.",
-   "caption": "Militao has read everything so far. It is like he has seen the script.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 546.95,
+   "end": 550.26,
+   "text": "It is with Casemiro, wide on the right, near the line.",
+   "caption": "It is with Casemiro, wide on the right, near the line.",
+   "basis": "simulated"
   },
   {
    "id": "l118",
    "voice": "main",
-   "start": 555.17,
-   "end": 558.87,
-   "text": "Man City bring it out on the right this time, through Walker.",
-   "caption": "Man City bring it out on the right this time, through Walker.",
+   "start": 550.56,
+   "end": 554.55,
+   "text": "Vinicius holds off Walker with one arm and the ball with one foot.",
+   "caption": "Vinicius holds off Walker with one arm and the ball with one foot.",
    "basis": "simulated"
   },
   {
    "id": "l119",
    "voice": "main",
-   "start": 559.17,
-   "end": 562.08,
-   "text": "Rodri goes past Casemiro with a change of pace.",
-   "caption": "Rodri goes past Casemiro with a change of pace.",
-   "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Rodri",
-   "team": "MCI"
+   "start": 554.85,
+   "end": 556.57,
+   "text": "Benzema cannot keep it in.",
+   "caption": "Benzema cannot keep it in.",
+   "basis": "simulated"
   },
   {
    "id": "l120",
-   "voice": "main",
-   "start": 562.38,
-   "end": 565.8,
-   "text": "Casemiro gets back, and he had no business getting back.",
-   "caption": "Casemiro gets back, and he had no business getting back.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 556.87,
+   "end": 561.61,
+   "text": "Real Madrid have width. What they do not have is somebody arriving in the middle.",
+   "caption": "Real Madrid have width. What they do not have is somebody arriving in the middle.",
+   "basis": "opinion"
   },
   {
    "id": "l121",
    "voice": "second",
-   "start": 566.1,
-   "end": 569.93,
-   "text": "Man City go left, right, left, like a man looking for his keys.",
-   "caption": "Man City go left, right, left, like a man looking for his keys.",
+   "start": 563.07,
+   "end": 566.9,
+   "text": "The space is on the far side. Man City have not looked there yet.",
+   "caption": "The space is on the far side. Man City have not looked there yet.",
    "basis": "opinion"
   },
   {
@@ -1800,10 +2058,10 @@
   {
    "id": "l125",
    "voice": "second",
-   "start": 585.45,
-   "end": 588.77,
-   "text": "Courtois has nothing to do and everything to think about.",
-   "caption": "Courtois has nothing to do and everything to think about.",
+   "start": 585.1,
+   "end": 589.04,
+   "text": "Kroos is walking a thin line there. One bad step and Rodri is gone.",
+   "caption": "Kroos is walking a thin line there. One bad step and Rodri is gone.",
    "basis": "opinion"
   },
   {
@@ -1846,16 +2104,16 @@
    "id": "l130",
    "voice": "main",
    "start": 610.62,
-   "end": 613.53,
-   "text": "On aggregate, Man City four, Real Madrid three.",
-   "caption": "On aggregate, Man City four, Real Madrid three.",
+   "end": 613.82,
+   "text": "Over the two legs, Man City four, Real Madrid three.",
+   "caption": "Over the two legs, Man City four, Real Madrid three.",
    "basis": "sourced"
   },
   {
    "id": "l131",
    "voice": "second",
-   "start": 613.88,
-   "end": 617.99,
+   "start": 614.17,
+   "end": 618.28,
    "text": "Nil nil. Very tidy, very clever, and I do not trust it for a second.",
    "caption": "Nil nil. Very tidy, very clever, and I do not trust it for a second.",
    "basis": "opinion"
@@ -1863,8 +2121,8 @@
   {
    "id": "l132",
    "voice": "main",
-   "start": 618.34,
-   "end": 621.82,
+   "start": 618.63,
+   "end": 622.11,
    "text": "Four shots on target so far, and all four came from City.",
    "caption": "Four shots on target so far, and all four came from City.",
    "basis": "sourced"
@@ -1872,8 +2130,8 @@
   {
    "id": "l133",
    "voice": "main",
-   "start": 623.37,
-   "end": 626.17,
+   "start": 623.66,
+   "end": 626.45,
    "text": "They have changed ends, and we are off again.",
    "caption": "They have changed ends, and we are off again.",
    "basis": "sourced"
@@ -1881,8 +2139,8 @@
   {
    "id": "l134",
    "voice": "main",
-   "start": 630.72,
-   "end": 636.47,
+   "start": 631.0,
+   "end": 636.75,
    "text": "Straight from the restart! Carvajal goes past two men, he rolls it across, and Vinicius is there!",
    "caption": "Straight from the restart! Carvajal goes past two men, he rolls it across, and Vinicius is there!",
    "basis": "sourced"
@@ -1890,8 +2148,8 @@
   {
    "id": "l135",
    "voice": "main",
-   "start": 636.82,
-   "end": 640.69,
+   "start": 637.1,
+   "end": 640.98,
    "text": "Wide! He has missed it! The goal was open, and he has missed it!",
    "caption": "Wide! He has missed it! The goal was open, and he has missed it!",
    "basis": "sourced"
@@ -1899,56 +2157,56 @@
   {
    "id": "l136",
    "voice": "second",
-   "start": 641.04,
-   "end": 645.67,
+   "start": 641.33,
+   "end": 645.95,
    "text": "We have hardly sat down again. He is lying on his back, looking at the cranes.",
    "caption": "We have hardly sat down again. He is lying on his back, looking at the cranes.",
    "basis": "opinion"
   },
   {
    "id": "l137",
-   "voice": "main",
-   "start": 649.32,
-   "end": 652.69,
-   "text": "Casemiro has a look round first. Now he wants the ball.",
-   "caption": "Casemiro has a look round first. Now he wants the ball.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Casemiro",
-   "team": "RMA"
+   "voice": "second",
+   "start": 649.16,
+   "end": 652.87,
+   "text": "Rodri saw it. Good players see it. The very good ones play it.",
+   "caption": "Rodri saw it. Good players see it. The very good ones play it.",
+   "basis": "opinion"
   },
   {
    "id": "l138",
    "voice": "main",
-   "start": 652.99,
-   "end": 657.32,
-   "text": "Vinicius and Valverde go for the same ball, and neither of them gets it.",
-   "caption": "Vinicius and Valverde go for the same ball, and neither of them gets it.",
-   "basis": "simulated"
+   "start": 654.44,
+   "end": 657.8,
+   "text": "Dias shapes to go long, and then rolls it to De Bruyne.",
+   "caption": "Dias shapes to go long, and then rolls it to De Bruyne.",
+   "basis": "simulated",
+   "skill": "gk_roll",
+   "player": "Dias",
+   "team": "MCI"
   },
   {
    "id": "l139",
-   "voice": "second",
-   "start": 657.62,
-   "end": 661.67,
-   "text": "Kroos plays with both feet, so you never know which way he will turn.",
-   "caption": "Kroos plays with both feet, so you never know which way he will turn.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 658.1,
+   "end": 661.86,
+   "text": "Carvajal reads the one-two and walks through the middle of it.",
+   "caption": "Carvajal reads the one-two and walks through the middle of it.",
+   "basis": "simulated"
   },
   {
    "id": "l140",
    "voice": "second",
-   "start": 663.02,
-   "end": 665.93,
-   "text": "If you let Silva turn, you are running backwards.",
-   "caption": "If you let Silva turn, you are running backwards.",
+   "start": 662.16,
+   "end": 666.39,
+   "text": "Modric is on tiptoe, waiting to nip in. He loves that part of the game.",
+   "caption": "Modric is on tiptoe, waiting to nip in. He loves that part of the game.",
    "basis": "opinion"
   },
   {
    "id": "l141",
    "voice": "main",
-   "start": 671.51,
-   "end": 676.47,
+   "start": 671.8,
+   "end": 676.75,
    "text": "Good work by De Bruyne, and Jesus has a sight of goal, on the left side of the box!",
    "caption": "Good work by De Bruyne, and Jesus has a sight of goal, on the left side of the box!",
    "basis": "sourced"
@@ -1956,71 +2214,77 @@
   {
    "id": "l142",
    "voice": "main",
-   "start": 676.82,
-   "end": 678.93,
+   "start": 677.1,
+   "end": 679.22,
    "text": "Right into the hands of Courtois.",
    "caption": "Right into the hands of Courtois.",
    "basis": "sourced"
   },
   {
    "id": "l143",
-   "voice": "second",
-   "start": 681.67,
-   "end": 686.18,
-   "text": "Ederson has been a spectator for a while. That is hard as well, you go cold.",
-   "caption": "Ederson has been a spectator for a while. That is hard as well, you go cold.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 681.53,
+   "end": 685.01,
+   "text": "Courtois looks long, thinks again, and gives it to Mendy.",
+   "caption": "Courtois looks long, thinks again, and gives it to Mendy.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Courtois",
+   "team": "RMA"
   },
   {
    "id": "l144",
    "voice": "main",
-   "start": 693.05,
-   "end": 696.47,
+   "start": 685.31,
+   "end": 688.33,
+   "text": "Around the edge of the area now, Modric to Kroos.",
+   "caption": "Around the edge of the area now, Modric to Kroos.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Modric",
+   "team": "RMA"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 688.63,
+   "end": 691.48,
+   "text": "Walker was favourite for that, and he gets it.",
+   "caption": "Walker was favourite for that, and he gets it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l146",
+   "voice": "main",
+   "start": 693.33,
+   "end": 696.75,
    "text": "Vinicius to Modric, in the middle of the box! He shoots!",
    "caption": "Vinicius to Modric, in the middle of the box! He shoots!",
    "basis": "sourced"
   },
   {
-   "id": "l145",
+   "id": "l147",
    "voice": "main",
-   "start": 696.82,
-   "end": 700.41,
+   "start": 697.1,
+   "end": 700.69,
    "text": "Real Madrid have to start again. Man City got the block in.",
    "caption": "Real Madrid have to start again. Man City got the block in.",
    "basis": "sourced"
   },
   {
-   "id": "l146",
-   "voice": "main",
-   "start": 703.26,
-   "end": 706.74,
-   "text": "A poor pass by Real Madrid, and De Bruyne says thank you.",
-   "caption": "A poor pass by Real Madrid, and De Bruyne says thank you.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l147",
-   "voice": "main",
-   "start": 707.04,
-   "end": 710.86,
-   "text": "Mahrez holds off Nacho with one arm and the ball with one foot.",
-   "caption": "Mahrez holds off Nacho with one arm and the ball with one foot.",
-   "basis": "simulated"
-  },
-  {
    "id": "l148",
-   "voice": "main",
-   "start": 711.16,
-   "end": 714.86,
-   "text": "Lovely football from Man City, with nothing at the end of it.",
-   "caption": "Lovely football from Man City, with nothing at the end of it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 705.01,
+   "end": 709.75,
+   "text": "Every time Mahrez gets it, Mendy takes one step back. That is one step too many.",
+   "caption": "Every time Mahrez gets it, Mendy takes one step back. That is one step too many.",
+   "basis": "opinion"
   },
   {
    "id": "l149",
    "voice": "main",
-   "start": 716.82,
-   "end": 724.1,
+   "start": 717.1,
+   "end": 724.38,
    "text": "With the league on Saturday, Ancelotti became the first coach to win the title in England, Spain, Italy, Germany and France.",
    "caption": "With the league on Saturday, Ancelotti became the first coach to win the title in England, Spain, Italy, Germany and France.",
    "basis": "sourced"
@@ -2028,270 +2292,272 @@
   {
    "id": "l150",
    "voice": "main",
-   "start": 727.5,
-   "end": 731.1,
-   "text": "Casemiro spreads it wide, and Vinicius lets it come to him.",
-   "caption": "Casemiro spreads it wide, and Vinicius lets it come to him.",
+   "start": 727.34,
+   "end": 730.31,
+   "text": "Walker reads the long ball and gets there first.",
+   "caption": "Walker reads the long ball and gets there first.",
    "basis": "simulated"
   },
   {
    "id": "l151",
    "voice": "main",
-   "start": 731.4,
-   "end": 734.76,
-   "text": "He looks for Vinicius. Vinicius has gone the other way.",
-   "caption": "He looks for Vinicius. Vinicius has gone the other way.",
+   "start": 730.61,
+   "end": 733.58,
+   "text": "Well held up by Nacho, until his friends arrive.",
+   "caption": "Well held up by Nacho, until his friends arrive.",
    "basis": "simulated",
-   "skill": "scan"
+   "skill": "shield",
+   "player": "Nacho",
+   "team": "RMA"
   },
   {
    "id": "l152",
    "voice": "second",
-   "start": 735.06,
-   "end": 739.4,
-   "text": "There is a battle between Kroos and De Bruyne, and nobody else is invited.",
-   "caption": "There is a battle between Kroos and De Bruyne, and nobody else is invited.",
+   "start": 733.88,
+   "end": 737.36,
+   "text": "Nacho is giving Foden two metres. I would not give him one.",
+   "caption": "Nacho is giving Foden two metres. I would not give him one.",
    "basis": "opinion"
   },
   {
    "id": "l153",
    "voice": "main",
-   "start": 742.41,
-   "end": 744.64,
-   "text": "Now Cancelo fancies a walk with it.",
-   "caption": "Now Cancelo fancies a walk with it.",
-   "basis": "simulated"
+   "start": 740.34,
+   "end": 744.16,
+   "text": "That is a good first touch from Kroos, and it gives him a yard.",
+   "caption": "That is a good first touch from Kroos, and it gives him a yard.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Kroos",
+   "team": "RMA"
   },
   {
    "id": "l154",
    "voice": "main",
-   "start": 744.94,
-   "end": 748.65,
-   "text": "A diagonal from Silva, fifty metres, onto the chest of Foden.",
-   "caption": "A diagonal from Silva, fifty metres, onto the chest of Foden.",
+   "start": 744.46,
+   "end": 746.8,
+   "text": "One-two between Casemiro and Benzema.",
+   "caption": "One-two between Casemiro and Benzema.",
    "basis": "simulated"
   },
   {
    "id": "l155",
    "voice": "main",
-   "start": 748.95,
-   "end": 751.97,
-   "text": "Carvajal gets there with the outside of his boot.",
-   "caption": "Carvajal gets there with the outside of his boot.",
-   "basis": "simulated",
-   "skill": "pass_outside",
-   "player": "Carvajal",
-   "team": "RMA"
+   "start": 747.1,
+   "end": 749.9,
+   "text": "Man City mop it up, and Laporte walks it out.",
+   "caption": "Man City mop it up, and Laporte walks it out.",
+   "basis": "simulated"
   },
   {
    "id": "l156",
    "voice": "second",
-   "start": 752.27,
-   "end": 756.16,
-   "text": "Foden is asking questions. Carvajal does not have all the answers.",
-   "caption": "Foden is asking questions. Carvajal does not have all the answers.",
+   "start": 750.2,
+   "end": 755.17,
+   "text": "You learn a lot about a player when he does not have the ball. Look at Silva working.",
+   "caption": "You learn a lot about a player when he does not have the ball. Look at Silva working.",
    "basis": "opinion"
   },
   {
    "id": "l157",
-   "voice": "second",
-   "start": 758.05,
-   "end": 762.16,
-   "text": "You can see Walker counting heads. He wants to know who is behind him.",
-   "caption": "You can see Walker counting heads. He wants to know who is behind him.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 756.54,
+   "end": 760.01,
+   "text": "Silva takes the throw himself, and gets it straight back.",
+   "caption": "Silva takes the throw himself, and gets it straight back.",
+   "basis": "simulated"
   },
   {
    "id": "l158",
    "voice": "main",
-   "start": 762.46,
-   "end": 764.8,
-   "text": "It breaks to Casemiro, and he is off.",
-   "caption": "It breaks to Casemiro, and he is off.",
-   "basis": "simulated"
+   "start": 760.31,
+   "end": 763.39,
+   "text": "Jesus takes it on his chest with Nacho behind him.",
+   "caption": "Jesus takes it on his chest with Nacho behind him.",
+   "basis": "simulated",
+   "skill": "chest_control",
+   "player": "Jesus",
+   "team": "MCI"
   },
   {
    "id": "l159",
    "voice": "main",
-   "start": 765.1,
-   "end": 769.26,
-   "text": "Vinicius goes looking for contact and finds only Walker and the turf.",
-   "caption": "Vinicius goes looking for contact and finds only Walker and the turf.",
+   "start": 763.69,
+   "end": 767.34,
+   "text": "Nacho takes no chances, and it goes back where it came from.",
+   "caption": "Nacho takes no chances, and it goes back where it came from.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Vinicius",
+   "skill": "clearance",
+   "player": "Nacho",
    "team": "RMA"
   },
   {
    "id": "l160",
    "voice": "second",
-   "start": 771.59,
-   "end": 775.25,
-   "text": "Mendy is having the kind of night you tell your children about.",
-   "caption": "Mendy is having the kind of night you tell your children about.",
+   "start": 767.64,
+   "end": 771.18,
+   "text": "Watch Jesus when he does not have it. He never stops moving.",
+   "caption": "Watch Jesus when he does not have it. He never stops moving.",
    "basis": "opinion"
   },
   {
    "id": "l161",
    "voice": "second",
-   "start": 776.82,
-   "end": 782.59,
+   "start": 777.1,
+   "end": 782.87,
    "text": "City are controlling it. That is the word, control. In this stadium it is a very optimistic word.",
    "caption": "City are controlling it. That is the word, control. In this stadium it is a very optimistic word.",
    "basis": "sourced"
   },
   {
    "id": "l162",
-   "voice": "main",
-   "start": 786.49,
-   "end": 789.06,
-   "text": "Still Man City. Rodri to Jesus, and back.",
-   "caption": "Still Man City. Rodri to Jesus, and back.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Rodri",
-   "team": "MCI"
+   "voice": "second",
+   "start": 786.32,
+   "end": 789.86,
+   "text": "Cancelo has kept Vinicius quiet up to now. That is not easy.",
+   "caption": "Cancelo has kept Vinicius quiet up to now. That is not easy.",
+   "basis": "opinion"
   },
   {
    "id": "l163",
    "voice": "main",
-   "start": 789.36,
-   "end": 791.59,
-   "text": "Militao hooks it away, off balance.",
-   "caption": "Militao hooks it away, off balance.",
+   "start": 791.99,
+   "end": 795.13,
+   "text": "Casemiro drives a low one into the feet of Benzema.",
+   "caption": "Casemiro drives a low one into the feet of Benzema.",
    "basis": "simulated"
   },
   {
    "id": "l164",
-   "voice": "second",
-   "start": 791.89,
-   "end": 795.66,
-   "text": "Man City have three men round the ball and nobody in front of it.",
-   "caption": "Man City have three men round the ball and nobody in front of it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 795.43,
+   "end": 798.62,
+   "text": "Real Madrid want it too quickly, and it comes apart.",
+   "caption": "Real Madrid want it too quickly, and it comes apart.",
+   "basis": "simulated"
   },
   {
    "id": "l165",
-   "voice": "main",
-   "start": 798.52,
-   "end": 801.09,
-   "text": "Clever feet from Benzema in a tight spot.",
-   "caption": "Clever feet from Benzema in a tight spot.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 798.92,
+   "end": 803.26,
+   "text": "There is a battle between Kroos and De Bruyne, and nobody else is invited.",
+   "caption": "There is a battle between Kroos and De Bruyne, and nobody else is invited.",
+   "basis": "opinion"
   },
   {
    "id": "l166",
    "voice": "main",
-   "start": 801.39,
-   "end": 804.35,
-   "text": "Dias shows him the line, and that is a dead end.",
-   "caption": "Dias shows him the line, and that is a dead end.",
+   "start": 806.28,
+   "end": 809.58,
+   "text": "De Bruyne, number seventeen, wants it, and he gets it.",
+   "caption": "De Bruyne, number seventeen, wants it, and he gets it.",
    "basis": "simulated"
   },
   {
    "id": "l167",
-   "voice": "second",
-   "start": 804.65,
-   "end": 808.82,
-   "text": "Benzema gives you nothing for an hour, and then he gives you the match.",
-   "caption": "Benzema gives you nothing for an hour, and then he gives you the match.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 809.88,
+   "end": 812.51,
+   "text": "And Man City are three against three here.",
+   "caption": "And Man City are three against three here.",
+   "basis": "simulated"
   },
   {
    "id": "l168",
    "voice": "main",
-   "start": 811.7,
-   "end": 815.41,
-   "text": "Back it goes to Ederson, and he starts the whole thing again.",
-   "caption": "Back it goes to Ederson, and he starts the whole thing again.",
+   "start": 812.81,
+   "end": 816.06,
+   "text": "Modric holds his ground, and De Bruyne runs into him.",
+   "caption": "Modric holds his ground, and De Bruyne runs into him.",
    "basis": "simulated"
   },
   {
    "id": "l169",
-   "voice": "main",
-   "start": 815.71,
-   "end": 818.96,
-   "text": "Turned away by Carvajal, and Real Madrid can breathe.",
-   "caption": "Turned away by Carvajal, and Real Madrid can breathe.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 816.36,
+   "end": 821.56,
+   "text": "Modric is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "caption": "Modric is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "basis": "opinion"
   },
   {
    "id": "l170",
    "voice": "second",
-   "start": 819.26,
-   "end": 822.29,
-   "text": "Real Madrid defend as if every ball is the last one.",
-   "caption": "Real Madrid defend as if every ball is the last one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l171",
-   "voice": "second",
-   "start": 826.82,
-   "end": 832.36,
+   "start": 827.1,
+   "end": 832.64,
    "text": "Walker has been out for three weeks. He is only here because of Vinicius. It is a good reason.",
    "caption": "Walker has been out for three weeks. He is only here because of Vinicius. It is a good reason.",
    "basis": "sourced"
   },
   {
-   "id": "l172",
+   "id": "l171",
    "voice": "main",
-   "start": 833.77,
-   "end": 837.31,
+   "start": 834.52,
+   "end": 838.05,
    "text": "Carvajal is booked. That is a yellow card for Real Madrid.",
    "caption": "Carvajal is booked. That is a yellow card for Real Madrid.",
    "basis": "sourced"
   },
   {
+   "id": "l172",
+   "voice": "second",
+   "start": 842.14,
+   "end": 845.45,
+   "text": "Real Madrid are playing around the block. Go through it.",
+   "caption": "Real Madrid are playing around the block. Go through it.",
+   "basis": "opinion"
+  },
+  {
    "id": "l173",
    "voice": "second",
-   "start": 839.84,
-   "end": 843.44,
-   "text": "Watch the space behind Walker. That is where I would play it.",
-   "caption": "Watch the space behind Walker. That is where I would play it.",
+   "start": 847.78,
+   "end": 851.89,
+   "text": "Real Madrid are chasing it, and when you chase, you leave doors open.",
+   "caption": "Real Madrid are chasing it, and when you chase, you leave doors open.",
    "basis": "opinion"
   },
   {
    "id": "l174",
-   "voice": "second",
-   "start": 846.15,
-   "end": 850.55,
-   "text": "Rodri wins it, gives it, and goes to win it again. That is his whole job.",
-   "caption": "Rodri wins it, gives it, and goes to win it again. That is his whole job.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l175",
    "voice": "main",
-   "start": 857.12,
-   "end": 860.48,
+   "start": 857.4,
+   "end": 860.77,
    "text": "Fresh legs for Real Madrid. Rodrygo comes on for Kroos.",
    "caption": "Fresh legs for Real Madrid. Rodrygo comes on for Kroos.",
    "basis": "sourced"
   },
   {
+   "id": "l175",
+   "voice": "main",
+   "start": 864.67,
+   "end": 867.58,
+   "text": "Casemiro is going to try to do this on his own.",
+   "caption": "Casemiro is going to try to do this on his own.",
+   "basis": "simulated"
+  },
+  {
    "id": "l176",
-   "voice": "second",
-   "start": 862.61,
-   "end": 866.84,
-   "text": "Laporte would rather be anywhere else than one against one with Valverde.",
-   "caption": "Laporte would rather be anywhere else than one against one with Valverde.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 867.88,
+   "end": 871.19,
+   "text": "Man City are organised again, and the moment has gone.",
+   "caption": "Man City are organised again, and the moment has gone.",
+   "basis": "simulated"
   },
   {
    "id": "l177",
    "voice": "second",
-   "start": 868.78,
-   "end": 873.17,
-   "text": "Man City are narrow, very narrow. Valverde should have chalk on his boots.",
-   "caption": "Man City are narrow, very narrow. Valverde should have chalk on his boots.",
+   "start": 871.49,
+   "end": 875.83,
+   "text": "Courtois is talking all the time. A good goalkeeper sees everything first.",
+   "caption": "Courtois is talking all the time. A good goalkeeper sees everything first.",
    "basis": "opinion"
   },
   {
    "id": "l178",
    "voice": "main",
-   "start": 876.82,
-   "end": 881.15,
+   "start": 877.1,
+   "end": 881.43,
    "text": "Madrid have had their shots, but not one of them has been on target yet.",
    "caption": "Madrid have had their shots, but not one of them has been on target yet.",
    "basis": "sourced"
@@ -2299,41 +2565,41 @@
   {
    "id": "l179",
    "voice": "main",
-   "start": 884.85,
-   "end": 887.36,
-   "text": "Rodrygo looks for the gap. Is there one?",
-   "caption": "Rodrygo looks for the gap. Is there one?",
+   "start": 885.76,
+   "end": 888.5,
+   "text": "Mahrez plays it off Militao and keeps going.",
+   "caption": "Mahrez plays it off Militao and keeps going.",
    "basis": "simulated",
-   "skill": "scan",
-   "player": "Rodrygo",
-   "team": "RMA"
+   "skill": "pass_short",
+   "player": "Mahrez",
+   "team": "MCI"
   },
   {
    "id": "l180",
    "voice": "main",
-   "start": 887.66,
-   "end": 889.83,
-   "text": "But Cancelo reads it and steps in.",
-   "caption": "But Cancelo reads it and steps in.",
+   "start": 888.8,
+   "end": 891.25,
+   "text": "Militao gets a foot in. Good defending.",
+   "caption": "Militao gets a foot in. Good defending.",
    "basis": "simulated",
-   "skill": "interception",
-   "player": "Cancelo",
-   "team": "MCI"
+   "skill": "standing_tackle",
+   "player": "Militao",
+   "team": "RMA"
   },
   {
    "id": "l181",
    "voice": "second",
-   "start": 890.13,
-   "end": 893.85,
-   "text": "Good players make time. Modric has made himself a whole second.",
-   "caption": "Good players make time. Modric has made himself a whole second.",
+   "start": 891.55,
+   "end": 894.3,
+   "text": "Man City need more people in front of the ball.",
+   "caption": "Man City need more people in front of the ball.",
    "basis": "opinion"
   },
   {
    "id": "l182",
    "voice": "main",
-   "start": 897.24,
-   "end": 902.99,
+   "start": 897.52,
+   "end": 903.27,
    "text": "A few changes for Man City. On comes Gundogan. Off goes De Bruyne. Zinchenko comes on for Walker.",
    "caption": "A few changes for Man City. On comes Gundogan. Off goes De Bruyne. Zinchenko comes on for Walker.",
    "basis": "sourced"
@@ -2341,8 +2607,8 @@
   {
    "id": "l183",
    "voice": "main",
-   "start": 904.89,
-   "end": 910.47,
+   "start": 905.17,
+   "end": 910.75,
    "text": "Silva carries it, and carries it, forty metres, and nobody stops him! He leaves it for Mahrez!",
    "caption": "Silva carries it, and carries it, forty metres, and nobody stops him! He leaves it for Mahrez!",
    "basis": "sourced"
@@ -2350,8 +2616,8 @@
   {
    "id": "l184",
    "voice": "main",
-   "start": 911.22,
-   "end": 914.92,
+   "start": 911.5,
+   "end": 915.21,
    "text": "Oh, what a hit! Top corner! One nil to City! Two goals clear!",
    "caption": "Oh, what a hit! Top corner! One nil to City! Two goals clear!",
    "basis": "sourced"
@@ -2359,8 +2625,8 @@
   {
    "id": "l185",
    "voice": "second",
-   "start": 915.27,
-   "end": 920.87,
+   "start": 915.56,
+   "end": 921.15,
    "text": "Courtois did not even wave at it. That should be enough. I mean, that should really be enough.",
    "caption": "Courtois did not even wave at it. That should be enough. I mean, that should really be enough.",
    "basis": "opinion"
@@ -2368,8 +2634,8 @@
   {
    "id": "l186",
    "voice": "main",
-   "start": 921.22,
-   "end": 926.34,
+   "start": 921.5,
+   "end": 926.63,
    "text": "Mahrez, number twenty-six, in the seventy-third minute. Man City one, Real Madrid nil.",
    "caption": "Mahrez, number twenty-six, in the seventy-third minute. Man City one, Real Madrid nil.",
    "basis": "sourced"
@@ -2377,8 +2643,8 @@
   {
    "id": "l187",
    "voice": "second",
-   "start": 926.69,
-   "end": 935.66,
+   "start": 926.98,
+   "end": 935.95,
    "text": "He does not stop it, he does not look. The ball is still rolling away from him, and he hits it through the middle, so it never bends and it never drops.",
    "caption": "He does not stop it, he does not look. The ball is still rolling away from him, and he hits it through the middle, so it never bends and it never drops.",
    "basis": "opinion"
@@ -2386,92 +2652,95 @@
   {
    "id": "l188",
    "voice": "main",
-   "start": 936.01,
-   "end": 939.43,
-   "text": "And on aggregate it is Man City five, Real Madrid three.",
-   "caption": "And on aggregate it is Man City five, Real Madrid three.",
+   "start": 936.3,
+   "end": 939.21,
+   "text": "On aggregate, Man City five, Real Madrid three.",
+   "caption": "On aggregate, Man City five, Real Madrid three.",
    "basis": "sourced"
   },
   {
    "id": "l189",
    "voice": "main",
-   "start": 940.52,
-   "end": 945.82,
+   "start": 940.63,
+   "end": 945.92,
    "text": "Changes for Real Madrid. Modric goes off, and Camavinga is on. Asensio replaces Casemiro.",
    "caption": "Changes for Real Madrid. Modric goes off, and Camavinga is on. Asensio replaces Casemiro.",
    "basis": "sourced"
   },
   {
    "id": "l190",
-   "voice": "second",
-   "start": 949.95,
-   "end": 953.14,
-   "text": "Real Madrid are running out of time, and they know it.",
-   "caption": "Real Madrid are running out of time, and they know it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 948.85,
+   "end": 952.21,
+   "text": "Carvajal steps in front of Mahrez and takes it off him.",
+   "caption": "Carvajal steps in front of Mahrez and takes it off him.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Carvajal",
+   "team": "RMA"
   },
   {
    "id": "l191",
    "voice": "main",
-   "start": 953.44,
-   "end": 956.13,
-   "text": "Rodri calls for it early, and Dias listens.",
-   "caption": "Rodri calls for it early, and Dias listens.",
-   "basis": "simulated"
+   "start": 952.51,
+   "end": 956.27,
+   "text": "Asensio bends one round the corner, into the path of Vinicius.",
+   "caption": "Asensio bends one round the corner, into the path of Vinicius.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Asensio",
+   "team": "RMA"
   },
   {
    "id": "l192",
    "voice": "main",
-   "start": 956.43,
-   "end": 959.22,
-   "text": "Camavinga reads the pass before it is played.",
-   "caption": "Camavinga reads the pass before it is played.",
+   "start": 956.57,
+   "end": 959.71,
+   "text": "Cancelo throws himself across, and the ball is his.",
+   "caption": "Cancelo throws himself across, and the ball is his.",
    "basis": "simulated"
   },
   {
    "id": "l193",
    "voice": "second",
    "start": 961.65,
-   "end": 964.45,
-   "text": "Every clearance is worth a goal to Man City now.",
-   "caption": "Every clearance is worth a goal to Man City now.",
+   "end": 965.42,
+   "text": "Man City are counting seconds, Real Madrid are counting chances.",
+   "caption": "Man City are counting seconds, Real Madrid are counting chances.",
    "basis": "opinion"
   },
   {
    "id": "l194",
    "voice": "main",
-   "start": 965.95,
-   "end": 968.8,
-   "text": "Camavinga slips it down the side for Valverde.",
-   "caption": "Camavinga slips it down the side for Valverde.",
-   "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Camavinga",
-   "team": "RMA"
+   "start": 965.72,
+   "end": 969.09,
+   "text": "Asensio dwells on it a second too long. Silva does not.",
+   "caption": "Asensio dwells on it a second too long. Silva does not.",
+   "basis": "simulated"
   },
   {
    "id": "l195",
    "voice": "main",
-   "start": 969.1,
-   "end": 972.01,
-   "text": "Man City mop it up, and Zinchenko walks it out.",
-   "caption": "Man City mop it up, and Zinchenko walks it out.",
+   "start": 969.39,
+   "end": 973.43,
+   "text": "Foden and Mahrez go for the same ball, and neither of them gets it.",
+   "caption": "Foden and Mahrez go for the same ball, and neither of them gets it.",
    "basis": "simulated"
   },
   {
    "id": "l196",
    "voice": "second",
-   "start": 972.31,
-   "end": 976.54,
-   "text": "In the seat of Carlo Ancelotti, I would want one more man in the middle.",
-   "caption": "In the seat of Carlo Ancelotti, I would want one more man in the middle.",
+   "start": 976.06,
+   "end": 979.48,
+   "text": "Real Madrid need something special, and they need it soon.",
+   "caption": "Real Madrid need something special, and they need it soon.",
    "basis": "opinion"
   },
   {
    "id": "l197",
    "voice": "main",
-   "start": 980.82,
-   "end": 986.62,
+   "start": 981.1,
+   "end": 986.91,
    "text": "Benzema scored twice in the first match, and one of them was a penalty he chipped down the middle.",
    "caption": "Benzema scored twice in the first match, and one of them was a penalty he chipped down the middle.",
    "basis": "sourced"
@@ -2479,74 +2748,75 @@
   {
    "id": "l198",
    "voice": "main",
-   "start": 988.51,
-   "end": 992.05,
+   "start": 988.19,
+   "end": 991.73,
    "text": "A change for Man City. Jesus goes off, and Grealish is on.",
    "caption": "A change for Man City. Jesus goes off, and Grealish is on.",
    "basis": "sourced"
   },
   {
    "id": "l199",
-   "voice": "second",
-   "start": 994.21,
-   "end": 997.29,
-   "text": "Real Madrid need two. So they need one very quickly.",
-   "caption": "Real Madrid need two. So they need one very quickly.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 995.4,
+   "end": 998.87,
+   "text": "Two touches from Benzema, and he is facing the right way.",
+   "caption": "Two touches from Benzema, and he is facing the right way.",
+   "basis": "simulated"
   },
   {
    "id": "l200",
-   "voice": "second",
-   "start": 998.67,
-   "end": 1002.09,
-   "text": "Real Madrid need something special, and they need it soon.",
-   "caption": "Real Madrid need something special, and they need it soon.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 999.17,
+   "end": 1001.8,
+   "text": "It is one touch too many, and Dias has it.",
+   "caption": "It is one touch too many, and Dias has it.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l201",
-   "voice": "main",
-   "start": 1003.46,
-   "end": 1006.6,
-   "text": "Man City count their passes. Dias, Silva, Gundogan.",
-   "caption": "Man City count their passes. Dias, Silva, Gundogan.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1002.1,
+   "end": 1004.67,
+   "text": "Mendy is playing as a forward now. Why not?",
+   "caption": "Mendy is playing as a forward now. Why not?",
+   "basis": "opinion"
   },
   {
    "id": "l202",
    "voice": "main",
-   "start": 1006.9,
-   "end": 1009.12,
-   "text": "Nacho slides in and takes it clean.",
-   "caption": "Nacho slides in and takes it clean.",
+   "start": 1007.09,
+   "end": 1009.72,
+   "text": "Rodri plays it round the corner to Mahrez.",
+   "caption": "Rodri plays it round the corner to Mahrez.",
    "basis": "simulated",
-   "skill": "slide_tackle",
-   "player": "Nacho",
-   "team": "RMA"
+   "skill": "pass_outside",
+   "player": "Rodri",
+   "team": "MCI"
   },
   {
    "id": "l203",
-   "voice": "second",
-   "start": 1009.42,
-   "end": 1013.03,
-   "text": "Man City will keep it in the corner all night if you let them.",
-   "caption": "Man City will keep it in the corner all night if you let them.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1010.02,
+   "end": 1013.84,
+   "text": "That is gone. Grealish throws his arms up, he wanted it sooner.",
+   "caption": "That is gone. Grealish throws his arms up, he wanted it sooner.",
+   "basis": "simulated"
   },
   {
    "id": "l204",
    "voice": "second",
-   "start": 1014.89,
-   "end": 1019.23,
-   "text": "Zinchenko has his sleeves up. Nothing is going past him if he can help it.",
-   "caption": "Zinchenko has his sleeves up. Nothing is going past him if he can help it.",
+   "start": 1014.14,
+   "end": 1018.02,
+   "text": "The Man City fans are looking at their watches more than the pitch.",
+   "caption": "The Man City fans are looking at their watches more than the pitch.",
    "basis": "opinion"
   },
   {
    "id": "l205",
    "voice": "main",
-   "start": 1024.82,
-   "end": 1028.86,
+   "start": 1025.1,
+   "end": 1029.15,
    "text": "Eight minutes to go. City are two goals ahead over the two matches.",
    "caption": "Eight minutes to go. City are two goals ahead over the two matches.",
    "basis": "sourced"
@@ -2554,41 +2824,38 @@
   {
    "id": "l206",
    "voice": "main",
-   "start": 1031.25,
-   "end": 1035.06,
-   "text": "Asensio lets it run across him. Now he can see the whole pitch.",
-   "caption": "Asensio lets it run across him. Now he can see the whole pitch.",
+   "start": 1031.36,
+   "end": 1034.1,
+   "text": "Benzema stands Dias up, and thinks about it.",
+   "caption": "Benzema stands Dias up, and thinks about it.",
    "basis": "simulated"
   },
   {
    "id": "l207",
    "voice": "main",
-   "start": 1035.36,
-   "end": 1037.93,
-   "text": "Vinicius down the line now, at full pace.",
-   "caption": "Vinicius down the line now, at full pace.",
+   "start": 1034.4,
+   "end": 1037.14,
+   "text": "Up goes Dias, and it is his ball in the air.",
+   "caption": "Up goes Dias, and it is his ball in the air.",
    "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Vinicius",
-   "team": "RMA"
+   "skill": "header",
+   "player": "Dias",
+   "team": "MCI"
   },
   {
    "id": "l208",
-   "voice": "main",
-   "start": 1038.23,
-   "end": 1041.43,
-   "text": "Zinchenko goes up in the air for it, and gets there.",
-   "caption": "Zinchenko goes up in the air for it, and gets there.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Zinchenko",
-   "team": "MCI"
+   "voice": "second",
+   "start": 1037.44,
+   "end": 1041.5,
+   "text": "Dias has his sleeves up. Nothing is going past him if he can help it.",
+   "caption": "Dias has his sleeves up. Nothing is going past him if he can help it.",
+   "basis": "opinion"
   },
   {
    "id": "l209",
    "voice": "second",
-   "start": 1044.82,
-   "end": 1050.81,
+   "start": 1045.1,
+   "end": 1051.1,
    "text": "The penalty spot is twelve yards out, eleven metres. It sounds close, until it is you standing there.",
    "caption": "The penalty spot is twelve yards out, eleven metres. It sounds close, until it is you standing there.",
    "basis": "sourced",
@@ -2597,8 +2864,8 @@
   {
    "id": "l210",
    "voice": "main",
-   "start": 1052.63,
-   "end": 1055.25,
+   "start": 1052.1,
+   "end": 1054.73,
    "text": "Militao goes into the book. A yellow card.",
    "caption": "Militao goes into the book. A yellow card.",
    "basis": "sourced"
@@ -2606,8 +2873,8 @@
   {
    "id": "l211",
    "voice": "main",
-   "start": 1056.49,
-   "end": 1059.69,
+   "start": 1056.33,
+   "end": 1059.52,
    "text": "Man City make a change. Fernandinho replaces Mahrez.",
    "caption": "Man City make a change. Fernandinho replaces Mahrez.",
    "basis": "sourced"
@@ -2615,8 +2882,8 @@
   {
    "id": "l212",
    "voice": "main",
-   "start": 1062.35,
-   "end": 1064.47,
+   "start": 1062.64,
+   "end": 1064.75,
    "text": "Cancelo lets one go from far out!",
    "caption": "Cancelo lets one go from far out!",
    "basis": "sourced"
@@ -2624,8 +2891,8 @@
   {
    "id": "l213",
    "voice": "main",
-   "start": 1064.82,
-   "end": 1067.1,
+   "start": 1065.1,
+   "end": 1067.39,
    "text": "Courtois pushes it round the corner!",
    "caption": "Courtois pushes it round the corner!",
    "basis": "sourced"
@@ -2633,8 +2900,8 @@
   {
    "id": "l214",
    "voice": "main",
-   "start": 1069.68,
-   "end": 1074.47,
+   "start": 1069.97,
+   "end": 1074.75,
    "text": "Grealish goes round the keeper on the left, he slides it towards the empty goal!",
    "caption": "Grealish goes round the keeper on the left, he slides it towards the empty goal!",
    "basis": "sourced"
@@ -2642,8 +2909,8 @@
   {
    "id": "l215",
    "voice": "main",
-   "start": 1074.82,
-   "end": 1078.07,
+   "start": 1075.1,
+   "end": 1078.35,
    "text": "Off the line! Mendy has got a toe to it, on the line!",
    "caption": "Off the line! Mendy has got a toe to it, on the line!",
    "basis": "sourced"
@@ -2651,8 +2918,8 @@
   {
    "id": "l216",
    "voice": "second",
-   "start": 1078.42,
-   "end": 1084.01,
+   "start": 1078.7,
+   "end": 1084.3,
    "text": "That is the third goal. That was the third goal, and the plane was booked. Now it is only two.",
    "caption": "That is the third goal. That was the third goal, and the plane was booked. Now it is only two.",
    "basis": "opinion"
@@ -2660,8 +2927,8 @@
   {
    "id": "l217",
    "voice": "main",
-   "start": 1085.64,
-   "end": 1087.93,
+   "start": 1085.88,
+   "end": 1088.17,
    "text": "Grealish again, from the same place!",
    "caption": "Grealish again, from the same place!",
    "basis": "sourced"
@@ -2669,8 +2936,8 @@
   {
    "id": "l218",
    "voice": "main",
-   "start": 1088.28,
-   "end": 1093.29,
+   "start": 1088.52,
+   "end": 1093.53,
    "text": "Courtois! With the studs on the sole of his boot! He has kept it out with his studs!",
    "caption": "Courtois! With the studs on the sole of his boot! He has kept it out with his studs!",
    "basis": "sourced"
@@ -2678,8 +2945,8 @@
   {
    "id": "l219",
    "voice": "main",
-   "start": 1099.74,
-   "end": 1104.47,
+   "start": 1100.02,
+   "end": 1104.75,
    "text": "Camavinga dinks it to the far post. Benzema stretches, he hooks it back across!",
    "caption": "Camavinga dinks it to the far post. Benzema stretches, he hooks it back across!",
    "basis": "sourced"
@@ -2687,8 +2954,8 @@
   {
    "id": "l220",
    "voice": "main",
-   "start": 1105.22,
-   "end": 1108.35,
+   "start": 1105.5,
+   "end": 1108.64,
    "text": "Rodrygo! From two metres! One each! It is one each!",
    "caption": "Rodrygo! From two metres! One each! It is one each!",
    "basis": "sourced"
@@ -2696,8 +2963,8 @@
   {
    "id": "l221",
    "voice": "second",
-   "start": 1108.7,
-   "end": 1114.76,
+   "start": 1108.99,
+   "end": 1115.04,
    "text": "That is the first time all night that Madrid have hit the target. The ninetieth minute. The first time!",
    "caption": "That is the first time all night that Madrid have hit the target. The ninetieth minute. The first time!",
    "basis": "opinion"
@@ -2705,8 +2972,8 @@
   {
    "id": "l222",
    "voice": "main",
-   "start": 1115.11,
-   "end": 1119.21,
+   "start": 1115.39,
+   "end": 1119.5,
    "text": "Rodrygo, number twenty-one, in the ninetieth minute. It is one each.",
    "caption": "Rodrygo, number twenty-one, in the ninetieth minute. It is one each.",
    "basis": "sourced"
@@ -2714,8 +2981,8 @@
   {
    "id": "l223",
    "voice": "main",
-   "start": 1122.08,
-   "end": 1126.47,
+   "start": 1122.36,
+   "end": 1126.75,
    "text": "They kick off, they lose it, Carvajal crosses! Asensio gets a hair on it!",
    "caption": "They kick off, they lose it, Carvajal crosses! Asensio gets a hair on it!",
    "basis": "sourced"
@@ -2723,8 +2990,8 @@
   {
    "id": "l224",
    "voice": "main",
-   "start": 1127.22,
-   "end": 1132.34,
+   "start": 1127.5,
+   "end": 1132.63,
    "text": "Rodrygo! Again! With his head! Two one! It is level! It is level over the two matches!",
    "caption": "Rodrygo! Again! With his head! Two one! It is level! It is level over the two matches!",
    "basis": "sourced"
@@ -2732,8 +2999,8 @@
   {
    "id": "l225",
    "voice": "second",
-   "start": 1132.69,
-   "end": 1136.98,
+   "start": 1132.98,
+   "end": 1137.26,
    "text": "Ninety seconds! City had a foot on the plane to Paris ninety seconds ago!",
    "caption": "Ninety seconds! City had a foot on the plane to Paris ninety seconds ago!",
    "basis": "opinion"
@@ -2741,8 +3008,8 @@
   {
    "id": "l226",
    "voice": "main",
-   "start": 1137.33,
-   "end": 1143.36,
+   "start": 1137.61,
+   "end": 1143.65,
    "text": "Rodrygo, number twenty-one, in the ninetieth minute plus stoppage time. Man City one, Real Madrid two.",
    "caption": "Rodrygo, number twenty-one, in the ninetieth minute plus stoppage time. Man City one, Real Madrid two.",
    "basis": "sourced"
@@ -2750,8 +3017,8 @@
   {
    "id": "l227",
    "voice": "second",
-   "start": 1143.71,
-   "end": 1151.43,
+   "start": 1144.0,
+   "end": 1151.71,
    "text": "He is one of the smallest men in there. He goes up between two big ones, and because of the flick they are both already coming down.",
    "caption": "He is one of the smallest men in there. He goes up between two big ones, and because of the flick they are both already coming down.",
    "basis": "opinion"
@@ -2759,8 +3026,8 @@
   {
    "id": "l228",
    "voice": "main",
-   "start": 1151.78,
-   "end": 1153.38,
+   "start": 1152.06,
+   "end": 1153.66,
    "text": "On aggregate, five each.",
    "caption": "On aggregate, five each.",
    "basis": "sourced"
@@ -2768,8 +3035,8 @@
   {
    "id": "l229",
    "voice": "second",
-   "start": 1155.03,
-   "end": 1164.8,
+   "start": 1154.71,
+   "end": 1164.49,
    "text": "Can we go back to the goal from Rodrygo for a second? Look at him start. He starts before Benzema has even touched it. He believes in that pass more than Benzema does.",
    "caption": "Can we go back to the goal from Rodrygo for a second? Look at him start. He starts before Benzema has even touched it. He believes in that pass more than Benzema does.",
    "basis": "opinion"
@@ -2777,8 +3044,8 @@
   {
    "id": "l230",
    "voice": "main",
-   "start": 1167.27,
-   "end": 1170.47,
+   "start": 1167.56,
+   "end": 1170.75,
    "text": "And they want a third! Rodrygo, from the right side!",
    "caption": "And they want a third! Rodrygo, from the right side!",
    "basis": "sourced"
@@ -2786,8 +3053,8 @@
   {
    "id": "l231",
    "voice": "main",
-   "start": 1170.82,
-   "end": 1174.98,
+   "start": 1171.1,
+   "end": 1175.26,
    "text": "Ederson saves! He is the only man in dark blue who knows where he is!",
    "caption": "Ederson saves! He is the only man in dark blue who knows where he is!",
    "basis": "sourced"
@@ -2795,38 +3062,41 @@
   {
    "id": "l232",
    "voice": "main",
-   "start": 1178.64,
-   "end": 1181.72,
-   "text": "Silva is the free man, and Zinchenko has seen him.",
-   "caption": "Silva is the free man, and Zinchenko has seen him.",
-   "basis": "simulated"
+   "start": 1177.99,
+   "end": 1180.56,
+   "text": "Foden pins Mendy, and waits for the ball.",
+   "caption": "Foden pins Mendy, and waits for the ball.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Foden",
+   "team": "MCI"
   },
   {
    "id": "l233",
    "voice": "main",
-   "start": 1182.02,
-   "end": 1185.16,
-   "text": "Around the edge of the area now, Gundogan to Silva.",
-   "caption": "Around the edge of the area now, Gundogan to Silva.",
+   "start": 1180.86,
+   "end": 1184.17,
+   "text": "Too close to Mendy, and he does not need asking twice.",
+   "caption": "Too close to Mendy, and he does not need asking twice.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Gundogan",
-   "team": "MCI"
+   "skill": "first_touch",
+   "player": "Mendy",
+   "team": "RMA"
   },
   {
    "id": "l234",
-   "voice": "main",
-   "start": 1185.46,
-   "end": 1188.82,
-   "text": "Camavinga blocks the pass, and it spins away to nobody.",
-   "caption": "Camavinga blocks the pass, and it spins away to nobody.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1184.47,
+   "end": 1188.98,
+   "text": "Foden is making that defence turn round, and no defender likes to turn round.",
+   "caption": "Foden is making that defence turn round, and no defender likes to turn round.",
+   "basis": "opinion"
   },
   {
    "id": "l235",
    "voice": "main",
-   "start": 1190.58,
-   "end": 1192.47,
+   "start": 1190.86,
+   "end": 1192.75,
    "text": "Foden, off balance, for City!",
    "caption": "Foden, off balance, for City!",
    "basis": "sourced"
@@ -2834,380 +3104,17 @@
   {
    "id": "l236",
    "voice": "main",
-   "start": 1192.82,
-   "end": 1193.63,
+   "start": 1193.1,
+   "end": 1193.91,
    "text": "Just wide!",
    "caption": "Just wide!",
    "basis": "sourced"
   },
   {
    "id": "l237",
-   "voice": "second",
-   "start": 1196.73,
-   "end": 1199.93,
-   "text": "If somebody has a rabbit in his hat, this is the time.",
-   "caption": "If somebody has a rabbit in his hat, this is the time.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l238",
    "voice": "main",
-   "start": 1200.23,
-   "end": 1202.74,
-   "text": "Carvajal finds Asensio, between two men.",
-   "caption": "Carvajal finds Asensio, between two men.",
-   "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Asensio",
-   "team": "RMA"
-  },
-  {
-   "id": "l239",
-   "voice": "main",
-   "start": 1203.04,
-   "end": 1208.56,
-   "text": "The last pass is too strong, and Courtois has seen the best of that move from a long way off.",
-   "caption": "The last pass is too strong, and Courtois has seen the best of that move from a long way off.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l240",
-   "voice": "main",
-   "start": 1210.14,
-   "end": 1212.99,
-   "text": "A header from Cancelo, and it drops for Silva.",
-   "caption": "A header from Cancelo, and it drops for Silva.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Cancelo",
-   "team": "MCI"
-  },
-  {
-   "id": "l241",
-   "voice": "main",
-   "start": 1213.29,
-   "end": 1216.94,
-   "text": "Man City have it in the last third, and Grealish is calling.",
-   "caption": "Man City have it in the last third, and Grealish is calling.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Grealish",
-   "team": "MCI"
-  },
-  {
-   "id": "l242",
-   "voice": "main",
-   "start": 1217.24,
-   "end": 1220.21,
-   "text": "Well held up by Mendy, until his friends arrive.",
-   "caption": "Well held up by Mendy, until his friends arrive.",
-   "basis": "simulated",
-   "skill": "shield",
-   "player": "Mendy",
-   "team": "RMA"
-  },
-  {
-   "id": "l243",
-   "voice": "second",
-   "start": 1220.51,
-   "end": 1223.42,
-   "text": "Legs are heavy, and the pitch looks twice as big.",
-   "caption": "Legs are heavy, and the pitch looks twice as big.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l244",
-   "voice": "main",
-   "start": 1225.02,
-   "end": 1227.59,
-   "text": "Yellow card for Valverde, of Real Madrid.",
-   "caption": "Yellow card for Valverde, of Real Madrid.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l245",
-   "voice": "main",
-   "start": 1235.12,
-   "end": 1239.39,
-   "text": "The whistle goes. Ninety minutes are up. Man City one, Real Madrid two.",
-   "caption": "The whistle goes. Ninety minutes are up. Man City one, Real Madrid two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l246",
-   "voice": "main",
-   "start": 1239.74,
-   "end": 1243.9,
-   "text": "Over the two matches it is five each. So we play thirty minutes more.",
-   "caption": "Over the two matches it is five each. So we play thirty minutes more.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l247",
-   "voice": "second",
-   "start": 1244.25,
-   "end": 1249.79,
-   "text": "The City players sit on the grass. The Madrid players are standing. That tells you everything.",
-   "caption": "The City players sit on the grass. The Madrid players are standing. That tells you everything.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l248",
-   "voice": "main",
-   "start": 1253.54,
-   "end": 1257.07,
-   "text": "Gundogan dwells on it a second too long. Asensio does not.",
-   "caption": "Gundogan dwells on it a second too long. Asensio does not.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l249",
-   "voice": "main",
-   "start": 1257.37,
-   "end": 1260.28,
-   "text": "Benzema drifts inside and nobody goes with him.",
-   "caption": "Benzema drifts inside and nobody goes with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l250",
-   "voice": "main",
-   "start": 1260.58,
-   "end": 1263.66,
-   "text": "And Laporte says no thanks, and thumps it upfield.",
-   "caption": "And Laporte says no thanks, and thumps it upfield.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l251",
-   "voice": "main",
-   "start": 1268.24,
-   "end": 1271.09,
-   "text": "Benzema turns and shoots from outside the box!",
-   "caption": "Benzema turns and shoots from outside the box!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l252",
-   "voice": "main",
-   "start": 1271.44,
-   "end": 1273.1,
-   "text": "Ederson holds it up high.",
-   "caption": "Ederson holds it up high.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l253",
-   "voice": "main",
-   "start": 1276.87,
-   "end": 1281.09,
-   "text": "Rodrygo pulls it back, Benzema gets there first, and Dias catches him!",
-   "caption": "Rodrygo pulls it back, Benzema gets there first, and Dias catches him!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l254",
-   "voice": "main",
-   "start": 1281.84,
-   "end": 1284.98,
-   "text": "Penalty to Real Madrid! There is no doubt about it!",
-   "caption": "Penalty to Real Madrid! There is no doubt about it!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l255",
-   "voice": "second",
-   "start": 1285.33,
-   "end": 1291.33,
-   "text": "I looked at Guardiola just now. He is not angry. He looks like a man who has lost his keys in the sea.",
-   "caption": "I looked at Guardiola just now. He is not angry. He looks like a man who has lost his keys in the sea.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l256",
-   "voice": "main",
-   "start": 1295.63,
-   "end": 1301.09,
-   "text": "Benzema. He has fourteen goals in this competition this season. This would be the fifteenth.",
-   "caption": "Benzema. He has fourteen goals in this competition this season. This would be the fifteenth.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l257",
-   "voice": "main",
-   "start": 1301.84,
-   "end": 1306.97,
-   "text": "He scores! Three one! Real Madrid lead! They lead for the first time in the whole tie!",
-   "caption": "He scores! Three one! Real Madrid lead! They lead for the first time in the whole tie!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l258",
-   "voice": "second",
-   "start": 1307.32,
-   "end": 1313.37,
-   "text": "Last week he chipped his penalty down the middle. Tonight he puts it in the corner. Good luck guessing.",
-   "caption": "Last week he chipped his penalty down the middle. Tonight he puts it in the corner. Good luck guessing.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l259",
-   "voice": "main",
-   "start": 1313.72,
-   "end": 1318.62,
-   "text": "Benzema, number nine, in the ninety-fifth minute. Man City one, Real Madrid three.",
-   "caption": "Benzema, number nine, in the ninety-fifth minute. Man City one, Real Madrid three.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l260",
-   "voice": "second",
-   "start": 1318.97,
-   "end": 1324.96,
-   "text": "No hurry, no hop. Short steps, eyes on the goalkeeper, and then he places it like a letter in a box.",
-   "caption": "No hurry, no hop. Short steps, eyes on the goalkeeper, and then he places it like a letter in a box.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l261",
-   "voice": "main",
-   "start": 1325.31,
-   "end": 1328.62,
-   "text": "And on aggregate it is Real Madrid six, Man City five.",
-   "caption": "And on aggregate it is Real Madrid six, Man City five.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l262",
-   "voice": "main",
-   "start": 1329.63,
-   "end": 1332.54,
-   "text": "Zinchenko squares it to Fernandinho. Left foot!",
-   "caption": "Zinchenko squares it to Fernandinho. Left foot!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l263",
-   "voice": "main",
-   "start": 1332.89,
-   "end": 1336.14,
-   "text": "Too high. That one is for the people behind the goal.",
-   "caption": "Too high. That one is for the people behind the goal.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l264",
-   "voice": "second",
-   "start": 1336.49,
-   "end": 1339.29,
-   "text": "He rushed it. He had more time than he thought.",
-   "caption": "He rushed it. He had more time than he thought.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l265",
-   "voice": "main",
-   "start": 1341.02,
-   "end": 1344.61,
-   "text": "Now it is City who need one. One goal, and it is penalties.",
-   "caption": "Now it is City who need one. One goal, and it is penalties.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l266",
-   "voice": "main",
-   "start": 1346.1,
-   "end": 1350.08,
-   "text": "The board goes up for Man City. On comes Sterling. Off goes Rodri.",
-   "caption": "The board goes up for Man City. On comes Sterling. Off goes Rodri.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l267",
-   "voice": "second",
-   "start": 1353.36,
-   "end": 1358.28,
-   "text": "Real Madrid are defending in one half of the pitch, and they look comfortable there.",
-   "caption": "Real Madrid are defending in one half of the pitch, and they look comfortable there.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l268",
-   "voice": "main",
-   "start": 1361.64,
-   "end": 1365.12,
-   "text": "The referee has seen enough. Sterling gets a yellow card.",
-   "caption": "The referee has seen enough. Sterling gets a yellow card.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l269",
-   "voice": "main",
-   "start": 1367.83,
-   "end": 1370.45,
-   "text": "And Man City are three against three here.",
-   "caption": "And Man City are three against three here.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l270",
-   "voice": "main",
-   "start": 1370.75,
-   "end": 1373.49,
-   "text": "Mendy blocks the road, and Man City go home.",
-   "caption": "Mendy blocks the road, and Man City go home.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l271",
-   "voice": "second",
-   "start": 1373.79,
-   "end": 1376.59,
-   "text": "Zinchenko is playing as a forward now. Why not?",
-   "caption": "Zinchenko is playing as a forward now. Why not?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l272",
-   "voice": "main",
-   "start": 1381.44,
-   "end": 1386.22,
-   "text": "The final is in Paris, at the end of the month, and Liverpool are already there.",
-   "caption": "The final is in Paris, at the end of the month, and Liverpool are already there.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l273",
-   "voice": "main",
-   "start": 1391.74,
-   "end": 1395.5,
-   "text": "A change for Real Madrid. On comes Ceballos. Off goes Benzema.",
-   "caption": "A change for Real Madrid. On comes Ceballos. Off goes Benzema.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l274",
-   "voice": "second",
-   "start": 1398.38,
-   "end": 1402.32,
-   "text": "Camavinga saw it. Good players see it. The very good ones play it.",
-   "caption": "Camavinga saw it. Good players see it. The very good ones play it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l275",
-   "voice": "main",
-   "start": 1404.05,
-   "end": 1405.77,
-   "text": "Rodrygo slows it all down.",
-   "caption": "Rodrygo slows it all down.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l276",
-   "voice": "main",
-   "start": 1406.07,
-   "end": 1409.83,
+   "start": 1196.89,
+   "end": 1200.65,
    "text": "Valverde wants it in behind. Rodrygo gives it to him in front.",
    "caption": "Valverde wants it in behind. Rodrygo gives it to him in front.",
    "basis": "simulated",
@@ -3216,435 +3123,780 @@
    "team": "RMA"
   },
   {
-   "id": "l277",
+   "id": "l238",
    "voice": "main",
-   "start": 1410.13,
-   "end": 1412.81,
-   "text": "Cancelo is strong, and he shepherds it out.",
-   "caption": "Cancelo is strong, and he shepherds it out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l278",
-   "voice": "second",
-   "start": 1413.11,
-   "end": 1416.25,
-   "text": "Carvajal has a lovely left foot, or a very lucky one.",
-   "caption": "Carvajal has a lovely left foot, or a very lucky one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l279",
-   "voice": "main",
-   "start": 1418.52,
-   "end": 1421.09,
-   "text": "Cancelo hangs it up, Foden heads it down!",
-   "caption": "Cancelo hangs it up, Foden heads it down!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l280",
-   "voice": "main",
-   "start": 1421.44,
-   "end": 1424.41,
-   "text": "Courtois claws it out! It drops for Fernandinho!",
-   "caption": "Courtois claws it out! It drops for Fernandinho!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l281",
-   "voice": "main",
-   "start": 1425.61,
-   "end": 1429.32,
-   "text": "Wide! Fernandinho, from three metres, and he has put it wide!",
-   "caption": "Wide! Fernandinho, from three metres, and he has put it wide!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l282",
-   "voice": "second",
-   "start": 1429.67,
-   "end": 1433.38,
-   "text": "He is thirty-seven today. That is not the present he asked for.",
-   "caption": "He is thirty-seven today. That is not the present he asked for.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l283",
-   "voice": "main",
-   "start": 1434.35,
-   "end": 1438.62,
-   "text": "Fifteen minutes gone, fifteen to come. Man City one, Real Madrid three.",
-   "caption": "Fifteen minutes gone, fifteen to come. Man City one, Real Madrid three.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l284",
-   "voice": "main",
-   "start": 1441.73,
-   "end": 1445.77,
-   "text": "Gundogan is in the hole between the lines, and here comes the ball.",
-   "caption": "Gundogan is in the hole between the lines, and here comes the ball.",
+   "start": 1200.95,
+   "end": 1204.03,
+   "text": "It drops to Dias, and he puts his foot through it.",
+   "caption": "It drops to Dias, and he puts his foot through it.",
    "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Gundogan",
+   "skill": "clearance",
+   "player": "Dias",
    "team": "MCI"
   },
   {
-   "id": "l285",
-   "voice": "main",
-   "start": 1446.07,
-   "end": 1449.21,
-   "text": "Sterling switches it, all the way across the pitch.",
-   "caption": "Sterling switches it, all the way across the pitch.",
-   "basis": "simulated",
-   "skill": "pass_long",
-   "player": "Sterling",
-   "team": "MCI"
-  },
-  {
-   "id": "l286",
-   "voice": "main",
-   "start": 1449.51,
-   "end": 1453.21,
-   "text": "Carvajal covers the run, Rodrygo takes the ball. Nicely done.",
-   "caption": "Carvajal covers the run, Rodrygo takes the ball. Nicely done.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l287",
+   "id": "l239",
    "voice": "second",
-   "start": 1453.51,
-   "end": 1456.2,
-   "text": "Laporte is a good size for this kind of match.",
-   "caption": "Laporte is a good size for this kind of match.",
+   "start": 1204.33,
+   "end": 1208.1,
+   "text": "Benzema is asking questions. Dias does not have all the answers.",
+   "caption": "Benzema is asking questions. Dias does not have all the answers.",
    "basis": "opinion"
   },
   {
-   "id": "l288",
+   "id": "l240",
    "voice": "main",
-   "start": 1458.48,
-   "end": 1462.18,
-   "text": "Silva and Camavinga both go, and Camavinga comes out with it.",
-   "caption": "Silva and Camavinga both go, and Camavinga comes out with it.",
+   "start": 1209.49,
+   "end": 1212.29,
+   "text": "Cancelo, a few steps forward, and a few more.",
+   "caption": "Cancelo, a few steps forward, and a few more.",
    "basis": "simulated"
   },
   {
-   "id": "l289",
+   "id": "l241",
    "voice": "main",
-   "start": 1462.48,
-   "end": 1465.85,
-   "text": "Ceballos slows down, slows down, and then changes pace.",
-   "caption": "Ceballos slows down, slows down, and then changes pace.",
+   "start": 1212.59,
+   "end": 1215.1,
+   "text": "Fernandinho waits for Rodri to catch up.",
+   "caption": "Fernandinho waits for Rodri to catch up.",
    "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Ceballos",
+   "skill": "scan",
+   "player": "Fernandinho",
+   "team": "MCI"
+  },
+  {
+   "id": "l242",
+   "voice": "main",
+   "start": 1215.4,
+   "end": 1218.42,
+   "text": "Smothered. Camavinga and Nacho, one on each side.",
+   "caption": "Smothered. Camavinga and Nacho, one on each side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l243",
+   "voice": "main",
+   "start": 1225.3,
+   "end": 1227.87,
+   "text": "Yellow card for Valverde, of Real Madrid.",
+   "caption": "Yellow card for Valverde, of Real Madrid.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l244",
+   "voice": "main",
+   "start": 1235.4,
+   "end": 1239.67,
+   "text": "The whistle goes. Ninety minutes are up. Man City one, Real Madrid two.",
+   "caption": "The whistle goes. Ninety minutes are up. Man City one, Real Madrid two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l245",
+   "voice": "main",
+   "start": 1240.02,
+   "end": 1244.18,
+   "text": "Over the two matches it is five each. So we play thirty minutes more.",
+   "caption": "Over the two matches it is five each. So we play thirty minutes more.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l246",
+   "voice": "second",
+   "start": 1244.53,
+   "end": 1250.08,
+   "text": "The City players sit on the grass. The Madrid players are standing. That tells you everything.",
+   "caption": "The City players sit on the grass. The Madrid players are standing. That tells you everything.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l247",
+   "voice": "second",
+   "start": 1253.81,
+   "end": 1257.69,
+   "text": "Man City win it, and they are gone. That is how quickly it turns.",
+   "caption": "Man City win it, and they are gone. That is how quickly it turns.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l248",
+   "voice": "second",
+   "start": 1260.02,
+   "end": 1263.96,
+   "text": "Vinicius and Valverde understand each other. You cannot coach that.",
+   "caption": "Vinicius and Valverde understand each other. You cannot coach that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l249",
+   "voice": "main",
+   "start": 1268.52,
+   "end": 1271.37,
+   "text": "Benzema turns and shoots from outside the box!",
+   "caption": "Benzema turns and shoots from outside the box!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l250",
+   "voice": "main",
+   "start": 1271.72,
+   "end": 1273.38,
+   "text": "Ederson holds it up high.",
+   "caption": "Ederson holds it up high.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l251",
+   "voice": "main",
+   "start": 1277.16,
+   "end": 1281.37,
+   "text": "Rodrygo pulls it back, Benzema gets there first, and Dias catches him!",
+   "caption": "Rodrygo pulls it back, Benzema gets there first, and Dias catches him!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l252",
+   "voice": "main",
+   "start": 1282.12,
+   "end": 1285.26,
+   "text": "Penalty to Real Madrid! There is no doubt about it!",
+   "caption": "Penalty to Real Madrid! There is no doubt about it!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l253",
+   "voice": "second",
+   "start": 1285.61,
+   "end": 1291.61,
+   "text": "I looked at Guardiola just now. He is not angry. He looks like a man who has lost his keys in the sea.",
+   "caption": "I looked at Guardiola just now. He is not angry. He looks like a man who has lost his keys in the sea.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l254",
+   "voice": "main",
+   "start": 1295.91,
+   "end": 1301.38,
+   "text": "Benzema. He has fourteen goals in this competition this season. This would be the fifteenth.",
+   "caption": "Benzema. He has fourteen goals in this competition this season. This would be the fifteenth.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l255",
+   "voice": "main",
+   "start": 1302.12,
+   "end": 1307.25,
+   "text": "He scores! Three one! Real Madrid lead! They lead for the first time in the whole tie!",
+   "caption": "He scores! Three one! Real Madrid lead! They lead for the first time in the whole tie!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l256",
+   "voice": "second",
+   "start": 1307.6,
+   "end": 1313.66,
+   "text": "Last week he chipped his penalty down the middle. Tonight he puts it in the corner. Good luck guessing.",
+   "caption": "Last week he chipped his penalty down the middle. Tonight he puts it in the corner. Good luck guessing.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l257",
+   "voice": "main",
+   "start": 1314.01,
+   "end": 1318.9,
+   "text": "Benzema, number nine, in the ninety-fifth minute. Man City one, Real Madrid three.",
+   "caption": "Benzema, number nine, in the ninety-fifth minute. Man City one, Real Madrid three.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l258",
+   "voice": "second",
+   "start": 1319.25,
+   "end": 1325.25,
+   "text": "No hurry, no hop. Short steps, eyes on the goalkeeper, and then he places it like a letter in a box.",
+   "caption": "No hurry, no hop. Short steps, eyes on the goalkeeper, and then he places it like a letter in a box.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l259",
+   "voice": "main",
+   "start": 1325.6,
+   "end": 1328.91,
+   "text": "And on aggregate it is Real Madrid six, Man City five.",
+   "caption": "And on aggregate it is Real Madrid six, Man City five.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l260",
+   "voice": "main",
+   "start": 1330.09,
+   "end": 1333.0,
+   "text": "Zinchenko squares it to Fernandinho. Left foot!",
+   "caption": "Zinchenko squares it to Fernandinho. Left foot!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l261",
+   "voice": "main",
+   "start": 1333.35,
+   "end": 1336.6,
+   "text": "Too high. That one is for the people behind the goal.",
+   "caption": "Too high. That one is for the people behind the goal.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l262",
+   "voice": "second",
+   "start": 1336.95,
+   "end": 1339.75,
+   "text": "He rushed it. He had more time than he thought.",
+   "caption": "He rushed it. He had more time than he thought.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l263",
+   "voice": "main",
+   "start": 1341.08,
+   "end": 1344.67,
+   "text": "Now it is City who need one. One goal, and it is penalties.",
+   "caption": "Now it is City who need one. One goal, and it is penalties.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l264",
+   "voice": "main",
+   "start": 1345.78,
+   "end": 1349.77,
+   "text": "The board goes up for Man City. On comes Sterling. Off goes Rodri.",
+   "caption": "The board goes up for Man City. On comes Sterling. Off goes Rodri.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l265",
+   "voice": "second",
+   "start": 1352.99,
+   "end": 1357.39,
+   "text": "Gundogan has a small job tonight. Follow Asensio. That is all. Good luck.",
+   "caption": "Gundogan has a small job tonight. Follow Asensio. That is all. Good luck.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l266",
+   "voice": "main",
+   "start": 1361.92,
+   "end": 1365.4,
+   "text": "The referee has seen enough. Sterling gets a yellow card.",
+   "caption": "The referee has seen enough. Sterling gets a yellow card.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l267",
+   "voice": "main",
+   "start": 1368.71,
+   "end": 1371.39,
+   "text": "Camavinga comes all the way back to get it.",
+   "caption": "Camavinga comes all the way back to get it.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Camavinga",
    "team": "RMA"
   },
   {
-   "id": "l290",
+   "id": "l268",
    "voice": "main",
-   "start": 1466.15,
-   "end": 1467.69,
-   "text": "Silva picks his pocket.",
-   "caption": "Silva picks his pocket.",
+   "start": 1371.69,
+   "end": 1374.03,
+   "text": "Valverde holds it up, waits for help.",
+   "caption": "Valverde holds it up, waits for help.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Silva",
-   "team": "MCI"
-  },
-  {
-   "id": "l291",
-   "voice": "main",
-   "start": 1469.27,
-   "end": 1476.16,
-   "text": "Look who is out there for Madrid. No Benzema, no Kroos, no Modric, no Casemiro. The young ones have to bring it home.",
-   "caption": "Look who is out there for Madrid. No Benzema, no Kroos, no Modric, no Casemiro. The young ones have to bring it home.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l292",
-   "voice": "second",
-   "start": 1480.08,
-   "end": 1483.33,
-   "text": "Gundogan has been the quickest thinker out there so far.",
-   "caption": "Gundogan has been the quickest thinker out there so far.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l293",
-   "voice": "second",
-   "start": 1486.02,
-   "end": 1488.94,
-   "text": "Man City have stopped passing and started praying.",
-   "caption": "Man City have stopped passing and started praying.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l294",
-   "voice": "main",
-   "start": 1491.3,
-   "end": 1494.55,
-   "text": "Man City have numbers back, and Dias starts them off.",
-   "caption": "Man City have numbers back, and Dias starts them off.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l295",
-   "voice": "main",
-   "start": 1494.85,
-   "end": 1498.45,
-   "text": "Nice idea. Grealish lets it run through his legs for Foden.",
-   "caption": "Nice idea. Grealish lets it run through his legs for Foden.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l296",
-   "voice": "main",
-   "start": 1498.75,
-   "end": 1501.6,
-   "text": "That is where Grealish wanted it a second ago.",
-   "caption": "That is where Grealish wanted it a second ago.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l297",
-   "voice": "main",
-   "start": 1503.29,
-   "end": 1506.14,
-   "text": "Ceballos is on his toes, waiting for this one.",
-   "caption": "Ceballos is on his toes, waiting for this one.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l298",
-   "voice": "main",
-   "start": 1506.44,
-   "end": 1509.35,
-   "text": "Up goes Laporte, and it is his ball in the air.",
-   "caption": "Up goes Laporte, and it is his ball in the air.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Laporte",
-   "team": "MCI"
-  },
-  {
-   "id": "l299",
-   "voice": "second",
-   "start": 1509.65,
-   "end": 1513.25,
-   "text": "Leave Asensio alone for one second and he will find something.",
-   "caption": "Leave Asensio alone for one second and he will find something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l300",
-   "voice": "main",
-   "start": 1519.47,
-   "end": 1523.01,
-   "text": "The referee has seen enough. Zinchenko gets a yellow card.",
-   "caption": "The referee has seen enough. Zinchenko gets a yellow card.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l301",
-   "voice": "main",
-   "start": 1525.43,
-   "end": 1527.83,
-   "text": "Grealish beats Militao on the outside.",
-   "caption": "Grealish beats Militao on the outside.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l302",
-   "voice": "main",
-   "start": 1528.13,
-   "end": 1530.59,
-   "text": "Militao is not a man to get past twice.",
-   "caption": "Militao is not a man to get past twice.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l303",
-   "voice": "second",
-   "start": 1530.89,
-   "end": 1534.77,
-   "text": "Look at the shape of Real Madrid. Two lines, very close together.",
-   "caption": "Look at the shape of Real Madrid. Two lines, very close together.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l304",
-   "voice": "main",
-   "start": 1539.57,
-   "end": 1546.17,
-   "text": "Real Madrid make more than one change. On comes Vazquez. Off goes Vinicius. Militao goes off, and Vallejo is on.",
-   "caption": "Real Madrid make more than one change. On comes Vazquez. Off goes Vinicius. Militao goes off, and Vallejo is on.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l305",
-   "voice": "second",
-   "start": 1549.81,
-   "end": 1553.01,
-   "text": "There is a pass on there, and Asensio has not seen it.",
-   "caption": "There is a pass on there, and Asensio has not seen it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l306",
-   "voice": "main",
-   "start": 1555.92,
-   "end": 1558.09,
-   "text": "Courtois rolls it out to Carvajal.",
-   "caption": "Courtois rolls it out to Carvajal.",
-   "basis": "simulated",
-   "skill": "gk_roll",
-   "player": "Courtois",
+   "skill": "shield",
+   "player": "Valverde",
    "team": "RMA"
   },
   {
-   "id": "l307",
+   "id": "l269",
    "voice": "main",
-   "start": 1558.39,
-   "end": 1562.1,
-   "text": "Zinchenko makes himself big, and Real Madrid have to go back.",
-   "caption": "Zinchenko makes himself big, and Real Madrid have to go back.",
+   "start": 1374.33,
+   "end": 1377.41,
+   "text": "And that is the end of that. Cancelo, up and away.",
+   "caption": "And that is the end of that. Cancelo, up and away.",
    "basis": "simulated"
   },
   {
-   "id": "l308",
+   "id": "l270",
+   "voice": "main",
+   "start": 1381.72,
+   "end": 1386.51,
+   "text": "The final is in Paris, at the end of the month, and Liverpool are already there.",
+   "caption": "The final is in Paris, at the end of the month, and Liverpool are already there.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l271",
+   "voice": "main",
+   "start": 1392.02,
+   "end": 1395.79,
+   "text": "A change for Real Madrid. On comes Ceballos. Off goes Benzema.",
+   "caption": "A change for Real Madrid. On comes Ceballos. Off goes Benzema.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l272",
+   "voice": "main",
+   "start": 1399.42,
+   "end": 1403.13,
+   "text": "Back it goes to Ederson, and he starts the whole thing again.",
+   "caption": "Back it goes to Ederson, and he starts the whole thing again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l273",
+   "voice": "main",
+   "start": 1403.43,
+   "end": 1406.74,
+   "text": "It fizzles out, and Man City have to come back for it.",
+   "caption": "It fizzles out, and Man City have to come back for it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l274",
    "voice": "second",
-   "start": 1562.4,
-   "end": 1567.25,
-   "text": "Zinchenko has Valverde in his pocket for the moment. Pockets have holes, mind you.",
-   "caption": "Zinchenko has Valverde in his pocket for the moment. Pockets have holes, mind you.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l309",
-   "voice": "main",
-   "start": 1569.14,
-   "end": 1571.71,
-   "text": "Dias takes a touch and has a look around.",
-   "caption": "Dias takes a touch and has a look around.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l310",
-   "voice": "main",
-   "start": 1572.01,
-   "end": 1575.21,
-   "text": "And there is Foden, number forty-seven, on the move.",
-   "caption": "And there is Foden, number forty-seven, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l311",
-   "voice": "main",
-   "start": 1575.51,
-   "end": 1578.53,
-   "text": "Mendy gets his body in the way, and that is that.",
-   "caption": "Mendy gets his body in the way, and that is that.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l312",
-   "voice": "second",
-   "start": 1578.83,
-   "end": 1583.97,
+   "start": 1407.04,
+   "end": 1412.18,
    "text": "They are going to have to go round Real Madrid, because they are not going through them.",
    "caption": "They are going to have to go round Real Madrid, because they are not going through them.",
    "basis": "opinion"
   },
   {
-   "id": "l313",
+   "id": "l275",
    "voice": "main",
-   "start": 1589.57,
-   "end": 1591.23,
+   "start": 1418.81,
+   "end": 1421.38,
+   "text": "Cancelo hangs it up, Foden heads it down!",
+   "caption": "Cancelo hangs it up, Foden heads it down!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l276",
+   "voice": "main",
+   "start": 1421.72,
+   "end": 1424.69,
+   "text": "Courtois claws it out! It drops for Fernandinho!",
+   "caption": "Courtois claws it out! It drops for Fernandinho!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l277",
+   "voice": "main",
+   "start": 1425.78,
+   "end": 1429.49,
+   "text": "Wide! Fernandinho, from three metres, and he has put it wide!",
+   "caption": "Wide! Fernandinho, from three metres, and he has put it wide!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l278",
+   "voice": "second",
+   "start": 1429.84,
+   "end": 1433.55,
+   "text": "He is thirty-seven today. That is not the present he asked for.",
+   "caption": "He is thirty-seven today. That is not the present he asked for.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l279",
+   "voice": "main",
+   "start": 1434.94,
+   "end": 1439.21,
+   "text": "Fifteen minutes gone, fifteen to come. Man City one, Real Madrid three.",
+   "caption": "Fifteen minutes gone, fifteen to come. Man City one, Real Madrid three.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l280",
+   "voice": "main",
+   "start": 1442.4,
+   "end": 1446.62,
+   "text": "Ceballos leaves it for Valverde. They did not even look at each other.",
+   "caption": "Ceballos leaves it for Valverde. They did not even look at each other.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l281",
+   "voice": "main",
+   "start": 1446.92,
+   "end": 1451.53,
+   "text": "Ceballos is on his own in there, and three Man City shirts come away with it.",
+   "caption": "Ceballos is on his own in there, and three Man City shirts come away with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l282",
+   "voice": "second",
+   "start": 1451.83,
+   "end": 1455.6,
+   "text": "Real Madrid will keep it in the corner all night if you let them.",
+   "caption": "Real Madrid will keep it in the corner all night if you let them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l283",
+   "voice": "main",
+   "start": 1457.8,
+   "end": 1461.05,
+   "text": "Silva opens his body, and there is Grealish in acres.",
+   "caption": "Silva opens his body, and there is Grealish in acres.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l284",
+   "voice": "main",
+   "start": 1461.35,
+   "end": 1464.6,
+   "text": "Grealish looks up, and there is nobody in the middle.",
+   "caption": "Grealish looks up, and there is nobody in the middle.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Grealish",
+   "team": "MCI"
+  },
+  {
+   "id": "l285",
+   "voice": "second",
+   "start": 1464.9,
+   "end": 1469.19,
+   "text": "There, see that? Asensio lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Asensio lets him have the ball and takes away the pass.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l286",
+   "voice": "main",
+   "start": 1469.86,
+   "end": 1476.75,
+   "text": "Look who is out there for Madrid. No Benzema, no Kroos, no Modric, no Casemiro. The young ones have to bring it home.",
+   "caption": "Look who is out there for Madrid. No Benzema, no Kroos, no Modric, no Casemiro. The young ones have to bring it home.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l287",
+   "voice": "main",
+   "start": 1480.24,
+   "end": 1483.6,
+   "text": "Courtois sweeps it up with his feet, and finds Militao.",
+   "caption": "Courtois sweeps it up with his feet, and finds Militao.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Courtois",
+   "team": "RMA"
+  },
+  {
+   "id": "l288",
+   "voice": "main",
+   "start": 1483.9,
+   "end": 1487.95,
+   "text": "Laporte stays on his feet, waits for it, and then puts his foot in.",
+   "caption": "Laporte stays on his feet, waits for it, and then puts his foot in.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Laporte",
+   "team": "MCI"
+  },
+  {
+   "id": "l289",
+   "voice": "second",
+   "start": 1488.25,
+   "end": 1491.28,
+   "text": "If you let Asensio turn, you are running backwards.",
+   "caption": "If you let Asensio turn, you are running backwards.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l290",
+   "voice": "second",
+   "start": 1492.87,
+   "end": 1497.67,
+   "text": "Look how early Gundogan turns his head. He has the picture before he has the ball.",
+   "caption": "Look how early Gundogan turns his head. He has the picture before he has the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l291",
+   "voice": "main",
+   "start": 1497.97,
+   "end": 1500.2,
+   "text": "Laporte plays it short to Sterling.",
+   "caption": "Laporte plays it short to Sterling.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Laporte",
+   "team": "MCI"
+  },
+  {
+   "id": "l292",
+   "voice": "main",
+   "start": 1500.5,
+   "end": 1503.92,
+   "text": "Real Madrid have it now, and Asensio is asking for calm.",
+   "caption": "Real Madrid have it now, and Asensio is asking for calm.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Asensio",
+   "team": "RMA"
+  },
+  {
+   "id": "l293",
+   "voice": "main",
+   "start": 1506.4,
+   "end": 1509.48,
+   "text": "A throw-in to Real Madrid, taken quickly by Mendy.",
+   "caption": "A throw-in to Real Madrid, taken quickly by Mendy.",
+   "basis": "simulated",
+   "skill": "throw_in",
+   "player": "Mendy",
+   "team": "RMA"
+  },
+  {
+   "id": "l294",
+   "voice": "main",
+   "start": 1509.78,
+   "end": 1513.31,
+   "text": "Vinicius skips inside, and three of them come to meet him.",
+   "caption": "Vinicius skips inside, and three of them come to meet him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l295",
+   "voice": "main",
+   "start": 1513.61,
+   "end": 1515.95,
+   "text": "Dias gets up early, and gets it away.",
+   "caption": "Dias gets up early, and gets it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l296",
+   "voice": "main",
+   "start": 1520.06,
+   "end": 1523.6,
+   "text": "The referee has seen enough. Zinchenko gets a yellow card.",
+   "caption": "The referee has seen enough. Zinchenko gets a yellow card.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l297",
+   "voice": "main",
+   "start": 1525.91,
+   "end": 1528.65,
+   "text": "Fernandinho checks back onto his other foot.",
+   "caption": "Fernandinho checks back onto his other foot.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l298",
+   "voice": "main",
+   "start": 1528.95,
+   "end": 1533.85,
+   "text": "Fernandinho slips just as he goes to cross it, and Real Madrid are out of trouble.",
+   "caption": "Fernandinho slips just as he goes to cross it, and Real Madrid are out of trouble.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l299",
+   "voice": "second",
+   "start": 1534.15,
+   "end": 1538.37,
+   "text": "Gundogan plays with both feet, so you never know which way he will turn.",
+   "caption": "Gundogan plays with both feet, so you never know which way he will turn.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l300",
+   "voice": "main",
+   "start": 1540.16,
+   "end": 1546.76,
+   "text": "Real Madrid make more than one change. On comes Vazquez. Off goes Vinicius. Militao goes off, and Vallejo is on.",
+   "caption": "Real Madrid make more than one change. On comes Vazquez. Off goes Vinicius. Militao goes off, and Vallejo is on.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l301",
+   "voice": "second",
+   "start": 1550.65,
+   "end": 1555.39,
+   "text": "Watch how Vazquez uses his body. Dias can see the ball, but he cannot get to it.",
+   "caption": "Watch how Vazquez uses his body. Dias can see the ball, but he cannot get to it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l302",
+   "voice": "second",
+   "start": 1557.42,
+   "end": 1561.48,
+   "text": "Dias would rather be anywhere else than one against one with Ceballos.",
+   "caption": "Dias would rather be anywhere else than one against one with Ceballos.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l303",
+   "voice": "main",
+   "start": 1563.12,
+   "end": 1567.0,
+   "text": "Sterling and Camavinga both go, and Camavinga comes out with it.",
+   "caption": "Sterling and Camavinga both go, and Camavinga comes out with it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l304",
+   "voice": "main",
+   "start": 1567.3,
+   "end": 1571.17,
+   "text": "Ceballos goes both ways with his body, and Laporte has to guess.",
+   "caption": "Ceballos goes both ways with his body, and Laporte has to guess.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Ceballos",
+   "team": "RMA"
+  },
+  {
+   "id": "l305",
+   "voice": "main",
+   "start": 1571.47,
+   "end": 1573.7,
+   "text": "And Sterling tracks back to win it.",
+   "caption": "And Sterling tracks back to win it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Sterling",
+   "team": "MCI"
+  },
+  {
+   "id": "l306",
+   "voice": "second",
+   "start": 1574.0,
+   "end": 1577.2,
+   "text": "I think Valverde is one good touch away from something.",
+   "caption": "I think Valverde is one good touch away from something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l307",
+   "voice": "main",
+   "start": 1578.75,
+   "end": 1581.61,
+   "text": "Gundogan lifts it over one man, down to Foden.",
+   "caption": "Gundogan lifts it over one man, down to Foden.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Gundogan",
+   "team": "MCI"
+  },
+  {
+   "id": "l308",
+   "voice": "main",
+   "start": 1581.91,
+   "end": 1584.82,
+   "text": "Real Madrid close the middle, and that is that.",
+   "caption": "Real Madrid close the middle, and that is that.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l309",
+   "voice": "second",
+   "start": 1585.12,
+   "end": 1588.43,
+   "text": "Ederson has a good voice. You can hear him from up here.",
+   "caption": "Ederson has a good voice. You can hear him from up here.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l310",
+   "voice": "main",
+   "start": 1590.16,
+   "end": 1591.82,
    "text": "And there is the whistle!",
    "caption": "And there is the whistle!",
    "basis": "sourced"
   },
   {
-   "id": "l314",
+   "id": "l311",
    "voice": "main",
-   "start": 1591.58,
-   "end": 1595.23,
+   "start": 1592.17,
+   "end": 1595.82,
    "text": "Real Madrid are in the final! Six five over the two matches!",
    "caption": "Real Madrid are in the final! Six five over the two matches!",
    "basis": "sourced"
   },
   {
-   "id": "l315",
+   "id": "l312",
    "voice": "second",
-   "start": 1595.58,
-   "end": 1603.46,
+   "start": 1596.17,
+   "end": 1604.05,
    "text": "They have done it to Paris, they have done it to Chelsea, and now they have done it to City. It is not luck. Three times is not luck.",
    "caption": "They have done it to Paris, they have done it to Chelsea, and now they have done it to City. It is not luck. Three times is not luck.",
    "basis": "opinion"
   },
   {
-   "id": "l316",
+   "id": "l313",
    "voice": "main",
-   "start": 1603.81,
-   "end": 1610.41,
+   "start": 1604.4,
+   "end": 1611.01,
    "text": "At eighty-nine minutes and twenty seconds, they were two goals down. A minute and a half later, they were level.",
    "caption": "At eighty-nine minutes and twenty seconds, they were two goals down. A minute and a half later, they were level.",
    "basis": "sourced"
   },
   {
-   "id": "l317",
+   "id": "l314",
    "voice": "main",
-   "start": 1611.56,
-   "end": 1614.36,
+   "start": 1612.16,
+   "end": 1614.95,
    "text": "The goal for Man City. Mahrez, seventy-three.",
    "caption": "The goal for Man City. Mahrez, seventy-three.",
    "basis": "sourced"
   },
   {
-   "id": "l318",
+   "id": "l315",
    "voice": "main",
-   "start": 1614.71,
-   "end": 1619.04,
+   "start": 1615.3,
+   "end": 1619.63,
    "text": "Goals for Real Madrid. Rodrygo, ninety and ninety. Benzema, ninety-five.",
    "caption": "Goals for Real Madrid. Rodrygo, ninety and ninety. Benzema, ninety-five.",
    "basis": "sourced"
   },
   {
-   "id": "l319",
+   "id": "l316",
    "voice": "main",
-   "start": 1619.39,
-   "end": 1622.7,
+   "start": 1619.98,
+   "end": 1623.29,
    "text": "In the referee's notebook tonight, seven yellow cards.",
    "caption": "In the referee's notebook tonight, seven yellow cards.",
    "basis": "sourced"
   },
   {
-   "id": "l320",
+   "id": "l317",
    "voice": "second",
-   "start": 1623.05,
-   "end": 1628.3,
+   "start": 1623.64,
+   "end": 1628.9,
    "text": "My advice for this stadium is very simple. Do not count anything until the lights are off.",
    "caption": "My advice for this stadium is very simple. Do not count anything until the lights are off.",
    "basis": "sourced"
   },
   {
-   "id": "l321",
+   "id": "l318",
    "voice": "second",
-   "start": 1628.65,
-   "end": 1635.34,
-   "text": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
-   "caption": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
+   "start": 1629.25,
+   "end": 1637.07,
+   "text": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
+   "caption": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
    "basis": "sourced"
   },
   {
-   "id": "l322",
+   "id": "l319",
    "voice": "main",
-   "start": 1635.69,
-   "end": 1641.95,
-   "text": "If you were there, or if you remember where you watched it, write it down for us. See you at the next one.",
-   "caption": "If you were there, or if you remember where you watched it, write it down for us. See you at the next one.",
+   "start": 1637.42,
+   "end": 1641.98,
+   "text": "That was one great match. We have plenty more. See you at the next kick-off.",
+   "caption": "That was one great match. We have plenty more. See you at the next kick-off.",
    "basis": "opinion"
   }
  ]

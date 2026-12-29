@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 2005,
  "key": "001-milan-liverpool-2005",
- "length_s": 1577.8,
+ "length_s": 1579.4,
  "teams": [
   "AC Milan",
   "Liverpool"
@@ -79,7 +79,7 @@
   {
    "name": "shoot-out",
    "start": 1411.88,
-   "end": 1527.31
+   "end": 1526.23
   }
  ],
  "events": [
@@ -110,13 +110,31 @@
    "t": 155.26,
    "clock_t": 148.9,
    "type": "block",
-   "minute": "3"
+   "minute": "3",
+   "player": "Riise",
+   "helper": "Gerrard",
+   "head": false,
+   "foot": "R",
+   "team": "LIV",
+   "words": [
+    "A Liverpool corner, Gerrard cuts it back to the edge, and it is Riise!",
+    "Blocked, six yards out!"
+   ]
   },
   {
    "t": 178.9,
    "clock_t": 178.9,
    "type": "chance",
-   "minute": "6"
+   "minute": "6",
+   "player": "Shevchenko",
+   "head": false,
+   "foot": "R",
+   "flank": "right",
+   "team": "MIL",
+   "words": [
+    "Shevchenko springs the line, he is in on the right!",
+    "His touch lets him down, and Hyypia slides it behind for a corner."
+   ]
   },
   {
    "t": 218.9,
@@ -128,13 +146,25 @@
    "t": 248.9,
    "clock_t": 248.9,
    "type": "clearance",
-   "minute": "13"
+   "minute": "13",
+   "player": "Kaka",
+   "by": "Luis Garcia",
+   "head": true,
+   "foot": "R",
+   "team": "MIL",
+   "words": [
+    "The corner is whipped to the near post, Kaka heads it!",
+    "Off the line! Luis Garcia has cleared it off the line!"
+   ]
   },
   {
    "t": 298.9,
    "clock_t": 298.9,
    "type": "injury",
-   "minute": "18"
+   "minute": "18",
+   "hurt": "Kewell",
+   "hurt_team": "LIV",
+   "act": ""
   },
   {
    "t": 318.9,
@@ -163,6 +193,15 @@
    "clock_t": 388.9,
    "type": "disallowed",
    "minute": "27",
+   "player": "Shevchenko",
+   "helper": "Kaka",
+   "head": false,
+   "foot": "R",
+   "team": "MIL",
+   "words": [
+    "Luis Garcia loses it, and here come Milan! Kaka, to Shevchenko! He scores!",
+    "No! The flag is up! Shevchenko was half a step too early."
+   ],
    "signal": "flag_offside"
   },
   {
@@ -175,13 +214,26 @@
    "t": 458.9,
    "clock_t": 458.9,
    "type": "chance",
-   "minute": "34"
+   "minute": "34",
+   "player": "Luis Garcia",
+   "helper": "Baros",
+   "head": false,
+   "foot": "R",
+   "team": "LIV",
+   "words": [
+    "Gerrard clips it in, Riise heads it down, Baros lays it off to Luis Garcia!",
+    "Oh, he has sliced it, high and wide!"
+   ]
   },
   {
    "t": 488.9,
    "clock_t": 488.9,
    "type": "appeal",
-   "minute": "37"
+   "minute": "37",
+   "hurt": "Luis Garcia",
+   "hurt_team": "LIV",
+   "by": "Nesta",
+   "act": "slide hand"
   },
   {
    "t": 508.9,
@@ -257,7 +309,15 @@
    "t": 629.49,
    "clock_t": 629.49,
    "type": "block",
-   "minute": "47"
+   "minute": "47",
+   "player": "Cafu",
+   "head": false,
+   "foot": "R",
+   "team": "MIL",
+   "words": [
+    "Milan carry on where they stopped. Cafu, he hits it hard!",
+    "Deflected, and behind for a corner."
+   ]
   },
   {
    "t": 639.49,
@@ -269,13 +329,31 @@
    "t": 650.03,
    "clock_t": 649.49,
    "type": "chance",
-   "minute": "49"
+   "minute": "49",
+   "player": "Alonso",
+   "head": false,
+   "foot": "R",
+   "dist": 34,
+   "team": "LIV",
+   "words": [
+    "Alonso, thirty-five metres out, he has seen something!",
+    "Just wide of the far post! Dida was at full stretch!"
+   ]
   },
   {
    "t": 669.49,
    "clock_t": 669.49,
    "type": "save",
-   "minute": "51"
+   "minute": "51",
+   "player": "Shevchenko",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "MIL",
+   "words": [
+    "Kaka is brought down on the edge of the area. The free kick is short, to Shevchenko, and he hits it!",
+    "Dudek, with one hand! What a stop!"
+   ]
   },
   {
    "t": 699.49,
@@ -328,6 +406,10 @@
    "clock_t": 749.49,
    "type": "penalty",
    "minute": "59",
+   "hurt": "Gerrard",
+   "hurt_team": "LIV",
+   "by": "Gattuso",
+   "act": "trip",
    "signal": "penalty"
   },
   {
@@ -354,7 +436,7 @@
    }
   },
   {
-   "t": 793.56,
+   "t": 793.13,
    "clock_t": 779.49,
    "type": "background",
    "minute": "62"
@@ -369,19 +451,45 @@
    "t": 849.49,
    "clock_t": 849.49,
    "type": "clearance",
-   "minute": "69"
+   "minute": "69",
+   "player": "Shevchenko",
+   "by": "Traore",
+   "head": false,
+   "foot": "R",
+   "team": "MIL",
+   "words": [
+    "Dudek drops the cross! Shevchenko!",
+    "Traore, off the line! Traore of all people!"
+   ]
   },
   {
-   "t": 860.28,
+   "t": 859.75,
    "clock_t": 859.49,
    "type": "chance",
-   "minute": "70"
+   "minute": "70",
+   "player": "Gerrard",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "LIV",
+   "words": [
+    "Gerrard, from a long way out!",
+    "High over the bar. He is trying to win it on his own."
+   ]
   },
   {
    "t": 889.49,
    "clock_t": 889.49,
    "type": "chance",
-   "minute": "73"
+   "minute": "73",
+   "player": "Smicer",
+   "head": false,
+   "foot": "L",
+   "team": "LIV",
+   "words": [
+    "Smicer, with his left foot this time.",
+    "Well over."
+   ]
   },
   {
    "t": 909.49,
@@ -390,7 +498,7 @@
    "minute": "75"
   },
   {
-   "t": 916.98,
+   "t": 916.91,
    "clock_t": 909.69,
    "type": "card",
    "minute": "75",
@@ -407,10 +515,20 @@
    "minute": "78"
   },
   {
-   "t": 951.46,
+   "t": 950.98,
    "clock_t": 949.49,
    "type": "block",
-   "minute": "79"
+   "minute": "79",
+   "player": "Kaka",
+   "helper": "Crespo",
+   "by": "Carragher",
+   "head": false,
+   "foot": "R",
+   "team": "MIL",
+   "words": [
+    "Crespo finds a hole in the box, he pulls it back for Kaka!",
+    "Carragher throws himself in the way!"
+   ]
   },
   {
    "t": 969.49,
@@ -419,7 +537,7 @@
    "minute": "81"
   },
   {
-   "t": 976.91,
+   "t": 976.48,
    "clock_t": 969.69,
    "type": "card",
    "minute": "81",
@@ -452,7 +570,7 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1013.97,
+   "t": 1014.14,
    "clock_t": 1009.79,
    "type": "substitution",
    "minute": "85",
@@ -487,13 +605,31 @@
    "t": 1039.49,
    "clock_t": 1039.49,
    "type": "chance",
-   "minute": "88"
+   "minute": "88",
+   "player": "Kaka",
+   "helper": "Stam",
+   "head": false,
+   "foot": "R",
+   "team": "MIL",
+   "words": [
+    "Carragher has just cut out one pass, and from the corner Stam wins it. Kaka flicks it on!",
+    "Past the far post! By this much!"
+   ]
   },
   {
    "t": 1105.59,
    "clock_t": 1105.59,
    "type": "chance",
-   "minute": "91"
+   "minute": "91",
+   "player": "Pirlo",
+   "head": false,
+   "foot": "R",
+   "dist": 34,
+   "team": "MIL",
+   "words": [
+    "Pirlo has a go from thirty-five metres.",
+    "Well over the bar."
+   ]
   },
   {
    "t": 1125.59,
@@ -512,13 +648,31 @@
    "t": 1195.59,
    "clock_t": 1195.59,
    "type": "chance",
-   "minute": "100"
+   "minute": "100",
+   "player": "Tomasson",
+   "helper": "Serginho",
+   "head": false,
+   "foot": "R",
+   "team": "MIL",
+   "words": [
+    "Serginho flies down the left, he pulls it low across the goal, Tomasson!",
+    "He cannot reach it! Two centimetres of boot, that is all he needed!"
+   ]
   },
   {
    "t": 1261.38,
    "clock_t": 1261.38,
    "type": "block",
-   "minute": "106"
+   "minute": "106",
+   "player": "Hamann",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "LIV",
+   "words": [
+    "Luis Garcia wins a corner, and it falls to Hamann on the edge.",
+    "Deflected, and behind."
+   ]
   },
   {
    "t": 1281.38,
@@ -530,7 +684,10 @@
    "t": 1301.38,
    "clock_t": 1301.38,
    "type": "injury",
-   "minute": "110"
+   "minute": "110",
+   "hurt": "Carragher",
+   "hurt_team": "LIV",
+   "act": ""
   },
   {
    "t": 1321.68,
@@ -552,13 +709,31 @@
    "t": 1371.38,
    "clock_t": 1371.38,
    "type": "save",
-   "minute": "117"
+   "minute": "117",
+   "player": "Shevchenko",
+   "helper": "Serginho",
+   "head": false,
+   "foot": "R",
+   "dist": 3,
+   "team": "MIL",
+   "words": [
+    "Serginho crosses, Shevchenko heads it! Dudek saves! Shevchenko again, from two metres!",
+    "Dudek! He has saved it again! How? How did he do that?"
+   ]
   },
   {
    "t": 1401.38,
    "clock_t": 1401.38,
    "type": "block",
-   "minute": "120"
+   "minute": "120",
+   "player": "Riise",
+   "head": false,
+   "foot": "R",
+   "team": "LIV",
+   "words": [
+    "The last kick of the night, a free kick to Liverpool. Touched to Riise!",
+    "It is charged down, and that is all!"
+   ]
   },
   {
    "t": 1427.98,
@@ -577,7 +752,7 @@
    }
   },
   {
-   "t": 1442.68,
+   "t": 1444.22,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -593,7 +768,7 @@
    }
   },
   {
-   "t": 1454.83,
+   "t": 1457.5,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -609,7 +784,7 @@
    }
   },
   {
-   "t": 1467.14,
+   "t": 1470.27,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -625,7 +800,7 @@
    }
   },
   {
-   "t": 1476.13,
+   "t": 1477.61,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -641,7 +816,7 @@
    }
   },
   {
-   "t": 1487.0,
+   "t": 1485.58,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -657,7 +832,7 @@
    }
   },
   {
-   "t": 1499.19,
+   "t": 1498.57,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -673,7 +848,7 @@
    }
   },
   {
-   "t": 1505.74,
+   "t": 1505.68,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -689,7 +864,7 @@
    }
   },
   {
-   "t": 1519.47,
+   "t": 1518.39,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -2083,8 +2258,8 @@
   {
    "id": "l150",
    "voice": "second",
-   "start": 782.06,
-   "end": 791.89,
+   "start": 782.16,
+   "end": 791.99,
    "text": "Can we go back to the goal from Gerrard for a second? He starts his jump early and he hangs there. All he does is turn his neck, and the ball drops into the far corner.",
    "caption": "Can we go back to the goal from Gerrard for a second? He starts his jump early and he hangs there. All he does is turn his neck, and the ball drops into the far corner.",
    "basis": "opinion"
@@ -2092,8 +2267,8 @@
   {
    "id": "l151",
    "voice": "main",
-   "start": 793.76,
-   "end": 797.12,
+   "start": 793.33,
+   "end": 796.7,
    "text": "Crespo belongs to Chelsea. He is only on loan in Milan.",
    "caption": "Crespo belongs to Chelsea. He is only on loan in Milan.",
    "basis": "sourced"
@@ -2101,40 +2276,37 @@
   {
    "id": "l152",
    "voice": "main",
-   "start": 800.06,
-   "end": 803.37,
-   "text": "Baros and Stam have been doing this dance for a while.",
-   "caption": "Baros and Stam have been doing this dance for a while.",
+   "start": 799.54,
+   "end": 803.19,
+   "text": "Liverpool win the throw, and Hamann hurries over to take it.",
+   "caption": "Liverpool win the throw, and Hamann hurries over to take it.",
    "basis": "simulated"
   },
   {
    "id": "l153",
    "voice": "main",
-   "start": 803.67,
-   "end": 805.22,
-   "text": "Pirlo picks his pocket.",
-   "caption": "Pirlo picks his pocket.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Pirlo",
-   "team": "MIL"
+   "start": 803.49,
+   "end": 807.03,
+   "text": "Alonso takes it on the run, and does not break his stride.",
+   "caption": "Alonso takes it on the run, and does not break his stride.",
+   "basis": "simulated"
   },
   {
    "id": "l154",
-   "voice": "second",
-   "start": 805.52,
-   "end": 809.17,
-   "text": "They are not leaving Smicer alone again. Two men, every time.",
-   "caption": "They are not leaving Smicer alone again. Two men, every time.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 807.33,
+   "end": 810.18,
+   "text": "And Seedorf is first again. I am losing count.",
+   "caption": "And Seedorf is first again. I am losing count.",
+   "basis": "simulated"
   },
   {
    "id": "l155",
    "voice": "second",
-   "start": 811.96,
-   "end": 814.02,
-   "text": "Now we have a match all over again.",
-   "caption": "Now we have a match all over again.",
+   "start": 813.24,
+   "end": 817.3,
+   "text": "Give Crespo half a yard, and you know what happens. We have seen it.",
+   "caption": "Give Crespo half a yard, and you know what happens. We have seen it.",
    "basis": "opinion"
   },
   {
@@ -2149,50 +2321,32 @@
   {
    "id": "l157",
    "voice": "second",
-   "start": 827.02,
-   "end": 831.31,
-   "text": "There, see that? Gerrard lets him have the ball and takes away the pass.",
-   "caption": "There, see that? Gerrard lets him have the ball and takes away the pass.",
+   "start": 826.93,
+   "end": 830.58,
+   "text": "They are not leaving Crespo alone again. Two men, every time.",
+   "caption": "They are not leaving Crespo alone again. Two men, every time.",
    "basis": "opinion"
   },
   {
    "id": "l158",
-   "voice": "main",
-   "start": 833.06,
-   "end": 836.14,
-   "text": "Cafu steps in front of Baros and takes it off him.",
-   "caption": "Cafu steps in front of Baros and takes it off him.",
-   "basis": "simulated",
-   "skill": "interception",
-   "player": "Cafu",
-   "team": "MIL"
+   "voice": "second",
+   "start": 832.05,
+   "end": 836.05,
+   "text": "Crespo has his goal, and he is playing like a man who wants another.",
+   "caption": "Crespo has his goal, and he is playing like a man who wants another.",
+   "basis": "opinion"
   },
   {
    "id": "l159",
-   "voice": "main",
-   "start": 836.44,
-   "end": 839.81,
-   "text": "Kaka peels off Hamann, and points to where he wants it.",
-   "caption": "Kaka peels off Hamann, and points to where he wants it.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Hamann",
-   "team": "LIV"
+   "voice": "second",
+   "start": 837.91,
+   "end": 839.97,
+   "text": "Now we have a match all over again.",
+   "caption": "Now we have a match all over again.",
+   "basis": "opinion"
   },
   {
    "id": "l160",
-   "voice": "main",
-   "start": 840.11,
-   "end": 843.24,
-   "text": "Crespo looks up, and there is nobody in the middle.",
-   "caption": "Crespo looks up, and there is nobody in the middle.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Crespo",
-   "team": "MIL"
-  },
-  {
-   "id": "l161",
    "voice": "main",
    "start": 846.67,
    "end": 848.84,
@@ -2201,7 +2355,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l162",
+   "id": "l161",
    "voice": "main",
    "start": 849.19,
    "end": 851.87,
@@ -2210,7 +2364,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l163",
+   "id": "l162",
    "voice": "second",
    "start": 852.22,
    "end": 856.5,
@@ -2219,62 +2373,61 @@
    "basis": "opinion"
   },
   {
-   "id": "l164",
+   "id": "l163",
    "voice": "main",
-   "start": 858.24,
-   "end": 860.13,
+   "start": 857.71,
+   "end": 859.6,
    "text": "Gerrard, from a long way out!",
    "caption": "Gerrard, from a long way out!",
    "basis": "sourced"
   },
   {
-   "id": "l165",
+   "id": "l164",
    "voice": "main",
-   "start": 860.48,
-   "end": 863.73,
+   "start": 859.95,
+   "end": 863.2,
    "text": "High over the bar. He is trying to win it on his own.",
    "caption": "High over the bar. He is trying to win it on his own.",
    "basis": "sourced"
   },
   {
+   "id": "l165",
+   "voice": "main",
+   "start": 866.95,
+   "end": 870.37,
+   "text": "Crespo rolls his foot over it, and Hamann does not bite.",
+   "caption": "Crespo rolls his foot over it, and Hamann does not bite.",
+   "basis": "simulated"
+  },
+  {
    "id": "l166",
    "voice": "main",
-   "start": 866.69,
-   "end": 870.57,
-   "text": "Quick from Carragher, into Luis Garcia.",
-   "caption": "Quick from Carragher, into Luis Garcia.",
+   "start": 870.67,
+   "end": 873.07,
+   "text": "Crespo is pushed wide, wider, and out.",
+   "caption": "Crespo is pushed wide, wider, and out.",
    "basis": "simulated"
   },
   {
    "id": "l167",
-   "voice": "main",
-   "start": 870.87,
-   "end": 873.32,
-   "text": "He finds Smicer, with his back to goal.",
-   "caption": "He finds Smicer, with his back to goal.",
-   "basis": "simulated",
-   "skill": "pass_short"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 873.62,
-   "end": 876.65,
-   "text": "Almost. Pirlo got the very end of his boot to it.",
-   "caption": "Almost. Pirlo got the very end of his boot to it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l169",
    "voice": "second",
-   "start": 876.95,
-   "end": 880.6,
-   "text": "Liverpool are too honest. Somebody should try something silly.",
-   "caption": "Liverpool are too honest. Somebody should try something silly.",
+   "start": 873.37,
+   "end": 877.71,
+   "text": "Liverpool are happy to sit and wait. It takes patience to break that down.",
+   "caption": "Liverpool are happy to sit and wait. It takes patience to break that down.",
    "basis": "opinion"
   },
   {
-   "id": "l170",
+   "id": "l168",
+   "voice": "second",
+   "start": 879.21,
+   "end": 882.64,
+   "text": "Smicer is playing with a smile. That is bad news for Cafu.",
+   "caption": "Smicer is playing with a smile. That is bad news for Cafu.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l169",
    "voice": "main",
    "start": 886.49,
    "end": 888.84,
@@ -2283,7 +2436,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l171",
+   "id": "l170",
    "voice": "main",
    "start": 889.19,
    "end": 889.99,
@@ -2292,49 +2445,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l172",
+   "id": "l171",
    "voice": "second",
-   "start": 892.9,
-   "end": 894.9,
-   "text": "AC Milan have found a rhythm here.",
-   "caption": "AC Milan have found a rhythm here.",
+   "start": 893.51,
+   "end": 897.8,
+   "text": "In the seat of Carlo Ancelotti, I would be quite pleased with that shape.",
+   "caption": "In the seat of Carlo Ancelotti, I would be quite pleased with that shape.",
    "basis": "opinion"
+  },
+  {
+   "id": "l172",
+   "voice": "main",
+   "start": 898.1,
+   "end": 900.95,
+   "text": "Hyypia stretches, reaches it, and keeps it in.",
+   "caption": "Hyypia stretches, reaches it, and keeps it in.",
+   "basis": "simulated"
   },
   {
    "id": "l173",
    "voice": "main",
-   "start": 895.2,
-   "end": 898.51,
-   "text": "Gattuso has a look round first. Now he wants the ball.",
-   "caption": "Gattuso has a look round first. Now he wants the ball.",
+   "start": 901.25,
+   "end": 905.01,
+   "text": "Maldini takes no chances, and it goes back where it came from.",
+   "caption": "Maldini takes no chances, and it goes back where it came from.",
    "basis": "simulated",
-   "skill": "scan",
-   "player": "Gattuso",
+   "skill": "clearance",
+   "player": "Maldini",
    "team": "MIL"
   },
   {
    "id": "l174",
-   "voice": "main",
-   "start": 898.81,
-   "end": 902.34,
-   "text": "Traore matches him step for step, and wins it on the line.",
-   "caption": "Traore matches him step for step, and wins it on the line.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Traore",
-   "team": "LIV"
-  },
-  {
-   "id": "l175",
-   "voice": "second",
-   "start": 904.05,
-   "end": 906.16,
-   "text": "Now the simple things get difficult.",
-   "caption": "Now the simple things get difficult.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l176",
    "voice": "second",
    "start": 909.19,
    "end": 916.16,
@@ -2343,55 +2484,52 @@
    "basis": "sourced"
   },
   {
-   "id": "l177",
+   "id": "l175",
    "voice": "main",
-   "start": 917.18,
-   "end": 919.81,
+   "start": 917.11,
+   "end": 919.74,
    "text": "Yellow, for Carragher. He shakes his head.",
    "caption": "Yellow, for Carragher. He shakes his head.",
    "basis": "sourced"
   },
   {
-   "id": "l178",
+   "id": "l176",
    "voice": "second",
-   "start": 920.16,
-   "end": 924.27,
+   "start": 920.09,
+   "end": 924.2,
    "text": "High foot on a bouncing ball. He got some of it, and some of the man.",
    "caption": "High foot on a bouncing ball. He got some of it, and some of the man.",
    "basis": "sourced"
   },
   {
+   "id": "l177",
+   "voice": "main",
+   "start": 927.36,
+   "end": 929.36,
+   "text": "AC Milan again. Gattuso has it.",
+   "caption": "AC Milan again. Gattuso has it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l178",
+   "voice": "main",
+   "start": 929.66,
+   "end": 933.25,
+   "text": "AC Milan have got Liverpool running towards their own goal.",
+   "caption": "AC Milan have got Liverpool running towards their own goal.",
+   "basis": "simulated"
+  },
+  {
    "id": "l179",
    "voice": "main",
-   "start": 927.73,
-   "end": 931.49,
-   "text": "Traore brings it down on his thigh, and looks for Luis Garcia.",
-   "caption": "Traore brings it down on his thigh, and looks for Luis Garcia.",
-   "basis": "simulated",
-   "skill": "thigh_control",
-   "player": "Traore",
-   "team": "LIV"
+   "start": 933.55,
+   "end": 936.0,
+   "text": "Hamann gets up early, and gets it away.",
+   "caption": "Hamann gets up early, and gets it away.",
+   "basis": "simulated"
   },
   {
    "id": "l180",
-   "voice": "main",
-   "start": 931.79,
-   "end": 934.76,
-   "text": "And there is Smicer, number eleven, on the move.",
-   "caption": "And there is Smicer, number eleven, on the move.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 935.06,
-   "end": 936.72,
-   "text": "Pirlo hustles him off it.",
-   "caption": "Pirlo hustles him off it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l182",
    "voice": "main",
    "start": 939.19,
    "end": 945.9,
@@ -2400,40 +2538,67 @@
    "basis": "sourced"
   },
   {
-   "id": "l183",
+   "id": "l181",
    "voice": "main",
-   "start": 947.77,
-   "end": 951.31,
+   "start": 947.3,
+   "end": 950.83,
    "text": "Crespo finds a hole in the box, he pulls it back for Kaka!",
    "caption": "Crespo finds a hole in the box, he pulls it back for Kaka!",
    "basis": "sourced"
   },
   {
-   "id": "l184",
+   "id": "l182",
    "voice": "main",
-   "start": 951.66,
-   "end": 953.94,
+   "start": 951.18,
+   "end": 953.47,
    "text": "Carragher throws himself in the way!",
    "caption": "Carragher throws himself in the way!",
    "basis": "sourced"
   },
   {
-   "id": "l185",
+   "id": "l183",
    "voice": "second",
-   "start": 954.29,
-   "end": 956.92,
+   "start": 953.82,
+   "end": 956.45,
    "text": "That man would head a brick if you asked him.",
    "caption": "That man would head a brick if you asked him.",
    "basis": "opinion"
   },
   {
+   "id": "l184",
+   "voice": "main",
+   "start": 959.5,
+   "end": 962.46,
+   "text": "Carragher gives it, gets it, and gives it again.",
+   "caption": "Carragher gives it, gets it, and gives it again.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Carragher",
+   "team": "LIV"
+  },
+  {
+   "id": "l185",
+   "voice": "main",
+   "start": 962.76,
+   "end": 965.16,
+   "text": "Gerrard to Riise, and out to the wing.",
+   "caption": "Gerrard to Riise, and out to the wing.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Gerrard",
+   "team": "LIV"
+  },
+  {
    "id": "l186",
-   "voice": "second",
-   "start": 960.41,
-   "end": 963.95,
-   "text": "Crespo is playing with a smile. That is bad news for Traore.",
-   "caption": "Crespo is playing with a smile. That is bad news for Traore.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 965.46,
+   "end": 968.26,
+   "text": "Cafu gets there with the outside of his boot.",
+   "caption": "Cafu gets there with the outside of his boot.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Cafu",
+   "team": "MIL"
   },
   {
    "id": "l187",
@@ -2447,8 +2612,8 @@
   {
    "id": "l188",
    "voice": "main",
-   "start": 977.11,
-   "end": 979.45,
+   "start": 976.68,
+   "end": 979.02,
    "text": "And there is a yellow card for Baros.",
    "caption": "And there is a yellow card for Baros.",
    "basis": "sourced"
@@ -2456,35 +2621,23 @@
   {
    "id": "l189",
    "voice": "second",
-   "start": 982.94,
-   "end": 988.09,
-   "text": "Riise is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Riise is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "start": 983.07,
+   "end": 986.67,
+   "text": "AC Milan are too honest. Somebody should try something silly.",
+   "caption": "AC Milan are too honest. Somebody should try something silly.",
    "basis": "opinion"
   },
   {
    "id": "l190",
-   "voice": "main",
-   "start": 988.39,
-   "end": 992.37,
-   "text": "Stam to Seedorf. Seedorf to Maldini. AC Milan are happy with that.",
-   "caption": "Stam to Seedorf. Seedorf to Maldini. AC Milan are happy with that.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Stam",
-   "team": "MIL"
+   "voice": "second",
+   "start": 989.6,
+   "end": 995.2,
+   "text": "There is so much happening away from the ball. Shevchenko has just run forty metres for nothing.",
+   "caption": "There is so much happening away from the ball. Shevchenko has just run forty metres for nothing.",
+   "basis": "opinion"
   },
   {
    "id": "l191",
-   "voice": "main",
-   "start": 992.67,
-   "end": 996.15,
-   "text": "Not quite the weight on it, and Carragher says thank you.",
-   "caption": "Not quite the weight on it, and Carragher says thank you.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l192",
    "voice": "second",
    "start": 999.19,
    "end": 1005.47,
@@ -2493,7 +2646,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l192",
    "voice": "main",
    "start": 1009.49,
    "end": 1013.13,
@@ -2502,16 +2655,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l194",
+   "id": "l193",
    "voice": "main",
-   "start": 1014.17,
-   "end": 1017.7,
+   "start": 1014.34,
+   "end": 1017.87,
    "text": "The board goes up for Liverpool. Cisse comes on for Baros.",
    "caption": "The board goes up for Liverpool. Cisse comes on for Baros.",
    "basis": "sourced"
   },
   {
-   "id": "l195",
+   "id": "l194",
    "voice": "main",
    "start": 1019.49,
    "end": 1023.59,
@@ -2520,16 +2673,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l196",
+   "id": "l195",
    "voice": "second",
-   "start": 1026.69,
-   "end": 1030.0,
-   "text": "You can hear them breathing from up here. Well, almost.",
-   "caption": "You can hear them breathing from up here. Well, almost.",
+   "start": 1027.63,
+   "end": 1031.46,
+   "text": "A match like this one, Gonzalez needs good legs and a thick skin.",
+   "caption": "A match like this one, Gonzalez needs good legs and a thick skin.",
    "basis": "opinion"
   },
   {
-   "id": "l197",
+   "id": "l196",
    "voice": "main",
    "start": 1033.54,
    "end": 1038.84,
@@ -2538,7 +2691,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l198",
+   "id": "l197",
    "voice": "main",
    "start": 1039.19,
    "end": 1041.24,
@@ -2547,76 +2700,84 @@
    "basis": "sourced"
   },
   {
+   "id": "l198",
+   "voice": "main",
+   "start": 1045.43,
+   "end": 1048.34,
+   "text": "Gattuso is the free man, and Stam has seen him.",
+   "caption": "Gattuso is the free man, and Stam has seen him.",
+   "basis": "simulated"
+  },
+  {
    "id": "l199",
    "voice": "main",
-   "start": 1044.62,
-   "end": 1047.87,
-   "text": "Luis Garcia finds a pocket of grass and stands in it.",
-   "caption": "Luis Garcia finds a pocket of grass and stands in it.",
+   "start": 1048.64,
+   "end": 1051.32,
+   "text": "Tomasson comes short, lays it off to Pirlo.",
+   "caption": "Tomasson comes short, lays it off to Pirlo.",
    "basis": "simulated",
    "skill": "pass_short",
-   "player": "Luis Garcia",
-   "team": "LIV"
+   "player": "Tomasson",
+   "team": "MIL"
   },
   {
    "id": "l200",
    "voice": "main",
-   "start": 1048.17,
-   "end": 1050.9,
-   "text": "And Pirlo is first again. I am losing count.",
-   "caption": "And Pirlo is first again. I am losing count.",
-   "basis": "simulated"
+   "start": 1051.62,
+   "end": 1053.9,
+   "text": "Alonso slides across and pinches it.",
+   "caption": "Alonso slides across and pinches it.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Alonso",
+   "team": "LIV"
   },
   {
    "id": "l201",
    "voice": "second",
-   "start": 1051.2,
-   "end": 1054.46,
-   "text": "Cisse likes it to his feet. Give it to him to his feet.",
-   "caption": "Cisse likes it to his feet. Give it to him to his feet.",
+   "start": 1054.2,
+   "end": 1057.98,
+   "text": "AC Milan have three men round the ball and nobody in front of it.",
+   "caption": "AC Milan have three men round the ball and nobody in front of it.",
    "basis": "opinion"
   },
   {
    "id": "l202",
    "voice": "main",
-   "start": 1056.81,
-   "end": 1059.66,
-   "text": "Gattuso asks for it, and Cafu gives it to him.",
-   "caption": "Gattuso asks for it, and Cafu gives it to him.",
+   "start": 1060.99,
+   "end": 1063.05,
+   "text": "Traore heads it down to Gerrard.",
+   "caption": "Traore heads it down to Gerrard.",
    "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Gattuso",
-   "team": "MIL"
+   "skill": "header",
+   "player": "Traore",
+   "team": "LIV"
   },
   {
    "id": "l203",
    "voice": "main",
-   "start": 1059.96,
-   "end": 1063.44,
-   "text": "Shevchenko slows down, slows down, and then changes pace.",
-   "caption": "Shevchenko slows down, slows down, and then changes pace.",
-   "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Shevchenko",
-   "team": "MIL"
+   "start": 1063.35,
+   "end": 1066.43,
+   "text": "Liverpool want it too quickly, and it comes apart.",
+   "caption": "Liverpool want it too quickly, and it comes apart.",
+   "basis": "simulated"
   },
   {
    "id": "l204",
-   "voice": "main",
-   "start": 1063.74,
-   "end": 1067.1,
-   "text": "Straight to Luis Garcia. He could not believe his luck.",
-   "caption": "Straight to Luis Garcia. He could not believe his luck.",
-   "basis": "simulated",
-   "skill": "pass_short"
+   "voice": "second",
+   "start": 1066.73,
+   "end": 1068.9,
+   "text": "Cisse just needs one to drop for him.",
+   "caption": "Cisse just needs one to drop for him.",
+   "basis": "opinion"
   },
   {
    "id": "l205",
    "voice": "second",
-   "start": 1069.36,
-   "end": 1073.02,
-   "text": "AC Milan have left one side open, and I am not sure they know.",
-   "caption": "AC Milan have left one side open, and I am not sure they know.",
+   "start": 1070.82,
+   "end": 1073.67,
+   "text": "Nobody wants to be the man who makes the mistake.",
+   "caption": "Nobody wants to be the man who makes the mistake.",
    "basis": "opinion"
   },
   {
@@ -2648,15 +2809,6 @@
   },
   {
    "id": "l209",
-   "voice": "second",
-   "start": 1097.33,
-   "end": 1101.45,
-   "text": "Maldini would rather be anywhere else than one against one with Smicer.",
-   "caption": "Maldini would rather be anywhere else than one against one with Smicer.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l210",
    "voice": "main",
    "start": 1102.48,
    "end": 1104.94,
@@ -2665,7 +2817,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l211",
+   "id": "l210",
    "voice": "main",
    "start": 1105.29,
    "end": 1106.55,
@@ -2674,33 +2826,42 @@
    "basis": "sourced"
   },
   {
+   "id": "l211",
+   "voice": "main",
+   "start": 1109.93,
+   "end": 1112.61,
+   "text": "Nesta takes it down on his thigh. No panic.",
+   "caption": "Nesta takes it down on his thigh. No panic.",
+   "basis": "simulated",
+   "skill": "thigh_control",
+   "player": "Nesta",
+   "team": "MIL"
+  },
+  {
    "id": "l212",
    "voice": "main",
-   "start": 1109.87,
-   "end": 1112.78,
-   "text": "Won back by Alonso, and Liverpool can go again.",
-   "caption": "Won back by Alonso, and Liverpool can go again.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Alonso",
-   "team": "LIV"
+   "start": 1112.91,
+   "end": 1117.07,
+   "text": "Tomasson drags Hyypia out of position, and there is a hole there now.",
+   "caption": "Tomasson drags Hyypia out of position, and there is a hole there now.",
+   "basis": "simulated"
   },
   {
    "id": "l213",
    "voice": "main",
-   "start": 1113.08,
-   "end": 1116.45,
-   "text": "Good covering by Pirlo. That could have been a problem.",
-   "caption": "Good covering by Pirlo. That could have been a problem.",
+   "start": 1117.37,
+   "end": 1119.43,
+   "text": "One pass too many from AC Milan.",
+   "caption": "One pass too many from AC Milan.",
    "basis": "simulated"
   },
   {
    "id": "l214",
    "voice": "second",
-   "start": 1116.75,
-   "end": 1119.66,
-   "text": "If you let Riise turn, you are running backwards.",
-   "caption": "If you let Riise turn, you are running backwards.",
+   "start": 1119.73,
+   "end": 1123.44,
+   "text": "Serginho is still running. I do not know where he gets it from.",
+   "caption": "Serginho is still running. I do not know where he gets it from.",
    "basis": "opinion"
   },
   {
@@ -2715,59 +2876,59 @@
   },
   {
    "id": "l216",
-   "voice": "main",
-   "start": 1134.13,
-   "end": 1136.99,
-   "text": "Gattuso calls for it early, and Nesta listens.",
-   "caption": "Gattuso calls for it early, and Nesta listens.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1134.8,
+   "end": 1139.02,
+   "text": "When Liverpool lose it, count how many run back. That is the real test.",
+   "caption": "When Liverpool lose it, count how many run back. That is the real test.",
+   "basis": "opinion"
   },
   {
    "id": "l217",
-   "voice": "main",
-   "start": 1137.29,
-   "end": 1140.54,
-   "text": "Tomasson asks the question. Has Hyypia got an answer?",
-   "caption": "Tomasson asks the question. Has Hyypia got an answer?",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1140.44,
+   "end": 1143.13,
+   "text": "Kaka is on his own up there. He looks lonely.",
+   "caption": "Kaka is on his own up there. He looks lonely.",
+   "basis": "opinion"
   },
   {
    "id": "l218",
-   "voice": "main",
-   "start": 1140.84,
-   "end": 1144.2,
-   "text": "Too close to Hyypia, and he does not need asking twice.",
-   "caption": "Too close to Hyypia, and he does not need asking twice.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Hyypia",
-   "team": "LIV"
+   "voice": "second",
+   "start": 1145.01,
+   "end": 1147.06,
+   "text": "Liverpool have found a rhythm here.",
+   "caption": "Liverpool have found a rhythm here.",
+   "basis": "opinion"
   },
   {
    "id": "l219",
-   "voice": "second",
-   "start": 1144.5,
-   "end": 1147.99,
-   "text": "Hyypia is giving Kaka two metres. I would not give him one.",
-   "caption": "Hyypia is giving Kaka two metres. I would not give him one.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1147.36,
+   "end": 1149.71,
+   "text": "Dudek, to Carragher, to Alonso. Easy.",
+   "caption": "Dudek, to Carragher, to Alonso. Easy.",
+   "basis": "simulated"
   },
   {
    "id": "l220",
-   "voice": "second",
-   "start": 1150.4,
-   "end": 1154.45,
-   "text": "Gattuso is walking a thin line there. One bad step and Riise is gone.",
-   "caption": "Gattuso is walking a thin line there. One bad step and Riise is gone.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1150.01,
+   "end": 1153.88,
+   "text": "Cisse goes looking for contact and finds only Stam and the turf.",
+   "caption": "Cisse goes looking for contact and finds only Stam and the turf.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Cisse",
+   "team": "LIV"
   },
   {
    "id": "l221",
    "voice": "second",
-   "start": 1155.87,
-   "end": 1159.93,
-   "text": "You want Cisse running at people, not standing with his back to goal.",
-   "caption": "You want Cisse running at people, not standing with his back to goal.",
+   "start": 1156.88,
+   "end": 1159.63,
+   "text": "AC Milan need more people in front of the ball.",
+   "caption": "AC Milan need more people in front of the ball.",
    "basis": "opinion"
   },
   {
@@ -2782,33 +2943,23 @@
   {
    "id": "l223",
    "voice": "second",
-   "start": 1176.0,
-   "end": 1179.03,
-   "text": "Shevchenko is on his own up there. He looks lonely.",
-   "caption": "Shevchenko is on his own up there. He looks lonely.",
+   "start": 1174.45,
+   "end": 1177.6,
+   "text": "Dida has a good voice. You can hear him from up here.",
+   "caption": "Dida has a good voice. You can hear him from up here.",
    "basis": "opinion"
   },
   {
    "id": "l224",
-   "voice": "main",
-   "start": 1179.33,
-   "end": 1182.46,
-   "text": "A flat pass from Hamann, straight through to Riise.",
-   "caption": "A flat pass from Hamann, straight through to Riise.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1179.02,
+   "end": 1183.31,
+   "text": "Nesta is more of a midfielder than a defender when AC Milan have the ball.",
+   "caption": "Nesta is more of a midfielder than a defender when AC Milan have the ball.",
+   "basis": "opinion"
   },
   {
    "id": "l225",
-   "voice": "main",
-   "start": 1182.76,
-   "end": 1185.39,
-   "text": "It is one touch too many, and Stam has it.",
-   "caption": "It is one touch too many, and Stam has it.",
-   "basis": "simulated",
-   "skill": "pass_short"
-  },
-  {
-   "id": "l226",
    "voice": "main",
    "start": 1190.61,
    "end": 1194.94,
@@ -2817,7 +2968,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l227",
+   "id": "l226",
    "voice": "main",
    "start": 1195.29,
    "end": 1199.34,
@@ -2826,82 +2977,107 @@
    "basis": "sourced"
   },
   {
-   "id": "l228",
+   "id": "l227",
    "voice": "main",
    "start": 1202.5,
-   "end": 1205.47,
-   "text": "Serginho is the free man, and Cafu has seen him.",
-   "caption": "Serginho is the free man, and Cafu has seen him.",
-   "basis": "simulated"
+   "end": 1206.2,
+   "text": "AC Milan win it in midfield, Pirlo with a good strong tackle.",
+   "caption": "AC Milan win it in midfield, Pirlo with a good strong tackle.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
+  },
+  {
+   "id": "l228",
+   "voice": "main",
+   "start": 1206.5,
+   "end": 1209.07,
+   "text": "Tomasson down the line now, at full pace.",
+   "caption": "Tomasson down the line now, at full pace.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Tomasson",
+   "team": "MIL"
   },
   {
    "id": "l229",
    "voice": "main",
-   "start": 1205.77,
-   "end": 1208.57,
-   "text": "Liverpool mop it up, and Hyypia walks it out.",
-   "caption": "Liverpool mop it up, and Hyypia walks it out.",
-   "basis": "simulated"
+   "start": 1209.37,
+   "end": 1212.62,
+   "text": "Tomasson looks up, and there is nobody in the middle.",
+   "caption": "Tomasson looks up, and there is nobody in the middle.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Tomasson",
+   "team": "MIL"
   },
   {
    "id": "l230",
    "voice": "second",
-   "start": 1208.87,
-   "end": 1213.03,
-   "text": "When AC Milan lose it, count how many run back. That is the real test.",
-   "caption": "When AC Milan lose it, count how many run back. That is the real test.",
+   "start": 1212.92,
+   "end": 1216.75,
+   "text": "Everybody in here has an opinion about Kaka. Including Carragher.",
+   "caption": "Everybody in here has an opinion about Kaka. Including Carragher.",
    "basis": "opinion"
   },
   {
    "id": "l231",
-   "voice": "main",
-   "start": 1214.98,
-   "end": 1218.68,
-   "text": "Liverpool are knocking on the door now. Alonso, Cisse, Riise.",
-   "caption": "Liverpool are knocking on the door now. Alonso, Cisse, Riise.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1219.54,
+   "end": 1223.37,
+   "text": "Cisse has tried the outside. I think he will try the inside next.",
+   "caption": "Cisse has tried the outside. I think he will try the inside next.",
+   "basis": "opinion"
   },
   {
    "id": "l232",
    "voice": "main",
-   "start": 1218.98,
-   "end": 1222.06,
-   "text": "It drops to Cafu, and he puts his foot through it.",
-   "caption": "It drops to Cafu, and he puts his foot through it.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Cafu",
-   "team": "MIL"
+   "start": 1223.67,
+   "end": 1227.21,
+   "text": "Dudek takes a touch with his feet and picks out Carragher.",
+   "caption": "Dudek takes a touch with his feet and picks out Carragher.",
+   "basis": "simulated"
   },
   {
    "id": "l233",
-   "voice": "second",
-   "start": 1222.36,
-   "end": 1226.59,
-   "text": "Cisse has the legs of Cafu over ten metres. Over thirty, I am not sure.",
-   "caption": "Cisse has the legs of Cafu over ten metres. Over thirty, I am not sure.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1227.51,
+   "end": 1229.28,
+   "text": "Pirlo, toe first, and away.",
+   "caption": "Pirlo, toe first, and away.",
+   "basis": "simulated"
   },
   {
    "id": "l234",
-   "voice": "second",
-   "start": 1228.21,
-   "end": 1232.55,
-   "text": "Shevchenko is pulling them all over the place, and somebody should use it.",
-   "caption": "Shevchenko is pulling them all over the place, and somebody should use it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1230.81,
+   "end": 1234.06,
+   "text": "Shevchenko hugs the line, and the ball sticks to him.",
+   "caption": "Shevchenko hugs the line, and the ball sticks to him.",
+   "basis": "simulated"
   },
   {
    "id": "l235",
-   "voice": "second",
-   "start": 1234.45,
-   "end": 1239.53,
-   "text": "Every time Tomasson gets it, Carragher takes one step back. That is one step too many.",
-   "caption": "Every time Tomasson gets it, Carragher takes one step back. That is one step too many.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1234.36,
+   "end": 1236.02,
+   "text": "Gerrard picks his pocket.",
+   "caption": "Gerrard picks his pocket.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Gerrard",
+   "team": "LIV"
   },
   {
    "id": "l236",
+   "voice": "second",
+   "start": 1236.32,
+   "end": 1239.58,
+   "text": "There is a pass on there, and Serginho has not seen it.",
+   "caption": "There is a pass on there, and Serginho has not seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l237",
    "voice": "main",
    "start": 1245.59,
    "end": 1250.43,
@@ -2910,7 +3086,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l237",
+   "id": "l238",
    "voice": "main",
    "start": 1256.97,
    "end": 1260.73,
@@ -2919,7 +3095,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l238",
+   "id": "l239",
    "voice": "main",
    "start": 1261.08,
    "end": 1262.57,
@@ -2928,25 +3104,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l239",
-   "voice": "second",
-   "start": 1265.49,
-   "end": 1269.83,
-   "text": "Liverpool are happy to sit and wait. It takes patience to break that down.",
-   "caption": "Liverpool are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
-  },
-  {
    "id": "l240",
    "voice": "second",
-   "start": 1272.46,
-   "end": 1275.95,
-   "text": "I like the look of AC Milan when they play it forward early.",
-   "caption": "I like the look of AC Milan when they play it forward early.",
+   "start": 1266.1,
+   "end": 1269.36,
+   "text": "Cisse likes it to his feet. Give it to him to his feet.",
+   "caption": "Cisse likes it to his feet. Give it to him to his feet.",
    "basis": "opinion"
   },
   {
    "id": "l241",
+   "voice": "main",
+   "start": 1269.66,
+   "end": 1272.68,
+   "text": "Hyypia hooks it over his shoulder to Luis Garcia.",
+   "caption": "Hyypia hooks it over his shoulder to Luis Garcia.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l242",
+   "voice": "main",
+   "start": 1272.98,
+   "end": 1276.4,
+   "text": "Cafu matches him step for step, and wins it on the line.",
+   "caption": "Cafu matches him step for step, and wins it on the line.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Cafu",
+   "team": "MIL"
+  },
+  {
+   "id": "l243",
    "voice": "second",
    "start": 1281.08,
    "end": 1284.62,
@@ -2955,25 +3143,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l242",
-   "voice": "second",
-   "start": 1287.54,
-   "end": 1291.2,
-   "text": "Gattuso is still running. I do not know where he gets it from.",
-   "caption": "Gattuso is still running. I do not know where he gets it from.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l243",
-   "voice": "second",
-   "start": 1293.53,
-   "end": 1296.27,
-   "text": "Traore plays with his head. It saves his legs.",
-   "caption": "Traore plays with his head. It saves his legs.",
-   "basis": "opinion"
-  },
-  {
    "id": "l244",
+   "voice": "second",
+   "start": 1287.95,
+   "end": 1292.53,
+   "text": "AC Milan have width. What they do not have is somebody arriving in the middle.",
+   "caption": "AC Milan have width. What they do not have is somebody arriving in the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l245",
+   "voice": "second",
+   "start": 1294.77,
+   "end": 1298.83,
+   "text": "Gerrard is walking a thin line there. One bad step and Pirlo is gone.",
+   "caption": "Gerrard is walking a thin line there. One bad step and Pirlo is gone.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l246",
    "voice": "main",
    "start": 1301.08,
    "end": 1307.68,
@@ -2982,7 +3170,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l245",
+   "id": "l247",
    "voice": "second",
    "start": 1308.03,
    "end": 1310.72,
@@ -2991,16 +3179,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l246",
+   "id": "l248",
    "voice": "second",
-   "start": 1314.7,
-   "end": 1319.44,
-   "text": "Look how early Gattuso turns his head. He has the picture before he has the ball.",
-   "caption": "Look how early Gattuso turns his head. He has the picture before he has the ball.",
+   "start": 1313.33,
+   "end": 1317.45,
+   "text": "You can see Traore counting heads. He wants to know who is behind him.",
+   "caption": "You can see Traore counting heads. He wants to know who is behind him.",
    "basis": "opinion"
   },
   {
-   "id": "l247",
+   "id": "l249",
    "voice": "main",
    "start": 1321.38,
    "end": 1324.69,
@@ -3009,82 +3197,73 @@
    "basis": "sourced"
   },
   {
-   "id": "l248",
-   "voice": "main",
-   "start": 1327.63,
-   "end": 1331.56,
-   "text": "Dida claps his hands, wants everybody out, and gives it to Nesta.",
-   "caption": "Dida claps his hands, wants everybody out, and gives it to Nesta.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Dida",
-   "team": "MIL"
-  },
-  {
-   "id": "l249",
-   "voice": "main",
-   "start": 1331.86,
-   "end": 1333.41,
-   "text": "Kaka cannot keep it in.",
-   "caption": "Kaka cannot keep it in.",
-   "basis": "simulated"
-  },
-  {
    "id": "l250",
    "voice": "second",
-   "start": 1333.71,
-   "end": 1338.05,
-   "text": "Shevchenko gives you nothing for an hour, and then he gives you the match.",
-   "caption": "Shevchenko gives you nothing for an hour, and then he gives you the match.",
+   "start": 1329.03,
+   "end": 1333.83,
+   "text": "Look how early Serginho turns his head. He has the picture before he has the ball.",
+   "caption": "Look how early Serginho turns his head. He has the picture before he has the ball.",
    "basis": "opinion"
   },
   {
    "id": "l251",
-   "voice": "second",
-   "start": 1339.76,
-   "end": 1342.95,
-   "text": "Liverpool are playing around the block. Go through it.",
-   "caption": "Liverpool are playing around the block. Go through it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1334.13,
+   "end": 1337.21,
+   "text": "Smicer is chasing shadows. Stam, Cafu, Stam again.",
+   "caption": "Smicer is chasing shadows. Stam, Cafu, Stam again.",
+   "basis": "simulated"
   },
   {
    "id": "l252",
-   "voice": "second",
-   "start": 1345.16,
-   "end": 1349.16,
-   "text": "You can see Stam counting heads. He wants to know who is behind him.",
-   "caption": "You can see Stam counting heads. He wants to know who is behind him.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1337.51,
+   "end": 1341.28,
+   "text": "And it will not come down for Tomasson. Traore heads it clear.",
+   "caption": "And it will not come down for Tomasson. Traore heads it clear.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Traore",
+   "team": "LIV"
   },
   {
    "id": "l253",
    "voice": "second",
-   "start": 1350.61,
-   "end": 1353.41,
-   "text": "Smicer does his best work before the ball comes.",
-   "caption": "Smicer does his best work before the ball comes.",
+   "start": 1342.97,
+   "end": 1347.71,
+   "text": "AC Milan are defending in one half of the pitch, and they look comfortable there.",
+   "caption": "AC Milan are defending in one half of the pitch, and they look comfortable there.",
    "basis": "opinion"
   },
   {
    "id": "l254",
-   "voice": "main",
-   "start": 1353.71,
-   "end": 1356.0,
-   "text": "Now Liverpool build, through Alonso.",
-   "caption": "Now Liverpool build, through Alonso.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1349.17,
+   "end": 1353.33,
+   "text": "Pirlo is on tiptoe, waiting to nip in. He loves that part of the game.",
+   "caption": "Pirlo is on tiptoe, waiting to nip in. He loves that part of the game.",
+   "basis": "opinion"
   },
   {
    "id": "l255",
    "voice": "main",
-   "start": 1356.3,
-   "end": 1358.81,
-   "text": "Maldini gets up early, and gets it away.",
-   "caption": "Maldini gets up early, and gets it away.",
+   "start": 1353.63,
+   "end": 1356.2,
+   "text": "Hamann, on the ball, inside his own half.",
+   "caption": "Hamann, on the ball, inside his own half.",
    "basis": "simulated"
   },
   {
    "id": "l256",
+   "voice": "main",
+   "start": 1356.5,
+   "end": 1359.53,
+   "text": "Turned away by Maldini, and AC Milan can breathe.",
+   "caption": "Turned away by Maldini, and AC Milan can breathe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l257",
    "voice": "main",
    "start": 1365.61,
    "end": 1370.73,
@@ -3093,7 +3272,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l257",
+   "id": "l258",
    "voice": "main",
    "start": 1371.08,
    "end": 1374.39,
@@ -3102,7 +3281,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l258",
+   "id": "l259",
    "voice": "second",
    "start": 1374.74,
    "end": 1382.05,
@@ -3111,16 +3290,25 @@
    "basis": "opinion"
   },
   {
-   "id": "l259",
+   "id": "l260",
    "voice": "second",
    "start": 1384.55,
-   "end": 1389.46,
-   "text": "Watch how Tomasson uses his body. Hamann can see the ball, but he cannot get to it.",
-   "caption": "Watch how Tomasson uses his body. Hamann can see the ball, but he cannot get to it.",
+   "end": 1388.78,
+   "text": "Tomasson is pulling them all over the place, and somebody should use it.",
+   "caption": "Tomasson is pulling them all over the place, and somebody should use it.",
    "basis": "opinion"
   },
   {
-   "id": "l260",
+   "id": "l261",
+   "voice": "second",
+   "start": 1391.28,
+   "end": 1395.16,
+   "text": "Kaka is not getting much service. He may have to come and find it.",
+   "caption": "Kaka is not getting much service. He may have to come and find it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l262",
    "voice": "main",
    "start": 1396.46,
    "end": 1400.73,
@@ -3129,7 +3317,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l261",
+   "id": "l263",
    "voice": "main",
    "start": 1401.08,
    "end": 1403.36,
@@ -3138,7 +3326,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l262",
+   "id": "l264",
    "voice": "main",
    "start": 1411.88,
    "end": 1418.42,
@@ -3147,7 +3335,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l263",
+   "id": "l265",
    "voice": "second",
    "start": 1418.77,
    "end": 1422.55,
@@ -3156,7 +3344,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l264",
+   "id": "l266",
    "voice": "main",
    "start": 1423.7,
    "end": 1426.38,
@@ -3165,7 +3353,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l265",
+   "id": "l267",
    "voice": "main",
    "start": 1427.98,
    "end": 1430.09,
@@ -3174,7 +3362,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l266",
+   "id": "l268",
    "voice": "second",
    "start": 1430.44,
    "end": 1435.36,
@@ -3183,7 +3371,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l267",
+   "id": "l269",
    "voice": "main",
    "start": 1435.71,
    "end": 1437.31,
@@ -3192,336 +3380,336 @@
    "basis": "sourced"
   },
   {
-   "id": "l268",
+   "id": "l270",
    "voice": "main",
    "start": 1438.46,
-   "end": 1441.08,
-   "text": "Liverpool. Here is Hamann, number sixteen.",
-   "caption": "Liverpool. Here is Hamann, number sixteen.",
+   "end": 1442.62,
+   "text": "Liverpool. Hamann looks at the goalkeeper once, and then at the ball.",
+   "caption": "Liverpool. Hamann looks at the goalkeeper once, and then at the ball.",
    "basis": "sourced"
-  },
-  {
-   "id": "l269",
-   "voice": "main",
-   "start": 1442.68,
-   "end": 1443.32,
-   "text": "Scores!",
-   "caption": "Scores!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l270",
-   "voice": "second",
-   "start": 1443.67,
-   "end": 1448.24,
-   "text": "He has a broken bone in his foot. He walked up as if he was going to the shop.",
-   "caption": "He has a broken bone in his foot. He walked up as if he was going to the shop.",
-   "basis": "opinion"
   },
   {
    "id": "l271",
    "voice": "main",
-   "start": 1448.59,
-   "end": 1450.42,
-   "text": "AC Milan nil, Liverpool one.",
-   "caption": "AC Milan nil, Liverpool one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l272",
-   "voice": "main",
-   "start": 1451.57,
-   "end": 1453.23,
-   "text": "AC Milan. Up steps Pirlo.",
-   "caption": "AC Milan. Up steps Pirlo.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l273",
-   "voice": "main",
-   "start": 1454.83,
-   "end": 1456.32,
-   "text": "Saved! Dudek saves it!",
-   "caption": "Saved! Dudek saves it!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l274",
-   "voice": "second",
-   "start": 1456.67,
-   "end": 1460.27,
-   "text": "Dudek is dancing on his line, waving his arms, and it works.",
-   "caption": "Dudek is dancing on his line, waving his arms, and it works.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l275",
-   "voice": "main",
-   "start": 1460.62,
-   "end": 1462.45,
-   "text": "AC Milan nil, Liverpool one.",
-   "caption": "AC Milan nil, Liverpool one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l276",
-   "voice": "main",
-   "start": 1463.6,
-   "end": 1465.54,
-   "text": "Liverpool. Number nine, Cisse.",
-   "caption": "Liverpool. Number nine, Cisse.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l277",
-   "voice": "main",
-   "start": 1467.14,
-   "end": 1468.01,
-   "text": "In it goes!",
-   "caption": "In it goes!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l278",
-   "voice": "main",
-   "start": 1468.36,
-   "end": 1470.19,
-   "text": "AC Milan nil, Liverpool two.",
-   "caption": "AC Milan nil, Liverpool two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l279",
-   "voice": "main",
-   "start": 1471.34,
-   "end": 1474.53,
-   "text": "AC Milan. Tomasson is on his way. It is a long walk.",
-   "caption": "AC Milan. Tomasson is on his way. It is a long walk.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l280",
-   "voice": "main",
-   "start": 1476.13,
-   "end": 1477.96,
+   "start": 1444.22,
+   "end": 1446.05,
    "text": "That is a very good penalty!",
    "caption": "That is a very good penalty!",
    "basis": "sourced"
   },
   {
+   "id": "l272",
+   "voice": "second",
+   "start": 1446.4,
+   "end": 1450.97,
+   "text": "He has a broken bone in his foot. He walked up as if he was going to the shop.",
+   "caption": "He has a broken bone in his foot. He walked up as if he was going to the shop.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l273",
+   "voice": "main",
+   "start": 1451.32,
+   "end": 1453.15,
+   "text": "AC Milan nil, Liverpool one.",
+   "caption": "AC Milan nil, Liverpool one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l274",
+   "voice": "main",
+   "start": 1454.3,
+   "end": 1455.9,
+   "text": "AC Milan. Pirlo is next.",
+   "caption": "AC Milan. Pirlo is next.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l275",
+   "voice": "main",
+   "start": 1457.5,
+   "end": 1458.99,
+   "text": "Saved! Dudek saves it!",
+   "caption": "Saved! Dudek saves it!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l276",
+   "voice": "second",
+   "start": 1459.34,
+   "end": 1462.94,
+   "text": "Dudek is dancing on his line, waving his arms, and it works.",
+   "caption": "Dudek is dancing on his line, waving his arms, and it works.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l277",
+   "voice": "main",
+   "start": 1463.29,
+   "end": 1465.12,
+   "text": "AC Milan nil, Liverpool one.",
+   "caption": "AC Milan nil, Liverpool one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l278",
+   "voice": "main",
+   "start": 1466.27,
+   "end": 1468.67,
+   "text": "Liverpool. Here is Cisse, number nine.",
+   "caption": "Liverpool. Here is Cisse, number nine.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l279",
+   "voice": "main",
+   "start": 1470.27,
+   "end": 1471.02,
+   "text": "It is in!",
+   "caption": "It is in!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l280",
+   "voice": "main",
+   "start": 1471.37,
+   "end": 1473.2,
+   "text": "AC Milan nil, Liverpool two.",
+   "caption": "AC Milan nil, Liverpool two.",
+   "basis": "sourced"
+  },
+  {
    "id": "l281",
    "voice": "main",
-   "start": 1478.31,
-   "end": 1480.14,
-   "text": "AC Milan one, Liverpool two.",
-   "caption": "AC Milan one, Liverpool two.",
+   "start": 1474.35,
+   "end": 1476.01,
+   "text": "AC Milan. It is Tomasson.",
+   "caption": "AC Milan. It is Tomasson.",
    "basis": "sourced"
   },
   {
    "id": "l282",
    "voice": "main",
-   "start": 1481.29,
-   "end": 1485.4,
-   "text": "Liverpool. Riise looks at the goalkeeper once, and then at the ball.",
-   "caption": "Liverpool. Riise looks at the goalkeeper once, and then at the ball.",
+   "start": 1477.61,
+   "end": 1478.76,
+   "text": "He puts it away!",
+   "caption": "He puts it away!",
    "basis": "sourced"
   },
   {
    "id": "l283",
    "voice": "main",
-   "start": 1487.0,
-   "end": 1488.43,
-   "text": "Saved! Dida saves it!",
-   "caption": "Saved! Dida saves it!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l284",
-   "voice": "second",
-   "start": 1488.78,
-   "end": 1492.09,
-   "text": "Low, and Dida stretches all the way. It is alive again.",
-   "caption": "Low, and Dida stretches all the way. It is alive again.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l285",
-   "voice": "main",
-   "start": 1492.44,
-   "end": 1494.27,
+   "start": 1479.11,
+   "end": 1480.94,
    "text": "AC Milan one, Liverpool two.",
    "caption": "AC Milan one, Liverpool two.",
    "basis": "sourced"
   },
   {
-   "id": "l286",
+   "id": "l284",
    "voice": "main",
-   "start": 1495.42,
-   "end": 1497.59,
-   "text": "AC Milan. Kaka puts the ball down.",
-   "caption": "AC Milan. Kaka puts the ball down.",
+   "start": 1482.09,
+   "end": 1483.98,
+   "text": "Liverpool. Number six, Riise.",
+   "caption": "Liverpool. Number six, Riise.",
    "basis": "sourced"
+  },
+  {
+   "id": "l285",
+   "voice": "main",
+   "start": 1485.58,
+   "end": 1487.01,
+   "text": "Saved! Dida saves it!",
+   "caption": "Saved! Dida saves it!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l286",
+   "voice": "second",
+   "start": 1487.36,
+   "end": 1490.67,
+   "text": "Low, and Dida stretches all the way. It is alive again.",
+   "caption": "Low, and Dida stretches all the way. It is alive again.",
+   "basis": "opinion"
   },
   {
    "id": "l287",
    "voice": "main",
-   "start": 1499.19,
-   "end": 1500.28,
-   "text": "Yes! He scores!",
-   "caption": "Yes! He scores!",
+   "start": 1491.02,
+   "end": 1492.85,
+   "text": "AC Milan one, Liverpool two.",
+   "caption": "AC Milan one, Liverpool two.",
    "basis": "sourced"
   },
   {
    "id": "l288",
    "voice": "main",
-   "start": 1500.63,
-   "end": 1501.39,
-   "text": "Two each.",
-   "caption": "Two each.",
+   "start": 1494.0,
+   "end": 1496.97,
+   "text": "AC Milan. Kaka is on his way. It is a long walk.",
+   "caption": "AC Milan. Kaka is on his way. It is a long walk.",
    "basis": "sourced"
   },
   {
    "id": "l289",
    "voice": "main",
-   "start": 1502.54,
-   "end": 1504.14,
-   "text": "Liverpool. It is Smicer.",
-   "caption": "Liverpool. It is Smicer.",
+   "start": 1498.57,
+   "end": 1500.06,
+   "text": "He makes it look easy!",
+   "caption": "He makes it look easy!",
    "basis": "sourced"
   },
   {
    "id": "l290",
    "voice": "main",
-   "start": 1505.74,
-   "end": 1506.94,
-   "text": "Goal! No mistake!",
-   "caption": "Goal! No mistake!",
+   "start": 1500.41,
+   "end": 1501.16,
+   "text": "Two each.",
+   "caption": "Two each.",
    "basis": "sourced"
   },
   {
    "id": "l291",
+   "voice": "main",
+   "start": 1502.31,
+   "end": 1504.08,
+   "text": "Liverpool. Up steps Smicer.",
+   "caption": "Liverpool. Up steps Smicer.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l292",
+   "voice": "main",
+   "start": 1505.68,
+   "end": 1506.55,
+   "text": "In it goes!",
+   "caption": "In it goes!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l293",
    "voice": "second",
-   "start": 1507.29,
-   "end": 1511.24,
+   "start": 1506.9,
+   "end": 1510.84,
    "text": "The last kick he will ever take for Liverpool. He kisses the badge.",
    "caption": "The last kick he will ever take for Liverpool. He kisses the badge.",
    "basis": "opinion"
   },
   {
-   "id": "l292",
+   "id": "l294",
    "voice": "main",
-   "start": 1511.59,
-   "end": 1513.53,
+   "start": 1511.19,
+   "end": 1513.13,
    "text": "AC Milan two, Liverpool three.",
    "caption": "AC Milan two, Liverpool three.",
    "basis": "sourced"
   },
   {
-   "id": "l293",
+   "id": "l295",
    "voice": "main",
-   "start": 1514.68,
-   "end": 1517.87,
-   "text": "AC Milan. Now Shevchenko. You could hear a pin drop.",
-   "caption": "AC Milan. Now Shevchenko. You could hear a pin drop.",
+   "start": 1514.28,
+   "end": 1516.79,
+   "text": "AC Milan. Shevchenko puts the ball down.",
+   "caption": "AC Milan. Shevchenko puts the ball down.",
    "basis": "sourced"
   },
   {
-   "id": "l294",
+   "id": "l296",
    "voice": "main",
-   "start": 1519.47,
-   "end": 1522.27,
+   "start": 1518.39,
+   "end": 1521.19,
    "text": "Saved! Dudek saves it! Liverpool have won it!",
    "caption": "Saved! Dudek saves it! Liverpool have won it!",
    "basis": "sourced"
   },
   {
-   "id": "l295",
+   "id": "l297",
    "voice": "second",
-   "start": 1522.62,
-   "end": 1526.96,
+   "start": 1521.54,
+   "end": 1525.88,
    "text": "The best striker in Europe, right down the middle, and one hand stays up.",
    "caption": "The best striker in Europe, right down the middle, and one hand stays up.",
    "basis": "opinion"
   },
   {
-   "id": "l296",
+   "id": "l298",
    "voice": "main",
-   "start": 1527.31,
-   "end": 1531.75,
+   "start": 1526.23,
+   "end": 1530.67,
    "text": "Liverpool are champions of Europe for the fifth time! From three nil down!",
    "caption": "Liverpool are champions of Europe for the fifth time! From three nil down!",
    "basis": "sourced"
   },
   {
-   "id": "l297",
+   "id": "l299",
    "voice": "second",
-   "start": 1532.1,
-   "end": 1537.19,
+   "start": 1531.02,
+   "end": 1536.11,
    "text": "They get to keep the cup now. Five wins, and it is yours. It is written in the rules.",
    "caption": "They get to keep the cup now. Five wins, and it is yours. It is written in the rules.",
    "basis": "opinion"
   },
   {
-   "id": "l298",
+   "id": "l300",
    "voice": "main",
-   "start": 1537.54,
-   "end": 1544.08,
+   "start": 1536.46,
+   "end": 1543.0,
    "text": "And for Milan, six minutes. A hundred and fourteen good minutes, and six that nobody will ever let them forget.",
    "caption": "And for Milan, six minutes. A hundred and fourteen good minutes, and six that nobody will ever let them forget.",
    "basis": "sourced"
   },
   {
-   "id": "l299",
+   "id": "l301",
    "voice": "main",
-   "start": 1545.23,
-   "end": 1549.39,
+   "start": 1544.15,
+   "end": 1548.31,
    "text": "Goals for AC Milan. Maldini, one. Crespo, thirty-nine and forty-four.",
    "caption": "Goals for AC Milan. Maldini, one. Crespo, thirty-nine and forty-four.",
    "basis": "sourced"
   },
   {
-   "id": "l300",
+   "id": "l302",
    "voice": "main",
-   "start": 1549.74,
-   "end": 1554.24,
+   "start": 1548.66,
+   "end": 1553.16,
    "text": "Goals for Liverpool. Gerrard, fifty-four. Smicer, fifty-six. Alonso, sixty.",
    "caption": "Goals for Liverpool. Gerrard, fifty-four. Smicer, fifty-six. Alonso, sixty.",
    "basis": "sourced"
   },
   {
-   "id": "l301",
+   "id": "l303",
    "voice": "main",
-   "start": 1554.59,
-   "end": 1557.78,
+   "start": 1553.51,
+   "end": 1556.7,
    "text": "In the referee's notebook tonight, two yellow cards.",
    "caption": "In the referee's notebook tonight, two yellow cards.",
    "basis": "sourced"
   },
   {
-   "id": "l302",
+   "id": "l304",
    "voice": "second",
-   "start": 1558.13,
-   "end": 1563.33,
+   "start": 1557.05,
+   "end": 1562.25,
    "text": "If your team is ever three nil down at half-time, do not leave. That is the only lesson.",
    "caption": "If your team is ever three nil down at half-time, do not leave. That is the only lesson.",
    "basis": "sourced"
   },
   {
-   "id": "l303",
+   "id": "l305",
    "voice": "second",
-   "start": 1563.68,
-   "end": 1569.17,
-   "text": "Every goal, every booking and every change is on record. The play that links them is our own.",
-   "caption": "Every goal, every booking and every change is on record. The play that links them is our own.",
+   "start": 1562.6,
+   "end": 1570.43,
+   "text": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
+   "caption": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
    "basis": "sourced"
   },
   {
-   "id": "l304",
+   "id": "l306",
    "voice": "main",
-   "start": 1569.52,
-   "end": 1574.47,
-   "text": "There are more of these nights on the channel. Pick one, and we will see you there.",
-   "caption": "There are more of these nights on the channel. Pick one, and we will see you there.",
+   "start": 1570.78,
+   "end": 1576.07,
+   "text": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
+   "caption": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
    "basis": "opinion"
   }
  ]

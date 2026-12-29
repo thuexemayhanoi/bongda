@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 2019,
  "key": "012-mancity-tottenham-2019",
- "length_s": 1288.1,
+ "length_s": 1285.9,
  "teams": [
   "Man City",
   "Tottenham"
@@ -66,8 +66,8 @@
   },
   {
    "name": "second half",
-   "start": 661.15,
-   "end": 1232.15,
+   "start": 660.87,
+   "end": 1231.87,
    "clock_from": 45,
    "clock_to": 97,
    "warp": [
@@ -178,7 +178,7 @@
    }
   },
   {
-   "t": 305.96,
+   "t": 305.4,
    "clock_t": 301.28,
    "type": "background",
    "minute": "13"
@@ -193,13 +193,31 @@
    "t": 351.28,
    "clock_t": 351.28,
    "type": "chance",
-   "minute": "18"
+   "minute": "18",
+   "player": "David Silva",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "MCI",
+   "words": [
+    "David Silva tries his luck from outside the box!",
+    "Too high. That one is for the people behind the goal."
+   ]
   },
   {
    "t": 371.28,
    "clock_t": 371.28,
    "type": "chance",
-   "minute": "20"
+   "minute": "20",
+   "player": "Eriksen",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "TOT",
+   "words": [
+    "Eriksen hits one with his left foot, from outside the box!",
+    "Eriksen gets under it, and it goes over."
+   ]
   },
   {
    "t": 381.28,
@@ -235,7 +253,17 @@
    "t": 491.28,
    "clock_t": 491.28,
    "type": "chance",
-   "minute": "32"
+   "minute": "32",
+   "player": "Bernardo",
+   "helper": "Walker",
+   "head": false,
+   "foot": "R",
+   "flank": "right",
+   "team": "MCI",
+   "words": [
+    "Walker finds Bernardo, on the right side!",
+    "He pulls it across the goal, and wide."
+   ]
   },
   {
    "t": 521.28,
@@ -247,13 +275,27 @@
    "t": 541.28,
    "clock_t": 541.28,
    "type": "injury",
-   "minute": "37"
+   "minute": "37",
+   "hurt": "Sissoko",
+   "hurt_team": "TOT",
+   "act": ""
   },
   {
-   "t": 550.52,
+   "t": 549.93,
    "clock_t": 541.28,
    "type": "block",
-   "minute": "37"
+   "minute": "37",
+   "player": "Aguero",
+   "helper": "De Bruyne",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "flank": "right",
+   "team": "MCI",
+   "words": [
+    "De Bruyne to Aguero, on the right side of the box! He shoots!",
+    "Man City have to start again. Tottenham got the block in."
+   ]
   },
   {
    "t": 581.28,
@@ -262,7 +304,7 @@
    "minute": "41"
   },
   {
-   "t": 588.98,
+   "t": 588.92,
    "clock_t": 581.48,
    "type": "card",
    "minute": "41",
@@ -273,7 +315,7 @@
    "signal": "yellow_card"
   },
   {
-   "t": 593.01,
+   "t": 593.22,
    "clock_t": 581.58,
    "type": "substitution",
    "minute": "41",
@@ -289,26 +331,46 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 603.0,
+   "t": 602.56,
    "clock_t": 601.28,
    "type": "chance",
-   "minute": "43"
+   "minute": "43",
+   "player": "Son",
+   "helper": "Eriksen",
+   "foot": "L",
+   "head": false,
+   "dist": 11,
+   "flank": "left",
+   "team": "TOT",
+   "words": [
+    "Eriksen picks out Son, on the left side of the box. The shot!",
+    "Ederson watches it go past his post."
+   ]
   },
   {
    "t": 621.28,
    "clock_t": 621.28,
    "type": "save",
-   "minute": "45"
+   "minute": "45",
+   "player": "De Bruyne",
+   "head": false,
+   "foot": "L",
+   "dist": 19,
+   "team": "MCI",
+   "words": [
+    "De Bruyne, with the left, from outside!",
+    "Lloris goes down and gets there!"
+   ]
   },
   {
-   "t": 623.8,
+   "t": 624.28,
    "clock_t": 621.28,
    "type": "background",
    "minute": "45"
   },
   {
-   "t": 691.35,
-   "clock_t": 691.35,
+   "t": 691.07,
+   "clock_t": 691.07,
    "type": "card",
    "minute": "48",
    "team": "TOT",
@@ -318,32 +380,60 @@
    "signal": "yellow_card"
   },
   {
-   "t": 701.15,
-   "clock_t": 701.15,
+   "t": 700.87,
+   "clock_t": 700.87,
    "type": "chance",
-   "minute": "49"
+   "minute": "49",
+   "player": "De Bruyne",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "MCI",
+   "words": [
+    "De Bruyne, from outside the box. Why not?",
+    "Over the bar."
+   ]
   },
   {
-   "t": 711.26,
-   "clock_t": 711.15,
+   "t": 710.87,
+   "clock_t": 710.87,
    "type": "save",
-   "minute": "50"
+   "minute": "50",
+   "player": "Sterling",
+   "helper": "David Silva",
+   "head": false,
+   "foot": "R",
+   "dist": 8,
+   "team": "MCI",
+   "words": [
+    "David Silva dances past two, he gives it to Sterling, eight metres out!",
+    "Lloris spreads himself! And the second one goes past the post!"
+   ]
   },
   {
-   "t": 731.15,
-   "clock_t": 731.15,
+   "t": 730.87,
+   "clock_t": 730.87,
    "type": "background",
    "minute": "52"
   },
   {
-   "t": 751.15,
-   "clock_t": 751.15,
+   "t": 750.87,
+   "clock_t": 750.87,
    "type": "save",
-   "minute": "54"
+   "minute": "54",
+   "player": "De Bruyne",
+   "helper": "Aguero",
+   "head": false,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Aguero lays it back, De Bruyne hits it!",
+    "Lloris, one hand, over the top! He is having one of those nights!"
+   ]
   },
   {
-   "t": 755.56,
-   "clock_t": 751.35,
+   "t": 755.3,
+   "clock_t": 751.07,
    "type": "card",
    "minute": "54",
    "team": "TOT",
@@ -353,20 +443,39 @@
    "signal": "yellow_card"
   },
   {
-   "t": 771.15,
-   "clock_t": 771.15,
+   "t": 770.87,
+   "clock_t": 770.87,
    "type": "chance",
-   "minute": "56"
+   "minute": "56",
+   "player": "David Silva",
+   "helper": "Gundogan",
+   "foot": "R",
+   "head": true,
+   "dist": 11,
+   "team": "MCI",
+   "words": [
+    "A cross from Gundogan, and David Silva is up for the header!",
+    "Over it goes."
+   ]
   },
   {
-   "t": 791.15,
-   "clock_t": 791.15,
+   "t": 790.87,
+   "clock_t": 790.87,
    "type": "save",
-   "minute": "58"
+   "minute": "58",
+   "player": "Llorente",
+   "helper": "Alli",
+   "head": true,
+   "foot": "R",
+   "team": "TOT",
+   "words": [
+    "Alli lifts it in, Llorente gets his head to it!",
+    "Ederson pushes it away."
+   ]
   },
   {
-   "t": 801.15,
-   "clock_t": 801.15,
+   "t": 800.87,
+   "clock_t": 800.87,
    "type": "goal",
    "minute": "59",
    "skill": [
@@ -388,14 +497,14 @@
    }
   },
   {
-   "t": 841.15,
-   "clock_t": 841.15,
+   "t": 840.87,
+   "clock_t": 840.87,
    "type": "background",
    "minute": "63"
   },
   {
-   "t": 847.0,
-   "clock_t": 841.45,
+   "t": 846.79,
+   "clock_t": 841.17,
    "type": "substitution",
    "minute": "63",
    "team": "MCI",
@@ -410,27 +519,36 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 871.15,
-   "clock_t": 871.15,
+   "t": 870.87,
+   "clock_t": 870.87,
    "type": "background",
    "minute": "66"
   },
   {
-   "t": 911.15,
-   "clock_t": 911.15,
+   "t": 910.87,
+   "clock_t": 910.87,
    "type": "law",
    "law": "ten_yards",
    "minute": "70"
   },
   {
-   "t": 931.15,
-   "clock_t": 931.15,
+   "t": 930.87,
+   "clock_t": 930.87,
    "type": "save",
-   "minute": "72"
+   "minute": "72",
+   "player": "Son",
+   "head": false,
+   "foot": "R",
+   "flank": "right",
+   "team": "TOT",
+   "words": [
+    "Son gets behind them, on the right!",
+    "Ederson saves it with his legs, and it is a corner. Keep an eye on this corner."
+   ]
   },
   {
-   "t": 945.15,
-   "clock_t": 945.15,
+   "t": 944.87,
+   "clock_t": 944.87,
    "type": "goal",
    "minute": "73",
    "skill": [
@@ -452,26 +570,37 @@
    }
   },
   {
-   "t": 970.05,
-   "clock_t": 959.15,
+   "t": 970.18,
+   "clock_t": 958.87,
    "type": "story",
    "minute": "74"
   },
   {
-   "t": 978.17,
-   "clock_t": 973.15,
+   "t": 978.33,
+   "clock_t": 972.87,
    "type": "story",
    "minute": "75"
   },
   {
-   "t": 993.81,
-   "clock_t": 987.15,
+   "t": 994.0,
+   "clock_t": 986.87,
    "type": "chance",
-   "minute": "76"
+   "minute": "76",
+   "player": "Aguero",
+   "helper": "Sterling",
+   "foot": "L",
+   "head": false,
+   "dist": 11,
+   "flank": "left",
+   "team": "MCI",
+   "words": [
+    "Sterling finds Aguero, on the left side of the box!",
+    "High from Aguero, much too high."
+   ]
   },
   {
-   "t": 997.35,
-   "clock_t": 997.35,
+   "t": 997.68,
+   "clock_t": 997.07,
    "type": "card",
    "minute": "77",
    "team": "TOT",
@@ -481,32 +610,62 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1007.15,
-   "clock_t": 1007.15,
+   "t": 1006.87,
+   "clock_t": 1006.87,
    "type": "block",
-   "minute": "78"
+   "minute": "78",
+   "player": "Bernardo",
+   "helper": "Kompany",
+   "foot": "L",
+   "head": false,
+   "dist": 11,
+   "flank": "right",
+   "team": "MCI",
+   "words": [
+    "Kompany to Bernardo, on the right side of the box! He shoots!",
+    "Blocked, and Tottenham get it away."
+   ]
   },
   {
-   "t": 1017.15,
-   "clock_t": 1017.15,
+   "t": 1016.87,
+   "clock_t": 1016.87,
    "type": "chance",
-   "minute": "79"
+   "minute": "79",
+   "player": "Gundogan",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "flank": "right",
+   "team": "MCI",
+   "words": [
+    "Tottenham only half clear it, and Gundogan is waiting! He shoots!",
+    "He leans back, and it goes over."
+   ]
   },
   {
-   "t": 1027.15,
-   "clock_t": 1027.15,
+   "t": 1026.87,
+   "clock_t": 1026.87,
    "type": "save",
-   "minute": "80"
+   "minute": "80",
+   "player": "Aguero",
+   "helper": "Walker",
+   "head": true,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Walker crosses, Aguero heads it!",
+    "Lloris! Up in the corner, he pushes it over!"
+   ]
   },
   {
-   "t": 1047.15,
-   "clock_t": 1047.15,
+   "t": 1046.87,
+   "clock_t": 1046.87,
    "type": "background",
    "minute": "82"
   },
   {
-   "t": 1053.68,
-   "clock_t": 1047.45,
+   "t": 1053.75,
+   "clock_t": 1047.17,
    "type": "substitution",
    "minute": "82",
    "team": "TOT",
@@ -521,8 +680,8 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1067.45,
-   "clock_t": 1067.45,
+   "t": 1067.17,
+   "clock_t": 1067.17,
    "type": "substitution",
    "minute": "84",
    "team": "MCI",
@@ -537,26 +696,45 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1077.15,
-   "clock_t": 1077.15,
+   "t": 1076.87,
+   "clock_t": 1076.87,
    "type": "save",
-   "minute": "85"
+   "minute": "85",
+   "player": "Eriksen",
+   "foot": "L",
+   "head": false,
+   "dist": 28,
+   "team": "TOT",
+   "words": [
+    "It drops for Eriksen, from a long way out!",
+    "Ederson drops on it, right by the post."
+   ]
   },
   {
-   "t": 1087.15,
-   "clock_t": 1087.15,
+   "t": 1086.87,
+   "clock_t": 1086.87,
    "type": "chance",
-   "minute": "86"
+   "minute": "86",
+   "player": "Gundogan",
+   "helper": "Sane",
+   "head": false,
+   "foot": "L",
+   "dist": 5,
+   "team": "MCI",
+   "words": [
+    "Sane heads it back, Gundogan, five metres out, with his left!",
+    "Over! He has put it over! He had time to shave!"
+   ]
   },
   {
-   "t": 1107.15,
-   "clock_t": 1107.15,
+   "t": 1106.87,
+   "clock_t": 1106.87,
    "type": "background",
    "minute": "88"
   },
   {
-   "t": 1144.66,
-   "clock_t": 1144.66,
+   "t": 1144.38,
+   "clock_t": 1144.38,
    "type": "substitution",
    "minute": "90+1",
    "team": "TOT",
@@ -571,23 +749,41 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1178.15,
-   "clock_t": 1178.15,
+   "t": 1177.87,
+   "clock_t": 1177.87,
    "type": "disallowed",
    "minute": "90+3",
+   "player": "Sterling",
+   "helper": "Aguero",
+   "head": false,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Eriksen plays it back, that is a terrible ball! Bernardo gets a touch, Aguero, to Sterling! Sterling scores!",
+    "Five three! Five three! City are in the semi-final! Guardiola is running down the line!"
+   ],
    "signal": "flag_offside"
   },
   {
-   "t": 1195.15,
-   "clock_t": 1195.15,
+   "t": 1194.87,
+   "clock_t": 1194.87,
    "type": "story",
    "minute": "90+4"
   },
   {
-   "t": 1222.15,
-   "clock_t": 1222.15,
+   "t": 1221.87,
+   "clock_t": 1221.87,
    "type": "block",
-   "minute": "90+6"
+   "minute": "90+6",
+   "player": "Son",
+   "helper": "Davies",
+   "head": false,
+   "foot": "R",
+   "team": "TOT",
+   "words": [
+    "Davies finds Son, he could finish it!",
+    "Blocked. It does not matter."
+   ]
   }
  ],
  "lines": [
@@ -849,63 +1045,63 @@
    "id": "l028",
    "voice": "second",
    "start": 132.33,
-   "end": 137.18,
-   "text": "A goalkeeper works all the time, even now. Ederson moves up when his team move up.",
-   "caption": "A goalkeeper works all the time, even now. Ederson moves up when his team move up.",
+   "end": 134.67,
+   "text": "Man City have started on the front foot.",
+   "caption": "Man City have started on the front foot.",
    "basis": "opinion"
   },
   {
    "id": "l029",
    "voice": "main",
-   "start": 138.52,
-   "end": 142.06,
-   "text": "David Silva has a look round first. Now he wants the ball.",
-   "caption": "David Silva has a look round first. Now he wants the ball.",
+   "start": 136.01,
+   "end": 138.41,
+   "text": "Laporte kills it with his first touch.",
+   "caption": "Laporte kills it with his first touch.",
    "basis": "simulated",
-   "skill": "scan",
-   "player": "David Silva",
+   "skill": "first_touch",
+   "player": "Laporte",
    "team": "MCI"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 142.36,
-   "end": 145.44,
-   "text": "David Silva lifts it over one man, down to Aguero.",
-   "caption": "David Silva lifts it over one man, down to Aguero.",
+   "start": 138.71,
+   "end": 141.85,
+   "text": "Aguero has Vertonghen backing off, and backing off.",
+   "caption": "Aguero has Vertonghen backing off, and backing off.",
    "basis": "simulated",
-   "skill": "chip_pass",
-   "player": "David Silva",
-   "team": "MCI"
-  },
-  {
-   "id": "l031",
-   "voice": "main",
-   "start": 145.74,
-   "end": 148.87,
-   "text": "Vertonghen gets there with the outside of his boot.",
-   "caption": "Vertonghen gets there with the outside of his boot.",
-   "basis": "simulated",
-   "skill": "pass_outside",
+   "skill": "jockey",
    "player": "Vertonghen",
    "team": "TOT"
   },
   {
+   "id": "l031",
+   "voice": "main",
+   "start": 142.15,
+   "end": 145.34,
+   "text": "Tottenham double up, and Aguero has to give it back.",
+   "caption": "Tottenham double up, and Aguero has to give it back.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Aguero",
+   "team": "MCI"
+  },
+  {
    "id": "l032",
    "voice": "second",
-   "start": 151.05,
-   "end": 154.88,
-   "text": "Tottenham have three men round the ball and nobody in front of it.",
-   "caption": "Tottenham have three men round the ball and nobody in front of it.",
+   "start": 147.51,
+   "end": 152.77,
+   "text": "Man City are letting Alderweireld have the ball. They have decided he is the one to leave.",
+   "caption": "Man City are letting Alderweireld have the ball. They have decided he is the one to leave.",
    "basis": "opinion"
   },
   {
    "id": "l033",
    "voice": "second",
-   "start": 157.18,
-   "end": 162.49,
-   "text": "Gundogan is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Gundogan is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "start": 155.07,
+   "end": 159.3,
+   "text": "Mauricio Pochettino has one pair of eyes, and eleven men to worry about.",
+   "caption": "Mauricio Pochettino has one pair of eyes, and eleven men to worry about.",
    "basis": "opinion"
   },
   {
@@ -957,43 +1153,22 @@
    "id": "l039",
    "voice": "main",
    "start": 189.52,
-   "end": 191.58,
-   "text": "And on aggregate it is one each.",
-   "caption": "And on aggregate it is one each.",
+   "end": 191.35,
+   "text": "Over the two legs, one each.",
+   "caption": "Over the two legs, one each.",
    "basis": "sourced"
   },
   {
    "id": "l040",
-   "voice": "main",
-   "start": 193.99,
-   "end": 195.65,
-   "text": "Wanyama speeds it all up.",
-   "caption": "Wanyama speeds it all up.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 193.76,
+   "end": 197.87,
+   "text": "Pep Guardiola has set his team up to be patient. You can tell already.",
+   "caption": "Pep Guardiola has set his team up to be patient. You can tell already.",
+   "basis": "opinion"
   },
   {
    "id": "l041",
-   "voice": "main",
-   "start": 195.95,
-   "end": 199.65,
-   "text": "Eriksen wants it in behind. Sissoko gives it to him in front.",
-   "caption": "Eriksen wants it in behind. Sissoko gives it to him in front.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Sissoko",
-   "team": "TOT"
-  },
-  {
-   "id": "l042",
-   "voice": "main",
-   "start": 199.95,
-   "end": 202.86,
-   "text": "Kompany blocks the road, and Tottenham go home.",
-   "caption": "Kompany blocks the road, and Tottenham go home.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l043",
    "voice": "main",
    "start": 203.73,
    "end": 208.63,
@@ -1002,7 +1177,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l044",
+   "id": "l042",
    "voice": "main",
    "start": 209.38,
    "end": 213.54,
@@ -1011,7 +1186,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l045",
+   "id": "l043",
    "voice": "second",
    "start": 213.89,
    "end": 219.2,
@@ -1020,7 +1195,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l046",
+   "id": "l044",
    "voice": "main",
    "start": 219.55,
    "end": 223.03,
@@ -1029,7 +1204,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l047",
+   "id": "l045",
    "voice": "second",
    "start": 223.38,
    "end": 230.58,
@@ -1038,25 +1213,25 @@
    "basis": "opinion"
   },
   {
-   "id": "l048",
+   "id": "l046",
    "voice": "main",
    "start": 230.93,
-   "end": 233.84,
-   "text": "Over the two legs, Tottenham two, Man City one.",
-   "caption": "Over the two legs, Tottenham two, Man City one.",
+   "end": 233.56,
+   "text": "On aggregate, Tottenham two, Man City one.",
+   "caption": "On aggregate, Tottenham two, Man City one.",
    "basis": "sourced"
   },
   {
-   "id": "l049",
+   "id": "l047",
    "voice": "second",
-   "start": 235.97,
-   "end": 240.03,
-   "text": "Tottenham have left the back door open a little. Has anybody noticed?",
-   "caption": "Tottenham have left the back door open a little. Has anybody noticed?",
+   "start": 237.08,
+   "end": 240.85,
+   "text": "Son has scored one, and now he wants every ball in the building.",
+   "caption": "Son has scored one, and now he wants every ball in the building.",
    "basis": "opinion"
   },
   {
-   "id": "l050",
+   "id": "l048",
    "voice": "main",
    "start": 243.13,
    "end": 247.63,
@@ -1065,7 +1240,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l051",
+   "id": "l049",
    "voice": "main",
    "start": 248.38,
    "end": 251.75,
@@ -1074,7 +1249,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l052",
+   "id": "l050",
    "voice": "second",
    "start": 252.1,
    "end": 256.15,
@@ -1083,7 +1258,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l053",
+   "id": "l051",
    "voice": "main",
    "start": 256.5,
    "end": 260.61,
@@ -1092,7 +1267,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l054",
+   "id": "l052",
    "voice": "second",
    "start": 260.96,
    "end": 266.55,
@@ -1101,16 +1276,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l055",
+   "id": "l053",
    "voice": "main",
    "start": 266.9,
-   "end": 269.64,
-   "text": "On aggregate, Tottenham three, Man City one.",
-   "caption": "On aggregate, Tottenham three, Man City one.",
+   "end": 270.15,
+   "text": "And on aggregate it is Tottenham three, Man City one.",
+   "caption": "And on aggregate it is Tottenham three, Man City one.",
    "basis": "sourced"
   },
   {
-   "id": "l056",
+   "id": "l054",
    "voice": "main",
    "start": 276.36,
    "end": 280.63,
@@ -1119,7 +1294,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l057",
+   "id": "l055",
    "voice": "main",
    "start": 281.38,
    "end": 285.94,
@@ -1128,7 +1303,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l058",
+   "id": "l056",
    "voice": "second",
    "start": 286.29,
    "end": 288.98,
@@ -1137,7 +1312,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l059",
+   "id": "l057",
    "voice": "main",
    "start": 289.33,
    "end": 293.2,
@@ -1146,7 +1321,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l060",
+   "id": "l058",
    "voice": "second",
    "start": 293.55,
    "end": 300.69,
@@ -1155,52 +1330,52 @@
    "basis": "opinion"
   },
   {
-   "id": "l061",
+   "id": "l059",
    "voice": "main",
    "start": 301.04,
-   "end": 304.29,
-   "text": "And on aggregate it is Tottenham three, Man City two.",
-   "caption": "And on aggregate it is Tottenham three, Man City two.",
+   "end": 304.07,
+   "text": "Over the two legs, Tottenham three, Man City two.",
+   "caption": "Over the two legs, Tottenham three, Man City two.",
    "basis": "sourced"
   },
   {
-   "id": "l062",
+   "id": "l060",
    "voice": "second",
-   "start": 306.16,
-   "end": 312.05,
+   "start": 305.6,
+   "end": 311.49,
    "text": "These two have to play again on Saturday, here, in the league. I hope somebody has told their legs.",
    "caption": "These two have to play again on Saturday, here, in the league. I hope somebody has told their legs.",
    "basis": "sourced"
   },
   {
+   "id": "l061",
+   "voice": "main",
+   "start": 314.59,
+   "end": 317.5,
+   "text": "Tottenham start again from the back, with Rose.",
+   "caption": "Tottenham start again from the back, with Rose.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l062",
+   "voice": "main",
+   "start": 317.8,
+   "end": 320.88,
+   "text": "And Laporte says no thanks, and thumps it upfield.",
+   "caption": "And Laporte says no thanks, and thumps it upfield.",
+   "basis": "simulated"
+  },
+  {
    "id": "l063",
-   "voice": "main",
-   "start": 315.35,
-   "end": 319.28,
-   "text": "De Bruyne lets it run across him. Now he can see the whole pitch.",
-   "caption": "De Bruyne lets it run across him. Now he can see the whole pitch.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l064",
-   "voice": "main",
-   "start": 319.58,
-   "end": 323.06,
-   "text": "Good covering by Sissoko. That could have been a problem.",
-   "caption": "Good covering by Sissoko. That could have been a problem.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l065",
    "voice": "second",
-   "start": 323.36,
-   "end": 327.76,
-   "text": "Vertonghen would rather be anywhere else than one against one with Sterling.",
-   "caption": "Vertonghen would rather be anywhere else than one against one with Sterling.",
+   "start": 321.18,
+   "end": 323.92,
+   "text": "Man City are still in this, all the way in it.",
+   "caption": "Man City are still in this, all the way in it.",
    "basis": "opinion"
   },
   {
-   "id": "l066",
+   "id": "l064",
    "voice": "main",
    "start": 330.98,
    "end": 336.22,
@@ -1209,16 +1384,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l067",
+   "id": "l065",
    "voice": "second",
-   "start": 338.99,
-   "end": 341.79,
-   "text": "Wanyama does not run much. He does not have to.",
-   "caption": "Wanyama does not run much. He does not have to.",
+   "start": 339.31,
+   "end": 342.62,
+   "text": "Man City want the wide areas. That is where the room is.",
+   "caption": "Man City want the wide areas. That is where the room is.",
    "basis": "opinion"
   },
   {
-   "id": "l068",
+   "id": "l066",
    "voice": "main",
    "start": 347.67,
    "end": 350.63,
@@ -1227,7 +1402,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l069",
+   "id": "l067",
    "voice": "main",
    "start": 350.98,
    "end": 354.23,
@@ -1236,16 +1411,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l070",
+   "id": "l068",
    "voice": "second",
-   "start": 357.99,
-   "end": 360.73,
-   "text": "Man City are still in this, all the way in it.",
-   "caption": "Man City are still in this, all the way in it.",
+   "start": 357.66,
+   "end": 361.43,
+   "text": "They are not leaving Sterling alone again. Two men, every time.",
+   "caption": "They are not leaving Sterling alone again. Two men, every time.",
    "basis": "opinion"
   },
   {
-   "id": "l071",
+   "id": "l069",
    "voice": "main",
    "start": 367.1,
    "end": 370.63,
@@ -1254,7 +1429,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l072",
+   "id": "l070",
    "voice": "main",
    "start": 370.98,
    "end": 373.49,
@@ -1263,7 +1438,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l073",
+   "id": "l071",
    "voice": "main",
    "start": 376.98,
    "end": 380.63,
@@ -1272,7 +1447,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l074",
+   "id": "l072",
    "voice": "main",
    "start": 381.38,
    "end": 385.71,
@@ -1281,7 +1456,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l075",
+   "id": "l073",
    "voice": "second",
    "start": 386.06,
    "end": 391.15,
@@ -1290,7 +1465,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l076",
+   "id": "l074",
    "voice": "main",
    "start": 391.5,
    "end": 396.39,
@@ -1299,7 +1474,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l077",
+   "id": "l075",
    "voice": "second",
    "start": 396.74,
    "end": 408.11,
@@ -1308,77 +1483,64 @@
    "basis": "opinion"
   },
   {
-   "id": "l078",
+   "id": "l076",
    "voice": "main",
    "start": 408.46,
-   "end": 410.12,
-   "text": "On aggregate, three each.",
-   "caption": "On aggregate, three each.",
+   "end": 410.4,
+   "text": "Over the two legs, three each.",
+   "caption": "Over the two legs, three each.",
    "basis": "sourced"
   },
   {
+   "id": "l077",
+   "voice": "main",
+   "start": 414.6,
+   "end": 418.19,
+   "text": "Walker strokes it across to Mendy, who has nobody near him.",
+   "caption": "Walker strokes it across to Mendy, who has nobody near him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l078",
+   "voice": "main",
+   "start": 418.49,
+   "end": 420.89,
+   "text": "Alderweireld nudges it back to safety.",
+   "caption": "Alderweireld nudges it back to safety.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Alderweireld",
+   "team": "TOT"
+  },
+  {
    "id": "l079",
-   "voice": "main",
-   "start": 413.43,
-   "end": 417.3,
-   "text": "A good strong header from Alderweireld, and Wanyama is under it.",
-   "caption": "A good strong header from Alderweireld, and Wanyama is under it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l080",
-   "voice": "main",
-   "start": 417.6,
-   "end": 421.48,
-   "text": "Sissoko plays a one-two with Son, on the edge of all those legs.",
-   "caption": "Sissoko plays a one-two with Son, on the edge of all those legs.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l081",
-   "voice": "main",
-   "start": 421.78,
-   "end": 423.89,
-   "text": "David Silva nicks it off his toe.",
-   "caption": "David Silva nicks it off his toe.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "David Silva",
-   "team": "MCI"
-  },
-  {
-   "id": "l082",
-   "voice": "main",
-   "start": 425.9,
-   "end": 428.93,
-   "text": "Gundogan disguises it, and slides it to Bernardo.",
-   "caption": "Gundogan disguises it, and slides it to Bernardo.",
-   "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Gundogan",
-   "team": "MCI"
-  },
-  {
-   "id": "l083",
-   "voice": "main",
-   "start": 429.23,
-   "end": 433.44,
-   "text": "He cannot find a way through, and Man City turn round and start again.",
-   "caption": "He cannot find a way through, and Man City turn round and start again.",
-   "basis": "simulated",
-   "skill": "pass_short"
-  },
-  {
-   "id": "l084",
    "voice": "second",
-   "start": 433.74,
-   "end": 437.63,
-   "text": "Good players make time. De Bruyne has made himself a whole second.",
-   "caption": "Good players make time. De Bruyne has made himself a whole second.",
+   "start": 421.19,
+   "end": 424.96,
+   "text": "Look at the shape of Tottenham. Two lines, very close together.",
+   "caption": "Look at the shape of Tottenham. Two lines, very close together.",
    "basis": "opinion"
   },
   {
-   "id": "l085",
+   "id": "l080",
+   "voice": "second",
+   "start": 427.77,
+   "end": 432.28,
+   "text": "When Sissoko has it, everybody else starts to run. That tells you something.",
+   "caption": "When Sissoko has it, everybody else starts to run. That tells you something.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l081",
+   "voice": "second",
+   "start": 433.96,
+   "end": 437.16,
+   "text": "Tottenham are playing around the block. Go through it.",
+   "caption": "Tottenham are playing around the block. Go through it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l082",
    "voice": "main",
    "start": 440.98,
    "end": 447.19,
@@ -1388,82 +1550,83 @@
    "law": "corner_goal"
   },
   {
-   "id": "l086",
+   "id": "l083",
    "voice": "main",
-   "start": 449.34,
-   "end": 452.02,
-   "text": "Vertonghen is allowed to come, so he comes.",
-   "caption": "Vertonghen is allowed to come, so he comes.",
+   "start": 450.36,
+   "end": 454.18,
+   "text": "Wanyama lets it run across him. Now he can see the whole pitch.",
+   "caption": "Wanyama lets it run across him. Now he can see the whole pitch.",
    "basis": "simulated"
   },
   {
-   "id": "l087",
+   "id": "l084",
    "voice": "main",
-   "start": 452.32,
-   "end": 455.23,
-   "text": "Son puts his body between Laporte and the ball.",
-   "caption": "Son puts his body between Laporte and the ball.",
+   "start": 454.48,
+   "end": 457.05,
+   "text": "Quick, quick, quick. Sissoko, Lucas, Son.",
+   "caption": "Quick, quick, quick. Sissoko, Lucas, Son.",
    "basis": "simulated",
-   "skill": "shield",
-   "player": "Son",
-   "team": "TOT"
+   "skill": "pass_short"
+  },
+  {
+   "id": "l085",
+   "voice": "main",
+   "start": 457.35,
+   "end": 460.54,
+   "text": "It drops to Walker, and he puts his foot through it.",
+   "caption": "It drops to Walker, and he puts his foot through it.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Walker",
+   "team": "MCI"
+  },
+  {
+   "id": "l086",
+   "voice": "second",
+   "start": 460.84,
+   "end": 464.79,
+   "text": "Lucas is not getting much service. He may have to come and find it.",
+   "caption": "Lucas is not getting much service. He may have to come and find it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l087",
+   "voice": "second",
+   "start": 467.18,
+   "end": 471.3,
+   "text": "Sterling has his goal, and he is playing like a man who wants another.",
+   "caption": "Sterling has his goal, and he is playing like a man who wants another.",
+   "basis": "opinion"
   },
   {
    "id": "l088",
    "voice": "main",
-   "start": 455.53,
-   "end": 458.61,
-   "text": "And Laporte says no thanks, and thumps it upfield.",
-   "caption": "And Laporte says no thanks, and thumps it upfield.",
+   "start": 472.91,
+   "end": 476.44,
+   "text": "Two touches from Bernardo, and he is facing the right way.",
+   "caption": "Two touches from Bernardo, and he is facing the right way.",
    "basis": "simulated"
   },
   {
    "id": "l089",
    "voice": "main",
-   "start": 461.63,
-   "end": 464.6,
-   "text": "Mendy hooks it over his shoulder to David Silva.",
-   "caption": "Mendy hooks it over his shoulder to David Silva.",
+   "start": 476.74,
+   "end": 480.84,
+   "text": "It is a little bit in front of Bernardo, and a little bit is enough.",
+   "caption": "It is a little bit in front of Bernardo, and a little bit is enough.",
    "basis": "simulated"
   },
   {
    "id": "l090",
-   "voice": "main",
-   "start": 464.9,
-   "end": 467.3,
-   "text": "Low into Sterling, and he has company.",
-   "caption": "Low into Sterling, and he has company.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 481.14,
+   "end": 485.31,
+   "text": "Give Bernardo half a yard, and you know what happens. We have seen it.",
+   "caption": "Give Bernardo half a yard, and you know what happens. We have seen it.",
+   "basis": "opinion"
   },
   {
    "id": "l091",
-   "voice": "main",
-   "start": 467.6,
-   "end": 471.81,
-   "text": "Sterling and Aguero go for the same ball, and neither of them gets it.",
-   "caption": "Sterling and Aguero go for the same ball, and neither of them gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l092",
-   "voice": "second",
-   "start": 473.39,
-   "end": 477.22,
-   "text": "Son has his goal, and he is playing like a man who wants another.",
-   "caption": "Son has his goal, and he is playing like a man who wants another.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l093",
-   "voice": "second",
-   "start": 479.45,
-   "end": 481.63,
-   "text": "Lucas just needs one to drop for him.",
-   "caption": "Lucas just needs one to drop for him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l094",
    "voice": "main",
    "start": 488.06,
    "end": 490.63,
@@ -1472,7 +1635,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l095",
+   "id": "l092",
    "voice": "main",
    "start": 490.98,
    "end": 493.38,
@@ -1481,70 +1644,68 @@
    "basis": "sourced"
   },
   {
+   "id": "l093",
+   "voice": "main",
+   "start": 496.97,
+   "end": 499.76,
+   "text": "Vertonghen drives it along the ground to Son.",
+   "caption": "Vertonghen drives it along the ground to Son.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l094",
+   "voice": "main",
+   "start": 500.06,
+   "end": 502.46,
+   "text": "Gundogan slides across and pinches it.",
+   "caption": "Gundogan slides across and pinches it.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Gundogan",
+   "team": "MCI"
+  },
+  {
+   "id": "l095",
+   "voice": "second",
+   "start": 502.76,
+   "end": 506.88,
+   "text": "The distances are too big. Wanyama and Son are in different postcodes.",
+   "caption": "The distances are too big. Wanyama and Son are in different postcodes.",
+   "basis": "opinion"
+  },
+  {
    "id": "l096",
    "voice": "main",
-   "start": 496.93,
-   "end": 499.39,
-   "text": "Wanyama threads it between two of them.",
-   "caption": "Wanyama threads it between two of them.",
+   "start": 508.75,
+   "end": 513.42,
+   "text": "Walker to Ederson, Ederson to Kompany. They want Tottenham to come and get it.",
+   "caption": "Walker to Ederson, Ederson to Kompany. They want Tottenham to come and get it.",
    "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Wanyama",
-   "team": "TOT"
+   "skill": "pass_short",
+   "player": "Walker",
+   "team": "MCI"
   },
   {
    "id": "l097",
    "voice": "main",
-   "start": 499.69,
-   "end": 503.05,
-   "text": "David Silva arrives like a train, and he gets the ball.",
-   "caption": "David Silva arrives like a train, and he gets the ball.",
+   "start": 513.72,
+   "end": 515.6,
+   "text": "Ball over the top for Aguero.",
+   "caption": "Ball over the top for Aguero.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "David Silva",
-   "team": "MCI"
+   "skill": "pass_long"
   },
   {
    "id": "l098",
-   "voice": "second",
-   "start": 503.35,
-   "end": 507.23,
-   "text": "You do not envy Cakir. Every decision, half the ground disagrees.",
-   "caption": "You do not envy Cakir. Every decision, half the ground disagrees.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l099",
-   "voice": "second",
-   "start": 509.05,
-   "end": 512.77,
-   "text": "Sterling is standing exactly where Vertonghen does not want him.",
-   "caption": "Sterling is standing exactly where Vertonghen does not want him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l100",
    "voice": "main",
-   "start": 513.07,
-   "end": 516.49,
-   "text": "Man City keep it. Kompany, David Silva, back to Kompany.",
-   "caption": "Man City keep it. Kompany, David Silva, back to Kompany.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "David Silva",
-   "team": "MCI"
-  },
-  {
-   "id": "l101",
-   "voice": "main",
-   "start": 516.79,
-   "end": 519.98,
-   "text": "Smothered. Sissoko and Vertonghen, one on each side.",
-   "caption": "Smothered. Sissoko and Vertonghen, one on each side.",
+   "start": 515.9,
+   "end": 519.32,
+   "text": "Alderweireld gets his body in the way, and that is that.",
+   "caption": "Alderweireld gets his body in the way, and that is that.",
    "basis": "simulated"
   },
   {
-   "id": "l102",
+   "id": "l099",
    "voice": "second",
    "start": 520.98,
    "end": 525.95,
@@ -1553,16 +1714,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l103",
+   "id": "l100",
    "voice": "second",
-   "start": 530.52,
-   "end": 535.26,
-   "text": "Man City are defending in one half of the pitch, and they look comfortable there.",
-   "caption": "Man City are defending in one half of the pitch, and they look comfortable there.",
+   "start": 529.63,
+   "end": 534.26,
+   "text": "Tottenham have width. What they do not have is somebody arriving in the middle.",
+   "caption": "Tottenham have width. What they do not have is somebody arriving in the middle.",
    "basis": "opinion"
   },
   {
-   "id": "l104",
+   "id": "l101",
    "voice": "main",
    "start": 540.98,
    "end": 544.91,
@@ -1571,85 +1732,76 @@
    "basis": "sourced"
   },
   {
-   "id": "l105",
+   "id": "l102",
    "voice": "main",
-   "start": 546.67,
-   "end": 550.37,
+   "start": 546.08,
+   "end": 549.78,
    "text": "De Bruyne to Aguero, on the right side of the box! He shoots!",
    "caption": "De Bruyne to Aguero, on the right side of the box! He shoots!",
    "basis": "sourced"
   },
   {
-   "id": "l106",
+   "id": "l103",
    "voice": "main",
-   "start": 550.72,
-   "end": 554.2,
+   "start": 550.13,
+   "end": 553.61,
    "text": "Man City have to start again. Tottenham got the block in.",
    "caption": "Man City have to start again. Tottenham got the block in.",
    "basis": "sourced"
   },
   {
-   "id": "l107",
+   "id": "l104",
    "voice": "second",
-   "start": 554.55,
-   "end": 557.52,
+   "start": 553.96,
+   "end": 556.93,
    "text": "They are throwing everything in front of that goal.",
    "caption": "They are throwing everything in front of that goal.",
    "basis": "opinion"
   },
   {
-   "id": "l108",
-   "voice": "main",
-   "start": 560.95,
-   "end": 564.37,
-   "text": "On the ball now, Alderweireld, number four, in no hurry.",
-   "caption": "On the ball now, Alderweireld, number four, in no hurry.",
-   "basis": "simulated"
+   "id": "l105",
+   "voice": "second",
+   "start": 560.55,
+   "end": 564.43,
+   "text": "You do not envy Cakir. Every decision, half the ground disagrees.",
+   "caption": "You do not envy Cakir. Every decision, half the ground disagrees.",
+   "basis": "opinion"
   },
   {
-   "id": "l109",
+   "id": "l106",
    "voice": "main",
-   "start": 564.67,
-   "end": 567.7,
-   "text": "Wanyama goes past Gundogan with a change of pace.",
-   "caption": "Wanyama goes past Gundogan with a change of pace.",
+   "start": 564.73,
+   "end": 567.87,
+   "text": "Bernardo presses, Rose waits, Bernardo is too late.",
+   "caption": "Bernardo presses, Rose waits, Bernardo is too late.",
    "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Wanyama",
+   "skill": "scan",
+   "player": "Rose",
    "team": "TOT"
   },
   {
-   "id": "l110",
+   "id": "l107",
    "voice": "main",
-   "start": 568.0,
-   "end": 570.34,
-   "text": "Laporte slides in and takes it clean.",
-   "caption": "Laporte slides in and takes it clean.",
+   "start": 568.17,
+   "end": 571.19,
+   "text": "Laporte turns it back to his goalkeeper, no fuss.",
+   "caption": "Laporte turns it back to his goalkeeper, no fuss.",
    "basis": "simulated",
-   "skill": "slide_tackle",
+   "skill": "pass_short",
    "player": "Laporte",
    "team": "MCI"
   },
   {
-   "id": "l111",
+   "id": "l108",
    "voice": "second",
-   "start": 570.64,
-   "end": 574.07,
-   "text": "Son is playing with a smile. That is bad news for Laporte.",
-   "caption": "Son is playing with a smile. That is bad news for Laporte.",
+   "start": 574.16,
+   "end": 579.07,
+   "text": "Bernardo has gone looking for the ball. He was not getting it where he was standing.",
+   "caption": "Bernardo has gone looking for the ball. He was not getting it where he was standing.",
    "basis": "opinion"
   },
   {
-   "id": "l112",
-   "voice": "second",
-   "start": 575.91,
-   "end": 579.97,
-   "text": "Man City are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "Man City are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l113",
+   "id": "l109",
    "voice": "main",
    "start": 580.98,
    "end": 587.24,
@@ -1658,52 +1810,52 @@
    "basis": "sourced"
   },
   {
-   "id": "l114",
+   "id": "l110",
    "voice": "main",
-   "start": 589.18,
-   "end": 591.69,
+   "start": 589.12,
+   "end": 591.63,
    "text": "Yellow, for Sissoko. He shakes his head.",
    "caption": "Yellow, for Sissoko. He shakes his head.",
    "basis": "sourced"
   },
   {
-   "id": "l115",
+   "id": "l111",
    "voice": "main",
-   "start": 593.21,
-   "end": 597.43,
+   "start": 593.42,
+   "end": 597.63,
    "text": "The board goes up for Tottenham. Sissoko goes off, and Llorente is on.",
    "caption": "The board goes up for Tottenham. Sissoko goes off, and Llorente is on.",
    "basis": "sourced"
   },
   {
-   "id": "l116",
+   "id": "l112",
    "voice": "main",
-   "start": 599.14,
-   "end": 602.85,
+   "start": 598.7,
+   "end": 602.41,
    "text": "Eriksen picks out Son, on the left side of the box. The shot!",
    "caption": "Eriksen picks out Son, on the left side of the box. The shot!",
    "basis": "sourced"
   },
   {
-   "id": "l117",
+   "id": "l113",
    "voice": "main",
-   "start": 603.2,
-   "end": 605.48,
+   "start": 602.76,
+   "end": 605.04,
    "text": "Ederson watches it go past his post.",
    "caption": "Ederson watches it go past his post.",
    "basis": "sourced"
   },
   {
-   "id": "l118",
+   "id": "l114",
    "voice": "second",
-   "start": 609.42,
-   "end": 614.84,
-   "text": "If Bernardo and Aguero stay close, they are dangerous. If they stay apart, they are lonely.",
-   "caption": "If Bernardo and Aguero stay close, they are dangerous. If they stay apart, they are lonely.",
+   "start": 608.59,
+   "end": 612.47,
+   "text": "Bernardo is playing with a smile. That is bad news for Vertonghen.",
+   "caption": "Bernardo is playing with a smile. That is bad news for Vertonghen.",
    "basis": "opinion"
   },
   {
-   "id": "l119",
+   "id": "l115",
    "voice": "main",
    "start": 618.18,
    "end": 620.63,
@@ -1712,7 +1864,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l120",
+   "id": "l116",
    "voice": "main",
    "start": 620.98,
    "end": 623.04,
@@ -1721,43 +1873,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l121",
+   "id": "l117",
    "voice": "second",
-   "start": 624.0,
-   "end": 626.4,
+   "start": 624.48,
+   "end": 626.88,
    "text": "Breathe. You are allowed to breathe now.",
    "caption": "Breathe. You are allowed to breathe now.",
    "basis": "sourced"
   },
   {
-   "id": "l122",
-   "voice": "main",
-   "start": 630.23,
-   "end": 633.7,
-   "text": "Man City have pulled everybody back, and Kompany mops up.",
-   "caption": "Man City have pulled everybody back, and Kompany mops up.",
-   "basis": "simulated"
+   "id": "l118",
+   "voice": "second",
+   "start": 630.85,
+   "end": 635.42,
+   "text": "There is a battle between David Silva and Wanyama, and nobody else is invited.",
+   "caption": "There is a battle between David Silva and Wanyama, and nobody else is invited.",
+   "basis": "opinion"
   },
   {
-   "id": "l123",
-   "voice": "main",
-   "start": 634.0,
-   "end": 636.12,
-   "text": "Bernardo flicks it on for Aguero.",
-   "caption": "Bernardo flicks it on for Aguero.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l124",
-   "voice": "main",
-   "start": 636.42,
-   "end": 639.61,
-   "text": "Trippier throws himself across, and the ball is his.",
-   "caption": "Trippier throws himself across, and the ball is his.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l125",
+   "id": "l119",
    "voice": "main",
    "start": 641.28,
    "end": 644.7,
@@ -1766,1103 +1900,1081 @@
    "basis": "sourced"
   },
   {
-   "id": "l126",
+   "id": "l120",
    "voice": "main",
    "start": 645.05,
-   "end": 647.0,
-   "text": "Over the two legs, three each.",
-   "caption": "Over the two legs, three each.",
+   "end": 646.71,
+   "text": "On aggregate, three each.",
+   "caption": "On aggregate, three each.",
    "basis": "sourced"
   },
   {
-   "id": "l127",
+   "id": "l121",
    "voice": "second",
-   "start": 647.35,
-   "end": 652.14,
+   "start": 647.06,
+   "end": 651.86,
    "text": "Three two. If somebody arrives now, do not explain it to them. There is no time.",
    "caption": "Three two. If somebody arrives now, do not explain it to them. There is no time.",
    "basis": "opinion"
   },
   {
-   "id": "l128",
+   "id": "l122",
    "voice": "main",
-   "start": 652.49,
-   "end": 655.86,
+   "start": 652.21,
+   "end": 655.57,
    "text": "City need one more to be in front over the two matches.",
    "caption": "City need one more to be in front over the two matches.",
    "basis": "sourced"
   },
   {
-   "id": "l129",
+   "id": "l123",
    "voice": "main",
-   "start": 657.41,
-   "end": 660.2,
+   "start": 657.12,
+   "end": 659.92,
    "text": "Out they come, and the ball is rolling again.",
    "caption": "Out they come, and the ball is rolling again.",
    "basis": "sourced"
   },
   {
-   "id": "l130",
+   "id": "l124",
+   "voice": "main",
+   "start": 663.67,
+   "end": 667.26,
+   "text": "Gundogan surges through the middle, and Alli is hanging on.",
+   "caption": "Gundogan surges through the middle, and Alli is hanging on.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l125",
+   "voice": "main",
+   "start": 667.56,
+   "end": 669.84,
+   "text": "A slip, a bounce, and Alli is there.",
+   "caption": "A slip, a bounce, and Alli is there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l126",
    "voice": "second",
-   "start": 664.06,
-   "end": 668.06,
-   "text": "Lloris is a long way off his line. I hope he knows what he is doing.",
-   "caption": "Lloris is a long way off his line. I hope he knows what he is doing.",
+   "start": 670.14,
+   "end": 674.08,
+   "text": "Tottenham win it, and they are gone. That is how quickly it turns.",
+   "caption": "Tottenham win it, and they are gone. That is how quickly it turns.",
    "basis": "opinion"
   },
   {
-   "id": "l131",
-   "voice": "main",
-   "start": 668.36,
-   "end": 670.7,
-   "text": "It breaks to Llorente, and he is off.",
-   "caption": "It breaks to Llorente, and he is off.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l132",
-   "voice": "main",
-   "start": 671.0,
-   "end": 674.25,
-   "text": "Laporte gets a head to it, and it drops to De Bruyne.",
-   "caption": "Laporte gets a head to it, and it drops to De Bruyne.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Laporte",
-   "team": "MCI"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 676.43,
-   "end": 679.22,
-   "text": "Walker brings it out of defence for Man City.",
-   "caption": "Walker brings it out of defence for Man City.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l134",
-   "voice": "main",
-   "start": 679.52,
-   "end": 682.32,
-   "text": "Rose does the simple thing, and does it well.",
-   "caption": "Rose does the simple thing, and does it well.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l135",
+   "id": "l127",
    "voice": "second",
-   "start": 682.62,
-   "end": 687.13,
-   "text": "In the seat of Mauricio Pochettino, I would be quite pleased with that shape.",
-   "caption": "In the seat of Mauricio Pochettino, I would be quite pleased with that shape.",
+   "start": 676.51,
+   "end": 680.45,
+   "text": "Eriksen and Son are too close together. One man can mark them both.",
+   "caption": "Eriksen and Son are too close together. One man can mark them both.",
    "basis": "opinion"
   },
   {
-   "id": "l136",
+   "id": "l128",
+   "voice": "second",
+   "start": 681.97,
+   "end": 685.23,
+   "text": "There is a pass on there, and Llorente has not seen it.",
+   "caption": "There is a pass on there, and Llorente has not seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l129",
    "voice": "main",
-   "start": 691.05,
-   "end": 693.45,
+   "start": 690.77,
+   "end": 693.17,
    "text": "Son goes into the book. A yellow card.",
    "caption": "Son goes into the book. A yellow card.",
    "basis": "sourced"
   },
   {
-   "id": "l137",
+   "id": "l130",
    "voice": "main",
-   "start": 697.93,
-   "end": 700.5,
+   "start": 697.65,
+   "end": 700.22,
    "text": "De Bruyne, from outside the box. Why not?",
    "caption": "De Bruyne, from outside the box. Why not?",
    "basis": "sourced"
   },
   {
-   "id": "l138",
+   "id": "l131",
    "voice": "main",
-   "start": 700.85,
-   "end": 701.83,
+   "start": 700.57,
+   "end": 701.55,
    "text": "Over the bar.",
    "caption": "Over the bar.",
    "basis": "sourced"
   },
   {
-   "id": "l139",
+   "id": "l132",
    "voice": "second",
-   "start": 702.18,
-   "end": 704.93,
+   "start": 701.9,
+   "end": 704.64,
    "text": "You will not get many better than that tonight.",
    "caption": "You will not get many better than that tonight.",
    "basis": "opinion"
   },
   {
-   "id": "l140",
+   "id": "l133",
    "voice": "main",
-   "start": 706.84,
-   "end": 711.11,
+   "start": 705.95,
+   "end": 710.22,
    "text": "David Silva dances past two, he gives it to Sterling, eight metres out!",
    "caption": "David Silva dances past two, he gives it to Sterling, eight metres out!",
    "basis": "sourced"
   },
   {
-   "id": "l141",
+   "id": "l134",
    "voice": "main",
-   "start": 711.46,
-   "end": 715.22,
+   "start": 710.57,
+   "end": 714.33,
    "text": "Lloris spreads himself! And the second one goes past the post!",
    "caption": "Lloris spreads himself! And the second one goes past the post!",
    "basis": "sourced"
   },
   {
-   "id": "l142",
+   "id": "l135",
    "voice": "main",
-   "start": 719.2,
-   "end": 722.11,
-   "text": "Son brings it down as if it had a string on it.",
-   "caption": "Son brings it down as if it had a string on it.",
+   "start": 717.27,
+   "end": 720.98,
+   "text": "Wanyama takes it off the toes of Alli and turns up the pitch.",
+   "caption": "Wanyama takes it off the toes of Alli and turns up the pitch.",
    "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Son",
+   "skill": "standing_tackle",
+   "player": "Wanyama",
    "team": "TOT"
   },
   {
-   "id": "l143",
+   "id": "l136",
    "voice": "main",
-   "start": 722.41,
-   "end": 724.41,
-   "text": "De Bruyne, toe first, and away.",
-   "caption": "De Bruyne, toe first, and away.",
+   "start": 721.28,
+   "end": 723.34,
+   "text": "He wanted Son, he found Kompany.",
+   "caption": "He wanted Son, he found Kompany.",
    "basis": "simulated"
   },
   {
-   "id": "l144",
+   "id": "l137",
    "voice": "second",
-   "start": 724.71,
-   "end": 727.57,
-   "text": "Mendy has got two jobs there, and only two legs.",
-   "caption": "Mendy has got two jobs there, and only two legs.",
+   "start": 723.64,
+   "end": 726.61,
+   "text": "Kompany has got two jobs there, and only two legs.",
+   "caption": "Kompany has got two jobs there, and only two legs.",
    "basis": "opinion"
   },
   {
-   "id": "l145",
+   "id": "l138",
    "voice": "main",
-   "start": 730.85,
-   "end": 734.05,
+   "start": 730.57,
+   "end": 733.76,
    "text": "Son scored the only goal of the first match as well.",
    "caption": "Son scored the only goal of the first match as well.",
    "basis": "sourced"
   },
   {
-   "id": "l146",
+   "id": "l139",
    "voice": "second",
-   "start": 736.58,
-   "end": 739.66,
-   "text": "I think Aguero is one good touch away from something.",
-   "caption": "I think Aguero is one good touch away from something.",
+   "start": 737.39,
+   "end": 740.42,
+   "text": "Walker has a lovely left foot, or a very lucky one.",
+   "caption": "Walker has a lovely left foot, or a very lucky one.",
    "basis": "opinion"
   },
   {
-   "id": "l147",
+   "id": "l140",
    "voice": "main",
-   "start": 739.96,
-   "end": 743.27,
-   "text": "David Silva is the free man, and Kompany has seen him.",
-   "caption": "David Silva is the free man, and Kompany has seen him.",
+   "start": 740.72,
+   "end": 743.46,
+   "text": "David Silva, and he waves everybody forward.",
+   "caption": "David Silva, and he waves everybody forward.",
    "basis": "simulated"
   },
   {
-   "id": "l148",
+   "id": "l141",
    "voice": "main",
-   "start": 743.57,
-   "end": 746.2,
-   "text": "It is one touch too many, and Rose has it.",
-   "caption": "It is one touch too many, and Rose has it.",
-   "basis": "simulated",
-   "skill": "pass_short"
+   "start": 743.76,
+   "end": 746.27,
+   "text": "Alli reads the pass before it is played.",
+   "caption": "Alli reads the pass before it is played.",
+   "basis": "simulated"
   },
   {
-   "id": "l149",
+   "id": "l142",
    "voice": "main",
-   "start": 748.05,
-   "end": 750.5,
+   "start": 747.76,
+   "end": 750.22,
    "text": "Aguero lays it back, De Bruyne hits it!",
    "caption": "Aguero lays it back, De Bruyne hits it!",
    "basis": "sourced"
   },
   {
-   "id": "l150",
+   "id": "l143",
    "voice": "main",
-   "start": 750.85,
-   "end": 754.79,
+   "start": 750.57,
+   "end": 754.5,
    "text": "Lloris, one hand, over the top! He is having one of those nights!",
    "caption": "Lloris, one hand, over the top! He is having one of those nights!",
    "basis": "sourced"
   },
   {
-   "id": "l151",
+   "id": "l144",
    "voice": "main",
-   "start": 755.76,
-   "end": 758.04,
+   "start": 755.5,
+   "end": 757.79,
    "text": "And there is a yellow card for Rose.",
    "caption": "And there is a yellow card for Rose.",
    "basis": "sourced"
   },
   {
-   "id": "l152",
-   "voice": "second",
-   "start": 761.67,
-   "end": 765.55,
-   "text": "Tottenham go left, right, left, like a man looking for his keys.",
-   "caption": "Tottenham go left, right, left, like a man looking for his keys.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l153",
+   "id": "l145",
    "voice": "main",
-   "start": 766.86,
-   "end": 770.5,
+   "start": 766.57,
+   "end": 770.22,
    "text": "A cross from Gundogan, and David Silva is up for the header!",
    "caption": "A cross from Gundogan, and David Silva is up for the header!",
    "basis": "sourced"
   },
   {
-   "id": "l154",
+   "id": "l146",
    "voice": "main",
-   "start": 770.85,
-   "end": 771.83,
+   "start": 770.57,
+   "end": 771.55,
    "text": "Over it goes.",
    "caption": "Over it goes.",
    "basis": "sourced"
   },
   {
-   "id": "l155",
+   "id": "l147",
+   "voice": "main",
+   "start": 774.21,
+   "end": 776.44,
+   "text": "Alderweireld heads it down to Alli.",
+   "caption": "Alderweireld heads it down to Alli.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Alderweireld",
+   "team": "TOT"
+  },
+  {
+   "id": "l148",
+   "voice": "main",
+   "start": 776.74,
+   "end": 780.16,
+   "text": "Too close to Kompany, and he does not need asking twice.",
+   "caption": "Too close to Kompany, and he does not need asking twice.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Kompany",
+   "team": "MCI"
+  },
+  {
+   "id": "l149",
    "voice": "second",
-   "start": 775.47,
-   "end": 779.7,
-   "text": "Lloris is talking all the time. A good goalkeeper sees everything first.",
-   "caption": "Lloris is talking all the time. A good goalkeeper sees everything first.",
+   "start": 780.46,
+   "end": 784.63,
+   "text": "In the seat of Pep Guardiola, I would be quite pleased with that shape.",
+   "caption": "In the seat of Pep Guardiola, I would be quite pleased with that shape.",
    "basis": "opinion"
   },
   {
-   "id": "l156",
+   "id": "l150",
    "voice": "main",
-   "start": 780.0,
-   "end": 783.37,
-   "text": "Rose pushes up ten metres, and nobody asks him to stop.",
-   "caption": "Rose pushes up ten metres, and nobody asks him to stop.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l157",
-   "voice": "main",
-   "start": 783.67,
-   "end": 785.27,
-   "text": "Lucas cannot keep it in.",
-   "caption": "Lucas cannot keep it in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l158",
-   "voice": "main",
-   "start": 787.59,
-   "end": 790.5,
+   "start": 787.31,
+   "end": 790.22,
    "text": "Alli lifts it in, Llorente gets his head to it!",
    "caption": "Alli lifts it in, Llorente gets his head to it!",
    "basis": "sourced"
   },
   {
-   "id": "l159",
+   "id": "l151",
    "voice": "main",
-   "start": 790.85,
-   "end": 792.4,
+   "start": 790.57,
+   "end": 792.12,
    "text": "Ederson pushes it away.",
    "caption": "Ederson pushes it away.",
    "basis": "sourced"
   },
   {
-   "id": "l160",
+   "id": "l152",
    "voice": "main",
-   "start": 794.47,
-   "end": 800.5,
+   "start": 794.19,
+   "end": 800.22,
    "text": "De Bruyne has turned Wanyama, he is running thirty metres with it, he gives it to Aguero on the right!",
    "caption": "De Bruyne has turned Wanyama, he is running thirty metres with it, he gives it to Aguero on the right!",
    "basis": "sourced"
   },
   {
-   "id": "l161",
+   "id": "l153",
    "voice": "main",
-   "start": 801.25,
-   "end": 804.67,
+   "start": 800.97,
+   "end": 804.39,
    "text": "Aguero! Near post! Four two! Now City are going through!",
    "caption": "Aguero! Near post! Four two! Now City are going through!",
    "basis": "sourced"
   },
   {
-   "id": "l162",
+   "id": "l154",
    "voice": "second",
-   "start": 805.02,
-   "end": 810.68,
+   "start": 804.74,
+   "end": 810.4,
    "text": "That is four three over the two matches. For the first time tonight, City are in the semi-final.",
    "caption": "That is four three over the two matches. For the first time tonight, City are in the semi-final.",
    "basis": "opinion"
   },
   {
-   "id": "l163",
+   "id": "l155",
    "voice": "main",
-   "start": 811.03,
-   "end": 815.59,
+   "start": 810.75,
+   "end": 815.3,
    "text": "Aguero, number ten, in the fifty-ninth minute. Man City four, Tottenham two.",
    "caption": "Aguero, number ten, in the fifty-ninth minute. Man City four, Tottenham two.",
    "basis": "sourced"
   },
   {
-   "id": "l164",
+   "id": "l156",
    "voice": "second",
-   "start": 815.94,
-   "end": 823.94,
+   "start": 815.65,
+   "end": 823.65,
    "text": "There is no angle for the far corner, and everybody knows it. So he just hits it as hard as a man can hit it, past the goalkeeper's ear.",
    "caption": "There is no angle for the far corner, and everybody knows it. So he just hits it as hard as a man can hit it, past the goalkeeper's ear.",
    "basis": "opinion"
   },
   {
-   "id": "l165",
+   "id": "l157",
    "voice": "main",
-   "start": 824.29,
-   "end": 827.59,
+   "start": 824.0,
+   "end": 827.31,
    "text": "And on aggregate it is Man City four, Tottenham three.",
    "caption": "And on aggregate it is Man City four, Tottenham three.",
    "basis": "sourced"
   },
   {
-   "id": "l166",
+   "id": "l158",
+   "voice": "main",
+   "start": 830.85,
+   "end": 833.82,
+   "text": "David Silva plays it round the corner to Aguero.",
+   "caption": "David Silva plays it round the corner to Aguero.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "David Silva",
+   "team": "MCI"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 834.12,
+   "end": 836.29,
+   "text": "Trippier has seen that one before.",
+   "caption": "Trippier has seen that one before.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Trippier",
+   "team": "TOT"
+  },
+  {
+   "id": "l160",
    "voice": "second",
-   "start": 830.99,
-   "end": 835.1,
-   "text": "Aguero gives you nothing for an hour, and then he gives you the match.",
-   "caption": "Aguero gives you nothing for an hour, and then he gives you the match.",
+   "start": 836.59,
+   "end": 839.45,
+   "text": "Gundogan does not run much. He does not have to.",
+   "caption": "Gundogan does not run much. He does not have to.",
    "basis": "opinion"
   },
   {
-   "id": "l167",
+   "id": "l161",
    "voice": "second",
-   "start": 840.85,
-   "end": 845.65,
+   "start": 840.57,
+   "end": 845.37,
    "text": "De Bruyne has been injured for half of the season. Tonight he is making up for it.",
    "caption": "De Bruyne has been injured for half of the season. Tonight he is making up for it.",
    "basis": "sourced"
   },
   {
-   "id": "l168",
+   "id": "l162",
    "voice": "main",
-   "start": 847.2,
-   "end": 850.67,
+   "start": 846.99,
+   "end": 850.47,
    "text": "Man City make a change. Fernandinho replaces David Silva.",
    "caption": "Man City make a change. Fernandinho replaces David Silva.",
    "basis": "sourced"
   },
   {
-   "id": "l169",
+   "id": "l163",
    "voice": "main",
-   "start": 854.49,
-   "end": 857.23,
-   "text": "Gundogan looks one way and passes the other.",
-   "caption": "Gundogan looks one way and passes the other.",
+   "start": 853.55,
+   "end": 857.25,
+   "text": "Aguero closes him down, but Vertonghen is out the other side.",
+   "caption": "Aguero closes him down, but Vertonghen is out the other side.",
    "basis": "simulated"
   },
   {
-   "id": "l170",
+   "id": "l164",
    "voice": "main",
-   "start": 857.53,
-   "end": 861.18,
-   "text": "Vertonghen covers the run, Alli takes the ball. Nicely done.",
-   "caption": "Vertonghen covers the run, Alli takes the ball. Nicely done.",
-   "basis": "simulated"
+   "start": 857.55,
+   "end": 860.81,
+   "text": "De Bruyne arrives like a train, and he gets the ball.",
+   "caption": "De Bruyne arrives like a train, and he gets the ball.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "De Bruyne",
+   "team": "MCI"
   },
   {
-   "id": "l171",
+   "id": "l165",
    "voice": "second",
-   "start": 861.48,
-   "end": 864.85,
-   "text": "Tottenham have not lost their heads. That is a good sign.",
-   "caption": "Tottenham have not lost their heads. That is a good sign.",
+   "start": 861.11,
+   "end": 864.25,
+   "text": "Tottenham are still in this. Very much still in this.",
+   "caption": "Tottenham are still in this. Very much still in this.",
    "basis": "opinion"
   },
   {
-   "id": "l172",
+   "id": "l166",
    "voice": "second",
-   "start": 870.85,
-   "end": 876.74,
+   "start": 870.57,
+   "end": 876.45,
    "text": "At this moment City are through. One Tottenham goal, and they are not. That is how thin the ice is.",
    "caption": "At this moment City are through. One Tottenham goal, and they are not. That is how thin the ice is.",
    "basis": "sourced"
   },
   {
+   "id": "l167",
+   "voice": "main",
+   "start": 879.35,
+   "end": 883.0,
+   "text": "Gundogan takes the throw himself, and gets it straight back.",
+   "caption": "Gundogan takes the throw himself, and gets it straight back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 883.3,
+   "end": 887.01,
+   "text": "Bernardo, a drop of the shoulder, and he is by the first man.",
+   "caption": "Bernardo, a drop of the shoulder, and he is by the first man.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Bernardo",
+   "team": "MCI"
+  },
+  {
+   "id": "l169",
+   "voice": "main",
+   "start": 887.31,
+   "end": 889.25,
+   "text": "Llorente, toe first, and away.",
+   "caption": "Llorente, toe first, and away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l170",
+   "voice": "second",
+   "start": 889.55,
+   "end": 894.41,
+   "text": "Man City have the scoreline, Tottenham have the ball. Which would you rather have?",
+   "caption": "Man City have the scoreline, Tottenham have the ball. Which would you rather have?",
+   "basis": "opinion"
+  },
+  {
+   "id": "l171",
+   "voice": "second",
+   "start": 897.26,
+   "end": 900.52,
+   "text": "Man City can sit in their chairs and let Tottenham come.",
+   "caption": "Man City can sit in their chairs and let Tottenham come.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l172",
+   "voice": "second",
+   "start": 903.42,
+   "end": 907.19,
+   "text": "Man City can choose when to run now. That is a nice place to be.",
+   "caption": "Man City can choose when to run now. That is a nice place to be.",
+   "basis": "opinion"
+  },
+  {
    "id": "l173",
-   "voice": "second",
-   "start": 879.63,
-   "end": 883.29,
-   "text": "Everybody in here has an opinion about Son. Including Kompany.",
-   "caption": "Everybody in here has an opinion about Son. Including Kompany.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l174",
    "voice": "main",
-   "start": 885.26,
-   "end": 887.2,
-   "text": "Alli drops deep to collect it.",
-   "caption": "Alli drops deep to collect it.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Alli",
-   "team": "TOT"
-  },
-  {
-   "id": "l175",
-   "voice": "main",
-   "start": 887.5,
-   "end": 890.3,
-   "text": "Kompany leaves a leg there, just long enough.",
-   "caption": "Kompany leaves a leg there, just long enough.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l176",
-   "voice": "second",
-   "start": 890.6,
-   "end": 895.22,
-   "text": "Tottenham have width. What they do not have is somebody arriving in the middle.",
-   "caption": "Tottenham have width. What they do not have is somebody arriving in the middle.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l177",
-   "voice": "main",
-   "start": 897.22,
-   "end": 900.24,
-   "text": "Man City start again from the back, with Laporte.",
-   "caption": "Man City start again from the back, with Laporte.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l178",
-   "voice": "main",
-   "start": 900.54,
-   "end": 905.04,
-   "text": "Sterling and Aguero swap sides. Vertonghen is looking for somebody to mark.",
-   "caption": "Sterling and Aguero swap sides. Vertonghen is looking for somebody to mark.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l179",
-   "voice": "main",
-   "start": 905.34,
-   "end": 908.14,
-   "text": "Vertonghen slows him down until help arrives.",
-   "caption": "Vertonghen slows him down until help arrives.",
-   "basis": "simulated",
-   "skill": "jockey",
-   "player": "Vertonghen",
-   "team": "TOT"
-  },
-  {
-   "id": "l180",
-   "voice": "main",
-   "start": 910.85,
-   "end": 916.32,
+   "start": 910.57,
+   "end": 916.04,
    "text": "At a free kick, the other side must stand ten yards away. That is a little over nine metres.",
    "caption": "At a free kick, the other side must stand ten yards away. That is a little over nine metres.",
    "basis": "sourced",
    "law": "ten_yards"
   },
   {
-   "id": "l181",
+   "id": "l174",
    "voice": "second",
-   "start": 919.23,
-   "end": 924.2,
-   "text": "Walker does not dive in. He stands up and makes Lucas think. That is good defending.",
-   "caption": "Walker does not dive in. He stands up and makes Lucas think. That is good defending.",
+   "start": 919.18,
+   "end": 922.55,
+   "text": "Tottenham have not lost their heads. That is a good sign.",
+   "caption": "Tottenham have not lost their heads. That is a good sign.",
    "basis": "opinion"
   },
   {
-   "id": "l182",
+   "id": "l175",
    "voice": "main",
-   "start": 928.28,
-   "end": 930.5,
+   "start": 927.99,
+   "end": 930.22,
    "text": "Son gets behind them, on the right!",
    "caption": "Son gets behind them, on the right!",
    "basis": "sourced"
   },
   {
-   "id": "l183",
+   "id": "l176",
    "voice": "main",
-   "start": 930.85,
-   "end": 935.58,
+   "start": 930.57,
+   "end": 935.3,
    "text": "Ederson saves it with his legs, and it is a corner. Keep an eye on this corner.",
    "caption": "Ederson saves it with his legs, and it is a corner. Keep an eye on this corner.",
    "basis": "sourced"
   },
   {
-   "id": "l184",
+   "id": "l177",
    "voice": "main",
-   "start": 941.14,
-   "end": 944.5,
+   "start": 940.86,
+   "end": 944.22,
    "text": "Trippier swings it in, Llorente jumps at the near post!",
    "caption": "Trippier swings it in, Llorente jumps at the near post!",
    "basis": "sourced"
   },
   {
-   "id": "l185",
+   "id": "l178",
    "voice": "main",
-   "start": 945.25,
-   "end": 949.7,
+   "start": 944.97,
+   "end": 949.41,
    "text": "It has gone in! It has gone in off something! Four three! What did it hit?",
    "caption": "It has gone in! It has gone in off something! Four three! What did it hit?",
    "basis": "sourced"
   },
   {
-   "id": "l186",
+   "id": "l179",
    "voice": "second",
-   "start": 950.05,
-   "end": 953.58,
+   "start": 949.76,
+   "end": 953.3,
    "text": "His hip? His arm? His shirt? I do not think even he knows.",
    "caption": "His hip? His arm? His shirt? I do not think even he knows.",
    "basis": "opinion"
   },
   {
-   "id": "l187",
+   "id": "l180",
    "voice": "main",
-   "start": 953.93,
-   "end": 959.12,
+   "start": 953.65,
+   "end": 958.83,
    "text": "Llorente, number eighteen, in the seventy-third minute. Man City four, Tottenham three.",
    "caption": "Llorente, number eighteen, in the seventy-third minute. Man City four, Tottenham three.",
    "basis": "sourced"
   },
   {
-   "id": "l188",
+   "id": "l181",
    "voice": "second",
-   "start": 959.47,
-   "end": 967.18,
+   "start": 959.18,
+   "end": 966.89,
    "text": "He jumps, he misses it with his head, and it hits him on the way down. He is one metre ninety-three. There is a lot of him to hit.",
    "caption": "He jumps, he misses it with his head, and it hits him on the way down. He is one metre ninety-three. There is a lot of him to hit.",
    "basis": "opinion"
   },
   {
-   "id": "l189",
+   "id": "l182",
    "voice": "main",
-   "start": 967.53,
-   "end": 969.13,
-   "text": "On aggregate, four each.",
-   "caption": "On aggregate, four each.",
+   "start": 967.24,
+   "end": 969.36,
+   "text": "And on aggregate it is four each.",
+   "caption": "And on aggregate it is four each.",
    "basis": "sourced"
   },
   {
-   "id": "l190",
+   "id": "l183",
    "voice": "main",
-   "start": 970.25,
-   "end": 977.14,
+   "start": 970.38,
+   "end": 977.27,
    "text": "Wait. The referee has a finger on his ear. He goes to the screen. He is looking at the arm. He is looking at the hip.",
    "caption": "Wait. The referee has a finger on his ear. He goes to the screen. He is looking at the arm. He is looking at the hip.",
    "basis": "sourced"
   },
   {
-   "id": "l191",
+   "id": "l184",
    "voice": "main",
-   "start": 978.37,
-   "end": 984.91,
+   "start": 978.53,
+   "end": 985.08,
    "text": "The goal stands! It counts! And now Tottenham are going through, because they have scored three away from home!",
    "caption": "The goal stands! It counts! And now Tottenham are going through, because they have scored three away from home!",
    "basis": "sourced"
   },
   {
-   "id": "l192",
+   "id": "l185",
    "voice": "second",
-   "start": 985.26,
-   "end": 989.15,
+   "start": 985.43,
+   "end": 989.31,
    "text": "So City need another one. Seven goals, and City need another one.",
    "caption": "So City need another one. Seven goals, and City need another one.",
    "basis": "opinion"
   },
   {
-   "id": "l193",
+   "id": "l186",
    "voice": "main",
-   "start": 990.52,
-   "end": 993.66,
+   "start": 990.72,
+   "end": 993.85,
    "text": "Sterling finds Aguero, on the left side of the box!",
    "caption": "Sterling finds Aguero, on the left side of the box!",
    "basis": "sourced"
   },
   {
-   "id": "l194",
+   "id": "l187",
    "voice": "main",
-   "start": 994.01,
-   "end": 996.06,
+   "start": 994.2,
+   "end": 996.26,
    "text": "High from Aguero, much too high.",
    "caption": "High from Aguero, much too high.",
    "basis": "sourced"
   },
   {
-   "id": "l195",
+   "id": "l188",
    "voice": "main",
-   "start": 997.21,
-   "end": 1000.63,
+   "start": 997.88,
+   "end": 1001.3,
    "text": "The referee has seen enough. Wanyama gets a yellow card.",
    "caption": "The referee has seen enough. Wanyama gets a yellow card.",
    "basis": "sourced"
   },
   {
-   "id": "l196",
+   "id": "l189",
    "voice": "main",
-   "start": 1002.8,
-   "end": 1006.5,
+   "start": 1002.7,
+   "end": 1006.4,
    "text": "Kompany to Bernardo, on the right side of the box! He shoots!",
    "caption": "Kompany to Bernardo, on the right side of the box! He shoots!",
    "basis": "sourced"
   },
   {
-   "id": "l197",
+   "id": "l190",
    "voice": "main",
-   "start": 1006.85,
-   "end": 1009.08,
+   "start": 1006.75,
+   "end": 1008.98,
    "text": "Blocked, and Tottenham get it away.",
    "caption": "Blocked, and Tottenham get it away.",
    "basis": "sourced"
   },
   {
-   "id": "l198",
+   "id": "l191",
    "voice": "main",
-   "start": 1012.57,
-   "end": 1016.5,
+   "start": 1012.29,
+   "end": 1016.22,
    "text": "Tottenham only half clear it, and Gundogan is waiting! He shoots!",
    "caption": "Tottenham only half clear it, and Gundogan is waiting! He shoots!",
    "basis": "sourced"
   },
   {
-   "id": "l199",
+   "id": "l192",
    "voice": "main",
-   "start": 1016.85,
-   "end": 1018.91,
+   "start": 1016.57,
+   "end": 1018.63,
    "text": "He leans back, and it goes over.",
    "caption": "He leans back, and it goes over.",
    "basis": "sourced"
   },
   {
-   "id": "l200",
+   "id": "l193",
    "voice": "main",
-   "start": 1024.45,
-   "end": 1026.5,
+   "start": 1024.16,
+   "end": 1026.22,
    "text": "Walker crosses, Aguero heads it!",
    "caption": "Walker crosses, Aguero heads it!",
    "basis": "sourced"
   },
   {
-   "id": "l201",
+   "id": "l194",
    "voice": "main",
-   "start": 1026.85,
-   "end": 1029.59,
+   "start": 1026.57,
+   "end": 1029.31,
    "text": "Lloris! Up in the corner, he pushes it over!",
    "caption": "Lloris! Up in the corner, he pushes it over!",
    "basis": "sourced"
   },
   {
-   "id": "l202",
+   "id": "l195",
    "voice": "second",
-   "start": 1032.73,
-   "end": 1037.3,
-   "text": "Laporte has Lucas in his pocket for the moment. Pockets have holes, mind you.",
-   "caption": "Laporte has Lucas in his pocket for the moment. Pockets have holes, mind you.",
+   "start": 1032.68,
+   "end": 1036.45,
+   "text": "It is funny, everybody watches the ball. Watch Wanyama instead.",
+   "caption": "It is funny, everybody watches the ball. Watch Wanyama instead.",
    "basis": "opinion"
   },
   {
-   "id": "l203",
+   "id": "l196",
    "voice": "second",
-   "start": 1040.05,
-   "end": 1043.59,
-   "text": "I like the look of Tottenham when they play it forward early.",
-   "caption": "I like the look of Tottenham when they play it forward early.",
+   "start": 1038.07,
+   "end": 1041.72,
+   "text": "Wanyama is still running. I do not know where he gets it from.",
+   "caption": "Wanyama is still running. I do not know where he gets it from.",
    "basis": "opinion"
   },
   {
-   "id": "l204",
+   "id": "l197",
    "voice": "main",
-   "start": 1046.85,
-   "end": 1052.32,
+   "start": 1046.57,
+   "end": 1052.04,
    "text": "Vertonghen and Alderweireld went to the same school in Holland, the football school of Ajax.",
    "caption": "Vertonghen and Alderweireld went to the same school in Holland, the football school of Ajax.",
    "basis": "sourced"
   },
   {
-   "id": "l205",
+   "id": "l198",
    "voice": "main",
-   "start": 1053.88,
-   "end": 1057.41,
+   "start": 1053.95,
+   "end": 1057.49,
    "text": "Tottenham make a change. Lucas goes off, and Davies is on.",
    "caption": "Tottenham make a change. Lucas goes off, and Davies is on.",
    "basis": "sourced"
   },
   {
-   "id": "l206",
+   "id": "l199",
    "voice": "second",
-   "start": 1060.76,
-   "end": 1064.98,
-   "text": "Mauricio Pochettino has one pair of eyes, and eleven men to worry about.",
-   "caption": "Mauricio Pochettino has one pair of eyes, and eleven men to worry about.",
+   "start": 1061.07,
+   "end": 1064.44,
+   "text": "Eriksen likes it to his feet. Give it to him to his feet.",
+   "caption": "Eriksen likes it to his feet. Give it to him to his feet.",
    "basis": "opinion"
   },
   {
-   "id": "l207",
+   "id": "l200",
    "voice": "main",
-   "start": 1067.15,
-   "end": 1070.52,
+   "start": 1066.87,
+   "end": 1070.23,
    "text": "Fresh legs for Man City. On comes Sane. Off goes Mendy.",
    "caption": "Fresh legs for Man City. On comes Sane. Off goes Mendy.",
    "basis": "sourced"
   },
   {
-   "id": "l208",
+   "id": "l201",
    "voice": "main",
-   "start": 1073.88,
-   "end": 1076.5,
+   "start": 1073.59,
+   "end": 1076.22,
    "text": "It drops for Eriksen, from a long way out!",
    "caption": "It drops for Eriksen, from a long way out!",
    "basis": "sourced"
   },
   {
-   "id": "l209",
+   "id": "l202",
    "voice": "main",
-   "start": 1076.85,
-   "end": 1079.31,
+   "start": 1076.57,
+   "end": 1079.02,
    "text": "Ederson drops on it, right by the post.",
    "caption": "Ederson drops on it, right by the post.",
    "basis": "sourced"
   },
   {
-   "id": "l210",
+   "id": "l203",
    "voice": "main",
-   "start": 1082.8,
-   "end": 1086.5,
+   "start": 1082.51,
+   "end": 1086.22,
    "text": "Sane heads it back, Gundogan, five metres out, with his left!",
    "caption": "Sane heads it back, Gundogan, five metres out, with his left!",
    "basis": "sourced"
   },
   {
-   "id": "l211",
+   "id": "l204",
    "voice": "main",
-   "start": 1086.85,
-   "end": 1089.76,
+   "start": 1086.57,
+   "end": 1089.48,
    "text": "Over! He has put it over! He had time to shave!",
    "caption": "Over! He has put it over! He had time to shave!",
    "basis": "sourced"
   },
   {
-   "id": "l212",
-   "voice": "main",
-   "start": 1092.94,
-   "end": 1096.02,
-   "text": "Wanyama plays it early, and Davies is on his bike.",
-   "caption": "Wanyama plays it early, and Davies is on his bike.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Wanyama",
-   "team": "TOT"
-  },
-  {
-   "id": "l213",
-   "voice": "main",
-   "start": 1096.32,
-   "end": 1099.0,
-   "text": "Gundogan was there again. He is everywhere.",
-   "caption": "Gundogan was there again. He is everywhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l214",
+   "id": "l205",
    "voice": "second",
-   "start": 1099.3,
-   "end": 1103.13,
-   "text": "Wanyama saw it. Good players see it. The very good ones play it.",
-   "caption": "Wanyama saw it. Good players see it. The very good ones play it.",
+   "start": 1092.8,
+   "end": 1097.83,
+   "text": "Walker does not dive in. He stands up and makes Davies think. That is good defending.",
+   "caption": "Walker does not dive in. He stands up and makes Davies think. That is good defending.",
    "basis": "opinion"
   },
   {
-   "id": "l215",
+   "id": "l206",
    "voice": "main",
-   "start": 1106.85,
-   "end": 1112.6,
+   "start": 1098.13,
+   "end": 1100.93,
+   "text": "Gundogan gives it away, straight to Llorente.",
+   "caption": "Gundogan gives it away, straight to Llorente.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Gundogan",
+   "team": "MCI"
+  },
+  {
+   "id": "l207",
+   "voice": "main",
+   "start": 1101.23,
+   "end": 1104.19,
+   "text": "Turned away by Walker, and Man City can breathe.",
+   "caption": "Turned away by Walker, and Man City can breathe.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l208",
+   "voice": "main",
+   "start": 1106.57,
+   "end": 1112.32,
    "text": "Four three on the night, four four over the two matches. The away goals decide it. City need one.",
    "caption": "Four three on the night, four four over the two matches. The away goals decide it. City need one.",
    "basis": "sourced"
   },
   {
-   "id": "l216",
+   "id": "l209",
    "voice": "second",
-   "start": 1115.26,
-   "end": 1117.89,
-   "text": "Walker is a good size for this kind of match.",
-   "caption": "Walker is a good size for this kind of match.",
+   "start": 1114.71,
+   "end": 1118.2,
+   "text": "You can hear Pep Guardiola from here. He wants Sane higher.",
+   "caption": "You can hear Pep Guardiola from here. He wants Sane higher.",
    "basis": "opinion"
   },
   {
-   "id": "l217",
-   "voice": "main",
-   "start": 1118.19,
-   "end": 1121.21,
-   "text": "Laporte reads the long ball and gets there first.",
-   "caption": "Laporte reads the long ball and gets there first.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l218",
-   "voice": "main",
-   "start": 1121.51,
-   "end": 1124.42,
-   "text": "Sterling lets it run too far, and Rose mops up.",
-   "caption": "Sterling lets it run too far, and Rose mops up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l219",
-   "voice": "main",
-   "start": 1125.98,
-   "end": 1129.06,
-   "text": "A lovely touch from Davies, and he is facing goal.",
-   "caption": "A lovely touch from Davies, and he is facing goal.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l220",
-   "voice": "main",
-   "start": 1129.36,
-   "end": 1133.12,
-   "text": "Man City get bodies round it, and it comes out the other side.",
-   "caption": "Man City get bodies round it, and it comes out the other side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l221",
+   "id": "l210",
    "voice": "second",
-   "start": 1133.42,
-   "end": 1137.71,
-   "text": "The distances are too big. Wanyama and Davies are in different postcodes.",
-   "caption": "The distances are too big. Wanyama and Davies are in different postcodes.",
+   "start": 1120.77,
+   "end": 1124.99,
+   "text": "Man City are waiting for the perfect chance. There is no perfect chance.",
+   "caption": "Man City are waiting for the perfect chance. There is no perfect chance.",
    "basis": "opinion"
   },
   {
-   "id": "l222",
+   "id": "l211",
    "voice": "main",
-   "start": 1144.36,
-   "end": 1147.9,
+   "start": 1125.29,
+   "end": 1127.52,
+   "text": "De Bruyne drops deep to collect it.",
+   "caption": "De Bruyne drops deep to collect it.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "De Bruyne",
+   "team": "MCI"
+  },
+  {
+   "id": "l212",
+   "voice": "main",
+   "start": 1127.82,
+   "end": 1130.56,
+   "text": "Wanyama saw that coming from a long way off.",
+   "caption": "Wanyama saw that coming from a long way off.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Wanyama",
+   "team": "TOT"
+  },
+  {
+   "id": "l213",
+   "voice": "second",
+   "start": 1133.62,
+   "end": 1137.45,
+   "text": "Davies is asking questions. Walker does not have all the answers.",
+   "caption": "Davies is asking questions. Walker does not have all the answers.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l214",
+   "voice": "main",
+   "start": 1144.08,
+   "end": 1147.61,
    "text": "Fresh legs for Tottenham. On comes Sanchez. Off goes Rose.",
    "caption": "Fresh legs for Tottenham. On comes Sanchez. Off goes Rose.",
    "basis": "sourced"
   },
   {
-   "id": "l223",
-   "voice": "second",
-   "start": 1150.2,
-   "end": 1153.91,
-   "text": "Gundogan is still running. I do not know where he gets it from.",
-   "caption": "Gundogan is still running. I do not know where he gets it from.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l224",
+   "id": "l215",
    "voice": "main",
-   "start": 1154.21,
-   "end": 1157.69,
-   "text": "Sane brings it down on his thigh, and looks for Gundogan.",
-   "caption": "Sane brings it down on his thigh, and looks for Gundogan.",
+   "start": 1152.26,
+   "end": 1156.31,
+   "text": "Llorente takes it on the half turn, and he is facing the right way.",
+   "caption": "Llorente takes it on the half turn, and he is facing the right way.",
    "basis": "simulated",
-   "skill": "thigh_control",
-   "player": "Sane",
-   "team": "MCI"
+   "skill": "half_turn",
+   "player": "Llorente",
+   "team": "TOT"
   },
   {
-   "id": "l225",
+   "id": "l216",
    "voice": "main",
-   "start": 1157.99,
-   "end": 1161.52,
-   "text": "Man City lose their patience, and then they lose the ball.",
-   "caption": "Man City lose their patience, and then they lose the ball.",
+   "start": 1156.61,
+   "end": 1159.06,
+   "text": "Laporte leans in, and Son goes nowhere.",
+   "caption": "Laporte leans in, and Son goes nowhere.",
    "basis": "simulated"
   },
   {
-   "id": "l226",
+   "id": "l217",
    "voice": "second",
-   "start": 1162.91,
-   "end": 1166.39,
-   "text": "Sanchez has started passing it forward. That is confidence.",
-   "caption": "Sanchez has started passing it forward. That is confidence.",
+   "start": 1159.36,
+   "end": 1164.56,
+   "text": "If Son and Eriksen stay close, they are dangerous. If they stay apart, they are lonely.",
+   "caption": "If Son and Eriksen stay close, they are dangerous. If they stay apart, they are lonely.",
    "basis": "opinion"
   },
   {
-   "id": "l227",
+   "id": "l218",
    "voice": "main",
-   "start": 1171.13,
-   "end": 1177.5,
+   "start": 1170.85,
+   "end": 1177.22,
    "text": "Eriksen plays it back, that is a terrible ball! Bernardo gets a touch, Aguero, to Sterling! Sterling scores!",
    "caption": "Eriksen plays it back, that is a terrible ball! Bernardo gets a touch, Aguero, to Sterling! Sterling scores!",
    "basis": "sourced"
   },
   {
-   "id": "l228",
+   "id": "l219",
    "voice": "main",
-   "start": 1177.85,
-   "end": 1183.03,
+   "start": 1177.57,
+   "end": 1182.75,
    "text": "Five three! Five three! City are in the semi-final! Guardiola is running down the line!",
    "caption": "Five three! Five three! City are in the semi-final! Guardiola is running down the line!",
    "basis": "sourced"
   },
   {
-   "id": "l229",
+   "id": "l220",
    "voice": "second",
-   "start": 1183.38,
-   "end": 1187.67,
+   "start": 1183.1,
+   "end": 1187.38,
    "text": "Listen to that! I cannot hear my own voice! Fifty-three thousand people!",
    "caption": "Listen to that! I cannot hear my own voice! Fifty-three thousand people!",
    "basis": "opinion"
   },
   {
-   "id": "l230",
+   "id": "l221",
    "voice": "main",
-   "start": 1194.85,
-   "end": 1202.82,
+   "start": 1194.57,
+   "end": 1202.53,
    "text": "Oh, wait. Oh no. They are looking at it again. Aguero was in front of the last man when it came to him. No goal. It is offside. No goal!",
    "caption": "Oh, wait. Oh no. They are looking at it again. Aguero was in front of the last man when it came to him. No goal. It is offside. No goal!",
    "basis": "sourced"
   },
   {
-   "id": "l231",
+   "id": "l222",
    "voice": "second",
-   "start": 1203.17,
-   "end": 1206.71,
+   "start": 1202.88,
+   "end": 1206.43,
    "text": "I have never heard a stadium die before. It took one second.",
    "caption": "I have never heard a stadium die before. It took one second.",
    "basis": "opinion"
   },
   {
-   "id": "l232",
+   "id": "l223",
    "voice": "second",
-   "start": 1210.05,
-   "end": 1213.25,
-   "text": "Tottenham are playing around the block. Go through it.",
-   "caption": "Tottenham are playing around the block. Go through it.",
+   "start": 1209.29,
+   "end": 1213.23,
+   "text": "Fernandinho is pointing where he wants it. He is the boss in there.",
+   "caption": "Fernandinho is pointing where he wants it. He is the boss in there.",
    "basis": "opinion"
   },
   {
-   "id": "l233",
+   "id": "l224",
    "voice": "main",
-   "start": 1219.16,
-   "end": 1221.5,
+   "start": 1218.88,
+   "end": 1221.22,
    "text": "Davies finds Son, he could finish it!",
    "caption": "Davies finds Son, he could finish it!",
    "basis": "sourced"
   },
   {
-   "id": "l234",
+   "id": "l225",
    "voice": "main",
-   "start": 1221.85,
-   "end": 1223.68,
+   "start": 1221.57,
+   "end": 1223.4,
    "text": "Blocked. It does not matter.",
    "caption": "Blocked. It does not matter.",
    "basis": "sourced"
   },
   {
-   "id": "l235",
-   "voice": "second",
-   "start": 1226.39,
-   "end": 1230.73,
-   "text": "Gundogan is on tiptoe, waiting to nip in. He loves that part of the game.",
-   "caption": "Gundogan is on tiptoe, waiting to nip in. He loves that part of the game.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l236",
+   "id": "l226",
    "voice": "main",
-   "start": 1232.15,
-   "end": 1234.5,
+   "start": 1231.87,
+   "end": 1234.21,
    "text": "The whistle goes, and it is all over!",
    "caption": "The whistle goes, and it is all over!",
    "basis": "sourced"
   },
   {
-   "id": "l237",
+   "id": "l227",
    "voice": "main",
-   "start": 1234.85,
-   "end": 1240.2,
+   "start": 1234.56,
+   "end": 1239.91,
    "text": "Tottenham are in the semi-final! They have lost the match, and they are in the semi-final!",
    "caption": "Tottenham are in the semi-final! They have lost the match, and they are in the semi-final!",
    "basis": "sourced"
   },
   {
-   "id": "l238",
+   "id": "l228",
    "voice": "second",
-   "start": 1240.55,
-   "end": 1247.34,
+   "start": 1240.26,
+   "end": 1247.06,
    "text": "City scored four, and a fifth that did not count. They won it, and they are out. Try to explain that at breakfast.",
    "caption": "City scored four, and a fifth that did not count. They won it, and they are out. Try to explain that at breakfast.",
    "basis": "opinion"
   },
   {
-   "id": "l239",
+   "id": "l229",
    "voice": "main",
-   "start": 1247.69,
-   "end": 1252.08,
+   "start": 1247.41,
+   "end": 1251.8,
    "text": "Pochettino had already sat down when the goal went in. Now he is dancing.",
    "caption": "Pochettino had already sat down when the goal went in. Now he is dancing.",
    "basis": "sourced"
   },
   {
-   "id": "l240",
+   "id": "l230",
    "voice": "main",
-   "start": 1253.23,
-   "end": 1258.47,
+   "start": 1252.95,
+   "end": 1258.18,
    "text": "Goals for Man City. Sterling, four and twenty-one. Bernardo, eleven. Aguero, fifty-nine.",
    "caption": "Goals for Man City. Sterling, four and twenty-one. Bernardo, eleven. Aguero, fifty-nine.",
    "basis": "sourced"
   },
   {
-   "id": "l241",
+   "id": "l231",
    "voice": "main",
-   "start": 1258.82,
-   "end": 1262.75,
+   "start": 1258.53,
+   "end": 1262.47,
    "text": "Goals for Tottenham. Son, seven and ten. Llorente, seventy-three.",
    "caption": "Goals for Tottenham. Son, seven and ten. Llorente, seventy-three.",
    "basis": "sourced"
   },
   {
-   "id": "l242",
+   "id": "l232",
    "voice": "main",
-   "start": 1263.1,
-   "end": 1266.35,
-   "text": "In the referee's notebook tonight, four yellow cards.",
-   "caption": "In the referee's notebook tonight, four yellow cards.",
+   "start": 1262.82,
+   "end": 1265.33,
+   "text": "The count of cards is four yellow cards.",
+   "caption": "The count of cards is four yellow cards.",
    "basis": "sourced"
   },
   {
-   "id": "l243",
+   "id": "l233",
    "voice": "second",
-   "start": 1266.7,
-   "end": 1270.92,
+   "start": 1265.68,
+   "end": 1269.9,
    "text": "From now on, when somebody scores, count to thirty. Then you may jump.",
    "caption": "From now on, when somebody scores, count to thirty. Then you may jump.",
    "basis": "sourced"
   },
   {
-   "id": "l244",
+   "id": "l234",
    "voice": "second",
-   "start": 1271.27,
-   "end": 1279.1,
-   "text": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
+   "start": 1270.25,
+   "end": 1275.91,
+   "text": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
+   "caption": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
    "basis": "sourced"
   },
   {
-   "id": "l245",
+   "id": "l235",
    "voice": "main",
-   "start": 1279.45,
-   "end": 1284.74,
-   "text": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
-   "caption": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
+   "start": 1276.26,
+   "end": 1282.52,
+   "text": "If you were there, or if you remember where you watched it, write it down for us. See you at the next one.",
+   "caption": "If you were there, or if you remember where you watched it, write it down for us. See you at the next one.",
    "basis": "opinion"
   }
  ]

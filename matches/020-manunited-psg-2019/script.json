@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 2019,
  "key": "020-manunited-psg-2019",
- "length_s": 1265.8,
+ "length_s": 1253.8,
  "teams": [
   "Man United",
   "PSG"
@@ -66,13 +66,23 @@
   },
   {
    "name": "second half",
-   "start": 636.96,
-   "end": 1206.96,
+   "start": 637.18,
+   "end": 1193.18,
    "clock_from": 45,
    "clock_to": 100,
    "warp": [
     [
      90,
+     91,
+     15.0
+    ],
+    [
+     91,
+     93,
+     8.0
+    ],
+    [
+     93,
      94,
      15.0
     ]
@@ -108,7 +118,16 @@
    "t": 205.59,
    "clock_t": 205.59,
    "type": "block",
-   "minute": "7"
+   "minute": "7",
+   "player": "Mbappe",
+   "helper": "Di Maria",
+   "head": false,
+   "foot": "R",
+   "team": "PSG",
+   "words": [
+    "Di Maria finds Mbappe in the middle!",
+    "Blocked! Paris are awake now."
+   ]
   },
   {
    "t": 225.59,
@@ -140,16 +159,37 @@
    }
   },
   {
-   "t": 285.2,
+   "t": 284.92,
    "clock_t": 275.59,
    "type": "chance",
-   "minute": "14"
+   "minute": "14",
+   "player": "Alves",
+   "helper": "Di Maria",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "flank": "right",
+   "team": "PSG",
+   "words": [
+    "Di Maria squares it to Alves. Right foot!",
+    "High from Alves, much too high."
+   ]
   },
   {
    "t": 295.59,
    "clock_t": 295.59,
    "type": "chance",
-   "minute": "16"
+   "minute": "16",
+   "player": "Mbappe",
+   "helper": "Alves",
+   "head": false,
+   "foot": "R",
+   "flank": "right",
+   "team": "PSG",
+   "words": [
+    "Alves slides Mbappe in, on the right!",
+    "Just wide! He is so fast, he nearly overtook it."
+   ]
   },
   {
    "t": 315.59,
@@ -161,19 +201,50 @@
    "t": 335.59,
    "clock_t": 335.59,
    "type": "save",
-   "minute": "20"
+   "minute": "20",
+   "player": "Bernat",
+   "helper": "Di Maria",
+   "head": false,
+   "foot": "R",
+   "dist": 10,
+   "team": "PSG",
+   "words": [
+    "Di Maria backheels it to Bernat, ten metres out!",
+    "De Gea kicks it away! What a save with the feet!"
+   ]
   },
   {
    "t": 345.59,
    "clock_t": 345.59,
    "type": "chance",
-   "minute": "21"
+   "minute": "21",
+   "player": "Di Maria",
+   "helper": "Mbappe",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "PSG",
+   "words": [
+    "Mbappe drops it to Di Maria, outside the box!",
+    "Close! That one was very close!"
+   ]
   },
   {
    "t": 395.59,
    "clock_t": 395.59,
    "type": "chance",
-   "minute": "26"
+   "minute": "26",
+   "player": "Thiago Silva",
+   "helper": "Marquinhos",
+   "foot": "L",
+   "head": false,
+   "dist": 8,
+   "flank": "left",
+   "team": "PSG",
+   "words": [
+    "They cannot clear their lines! Thiago Silva hits it!",
+    "Thiago Silva gets under it, and it goes over."
+   ]
   },
   {
    "t": 415.59,
@@ -206,7 +277,7 @@
    }
   },
   {
-   "t": 462.35,
+   "t": 461.7,
    "clock_t": 450.59,
    "type": "story",
    "minute": "31"
@@ -215,10 +286,20 @@
    "t": 480.59,
    "clock_t": 480.59,
    "type": "block",
-   "minute": "34"
+   "minute": "34",
+   "player": "Mbappe",
+   "helper": "Di Maria",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "team": "PSG",
+   "words": [
+    "Good work by Di Maria, and Mbappe has a sight of goal, in the middle of the box!",
+    "Blocked, and Man United get it away."
+   ]
   },
   {
-   "t": 486.3,
+   "t": 486.43,
    "clock_t": 480.79,
    "type": "card",
    "minute": "34",
@@ -235,7 +316,7 @@
    "minute": "36"
   },
   {
-   "t": 507.46,
+   "t": 507.91,
    "clock_t": 500.89,
    "type": "substitution",
    "minute": "36",
@@ -257,44 +338,56 @@
    "minute": "43"
   },
   {
-   "t": 666.96,
-   "clock_t": 666.96,
+   "t": 667.18,
+   "clock_t": 667.18,
    "type": "background",
    "minute": "48"
   },
   {
-   "t": 726.96,
-   "clock_t": 726.96,
+   "t": 727.18,
+   "clock_t": 727.18,
    "type": "background",
    "minute": "54"
   },
   {
-   "t": 756.96,
-   "clock_t": 756.96,
+   "t": 757.18,
+   "clock_t": 757.18,
    "type": "injury",
-   "minute": "57"
+   "minute": "57",
+   "hurt": "Lukaku",
+   "hurt_team": "MUN",
+   "act": ""
   },
   {
-   "t": 786.96,
-   "clock_t": 786.96,
+   "t": 787.18,
+   "clock_t": 787.18,
    "type": "save",
-   "minute": "60"
+   "minute": "60",
+   "player": "Di Maria",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "PSG",
+   "words": [
+    "Di Maria, from the corner of the box!",
+    "De Gea has it."
+   ]
   },
   {
-   "t": 816.96,
-   "clock_t": 816.96,
+   "t": 817.18,
+   "clock_t": 817.18,
    "type": "background",
    "minute": "63"
   },
   {
-   "t": 836.96,
-   "clock_t": 836.96,
+   "t": 837.18,
+   "clock_t": 837.18,
    "type": "background",
    "minute": "65"
   },
   {
-   "t": 887.26,
-   "clock_t": 887.26,
+   "t": 887.48,
+   "clock_t": 887.48,
    "type": "substitution",
    "minute": "70",
    "team": "PSG",
@@ -315,15 +408,15 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 906.96,
-   "clock_t": 906.96,
+   "t": 907.18,
+   "clock_t": 907.18,
    "type": "law",
    "law": "offside_two",
    "minute": "72"
   },
   {
-   "t": 937.16,
-   "clock_t": 937.16,
+   "t": 937.38,
+   "clock_t": 937.38,
    "type": "card",
    "minute": "75",
    "team": "PSG",
@@ -333,20 +426,20 @@
    "signal": "yellow_card"
   },
   {
-   "t": 956.96,
-   "clock_t": 956.96,
+   "t": 957.18,
+   "clock_t": 957.18,
    "type": "background",
    "minute": "77"
   },
   {
-   "t": 986.96,
-   "clock_t": 986.96,
+   "t": 987.18,
+   "clock_t": 987.18,
    "type": "background",
    "minute": "80"
   },
   {
-   "t": 992.29,
-   "clock_t": 987.26,
+   "t": 992.06,
+   "clock_t": 987.48,
    "type": "substitution",
    "minute": "80",
    "team": "MUN",
@@ -361,20 +454,39 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1006.96,
-   "clock_t": 1006.96,
+   "t": 1007.18,
+   "clock_t": 1007.18,
    "type": "save",
-   "minute": "82"
+   "minute": "82",
+   "player": "Meunier",
+   "helper": "Di Maria",
+   "head": false,
+   "foot": "R",
+   "flank": "right",
+   "team": "PSG",
+   "words": [
+    "Di Maria sends Meunier in, on the right, it is a tight one!",
+    "De Gea stands up to it!"
+   ]
   },
   {
-   "t": 1026.96,
-   "clock_t": 1026.96,
+   "t": 1027.18,
+   "clock_t": 1027.18,
    "type": "woodwork",
-   "minute": "84"
+   "minute": "84",
+   "player": "Bernat",
+   "helper": "Mbappe",
+   "head": false,
+   "foot": "R",
+   "team": "PSG",
+   "words": [
+    "Mbappe is away, he only has De Gea in front of him! He goes down, and it runs on to Bernat!",
+    "The post! He has hit the post! That was the end of it, and it is still not the end!"
+   ]
   },
   {
-   "t": 1057.26,
-   "clock_t": 1057.26,
+   "t": 1057.48,
+   "clock_t": 1057.48,
    "type": "substitution",
    "minute": "87",
    "team": "MUN",
@@ -389,33 +501,48 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1076.96,
-   "clock_t": 1076.96,
+   "t": 1077.18,
+   "clock_t": 1077.18,
    "type": "background",
    "minute": "89"
   },
   {
-   "t": 1089.4,
-   "clock_t": 1086.96,
+   "t": 1089.09,
+   "clock_t": 1087.18,
    "type": "block",
-   "minute": "90"
+   "minute": "90",
+   "player": "Dalot",
+   "by": "Kimpembe",
+   "head": false,
+   "foot": "R",
+   "dist": 25,
+   "team": "MUN",
+   "words": [
+    "Dalot has nobody to pass to, so he just shoots, from twenty-five metres!",
+    "It hits Kimpembe and goes behind. Corner to United. That is all, a corner."
+   ]
   },
   {
-   "t": 1101.96,
-   "clock_t": 1101.96,
+   "t": 1102.18,
+   "clock_t": 1102.18,
    "type": "story",
-   "minute": "90+1"
+   "minute": "90+1",
+   "act": "screen"
   },
   {
-   "t": 1131.96,
-   "clock_t": 1131.96,
+   "t": 1118.18,
+   "clock_t": 1118.18,
    "type": "penalty",
    "minute": "90+3",
+   "hurt": "Dalot",
+   "hurt_team": "MUN",
+   "by": "Kimpembe",
+   "act": "point",
    "signal": "penalty"
   },
   {
-   "t": 1146.96,
-   "clock_t": 1146.96,
+   "t": 1133.38,
+   "clock_t": 1133.18,
    "type": "goal",
    "minute": "90+4",
    "skill": [
@@ -437,8 +564,8 @@
    }
   },
   {
-   "t": 1175.86,
-   "clock_t": 1147.16,
+   "t": 1162.45,
+   "clock_t": 1133.38,
    "type": "card",
    "minute": "90+4",
    "team": "PSG",
@@ -448,8 +575,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1179.52,
-   "clock_t": 1157.26,
+   "t": 1166.37,
+   "clock_t": 1143.48,
    "type": "substitution",
    "minute": "90+5",
    "team": "PSG",
@@ -464,8 +591,8 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1197.16,
-   "clock_t": 1197.16,
+   "t": 1183.38,
+   "clock_t": 1183.38,
    "type": "card",
    "minute": "90+9",
    "team": "MUN",
@@ -741,39 +868,45 @@
   },
   {
    "id": "l029",
-   "voice": "second",
+   "voice": "main",
    "start": 132.39,
-   "end": 135.59,
-   "text": "Man United are still in this. Very much still in this.",
-   "caption": "Man United are still in this. Very much still in this.",
-   "basis": "opinion"
+   "end": 135.42,
+   "text": "And PSG do come. Young turns away from all of it.",
+   "caption": "And PSG do come. Young turns away from all of it.",
+   "basis": "simulated"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 135.89,
-   "end": 139.03,
-   "text": "Mbappe presses, Smalling waits, Mbappe is too late.",
-   "caption": "Mbappe presses, Smalling waits, Mbappe is too late.",
+   "start": 135.72,
+   "end": 138.29,
+   "text": "Rashford down the line now, at full pace.",
+   "caption": "Rashford down the line now, at full pace.",
    "basis": "simulated",
-   "skill": "scan",
-   "player": "Smalling",
+   "skill": "change_of_pace",
+   "player": "Rashford",
    "team": "MUN"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 139.33,
-   "end": 142.24,
-   "text": "PSG have it now, and Bernat is asking for calm.",
-   "caption": "PSG have it now, and Bernat is asking for calm.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Bernat",
-   "team": "PSG"
+   "start": 138.59,
+   "end": 140.99,
+   "text": "Lukaku is pushed wide, wider, and out.",
+   "caption": "Lukaku is pushed wide, wider, and out.",
+   "basis": "simulated"
   },
   {
    "id": "l032",
+   "voice": "second",
+   "start": 141.29,
+   "end": 144.71,
+   "text": "Man United have not lost their heads. That is a good sign.",
+   "caption": "Man United have not lost their heads. That is a good sign.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l033",
    "voice": "main",
    "start": 145.5,
    "end": 149.94,
@@ -782,7 +915,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l033",
+   "id": "l034",
    "voice": "main",
    "start": 150.69,
    "end": 155.76,
@@ -791,7 +924,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l034",
+   "id": "l035",
    "voice": "second",
    "start": 156.11,
    "end": 159.65,
@@ -800,7 +933,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l035",
+   "id": "l036",
    "voice": "main",
    "start": 160.0,
    "end": 164.05,
@@ -809,7 +942,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l036",
+   "id": "l037",
    "voice": "second",
    "start": 164.4,
    "end": 174.4,
@@ -818,61 +951,52 @@
    "basis": "opinion"
   },
   {
-   "id": "l037",
+   "id": "l038",
    "voice": "main",
    "start": 174.75,
-   "end": 177.43,
-   "text": "Over the two legs, PSG two, Man United one.",
-   "caption": "Over the two legs, PSG two, Man United one.",
+   "end": 177.66,
+   "text": "And on aggregate it is PSG two, Man United one.",
+   "caption": "And on aggregate it is PSG two, Man United one.",
    "basis": "sourced"
   },
   {
-   "id": "l038",
-   "voice": "second",
-   "start": 181.01,
-   "end": 183.86,
-   "text": "Man United are still in this, all the way in it.",
-   "caption": "Man United are still in this, all the way in it.",
-   "basis": "opinion"
-  },
-  {
    "id": "l039",
-   "voice": "main",
-   "start": 184.16,
-   "end": 187.36,
-   "text": "Buffon comes to the edge of his area and gathers it.",
-   "caption": "Buffon comes to the edge of his area and gathers it.",
-   "basis": "simulated",
-   "skill": "gk_catch_low",
-   "player": "Buffon",
-   "team": "PSG"
+   "voice": "second",
+   "start": 180.22,
+   "end": 184.39,
+   "text": "Mbappe and Di Maria are too close together. One man can mark them both.",
+   "caption": "Mbappe and Di Maria are too close together. One man can mark them both.",
+   "basis": "opinion"
   },
   {
    "id": "l040",
    "voice": "main",
-   "start": 187.66,
-   "end": 189.49,
-   "text": "Mbappe against two. Two win.",
-   "caption": "Mbappe against two. Two win.",
+   "start": 187.0,
+   "end": 190.02,
+   "text": "Thiago Silva takes a touch and has a look around.",
+   "caption": "Thiago Silva takes a touch and has a look around.",
    "basis": "simulated"
   },
   {
    "id": "l041",
-   "voice": "second",
-   "start": 190.89,
-   "end": 195.58,
-   "text": "Rashford is making that defence turn round, and no defender likes to turn round.",
-   "caption": "Rashford is making that defence turn round, and no defender likes to turn round.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 190.32,
+   "end": 193.4,
+   "text": "Now the pace goes up. Alves, Draxler, Alves again.",
+   "caption": "Now the pace goes up. Alves, Draxler, Alves again.",
+   "basis": "simulated"
   },
   {
    "id": "l042",
-   "voice": "second",
-   "start": 197.4,
-   "end": 201.06,
-   "text": "Man United need a calm head, and I think it has to be Pereira.",
-   "caption": "Man United need a calm head, and I think it has to be Pereira.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 193.7,
+   "end": 196.5,
+   "text": "Shaw gets there with the outside of his boot.",
+   "caption": "Shaw gets there with the outside of his boot.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Shaw",
+   "team": "MUN"
   },
   {
    "id": "l043",
@@ -895,31 +1019,34 @@
   {
    "id": "l045",
    "voice": "main",
-   "start": 211.02,
-   "end": 214.05,
-   "text": "Lukaku comes across, and takes Kimpembe with him.",
-   "caption": "Lukaku comes across, and takes Kimpembe with him.",
-   "basis": "simulated"
+   "start": 210.09,
+   "end": 212.32,
+   "text": "Rashford takes it on the half turn.",
+   "caption": "Rashford takes it on the half turn.",
+   "basis": "simulated",
+   "skill": "half_turn",
+   "player": "Rashford",
+   "team": "MUN"
   },
   {
    "id": "l046",
    "voice": "main",
-   "start": 214.35,
-   "end": 216.06,
-   "text": "Verratti picks his pocket.",
-   "caption": "Verratti picks his pocket.",
+   "start": 212.62,
+   "end": 215.08,
+   "text": "But Thiago Silva reads it and steps in.",
+   "caption": "But Thiago Silva reads it and steps in.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Verratti",
+   "skill": "interception",
+   "player": "Thiago Silva",
    "team": "PSG"
   },
   {
    "id": "l047",
    "voice": "second",
-   "start": 216.36,
-   "end": 221.79,
-   "text": "If Lukaku and Rashford stay close, they are dangerous. If they stay apart, they are lonely.",
-   "caption": "If Lukaku and Rashford stay close, they are dangerous. If they stay apart, they are lonely.",
+   "start": 215.38,
+   "end": 218.23,
+   "text": "Man United are still in this, all the way in it.",
+   "caption": "Man United are still in this, all the way in it.",
    "basis": "opinion"
   },
   {
@@ -933,44 +1060,41 @@
   },
   {
    "id": "l049",
-   "voice": "main",
-   "start": 234.22,
-   "end": 237.35,
-   "text": "Verratti asks for it, and Kimpembe gives it to him.",
-   "caption": "Verratti asks for it, and Kimpembe gives it to him.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Verratti",
-   "team": "PSG"
+   "voice": "second",
+   "start": 234.8,
+   "end": 238.91,
+   "text": "Young is walking a thin line there. One bad step and Verratti is gone.",
+   "caption": "Young is walking a thin line there. One bad step and Verratti is gone.",
+   "basis": "opinion"
   },
   {
    "id": "l050",
    "voice": "main",
-   "start": 237.65,
-   "end": 240.17,
-   "text": "That is a good, honest tackle from Shaw.",
-   "caption": "That is a good, honest tackle from Shaw.",
+   "start": 240.48,
+   "end": 243.79,
+   "text": "Marquinhos drives a low one into the feet of Di Maria.",
+   "caption": "Marquinhos drives a low one into the feet of Di Maria.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l051",
+   "voice": "main",
+   "start": 244.09,
+   "end": 246.37,
+   "text": "Shaw gets a foot in. Good defending.",
+   "caption": "Shaw gets a foot in. Good defending.",
    "basis": "simulated",
    "skill": "standing_tackle",
    "player": "Shaw",
    "team": "MUN"
   },
   {
-   "id": "l051",
-   "voice": "second",
-   "start": 240.47,
-   "end": 243.49,
-   "text": "PSG want the wide areas. That is where the room is.",
-   "caption": "PSG want the wide areas. That is where the room is.",
-   "basis": "opinion"
-  },
-  {
    "id": "l052",
    "voice": "second",
-   "start": 244.85,
-   "end": 249.08,
-   "text": "Rashford is pulling them all over the place, and somebody should use it.",
-   "caption": "Rashford is pulling them all over the place, and somebody should use it.",
+   "start": 246.67,
+   "end": 249.87,
+   "text": "Man United are still in this. Very much still in this.",
+   "caption": "Man United are still in this. Very much still in this.",
    "basis": "opinion"
   },
   {
@@ -1022,16 +1146,16 @@
    "id": "l058",
    "voice": "main",
    "start": 277.53,
-   "end": 280.55,
-   "text": "And on aggregate it is PSG three, Man United one.",
-   "caption": "And on aggregate it is PSG three, Man United one.",
+   "end": 280.33,
+   "text": "Over the two legs, PSG three, Man United one.",
+   "caption": "Over the two legs, PSG three, Man United one.",
    "basis": "sourced"
   },
   {
    "id": "l059",
    "voice": "main",
-   "start": 282.48,
-   "end": 285.05,
+   "start": 282.2,
+   "end": 284.77,
    "text": "Di Maria squares it to Alves. Right foot!",
    "caption": "Di Maria squares it to Alves. Right foot!",
    "basis": "sourced"
@@ -1039,8 +1163,8 @@
   {
    "id": "l060",
    "voice": "main",
-   "start": 285.4,
-   "end": 287.4,
+   "start": 285.12,
+   "end": 287.12,
    "text": "High from Alves, much too high.",
    "caption": "High from Alves, much too high.",
    "basis": "sourced"
@@ -1066,35 +1190,32 @@
   {
    "id": "l063",
    "voice": "main",
-   "start": 301.6,
-   "end": 304.4,
-   "text": "Rashford plays it off Kehrer and keeps going.",
-   "caption": "Rashford plays it off Kehrer and keeps going.",
+   "start": 302.38,
+   "end": 306.37,
+   "text": "Man United squeeze up, and Smalling wins it near the halfway line.",
+   "caption": "Man United squeeze up, and Smalling wins it near the halfway line.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Rashford",
+   "skill": "standing_tackle",
+   "player": "Smalling",
    "team": "MUN"
   },
   {
    "id": "l064",
    "voice": "main",
-   "start": 304.7,
-   "end": 307.55,
-   "text": "Up goes Kehrer, and it is his ball in the air.",
-   "caption": "Up goes Kehrer, and it is his ball in the air.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Kehrer",
-   "team": "PSG"
+   "start": 306.67,
+   "end": 310.72,
+   "text": "Man United are knocking on the door now. McTominay, Rashford, Fred.",
+   "caption": "Man United are knocking on the door now. McTominay, Rashford, Fred.",
+   "basis": "simulated"
   },
   {
    "id": "l065",
-   "voice": "second",
-   "start": 307.85,
-   "end": 311.05,
-   "text": "There is a pass on there, and Pereira has not seen it.",
-   "caption": "There is a pass on there, and Pereira has not seen it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 311.02,
+   "end": 313.98,
+   "text": "Kimpembe was favourite for that, and he gets it.",
+   "caption": "Kimpembe was favourite for that, and he gets it.",
+   "basis": "simulated"
   },
   {
    "id": "l066",
@@ -1108,10 +1229,10 @@
   {
    "id": "l067",
    "voice": "second",
-   "start": 322.55,
-   "end": 326.66,
-   "text": "They are doubling up on Mbappe every time he gets it. That is respect.",
-   "caption": "They are doubling up on Mbappe every time he gets it. That is respect.",
+   "start": 323.04,
+   "end": 326.13,
+   "text": "Bailly against Di Maria. I could watch that all day.",
+   "caption": "Bailly against Di Maria. I could watch that all day.",
    "basis": "opinion"
   },
   {
@@ -1153,88 +1274,94 @@
   {
    "id": "l072",
    "voice": "main",
-   "start": 350.87,
-   "end": 353.95,
-   "text": "Verratti asks for it on his left, and it is there.",
-   "caption": "Verratti asks for it on his left, and it is there.",
+   "start": 350.75,
+   "end": 354.29,
+   "text": "Rashford chases it back to Buffon, who plays it round him.",
+   "caption": "Rashford chases it back to Buffon, who plays it round him.",
    "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Verratti",
-   "team": "PSG"
+   "skill": "change_of_pace",
+   "player": "Rashford",
+   "team": "MUN"
   },
   {
    "id": "l073",
    "voice": "main",
-   "start": 354.25,
-   "end": 357.44,
-   "text": "Smalling makes himself big, and PSG have to go back.",
-   "caption": "Smalling makes himself big, and PSG have to go back.",
-   "basis": "simulated"
+   "start": 354.59,
+   "end": 357.89,
+   "text": "PSG have it in the last third, and Draxler is calling.",
+   "caption": "PSG have it in the last third, and Draxler is calling.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Draxler",
+   "team": "PSG"
   },
   {
    "id": "l074",
-   "voice": "second",
-   "start": 357.74,
-   "end": 361.11,
-   "text": "Marquinhos has been the quickest thinker out there so far.",
-   "caption": "Marquinhos has been the quickest thinker out there so far.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 358.19,
+   "end": 362.07,
+   "text": "Shaw stays on his feet, waits for it, and then puts his foot in.",
+   "caption": "Shaw stays on his feet, waits for it, and then puts his foot in.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Shaw",
+   "team": "MUN"
   },
   {
    "id": "l075",
    "voice": "second",
-   "start": 362.73,
-   "end": 366.67,
-   "text": "McTominay saw it. Good players see it. The very good ones play it.",
-   "caption": "McTominay saw it. Good players see it. The very good ones play it.",
+   "start": 362.37,
+   "end": 366.83,
+   "text": "I like how Marquinhos always knows where he is going before the ball arrives.",
+   "caption": "I like how Marquinhos always knows where he is going before the ball arrives.",
    "basis": "opinion"
   },
   {
    "id": "l076",
    "voice": "main",
-   "start": 366.97,
-   "end": 369.65,
-   "text": "Shaw swaps it with Bailly, and looks again.",
-   "caption": "Shaw swaps it with Bailly, and looks again.",
-   "basis": "simulated"
+   "start": 368.41,
+   "end": 371.89,
+   "text": "Fred bends one round the corner, into the path of Lukaku.",
+   "caption": "Fred bends one round the corner, into the path of Lukaku.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Fred",
+   "team": "MUN"
   },
   {
    "id": "l077",
    "voice": "main",
-   "start": 369.95,
-   "end": 371.73,
-   "text": "Rashford runs out of grass.",
-   "caption": "Rashford runs out of grass.",
+   "start": 372.19,
+   "end": 374.93,
+   "text": "That is where Lukaku wanted it a second ago.",
+   "caption": "That is where Lukaku wanted it a second ago.",
    "basis": "simulated"
   },
   {
    "id": "l078",
-   "voice": "main",
-   "start": 373.79,
-   "end": 377.15,
-   "text": "PSG have got Man United running towards their own goal.",
-   "caption": "PSG have got Man United running towards their own goal.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 375.23,
+   "end": 379.17,
+   "text": "Lukaku has scored one, and now he wants every ball in the building.",
+   "caption": "Lukaku has scored one, and now he wants every ball in the building.",
+   "basis": "opinion"
   },
   {
    "id": "l079",
-   "voice": "main",
-   "start": 377.45,
-   "end": 380.93,
-   "text": "Too close to Lindelof, and he does not need asking twice.",
-   "caption": "Too close to Lindelof, and he does not need asking twice.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Lindelof",
-   "team": "MUN"
+   "voice": "second",
+   "start": 381.1,
+   "end": 383.96,
+   "text": "PSG are playing around the block. Go through it.",
+   "caption": "PSG are playing around the block. Go through it.",
+   "basis": "opinion"
   },
   {
    "id": "l080",
    "voice": "second",
-   "start": 381.23,
-   "end": 383.74,
-   "text": "Man United need the ball, and PSG know it.",
-   "caption": "Man United need the ball, and PSG know it.",
+   "start": 386.31,
+   "end": 390.02,
+   "text": "It is funny, everybody watches the ball. Watch Bernat instead.",
+   "caption": "It is funny, everybody watches the ball. Watch Bernat instead.",
    "basis": "opinion"
   },
   {
@@ -1266,24 +1393,33 @@
   },
   {
    "id": "l084",
-   "voice": "second",
-   "start": 404.96,
-   "end": 408.67,
-   "text": "Man United are too honest. Somebody should try something silly.",
-   "caption": "Man United are too honest. Somebody should try something silly.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 404.29,
+   "end": 407.03,
+   "text": "Buffon bowls it out to Kimpembe, on the run.",
+   "caption": "Buffon bowls it out to Kimpembe, on the run.",
+   "basis": "simulated"
   },
   {
    "id": "l085",
-   "voice": "second",
-   "start": 410.09,
-   "end": 414.21,
-   "text": "Lukaku gives you nothing for an hour, and then he gives you the match.",
-   "caption": "Lukaku gives you nothing for an hour, and then he gives you the match.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 407.33,
+   "end": 409.9,
+   "text": "Alves looks one way and passes the other.",
+   "caption": "Alves looks one way and passes the other.",
+   "basis": "simulated"
   },
   {
    "id": "l086",
+   "voice": "main",
+   "start": 410.2,
+   "end": 412.94,
+   "text": "McTominay was there again. He is everywhere.",
+   "caption": "McTominay was there again. He is everywhere.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l087",
    "voice": "main",
    "start": 415.29,
    "end": 422.12,
@@ -1293,7 +1429,7 @@
    "law": "keeper_hands"
   },
   {
-   "id": "l087",
+   "id": "l088",
    "voice": "main",
    "start": 429.76,
    "end": 434.94,
@@ -1302,7 +1438,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l088",
+   "id": "l089",
    "voice": "main",
    "start": 435.69,
    "end": 438.43,
@@ -1311,7 +1447,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l089",
+   "id": "l090",
    "voice": "second",
    "start": 438.78,
    "end": 444.72,
@@ -1320,7 +1456,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l090",
+   "id": "l091",
    "voice": "main",
    "start": 445.07,
    "end": 449.29,
@@ -1329,7 +1465,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l091",
+   "id": "l092",
    "voice": "second",
    "start": 449.64,
    "end": 457.8,
@@ -1338,25 +1474,25 @@
    "basis": "opinion"
   },
   {
-   "id": "l092",
+   "id": "l093",
    "voice": "main",
    "start": 458.15,
-   "end": 461.18,
-   "text": "And on aggregate it is PSG three, Man United two.",
-   "caption": "And on aggregate it is PSG three, Man United two.",
+   "end": 460.67,
+   "text": "On aggregate, PSG three, Man United two.",
+   "caption": "On aggregate, PSG three, Man United two.",
    "basis": "sourced"
   },
   {
-   "id": "l093",
+   "id": "l094",
    "voice": "main",
-   "start": 462.55,
-   "end": 468.81,
+   "start": 461.9,
+   "end": 468.16,
    "text": "So this is how it stands. One more for United, and they go through on away goals. They have had two shots.",
    "caption": "So this is how it stands. One more for United, and they go through on away goals. They have had two shots.",
    "basis": "sourced"
   },
   {
-   "id": "l094",
+   "id": "l095",
    "voice": "main",
    "start": 475.16,
    "end": 479.94,
@@ -1365,7 +1501,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l095",
+   "id": "l096",
    "voice": "main",
    "start": 480.29,
    "end": 482.58,
@@ -1374,7 +1510,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l096",
+   "id": "l097",
    "voice": "second",
    "start": 482.93,
    "end": 485.16,
@@ -1383,25 +1519,25 @@
    "basis": "opinion"
   },
   {
-   "id": "l097",
+   "id": "l098",
    "voice": "main",
-   "start": 486.5,
-   "end": 489.01,
+   "start": 486.63,
+   "end": 489.15,
    "text": "And there is a yellow card for Di Maria.",
    "caption": "And there is a yellow card for Di Maria.",
    "basis": "sourced"
   },
   {
-   "id": "l098",
+   "id": "l099",
    "voice": "second",
-   "start": 492.03,
-   "end": 495.98,
-   "text": "Watch the space behind Thiago Silva. That is where I would play it.",
-   "caption": "Watch the space behind Thiago Silva. That is where I would play it.",
+   "start": 491.56,
+   "end": 495.5,
+   "text": "Rashford has gone quiet. That worries me more than when he is loud.",
+   "caption": "Rashford has gone quiet. That worries me more than when he is loud.",
    "basis": "opinion"
   },
   {
-   "id": "l099",
+   "id": "l100",
    "voice": "second",
    "start": 500.29,
    "end": 506.63,
@@ -1410,142 +1546,124 @@
    "basis": "sourced"
   },
   {
-   "id": "l100",
+   "id": "l101",
    "voice": "main",
-   "start": 507.66,
-   "end": 510.69,
+   "start": 508.11,
+   "end": 511.13,
    "text": "Fresh legs for Man United. Dalot replaces Bailly.",
    "caption": "Fresh legs for Man United. Dalot replaces Bailly.",
    "basis": "sourced"
   },
   {
-   "id": "l101",
-   "voice": "second",
-   "start": 513.9,
-   "end": 519.04,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Verratti working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Verratti working.",
-   "basis": "opinion"
-  },
-  {
    "id": "l102",
    "voice": "main",
-   "start": 519.34,
-   "end": 522.36,
-   "text": "And PSG do come. Young turns away from all of it.",
-   "caption": "And PSG do come. Young turns away from all of it.",
+   "start": 513.41,
+   "end": 516.72,
+   "text": "De Gea takes a touch with his feet and picks out Shaw.",
+   "caption": "De Gea takes a touch with his feet and picks out Shaw.",
    "basis": "simulated"
   },
   {
    "id": "l103",
    "voice": "main",
-   "start": 522.66,
-   "end": 526.88,
-   "text": "Lukaku and Rashford go for the same ball, and neither of them gets it.",
-   "caption": "Lukaku and Rashford go for the same ball, and neither of them gets it.",
+   "start": 517.02,
+   "end": 518.73,
+   "text": "Snuffed out by Marquinhos.",
+   "caption": "Snuffed out by Marquinhos.",
    "basis": "simulated"
   },
   {
    "id": "l104",
-   "voice": "main",
-   "start": 529.83,
-   "end": 532.8,
-   "text": "Bernat calls for it early, and Kimpembe listens.",
-   "caption": "Bernat calls for it early, and Kimpembe listens.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 519.03,
+   "end": 522.8,
+   "text": "Man United need a calm head, and I think it has to be McTominay.",
+   "caption": "Man United need a calm head, and I think it has to be McTominay.",
+   "basis": "opinion"
   },
   {
    "id": "l105",
-   "voice": "main",
-   "start": 533.1,
-   "end": 536.46,
-   "text": "Draxler rolls his foot over it, and Shaw does not bite.",
-   "caption": "Draxler rolls his foot over it, and Shaw does not bite.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 525.61,
+   "end": 528.81,
+   "text": "I like the look of PSG when they play it forward early.",
+   "caption": "I like the look of PSG when they play it forward early.",
+   "basis": "opinion"
   },
   {
    "id": "l106",
    "voice": "main",
-   "start": 536.76,
-   "end": 540.64,
-   "text": "Man United get bodies round it, and it comes out the other side.",
-   "caption": "Man United get bodies round it, and it comes out the other side.",
-   "basis": "simulated"
+   "start": 530.74,
+   "end": 534.73,
+   "text": "Draxler lays it into the path of Verratti, who has come from deep.",
+   "caption": "Draxler lays it into the path of Verratti, who has come from deep.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Draxler",
+   "team": "PSG"
   },
   {
    "id": "l107",
    "voice": "main",
-   "start": 543.02,
-   "end": 546.16,
-   "text": "Rashford hugs the line, and the ball sticks to him.",
-   "caption": "Rashford hugs the line, and the ball sticks to him.",
+   "start": 535.03,
+   "end": 538.33,
+   "text": "Good covering by Fred. That could have been a problem.",
+   "caption": "Good covering by Fred. That could have been a problem.",
    "basis": "simulated"
   },
   {
    "id": "l108",
-   "voice": "main",
-   "start": 546.46,
-   "end": 548.51,
-   "text": "Marquinhos nicks it off his toe.",
-   "caption": "Marquinhos nicks it off his toe.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Marquinhos",
-   "team": "PSG"
+   "voice": "second",
+   "start": 538.63,
+   "end": 542.63,
+   "text": "There goes Mbappe again. If you pay for a ticket, you pay for that.",
+   "caption": "There goes Mbappe again. If you pay for a ticket, you pay for that.",
+   "basis": "opinion"
   },
   {
    "id": "l109",
-   "voice": "second",
-   "start": 548.81,
-   "end": 552.81,
-   "text": "Rashford has tried the outside. I think he will try the inside next.",
-   "caption": "Rashford has tried the outside. I think he will try the inside next.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 544.85,
+   "end": 548.67,
+   "text": "Young puts his foot on the ball. Everybody else takes a breath.",
+   "caption": "Young puts his foot on the ball. Everybody else takes a breath.",
+   "basis": "simulated"
   },
   {
    "id": "l110",
-   "voice": "second",
-   "start": 555.76,
-   "end": 558.04,
-   "text": "Draxler just needs one to drop for him.",
-   "caption": "Draxler just needs one to drop for him.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 548.97,
+   "end": 550.8,
+   "text": "Bernat, toe first, and away.",
+   "caption": "Bernat, toe first, and away.",
+   "basis": "simulated"
   },
   {
    "id": "l111",
-   "voice": "main",
-   "start": 559.39,
-   "end": 562.7,
-   "text": "Bernat takes one touch to stop it, and one to move it.",
-   "caption": "Bernat takes one touch to stop it, and one to move it.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Bernat",
-   "team": "PSG"
+   "voice": "second",
+   "start": 551.1,
+   "end": 555.33,
+   "text": "I would love to hear what Ole Gunnar Solskjaer says to them at the break.",
+   "caption": "I would love to hear what Ole Gunnar Solskjaer says to them at the break.",
+   "basis": "opinion"
   },
   {
    "id": "l112",
-   "voice": "main",
-   "start": 563.0,
-   "end": 565.8,
-   "text": "Bernat plays it round the corner to Di Maria.",
-   "caption": "Bernat plays it round the corner to Di Maria.",
-   "basis": "simulated",
-   "skill": "pass_outside",
-   "player": "Bernat",
-   "team": "PSG"
+   "voice": "second",
+   "start": 557.57,
+   "end": 561.28,
+   "text": "Everybody in here has an opinion about Mbappe. Including Dalot.",
+   "caption": "Everybody in here has an opinion about Mbappe. Including Dalot.",
+   "basis": "opinion"
   },
   {
    "id": "l113",
-   "voice": "main",
-   "start": 566.1,
-   "end": 568.1,
-   "text": "And Fred tracks back to win it.",
-   "caption": "And Fred tracks back to win it.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Fred",
-   "team": "MUN"
+   "voice": "second",
+   "start": 562.99,
+   "end": 568.36,
+   "text": "Look at the distance between Kimpembe and Alves. Too big. That is where the trouble starts.",
+   "caption": "Look at the distance between Kimpembe and Alves. Too big. That is where the trouble starts.",
+   "basis": "opinion"
   },
   {
    "id": "l114",
@@ -1558,74 +1676,77 @@
   },
   {
    "id": "l115",
-   "voice": "main",
-   "start": 579.86,
-   "end": 583.45,
-   "text": "Nicely stepped in by Lindelof, and Man United have it back.",
-   "caption": "Nicely stepped in by Lindelof, and Man United have it back.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 579.46,
+   "end": 582.09,
+   "text": "Kehrer is a good size for this kind of match.",
+   "caption": "Kehrer is a good size for this kind of match.",
+   "basis": "opinion"
   },
   {
    "id": "l116",
    "voice": "main",
-   "start": 583.75,
-   "end": 587.51,
-   "text": "McTominay bends one round the corner, into the path of Lukaku.",
-   "caption": "McTominay bends one round the corner, into the path of Lukaku.",
+   "start": 584.59,
+   "end": 587.61,
+   "text": "Buffon goes long this time, looking for Di Maria.",
+   "caption": "Buffon goes long this time, looking for Di Maria.",
    "basis": "simulated",
-   "skill": "pass_outside",
-   "player": "McTominay",
-   "team": "MUN"
+   "skill": "gk_punt",
+   "player": "Buffon",
+   "team": "PSG"
   },
   {
    "id": "l117",
    "voice": "main",
-   "start": 587.81,
-   "end": 591.86,
-   "text": "Lukaku goes looking for contact and finds only Kehrer and the turf.",
-   "caption": "Lukaku goes looking for contact and finds only Kehrer and the turf.",
+   "start": 587.91,
+   "end": 590.59,
+   "text": "Di Maria backs into Smalling, and keeps it.",
+   "caption": "Di Maria backs into Smalling, and keeps it.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Lukaku",
-   "team": "MUN"
+   "skill": "shield",
+   "player": "Di Maria",
+   "team": "PSG"
   },
   {
    "id": "l118",
    "voice": "main",
-   "start": 593.26,
-   "end": 595.26,
-   "text": "Alves drops deep to collect it.",
-   "caption": "Alves drops deep to collect it.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Alves",
-   "team": "PSG"
+   "start": 590.89,
+   "end": 593.86,
+   "text": "Smalling slides, and he takes the ball, cleanly.",
+   "caption": "Smalling slides, and he takes the ball, cleanly.",
+   "basis": "simulated"
   },
   {
    "id": "l119",
    "voice": "main",
-   "start": 595.56,
-   "end": 598.81,
-   "text": "Marquinhos steps over it, and Di Maria is behind him.",
-   "caption": "Marquinhos steps over it, and Di Maria is behind him.",
-   "basis": "simulated"
+   "start": 596.22,
+   "end": 599.53,
+   "text": "Lukaku takes it on his chest with Kimpembe behind him.",
+   "caption": "Lukaku takes it on his chest with Kimpembe behind him.",
+   "basis": "simulated",
+   "skill": "chest_control",
+   "player": "Lukaku",
+   "team": "MUN"
   },
   {
    "id": "l120",
    "voice": "main",
-   "start": 599.11,
-   "end": 601.79,
-   "text": "A touch from Dalot, and the danger is over.",
-   "caption": "A touch from Dalot, and the danger is over.",
-   "basis": "simulated"
+   "start": 599.83,
+   "end": 601.37,
+   "text": "Kimpembe heads it away.",
+   "caption": "Kimpembe heads it away.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Kimpembe",
+   "team": "PSG"
   },
   {
    "id": "l121",
    "voice": "second",
-   "start": 602.09,
-   "end": 605.63,
-   "text": "PSG go left, right, left, like a man looking for his keys.",
-   "caption": "PSG go left, right, left, like a man looking for his keys.",
+   "start": 601.67,
+   "end": 605.67,
+   "text": "Lukaku has his goal, and he is playing like a man who wants another.",
+   "caption": "Lukaku has his goal, and he is playing like a man who wants another.",
    "basis": "opinion"
   },
   {
@@ -1641,16 +1762,16 @@
    "id": "l123",
    "voice": "main",
    "start": 614.42,
-   "end": 617.22,
-   "text": "Over the two legs, PSG three, Man United two.",
-   "caption": "Over the two legs, PSG three, Man United two.",
+   "end": 617.44,
+   "text": "And on aggregate it is PSG three, Man United two.",
+   "caption": "And on aggregate it is PSG three, Man United two.",
    "basis": "sourced"
   },
   {
    "id": "l124",
    "voice": "second",
-   "start": 617.57,
-   "end": 624.54,
+   "start": 617.79,
+   "end": 624.76,
    "text": "United have touched the ball four times in the Paris box, and they have scored twice. I want to know how that is legal.",
    "caption": "United have touched the ball four times in the Paris box, and they have scored twice. I want to know how that is legal.",
    "basis": "opinion"
@@ -1658,8 +1779,8 @@
   {
    "id": "l125",
    "voice": "main",
-   "start": 624.89,
-   "end": 631.09,
+   "start": 625.11,
+   "end": 631.32,
    "text": "Tuchel has told his team something about being calm. It is always a bad sign when somebody has to say it.",
    "caption": "Tuchel has told his team something about being calm. It is always a bad sign when somebody has to say it.",
    "basis": "sourced"
@@ -1667,65 +1788,62 @@
   {
    "id": "l126",
    "voice": "main",
-   "start": 632.64,
-   "end": 636.01,
+   "start": 632.87,
+   "end": 636.23,
    "text": "Back we go. Forty-five minutes left, if that is enough.",
    "caption": "Back we go. Forty-five minutes left, if that is enough.",
    "basis": "sourced"
   },
   {
    "id": "l127",
-   "voice": "main",
-   "start": 638.91,
-   "end": 641.71,
-   "text": "Dalot pinches it from Mbappe and strides out.",
-   "caption": "Dalot pinches it from Mbappe and strides out.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Mbappe",
-   "team": "PSG"
+   "voice": "second",
+   "start": 638.96,
+   "end": 642.73,
+   "text": "PSG are leaving a lot of room when they lose it. That is a risk.",
+   "caption": "PSG are leaving a lot of room when they lose it. That is a risk.",
+   "basis": "opinion"
   },
   {
    "id": "l128",
    "voice": "main",
-   "start": 642.01,
-   "end": 645.43,
-   "text": "There is space behind Kehrer, and Lukaku has smelled it.",
-   "caption": "There is space behind Kehrer, and Lukaku has smelled it.",
+   "start": 644.8,
+   "end": 647.94,
+   "text": "Verratti steps over it, and Di Maria is behind him.",
+   "caption": "Verratti steps over it, and Di Maria is behind him.",
    "basis": "simulated"
   },
   {
    "id": "l129",
    "voice": "main",
-   "start": 645.73,
-   "end": 649.89,
-   "text": "Lukaku slips just as he goes to cross it, and PSG are out of trouble.",
-   "caption": "Lukaku slips just as he goes to cross it, and PSG are out of trouble.",
+   "start": 648.24,
+   "end": 651.26,
+   "text": "It is a yard behind Di Maria, and he has to stop.",
+   "caption": "It is a yard behind Di Maria, and he has to stop.",
    "basis": "simulated"
   },
   {
    "id": "l130",
    "voice": "second",
-   "start": 650.19,
-   "end": 653.61,
-   "text": "Look at the shape of PSG. Two lines, very close together.",
-   "caption": "Look at the shape of PSG. Two lines, very close together.",
+   "start": 651.56,
+   "end": 655.16,
+   "text": "Di Maria is standing exactly where Smalling does not want him.",
+   "caption": "Di Maria is standing exactly where Smalling does not want him.",
    "basis": "opinion"
   },
   {
    "id": "l131",
    "voice": "second",
-   "start": 656.08,
-   "end": 660.03,
-   "text": "Young is walking a thin line there. One bad step and Alves is gone.",
-   "caption": "Young is walking a thin line there. One bad step and Alves is gone.",
+   "start": 657.49,
+   "end": 660.4,
+   "text": "Man United are getting closer together. It helps.",
+   "caption": "Man United are getting closer together. It helps.",
    "basis": "opinion"
   },
   {
    "id": "l132",
    "voice": "main",
-   "start": 666.66,
-   "end": 671.61,
+   "start": 666.88,
+   "end": 671.84,
    "text": "Paris have had nearly all of the ball. United have it for about one minute in four.",
    "caption": "Paris have had nearly all of the ball. United have it for about one minute in four.",
    "basis": "sourced"
@@ -1733,548 +1851,20 @@
   {
    "id": "l133",
    "voice": "main",
-   "start": 674.27,
-   "end": 677.86,
-   "text": "Alves comes between the two centre backs to start this one.",
-   "caption": "Alves comes between the two centre backs to start this one.",
-   "basis": "simulated"
+   "start": 675.29,
+   "end": 678.6,
+   "text": "De Gea sweeps it up with his feet, and finds Smalling.",
+   "caption": "De Gea sweeps it up with his feet, and finds Smalling.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "De Gea",
+   "team": "MUN"
   },
   {
    "id": "l134",
    "voice": "main",
-   "start": 678.16,
-   "end": 682.04,
-   "text": "PSG keep it alive on the edge of the area. Bernat, still Bernat.",
-   "caption": "PSG keep it alive on the edge of the area. Bernat, still Bernat.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l135",
-   "voice": "main",
-   "start": 682.34,
-   "end": 685.65,
-   "text": "Good covering by Fred. That could have been a problem.",
-   "caption": "Good covering by Fred. That could have been a problem.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l136",
-   "voice": "second",
-   "start": 685.95,
-   "end": 689.72,
-   "text": "A good defender makes you do what he wants. Dalot is doing that.",
-   "caption": "A good defender makes you do what he wants. Dalot is doing that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l137",
-   "voice": "second",
-   "start": 691.91,
-   "end": 696.14,
-   "text": "The distances are too big. Fred and Rashford are in different postcodes.",
-   "caption": "The distances are too big. Fred and Rashford are in different postcodes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l138",
-   "voice": "main",
-   "start": 696.44,
-   "end": 698.78,
-   "text": "Shaw heads it on, Fred runs after it.",
-   "caption": "Shaw heads it on, Fred runs after it.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Shaw",
-   "team": "MUN"
-  },
-  {
-   "id": "l139",
-   "voice": "main",
-   "start": 699.08,
-   "end": 701.48,
-   "text": "Kimpembe slides in and takes it clean.",
-   "caption": "Kimpembe slides in and takes it clean.",
-   "basis": "simulated",
-   "skill": "slide_tackle",
-   "player": "Kimpembe",
-   "team": "PSG"
-  },
-  {
-   "id": "l140",
-   "voice": "main",
-   "start": 703.0,
-   "end": 706.13,
-   "text": "A clever little pass inside, and Draxler is moving.",
-   "caption": "A clever little pass inside, and Draxler is moving.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l141",
-   "voice": "main",
-   "start": 706.43,
-   "end": 709.8,
-   "text": "He looks for Di Maria. Di Maria has gone the other way.",
-   "caption": "He looks for Di Maria. Di Maria has gone the other way.",
-   "basis": "simulated",
-   "skill": "scan"
-  },
-  {
-   "id": "l142",
-   "voice": "second",
-   "start": 710.1,
-   "end": 714.27,
-   "text": "Young and Marquinhos have run past each other about a hundred times now.",
-   "caption": "Young and Marquinhos have run past each other about a hundred times now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l143",
-   "voice": "second",
-   "start": 717.17,
-   "end": 720.2,
-   "text": "PSG can sit in their chairs and let Man United come.",
-   "caption": "PSG can sit in their chairs and let Man United come.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l144",
-   "voice": "main",
-   "start": 726.66,
-   "end": 732.23,
-   "text": "McTominay came through the United academy, like Rashford and Pereira. All three start tonight.",
-   "caption": "McTominay came through the United academy, like Rashford and Pereira. All three start tonight.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l145",
-   "voice": "second",
-   "start": 734.57,
-   "end": 738.34,
-   "text": "A match like this one, Skomina needs good legs and a thick skin.",
-   "caption": "A match like this one, Skomina needs good legs and a thick skin.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l146",
-   "voice": "main",
-   "start": 739.87,
-   "end": 742.44,
-   "text": "Wide now, to Lukaku, and he has got room.",
-   "caption": "Wide now, to Lukaku, and he has got room.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l147",
-   "voice": "main",
-   "start": 742.74,
-   "end": 745.19,
-   "text": "Nothing there for Man United this time.",
-   "caption": "Nothing there for Man United this time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l148",
-   "voice": "second",
-   "start": 745.49,
-   "end": 749.49,
-   "text": "PSG are happy to sit and wait. It takes patience to break that down.",
-   "caption": "PSG are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l149",
-   "voice": "main",
-   "start": 756.66,
-   "end": 761.33,
-   "text": "Lukaku needs a minute. United cannot lose him. There is nobody left to put on.",
-   "caption": "Lukaku needs a minute. United cannot lose him. There is nobody left to put on.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l150",
-   "voice": "main",
-   "start": 764.27,
-   "end": 768.71,
-   "text": "Buffon claps his hands, wants everybody out, and gives it to Thiago Silva.",
-   "caption": "Buffon claps his hands, wants everybody out, and gives it to Thiago Silva.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Buffon",
-   "team": "PSG"
-  },
-  {
-   "id": "l151",
-   "voice": "main",
-   "start": 769.01,
-   "end": 773.34,
-   "text": "Di Maria is moving across the line, left to right, waiting for the pass.",
-   "caption": "Di Maria is moving across the line, left to right, waiting for the pass.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l152",
-   "voice": "main",
-   "start": 773.64,
-   "end": 775.64,
-   "text": "Dalot nudges it back to safety.",
-   "caption": "Dalot nudges it back to safety.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Dalot",
-   "team": "MUN"
-  },
-  {
-   "id": "l153",
-   "voice": "second",
-   "start": 775.94,
-   "end": 780.0,
-   "text": "Simple football is the hardest football. Verratti makes it look easy.",
-   "caption": "Simple football is the hardest football. Verratti makes it look easy.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l154",
-   "voice": "main",
-   "start": 783.96,
-   "end": 786.31,
-   "text": "Di Maria, from the corner of the box!",
-   "caption": "Di Maria, from the corner of the box!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 786.66,
-   "end": 787.69,
-   "text": "De Gea has it.",
-   "caption": "De Gea has it.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l156",
-   "voice": "main",
-   "start": 791.81,
-   "end": 794.1,
-   "text": "Smalling nods it down for McTominay.",
-   "caption": "Smalling nods it down for McTominay.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l157",
-   "voice": "main",
-   "start": 794.4,
-   "end": 797.42,
-   "text": "Rashford has stayed out wide, and now he gets it.",
-   "caption": "Rashford has stayed out wide, and now he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l158",
-   "voice": "main",
-   "start": 797.72,
-   "end": 801.03,
-   "text": "It drops to Kimpembe, and he puts his foot through it.",
-   "caption": "It drops to Kimpembe, and he puts his foot through it.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Kimpembe",
-   "team": "PSG"
-  },
-  {
-   "id": "l159",
-   "voice": "main",
-   "start": 803.2,
-   "end": 806.9,
-   "text": "PSG win it in midfield, Marquinhos with a good strong tackle.",
-   "caption": "PSG win it in midfield, Marquinhos with a good strong tackle.",
-   "basis": "simulated",
-   "skill": "standing_tackle"
-  },
-  {
-   "id": "l160",
-   "voice": "main",
-   "start": 807.2,
-   "end": 809.77,
-   "text": "Here is Di Maria, coming in off the wing.",
-   "caption": "Here is Di Maria, coming in off the wing.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l161",
-   "voice": "main",
-   "start": 810.07,
-   "end": 813.04,
-   "text": "It comes off the knee of Mbappe, and it is gone.",
-   "caption": "It comes off the knee of Mbappe, and it is gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l162",
-   "voice": "main",
-   "start": 816.66,
-   "end": 822.29,
-   "text": "Di Maria played for United for one season. They have not sent each other a birthday card since.",
-   "caption": "Di Maria played for United for one season. They have not sent each other a birthday card since.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l163",
-   "voice": "second",
-   "start": 824.95,
-   "end": 828.78,
-   "text": "Thiago Silva has kept Rashford quiet up to now. That is not easy.",
-   "caption": "Thiago Silva has kept Rashford quiet up to now. That is not easy.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l164",
-   "voice": "second",
-   "start": 830.89,
-   "end": 835.06,
-   "text": "Alves covers for everybody. When one man steps out, he fills the hole.",
-   "caption": "Alves covers for everybody. When one man steps out, he fills the hole.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l165",
-   "voice": "second",
-   "start": 836.66,
-   "end": 842.54,
-   "text": "It has gone quiet in here. It is the sort of quiet you get when everybody is thinking the same thing.",
-   "caption": "It has gone quiet in here. It is the sort of quiet you get when everybody is thinking the same thing.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l166",
-   "voice": "second",
-   "start": 845.82,
-   "end": 850.1,
-   "text": "Ole Gunnar Solskjaer has one pair of eyes, and eleven men to worry about.",
-   "caption": "Ole Gunnar Solskjaer has one pair of eyes, and eleven men to worry about.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l167",
-   "voice": "main",
-   "start": 850.4,
-   "end": 852.46,
-   "text": "Now Shaw fancies a walk with it.",
-   "caption": "Now Shaw fancies a walk with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 852.76,
-   "end": 854.54,
-   "text": "Thiago Silva heads it away.",
-   "caption": "Thiago Silva heads it away.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Thiago Silva",
-   "team": "PSG"
-  },
-  {
-   "id": "l169",
-   "voice": "second",
-   "start": 857.28,
-   "end": 861.27,
-   "text": "You do not envy Skomina. Every decision, half the ground disagrees.",
-   "caption": "You do not envy Skomina. Every decision, half the ground disagrees.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l170",
-   "voice": "main",
-   "start": 862.98,
-   "end": 865.03,
-   "text": "Now PSG build, through Verratti.",
-   "caption": "Now PSG build, through Verratti.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l171",
-   "voice": "main",
-   "start": 865.33,
-   "end": 868.98,
-   "text": "Shaw sticks to him like chewing gum, and wins it in the end.",
-   "caption": "Shaw sticks to him like chewing gum, and wins it in the end.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Shaw",
-   "team": "MUN"
-  },
-  {
-   "id": "l172",
-   "voice": "second",
-   "start": 869.28,
-   "end": 873.68,
-   "text": "Thiago Silva is more of a midfielder than a defender when PSG have the ball.",
-   "caption": "Thiago Silva is more of a midfielder than a defender when PSG have the ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l173",
-   "voice": "main",
-   "start": 876.33,
-   "end": 879.41,
-   "text": "Lindelof steps out of the line with it, chest out.",
-   "caption": "Lindelof steps out of the line with it, chest out.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l174",
-   "voice": "main",
-   "start": 879.71,
-   "end": 882.62,
-   "text": "Lukaku stands Kimpembe up, and thinks about it.",
-   "caption": "Lukaku stands Kimpembe up, and thinks about it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l175",
-   "voice": "main",
-   "start": 882.92,
-   "end": 886.06,
-   "text": "And that is the end of that. Kimpembe, up and away.",
-   "caption": "And that is the end of that. Kimpembe, up and away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 886.96,
-   "end": 891.23,
-   "text": "Changes for PSG. Meunier comes on for Draxler. Paredes replaces Kehrer.",
-   "caption": "Changes for PSG. Meunier comes on for Draxler. Paredes replaces Kehrer.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l177",
-   "voice": "second",
-   "start": 893.81,
-   "end": 898.44,
-   "text": "PSG have the scoreline, Man United have the ball. Which would you rather have?",
-   "caption": "PSG have the scoreline, Man United have the ball. Which would you rather have?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l178",
-   "voice": "second",
-   "start": 900.73,
-   "end": 904.33,
-   "text": "The PSG fans are looking at their watches more than the pitch.",
-   "caption": "The PSG fans are looking at their watches more than the pitch.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l179",
-   "voice": "second",
-   "start": 906.66,
-   "end": 912.77,
-   "text": "To be onside you need two opponents between you and the goal line. The goalkeeper is usually one of them.",
-   "caption": "To be onside you need two opponents between you and the goal line. The goalkeeper is usually one of them.",
-   "basis": "sourced",
-   "law": "offside_two"
-  },
-  {
-   "id": "l180",
-   "voice": "main",
-   "start": 915.84,
-   "end": 918.18,
-   "text": "Buffon, to Kimpembe, to Bernat. Easy.",
-   "caption": "Buffon, to Kimpembe, to Bernat. Easy.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 918.48,
-   "end": 921.67,
-   "text": "Bernat rolls it behind the heel of Fred, for Mbappe.",
-   "caption": "Bernat rolls it behind the heel of Fred, for Mbappe.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l182",
-   "voice": "main",
-   "start": 921.97,
-   "end": 923.57,
-   "text": "Fred hustles him off it.",
-   "caption": "Fred hustles him off it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l183",
-   "voice": "second",
-   "start": 923.87,
-   "end": 927.24,
-   "text": "Man United need something special, and they need it soon.",
-   "caption": "Man United need something special, and they need it soon.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l184",
-   "voice": "second",
-   "start": 929.64,
-   "end": 934.15,
-   "text": "Thiago Silva has his sleeves up. Nothing is going past him if he can help it.",
-   "caption": "Thiago Silva has his sleeves up. Nothing is going past him if he can help it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l185",
-   "voice": "main",
-   "start": 936.86,
-   "end": 939.48,
-   "text": "Paredes goes into the book. A yellow card.",
-   "caption": "Paredes goes into the book. A yellow card.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l186",
-   "voice": "second",
-   "start": 943.68,
-   "end": 947.85,
-   "text": "Man United are sending everybody forward. It leaves De Gea very lonely.",
-   "caption": "Man United are sending everybody forward. It leaves De Gea very lonely.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l187",
-   "voice": "second",
-   "start": 950.91,
-   "end": 953.99,
-   "text": "One mistake from PSG, and this whole place explodes.",
-   "caption": "One mistake from PSG, and this whole place explodes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l188",
-   "voice": "main",
-   "start": 956.66,
-   "end": 959.74,
-   "text": "Thirteen minutes to go. It is still one goal. One.",
-   "caption": "Thirteen minutes to go. It is still one goal. One.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 964.14,
-   "end": 966.54,
-   "text": "Shaw finds McTominay, between two men.",
-   "caption": "Shaw finds McTominay, between two men.",
-   "basis": "simulated",
-   "skill": "pass_through",
-   "player": "McTominay",
-   "team": "MUN"
-  },
-  {
-   "id": "l190",
-   "voice": "main",
-   "start": 966.84,
-   "end": 970.49,
+   "start": 678.9,
+   "end": 682.55,
    "text": "Kimpembe clears it into the stand. Nobody in his team minds.",
    "caption": "Kimpembe clears it into the stand. Nobody in his team minds.",
    "basis": "simulated",
@@ -2283,137 +1873,696 @@
    "team": "PSG"
   },
   {
-   "id": "l191",
+   "id": "l135",
    "voice": "second",
-   "start": 970.79,
-   "end": 974.44,
-   "text": "They are not leaving Lukaku alone again. Two men, every time.",
-   "caption": "They are not leaving Lukaku alone again. Two men, every time.",
+   "start": 682.85,
+   "end": 686.9,
+   "text": "Man United are chasing it, and when you chase, you leave doors open.",
+   "caption": "Man United are chasing it, and when you chase, you leave doors open.",
    "basis": "opinion"
   },
   {
-   "id": "l192",
+   "id": "l136",
+   "voice": "main",
+   "start": 689.9,
+   "end": 692.64,
+   "text": "Kimpembe, number three, on the ball for PSG.",
+   "caption": "Kimpembe, number three, on the ball for PSG.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l137",
+   "voice": "main",
+   "start": 692.94,
+   "end": 696.59,
+   "text": "Bernat plays it with the outside of his foot, in to Draxler.",
+   "caption": "Bernat plays it with the outside of his foot, in to Draxler.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Bernat",
+   "team": "PSG"
+  },
+  {
+   "id": "l138",
+   "voice": "main",
+   "start": 696.89,
+   "end": 699.8,
+   "text": "Pereira throws a leg at it, and that is enough.",
+   "caption": "Pereira throws a leg at it, and that is enough.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Pereira",
+   "team": "MUN"
+  },
+  {
+   "id": "l139",
    "voice": "second",
-   "start": 977.48,
-   "end": 980.51,
+   "start": 701.11,
+   "end": 705.62,
+   "text": "In the seat of Ole Gunnar Solskjaer, I would want one more man in the middle.",
+   "caption": "In the seat of Ole Gunnar Solskjaer, I would want one more man in the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 705.92,
+   "end": 708.72,
+   "text": "Loose ball, and it is Pereira who gets there.",
+   "caption": "Loose ball, and it is Pereira who gets there.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l141",
+   "voice": "main",
+   "start": 709.02,
+   "end": 712.27,
+   "text": "Rashford looks up, and there is nobody in the middle.",
+   "caption": "Rashford looks up, and there is nobody in the middle.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Rashford",
+   "team": "MUN"
+  },
+  {
+   "id": "l142",
+   "voice": "main",
+   "start": 714.14,
+   "end": 717.45,
+   "text": "Alves lifts it over Pereira, and Di Maria is after it.",
+   "caption": "Alves lifts it over Pereira, and Di Maria is after it.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Alves",
+   "team": "PSG"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 717.75,
+   "end": 721.17,
+   "text": "Man United are organised again, and the moment has gone.",
+   "caption": "Man United are organised again, and the moment has gone.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l144",
+   "voice": "second",
+   "start": 721.47,
+   "end": 725.24,
+   "text": "Di Maria keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Di Maria keeps drifting inside. That leaves the whole wing open.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 726.88,
+   "end": 732.46,
+   "text": "McTominay came through the United academy, like Rashford and Pereira. All three start tonight.",
+   "caption": "McTominay came through the United academy, like Rashford and Pereira. All three start tonight.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l146",
+   "voice": "second",
+   "start": 735.64,
+   "end": 740.43,
+   "text": "A goalkeeper works all the time, even now. De Gea moves up when his team move up.",
+   "caption": "A goalkeeper works all the time, even now. De Gea moves up when his team move up.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l147",
+   "voice": "main",
+   "start": 743.3,
+   "end": 745.93,
+   "text": "Young slips it down the side for Rashford.",
+   "caption": "Young slips it down the side for Rashford.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Young",
+   "team": "MUN"
+  },
+  {
+   "id": "l148",
+   "voice": "main",
+   "start": 746.23,
+   "end": 750.11,
+   "text": "Kehrer waits for Lukaku to show him the ball, and then takes it.",
+   "caption": "Kehrer waits for Lukaku to show him the ball, and then takes it.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Kehrer",
+   "team": "PSG"
+  },
+  {
+   "id": "l149",
+   "voice": "second",
+   "start": 750.41,
+   "end": 754.46,
+   "text": "Give Lukaku half a yard, and you know what happens. We have seen it.",
+   "caption": "Give Lukaku half a yard, and you know what happens. We have seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 756.88,
+   "end": 761.55,
+   "text": "Lukaku needs a minute. United cannot lose him. There is nobody left to put on.",
+   "caption": "Lukaku needs a minute. United cannot lose him. There is nobody left to put on.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l151",
+   "voice": "second",
+   "start": 764.87,
+   "end": 769.38,
+   "text": "Man United are narrow, very narrow. Di Maria should have chalk on his boots.",
+   "caption": "Man United are narrow, very narrow. Di Maria should have chalk on his boots.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l152",
+   "voice": "main",
+   "start": 772.34,
+   "end": 774.91,
+   "text": "Thiago Silva heads it down to Marquinhos.",
+   "caption": "Thiago Silva heads it down to Marquinhos.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Thiago Silva",
+   "team": "PSG"
+  },
+  {
+   "id": "l153",
+   "voice": "main",
+   "start": 775.21,
+   "end": 778.58,
+   "text": "Draxler stops, and starts, and he is half a yard clear.",
+   "caption": "Draxler stops, and starts, and he is half a yard clear.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Draxler",
+   "team": "PSG"
+  },
+  {
+   "id": "l154",
+   "voice": "main",
+   "start": 778.88,
+   "end": 782.01,
+   "text": "Man United have everybody back. There is no way in.",
+   "caption": "Man United have everybody back. There is no way in.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l155",
+   "voice": "main",
+   "start": 784.19,
+   "end": 786.53,
+   "text": "Di Maria, from the corner of the box!",
+   "caption": "Di Maria, from the corner of the box!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l156",
+   "voice": "main",
+   "start": 786.88,
+   "end": 787.92,
+   "text": "De Gea has it.",
+   "caption": "De Gea has it.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l157",
+   "voice": "main",
+   "start": 790.39,
+   "end": 793.42,
+   "text": "Won back by Pereira, and Man United can go again.",
+   "caption": "Won back by Pereira, and Man United can go again.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Pereira",
+   "team": "MUN"
+  },
+  {
+   "id": "l158",
+   "voice": "main",
+   "start": 793.72,
+   "end": 796.91,
+   "text": "Pereira plays it early, and Rashford is on his bike.",
+   "caption": "Pereira plays it early, and Rashford is on his bike.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Pereira",
+   "team": "MUN"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 797.21,
+   "end": 801.2,
+   "text": "Verratti intercepts, and now Man United have to run the other way.",
+   "caption": "Verratti intercepts, and now Man United have to run the other way.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Verratti",
+   "team": "PSG"
+  },
+  {
+   "id": "l160",
+   "voice": "main",
+   "start": 802.67,
+   "end": 805.92,
+   "text": "Mbappe takes it with his back to Shaw, and rolls him.",
+   "caption": "Mbappe takes it with his back to Shaw, and rolls him.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Mbappe",
+   "team": "PSG"
+  },
+  {
+   "id": "l161",
+   "voice": "main",
+   "start": 806.22,
+   "end": 809.76,
+   "text": "And it will not come down for Mbappe. Shaw heads it clear.",
+   "caption": "And it will not come down for Mbappe. Shaw heads it clear.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Shaw",
+   "team": "MUN"
+  },
+  {
+   "id": "l162",
+   "voice": "second",
+   "start": 810.06,
+   "end": 813.89,
+   "text": "Di Maria is asking questions. Shaw does not have all the answers.",
+   "caption": "Di Maria is asking questions. Shaw does not have all the answers.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l163",
+   "voice": "main",
+   "start": 816.88,
+   "end": 822.52,
+   "text": "Di Maria played for United for one season. They have not sent each other a birthday card since.",
+   "caption": "Di Maria played for United for one season. They have not sent each other a birthday card since.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l164",
+   "voice": "second",
+   "start": 825.41,
+   "end": 829.23,
+   "text": "Rashford needs an early ball. When he waits, they all come back.",
+   "caption": "Rashford needs an early ball. When he waits, they all come back.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l165",
+   "voice": "main",
+   "start": 829.53,
+   "end": 832.33,
+   "text": "Dalot goes past Mbappe as if he is not there.",
+   "caption": "Dalot goes past Mbappe as if he is not there.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Dalot",
+   "team": "MUN"
+  },
+  {
+   "id": "l166",
+   "voice": "main",
+   "start": 832.63,
+   "end": 835.14,
+   "text": "He wanted Lukaku, he found Thiago Silva.",
+   "caption": "He wanted Lukaku, he found Thiago Silva.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l167",
+   "voice": "second",
+   "start": 836.88,
+   "end": 842.77,
+   "text": "It has gone quiet in here. It is the sort of quiet you get when everybody is thinking the same thing.",
+   "caption": "It has gone quiet in here. It is the sort of quiet you get when everybody is thinking the same thing.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 846.6,
+   "end": 850.3,
+   "text": "A square ball, Kimpembe to Bernat, and PSG settle down again.",
+   "caption": "A square ball, Kimpembe to Bernat, and PSG settle down again.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l169",
+   "voice": "main",
+   "start": 850.6,
+   "end": 853.51,
+   "text": "It bounces up off his shin, and Young is on it.",
+   "caption": "It bounces up off his shin, and Young is on it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l170",
+   "voice": "second",
+   "start": 853.81,
+   "end": 857.87,
+   "text": "Draxler is not getting much service. He may have to come and find it.",
+   "caption": "Draxler is not getting much service. He may have to come and find it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l171",
+   "voice": "second",
+   "start": 860.94,
+   "end": 864.88,
+   "text": "Whatever Alves does, he must not let Fred face the goal. Not once.",
+   "caption": "Whatever Alves does, he must not let Fred face the goal. Not once.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l172",
+   "voice": "main",
+   "start": 865.18,
+   "end": 867.92,
+   "text": "It is with McTominay, over on the left side.",
+   "caption": "It is with McTominay, over on the left side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 868.22,
+   "end": 870.73,
+   "text": "Kimpembe is not a man to get past twice.",
+   "caption": "Kimpembe is not a man to get past twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l174",
+   "voice": "main",
+   "start": 872.96,
+   "end": 875.47,
+   "text": "Kehrer brings it out of defence for PSG.",
+   "caption": "Kehrer brings it out of defence for PSG.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l175",
+   "voice": "main",
+   "start": 875.77,
+   "end": 879.07,
+   "text": "Lindelof gets a head to it, and it drops to McTominay.",
+   "caption": "Lindelof gets a head to it, and it drops to McTominay.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Lindelof",
+   "team": "MUN"
+  },
+  {
+   "id": "l176",
+   "voice": "second",
+   "start": 879.37,
+   "end": 881.09,
+   "text": "PSG have found a rhythm here.",
+   "caption": "PSG have found a rhythm here.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l177",
+   "voice": "main",
+   "start": 887.18,
+   "end": 891.46,
+   "text": "Changes for PSG. Meunier comes on for Draxler. Paredes replaces Kehrer.",
+   "caption": "Changes for PSG. Meunier comes on for Draxler. Paredes replaces Kehrer.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l178",
+   "voice": "second",
+   "start": 895.63,
+   "end": 899.28,
+   "text": "Watch the space behind Paredes. That is where I would play it.",
+   "caption": "Watch the space behind Paredes. That is where I would play it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l179",
+   "voice": "second",
+   "start": 906.88,
+   "end": 913.0,
+   "text": "To be onside you need two opponents between you and the goal line. The goalkeeper is usually one of them.",
+   "caption": "To be onside you need two opponents between you and the goal line. The goalkeeper is usually one of them.",
+   "basis": "sourced",
+   "law": "offside_two"
+  },
+  {
+   "id": "l180",
+   "voice": "main",
+   "start": 917.06,
+   "end": 920.43,
+   "text": "Lukaku puts his body between Thiago Silva and the ball.",
+   "caption": "Lukaku puts his body between Thiago Silva and the ball.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Lukaku",
+   "team": "MUN"
+  },
+  {
+   "id": "l181",
+   "voice": "main",
+   "start": 920.73,
+   "end": 923.24,
+   "text": "Marquinhos slides across and pinches it.",
+   "caption": "Marquinhos slides across and pinches it.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Marquinhos",
+   "team": "PSG"
+  },
+  {
+   "id": "l182",
+   "voice": "second",
+   "start": 923.54,
+   "end": 926.57,
    "text": "Man United have stopped passing and started praying.",
    "caption": "Man United have stopped passing and started praying.",
    "basis": "opinion"
   },
   {
-   "id": "l193",
-   "voice": "main",
-   "start": 986.66,
-   "end": 990.7,
-   "text": "Alves is thirty-five, and nobody in this sport has won more medals.",
-   "caption": "Alves is thirty-five, and nobody in this sport has won more medals.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l194",
-   "voice": "main",
-   "start": 992.49,
-   "end": 996.08,
-   "text": "Man United make a change. On comes Chong. Off goes Pereira.",
-   "caption": "Man United make a change. On comes Chong. Off goes Pereira.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l195",
-   "voice": "main",
-   "start": 1002.71,
-   "end": 1006.31,
-   "text": "Di Maria sends Meunier in, on the right, it is a tight one!",
-   "caption": "Di Maria sends Meunier in, on the right, it is a tight one!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l196",
-   "voice": "main",
-   "start": 1006.66,
-   "end": 1008.2,
-   "text": "De Gea stands up to it!",
-   "caption": "De Gea stands up to it!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l197",
+   "id": "l183",
    "voice": "second",
-   "start": 1011.67,
-   "end": 1015.1,
-   "text": "PSG are dropping deeper and deeper. That is always a risk.",
-   "caption": "PSG are dropping deeper and deeper. That is always a risk.",
+   "start": 929.24,
+   "end": 932.33,
+   "text": "One mistake from PSG, and this whole place explodes.",
+   "caption": "One mistake from PSG, and this whole place explodes.",
    "basis": "opinion"
   },
   {
-   "id": "l198",
+   "id": "l184",
    "voice": "main",
-   "start": 1020.9,
-   "end": 1026.31,
-   "text": "Mbappe is away, he only has De Gea in front of him! He goes down, and it runs on to Bernat!",
-   "caption": "Mbappe is away, he only has De Gea in front of him! He goes down, and it runs on to Bernat!",
+   "start": 937.08,
+   "end": 939.71,
+   "text": "Paredes goes into the book. A yellow card.",
+   "caption": "Paredes goes into the book. A yellow card.",
    "basis": "sourced"
   },
   {
-   "id": "l199",
+   "id": "l185",
    "voice": "main",
-   "start": 1026.66,
-   "end": 1031.61,
-   "text": "The post! He has hit the post! That was the end of it, and it is still not the end!",
-   "caption": "The post! He has hit the post! That was the end of it, and it is still not the end!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l200",
-   "voice": "second",
-   "start": 1031.96,
-   "end": 1035.16,
-   "text": "Mbappe was on his own, and he fell over his own speed.",
-   "caption": "Mbappe was on his own, and he fell over his own speed.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l201",
-   "voice": "main",
-   "start": 1037.85,
-   "end": 1041.72,
-   "text": "A square ball, Thiago Silva to Alves, and PSG settle down again.",
-   "caption": "A square ball, Thiago Silva to Alves, and PSG settle down again.",
-   "basis": "simulated",
-   "skill": "pass_short"
-  },
-  {
-   "id": "l202",
-   "voice": "main",
-   "start": 1042.02,
-   "end": 1044.53,
-   "text": "Shaw leans in, and Meunier goes nowhere.",
-   "caption": "Shaw leans in, and Meunier goes nowhere.",
+   "start": 943.68,
+   "end": 946.14,
+   "text": "It breaks to Marquinhos, and he is off.",
+   "caption": "It breaks to Marquinhos, and he is off.",
    "basis": "simulated"
   },
   {
-   "id": "l203",
+   "id": "l186",
+   "voice": "main",
+   "start": 946.44,
+   "end": 949.8,
+   "text": "PSG have got Man United running towards their own goal.",
+   "caption": "PSG have got Man United running towards their own goal.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l187",
+   "voice": "main",
+   "start": 950.1,
+   "end": 952.16,
+   "text": "Nothing there for PSG this time.",
+   "caption": "Nothing there for PSG this time.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l188",
    "voice": "second",
-   "start": 1044.83,
-   "end": 1048.15,
+   "start": 952.46,
+   "end": 954.97,
+   "text": "Every clearance is worth a goal to PSG now.",
+   "caption": "Every clearance is worth a goal to PSG now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l189",
+   "voice": "main",
+   "start": 956.88,
+   "end": 959.96,
+   "text": "Thirteen minutes to go. It is still one goal. One.",
+   "caption": "Thirteen minutes to go. It is still one goal. One.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l190",
+   "voice": "main",
+   "start": 964.37,
+   "end": 967.62,
+   "text": "Shaw brings it down on his thigh, and looks for Fred.",
+   "caption": "Shaw brings it down on his thigh, and looks for Fred.",
+   "basis": "simulated",
+   "skill": "thigh_control",
+   "player": "Shaw",
+   "team": "MUN"
+  },
+  {
+   "id": "l191",
+   "voice": "main",
+   "start": 967.92,
+   "end": 971.39,
+   "text": "PSG get bodies round it, and it comes out the other side.",
+   "caption": "PSG get bodies round it, and it comes out the other side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l192",
+   "voice": "second",
+   "start": 971.69,
+   "end": 975.98,
+   "text": "Kimpembe has his sleeves up. Nothing is going past him if he can help it.",
+   "caption": "Kimpembe has his sleeves up. Nothing is going past him if he can help it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l193",
+   "voice": "second",
+   "start": 977.82,
+   "end": 981.14,
    "text": "PSG will keep it in the corner all night if you let them.",
    "caption": "PSG will keep it in the corner all night if you let them.",
    "basis": "opinion"
   },
   {
+   "id": "l194",
+   "voice": "main",
+   "start": 986.88,
+   "end": 990.93,
+   "text": "Alves is thirty-five, and nobody in this sport has won more medals.",
+   "caption": "Alves is thirty-five, and nobody in this sport has won more medals.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l195",
+   "voice": "main",
+   "start": 992.26,
+   "end": 995.85,
+   "text": "Man United make a change. On comes Chong. Off goes Pereira.",
+   "caption": "Man United make a change. On comes Chong. Off goes Pereira.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l196",
+   "voice": "main",
+   "start": 1002.94,
+   "end": 1006.53,
+   "text": "Di Maria sends Meunier in, on the right, it is a tight one!",
+   "caption": "Di Maria sends Meunier in, on the right, it is a tight one!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l197",
+   "voice": "main",
+   "start": 1006.88,
+   "end": 1008.43,
+   "text": "De Gea stands up to it!",
+   "caption": "De Gea stands up to it!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l198",
+   "voice": "second",
+   "start": 1010.76,
+   "end": 1014.19,
+   "text": "PSG are dropping deeper and deeper. That is always a risk.",
+   "caption": "PSG are dropping deeper and deeper. That is always a risk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l199",
+   "voice": "main",
+   "start": 1021.12,
+   "end": 1026.53,
+   "text": "Mbappe is away, he only has De Gea in front of him! He goes down, and it runs on to Bernat!",
+   "caption": "Mbappe is away, he only has De Gea in front of him! He goes down, and it runs on to Bernat!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l200",
+   "voice": "main",
+   "start": 1026.88,
+   "end": 1031.84,
+   "text": "The post! He has hit the post! That was the end of it, and it is still not the end!",
+   "caption": "The post! He has hit the post! That was the end of it, and it is still not the end!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l201",
+   "voice": "second",
+   "start": 1032.19,
+   "end": 1035.39,
+   "text": "Mbappe was on his own, and he fell over his own speed.",
+   "caption": "Mbappe was on his own, and he fell over his own speed.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l202",
+   "voice": "main",
+   "start": 1040.03,
+   "end": 1043.34,
+   "text": "PSG on the ball. Alves is the one who makes them tick.",
+   "caption": "PSG on the ball. Alves is the one who makes them tick.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l203",
+   "voice": "main",
+   "start": 1043.64,
+   "end": 1046.66,
+   "text": "A brave header from Lindelof, in among the boots.",
+   "caption": "A brave header from Lindelof, in among the boots.",
+   "basis": "simulated"
+  },
+  {
    "id": "l204",
    "voice": "second",
-   "start": 1051.02,
-   "end": 1054.16,
-   "text": "Man United are running out of time, and they know it.",
-   "caption": "Man United are running out of time, and they know it.",
+   "start": 1046.96,
+   "end": 1050.96,
+   "text": "Man United have to throw bodies forward. What have they got to lose?",
+   "caption": "Man United have to throw bodies forward. What have they got to lose?",
    "basis": "opinion"
   },
   {
    "id": "l205",
    "voice": "main",
-   "start": 1056.96,
-   "end": 1060.66,
+   "start": 1057.18,
+   "end": 1060.89,
    "text": "A change for Man United. Young goes off, and Greenwood is on.",
    "caption": "A change for Man United. Young goes off, and Greenwood is on.",
    "basis": "sourced"
@@ -2421,26 +2570,26 @@
   {
    "id": "l206",
    "voice": "second",
-   "start": 1064.04,
-   "end": 1068.55,
-   "text": "In the seat of Ole Gunnar Solskjaer, I would want one more man in the middle.",
-   "caption": "In the seat of Ole Gunnar Solskjaer, I would want one more man in the middle.",
+   "start": 1063.65,
+   "end": 1066.39,
+   "text": "Lindelof is playing as a forward now. Why not?",
+   "caption": "Lindelof is playing as a forward now. Why not?",
    "basis": "opinion"
   },
   {
    "id": "l207",
    "voice": "second",
-   "start": 1070.1,
-   "end": 1072.96,
-   "text": "Get it into Rashford, and get people around him.",
-   "caption": "Get it into Rashford, and get people around him.",
+   "start": 1067.73,
+   "end": 1071.9,
+   "text": "Man United are sending everybody forward. It leaves De Gea very lonely.",
+   "caption": "Man United are sending everybody forward. It leaves De Gea very lonely.",
    "basis": "opinion"
   },
   {
    "id": "l208",
    "voice": "main",
-   "start": 1076.66,
-   "end": 1083.43,
+   "start": 1076.88,
+   "end": 1083.65,
    "text": "Greenwood is on, at seventeen years and five months. Nobody younger has ever played for United in this competition.",
    "caption": "Greenwood is on, at seventeen years and five months. Nobody younger has ever played for United in this competition.",
    "basis": "sourced"
@@ -2448,8 +2597,8 @@
   {
    "id": "l209",
    "voice": "main",
-   "start": 1084.92,
-   "end": 1089.25,
+   "start": 1084.61,
+   "end": 1088.94,
    "text": "Dalot has nobody to pass to, so he just shoots, from twenty-five metres!",
    "caption": "Dalot has nobody to pass to, so he just shoots, from twenty-five metres!",
    "basis": "sourced"
@@ -2457,8 +2606,8 @@
   {
    "id": "l210",
    "voice": "main",
-   "start": 1089.6,
-   "end": 1094.05,
+   "start": 1089.29,
+   "end": 1093.74,
    "text": "It hits Kimpembe and goes behind. Corner to United. That is all, a corner.",
    "caption": "It hits Kimpembe and goes behind. Corner to United. That is all, a corner.",
    "basis": "sourced"
@@ -2466,17 +2615,17 @@
   {
    "id": "l211",
    "voice": "second",
-   "start": 1096.34,
-   "end": 1099.77,
-   "text": "PSG are counting seconds, Man United are counting chances.",
-   "caption": "PSG are counting seconds, Man United are counting chances.",
+   "start": 1096.84,
+   "end": 1099.41,
+   "text": "The clock is the best defender PSG have got.",
+   "caption": "The clock is the best defender PSG have got.",
    "basis": "opinion"
   },
   {
    "id": "l212",
    "voice": "main",
-   "start": 1101.66,
-   "end": 1107.8,
+   "start": 1102.28,
+   "end": 1108.43,
    "text": "Wait. The referee is listening to something. He is going to look at it on the screen. Did it hit an arm?",
    "caption": "Wait. The referee is listening to something. He is going to look at it on the screen. Did it hit an arm?",
    "basis": "sourced"
@@ -2484,235 +2633,208 @@
   {
    "id": "l213",
    "voice": "second",
-   "start": 1108.15,
-   "end": 1114.32,
+   "start": 1108.78,
+   "end": 1114.95,
    "text": "The defender had his back to it. He jumped, and his arm was out. I do not envy the man with the whistle.",
    "caption": "The defender had his back to it. He jumped, and his arm was out. I do not envy the man with the whistle.",
    "basis": "opinion"
   },
   {
    "id": "l214",
-   "voice": "second",
-   "start": 1118.78,
-   "end": 1121.3,
-   "text": "Shaw is playing as a forward now. Why not?",
-   "caption": "Shaw is playing as a forward now. Why not?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l215",
-   "voice": "second",
-   "start": 1123.9,
-   "end": 1127.22,
-   "text": "Man United are putting everything they have into the box.",
-   "caption": "Man United are putting everything they have into the box.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l216",
    "voice": "main",
-   "start": 1132.06,
-   "end": 1138.54,
+   "start": 1118.28,
+   "end": 1124.77,
    "text": "He is pointing at the spot! It is a penalty! It is a penalty to Manchester United, in the ninety-third minute!",
    "caption": "He is pointing at the spot! It is a penalty! It is a penalty to Manchester United, in the ninety-third minute!",
    "basis": "sourced"
   },
   {
-   "id": "l217",
+   "id": "l215",
    "voice": "main",
-   "start": 1139.85,
-   "end": 1146.62,
+   "start": 1126.46,
+   "end": 1133.23,
    "text": "Marcus Rashford. He has never taken a penalty for this club. He is twenty-one. In front of him is Gianluigi Buffon.",
    "caption": "Marcus Rashford. He has never taken a penalty for this club. He is twenty-one. In front of him is Gianluigi Buffon.",
    "basis": "sourced"
   },
   {
-   "id": "l218",
+   "id": "l216",
    "voice": "main",
-   "start": 1147.06,
-   "end": 1151.21,
+   "start": 1133.58,
+   "end": 1137.74,
    "text": "He scores! High, hard, no doubt! Three one! United are going through!",
    "caption": "He scores! High, hard, no doubt! Three one! United are going through!",
    "basis": "sourced"
   },
   {
-   "id": "l219",
+   "id": "l217",
    "voice": "second",
-   "start": 1151.56,
-   "end": 1159.28,
+   "start": 1138.09,
+   "end": 1145.81,
    "text": "He was one year old when his coach scored the most famous goal of his life. And he has just hit it like a man who has a bus to catch.",
    "caption": "He was one year old when his coach scored the most famous goal of his life. And he has just hit it like a man who has a bus to catch.",
    "basis": "opinion"
   },
   {
-   "id": "l220",
+   "id": "l218",
    "voice": "main",
-   "start": 1159.63,
-   "end": 1165.1,
+   "start": 1146.16,
+   "end": 1151.62,
    "text": "Rashford, number ten, in the ninetieth minute plus stoppage time. Man United three, PSG one.",
    "caption": "Rashford, number ten, in the ninetieth minute plus stoppage time. Man United three, PSG one.",
    "basis": "sourced"
   },
   {
-   "id": "l221",
+   "id": "l219",
    "voice": "second",
-   "start": 1165.45,
-   "end": 1172.7,
+   "start": 1151.97,
+   "end": 1159.23,
    "text": "It is not in the corner. It does not have to be. If you hit it that high and that hard, the goalkeeper only feels the wind.",
    "caption": "It is not in the corner. It does not have to be. If you hit it that high and that hard, the goalkeeper only feels the wind.",
    "basis": "opinion"
   },
   {
-   "id": "l222",
+   "id": "l220",
    "voice": "main",
-   "start": 1173.05,
-   "end": 1174.71,
-   "text": "On aggregate, three each.",
-   "caption": "On aggregate, three each.",
+   "start": 1159.58,
+   "end": 1161.52,
+   "text": "Over the two legs, three each.",
+   "caption": "Over the two legs, three each.",
    "basis": "sourced"
   },
   {
-   "id": "l223",
+   "id": "l221",
    "voice": "main",
-   "start": 1176.06,
-   "end": 1178.29,
+   "start": 1162.65,
+   "end": 1164.88,
    "text": "Yellow card for Marquinhos, of PSG.",
    "caption": "Yellow card for Marquinhos, of PSG.",
    "basis": "sourced"
   },
   {
-   "id": "l224",
+   "id": "l222",
    "voice": "main",
-   "start": 1179.72,
-   "end": 1183.31,
+   "start": 1166.57,
+   "end": 1170.16,
    "text": "The board goes up for PSG. On comes Cavani. Off goes Alves.",
    "caption": "The board goes up for PSG. On comes Cavani. Off goes Alves.",
    "basis": "sourced"
   },
   {
-   "id": "l225",
+   "id": "l223",
    "voice": "second",
-   "start": 1186.49,
-   "end": 1188.14,
-   "text": "PSG do not mind this at all.",
-   "caption": "PSG do not mind this at all.",
+   "start": 1173.43,
+   "end": 1176.68,
+   "text": "De Gea has a good voice. You can hear him from up here.",
+   "caption": "De Gea has a good voice. You can hear him from up here.",
    "basis": "opinion"
   },
   {
-   "id": "l226",
-   "voice": "second",
-   "start": 1190.8,
-   "end": 1195.09,
-   "text": "They talk about forwards all week. It is the PSG midfield doing the work.",
-   "caption": "They talk about forwards all week. It is the PSG midfield doing the work.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l227",
+   "id": "l224",
    "voice": "main",
-   "start": 1196.86,
-   "end": 1200.11,
+   "start": 1183.08,
+   "end": 1186.33,
    "text": "The referee has seen enough. Shaw gets a yellow card.",
    "caption": "The referee has seen enough. Shaw gets a yellow card.",
    "basis": "sourced"
   },
   {
-   "id": "l228",
+   "id": "l225",
    "voice": "main",
-   "start": 1206.96,
-   "end": 1209.98,
+   "start": 1193.18,
+   "end": 1196.21,
    "text": "He puts the whistle to his mouth. It is finished!",
    "caption": "He puts the whistle to his mouth. It is finished!",
    "basis": "sourced"
   },
   {
-   "id": "l229",
+   "id": "l226",
    "voice": "main",
-   "start": 1210.33,
-   "end": 1216.76,
+   "start": 1196.56,
+   "end": 1202.99,
    "text": "Manchester United are in the quarter-final! Three three over the two matches, and they have three away goals!",
    "caption": "Manchester United are in the quarter-final! Three three over the two matches, and they have three away goals!",
    "basis": "sourced"
   },
   {
-   "id": "l230",
+   "id": "l227",
    "voice": "second",
-   "start": 1217.11,
-   "end": 1224.02,
+   "start": 1203.34,
+   "end": 1210.25,
    "text": "A hundred and six tried. Number one hundred and seven had half a team, three children, and one referee with a screen.",
    "caption": "A hundred and six tried. Number one hundred and seven had half a team, three children, and one referee with a screen.",
    "basis": "opinion"
   },
   {
-   "id": "l231",
+   "id": "l228",
    "voice": "main",
-   "start": 1224.37,
-   "end": 1231.09,
+   "start": 1210.6,
+   "end": 1217.31,
    "text": "Neymar is standing by the pitch, and he has a lot to say about that penalty. He will pay for it later, with a ban.",
    "caption": "Neymar is standing by the pitch, and he has a lot to say about that penalty. He will pay for it later, with a ban.",
    "basis": "sourced"
   },
   {
-   "id": "l232",
+   "id": "l229",
    "voice": "main",
-   "start": 1231.44,
-   "end": 1234.86,
+   "start": 1217.66,
+   "end": 1221.09,
    "text": "Three weeks later, Solskjaer was given the job for real.",
    "caption": "Three weeks later, Solskjaer was given the job for real.",
    "basis": "sourced"
   },
   {
-   "id": "l233",
+   "id": "l230",
    "voice": "main",
-   "start": 1236.01,
-   "end": 1239.83,
+   "start": 1222.24,
+   "end": 1226.05,
    "text": "Goals for Man United. Lukaku, two and thirty. Rashford, ninety.",
    "caption": "Goals for Man United. Lukaku, two and thirty. Rashford, ninety.",
    "basis": "sourced"
   },
   {
-   "id": "l234",
+   "id": "l231",
    "voice": "main",
-   "start": 1240.18,
-   "end": 1242.29,
+   "start": 1226.4,
+   "end": 1228.52,
    "text": "The goal for PSG. Bernat, twelve.",
    "caption": "The goal for PSG. Bernat, twelve.",
    "basis": "sourced"
   },
   {
-   "id": "l235",
+   "id": "l232",
    "voice": "main",
-   "start": 1242.64,
-   "end": 1245.15,
+   "start": 1228.87,
+   "end": 1231.38,
    "text": "The count of cards is four yellow cards.",
    "caption": "The count of cards is four yellow cards.",
    "basis": "sourced"
   },
   {
-   "id": "l236",
+   "id": "l233",
    "voice": "second",
-   "start": 1245.5,
-   "end": 1251.56,
+   "start": 1231.73,
+   "end": 1237.78,
    "text": "If you are a goalkeeper and it is raining, hold on to it. Whatever else you do in life, hold on to it.",
    "caption": "If you are a goalkeeper and it is raining, hold on to it. Whatever else you do in life, hold on to it.",
    "basis": "sourced"
   },
   {
-   "id": "l237",
+   "id": "l234",
    "voice": "second",
-   "start": 1251.91,
-   "end": 1257.39,
-   "text": "Every goal, every booking and every change is on record. The play that links them is our own.",
-   "caption": "Every goal, every booking and every change is on record. The play that links them is our own.",
+   "start": 1238.13,
+   "end": 1244.82,
+   "text": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
+   "caption": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
    "basis": "sourced"
   },
   {
-   "id": "l238",
+   "id": "l235",
    "voice": "main",
-   "start": 1257.74,
-   "end": 1262.47,
-   "text": "Thank you for watching. Choose the next match, and we will bring the stick men.",
-   "caption": "Thank you for watching. Choose the next match, and we will bring the stick men.",
+   "start": 1245.17,
+   "end": 1250.47,
+   "text": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
+   "caption": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
    "basis": "opinion"
   }
  ]

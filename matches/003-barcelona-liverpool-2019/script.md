@@ -1,6 +1,6 @@
 # 2019 Champions League Semi-Final: Anfield at Night, Barcelona vs Liverpool | Stickman Football
 
-Video 19:43 · Anfield, Liverpool, England · 2019-05-07 · kick-off 20:00 · referee Cuneyt Cakir (Turkey)
+Video 19:42 · Anfield, Liverpool, England · 2019-05-07 · kick-off 20:00 · referee Cuneyt Cakir (Turkey)
 
 Thumbnail text: **ANFIELD 2019**
 
@@ -39,200 +39,206 @@ Only the time and the words. Who reads a line, and whether the play in it is sim
 `02:08` Mane squares it to Shaqiri. Left foot!  
 `02:10` Wide.  
 `02:14` The noise here has a weight. You can feel it on your shoulders.  
-`02:18` Barcelona win it in midfield, Busquets with a good strong tackle.  
-`02:23` Fabinho, toe first, and away.  
-`02:27` Wide now, to Mane, and he has got room.  
-`02:30` Sergi Roberto puts it out for a throw. Safety first.  
-`02:34` Nice and calm from Alisson. A nervous goalkeeper makes a nervous defence.  
-`02:40` Sergi Roberto takes it down on his thigh. No panic.  
-`02:43` Vidal to Rakitic, and out to the wing.  
-`02:46` Robertson has seen that one before.  
-`02:51` Liverpool work it out from the left, Matip to Fabinho.  
-`02:54` It comes to Origi, number twenty-seven, and he has a man to beat.  
-`02:59` Mane goes looking for contact and finds only Pique and the turf.  
+`02:18` Alba steps in front of Mane and takes it off him.  
+`02:22` Van Dijk shows him the line, and that is a dead end.  
+`02:27` They have not stopped singing. I do not think they have breathed.  
+`02:31` Liverpool with a quick one, Van Dijk straight into Fabinho.  
+`02:35` It comes to nothing, but you can feel Liverpool growing.  
+`02:41` Suarez keeps drifting inside. That leaves the whole wing open.  
+`02:45` Barcelona count their passes. Pique, Vidal, Rakitic.  
+`02:48` Suarez lets it run too far, and Matip mops up.  
+`02:53` Milner and Fabinho, the two of them, passing it round Coutinho.  
+`02:57` And there is Mane, number ten, on the move.  
+`03:00` Coutinho holds his ground, and Milner runs into him.  
 `03:05` Alba heads it short, Mane steals it and slides Henderson in! He shoots, Ter Stegen saves!  
 `03:11` Origi! He follows it in! One nil! Seven minutes!  
 `03:14` Origi! Of all the famous names on this pitch, Origi!  
 `03:18` Origi, number twenty-seven, in the seventh minute. Barcelona nil, Liverpool one.  
 `03:23` Look where he is when Henderson shoots. He does not stop to admire it. He is already running to where the ball might come out.  
 `03:30` Over the two legs, Barcelona three, Liverpool one.  
-`03:37` Fabinho wins it, gives it, and goes to win it again. That is his whole job.  
-`03:43` Ter Stegen has nothing to do and everything to think about.  
+`03:37` Van Dijk plays with his head. It saves his legs.  
+`03:41` Suarez gives you nothing for an hour, and then he gives you the match.  
 `03:50` Barcelona had a three-goal lead in Rome a year ago as well. Ask them about Rome.  
 `03:57` And there is a yellow card for Fabinho.  
 `04:02` Messi drags it back, turns, and goes again.  
-`04:05` A slip, a bounce, and Fabinho is there.  
-`04:08` Some grounds help the home side. This one plays for them.  
+`04:05` It is a little bit in front of Suarez, and a little bit is enough.  
+`04:09` Fabinho is on tiptoe, waiting to nip in. He loves that part of the game.  
 `04:17` Now Messi! Alba cuts it back to him, left foot!  
 `04:20` Alisson pushes it over the top! Good hands!  
-`04:26` Suarez chases it back to Alisson, who plays it round him.  
-`04:29` Shaqiri holds it up, waits for help.  
-`04:32` Lenglet reads the one-two and walks through the middle of it.  
-`04:38` Busquets lifts it over Fabinho, and Messi is after it.  
-`04:41` Van Dijk gets there with the outside of his boot.  
-`04:45` They have not stopped singing. I do not think they have breathed.  
-`04:50` Liverpool have width. What they do not have is somebody arriving in the middle.  
+`04:25` Henderson finds a pocket of grass and stands in it.  
+`04:29` Lenglet throws himself across, and the ball is his.  
+`04:32` Barcelona have left the back door open a little. Has anybody noticed?  
+`04:39` Coutinho asks for it on his left, and it is there.  
+`04:42` Busquets rolls it behind the heel of Fabinho, for Suarez.  
+`04:46` He cannot find a way through, and Barcelona turn round and start again.  
 `04:56` Messi finds Coutinho, and Coutinho knows this ground very well!  
 `05:00` Alisson gets down to it!  
 `05:02` He used to do that for the other team here. Tonight nobody claps.  
-`05:09` Alexander-Arnold, on the ball, inside his own half.  
-`05:13` One pass too many from Liverpool.  
-`05:15` Liverpool have not lost their heads. That is a good sign.  
+`05:08` Barcelona are narrow, very narrow. Mane should have chalk on his boots.  
+`05:14` Some grounds help the home side. This one plays for them.  
 `05:20` Coutinho left this club for Barcelona sixteen months ago, for one of the biggest fees anybody has ever paid.  
-`05:30` Liverpool are still in this. Very much still in this.  
+`05:31` Liverpool are still in this. Very much still in this.  
 `05:36` Robertson picks out Henderson, in the middle of the box. The shot!  
 `05:40` Smothered by Barcelona, two of them at once.  
 `05:46` Robertson goes all the way himself, down the left, and shoots!  
 `05:50` Ter Stegen beats it away from his near post!  
-`05:57` Alba points where he wants Vidal to go.  
-`05:59` Vidal surges through the middle, and Milner is hanging on.  
-`06:03` That is a good, honest tackle from Alexander-Arnold.  
-`06:09` Shaqiri puts his body between Sergi Roberto and the ball.  
-`06:12` Turned away by Sergi Roberto, and Barcelona can breathe.  
-`06:16` Barcelona have left the back door open a little. Has anybody noticed?  
-`06:22` Barcelona have the scoreline, Liverpool have the ball. Which would you rather have?  
-`06:29` Barcelona can take a few more risks now, and that makes them better.  
-`06:36` Vidal looks over both shoulders before it comes to him.  
-`06:39` Matip stays on his feet, waits for it, and then puts his foot in.  
-`06:44` Vidal is the metronome. Take him away, and the music stops.  
-`06:50` Mane is on his toes, waiting for this one.  
-`06:52` And it will not come down for Mane. Sergi Roberto heads it clear.  
-`06:57` Liverpool need the ball, and Barcelona know it.  
-`07:02` Ter Stegen throws it, flat and quick, to Pique.  
-`07:05` Busquets plays it with the outside of his foot, in to Suarez.  
-`07:09` He looks for Messi. Messi has gone the other way.  
-`07:12` Barcelona have more of the ball. That is a statistic, not a goal.  
-`07:18` I like the look of Liverpool when they play it forward early.  
-`07:24` Alexander-Arnold nods it down for Fabinho.  
-`07:27` Milner clips it up to the head of Mane.  
-`07:30` Not this time. Coutinho gets back in time.  
-`07:33` Watch the space behind Sergi Roberto. That is where I would play it.  
+`05:57` Whatever Busquets does, he must not let Henderson face the goal. Not once.  
+`06:01` Fabinho, and he waves everybody forward.  
+`06:04` Not quite the weight on it, and Sergi Roberto says thank you.  
+`06:10` Messi just needs one to drop for him.  
+`06:12` Lenglet carries it over the halfway line, and nobody stops him.  
+`06:17` Cut out by Robertson, who has had a very tidy game so far.  
+`06:22` Liverpool have not lost their heads. That is a good sign.  
+`06:28` Fabinho plays it with the outside of his foot, in to Shaqiri.  
+`06:32` Liverpool lose it, and look how fast Barcelona get men around it.  
+`06:37` You see how Shaqiri looks over his shoulder? He knows where Sergi Roberto is, all the time.  
+`06:45` Sergi Roberto points where he wants Vidal to go.  
+`06:48` Matip keeps showing him the outside, and in the end there is no pitch left.  
+`06:53` Barcelona have the scoreline, Liverpool have the ball. Which would you rather have?  
+`07:01` Van Dijk nods it down for Fabinho.  
+`07:03` Up to Mane, who is all on his own for the moment.  
+`07:07` A touch from Sergi Roberto, and the danger is over.  
+`07:10` Liverpool go left, right, left, like a man looking for his keys.  
+`07:16` Ter Stegen claps his hands, wants everybody out, and gives it to Lenglet.  
+`07:20` Suarez is on his own in there, and three Liverpool shirts come away with it.  
+`07:25` Cakir has been busy with his pocket. Everybody knows where the line is now.  
+`07:33` It is funny, everybody watches the ball. Watch Milner instead.  
 `07:40` A proper throw-in needs both hands, from behind the head, and both feet on the ground.  
-`07:49` Good players make time. Busquets has made himself a whole second.  
-`07:55` Lenglet is a good size for this kind of match.  
-`08:01` You do not envy Cakir. Every decision, half the ground disagrees.  
-`08:05` Barcelona go from right to left, Lenglet to Alba.  
-`08:08` Suarez and Messi go for the same ball, and neither of them gets it.  
+`07:48` Back it goes to Alisson, and he starts the whole thing again.  
+`07:52` Round the corner goes Origi, with Sergi Roberto for company.  
+`07:56` Barcelona get bodies round it, and it comes out the other side.  
+`08:00` Sergi Roberto would rather be anywhere else than one against one with Origi.  
+`08:07` Mane chases it back to Ter Stegen, who plays it round him.  
+`08:10` Three passes, four passes, and Barcelona are moving up.  
+`08:14` Robertson blocks the road, and Barcelona go home.  
 `08:20` They won the Spanish league ten days ago. They have had time to rest. Liverpool have not.  
-`08:28` A goalkeeper works all the time, even now. Alisson moves up when his team move up.  
-`08:35` Mane gives you nothing for an hour, and then he gives you the match.  
+`08:29` Fabinho has been the quickest thinker out there so far.  
+`08:35` Liverpool need the ball, and Barcelona know it.  
 `08:40` Robertson is down, and he is rubbing the back of his leg. He and Suarez have been having a private argument all night.  
 `08:48` Suarez played here for three years. They loved him. It is over between them.  
-`08:56` In the seat of Ernesto Valverde, I would be quite pleased with that shape.  
+`08:56` When Henderson has it, everybody else starts to run. That tells you something.  
 `09:06` Henderson lays it off, and Robertson tries one from outside the box!  
 `09:10` Ter Stegen could not see a thing, and he did not need to. Blocked!  
 `09:17` It drops for Alexander-Arnold, from outside the box!  
 `09:20` Alexander-Arnold drags it wide.  
-`09:26` From one side to the other, Matip, Van Dijk, and now Fabinho.  
-`09:30` Henderson drives forward with it.  
-`09:32` Sergi Roberto takes no chances, and it goes back where it came from.  
+`09:25` A flat pass from Alexander-Arnold, straight through to Henderson.  
+`09:29` Liverpool want it too quickly, and it comes apart.  
+`09:33` Origi has the legs of Lenglet over ten metres. Over thirty, I am not sure.  
 `09:41` Busquets is booked. That is a yellow card for Barcelona.  
-`09:47` Barcelona count their passes. Lenglet, Rakitic, Vidal.  
-`09:50` Barcelona have five men forward now.  
-`09:53` That is where Messi wanted it a second ago.  
-`09:56` Suarez is asking questions. Alexander-Arnold does not have all the answers.  
+`09:48` Barcelona are enjoying this. Look at how they ask for the ball.  
+`09:54` Suarez goes outside, then inside, then outside again.  
+`09:58` And Henderson is first again. I am losing count.  
+`10:01` Messi and Suarez are too close together. One man can mark them both.  
 `10:06` Messi slips the pass through, Alba is one against one with the keeper!  
 `10:10` Alisson! He comes out, he makes himself big, and he saves it!  
 `10:14` That was the tie, right there. One Barcelona goal, and we can all go home.  
 `10:21` That is half-time. Barcelona nil, Liverpool one.  
-`10:24` On aggregate, Barcelona three, Liverpool one.  
-`10:27` One nil, and it could be three all. Alisson has been magnificent.  
-`10:31` Robertson is not coming back. Liverpool have to change it.  
-`10:36` Here they come again. The second half is under way.  
+`10:24` And on aggregate it is Barcelona three, Liverpool one.  
+`10:28` One nil, and it could be three all. Alisson has been magnificent.  
+`10:32` Robertson is not coming back. Liverpool have to change it.  
+`10:37` Here they come again. The second half is under way.  
 
 ## Second half
 
-`10:43` Barcelona can sit in their chairs and let Liverpool come.  
-`10:50` The board goes up for Liverpool at half-time. Wijnaldum comes on for Robertson.  
-`10:58` Wijnaldum heads it on, Henderson runs after it.  
-`11:01` Two touches from Origi, and he is facing the right way.  
-`11:05` Coutinho holds his ground, and Henderson runs into him.  
-`11:10` Wijnaldum is on for Robertson, so Milner drops to left back.  
-`11:17` Messi runs at Van Dijk, and the noise goes up a little.  
-`11:21` Milner was there again. He is everywhere.  
-`11:24` Suarez just needs one to drop for him.  
-`11:29` The distances are too big. Fabinho and Shaqiri are in different postcodes.  
-`11:36` Alexander-Arnold drives it in low, Van Dijk with his heel!  
-`11:40` Ter Stegen keeps it out on the line!  
+`10:43` Liverpool are leaving a lot of room when they lose it. That is a risk.  
+`10:51` The board goes up for Liverpool at half-time. Wijnaldum comes on for Robertson.  
+`10:59` Fabinho swings it out to Origi, and follows his pass.  
+`11:02` Vidal, toe first, and away.  
+`11:05` Shaqiri has gone quiet. That worries me more than when he is loud.  
+`11:11` Wijnaldum is on for Robertson, so Milner drops to left back.  
+`11:17` Fabinho wins it, gives it, and goes to win it again. That is his whole job.  
+`11:23` Suarez lays it into the path of Rakitic, who has come from deep.  
+`11:27` Lovely football from Barcelona, with nothing at the end of it.  
+`11:31` You need one player who is not nervous. For Barcelona it is Vidal.  
+`11:37` Alexander-Arnold drives it in low, Van Dijk with his heel!  
+`11:41` Ter Stegen keeps it out on the line!  
 `11:47` Straight to the other end! Messi puts Suarez through!  
-`11:50` Alisson again! That is one save each inside a minute!  
-`12:00` The referee has seen enough. Rakitic gets a yellow card.  
-`12:04` That one was handball.  
+`11:51` Alisson again! That is one save each inside a minute!  
+`12:01` The referee has seen enough. Rakitic gets a yellow card.  
+`12:05` That one was handball.  
 `12:07` Alexander-Arnold loses it, he wins it back, he crosses it low!  
-`12:11` Wijnaldum! It goes through Ter Stegen! Two nil!  
-`12:14` He is only on because Robertson was kicked. He was angry that he did not start. You can tell.  
-`12:20` Wijnaldum, number five, in the fifty-fourth minute. Barcelona nil, Liverpool two.  
+`12:12` Wijnaldum! It goes through Ter Stegen! Two nil!  
+`12:15` He is only on because Robertson was kicked. He was angry that he did not start. You can tell.  
+`12:21` Wijnaldum, number five, in the fifty-fourth minute. Barcelona nil, Liverpool two.  
 `12:26` He arrives late, on purpose. If he comes early, he has a man on him. He comes late, he has the whole penalty spot to himself.  
-`12:34` They kick off, they lose it, and here is Shaqiri with the cross!  
+`12:35` They kick off, they lose it, and here is Shaqiri with the cross!  
 `12:39` Wijnaldum! With his head! Three nil! It is level! It is level!  
 `12:43` Two minutes! Two goals in two minutes, from a substitute! I cannot hear myself think!  
-`12:48` Wijnaldum, number five, in the fifty-sixth minute. Barcelona nil, Liverpool three.  
-`12:53` He is not a tall man. He jumps before Lenglet does, and that is all it takes. The ball goes back the way it came.  
-`13:00` And on aggregate it is three each.  
-`13:06` Alexander-Arnold is twenty. He grew up a few streets from the training ground.  
-`13:14` Henderson, and he waves everybody forward.  
-`13:17` Alba leans in, and Shaqiri goes nowhere.  
-`13:20` Alexander-Arnold and Wijnaldum have hardly put a foot wrong.  
-`13:26` Barcelona make a change. Semedo replaces Coutinho.  
-`13:32` When Barcelona lose it, count how many run back. That is the real test.  
-`13:37` Lenglet stretches, reaches it, and keeps it in.  
-`13:40` Cut out by Wijnaldum, who has had a very tidy game so far.  
-`13:46` Here is the sum now. One goal for Liverpool, and they lead. One goal for Barcelona, and Liverpool need two.  
-`13:56` A header from Van Dijk, and it drops for Henderson.  
-`14:00` Origi lays it into the path of Fabinho, who has come from deep.  
-`14:04` Sergi Roberto waits for Origi to show him the ball, and then takes it.  
-`14:11` Watch how Messi uses his body. Alexander-Arnold can see the ball, but he cannot get to it.  
-`14:18` Messi has not had a clean look at goal yet. He only ever needs one.  
-`14:26` Yellow card for Matip, of Liverpool.  
-`14:33` Messi wriggles away from two, he hits it!  
-`14:36` Blocked! They came out of the ground to block it!  
-`14:42` Rakitic lets Messi in on the right, the angle is tight!  
-`14:46` Alisson stands up and stops it!  
-`14:53` Barcelona want the wide areas. That is where the room is.  
-`14:59` Mane is on his own up there. He looks lonely.  
-`15:06` When the referee holds one arm straight up, the free kick is indirect. Somebody else has to touch it before it can go in.  
-`15:17` Wijnaldum is shouting at everybody. He is allowed to, he has not made a mistake.  
-`15:26` Salah is up in the stand. On his T-shirt it says, never give up.  
-`15:34` Ter Stegen, to Alba, to Semedo. Easy.  
-`15:36` Alexander-Arnold hooks it away, off balance.  
-`15:39` This is where the big players put their hand up.  
-`15:44` Liverpool are passing it well, but they are passing it in front of Barcelona, not behind them.  
-`15:56` And there is a yellow card for Semedo.  
+`12:49` Wijnaldum, number five, in the fifty-sixth minute. Barcelona nil, Liverpool three.  
+`12:54` He is not a tall man. He jumps before Lenglet does, and that is all it takes. The ball goes back the way it came.  
+`13:01` On aggregate, three each.  
+`13:07` Alexander-Arnold is twenty. He grew up a few streets from the training ground.  
+`13:16` Now Liverpool build, through Milner.  
+`13:18` Henderson lifts it over Coutinho, and Shaqiri is after it.  
+`13:22` Sergi Roberto gets a foot in. Good defending.  
+`13:27` Barcelona make a change. Semedo replaces Coutinho.  
+`13:33` Semedo waits for the traffic to clear, and off he goes.  
+`13:36` Suarez takes a kick on the ankle, stays up, and plays it to Semedo.  
+`13:41` Liverpool shut the gate, with Henderson the last man through it.  
+`13:47` Here is the sum now. One goal for Liverpool, and they lead. One goal for Barcelona, and Liverpool need two.  
+`13:57` Busquets is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.  
+`14:04` A simple ball from Van Dijk into Henderson.  
+`14:07` Mane cushions it, first time, to Milner.  
+`14:10` Alba gets his body in the way, and that is that.  
+`14:14` He slides it into Messi, between the lines.  
+`14:17` Almost. Henderson got the very end of his boot to it.  
+`14:21` Cakir has the best view in the ground, and the hardest job.  
+`14:27` Yellow card for Matip, of Liverpool.  
+`14:34` Messi wriggles away from two, he hits it!  
+`14:37` Blocked! They came out of the ground to block it!  
+`14:43` Rakitic lets Messi in on the right, the angle is tight!  
+`14:47` Alisson stands up and stops it!  
+`14:51` Mane likes it to his feet. Give it to him to his feet.  
+`14:56` Here is Fabinho, with time to lift his head.  
+`15:00` Liverpool have five men forward now.  
+`15:02` Lenglet slides in and takes it clean.  
+`15:07` When the referee holds one arm straight up, the free kick is indirect. Somebody else has to touch it before it can go in.  
+`15:17` You do not envy Cakir. Every decision, half the ground disagrees.  
+`15:27` Salah is up in the stand. On his T-shirt it says, never give up.  
+`15:34` Suarez does his best work before the ball comes.  
+`15:39` Ter Stegen takes his time, then finds Pique.  
+`15:42` Semedo drags it back with his studs, and turns.  
+`15:46` Liverpool close the middle, and that is that.  
+`15:51` Sergi Roberto has got two jobs there, and only two legs.  
+`15:57` And there is a yellow card for Semedo.  
 `16:01` Fresh legs for Barcelona. On comes Arthur. Off goes Vidal.  
-`16:05` From the set piece it comes to Alexander-Arnold. He shoots!  
-`16:09` Alexander-Arnold gets under it, and it goes over.  
+`16:06` From the set piece it comes to Alexander-Arnold. He shoots!  
+`16:10` Alexander-Arnold gets under it, and it goes over.  
 `16:13` The defender did just enough to put him off.  
-`16:19` You can feel it. One goal wins this now.  
-`16:26` Corner to Liverpool, on the right. Alexander-Arnold walks away from the ball, as if somebody else is going to take it.  
-`16:34` No, he turns round, and he takes it! Barcelona are not looking!  
+`16:19` Barcelona have left one side open, and I am not sure they know.  
+`16:27` Corner to Liverpool, on the right. Alexander-Arnold walks away from the ball, as if somebody else is going to take it.  
+`16:35` No, he turns round, and he takes it! Barcelona are not looking!  
 `16:39` Origi! Four nil! Barcelona were asleep! They were all asleep!  
 `16:43` A twenty year old did that. He saw eleven men with their backs turned, and one friend who was awake.  
 `16:49` Origi, number twenty-seven, in the seventy-ninth minute. Barcelona nil, Liverpool four.  
-`16:54` The ball bounces up at him, awkward, at knee height. He has half a second. He keeps his knee over it, and he lifts it high into the net.  
-`17:03` Over the two legs, Liverpool four, Barcelona three.  
-`17:07` A change for Barcelona. Rakitic goes off, and Malcom is on.  
-`17:12` Liverpool were in this final last year as well, in Kiev, and they lost it to Real Madrid.  
-`17:21` Fabinho saw it. Good players see it. The very good ones play it.  
-`17:27` Look at Milner before he gets it. Two looks over his shoulder. That is half the job.  
-`17:36` A change for Liverpool. Origi goes off, and Gomez is on.  
-`17:44` Shaqiri gets a free header!  
-`17:46` Over the bar.  
+`16:55` The ball bounces up at him, awkward, at knee height. He has half a second. He keeps his knee over it, and he lifts it high into the net.  
+`17:03` And on aggregate it is Liverpool four, Barcelona three.  
+`17:08` A change for Barcelona. Rakitic goes off, and Malcom is on.  
+`17:13` Liverpool were in this final last year as well, in Kiev, and they lost it to Real Madrid.  
+`17:23` Fabinho wriggles free of Semedo, near halfway.  
+`17:27` Liverpool pull them left, and then hit it right, to Shaqiri.  
+`17:30` And Semedo tracks back to win it.  
+`17:33` Barcelona have stopped passing and started praying.  
+`17:37` A change for Liverpool. Origi goes off, and Gomez is on.  
+`17:45` Shaqiri gets a free header!  
+`17:47` Over the bar.  
 `17:51` Liverpool are dropping deeper and deeper. That is always a risk.  
-`17:57` Liverpool are counting seconds, Barcelona are counting chances.  
-`18:06` Barcelona still need only one goal. One goal would send them to the final.  
-`18:14` Whatever Semedo does, he must not let Henderson face the goal. Not once.  
-`18:21` One mistake from Liverpool, and this whole place explodes.  
-`18:26` The board goes up for Liverpool. On comes Sturridge. Off goes Shaqiri.  
-`18:33` Lenglet has Mane in his pocket for the moment. Pockets have holes, mind you.  
-`18:38` Wijnaldum takes a touch and has a look around.  
-`18:41` Lenglet blocks the road, and Liverpool go home.  
-`18:46` He puts the whistle to his mouth. It is finished!  
+`17:55` Ter Stegen sweeps it up with his feet, and finds Sergi Roberto.  
+`17:59` It is a yard behind Messi, and he has to stop.  
+`18:07` Barcelona still need only one goal. One goal would send them to the final.  
+`18:15` Shaqiri and Mane, side by side, both asking for it.  
+`18:18` Pique leans in, and Shaqiri goes nowhere.  
+`18:21` Alisson has kept them out up to now. He will be counting the minutes.  
+`18:27` The board goes up for Liverpool. On comes Sturridge. Off goes Shaqiri.  
+`18:35` Alba is playing as a forward now. Why not?  
+`18:39` Barcelona need something special, and they need it soon.  
+`18:47` He puts the whistle to his mouth. It is finished!  
 `18:50` Liverpool are in the final! They were three down, and they are in the final!  
 `18:55` No Salah, no Firmino, and two goals each from the men who were supposed to be on the bench.  
-`19:00` The players stand arm in arm in front of the red end, and the whole ground sings with them.  
-`19:06` I have seen better teams than this one. I have not seen many better nights.  
+`19:01` The players stand arm in arm in front of the red end, and the whole ground sings with them.  
+`19:07` I have seen better teams than this one. I have not seen many better nights.  
 `19:12` Goals for Liverpool. Origi, seven and seventy-nine. Wijnaldum, fifty-four and fifty-six.  
-`19:17` And the referee goes home with five yellow cards in his notes.  
+`19:18` The count of cards is five yellow cards.  
 `19:21` And please, when there is a corner against you, look at the ball. Always look at the ball.  
-`19:27` The moments you will remember are the ones that happened. The rest is stick men doing their best.  
-`19:33` If you were there, or if you remember where you watched it, write it down for us. See you at the next one.  
+`19:26` What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.  
+`19:34` There are more of these nights on the channel. Pick one, and we will see you there.  

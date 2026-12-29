@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 1999,
  "key": "024-juventus-manunited-1999",
- "length_s": 1181.9,
+ "length_s": 1180.4,
  "teams": [
   "Juventus",
   "Man United"
@@ -71,8 +71,8 @@
   },
   {
    "name": "second half",
-   "start": 654.4,
-   "end": 1124.4,
+   "start": 654.63,
+   "end": 1124.63,
    "clock_from": 45,
    "clock_to": 92
   }
@@ -135,7 +135,16 @@
    "clock_t": 324.2,
    "type": "save",
    "minute": "17",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Inzaghi",
+   "helper": "Zidane",
+   "head": false,
+   "foot": "R",
+   "team": "JUV",
+   "words": [
+    "Zidane slides it through, Inzaghi again!",
+    "Schmeichel gets down in time! They cannot get out of their own half!"
+   ]
   },
   {
    "t": 344.2,
@@ -167,7 +176,7 @@
    }
   },
   {
-   "t": 426.19,
+   "t": 426.3,
    "clock_t": 424.2,
    "type": "law",
    "law": "offside_own_half",
@@ -185,7 +194,7 @@
    "signal": "yellow_card"
   },
   {
-   "t": 504.6,
+   "t": 505.03,
    "clock_t": 499.2,
    "type": "goal",
    "minute": "34",
@@ -208,7 +217,7 @@
    }
   },
   {
-   "t": 532.55,
+   "t": 532.09,
    "clock_t": 524.2,
    "type": "background",
    "minute": "36"
@@ -218,14 +227,32 @@
    "clock_t": 544.2,
    "type": "clearance",
    "minute": "38",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Conte",
+   "by": "Stam",
+   "head": true,
+   "foot": "R",
+   "team": "JUV",
+   "words": [
+    "Now Juventus! It is hooked back in, Conte heads it!",
+    "Off the line! Stam has headed it off the line!"
+   ]
   },
   {
    "t": 574.2,
    "clock_t": 574.2,
    "type": "woodwork",
    "minute": "41",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Yorke",
+   "head": false,
+   "foot": "R",
+   "flank": "left",
+   "team": "MUN",
+   "words": [
+    "Yorke gets it on the left, he goes past one, he goes past another one, and he shoots!",
+    "The post! It comes off the post! What a half of football!"
+   ]
   },
   {
    "t": 594.2,
@@ -234,8 +261,8 @@
    "minute": "43"
   },
   {
-   "t": 664.7,
-   "clock_t": 664.7,
+   "t": 664.93,
+   "clock_t": 664.93,
    "type": "substitution",
    "minute": "46",
    "team": "JUV",
@@ -256,15 +283,25 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 704.4,
-   "clock_t": 704.4,
+   "t": 704.63,
+   "clock_t": 704.63,
    "type": "save",
    "minute": "50",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Inzaghi",
+   "helper": "Amoruso",
+   "head": false,
+   "foot": "R",
+   "dist": 8,
+   "team": "JUV",
+   "words": [
+    "Amoruso finds Inzaghi, eight metres out!",
+    "Schmeichel! He makes himself as big as a house, and it hits the house!"
+   ]
   },
   {
-   "t": 734.6,
-   "clock_t": 734.6,
+   "t": 734.83,
+   "clock_t": 734.83,
    "type": "card",
    "minute": "53",
    "team": "JUV",
@@ -274,34 +311,42 @@
    "signal": "yellow_card"
   },
   {
-   "t": 744.4,
-   "clock_t": 744.4,
+   "t": 744.63,
+   "clock_t": 744.63,
    "type": "background",
    "minute": "54"
   },
   {
-   "t": 814.4,
-   "clock_t": 814.4,
+   "t": 814.63,
+   "clock_t": 814.63,
    "type": "disallowed",
    "minute": "61",
    "minute_estimated": true,
+   "player": "Inzaghi",
+   "head": false,
+   "foot": "R",
+   "team": "JUV",
+   "words": [
+    "It is played over the top, and Inzaghi puts it in!",
+    "The flag is up. He was offside, and not by a little."
+   ],
    "signal": "flag_offside"
   },
   {
-   "t": 844.4,
-   "clock_t": 844.4,
+   "t": 844.63,
+   "clock_t": 844.63,
    "type": "background",
    "minute": "64"
   },
   {
-   "t": 864.4,
-   "clock_t": 864.4,
+   "t": 864.63,
+   "clock_t": 864.63,
    "type": "background",
    "minute": "66"
   },
   {
-   "t": 884.7,
-   "clock_t": 884.7,
+   "t": 884.93,
+   "clock_t": 884.93,
    "type": "substitution",
    "minute": "68",
    "team": "MUN",
@@ -316,22 +361,30 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 904.4,
-   "clock_t": 904.4,
+   "t": 904.63,
+   "clock_t": 904.63,
    "type": "woodwork",
    "minute": "70",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Irwin",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Irwin runs, and nobody stops him! The left back, he is in the box, he hits it low!",
+    "The post again! It comes back to him, and he puts the second one into the side of the net!"
+   ]
   },
   {
-   "t": 924.4,
-   "clock_t": 924.4,
+   "t": 924.63,
+   "clock_t": 924.63,
    "type": "law",
    "law": "corner_goal",
    "minute": "72"
   },
   {
-   "t": 964.6,
-   "clock_t": 964.6,
+   "t": 964.83,
+   "clock_t": 964.83,
    "type": "card",
    "minute": "76",
    "team": "MUN",
@@ -341,14 +394,14 @@
    "signal": "yellow_card"
   },
   {
-   "t": 994.4,
-   "clock_t": 994.4,
+   "t": 994.63,
+   "clock_t": 994.63,
    "type": "background",
    "minute": "79"
   },
   {
-   "t": 1004.7,
-   "clock_t": 1004.7,
+   "t": 1004.93,
+   "clock_t": 1004.93,
    "type": "substitution",
    "minute": "80",
    "team": "JUV",
@@ -363,14 +416,14 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1014.4,
-   "clock_t": 1014.4,
+   "t": 1014.63,
+   "clock_t": 1014.63,
    "type": "background",
    "minute": "81"
   },
   {
-   "t": 1044.4,
-   "clock_t": 1044.4,
+   "t": 1044.63,
+   "clock_t": 1044.63,
    "type": "goal",
    "minute": "84",
    "skill": [
@@ -660,140 +713,131 @@
    "id": "l029",
    "voice": "second",
    "start": 141.06,
-   "end": 145.92,
-   "text": "Man United are defending in one half of the pitch, and they look comfortable there.",
-   "caption": "Man United are defending in one half of the pitch, and they look comfortable there.",
+   "end": 143.87,
+   "text": "Zidane does his best work before the ball comes.",
+   "caption": "Zidane does his best work before the ball comes.",
    "basis": "opinion"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 146.22,
-   "end": 149.02,
-   "text": "Ferrara takes it down on his thigh. No panic.",
-   "caption": "Ferrara takes it down on his thigh. No panic.",
+   "start": 144.17,
+   "end": 147.19,
+   "text": "A throw-in to Juventus, taken quickly by Ferrara.",
+   "caption": "A throw-in to Juventus, taken quickly by Ferrara.",
    "basis": "simulated",
-   "skill": "thigh_control",
+   "skill": "throw_in",
    "player": "Ferrara",
    "team": "JUV"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 149.32,
-   "end": 152.85,
-   "text": "Juventus lose their patience, and then they lose the ball.",
-   "caption": "Juventus lose their patience, and then they lose the ball.",
+   "start": 147.49,
+   "end": 149.09,
+   "text": "Butt hustles him off it.",
+   "caption": "Butt hustles him off it.",
    "basis": "simulated"
   },
   {
    "id": "l032",
    "voice": "main",
-   "start": 154.53,
-   "end": 158.12,
-   "text": "Man United pull them left, and then hit it right, to Yorke.",
-   "caption": "Man United pull them left, and then hit it right, to Yorke.",
-   "basis": "simulated",
-   "skill": "pass_long"
+   "start": 151.89,
+   "end": 154.63,
+   "text": "And Man United are three against three here.",
+   "caption": "And Man United are three against three here.",
+   "basis": "simulated"
   },
   {
    "id": "l033",
    "voice": "main",
-   "start": 158.42,
-   "end": 160.7,
-   "text": "Pessotto hooks it away, off balance.",
-   "caption": "Pessotto hooks it away, off balance.",
-   "basis": "simulated"
+   "start": 154.93,
+   "end": 158.97,
+   "text": "Cole goes looking for contact and finds only Pessotto and the turf.",
+   "caption": "Cole goes looking for contact and finds only Pessotto and the turf.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Cole",
+   "team": "MUN"
   },
   {
    "id": "l034",
    "voice": "second",
-   "start": 161.0,
-   "end": 164.38,
-   "text": "Cole is standing exactly where Pessotto does not want him.",
-   "caption": "Cole is standing exactly where Pessotto does not want him.",
+   "start": 159.27,
+   "end": 163.27,
+   "text": "You want Cole running at people, not standing with his back to goal.",
+   "caption": "You want Cole running at people, not standing with his back to goal.",
    "basis": "opinion"
   },
   {
    "id": "l035",
    "voice": "main",
-   "start": 166.4,
-   "end": 169.43,
-   "text": "Davids is the free man, and Iuliano has seen him.",
-   "caption": "Davids is the free man, and Iuliano has seen him.",
+   "start": 165.3,
+   "end": 168.89,
+   "text": "Di Livio has Blomqvist on his heels, and still he keeps it.",
+   "caption": "Di Livio has Blomqvist on his heels, and still he keeps it.",
    "basis": "simulated"
   },
   {
    "id": "l036",
    "voice": "main",
-   "start": 169.73,
-   "end": 172.86,
-   "text": "Di Livio drives a low one into the feet of Inzaghi.",
-   "caption": "Di Livio drives a low one into the feet of Inzaghi.",
+   "start": 169.19,
+   "end": 173.47,
+   "text": "Inzaghi and Zidane swap sides. Neville is looking for somebody to mark.",
+   "caption": "Inzaghi and Zidane swap sides. Neville is looking for somebody to mark.",
    "basis": "simulated"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 173.16,
-   "end": 175.45,
-   "text": "He wanted Inzaghi, he found Neville.",
-   "caption": "He wanted Inzaghi, he found Neville.",
-   "basis": "simulated"
+   "start": 173.77,
+   "end": 176.56,
+   "text": "It is one touch too many, and Neville has it.",
+   "caption": "It is one touch too many, and Neville has it.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l038",
    "voice": "main",
-   "start": 178.43,
-   "end": 180.82,
-   "text": "Butt picks it up in the centre circle.",
-   "caption": "Butt picks it up in the centre circle.",
+   "start": 179.54,
+   "end": 183.02,
+   "text": "Man United work it out from the left, Johnsen to Beckham.",
+   "caption": "Man United work it out from the left, Johnsen to Beckham.",
    "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Butt",
+   "skill": "pass_short",
+   "player": "Johnsen",
    "team": "MUN"
   },
   {
    "id": "l039",
    "voice": "main",
-   "start": 181.12,
-   "end": 183.81,
-   "text": "Beckham picks out Yorke, forty metres away.",
-   "caption": "Beckham picks out Yorke, forty metres away.",
-   "basis": "simulated",
-   "skill": "pass_long",
-   "player": "Yorke",
-   "team": "MUN"
+   "start": 183.32,
+   "end": 185.77,
+   "text": "Yorke against Iuliano, one against one.",
+   "caption": "Yorke against Iuliano, one against one.",
+   "basis": "simulated"
   },
   {
    "id": "l040",
    "voice": "main",
-   "start": 184.11,
-   "end": 186.85,
-   "text": "And Conte is first again. I am losing count.",
-   "caption": "And Conte is first again. I am losing count.",
+   "start": 186.07,
+   "end": 188.98,
+   "text": "Conte holds his ground, and Butt runs into him.",
+   "caption": "Conte holds his ground, and Butt runs into him.",
    "basis": "simulated"
   },
   {
    "id": "l041",
    "voice": "second",
-   "start": 187.15,
-   "end": 191.31,
-   "text": "There, see that? Conte lets him have the ball and takes away the pass.",
-   "caption": "There, see that? Conte lets him have the ball and takes away the pass.",
+   "start": 189.28,
+   "end": 193.45,
+   "text": "Beckham plays with both feet, so you never know which way he will turn.",
+   "caption": "Beckham plays with both feet, so you never know which way he will turn.",
    "basis": "opinion"
   },
   {
    "id": "l042",
-   "voice": "second",
-   "start": 192.9,
-   "end": 197.76,
-   "text": "A goalkeeper works all the time, even now. Peruzzi moves up when his team move up.",
-   "caption": "A goalkeeper works all the time, even now. Peruzzi moves up when his team move up.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l043",
    "voice": "main",
    "start": 199.73,
    "end": 203.55,
@@ -802,7 +846,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l044",
+   "id": "l043",
    "voice": "main",
    "start": 204.3,
    "end": 207.89,
@@ -811,7 +855,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l045",
+   "id": "l044",
    "voice": "second",
    "start": 208.24,
    "end": 214.35,
@@ -820,7 +864,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l046",
+   "id": "l045",
    "voice": "main",
    "start": 214.7,
    "end": 219.03,
@@ -829,7 +873,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l047",
+   "id": "l046",
    "voice": "second",
    "start": 219.38,
    "end": 229.44,
@@ -838,7 +882,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l048",
+   "id": "l047",
    "voice": "main",
    "start": 229.79,
    "end": 232.75,
@@ -847,7 +891,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l049",
+   "id": "l048",
    "voice": "second",
    "start": 238.9,
    "end": 244.73,
@@ -856,16 +900,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l050",
+   "id": "l049",
    "voice": "second",
-   "start": 247.96,
-   "end": 251.05,
-   "text": "Pessotto against Cole is a proper old-fashioned duel.",
-   "caption": "Pessotto against Cole is a proper old-fashioned duel.",
+   "start": 248.58,
+   "end": 251.43,
+   "text": "Man United are still in this, all the way in it.",
+   "caption": "Man United are still in this, all the way in it.",
    "basis": "opinion"
   },
   {
-   "id": "l051",
+   "id": "l050",
    "voice": "main",
    "start": 253.82,
    "end": 258.55,
@@ -874,7 +918,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l052",
+   "id": "l051",
    "voice": "main",
    "start": 259.3,
    "end": 263.46,
@@ -883,7 +927,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l053",
+   "id": "l052",
    "voice": "second",
    "start": 263.81,
    "end": 269.97,
@@ -892,7 +936,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l054",
+   "id": "l053",
    "voice": "main",
    "start": 270.32,
    "end": 274.82,
@@ -901,7 +945,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l055",
+   "id": "l054",
    "voice": "second",
    "start": 275.17,
    "end": 283.46,
@@ -910,7 +954,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l056",
+   "id": "l055",
    "voice": "main",
    "start": 283.81,
    "end": 287.12,
@@ -919,57 +963,78 @@
    "basis": "sourced"
   },
   {
+   "id": "l056",
+   "voice": "main",
+   "start": 290.4,
+   "end": 293.71,
+   "text": "Iuliano shapes to go long, and then rolls it to Conte.",
+   "caption": "Iuliano shapes to go long, and then rolls it to Conte.",
+   "basis": "simulated",
+   "skill": "gk_roll",
+   "player": "Iuliano",
+   "team": "JUV"
+  },
+  {
    "id": "l057",
    "voice": "main",
-   "start": 290.48,
-   "end": 292.26,
-   "text": "Deschamps speeds it all up.",
-   "caption": "Deschamps speeds it all up.",
-   "basis": "simulated"
+   "start": 294.01,
+   "end": 297.03,
+   "text": "A little chip from Conte, down the side of Irwin.",
+   "caption": "A little chip from Conte, down the side of Irwin.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Conte",
+   "team": "JUV"
   },
   {
    "id": "l058",
    "voice": "main",
-   "start": 292.56,
-   "end": 295.41,
-   "text": "Zidane lets it run too far, and Irwin mops up.",
-   "caption": "Zidane lets it run too far, and Irwin mops up.",
-   "basis": "simulated"
+   "start": 297.33,
+   "end": 300.47,
+   "text": "Beckham arrives like a train, and he gets the ball.",
+   "caption": "Beckham arrives like a train, and he gets the ball.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Beckham",
+   "team": "MUN"
   },
   {
    "id": "l059",
    "voice": "second",
-   "start": 295.71,
-   "end": 298.57,
-   "text": "Irwin has got two jobs there, and only two legs.",
-   "caption": "Irwin has got two jobs there, and only two legs.",
+   "start": 302.87,
+   "end": 306.24,
+   "text": "Cole wants to test Birindelli early. I would do the same.",
+   "caption": "Cole wants to test Birindelli early. I would do the same.",
    "basis": "opinion"
   },
   {
    "id": "l060",
    "voice": "main",
-   "start": 301.54,
-   "end": 303.37,
-   "text": "Yorke flicks it on for Cole.",
-   "caption": "Yorke flicks it on for Cole.",
-   "basis": "simulated"
+   "start": 308.28,
+   "end": 310.5,
+   "text": "Blomqvist drops deep to collect it.",
+   "caption": "Blomqvist drops deep to collect it.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Blomqvist",
+   "team": "MUN"
   },
   {
    "id": "l061",
    "voice": "main",
-   "start": 303.67,
-   "end": 307.55,
-   "text": "Birindelli reads the one-two and walks through the middle of it.",
-   "caption": "Birindelli reads the one-two and walks through the middle of it.",
+   "start": 310.8,
+   "end": 313.94,
+   "text": "Iuliano gets his body in the way, and that is that.",
+   "caption": "Iuliano gets his body in the way, and that is that.",
    "basis": "simulated"
   },
   {
    "id": "l062",
    "voice": "second",
-   "start": 307.85,
-   "end": 313.1,
-   "text": "You do not stop Cole with one man. You slow him down with one man, and stop him with two.",
-   "caption": "You do not stop Cole with one man. You slow him down with one man, and stop him with two.",
+   "start": 314.24,
+   "end": 317.96,
+   "text": "Leave Blomqvist alone for one second and he will find something.",
+   "caption": "Leave Blomqvist alone for one second and he will find something.",
    "basis": "opinion"
   },
   {
@@ -993,19 +1058,19 @@
   {
    "id": "l065",
    "voice": "second",
-   "start": 332.48,
-   "end": 335.91,
-   "text": "Man United have not lost their heads. That is a good sign.",
-   "caption": "Man United have not lost their heads. That is a good sign.",
+   "start": 330.75,
+   "end": 334.52,
+   "text": "A good defender makes you do what he wants. Irwin is doing that.",
+   "caption": "A good defender makes you do what he wants. Irwin is doing that.",
    "basis": "opinion"
   },
   {
    "id": "l066",
    "voice": "second",
-   "start": 338.5,
-   "end": 343.13,
-   "text": "Deschamps has had plenty of the ball already. That is a good sign for Juventus.",
-   "caption": "Deschamps has had plenty of the ball already. That is a good sign for Juventus.",
+   "start": 337.49,
+   "end": 341.49,
+   "text": "Inzaghi has scored one, and now he wants every ball in the building.",
+   "caption": "Inzaghi has scored one, and now he wants every ball in the building.",
    "basis": "opinion"
   },
   {
@@ -1020,86 +1085,79 @@
   {
    "id": "l068",
    "voice": "main",
-   "start": 353.05,
-   "end": 355.16,
-   "text": "Iuliano plays it short to Davids.",
-   "caption": "Iuliano plays it short to Davids.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Iuliano",
-   "team": "JUV"
+   "start": 352.99,
+   "end": 355.79,
+   "text": "Iuliano, a few steps forward, and a few more.",
+   "caption": "Iuliano, a few steps forward, and a few more.",
+   "basis": "simulated"
   },
   {
    "id": "l069",
    "voice": "main",
-   "start": 355.46,
-   "end": 358.37,
-   "text": "Quick, quick, quick. Di Livio, Zidane, Inzaghi.",
-   "caption": "Quick, quick, quick. Di Livio, Zidane, Inzaghi.",
+   "start": 356.09,
+   "end": 358.77,
+   "text": "Still Juventus. Davids to Zidane, and back.",
+   "caption": "Still Juventus. Davids to Zidane, and back.",
    "basis": "simulated",
-   "skill": "pass_short"
+   "skill": "pass_short",
+   "player": "Davids",
+   "team": "JUV"
   },
   {
    "id": "l070",
    "voice": "main",
-   "start": 358.67,
-   "end": 361.81,
-   "text": "Beckham arrives like a train, and he gets the ball.",
-   "caption": "Beckham arrives like a train, and he gets the ball.",
+   "start": 359.07,
+   "end": 361.53,
+   "text": "Stam slows him down until help arrives.",
+   "caption": "Stam slows him down until help arrives.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Beckham",
+   "skill": "jockey",
+   "player": "Stam",
    "team": "MUN"
   },
   {
    "id": "l071",
-   "voice": "second",
-   "start": 362.11,
-   "end": 366.85,
-   "text": "Every time Inzaghi gets it, Stam takes one step back. That is one step too many.",
-   "caption": "Every time Inzaghi gets it, Stam takes one step back. That is one step too many.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 363.5,
+   "end": 366.92,
+   "text": "Davids loses his footing, and Blomqvist is away with it.",
+   "caption": "Davids loses his footing, and Blomqvist is away with it.",
+   "basis": "simulated"
   },
   {
    "id": "l072",
    "voice": "main",
-   "start": 368.56,
-   "end": 371.3,
-   "text": "Johnsen points where he wants Beckham to go.",
-   "caption": "Johnsen points where he wants Beckham to go.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Johnsen",
-   "team": "MUN"
+   "start": 367.22,
+   "end": 370.13,
+   "text": "Yorke comes across, and takes Ferrara with him.",
+   "caption": "Yorke comes across, and takes Ferrara with him.",
+   "basis": "simulated"
   },
   {
    "id": "l073",
    "voice": "main",
-   "start": 371.6,
-   "end": 375.02,
-   "text": "Yorke takes it with his back to Pessotto, and rolls him.",
-   "caption": "Yorke takes it with his back to Pessotto, and rolls him.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Yorke",
-   "team": "MUN"
+   "start": 370.43,
+   "end": 373.91,
+   "text": "It comes to nothing, but you can feel Man United growing.",
+   "caption": "It comes to nothing, but you can feel Man United growing.",
+   "basis": "simulated"
   },
   {
    "id": "l074",
-   "voice": "main",
-   "start": 375.32,
-   "end": 378.63,
-   "text": "Deschamps holds his ground, and Beckham runs into him.",
-   "caption": "Deschamps holds his ground, and Beckham runs into him.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 374.21,
+   "end": 377.41,
+   "text": "Man United are still in this. Very much still in this.",
+   "caption": "Man United are still in this. Very much still in this.",
+   "basis": "opinion"
   },
   {
    "id": "l075",
    "voice": "second",
-   "start": 378.93,
-   "end": 382.76,
-   "text": "Everybody in here has an opinion about Yorke. Including Pessotto.",
-   "caption": "Everybody in here has an opinion about Yorke. Including Pessotto.",
+   "start": 380.49,
+   "end": 383.29,
+   "text": "Juventus are getting closer together. It helps.",
+   "caption": "Juventus are getting closer together. It helps.",
    "basis": "opinion"
   },
   {
@@ -1159,8 +1217,8 @@
   {
    "id": "l082",
    "voice": "second",
-   "start": 426.39,
-   "end": 432.22,
+   "start": 426.5,
+   "end": 432.33,
    "text": "You can never be offside in your own half. That is why some forwards wait right on the halfway line.",
    "caption": "You can never be offside in your own half. That is why some forwards wait right on the halfway line.",
    "basis": "sourced",
@@ -1169,118 +1227,114 @@
   {
    "id": "l083",
    "voice": "main",
-   "start": 434.99,
-   "end": 437.27,
-   "text": "Low into Zidane, and he has company.",
-   "caption": "Low into Zidane, and he has company.",
+   "start": 436.13,
+   "end": 439.49,
+   "text": "It is with Deschamps, wide on the right, near the line.",
+   "caption": "It is with Deschamps, wide on the right, near the line.",
    "basis": "simulated"
   },
   {
    "id": "l084",
    "voice": "main",
-   "start": 437.57,
-   "end": 440.48,
-   "text": "Man United mop it up, and Neville walks it out.",
-   "caption": "Man United mop it up, and Neville walks it out.",
+   "start": 439.79,
+   "end": 442.59,
+   "text": "Irwin was favourite for that, and he gets it.",
+   "caption": "Irwin was favourite for that, and he gets it.",
    "basis": "simulated"
   },
   {
    "id": "l085",
    "voice": "second",
-   "start": 440.78,
-   "end": 444.15,
-   "text": "Inzaghi likes it to his feet. Give it to him to his feet.",
-   "caption": "Inzaghi likes it to his feet. Give it to him to his feet.",
+   "start": 442.89,
+   "end": 445.98,
+   "text": "Iuliano against Yorke is a proper old-fashioned duel.",
+   "caption": "Iuliano against Yorke is a proper old-fashioned duel.",
    "basis": "opinion"
   },
   {
    "id": "l086",
-   "voice": "second",
-   "start": 445.93,
-   "end": 448.73,
-   "text": "Zidane is on his own up there. He looks lonely.",
-   "caption": "Zidane is on his own up there. He looks lonely.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 447.87,
+   "end": 449.64,
+   "text": "Ball over the top for Cole.",
+   "caption": "Ball over the top for Cole.",
+   "basis": "simulated",
+   "skill": "pass_long"
   },
   {
    "id": "l087",
    "voice": "main",
-   "start": 449.03,
-   "end": 451.82,
-   "text": "Beckham wriggles free of Conte, near halfway.",
-   "caption": "Beckham wriggles free of Conte, near halfway.",
+   "start": 449.94,
+   "end": 452.62,
+   "text": "Iuliano is strong, and he shepherds it out.",
+   "caption": "Iuliano is strong, and he shepherds it out.",
    "basis": "simulated"
   },
   {
    "id": "l088",
-   "voice": "main",
-   "start": 452.12,
-   "end": 454.29,
-   "text": "But Iuliano reads it and steps in.",
-   "caption": "But Iuliano reads it and steps in.",
-   "basis": "simulated",
-   "skill": "interception",
-   "player": "Iuliano",
-   "team": "JUV"
+   "voice": "second",
+   "start": 452.92,
+   "end": 456.35,
+   "text": "Man United have not lost their heads. That is a good sign.",
+   "caption": "Man United have not lost their heads. That is a good sign.",
+   "basis": "opinion"
   },
   {
    "id": "l089",
    "voice": "main",
-   "start": 456.77,
-   "end": 459.96,
-   "text": "A flat pass from Iuliano, straight through to Conte.",
-   "caption": "A flat pass from Iuliano, straight through to Conte.",
+   "start": 457.85,
+   "end": 461.27,
+   "text": "Man United drop off, so Birindelli can bring it forward.",
+   "caption": "Man United drop off, so Birindelli can bring it forward.",
    "basis": "simulated"
   },
   {
    "id": "l090",
    "voice": "main",
-   "start": 460.26,
-   "end": 463.23,
-   "text": "Turned away by Stam, and Man United can breathe.",
-   "caption": "Turned away by Stam, and Man United can breathe.",
+   "start": 461.57,
+   "end": 464.36,
+   "text": "Man United mop it up, and Irwin walks it out.",
+   "caption": "Man United mop it up, and Irwin walks it out.",
    "basis": "simulated"
   },
   {
    "id": "l091",
    "voice": "second",
-   "start": 463.53,
-   "end": 466.38,
-   "text": "Man United are still in this, all the way in it.",
-   "caption": "Man United are still in this, all the way in it.",
+   "start": 464.66,
+   "end": 468.49,
+   "text": "Zidane has gone quiet. That worries me more than when he is loud.",
+   "caption": "Zidane has gone quiet. That worries me more than when he is loud.",
    "basis": "opinion"
   },
   {
    "id": "l092",
    "voice": "main",
-   "start": 469.28,
-   "end": 471.63,
-   "text": "Butt slips it down the side for Cole.",
-   "caption": "Butt slips it down the side for Cole.",
+   "start": 470.86,
+   "end": 474.05,
+   "text": "Yorke slows down, slows down, and then changes pace.",
+   "caption": "Yorke slows down, slows down, and then changes pace.",
    "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Butt",
+   "skill": "change_of_pace",
+   "player": "Yorke",
    "team": "MUN"
   },
   {
    "id": "l093",
    "voice": "main",
-   "start": 471.93,
-   "end": 475.92,
-   "text": "Di Livio intercepts, and now Man United have to run the other way.",
-   "caption": "Di Livio intercepts, and now Man United have to run the other way.",
+   "start": 474.35,
+   "end": 477.37,
+   "text": "He looks for Yorke. Yorke has gone the other way.",
+   "caption": "He looks for Yorke. Yorke has gone the other way.",
    "basis": "simulated",
-   "skill": "interception",
-   "player": "Di Livio",
-   "team": "JUV"
+   "skill": "scan"
   },
   {
    "id": "l094",
    "voice": "second",
-   "start": 476.22,
-   "end": 479.41,
-   "text": "Man United are still in this. Very much still in this.",
-   "caption": "Man United are still in this. Very much still in this.",
+   "start": 477.67,
+   "end": 481.39,
+   "text": "Look at the shape of Juventus. Two lines, very close together.",
+   "caption": "Look at the shape of Juventus. Two lines, very close together.",
    "basis": "opinion"
   },
   {
@@ -1304,8 +1358,8 @@
   {
    "id": "l097",
    "voice": "main",
-   "start": 500.69,
-   "end": 504.45,
+   "start": 501.11,
+   "end": 504.88,
    "text": "Beckham, to Cole, on the right. He looks up and he crosses it!",
    "caption": "Beckham, to Cole, on the right. He looks up and he crosses it!",
    "basis": "sourced"
@@ -1313,8 +1367,8 @@
   {
    "id": "l098",
    "voice": "main",
-   "start": 504.8,
-   "end": 509.81,
+   "start": 505.23,
+   "end": 510.24,
    "text": "Yorke! He dives between the two of them! Two each! And now United are going through!",
    "caption": "Yorke! He dives between the two of them! Two each! And now United are going through!",
    "basis": "sourced"
@@ -1322,8 +1376,8 @@
   {
    "id": "l099",
    "voice": "second",
-   "start": 510.16,
-   "end": 514.85,
+   "start": 510.59,
+   "end": 515.27,
    "text": "Ten minutes ago they were dead. I had already written it down, with a nice pen.",
    "caption": "Ten minutes ago they were dead. I had already written it down, with a nice pen.",
    "basis": "opinion"
@@ -1331,8 +1385,8 @@
   {
    "id": "l100",
    "voice": "main",
-   "start": 515.2,
-   "end": 519.3,
+   "start": 515.62,
+   "end": 519.72,
    "text": "Yorke, number nineteen, in the thirty-fourth minute. It is two each.",
    "caption": "Yorke, number nineteen, in the thirty-fourth minute. It is two each.",
    "basis": "sourced"
@@ -1340,8 +1394,8 @@
   {
    "id": "l101",
    "voice": "second",
-   "start": 519.65,
-   "end": 528.39,
+   "start": 520.07,
+   "end": 528.81,
    "text": "They play as if they shared one brain, these two. Cole does not look for him. He puts it where he would like to have it himself, and Yorke is there.",
    "caption": "They play as if they shared one brain, these two. Cole does not look for him. He puts it where he would like to have it himself, and Yorke is there.",
    "basis": "opinion"
@@ -1349,17 +1403,17 @@
   {
    "id": "l102",
    "voice": "main",
-   "start": 528.74,
-   "end": 530.91,
-   "text": "And on aggregate it is three each.",
-   "caption": "And on aggregate it is three each.",
+   "start": 529.16,
+   "end": 530.82,
+   "text": "On aggregate, three each.",
+   "caption": "On aggregate, three each.",
    "basis": "sourced"
   },
   {
    "id": "l103",
    "voice": "main",
-   "start": 532.75,
-   "end": 537.25,
+   "start": 532.29,
+   "end": 536.79,
    "text": "Keane and Davids. There are quieter places to stand than between those two.",
    "caption": "Keane and Davids. There are quieter places to stand than between those two.",
    "basis": "sourced"
@@ -1385,32 +1439,44 @@
   {
    "id": "l106",
    "voice": "main",
-   "start": 549.56,
-   "end": 553.26,
-   "text": "Back it goes to Peruzzi, and he starts the whole thing again.",
-   "caption": "Back it goes to Peruzzi, and he starts the whole thing again.",
-   "basis": "simulated"
+   "start": 549.88,
+   "end": 553.02,
+   "text": "Collected by Birindelli, just outside his own area.",
+   "caption": "Collected by Birindelli, just outside his own area.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Birindelli",
+   "team": "JUV"
   },
   {
    "id": "l107",
    "voice": "main",
-   "start": 553.56,
-   "end": 556.7,
-   "text": "Johnsen gets his body in the way, and that is that.",
-   "caption": "Johnsen gets his body in the way, and that is that.",
+   "start": 553.32,
+   "end": 555.95,
+   "text": "It is lifted into the channel for Inzaghi.",
+   "caption": "It is lifted into the channel for Inzaghi.",
    "basis": "simulated"
   },
   {
    "id": "l108",
-   "voice": "second",
-   "start": 557.0,
-   "end": 561.06,
-   "text": "Juventus are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "Juventus are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 556.25,
+   "end": 559.78,
+   "text": "Juventus lose their patience, and then they lose the ball.",
+   "caption": "Juventus lose their patience, and then they lose the ball.",
+   "basis": "simulated"
   },
   {
    "id": "l109",
+   "voice": "second",
+   "start": 562.48,
+   "end": 564.42,
+   "text": "Juventus do not mind this at all.",
+   "caption": "Juventus do not mind this at all.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l110",
    "voice": "main",
    "start": 568.48,
    "end": 573.55,
@@ -1419,7 +1485,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l110",
+   "id": "l111",
    "voice": "main",
    "start": 573.9,
    "end": 577.38,
@@ -1428,25 +1494,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l111",
-   "voice": "second",
-   "start": 581.04,
-   "end": 585.43,
-   "text": "Conte wins it, gives it, and goes to win it again. That is his whole job.",
-   "caption": "Conte wins it, gives it, and goes to win it again. That is his whole job.",
-   "basis": "opinion"
-  },
-  {
    "id": "l112",
    "voice": "second",
-   "start": 587.89,
-   "end": 591.49,
-   "text": "Yorke keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Yorke keeps drifting inside. That leaves the whole wing open.",
+   "start": 580.82,
+   "end": 584.82,
+   "text": "Juventus have left the back door open a little. Has anybody noticed?",
+   "caption": "Juventus have left the back door open a little. Has anybody noticed?",
    "basis": "opinion"
   },
   {
    "id": "l113",
+   "voice": "second",
+   "start": 586.39,
+   "end": 591.36,
+   "text": "They are going to have to go round Juventus, because they are not going through them.",
+   "caption": "They are going to have to go round Juventus, because they are not going through them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l114",
    "voice": "main",
    "start": 593.9,
    "end": 598.57,
@@ -1455,64 +1521,73 @@
    "basis": "sourced"
   },
   {
-   "id": "l114",
-   "voice": "main",
-   "start": 602.06,
-   "end": 605.87,
-   "text": "Yorke leaves it for Cole. They did not even look at each other.",
-   "caption": "Yorke leaves it for Cole. They did not even look at each other.",
-   "basis": "simulated"
-  },
-  {
    "id": "l115",
    "voice": "main",
-   "start": 606.17,
-   "end": 609.48,
-   "text": "Juventus are organised again, and the moment has gone.",
-   "caption": "Juventus are organised again, and the moment has gone.",
+   "start": 602.23,
+   "end": 605.08,
+   "text": "Stam reads the long ball and gets there first.",
+   "caption": "Stam reads the long ball and gets there first.",
    "basis": "simulated"
   },
   {
    "id": "l116",
-   "voice": "second",
-   "start": 609.78,
-   "end": 613.84,
-   "text": "Whatever Davids does, he must not let Keane face the goal. Not once.",
-   "caption": "Whatever Davids does, he must not let Keane face the goal. Not once.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 605.38,
+   "end": 607.89,
+   "text": "Conte was there again. He is everywhere.",
+   "caption": "Conte was there again. He is everywhere.",
+   "basis": "simulated"
   },
   {
    "id": "l117",
    "voice": "second",
-   "start": 616.65,
-   "end": 618.48,
-   "text": "Conte has hardly wasted a ball.",
-   "caption": "Conte has hardly wasted a ball.",
+   "start": 608.19,
+   "end": 611.79,
+   "text": "Good players make time. Butt has made himself a whole second.",
+   "caption": "Good players make time. Butt has made himself a whole second.",
    "basis": "opinion"
   },
   {
    "id": "l118",
    "voice": "main",
-   "start": 618.78,
-   "end": 623.05,
-   "text": "Deschamps with his back to play. He turns, and he is away from Beckham.",
-   "caption": "Deschamps with his back to play. He turns, and he is away from Beckham.",
-   "basis": "simulated",
-   "skill": "half_turn",
-   "player": "Beckham",
-   "team": "MUN"
+   "start": 613.09,
+   "end": 615.95,
+   "text": "Davids turns on the ball, that is nicely done.",
+   "caption": "Davids turns on the ball, that is nicely done.",
+   "basis": "simulated"
   },
   {
    "id": "l119",
    "voice": "main",
-   "start": 623.35,
-   "end": 627.4,
-   "text": "It is a little bit in front of Inzaghi, and a little bit is enough.",
-   "caption": "It is a little bit in front of Inzaghi, and a little bit is enough.",
+   "start": 616.25,
+   "end": 619.67,
+   "text": "Zidane bends his run, and it is a good ball from Davids.",
+   "caption": "Zidane bends his run, and it is a good ball from Davids.",
    "basis": "simulated"
   },
   {
    "id": "l120",
+   "voice": "main",
+   "start": 619.97,
+   "end": 621.97,
+   "text": "Blomqvist nicks it off his toe.",
+   "caption": "Blomqvist nicks it off his toe.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Blomqvist",
+   "team": "MUN"
+  },
+  {
+   "id": "l121",
+   "voice": "second",
+   "start": 622.27,
+   "end": 627.12,
+   "text": "You see how Inzaghi looks over his shoulder? He knows where Stam is, all the time.",
+   "caption": "You see how Inzaghi looks over his shoulder? He knows where Stam is, all the time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l122",
    "voice": "main",
    "start": 634.2,
    "end": 637.56,
@@ -1521,677 +1596,745 @@
    "basis": "sourced"
   },
   {
-   "id": "l121",
+   "id": "l123",
    "voice": "main",
    "start": 637.91,
-   "end": 639.86,
-   "text": "Over the two legs, three each.",
-   "caption": "Over the two legs, three each.",
+   "end": 640.08,
+   "text": "And on aggregate it is three each.",
+   "caption": "And on aggregate it is three each.",
    "basis": "sourced"
   },
   {
-   "id": "l122",
+   "id": "l124",
    "voice": "second",
-   "start": 640.21,
-   "end": 643.35,
+   "start": 640.43,
+   "end": 643.58,
    "text": "Two two. I have seen whole seasons with less in them.",
    "caption": "Two two. I have seen whole seasons with less in them.",
    "basis": "opinion"
   },
   {
-   "id": "l123",
+   "id": "l125",
    "voice": "main",
-   "start": 643.7,
-   "end": 649.11,
+   "start": 643.93,
+   "end": 649.33,
    "text": "Ancelotti has seen enough. He takes off two defenders, and one of the new men is a forward.",
    "caption": "Ancelotti has seen enough. He takes off two defenders, and one of the new men is a forward.",
    "basis": "sourced"
   },
   {
-   "id": "l124",
+   "id": "l126",
    "voice": "main",
-   "start": 650.66,
-   "end": 653.45,
+   "start": 650.88,
+   "end": 653.68,
    "text": "Out they come, and the ball is rolling again.",
    "caption": "Out they come, and the ball is rolling again.",
    "basis": "sourced"
   },
   {
-   "id": "l125",
-   "voice": "second",
-   "start": 656.05,
-   "end": 659.71,
-   "text": "A match like this one, Meier needs good legs and a thick skin.",
-   "caption": "A match like this one, Meier needs good legs and a thick skin.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l126",
-   "voice": "main",
-   "start": 664.4,
-   "end": 670.55,
-   "text": "Changes for Juventus at half-time. Birindelli goes off, and Amoruso is on. Montero comes on for Iuliano.",
-   "caption": "Changes for Juventus at half-time. Birindelli goes off, and Amoruso is on. Montero comes on for Iuliano.",
-   "basis": "sourced"
-  },
-  {
    "id": "l127",
    "voice": "second",
-   "start": 674.44,
-   "end": 678.6,
-   "text": "Juventus are narrow, very narrow. Cole should have chalk on his boots.",
-   "caption": "Juventus are narrow, very narrow. Cole should have chalk on his boots.",
+   "start": 656.26,
+   "end": 658.38,
+   "text": "Man United have found a rhythm here.",
+   "caption": "Man United have found a rhythm here.",
    "basis": "opinion"
   },
   {
    "id": "l128",
    "voice": "main",
-   "start": 678.9,
-   "end": 682.5,
-   "text": "Davids tries to turn, and Blomqvist takes it away from him.",
-   "caption": "Davids tries to turn, and Blomqvist takes it away from him.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Blomqvist",
-   "team": "MUN"
+   "start": 664.63,
+   "end": 670.78,
+   "text": "Changes for Juventus at half-time. Birindelli goes off, and Amoruso is on. Montero comes on for Iuliano.",
+   "caption": "Changes for Juventus at half-time. Birindelli goes off, and Amoruso is on. Montero comes on for Iuliano.",
+   "basis": "sourced"
   },
   {
    "id": "l129",
    "voice": "main",
-   "start": 682.8,
-   "end": 685.82,
-   "text": "And Pessotto waits, waits, and takes it from him.",
-   "caption": "And Pessotto waits, waits, and takes it from him.",
+   "start": 674.73,
+   "end": 677.24,
+   "text": "Stam hooks it over his shoulder to Butt.",
+   "caption": "Stam hooks it over his shoulder to Butt.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l130",
+   "voice": "main",
+   "start": 677.54,
+   "end": 680.06,
+   "text": "Montero leans in, and Cole goes nowhere.",
+   "caption": "Montero leans in, and Cole goes nowhere.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l131",
+   "voice": "second",
+   "start": 680.36,
+   "end": 685.61,
+   "text": "There is so much happening away from the ball. Cole has just run forty metres for nothing.",
+   "caption": "There is so much happening away from the ball. Cole has just run forty metres for nothing.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l132",
+   "voice": "main",
+   "start": 688.15,
+   "end": 691.97,
+   "text": "Zidane lays it into the path of Davids, who has come from deep.",
+   "caption": "Zidane lays it into the path of Davids, who has come from deep.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Zidane",
+   "team": "JUV"
+  },
+  {
+   "id": "l133",
+   "voice": "main",
+   "start": 692.27,
+   "end": 695.58,
+   "text": "Irwin makes himself big, and Juventus have to go back.",
+   "caption": "Irwin makes himself big, and Juventus have to go back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l134",
+   "voice": "second",
+   "start": 695.88,
+   "end": 699.13,
+   "text": "Peruzzi has nothing to do and everything to think about.",
+   "caption": "Peruzzi has nothing to do and everything to think about.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l135",
+   "voice": "main",
+   "start": 701.47,
+   "end": 703.98,
+   "text": "Amoruso finds Inzaghi, eight metres out!",
+   "caption": "Amoruso finds Inzaghi, eight metres out!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l136",
+   "voice": "main",
+   "start": 704.33,
+   "end": 708.55,
+   "text": "Schmeichel! He makes himself as big as a house, and it hits the house!",
+   "caption": "Schmeichel! He makes himself as big as a house, and it hits the house!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l137",
+   "voice": "main",
+   "start": 711.58,
+   "end": 713.41,
+   "text": "Yorke flicks it on for Cole.",
+   "caption": "Yorke flicks it on for Cole.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l138",
+   "voice": "main",
+   "start": 713.71,
+   "end": 717.42,
+   "text": "Taken off him by Di Livio, and Man United are caught upfield.",
+   "caption": "Taken off him by Di Livio, and Man United are caught upfield.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Di Livio",
+   "team": "JUV"
+  },
+  {
+   "id": "l139",
+   "voice": "second",
+   "start": 717.72,
+   "end": 721.71,
+   "text": "Give Yorke half a yard, and you know what happens. We have seen it.",
+   "caption": "Give Yorke half a yard, and you know what happens. We have seen it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 723.82,
+   "end": 726.21,
+   "text": "Pessotto looks up, and he has options.",
+   "caption": "Pessotto looks up, and he has options.",
    "basis": "simulated",
    "skill": "scan",
    "player": "Pessotto",
    "team": "JUV"
   },
   {
-   "id": "l130",
-   "voice": "second",
-   "start": 688.53,
-   "end": 692.02,
-   "text": "Meier has the best view in the ground, and the hardest job.",
-   "caption": "Meier has the best view in the ground, and the hardest job.",
-   "basis": "opinion"
+   "id": "l141",
+   "voice": "main",
+   "start": 726.51,
+   "end": 729.76,
+   "text": "Deschamps, still Deschamps, he will not let go of it.",
+   "caption": "Deschamps, still Deschamps, he will not let go of it.",
+   "basis": "simulated"
   },
   {
-   "id": "l131",
+   "id": "l142",
    "voice": "main",
-   "start": 692.32,
-   "end": 696.64,
-   "text": "Ferrara to Di Livio. Di Livio to Pessotto. Juventus are happy with that.",
-   "caption": "Ferrara to Di Livio. Di Livio to Pessotto. Juventus are happy with that.",
+   "start": 730.06,
+   "end": 732.35,
+   "text": "And Blomqvist tracks back to win it.",
+   "caption": "And Blomqvist tracks back to win it.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Ferrara",
-   "team": "JUV"
+   "skill": "standing_tackle",
+   "player": "Blomqvist",
+   "team": "MUN"
   },
   {
-   "id": "l132",
+   "id": "l143",
    "voice": "main",
-   "start": 696.94,
-   "end": 699.74,
-   "text": "Blomqvist reads the pass before it is played.",
-   "caption": "Blomqvist reads the pass before it is played.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 701.24,
-   "end": 703.75,
-   "text": "Amoruso finds Inzaghi, eight metres out!",
-   "caption": "Amoruso finds Inzaghi, eight metres out!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l134",
-   "voice": "main",
-   "start": 704.1,
-   "end": 708.32,
-   "text": "Schmeichel! He makes himself as big as a house, and it hits the house!",
-   "caption": "Schmeichel! He makes himself as big as a house, and it hits the house!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l135",
-   "voice": "main",
-   "start": 711.73,
-   "end": 714.52,
-   "text": "Keane takes it from Neville, and off they go.",
-   "caption": "Keane takes it from Neville, and off they go.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l136",
-   "voice": "main",
-   "start": 714.82,
-   "end": 718.47,
-   "text": "That is gone. Yorke throws his arms up, he wanted it sooner.",
-   "caption": "That is gone. Yorke throws his arms up, he wanted it sooner.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l137",
-   "voice": "second",
-   "start": 718.77,
-   "end": 723.34,
-   "text": "Look how early Butt turns his head. He has the picture before he has the ball.",
-   "caption": "Look how early Butt turns his head. He has the picture before he has the ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l138",
-   "voice": "second",
-   "start": 724.83,
-   "end": 727.63,
-   "text": "Zidane does his best work before the ball comes.",
-   "caption": "Zidane does his best work before the ball comes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l139",
-   "voice": "second",
-   "start": 728.98,
-   "end": 733.49,
-   "text": "Inzaghi has the legs of Johnsen over ten metres. Over thirty, I am not sure.",
-   "caption": "Inzaghi has the legs of Johnsen over ten metres. Over thirty, I am not sure.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l140",
-   "voice": "main",
-   "start": 734.3,
-   "end": 736.7,
+   "start": 734.53,
+   "end": 736.93,
    "text": "And there is a yellow card for Davids.",
    "caption": "And there is a yellow card for Davids.",
    "basis": "sourced"
   },
   {
-   "id": "l141",
+   "id": "l144",
    "voice": "second",
-   "start": 744.1,
-   "end": 747.65,
+   "start": 744.33,
+   "end": 747.87,
    "text": "Zidane has a shadow tonight, and the shadow comes from Cork.",
    "caption": "Zidane has a shadow tonight, and the shadow comes from Cork.",
    "basis": "sourced"
   },
   {
-   "id": "l142",
-   "voice": "second",
-   "start": 750.59,
-   "end": 752.81,
-   "text": "Zidane just needs one to drop for him.",
-   "caption": "Zidane just needs one to drop for him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l143",
-   "voice": "second",
-   "start": 754.29,
-   "end": 758.01,
-   "text": "Conte takes the ball in places where other people throw it away.",
-   "caption": "Conte takes the ball in places where other people throw it away.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l144",
-   "voice": "second",
-   "start": 759.92,
-   "end": 763.07,
-   "text": "Juventus are playing around the block. Go through it.",
-   "caption": "Juventus are playing around the block. Go through it.",
-   "basis": "opinion"
-  },
-  {
    "id": "l145",
-   "voice": "main",
-   "start": 764.68,
-   "end": 767.65,
-   "text": "Cole loses it, and Pessotto is there to tidy up.",
-   "caption": "Cole loses it, and Pessotto is there to tidy up.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 751.75,
+   "end": 756.32,
+   "text": "They talk about forwards all week. It is the Juventus midfield doing the work.",
+   "caption": "They talk about forwards all week. It is the Juventus midfield doing the work.",
+   "basis": "opinion"
   },
   {
    "id": "l146",
-   "voice": "main",
-   "start": 767.95,
-   "end": 771.48,
-   "text": "Zidane and Neville have been doing this dance for a while.",
-   "caption": "Zidane and Neville have been doing this dance for a while.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 758.82,
+   "end": 762.87,
+   "text": "Yorke gives you nothing for an hour, and then he gives you the match.",
+   "caption": "Yorke gives you nothing for an hour, and then he gives you the match.",
+   "basis": "opinion"
   },
   {
    "id": "l147",
    "voice": "main",
-   "start": 771.78,
-   "end": 775.72,
-   "text": "Juventus lose it, and look how fast Man United get men around it.",
-   "caption": "Juventus lose it, and look how fast Man United get men around it.",
-   "basis": "simulated"
+   "start": 763.17,
+   "end": 765.8,
+   "text": "Stam heads it on, Blomqvist runs after it.",
+   "caption": "Stam heads it on, Blomqvist runs after it.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Stam",
+   "team": "MUN"
   },
   {
    "id": "l148",
-   "voice": "second",
-   "start": 776.02,
-   "end": 779.96,
-   "text": "Inzaghi has tried the outside. I think he will try the inside next.",
-   "caption": "Inzaghi has tried the outside. I think he will try the inside next.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 766.1,
+   "end": 770.54,
+   "text": "Yorke is on his own in there, and three Juventus shirts come away with it.",
+   "caption": "Yorke is on his own in there, and three Juventus shirts come away with it.",
+   "basis": "simulated"
   },
   {
    "id": "l149",
    "voice": "second",
-   "start": 782.33,
-   "end": 787.07,
-   "text": "Yorke has gone looking for the ball. He was not getting it where he was standing.",
-   "caption": "Yorke has gone looking for the ball. He was not getting it where he was standing.",
+   "start": 773.36,
+   "end": 778.1,
+   "text": "Watch how Inzaghi uses his body. Stam can see the ball, but he cannot get to it.",
+   "caption": "Watch how Inzaghi uses his body. Stam can see the ball, but he cannot get to it.",
    "basis": "opinion"
   },
   {
    "id": "l150",
    "voice": "main",
-   "start": 789.49,
-   "end": 793.59,
-   "text": "Yorke drops short, and Ferrara does not know whether to go with him.",
-   "caption": "Yorke drops short, and Ferrara does not know whether to go with him.",
+   "start": 780.51,
+   "end": 783.93,
+   "text": "Juventus from the throw-in. Conte has come over to help.",
+   "caption": "Juventus from the throw-in. Conte has come over to help.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Yorke",
-   "team": "MUN"
+   "skill": "throw_in"
   },
   {
    "id": "l151",
    "voice": "main",
-   "start": 793.89,
-   "end": 796.91,
-   "text": "Cole looks up, and there is nobody in the middle.",
-   "caption": "Cole looks up, and there is nobody in the middle.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Cole",
-   "team": "MUN"
+   "start": 784.23,
+   "end": 787.48,
+   "text": "Inzaghi makes the run nobody sees, and Conte sees it.",
+   "caption": "Inzaghi makes the run nobody sees, and Conte sees it.",
+   "basis": "simulated"
   },
   {
    "id": "l152",
-   "voice": "second",
-   "start": 797.21,
-   "end": 801.61,
-   "text": "Butt has a picture in his head, and he is waiting for the others to see it.",
-   "caption": "Butt has a picture in his head, and he is waiting for the others to see it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 787.78,
+   "end": 789.83,
+   "text": "One pass too many from Juventus.",
+   "caption": "One pass too many from Juventus.",
+   "basis": "simulated"
   },
   {
    "id": "l153",
    "voice": "second",
-   "start": 804.37,
-   "end": 809.74,
-   "text": "Look at the distance between Montero and Davids. Too big. That is where the trouble starts.",
-   "caption": "Look at the distance between Montero and Davids. Too big. That is where the trouble starts.",
+   "start": 792.18,
+   "end": 796.87,
+   "text": "Pessotto is shouting at everybody. He is allowed to, he has not made a mistake.",
+   "caption": "Pessotto is shouting at everybody. He is allowed to, he has not made a mistake.",
    "basis": "opinion"
   },
   {
    "id": "l154",
    "voice": "main",
-   "start": 810.67,
-   "end": 813.75,
-   "text": "It is played over the top, and Inzaghi puts it in!",
-   "caption": "It is played over the top, and Inzaghi puts it in!",
-   "basis": "sourced"
+   "start": 799.63,
+   "end": 802.48,
+   "text": "Di Livio gives it away, straight to Blomqvist.",
+   "caption": "Di Livio gives it away, straight to Blomqvist.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Di Livio",
+   "team": "JUV"
   },
   {
    "id": "l155",
    "voice": "main",
-   "start": 814.1,
-   "end": 817.3,
-   "text": "The flag is up. He was offside, and not by a little.",
-   "caption": "The flag is up. He was offside, and not by a little.",
-   "basis": "sourced"
+   "start": 802.78,
+   "end": 804.39,
+   "text": "Snuffed out by Di Livio.",
+   "caption": "Snuffed out by Di Livio.",
+   "basis": "simulated"
   },
   {
    "id": "l156",
    "voice": "second",
-   "start": 817.65,
-   "end": 822.1,
-   "text": "Somebody once said he must have been born offside. I cannot improve on that.",
-   "caption": "Somebody once said he must have been born offside. I cannot improve on that.",
+   "start": 804.69,
+   "end": 809.83,
+   "text": "Look at Blomqvist before he gets it. Two looks over his shoulder. That is half the job.",
+   "caption": "Look at Blomqvist before he gets it. Two looks over his shoulder. That is half the job.",
    "basis": "opinion"
   },
   {
    "id": "l157",
    "voice": "main",
-   "start": 825.58,
-   "end": 829.23,
-   "text": "Juventus win the throw, and Amoruso hurries over to take it.",
-   "caption": "Juventus win the throw, and Amoruso hurries over to take it.",
-   "basis": "simulated"
+   "start": 810.9,
+   "end": 813.98,
+   "text": "It is played over the top, and Inzaghi puts it in!",
+   "caption": "It is played over the top, and Inzaghi puts it in!",
+   "basis": "sourced"
   },
   {
    "id": "l158",
    "voice": "main",
-   "start": 829.53,
-   "end": 832.72,
-   "text": "Irwin stays on his feet, and that is why he wins it.",
-   "caption": "Irwin stays on his feet, and that is why he wins it.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Irwin",
-   "team": "MUN"
+   "start": 814.33,
+   "end": 817.52,
+   "text": "The flag is up. He was offside, and not by a little.",
+   "caption": "The flag is up. He was offside, and not by a little.",
+   "basis": "sourced"
   },
   {
    "id": "l159",
    "voice": "second",
-   "start": 833.02,
-   "end": 837.02,
-   "text": "Man United win it, and they are gone. That is how quickly it turns.",
-   "caption": "Man United win it, and they are gone. That is how quickly it turns.",
+   "start": 817.87,
+   "end": 822.33,
+   "text": "Somebody once said he must have been born offside. I cannot improve on that.",
+   "caption": "Somebody once said he must have been born offside. I cannot improve on that.",
    "basis": "opinion"
   },
   {
    "id": "l160",
-   "voice": "second",
-   "start": 838.61,
-   "end": 842.61,
-   "text": "Blomqvist against Di Livio. Whoever wins that one, wins the middle.",
-   "caption": "Blomqvist against Di Livio. Whoever wins that one, wins the middle.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 825.65,
+   "end": 828.5,
+   "text": "Amoruso pinches it from Yorke and strides out.",
+   "caption": "Amoruso pinches it from Yorke and strides out.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Yorke",
+   "team": "MUN"
   },
   {
    "id": "l161",
    "voice": "main",
-   "start": 844.1,
-   "end": 848.09,
+   "start": 828.8,
+   "end": 831.77,
+   "text": "Straight to Butt. He could not believe his luck.",
+   "caption": "Straight to Butt. He could not believe his luck.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l162",
+   "voice": "second",
+   "start": 832.07,
+   "end": 836.47,
+   "text": "Man United are happy to sit and wait. It takes patience to break that down.",
+   "caption": "Man United are happy to sit and wait. It takes patience to break that down.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l163",
+   "voice": "second",
+   "start": 838.06,
+   "end": 842.0,
+   "text": "Man United have more of the ball. That is a statistic, not a goal.",
+   "caption": "Man United have more of the ball. That is a statistic, not a goal.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l164",
+   "voice": "main",
+   "start": 844.33,
+   "end": 848.32,
    "text": "Juventus need one goal. One more, and they are in the final again.",
    "caption": "Juventus need one goal. One more, and they are in the final again.",
    "basis": "sourced"
   },
   {
-   "id": "l162",
+   "id": "l165",
    "voice": "second",
-   "start": 850.59,
-   "end": 854.47,
-   "text": "Simple football is the hardest football. Keane makes it look easy.",
-   "caption": "Simple football is the hardest football. Keane makes it look easy.",
+   "start": 852.05,
+   "end": 855.03,
+   "text": "I think Cole is one good touch away from something.",
+   "caption": "I think Cole is one good touch away from something.",
    "basis": "opinion"
   },
   {
-   "id": "l163",
+   "id": "l166",
    "voice": "main",
-   "start": 854.77,
-   "end": 857.62,
-   "text": "Stam reads the long ball and gets there first.",
-   "caption": "Stam reads the long ball and gets there first.",
+   "start": 855.33,
+   "end": 858.12,
+   "text": "Here come Man United. Beckham leads them out.",
+   "caption": "Here come Man United. Beckham leads them out.",
    "basis": "simulated"
   },
   {
-   "id": "l164",
+   "id": "l167",
    "voice": "main",
-   "start": 857.92,
-   "end": 861.34,
-   "text": "Di Livio gets back, and he had no business getting back.",
-   "caption": "Di Livio gets back, and he had no business getting back.",
+   "start": 858.42,
+   "end": 861.39,
+   "text": "Ferrara does the simple thing, and does it well.",
+   "caption": "Ferrara does the simple thing, and does it well.",
    "basis": "simulated"
   },
   {
-   "id": "l165",
+   "id": "l168",
    "voice": "main",
-   "start": 864.1,
-   "end": 869.68,
+   "start": 864.33,
+   "end": 869.91,
    "text": "Yorke and Cole have scored nearly fifty goals together this season. They only met last August.",
    "caption": "Yorke and Cole have scored nearly fifty goals together this season. They only met last August.",
    "basis": "sourced"
   },
   {
-   "id": "l166",
-   "voice": "second",
-   "start": 871.97,
-   "end": 876.08,
-   "text": "Give Inzaghi half a yard, and you know what happens. We have seen it.",
-   "caption": "Give Inzaghi half a yard, and you know what happens. We have seen it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l167",
-   "voice": "second",
-   "start": 878.97,
-   "end": 882.46,
-   "text": "I like the look of Juventus when they play it forward early.",
-   "caption": "I like the look of Juventus when they play it forward early.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 884.4,
-   "end": 888.17,
-   "text": "A change for Man United. On comes Scholes. Off goes Blomqvist.",
-   "caption": "A change for Man United. On comes Scholes. Off goes Blomqvist.",
-   "basis": "sourced"
-  },
-  {
    "id": "l169",
    "voice": "second",
-   "start": 891.2,
-   "end": 894.0,
-   "text": "Juventus are getting closer together. It helps.",
-   "caption": "Juventus are getting closer together. It helps.",
+   "start": 872.35,
+   "end": 876.75,
+   "text": "There, see that? Blomqvist lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Blomqvist lets him have the ball and takes away the pass.",
    "basis": "opinion"
   },
   {
    "id": "l170",
    "voice": "main",
-   "start": 898.86,
-   "end": 903.75,
+   "start": 884.63,
+   "end": 888.39,
+   "text": "A change for Man United. On comes Scholes. Off goes Blomqvist.",
+   "caption": "A change for Man United. On comes Scholes. Off goes Blomqvist.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l171",
+   "voice": "second",
+   "start": 891.56,
+   "end": 896.42,
+   "text": "A goalkeeper works all the time, even now. Peruzzi moves up when his team move up.",
+   "caption": "A goalkeeper works all the time, even now. Peruzzi moves up when his team move up.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l172",
+   "voice": "main",
+   "start": 899.08,
+   "end": 903.98,
    "text": "Irwin runs, and nobody stops him! The left back, he is in the box, he hits it low!",
    "caption": "Irwin runs, and nobody stops him! The left back, he is in the box, he hits it low!",
    "basis": "sourced"
   },
   {
-   "id": "l171",
+   "id": "l173",
    "voice": "main",
-   "start": 904.1,
-   "end": 909.46,
+   "start": 904.33,
+   "end": 909.68,
    "text": "The post again! It comes back to him, and he puts the second one into the side of the net!",
    "caption": "The post again! It comes back to him, and he puts the second one into the side of the net!",
    "basis": "sourced"
   },
   {
-   "id": "l172",
+   "id": "l174",
    "voice": "second",
-   "start": 909.81,
-   "end": 915.58,
+   "start": 910.03,
+   "end": 915.8,
    "text": "Twice the inside of a post. If this goes wrong for United, they will see that post in their sleep.",
    "caption": "Twice the inside of a post. If this goes wrong for United, they will see that post in their sleep.",
    "basis": "opinion"
   },
   {
-   "id": "l173",
+   "id": "l175",
    "voice": "second",
-   "start": 919.05,
-   "end": 923.33,
-   "text": "Beckham is on tiptoe, waiting to nip in. He loves that part of the game.",
-   "caption": "Beckham is on tiptoe, waiting to nip in. He loves that part of the game.",
+   "start": 918.14,
+   "end": 922.2,
+   "text": "Juventus are leaving a lot of room when they lose it. That is a risk.",
+   "caption": "Juventus are leaving a lot of room when they lose it. That is a risk.",
    "basis": "opinion"
   },
   {
-   "id": "l174",
+   "id": "l176",
    "voice": "main",
-   "start": 924.1,
-   "end": 930.31,
+   "start": 924.33,
+   "end": 930.53,
    "text": "A corner may go straight into the net, by the way, and it counts. It has done since nineteen twenty-four.",
    "caption": "A corner may go straight into the net, by the way, and it counts. It has done since nineteen twenty-four.",
    "basis": "sourced",
    "law": "corner_goal"
   },
   {
-   "id": "l175",
-   "voice": "second",
-   "start": 934.09,
-   "end": 937.4,
-   "text": "Juventus want the wide areas. That is where the room is.",
-   "caption": "Juventus want the wide areas. That is where the room is.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 938.77,
-   "end": 942.3,
-   "text": "Amoruso pushes up ten metres, and nobody asks him to stop.",
-   "caption": "Amoruso pushes up ten metres, and nobody asks him to stop.",
-   "basis": "simulated"
-  },
-  {
    "id": "l177",
    "voice": "main",
-   "start": 942.6,
-   "end": 945.51,
-   "text": "Irwin turns it back to his goalkeeper, no fuss.",
-   "caption": "Irwin turns it back to his goalkeeper, no fuss.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Irwin",
-   "team": "MUN"
+   "start": 933.79,
+   "end": 936.24,
+   "text": "Here is Zidane, coming in off the wing.",
+   "caption": "Here is Zidane, coming in off the wing.",
+   "basis": "simulated"
   },
   {
    "id": "l178",
-   "voice": "second",
-   "start": 945.81,
-   "end": 948.9,
-   "text": "Conte has been the quickest thinker out there so far.",
-   "caption": "Conte has been the quickest thinker out there so far.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l179",
    "voice": "main",
-   "start": 950.95,
-   "end": 952.95,
-   "text": "Man United again. Keane has it.",
-   "caption": "Man United again. Keane has it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l180",
-   "voice": "main",
-   "start": 953.25,
-   "end": 956.22,
-   "text": "Beckham drags it back with his studs, and turns.",
-   "caption": "Beckham drags it back with his studs, and turns.",
+   "start": 936.54,
+   "end": 939.11,
+   "text": "Butt saw that coming from a long way off.",
+   "caption": "Butt saw that coming from a long way off.",
    "basis": "simulated",
-   "skill": "drag_back",
-   "player": "Beckham",
+   "skill": "interception",
+   "player": "Butt",
    "team": "MUN"
   },
   {
+   "id": "l179",
+   "voice": "second",
+   "start": 939.41,
+   "end": 941.3,
+   "text": "Davids has hardly wasted a ball.",
+   "caption": "Davids has hardly wasted a ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l180",
+   "voice": "second",
+   "start": 944.36,
+   "end": 947.22,
+   "text": "Inzaghi is on his own up there. He looks lonely.",
+   "caption": "Inzaghi is on his own up there. He looks lonely.",
+   "basis": "opinion"
+  },
+  {
    "id": "l181",
-   "voice": "main",
-   "start": 956.52,
-   "end": 959.49,
-   "text": "Pessotto slides, and he takes the ball, cleanly.",
-   "caption": "Pessotto slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 948.64,
+   "end": 954.18,
+   "text": "Man United are passing it well, but they are passing it in front of Juventus, not behind them.",
+   "caption": "Man United are passing it well, but they are passing it in front of Juventus, not behind them.",
+   "basis": "opinion"
   },
   {
    "id": "l182",
+   "voice": "second",
+   "start": 956.85,
+   "end": 960.33,
+   "text": "Meier has the best view in the ground, and the hardest job.",
+   "caption": "Meier has the best view in the ground, and the hardest job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l183",
    "voice": "main",
-   "start": 964.3,
-   "end": 967.72,
+   "start": 964.53,
+   "end": 967.95,
    "text": "Scholes is booked. That is a yellow card for Man United.",
    "caption": "Scholes is booked. That is a yellow card for Man United.",
    "basis": "sourced"
   },
   {
-   "id": "l183",
+   "id": "l184",
    "voice": "second",
-   "start": 968.07,
-   "end": 972.76,
+   "start": 968.3,
+   "end": 972.99,
    "text": "The same story as Keane. If they get to the final, he will not be there either.",
    "caption": "The same story as Keane. If they get to the final, he will not be there either.",
    "basis": "sourced"
   },
   {
-   "id": "l184",
-   "voice": "main",
-   "start": 977.05,
-   "end": 981.27,
-   "text": "Zidane drops in, takes two men with him, and sets it back to Di Livio.",
-   "caption": "Zidane drops in, takes two men with him, and sets it back to Di Livio.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Zidane",
-   "team": "JUV"
-  },
-  {
    "id": "l185",
    "voice": "main",
-   "start": 981.57,
-   "end": 984.53,
-   "text": "A brave header from Neville, in among the boots.",
-   "caption": "A brave header from Neville, in among the boots.",
-   "basis": "simulated"
+   "start": 977.28,
+   "end": 981.38,
+   "text": "Yorke drops in, takes two men with him, and sets it back to Beckham.",
+   "caption": "Yorke drops in, takes two men with him, and sets it back to Beckham.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Yorke",
+   "team": "MUN"
   },
   {
    "id": "l186",
-   "voice": "second",
-   "start": 984.83,
-   "end": 989.46,
-   "text": "Neville has Zidane in his pocket for the moment. Pockets have holes, mind you.",
-   "caption": "Neville has Zidane in his pocket for the moment. Pockets have holes, mind you.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 981.68,
+   "end": 984.76,
+   "text": "And that is the end of that. Amoruso, up and away.",
+   "caption": "And that is the end of that. Amoruso, up and away.",
+   "basis": "simulated"
   },
   {
    "id": "l187",
    "voice": "second",
-   "start": 994.1,
-   "end": 1000.96,
+   "start": 985.06,
+   "end": 988.94,
+   "text": "Juventus win it, and they are gone. That is how quickly it turns.",
+   "caption": "Juventus win it, and they are gone. That is how quickly it turns.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l188",
+   "voice": "second",
+   "start": 994.33,
+   "end": 1001.19,
    "text": "Look at Keane. He will not play in the final, and he is running as if somebody was going to give him his ticket back.",
    "caption": "Look at Keane. He will not play in the final, and he is running as if somebody was going to give him his ticket back.",
    "basis": "sourced"
   },
   {
-   "id": "l188",
+   "id": "l189",
    "voice": "main",
-   "start": 1004.4,
-   "end": 1007.54,
+   "start": 1004.63,
+   "end": 1007.77,
    "text": "Fresh legs for Juventus. Fonseca replaces Di Livio.",
    "caption": "Fresh legs for Juventus. Fonseca replaces Di Livio.",
    "basis": "sourced"
   },
   {
-   "id": "l189",
+   "id": "l190",
    "voice": "main",
-   "start": 1014.1,
-   "end": 1018.21,
+   "start": 1014.33,
+   "end": 1018.43,
    "text": "It is thirty-one years since Manchester United played in this final.",
    "caption": "It is thirty-one years since Manchester United played in this final.",
    "basis": "sourced"
   },
   {
-   "id": "l190",
-   "voice": "main",
-   "start": 1021.06,
-   "end": 1022.77,
-   "text": "Scholes slows it all down.",
-   "caption": "Scholes slows it all down.",
-   "basis": "simulated"
-  },
-  {
    "id": "l191",
    "voice": "main",
-   "start": 1023.07,
-   "end": 1026.27,
-   "text": "A dummy from Scholes, and Davids goes the wrong way.",
-   "caption": "A dummy from Scholes, and Davids goes the wrong way.",
+   "start": 1022.04,
+   "end": 1024.95,
+   "text": "Amoruso stretches, reaches it, and keeps it in.",
+   "caption": "Amoruso stretches, reaches it, and keeps it in.",
    "basis": "simulated"
   },
   {
    "id": "l192",
    "voice": "main",
-   "start": 1026.57,
-   "end": 1030.33,
+   "start": 1025.25,
+   "end": 1028.68,
+   "text": "Davids rolls it behind the heel of Scholes, for Inzaghi.",
+   "caption": "Davids rolls it behind the heel of Scholes, for Inzaghi.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l193",
+   "voice": "main",
+   "start": 1028.98,
+   "end": 1032.57,
+   "text": "And it will not come down for Inzaghi. Stam heads it clear.",
+   "caption": "And it will not come down for Inzaghi. Stam heads it clear.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Stam",
+   "team": "MUN"
+  },
+  {
+   "id": "l194",
+   "voice": "main",
+   "start": 1037.83,
+   "end": 1043.98,
+   "text": "A long ball forward. Yorke gets between two of them, he goes round Peruzzi, and Peruzzi brings him down!",
+   "caption": "A long ball forward. Yorke gets between two of them, he goes round Peruzzi, and Peruzzi brings him down!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l195",
+   "voice": "main",
+   "start": 1044.73,
+   "end": 1050.93,
+   "text": "The referee lets it go! Cole is there! From the tightest angle! Three two! United are going to the final!",
+   "caption": "The referee lets it go! Cole is there! From the tightest angle! Three two! United are going to the final!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l196",
+   "voice": "second",
+   "start": 1051.28,
+   "end": 1055.74,
+   "text": "It should have been a penalty. Nobody wants the penalty! Leave the penalty!",
+   "caption": "It should have been a penalty. Nobody wants the penalty! Leave the penalty!",
+   "basis": "opinion"
+  },
+  {
+   "id": "l197",
+   "voice": "main",
+   "start": 1056.09,
+   "end": 1060.82,
+   "text": "Cole, number nine, in the eighty-fourth minute. Juventus two, Man United three.",
+   "caption": "Cole, number nine, in the eighty-fourth minute. Juventus two, Man United three.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l198",
+   "voice": "second",
+   "start": 1061.17,
+   "end": 1070.93,
+   "text": "Everybody stops, because everybody is waiting for the whistle. One man does not stop. If you ever have children who play, tell them that. You play until you hear it.",
+   "caption": "Everybody stops, because everybody is waiting for the whistle. One man does not stop. If you ever have children who play, tell them that. You play until you hear it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l199",
+   "voice": "main",
+   "start": 1071.28,
+   "end": 1074.42,
+   "text": "Over the two legs, Man United four, Juventus three.",
+   "caption": "Over the two legs, Man United four, Juventus three.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l200",
+   "voice": "main",
+   "start": 1076.55,
+   "end": 1079.52,
+   "text": "A lovely touch from Cole, and he is facing goal.",
+   "caption": "A lovely touch from Cole, and he is facing goal.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l201",
+   "voice": "main",
+   "start": 1079.82,
+   "end": 1083.58,
    "text": "Yorke is caught between two ideas, and Montero takes the ball.",
    "caption": "Yorke is caught between two ideas, and Montero takes the ball.",
    "basis": "simulated",
@@ -2200,255 +2343,183 @@
    "team": "MUN"
   },
   {
-   "id": "l193",
-   "voice": "main",
-   "start": 1037.61,
-   "end": 1043.75,
-   "text": "A long ball forward. Yorke gets between two of them, he goes round Peruzzi, and Peruzzi brings him down!",
-   "caption": "A long ball forward. Yorke gets between two of them, he goes round Peruzzi, and Peruzzi brings him down!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l194",
-   "voice": "main",
-   "start": 1044.5,
-   "end": 1050.71,
-   "text": "The referee lets it go! Cole is there! From the tightest angle! Three two! United are going to the final!",
-   "caption": "The referee lets it go! Cole is there! From the tightest angle! Three two! United are going to the final!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l195",
-   "voice": "second",
-   "start": 1051.06,
-   "end": 1055.51,
-   "text": "It should have been a penalty. Nobody wants the penalty! Leave the penalty!",
-   "caption": "It should have been a penalty. Nobody wants the penalty! Leave the penalty!",
-   "basis": "opinion"
-  },
-  {
-   "id": "l196",
-   "voice": "main",
-   "start": 1055.86,
-   "end": 1060.59,
-   "text": "Cole, number nine, in the eighty-fourth minute. Juventus two, Man United three.",
-   "caption": "Cole, number nine, in the eighty-fourth minute. Juventus two, Man United three.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l197",
-   "voice": "second",
-   "start": 1060.94,
-   "end": 1070.71,
-   "text": "Everybody stops, because everybody is waiting for the whistle. One man does not stop. If you ever have children who play, tell them that. You play until you hear it.",
-   "caption": "Everybody stops, because everybody is waiting for the whistle. One man does not stop. If you ever have children who play, tell them that. You play until you hear it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l198",
-   "voice": "main",
-   "start": 1071.06,
-   "end": 1073.91,
-   "text": "On aggregate, Man United four, Juventus three.",
-   "caption": "On aggregate, Man United four, Juventus three.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l199",
-   "voice": "main",
-   "start": 1077.01,
-   "end": 1080.83,
-   "text": "It is bouncing, it is awkward, but Zidane has it under control.",
-   "caption": "It is bouncing, it is awkward, but Zidane has it under control.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l200",
-   "voice": "main",
-   "start": 1081.13,
-   "end": 1084.38,
-   "text": "Scholes blocks the pass, and it spins away to nobody.",
-   "caption": "Scholes blocks the pass, and it spins away to nobody.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l201",
-   "voice": "second",
-   "start": 1084.68,
-   "end": 1087.88,
-   "text": "Juventus are putting everything they have into the box.",
-   "caption": "Juventus are putting everything they have into the box.",
-   "basis": "opinion"
-  },
-  {
    "id": "l202",
    "voice": "second",
-   "start": 1090.09,
-   "end": 1094.03,
-   "text": "Yorke has his goal, and he is playing like a man who wants another.",
-   "caption": "Yorke has his goal, and he is playing like a man who wants another.",
+   "start": 1083.88,
+   "end": 1087.37,
+   "text": "One mistake from Man United, and this whole place explodes.",
+   "caption": "One mistake from Man United, and this whole place explodes.",
    "basis": "opinion"
   },
   {
    "id": "l203",
-   "voice": "main",
-   "start": 1096.1,
-   "end": 1099.74,
-   "text": "From one side to the other, Irwin, Johnsen, and now Beckham.",
-   "caption": "From one side to the other, Irwin, Johnsen, and now Beckham.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1089.92,
+   "end": 1092.66,
+   "text": "Pessotto is playing as a forward now. Why not?",
+   "caption": "Pessotto is playing as a forward now. Why not?",
+   "basis": "opinion"
   },
   {
    "id": "l204",
    "voice": "main",
-   "start": 1100.04,
-   "end": 1102.9,
-   "text": "Beckham carries it at Davids, straight at him.",
-   "caption": "Beckham carries it at Davids, straight at him.",
-   "basis": "simulated"
+   "start": 1094.73,
+   "end": 1097.47,
+   "text": "Ferrara points where he wants Fonseca to go.",
+   "caption": "Ferrara points where he wants Fonseca to go.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Ferrara",
+   "team": "JUV"
   },
   {
    "id": "l205",
    "voice": "main",
-   "start": 1103.2,
-   "end": 1106.05,
-   "text": "Davids throws a leg at it, and that is enough.",
-   "caption": "Davids throws a leg at it, and that is enough.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Davids",
-   "team": "JUV"
+   "start": 1097.77,
+   "end": 1101.25,
+   "text": "Fonseca spreads it wide, and Inzaghi lets it come to him.",
+   "caption": "Fonseca spreads it wide, and Inzaghi lets it come to him.",
+   "basis": "simulated"
   },
   {
    "id": "l206",
    "voice": "main",
-   "start": 1108.08,
-   "end": 1111.21,
-   "text": "Juventus bring it out on the left, through Ferrara.",
-   "caption": "Juventus bring it out on the left, through Ferrara.",
-   "basis": "simulated"
+   "start": 1101.55,
+   "end": 1104.23,
+   "text": "Stam puts it out for a throw. Safety first.",
+   "caption": "Stam puts it out for a throw. Safety first.",
+   "basis": "simulated",
+   "skill": "throw_in",
+   "player": "Stam",
+   "team": "MUN"
   },
   {
    "id": "l207",
    "voice": "main",
-   "start": 1111.51,
-   "end": 1114.19,
-   "text": "Inzaghi comes short, lays it off to Davids.",
-   "caption": "Inzaghi comes short, lays it off to Davids.",
+   "start": 1106.45,
+   "end": 1109.87,
+   "text": "Keane and Conte, shoulder to shoulder, and Keane has it.",
+   "caption": "Keane and Conte, shoulder to shoulder, and Keane has it.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Inzaghi",
+   "skill": "shield",
+   "player": "Conte",
    "team": "JUV"
   },
   {
    "id": "l208",
    "voice": "main",
-   "start": 1114.49,
-   "end": 1118.37,
-   "text": "Stam stays on his feet, waits for it, and then puts his foot in.",
-   "caption": "Stam stays on his feet, waits for it, and then puts his foot in.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Stam",
-   "team": "MUN"
+   "start": 1110.17,
+   "end": 1112.86,
+   "text": "Butt steps over it, and Cole is behind him.",
+   "caption": "Butt steps over it, and Cole is behind him.",
+   "basis": "simulated"
   },
   {
    "id": "l209",
-   "voice": "second",
-   "start": 1118.67,
-   "end": 1121.47,
-   "text": "Get it into Inzaghi, and get people around him.",
-   "caption": "Get it into Inzaghi, and get people around him.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1113.16,
+   "end": 1116.35,
+   "text": "Pessotto throws himself across, and the ball is his.",
+   "caption": "Pessotto throws himself across, and the ball is his.",
+   "basis": "simulated"
   },
   {
    "id": "l210",
+   "voice": "second",
+   "start": 1118.09,
+   "end": 1121.91,
+   "text": "Man United are dropping deeper and deeper. That is always a risk.",
+   "caption": "Man United are dropping deeper and deeper. That is always a risk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l211",
    "voice": "main",
-   "start": 1124.4,
-   "end": 1126.69,
+   "start": 1124.63,
+   "end": 1126.92,
    "text": "No more time. That is the end of it!",
    "caption": "No more time. That is the end of it!",
    "basis": "sourced"
   },
   {
-   "id": "l211",
+   "id": "l212",
    "voice": "main",
-   "start": 1127.04,
-   "end": 1133.47,
+   "start": 1127.27,
+   "end": 1133.7,
    "text": "Manchester United are in the final! Four three over the two matches! They were two down after eleven minutes!",
    "caption": "Manchester United are in the final! Four three over the two matches! They were two down after eleven minutes!",
    "basis": "sourced"
   },
   {
-   "id": "l212",
+   "id": "l213",
    "voice": "second",
-   "start": 1133.82,
-   "end": 1139.65,
+   "start": 1134.05,
+   "end": 1139.87,
    "text": "Nobody comes here and does that. That is what everybody told them. I think that is why they did it.",
    "caption": "Nobody comes here and does that. That is what everybody told them. I think that is why they did it.",
    "basis": "opinion"
   },
   {
-   "id": "l213",
+   "id": "l214",
    "voice": "main",
-   "start": 1140.0,
-   "end": 1144.55,
+   "start": 1140.22,
+   "end": 1144.78,
    "text": "Keane and Scholes will be sitting in the stand in Barcelona, in their suits.",
    "caption": "Keane and Scholes will be sitting in the stand in Barcelona, in their suits.",
    "basis": "sourced"
   },
   {
-   "id": "l214",
+   "id": "l215",
    "voice": "main",
-   "start": 1145.7,
-   "end": 1148.44,
+   "start": 1145.93,
+   "end": 1148.67,
    "text": "Goals for Juventus. Inzaghi, six and eleven.",
    "caption": "Goals for Juventus. Inzaghi, six and eleven.",
    "basis": "sourced"
   },
   {
-   "id": "l215",
+   "id": "l216",
    "voice": "main",
-   "start": 1148.79,
-   "end": 1153.58,
+   "start": 1149.02,
+   "end": 1153.8,
    "text": "Goals for Man United. Keane, twenty-four. Yorke, thirty-four. Cole, eighty-four.",
    "caption": "Goals for Man United. Keane, twenty-four. Yorke, thirty-four. Cole, eighty-four.",
    "basis": "sourced"
   },
   {
-   "id": "l216",
-   "voice": "main",
-   "start": 1153.93,
-   "end": 1157.75,
-   "text": "And the referee goes home with three yellow cards in his notes.",
-   "caption": "And the referee goes home with three yellow cards in his notes.",
-   "basis": "sourced"
-  },
-  {
    "id": "l217",
-   "voice": "second",
-   "start": 1158.1,
-   "end": 1164.72,
-   "text": "If you want to know what a captain is, you do not need a book. You need the last sixty-six minutes of this match.",
-   "caption": "If you want to know what a captain is, you do not need a book. You need the last sixty-six minutes of this match.",
+   "voice": "main",
+   "start": 1154.15,
+   "end": 1157.46,
+   "text": "In the referee's notebook tonight, three yellow cards.",
+   "caption": "In the referee's notebook tonight, three yellow cards.",
    "basis": "sourced"
   },
   {
    "id": "l218",
    "voice": "second",
-   "start": 1165.07,
-   "end": 1172.9,
-   "text": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
-   "caption": "The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.",
+   "start": 1157.81,
+   "end": 1164.44,
+   "text": "If you want to know what a captain is, you do not need a book. You need the last sixty-six minutes of this match.",
+   "caption": "If you want to know what a captain is, you do not need a book. You need the last sixty-six minutes of this match.",
    "basis": "sourced"
   },
   {
    "id": "l219",
+   "voice": "second",
+   "start": 1164.79,
+   "end": 1170.45,
+   "text": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
+   "caption": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l220",
    "voice": "main",
-   "start": 1173.25,
-   "end": 1178.54,
-   "text": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
-   "caption": "Which great match should we play next? Tell us, and we will see you at the next kick-off.",
+   "start": 1170.8,
+   "end": 1177.06,
+   "text": "If you were there, or if you remember where you watched it, write it down for us. See you at the next one.",
+   "caption": "If you were there, or if you remember where you watched it, write it down for us. See you at the next one.",
    "basis": "opinion"
   }
  ]

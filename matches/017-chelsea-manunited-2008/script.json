@@ -72,14 +72,14 @@
   {
    "name": "extra time, first half",
    "start": 1142.42,
-   "end": 1305.13,
+   "end": 1304.59,
    "clock_from": 90,
    "clock_to": 106
   },
   {
    "name": "extra time, second half",
-   "start": 1310.13,
-   "end": 1517.13,
+   "start": 1309.18,
+   "end": 1516.62,
    "clock_from": 105,
    "clock_to": 123,
    "warp": [
@@ -92,8 +92,8 @@
   },
   {
    "name": "shoot-out",
-   "start": 1517.63,
-   "end": 1685.93
+   "start": 1517.12,
+   "end": 1684.74
   }
  ],
  "events": [
@@ -101,7 +101,17 @@
    "t": 214.85,
    "clock_t": 214.85,
    "type": "clearance",
-   "minute": "8"
+   "minute": "8",
+   "player": "Rooney",
+   "helper": "Hargreaves",
+   "by": "Terry",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Hargreaves whips one across, and Rooney is waiting for it!",
+    "Terry gets there first. By a toenail."
+   ]
   },
   {
    "t": 254.85,
@@ -113,7 +123,17 @@
    "t": 284.85,
    "clock_t": 284.85,
    "type": "chance",
-   "minute": "15"
+   "minute": "15",
+   "player": "Tevez",
+   "helper": "Ronaldo",
+   "head": true,
+   "foot": "R",
+   "act": "head",
+   "team": "MUN",
+   "words": [
+    "Now watch Ronaldo. One step over it, two steps over it, and Essien is on his heels!",
+    "The cross is a foot too high for Tevez."
+   ]
   },
   {
    "t": 344.85,
@@ -167,22 +187,51 @@
    }
   },
   {
-   "t": 423.12,
+   "t": 422.54,
    "clock_t": 404.85,
    "type": "chance",
-   "minute": "27"
+   "minute": "27",
+   "player": "Ballack",
+   "head": false,
+   "foot": "R",
+   "dist": 30,
+   "team": "CHE",
+   "words": [
+    "Straight back! It drops to Ballack, thirty metres out!",
+    "Over the bar!"
+   ]
   },
   {
    "t": 464.85,
    "clock_t": 464.85,
    "type": "save",
-   "minute": "33"
+   "minute": "33",
+   "player": "Ballack",
+   "helper": "Drogba",
+   "head": true,
+   "foot": "R",
+   "act": "head",
+   "team": "CHE",
+   "words": [
+    "Lampard crosses, Drogba heads it back, and Ferdinand has to head it with Ballack on his back!",
+    "Van der Sar! With one hand! His own captain nearly beat him!"
+   ]
   },
   {
-   "t": 476.05,
+   "t": 475.42,
    "clock_t": 474.85,
    "type": "save",
-   "minute": "34"
+   "minute": "34",
+   "player": "Tevez",
+   "helper": "Ronaldo",
+   "head": true,
+   "foot": "R",
+   "act": "head",
+   "team": "MUN",
+   "words": [
+    "They break! Rooney hits it sixty metres, across the whole pitch, to Ronaldo! He crosses, Tevez dives!",
+    "Cech saves! It comes to Carrick! Cech saves again! Two saves in three seconds!"
+   ]
   },
   {
    "t": 514.85,
@@ -195,16 +244,34 @@
    "t": 554.85,
    "clock_t": 554.85,
    "type": "chance",
-   "minute": "42"
+   "minute": "42",
+   "player": "Tevez",
+   "helper": "Rooney",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Rooney drives it across the goal, Tevez slides!",
+    "He misses it by a shoelace!"
+   ]
   },
   {
    "t": 564.85,
    "clock_t": 564.85,
    "type": "free kick",
-   "minute": "43"
+   "minute": "43",
+   "player": "Ballack",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "CHE",
+   "words": [
+    "Chelsea have a free kick at the edge of the box. Ballack smashes it!",
+    "Two metres over."
+   ]
   },
   {
-   "t": 566.74,
+   "t": 567.13,
    "clock_t": 565.05,
    "type": "card",
    "minute": "43",
@@ -238,7 +305,7 @@
    }
   },
   {
-   "t": 618.32,
+   "t": 618.06,
    "clock_t": 592.85,
    "type": "story",
    "minute": "45"
@@ -264,13 +331,30 @@
    "t": 749.05,
    "clock_t": 749.05,
    "type": "chance",
-   "minute": "54"
+   "minute": "54",
+   "player": "Essien",
+   "head": false,
+   "foot": "L",
+   "team": "CHE",
+   "words": [
+    "Essien now, he sends Ronaldo the wrong way, left foot!",
+    "Over the bar! And Van der Sar had fallen over again!"
+   ]
   },
   {
    "t": 779.05,
    "clock_t": 779.05,
    "type": "chance",
-   "minute": "57"
+   "minute": "57",
+   "player": "Ballack",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "CHE",
+   "words": [
+    "Ballack, from distance!",
+    "Wide."
+   ]
   },
   {
    "t": 809.05,
@@ -291,16 +375,34 @@
    "minute": "66"
   },
   {
-   "t": 879.63,
+   "t": 880.24,
    "clock_t": 879.05,
    "type": "chance",
-   "minute": "67"
+   "minute": "67",
+   "player": "Terry",
+   "head": true,
+   "foot": "R",
+   "team": "CHE",
+   "words": [
+    "Van der Sar comes out and gets nothing, Terry heads it!",
+    "Over! The goal was empty!"
+   ]
   },
   {
    "t": 919.05,
    "clock_t": 919.05,
    "type": "block",
-   "minute": "71"
+   "minute": "71",
+   "player": "Carrick",
+   "helper": "Hargreaves",
+   "by": "Carvalho",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Manchester at last. Rooney, Hargreaves, back to Carrick!",
+    "Carvalho blocks it."
+   ]
   },
   {
    "t": 969.05,
@@ -312,19 +414,45 @@
    "t": 989.05,
    "clock_t": 989.05,
    "type": "woodwork",
-   "minute": "78"
+   "minute": "78",
+   "player": "Drogba",
+   "head": false,
+   "foot": "R",
+   "dist": 25,
+   "team": "CHE",
+   "words": [
+    "Drogba, twenty-five metres out, he bends it!",
+    "The post! Van der Sar is beaten, and it is the post!"
+   ]
   },
   {
    "t": 1029.05,
    "clock_t": 1029.05,
    "type": "chance",
-   "minute": "82"
+   "minute": "82",
+   "player": "Tevez",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Tevez tries it from a very tight angle!",
+    "A few metres wide."
+   ]
   },
   {
    "t": 1069.05,
    "clock_t": 1069.05,
    "type": "chance",
-   "minute": "86"
+   "minute": "86",
+   "player": "Drogba",
+   "helper": "Malouda",
+   "head": false,
+   "foot": "R",
+   "team": "CHE",
+   "words": [
+    "Malouda floats a free kick in, Drogba turns and shoots!",
+    "Wide of the near post."
+   ]
   },
   {
    "t": 1079.05,
@@ -333,7 +461,7 @@
    "minute": "87"
   },
   {
-   "t": 1086.29,
+   "t": 1086.54,
    "clock_t": 1079.35,
    "type": "substitution",
    "minute": "87",
@@ -356,7 +484,7 @@
    "minute": "92"
   },
   {
-   "t": 1168.59,
+   "t": 1169.4,
    "clock_t": 1162.72,
    "type": "substitution",
    "minute": "92",
@@ -375,7 +503,16 @@
    "t": 1222.42,
    "clock_t": 1222.42,
    "type": "woodwork",
-   "minute": "98"
+   "minute": "98",
+   "player": "Lampard",
+   "helper": "Ballack",
+   "head": false,
+   "foot": "L",
+   "team": "CHE",
+   "words": [
+    "Ballack hides the ball and rolls it to Lampard. He turns, left foot!",
+    "The bar! It hits the bottom of the bar and comes out!"
+   ]
   },
   {
    "t": 1232.72,
@@ -419,11 +556,22 @@
    "t": 1292.42,
    "clock_t": 1292.42,
    "type": "clearance",
-   "minute": "105"
+   "minute": "105",
+   "player": "Giggs",
+   "helper": "Evra",
+   "by": "Terry",
+   "head": false,
+   "foot": "R",
+   "dist": 5.5,
+   "team": "MUN",
+   "words": [
+    "Evra goes all the way, he pulls it back, and Giggs has an empty goal!",
+    "Terry! With his head! He has headed it over his own bar! How did he get there?"
+   ]
   },
   {
-   "t": 1370.33,
-   "clock_t": 1370.33,
+   "t": 1369.38,
+   "clock_t": 1369.38,
    "type": "card",
    "minute": "111",
    "team": "MUN",
@@ -433,20 +581,20 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1390.13,
-   "clock_t": 1390.13,
+   "t": 1389.18,
+   "clock_t": 1389.18,
    "type": "background",
    "minute": "113"
   },
   {
-   "t": 1429.13,
-   "clock_t": 1429.13,
+   "t": 1428.18,
+   "clock_t": 1428.18,
    "type": "story",
    "minute": "116"
   },
   {
-   "t": 1438.99,
-   "clock_t": 1429.13,
+   "t": 1437.61,
+   "clock_t": 1428.18,
    "type": "card",
    "minute": "116",
    "team": "CHE",
@@ -456,8 +604,8 @@
    "signal": "red_card"
   },
   {
-   "t": 1452.5,
-   "clock_t": 1429.51,
+   "t": 1452.0,
+   "clock_t": 1428.56,
    "type": "card",
    "minute": "116",
    "team": "MUN",
@@ -467,8 +615,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1456.42,
-   "clock_t": 1429.51,
+   "t": 1455.36,
+   "clock_t": 1428.56,
    "type": "card",
    "minute": "116",
    "team": "CHE",
@@ -478,8 +626,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1467.33,
-   "clock_t": 1467.33,
+   "t": 1466.38,
+   "clock_t": 1466.38,
    "type": "card",
    "minute": "118",
    "team": "CHE",
@@ -489,14 +637,22 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1477.13,
-   "clock_t": 1477.13,
+   "t": 1476.18,
+   "clock_t": 1476.18,
    "type": "chance",
-   "minute": "119"
+   "minute": "119",
+   "player": "Nani",
+   "head": false,
+   "foot": "R",
+   "team": "MUN",
+   "words": [
+    "Nani crosses, everybody has cramp, nobody can jump!",
+    "Cech catches it."
+   ]
   },
   {
-   "t": 1507.43,
-   "clock_t": 1507.43,
+   "t": 1506.48,
+   "clock_t": 1506.48,
    "type": "substitution",
    "minute": "120+2",
    "team": "CHE",
@@ -511,8 +667,8 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1511.73,
-   "clock_t": 1507.43,
+   "t": 1511.01,
+   "clock_t": 1506.48,
    "type": "substitution",
    "minute": "120+2",
    "team": "MUN",
@@ -527,7 +683,7 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1533.9,
+   "t": 1533.39,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -543,7 +699,7 @@
    }
   },
   {
-   "t": 1548.37,
+   "t": 1546.78,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -559,7 +715,7 @@
    }
   },
   {
-   "t": 1556.0,
+   "t": 1554.63,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -575,7 +731,7 @@
    }
   },
   {
-   "t": 1564.47,
+   "t": 1563.68,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -591,7 +747,7 @@
    }
   },
   {
-   "t": 1577.02,
+   "t": 1575.14,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -607,7 +763,7 @@
    }
   },
   {
-   "t": 1590.31,
+   "t": 1588.55,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -623,7 +779,7 @@
    }
   },
   {
-   "t": 1599.13,
+   "t": 1596.52,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -639,7 +795,7 @@
    }
   },
   {
-   "t": 1606.13,
+   "t": 1602.89,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -655,7 +811,7 @@
    }
   },
   {
-   "t": 1617.87,
+   "t": 1617.42,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -671,7 +827,7 @@
    }
   },
   {
-   "t": 1628.59,
+   "t": 1628.3,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -687,7 +843,7 @@
    }
   },
   {
-   "t": 1645.97,
+   "t": 1644.04,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -703,7 +859,7 @@
    }
   },
   {
-   "t": 1658.57,
+   "t": 1657.15,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -719,7 +875,7 @@
    }
   },
   {
-   "t": 1665.45,
+   "t": 1664.83,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -735,7 +891,7 @@
    }
   },
   {
-   "t": 1674.38,
+   "t": 1673.19,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -1010,160 +1166,162 @@
    "id": "l028",
    "voice": "main",
    "start": 137.31,
-   "end": 140.84,
-   "text": "Ashley Cole steps in front of Rooney and takes it off him.",
-   "caption": "Ashley Cole steps in front of Rooney and takes it off him.",
+   "end": 140.61,
+   "text": "Lampard has a look round first. Now he wants the ball.",
+   "caption": "Lampard has a look round first. Now he wants the ball.",
    "basis": "simulated",
-   "skill": "interception",
-   "player": "Ashley Cole",
+   "skill": "scan",
+   "player": "Lampard",
    "team": "CHE"
   },
   {
    "id": "l029",
    "voice": "main",
-   "start": 141.14,
-   "end": 144.33,
-   "text": "Joe Cole takes three men with him, and still has it.",
-   "caption": "Joe Cole takes three men with him, and still has it.",
-   "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Joe Cole",
-   "team": "CHE"
+   "start": 140.91,
+   "end": 144.62,
+   "text": "Makelele goes himself, he has a lot of grass in front of him.",
+   "caption": "Makelele goes himself, he has a lot of grass in front of him.",
+   "basis": "simulated"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 144.63,
-   "end": 147.66,
-   "text": "Brown shows him the line, and that is a dead end.",
-   "caption": "Brown shows him the line, and that is a dead end.",
-   "basis": "simulated"
+   "start": 144.92,
+   "end": 149.42,
+   "text": "Brown keeps showing him the outside, and in the end there is no pitch left.",
+   "caption": "Brown keeps showing him the outside, and in the end there is no pitch left.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Brown",
+   "team": "MUN"
   },
   {
    "id": "l031",
    "voice": "second",
-   "start": 147.96,
-   "end": 150.81,
-   "text": "Makelele does not run much. He does not have to.",
-   "caption": "Makelele does not run much. He does not have to.",
+   "start": 149.72,
+   "end": 154.06,
+   "text": "Cech has been a spectator for a while. That is hard as well, you go cold.",
+   "caption": "Cech has been a spectator for a while. That is hard as well, you go cold.",
    "basis": "opinion"
   },
   {
    "id": "l032",
-   "voice": "main",
-   "start": 152.67,
-   "end": 156.37,
-   "text": "Evra plays the easy one to Carrick, and moves for the return.",
-   "caption": "Evra plays the easy one to Carrick, and moves for the return.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 156.57,
+   "end": 160.57,
+   "text": "There goes Rooney again. If you pay for a ticket, you pay for that.",
+   "caption": "There goes Rooney again. If you pay for a ticket, you pay for that.",
+   "basis": "opinion"
   },
   {
    "id": "l033",
-   "voice": "main",
-   "start": 156.67,
-   "end": 160.72,
-   "text": "Tevez and Rooney go for the same ball, and neither of them gets it.",
-   "caption": "Tevez and Rooney go for the same ball, and neither of them gets it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 163.44,
+   "end": 166.47,
+   "text": "Ashley Cole plays with his head. It saves his legs.",
+   "caption": "Ashley Cole plays with his head. It saves his legs.",
+   "basis": "opinion"
   },
   {
    "id": "l034",
-   "voice": "second",
-   "start": 161.02,
-   "end": 165.53,
-   "text": "Terry is shouting at everybody. He is allowed to, he has not made a mistake.",
-   "caption": "Terry is shouting at everybody. He is allowed to, he has not made a mistake.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 166.77,
+   "end": 169.62,
+   "text": "Vidic pinches it from Malouda and strides out.",
+   "caption": "Vidic pinches it from Malouda and strides out.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Malouda",
+   "team": "CHE"
   },
   {
    "id": "l035",
-   "voice": "second",
-   "start": 167.63,
-   "end": 171.34,
-   "text": "A match like this one, Michel needs good legs and a thick skin.",
-   "caption": "A match like this one, Michel needs good legs and a thick skin.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 169.92,
+   "end": 172.26,
+   "text": "Ballack slides across and pinches it.",
+   "caption": "Ballack slides across and pinches it.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Ballack",
+   "team": "CHE"
   },
   {
    "id": "l036",
    "voice": "main",
-   "start": 173.77,
-   "end": 176.51,
-   "text": "Still Chelsea. Makelele to Drogba, and back.",
-   "caption": "Still Chelsea. Makelele to Drogba, and back.",
+   "start": 174.18,
+   "end": 177.26,
+   "text": "Drogba takes it on his chest with Evra behind him.",
+   "caption": "Drogba takes it on his chest with Evra behind him.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Makelele",
+   "skill": "chest_control",
+   "player": "Drogba",
    "team": "CHE"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 176.81,
-   "end": 179.32,
-   "text": "Hargreaves slides across and pinches it.",
-   "caption": "Hargreaves slides across and pinches it.",
-   "basis": "simulated",
-   "skill": "slide_tackle",
-   "player": "Hargreaves",
-   "team": "MUN"
+   "start": 177.56,
+   "end": 181.38,
+   "text": "Man United shut the gate, with Scholes the last man through it.",
+   "caption": "Man United shut the gate, with Scholes the last man through it.",
+   "basis": "simulated"
   },
   {
    "id": "l038",
    "voice": "second",
-   "start": 179.62,
-   "end": 183.33,
-   "text": "A good defender makes you do what he wants. Evra is doing that.",
-   "caption": "A good defender makes you do what he wants. Evra is doing that.",
+   "start": 181.68,
+   "end": 186.25,
+   "text": "Drogba is making that defence turn round, and no defender likes to turn round.",
+   "caption": "Drogba is making that defence turn round, and no defender likes to turn round.",
    "basis": "opinion"
   },
   {
    "id": "l039",
    "voice": "main",
-   "start": 185.8,
-   "end": 188.94,
-   "text": "Man United bring it out on the left, through Brown.",
-   "caption": "Man United bring it out on the left, through Brown.",
+   "start": 188.64,
+   "end": 191.09,
+   "text": "Here is Rooney, coming in off the wing.",
+   "caption": "Here is Rooney, coming in off the wing.",
    "basis": "simulated"
   },
   {
    "id": "l040",
    "voice": "main",
-   "start": 189.24,
-   "end": 191.75,
-   "text": "Scholes to Ronaldo, and out to the wing.",
-   "caption": "Scholes to Ronaldo, and out to the wing.",
+   "start": 191.39,
+   "end": 193.05,
+   "text": "Lampard picks his pocket.",
+   "caption": "Lampard picks his pocket.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Scholes",
-   "team": "MUN"
+   "skill": "standing_tackle",
+   "player": "Lampard",
+   "team": "CHE"
   },
   {
    "id": "l041",
-   "voice": "main",
-   "start": 192.05,
-   "end": 195.18,
-   "text": "He looks for Rooney. Rooney has gone the other way.",
-   "caption": "He looks for Rooney. Rooney has gone the other way.",
-   "basis": "simulated",
-   "skill": "scan"
+   "voice": "second",
+   "start": 193.35,
+   "end": 197.41,
+   "text": "You need one player who is not nervous. For Man United it is Carrick.",
+   "caption": "You need one player who is not nervous. For Man United it is Carrick.",
+   "basis": "opinion"
   },
   {
    "id": "l042",
    "voice": "second",
-   "start": 195.48,
-   "end": 198.97,
-   "text": "Van der Sar has nothing to do and everything to think about.",
-   "caption": "Van der Sar has nothing to do and everything to think about.",
+   "start": 199.82,
+   "end": 203.88,
+   "text": "You can see Vidic counting heads. He wants to know who is behind him.",
+   "caption": "You can see Vidic counting heads. He wants to know who is behind him.",
    "basis": "opinion"
   },
   {
    "id": "l043",
    "voice": "second",
-   "start": 201.05,
-   "end": 204.82,
-   "text": "Man United have left one side open, and I am not sure they know.",
-   "caption": "Man United have left one side open, and I am not sure they know.",
+   "start": 205.5,
+   "end": 208.93,
+   "text": "I like the look of Chelsea when they play it forward early.",
+   "caption": "I like the look of Chelsea when they play it forward early.",
    "basis": "opinion"
   },
   {
@@ -1188,82 +1346,76 @@
    "id": "l046",
    "voice": "main",
    "start": 220.77,
-   "end": 223.28,
-   "text": "Malouda down the line now, at full pace.",
-   "caption": "Malouda down the line now, at full pace.",
-   "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Malouda",
-   "team": "CHE"
+   "end": 224.13,
+   "text": "There is space behind Evra, and Malouda has smelled it.",
+   "caption": "There is space behind Evra, and Malouda has smelled it.",
+   "basis": "simulated"
   },
   {
    "id": "l047",
    "voice": "main",
-   "start": 223.58,
-   "end": 225.36,
-   "text": "Scholes hustles him off it.",
-   "caption": "Scholes hustles him off it.",
-   "basis": "simulated"
+   "start": 224.43,
+   "end": 227.17,
+   "text": "Up goes Evra, and it is his ball in the air.",
+   "caption": "Up goes Evra, and it is his ball in the air.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Evra",
+   "team": "MUN"
   },
   {
    "id": "l048",
    "voice": "second",
-   "start": 225.66,
-   "end": 229.42,
-   "text": "Chelsea have more of the ball. That is a statistic, not a goal.",
-   "caption": "Chelsea have more of the ball. That is a statistic, not a goal.",
+   "start": 227.47,
+   "end": 233.13,
+   "text": "Look at the distance between Ashley Cole and Lampard. Too big. That is where the trouble starts.",
+   "caption": "Look at the distance between Ashley Cole and Lampard. Too big. That is where the trouble starts.",
    "basis": "opinion"
   },
   {
    "id": "l049",
    "voice": "second",
-   "start": 232.17,
-   "end": 235.42,
-   "text": "Man United are playing around the block. Go through it.",
-   "caption": "Man United are playing around the block. Go through it.",
+   "start": 235.87,
+   "end": 239.7,
+   "text": "Ronaldo takes the ball in places where other people throw it away.",
+   "caption": "Ronaldo takes the ball in places where other people throw it away.",
    "basis": "opinion"
   },
   {
    "id": "l050",
    "voice": "main",
-   "start": 235.72,
-   "end": 238.01,
-   "text": "Evra finds Ronaldo, between two men.",
-   "caption": "Evra finds Ronaldo, between two men.",
+   "start": 240.0,
+   "end": 243.99,
+   "text": "Evra to Ronaldo. Ronaldo to Vidic. Man United are happy with that.",
+   "caption": "Evra to Ronaldo. Ronaldo to Vidic. Man United are happy with that.",
    "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Ronaldo",
+   "skill": "pass_short",
+   "player": "Evra",
    "team": "MUN"
   },
   {
    "id": "l051",
    "voice": "main",
-   "start": 238.31,
-   "end": 241.79,
-   "text": "It comes to nothing, but you can feel Man United growing.",
-   "caption": "It comes to nothing, but you can feel Man United growing.",
-   "basis": "simulated"
+   "start": 244.29,
+   "end": 247.6,
+   "text": "Too close to Terry, and he does not need asking twice.",
+   "caption": "Too close to Terry, and he does not need asking twice.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Terry",
+   "team": "CHE"
   },
   {
    "id": "l052",
    "voice": "second",
-   "start": 243.24,
-   "end": 247.07,
+   "start": 249.06,
+   "end": 252.88,
    "text": "Lampard against Scholes. Whoever wins that one, wins the middle.",
    "caption": "Lampard against Scholes. Whoever wins that one, wins the middle.",
    "basis": "opinion"
   },
   {
    "id": "l053",
-   "voice": "second",
-   "start": 248.7,
-   "end": 253.78,
-   "text": "They are going to have to go round Man United, because they are not going through them.",
-   "caption": "They are going to have to go round Man United, because they are not going through them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l054",
    "voice": "second",
    "start": 254.55,
    "end": 260.78,
@@ -1272,46 +1424,37 @@
    "basis": "sourced"
   },
   {
+   "id": "l054",
+   "voice": "second",
+   "start": 263.89,
+   "end": 268.06,
+   "text": "Malouda gives you nothing for an hour, and then he gives you the match.",
+   "caption": "Malouda gives you nothing for an hour, and then he gives you the match.",
+   "basis": "opinion"
+  },
+  {
    "id": "l055",
    "voice": "main",
-   "start": 263.2,
-   "end": 265.77,
-   "text": "Makelele, and he waves everybody forward.",
-   "caption": "Makelele, and he waves everybody forward.",
-   "basis": "simulated"
+   "start": 268.36,
+   "end": 271.27,
+   "text": "A header from Essien, and it drops for Lampard.",
+   "caption": "A header from Essien, and it drops for Lampard.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Essien",
+   "team": "CHE"
   },
   {
    "id": "l056",
    "voice": "main",
-   "start": 266.07,
-   "end": 268.93,
-   "text": "Joe Cole is on his toes, waiting for this one.",
-   "caption": "Joe Cole is on his toes, waiting for this one.",
+   "start": 271.57,
+   "end": 274.42,
+   "text": "Brown does the simple thing, and does it well.",
+   "caption": "Brown does the simple thing, and does it well.",
    "basis": "simulated"
   },
   {
    "id": "l057",
-   "voice": "main",
-   "start": 269.23,
-   "end": 273.21,
-   "text": "Malouda is caught between two ideas, and Ferdinand takes the ball.",
-   "caption": "Malouda is caught between two ideas, and Ferdinand takes the ball.",
-   "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Malouda",
-   "team": "CHE"
-  },
-  {
-   "id": "l058",
-   "voice": "second",
-   "start": 273.51,
-   "end": 277.63,
-   "text": "Man United have left the back door open a little. Has anybody noticed?",
-   "caption": "Man United have left the back door open a little. Has anybody noticed?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l059",
    "voice": "main",
    "start": 279.25,
    "end": 284.2,
@@ -1320,7 +1463,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l060",
+   "id": "l058",
    "voice": "main",
    "start": 284.55,
    "end": 287.01,
@@ -1329,7 +1472,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l061",
+   "id": "l059",
    "voice": "second",
    "start": 287.36,
    "end": 294.04,
@@ -1338,112 +1481,109 @@
    "basis": "opinion"
   },
   {
+   "id": "l060",
+   "voice": "main",
+   "start": 297.82,
+   "end": 301.75,
+   "text": "Man United, patient. Brown to Van der Sar, and out again to Evra.",
+   "caption": "Man United, patient. Brown to Van der Sar, and out again to Evra.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Brown",
+   "team": "MUN"
+  },
+  {
+   "id": "l061",
+   "voice": "main",
+   "start": 302.05,
+   "end": 305.36,
+   "text": "Tevez rolls his foot over it, and Terry does not bite.",
+   "caption": "Tevez rolls his foot over it, and Terry does not bite.",
+   "basis": "simulated"
+  },
+  {
    "id": "l062",
-   "voice": "second",
-   "start": 296.74,
-   "end": 302.05,
-   "text": "Makelele is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "caption": "Makelele is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 305.66,
+   "end": 308.51,
+   "text": "It is a yard behind Tevez, and he has to stop.",
+   "caption": "It is a yard behind Tevez, and he has to stop.",
+   "basis": "simulated"
   },
   {
    "id": "l063",
-   "voice": "main",
-   "start": 302.35,
-   "end": 305.83,
-   "text": "Vidic shapes to go long, and then rolls it to Hargreaves.",
-   "caption": "Vidic shapes to go long, and then rolls it to Hargreaves.",
-   "basis": "simulated",
-   "skill": "gk_roll",
-   "player": "Vidic",
-   "team": "MUN"
+   "voice": "second",
+   "start": 311.35,
+   "end": 315.63,
+   "text": "The distances are too big. Ballack and Drogba are in different postcodes.",
+   "caption": "The distances are too big. Ballack and Drogba are in different postcodes.",
+   "basis": "opinion"
   },
   {
    "id": "l064",
    "voice": "main",
-   "start": 306.13,
-   "end": 310.12,
-   "text": "Makelele intercepts, and now Man United have to run the other way.",
-   "caption": "Makelele intercepts, and now Man United have to run the other way.",
+   "start": 317.73,
+   "end": 321.55,
+   "text": "Chelsea squeeze up, and Carvalho wins it near the halfway line.",
+   "caption": "Chelsea squeeze up, and Carvalho wins it near the halfway line.",
    "basis": "simulated",
-   "skill": "interception",
-   "player": "Makelele",
+   "skill": "standing_tackle",
+   "player": "Carvalho",
    "team": "CHE"
   },
   {
    "id": "l065",
-   "voice": "second",
-   "start": 312.08,
-   "end": 316.19,
-   "text": "Nice and calm from Cech. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Cech. A nervous goalkeeper makes a nervous defence.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l066",
    "voice": "main",
-   "start": 316.49,
-   "end": 320.54,
-   "text": "Terry has all the time he wants, and all the pitch in front of him.",
-   "caption": "Terry has all the time he wants, and all the pitch in front of him.",
+   "start": 321.85,
+   "end": 324.81,
+   "text": "And Brown says no thanks, and thumps it upfield.",
+   "caption": "And Brown says no thanks, and thumps it upfield.",
    "basis": "simulated"
   },
   {
+   "id": "l066",
+   "voice": "second",
+   "start": 325.11,
+   "end": 328.77,
+   "text": "Drogba keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Drogba keeps drifting inside. That leaves the whole wing open.",
+   "basis": "opinion"
+  },
+  {
    "id": "l067",
-   "voice": "main",
-   "start": 320.84,
-   "end": 323.64,
-   "text": "And Evra waits, waits, and takes it from him.",
-   "caption": "And Evra waits, waits, and takes it from him.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Evra",
-   "team": "MUN"
+   "voice": "second",
+   "start": 331.81,
+   "end": 334.67,
+   "text": "Man United need more people in front of the ball.",
+   "caption": "Man United need more people in front of the ball.",
+   "basis": "opinion"
   },
   {
    "id": "l068",
-   "voice": "second",
-   "start": 325.45,
-   "end": 329.11,
-   "text": "Tevez and Rooney understand each other. You cannot coach that.",
-   "caption": "Tevez and Rooney understand each other. You cannot coach that.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 334.97,
+   "end": 337.82,
+   "text": "Ronaldo asks for it, and Evra gives it to him.",
+   "caption": "Ronaldo asks for it, and Evra gives it to him.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Ronaldo",
+   "team": "MUN"
   },
   {
    "id": "l069",
    "voice": "main",
-   "start": 329.41,
-   "end": 331.69,
-   "text": "Vidic kills it with his first touch.",
-   "caption": "Vidic kills it with his first touch.",
+   "start": 338.12,
+   "end": 340.18,
+   "text": "Essien nudges it back to safety.",
+   "caption": "Essien nudges it back to safety.",
    "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Vidic",
-   "team": "MUN"
-  },
-  {
-   "id": "l070",
-   "voice": "main",
-   "start": 331.99,
-   "end": 335.36,
-   "text": "Too close to Essien, and he does not need asking twice.",
-   "caption": "Too close to Essien, and he does not need asking twice.",
-   "basis": "simulated",
-   "skill": "first_touch",
+   "skill": "pass_short",
    "player": "Essien",
    "team": "CHE"
   },
   {
-   "id": "l071",
-   "voice": "second",
-   "start": 336.8,
-   "end": 341.37,
-   "text": "Drogba is making that defence turn round, and no defender likes to turn round.",
-   "caption": "Drogba is making that defence turn round, and no defender likes to turn round.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l072",
+   "id": "l070",
    "voice": "main",
    "start": 344.55,
    "end": 351.72,
@@ -1452,7 +1592,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l073",
+   "id": "l071",
    "voice": "main",
    "start": 354.75,
    "end": 358.17,
@@ -1461,7 +1601,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l074",
+   "id": "l072",
    "voice": "second",
    "start": 358.52,
    "end": 362.69,
@@ -1470,16 +1610,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l075",
+   "id": "l073",
    "voice": "second",
-   "start": 365.4,
-   "end": 370.83,
-   "text": "The first touch from Joe Cole has been lovely. It gives him a second that others do not have.",
-   "caption": "The first touch from Joe Cole has been lovely. It gives him a second that others do not have.",
+   "start": 367.04,
+   "end": 371.27,
+   "text": "You want Joe Cole running at people, not standing with his back to goal.",
+   "caption": "You want Joe Cole running at people, not standing with his back to goal.",
    "basis": "opinion"
   },
   {
-   "id": "l076",
+   "id": "l074",
    "voice": "main",
    "start": 374.55,
    "end": 381.21,
@@ -1488,7 +1628,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l077",
+   "id": "l075",
    "voice": "main",
    "start": 388.45,
    "end": 394.2,
@@ -1497,7 +1637,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l078",
+   "id": "l076",
    "voice": "main",
    "start": 394.95,
    "end": 398.15,
@@ -1506,7 +1646,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l079",
+   "id": "l077",
    "voice": "second",
    "start": 398.5,
    "end": 404.61,
@@ -1515,7 +1655,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l080",
+   "id": "l078",
    "voice": "main",
    "start": 404.96,
    "end": 409.69,
@@ -1524,7 +1664,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l081",
+   "id": "l079",
    "voice": "second",
    "start": 410.04,
    "end": 418.09,
@@ -1533,95 +1673,91 @@
    "basis": "opinion"
   },
   {
-   "id": "l082",
+   "id": "l080",
    "voice": "main",
-   "start": 419.67,
-   "end": 422.97,
+   "start": 419.09,
+   "end": 422.39,
    "text": "Straight back! It drops to Ballack, thirty metres out!",
    "caption": "Straight back! It drops to Ballack, thirty metres out!",
    "basis": "sourced"
   },
   {
-   "id": "l083",
+   "id": "l081",
    "voice": "main",
-   "start": 423.32,
-   "end": 424.3,
+   "start": 422.74,
+   "end": 423.72,
    "text": "Over the bar!",
    "caption": "Over the bar!",
    "basis": "sourced"
   },
   {
+   "id": "l082",
+   "voice": "main",
+   "start": 427.63,
+   "end": 430.54,
+   "text": "Makelele takes it from Essien, and off they go.",
+   "caption": "Makelele takes it from Essien, and off they go.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l083",
+   "voice": "main",
+   "start": 430.84,
+   "end": 433.58,
+   "text": "Makelele looks one way and passes the other.",
+   "caption": "Makelele looks one way and passes the other.",
+   "basis": "simulated"
+  },
+  {
    "id": "l084",
    "voice": "main",
-   "start": 427.1,
-   "end": 430.35,
-   "text": "Ashley Cole steps out of the line with it, chest out.",
-   "caption": "Ashley Cole steps out of the line with it, chest out.",
-   "basis": "simulated"
+   "start": 433.88,
+   "end": 435.94,
+   "text": "Hargreaves nicks it off his toe.",
+   "caption": "Hargreaves nicks it off his toe.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Hargreaves",
+   "team": "MUN"
   },
   {
    "id": "l085",
    "voice": "main",
-   "start": 430.65,
-   "end": 434.18,
-   "text": "Ballack spreads it wide, and Joe Cole lets it come to him.",
-   "caption": "Ballack spreads it wide, and Joe Cole lets it come to him.",
+   "start": 438.59,
+   "end": 441.33,
+   "text": "And Man United are three against three here.",
+   "caption": "And Man United are three against three here.",
    "basis": "simulated"
   },
   {
    "id": "l086",
    "voice": "main",
-   "start": 434.48,
-   "end": 438.93,
-   "text": "Evra keeps showing him the outside, and in the end there is no pitch left.",
-   "caption": "Evra keeps showing him the outside, and in the end there is no pitch left.",
-   "basis": "simulated",
-   "skill": "jockey",
-   "player": "Evra",
-   "team": "MUN"
-  },
-  {
-   "id": "l087",
-   "voice": "main",
-   "start": 441.43,
-   "end": 445.02,
-   "text": "Ballack and Scholes both go, and Scholes comes out with it.",
-   "caption": "Ballack and Scholes both go, and Scholes comes out with it.",
+   "start": 441.63,
+   "end": 444.99,
+   "text": "Ballack gets back, and he had no business getting back.",
+   "caption": "Ballack gets back, and he had no business getting back.",
    "basis": "simulated"
   },
   {
-   "id": "l088",
-   "voice": "main",
-   "start": 445.32,
-   "end": 447.72,
-   "text": "Rooney backs into Terry, and keeps it.",
-   "caption": "Rooney backs into Terry, and keeps it.",
-   "basis": "simulated",
-   "skill": "shield",
-   "player": "Rooney",
-   "team": "MUN"
-  },
-  {
-   "id": "l089",
-   "voice": "main",
-   "start": 448.02,
-   "end": 452.35,
-   "text": "He cannot find a way through, and Man United turn round and start again.",
-   "caption": "He cannot find a way through, and Man United turn round and start again.",
-   "basis": "simulated",
-   "skill": "pass_short"
-  },
-  {
-   "id": "l090",
+   "id": "l087",
    "voice": "second",
-   "start": 452.65,
-   "end": 455.56,
-   "text": "Look at Man United now. Everybody wants the ball.",
-   "caption": "Look at Man United now. Everybody wants the ball.",
+   "start": 445.29,
+   "end": 449.29,
+   "text": "Chelsea have to answer. Not in one minute, but they have to answer.",
+   "caption": "Chelsea have to answer. Not in one minute, but they have to answer.",
    "basis": "opinion"
   },
   {
-   "id": "l091",
+   "id": "l088",
+   "voice": "second",
+   "start": 451.75,
+   "end": 455.81,
+   "text": "Man United have the goal, and now they can wait and hit on the break.",
+   "caption": "Man United have the goal, and now they can wait and hit on the break.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l089",
    "voice": "main",
    "start": 458.68,
    "end": 464.2,
@@ -1630,7 +1766,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l092",
+   "id": "l090",
    "voice": "main",
    "start": 464.55,
    "end": 468.2,
@@ -1639,82 +1775,82 @@
    "basis": "sourced"
   },
   {
-   "id": "l093",
+   "id": "l091",
    "voice": "main",
-   "start": 469.93,
-   "end": 475.9,
+   "start": 469.29,
+   "end": 475.27,
    "text": "They break! Rooney hits it sixty metres, across the whole pitch, to Ronaldo! He crosses, Tevez dives!",
    "caption": "They break! Rooney hits it sixty metres, across the whole pitch, to Ronaldo! He crosses, Tevez dives!",
    "basis": "sourced"
   },
   {
-   "id": "l094",
+   "id": "l092",
    "voice": "main",
-   "start": 476.25,
-   "end": 480.92,
+   "start": 475.62,
+   "end": 480.29,
    "text": "Cech saves! It comes to Carrick! Cech saves again! Two saves in three seconds!",
    "caption": "Cech saves! It comes to Carrick! Cech saves again! Two saves in three seconds!",
    "basis": "sourced"
   },
   {
-   "id": "l095",
+   "id": "l093",
    "voice": "second",
-   "start": 481.27,
-   "end": 486.41,
+   "start": 480.64,
+   "end": 485.78,
    "text": "That is the match, in one breath. If one of those goes in, we can all go to the hotel.",
    "caption": "That is the match, in one breath. If one of those goes in, we can all go to the hotel.",
    "basis": "opinion"
   },
   {
+   "id": "l094",
+   "voice": "second",
+   "start": 489.07,
+   "end": 492.44,
+   "text": "Man United would love a second one, just to sleep better.",
+   "caption": "Man United would love a second one, just to sleep better.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l095",
+   "voice": "main",
+   "start": 494.37,
+   "end": 497.39,
+   "text": "Rooney presses, Essien waits, Rooney is too late.",
+   "caption": "Rooney presses, Essien waits, Rooney is too late.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Essien",
+   "team": "CHE"
+  },
+  {
    "id": "l096",
    "voice": "main",
-   "start": 489.75,
-   "end": 493.29,
-   "text": "Carrick dwells on it a second too long. Makelele does not.",
-   "caption": "Carrick dwells on it a second too long. Makelele does not.",
+   "start": 497.69,
+   "end": 501.34,
+   "text": "It is swept up by Ferdinand, and Man United can start again.",
+   "caption": "It is swept up by Ferdinand, and Man United can start again.",
    "basis": "simulated"
   },
   {
    "id": "l097",
-   "voice": "main",
-   "start": 493.59,
-   "end": 495.76,
-   "text": "Malouda takes it on the half turn.",
-   "caption": "Malouda takes it on the half turn.",
-   "basis": "simulated",
-   "skill": "half_turn",
-   "player": "Malouda",
-   "team": "CHE"
+   "voice": "second",
+   "start": 501.64,
+   "end": 504.67,
+   "text": "Chelsea are still in this. Very much still in this.",
+   "caption": "Chelsea are still in this. Very much still in this.",
+   "basis": "opinion"
   },
   {
    "id": "l098",
-   "voice": "main",
-   "start": 496.06,
-   "end": 499.08,
-   "text": "Ferdinand slides, and he takes the ball, cleanly.",
-   "caption": "Ferdinand slides, and he takes the ball, cleanly.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 506.35,
+   "end": 509.94,
+   "text": "Watch the space behind Essien. That is where I would play it.",
+   "caption": "Watch the space behind Essien. That is where I would play it.",
+   "basis": "opinion"
   },
   {
    "id": "l099",
-   "voice": "second",
-   "start": 500.49,
-   "end": 504.67,
-   "text": "Ronaldo plays with both feet, so you never know which way he will turn.",
-   "caption": "Ronaldo plays with both feet, so you never know which way he will turn.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l100",
-   "voice": "second",
-   "start": 507.39,
-   "end": 511.62,
-   "text": "You need one player who is not nervous. For Man United it is Hargreaves.",
-   "caption": "You need one player who is not nervous. For Man United it is Hargreaves.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l101",
    "voice": "second",
    "start": 514.55,
    "end": 520.55,
@@ -1724,82 +1860,79 @@
    "law": "penalty_setup"
   },
   {
-   "id": "l102",
+   "id": "l100",
    "voice": "main",
-   "start": 523.56,
-   "end": 527.49,
-   "text": "Man United, patient. Evra to Van der Sar, and out again to Brown.",
-   "caption": "Man United, patient. Evra to Van der Sar, and out again to Brown.",
+   "start": 523.48,
+   "end": 526.67,
+   "text": "A little chip from Scholes, down the side of Essien.",
+   "caption": "A little chip from Scholes, down the side of Essien.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Evra",
+   "skill": "chip_pass",
+   "player": "Scholes",
    "team": "MUN"
+  },
+  {
+   "id": "l101",
+   "voice": "main",
+   "start": 526.97,
+   "end": 530.56,
+   "text": "Essien covers the run, Ballack takes the ball. Nicely done.",
+   "caption": "Essien covers the run, Ballack takes the ball. Nicely done.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l102",
+   "voice": "second",
+   "start": 530.86,
+   "end": 533.55,
+   "text": "Chelsea are still in this, all the way in it.",
+   "caption": "Chelsea are still in this, all the way in it.",
+   "basis": "opinion"
   },
   {
    "id": "l103",
    "voice": "main",
-   "start": 527.79,
-   "end": 530.76,
-   "text": "Ronaldo waits, and waits, and slips it to Tevez.",
-   "caption": "Ronaldo waits, and waits, and slips it to Tevez.",
-   "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Ronaldo",
-   "team": "MUN"
+   "start": 536.15,
+   "end": 539.46,
+   "text": "Chelsea have numbers back, and Essien starts them off.",
+   "caption": "Chelsea have numbers back, and Essien starts them off.",
+   "basis": "simulated"
   },
   {
    "id": "l104",
    "voice": "main",
-   "start": 531.06,
-   "end": 532.72,
-   "text": "Rooney cannot keep it in.",
-   "caption": "Rooney cannot keep it in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l105",
-   "voice": "second",
-   "start": 533.02,
-   "end": 537.07,
-   "text": "Tevez gives you nothing for an hour, and then he gives you the match.",
-   "caption": "Tevez gives you nothing for an hour, and then he gives you the match.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l106",
-   "voice": "main",
-   "start": 539.01,
-   "end": 542.03,
-   "text": "Joe Cole puts his body between Evra and the ball.",
-   "caption": "Joe Cole puts his body between Evra and the ball.",
+   "start": 539.76,
+   "end": 542.73,
+   "text": "Ballack lifts it over one man, down to Joe Cole.",
+   "caption": "Ballack lifts it over one man, down to Joe Cole.",
    "basis": "simulated",
-   "skill": "shield",
-   "player": "Joe Cole",
+   "skill": "chip_pass",
+   "player": "Ballack",
    "team": "CHE"
   },
   {
-   "id": "l107",
+   "id": "l105",
    "voice": "main",
-   "start": 542.33,
-   "end": 545.41,
-   "text": "Hargreaves throws a leg at it, and that is enough.",
-   "caption": "Hargreaves throws a leg at it, and that is enough.",
+   "start": 543.03,
+   "end": 545.94,
+   "text": "Vidic turns it back to his goalkeeper, no fuss.",
+   "caption": "Vidic turns it back to his goalkeeper, no fuss.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Hargreaves",
+   "skill": "pass_short",
+   "player": "Vidic",
    "team": "MUN"
   },
   {
-   "id": "l108",
+   "id": "l106",
    "voice": "second",
-   "start": 545.71,
-   "end": 548.45,
-   "text": "Chelsea are getting closer together. It helps.",
-   "caption": "Chelsea are getting closer together. It helps.",
+   "start": 546.24,
+   "end": 549.32,
+   "text": "Chelsea are playing around the block. Go through it.",
+   "caption": "Chelsea are playing around the block. Go through it.",
    "basis": "opinion"
   },
   {
-   "id": "l109",
+   "id": "l107",
    "voice": "main",
    "start": 551.29,
    "end": 554.2,
@@ -1808,7 +1941,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l110",
+   "id": "l108",
    "voice": "main",
    "start": 554.55,
    "end": 556.33,
@@ -1817,7 +1950,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l111",
+   "id": "l109",
    "voice": "main",
    "start": 560.1,
    "end": 564.2,
@@ -1826,7 +1959,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l112",
+   "id": "l110",
    "voice": "main",
    "start": 564.55,
    "end": 565.7,
@@ -1835,34 +1968,44 @@
    "basis": "sourced"
   },
   {
-   "id": "l113",
+   "id": "l111",
    "voice": "main",
-   "start": 566.94,
-   "end": 569.51,
+   "start": 567.33,
+   "end": 569.9,
    "text": "Yellow card for Ferdinand, of Man United.",
    "caption": "Yellow card for Ferdinand, of Man United.",
    "basis": "sourced"
   },
   {
+   "id": "l112",
+   "voice": "main",
+   "start": 573.5,
+   "end": 576.64,
+   "text": "Up to Rooney, who is all on his own for the moment.",
+   "caption": "Up to Rooney, who is all on his own for the moment.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l113",
+   "voice": "main",
+   "start": 576.94,
+   "end": 580.19,
+   "text": "Not quite the weight on it, and Terry says thank you.",
+   "caption": "Not quite the weight on it, and Terry says thank you.",
+   "basis": "simulated"
+  },
+  {
    "id": "l114",
    "voice": "second",
-   "start": 573.66,
-   "end": 576.97,
-   "text": "Terry has kept Rooney quiet up to now. That is not easy.",
-   "caption": "Terry has kept Rooney quiet up to now. That is not easy.",
+   "start": 580.49,
+   "end": 582.43,
+   "text": "Carrick has hardly wasted a ball.",
+   "caption": "Carrick has hardly wasted a ball.",
    "basis": "opinion"
   },
   {
    "id": "l115",
-   "voice": "second",
-   "start": 578.58,
-   "end": 581.95,
-   "text": "Man United would love a second one, just to sleep better.",
-   "caption": "Man United would love a second one, just to sleep better.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l116",
    "voice": "main",
    "start": 586.91,
    "end": 592.2,
@@ -1871,7 +2014,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l117",
+   "id": "l116",
    "voice": "main",
    "start": 592.95,
    "end": 598.3,
@@ -1880,7 +2023,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l118",
+   "id": "l117",
    "voice": "second",
    "start": 598.65,
    "end": 604.02,
@@ -1889,7 +2032,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l119",
+   "id": "l118",
    "voice": "main",
    "start": 604.37,
    "end": 608.31,
@@ -1898,7 +2041,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l120",
+   "id": "l119",
    "voice": "second",
    "start": 608.66,
    "end": 617.11,
@@ -1907,16 +2050,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l121",
+   "id": "l120",
    "voice": "main",
-   "start": 618.52,
-   "end": 622.51,
+   "start": 618.26,
+   "end": 622.25,
    "text": "He points to the sky with both hands. His mother died a month ago.",
    "caption": "He points to the sky with both hands. His mother died a month ago.",
    "basis": "sourced"
   },
   {
-   "id": "l122",
+   "id": "l121",
    "voice": "main",
    "start": 628.75,
    "end": 631.43,
@@ -1925,7 +2068,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l123",
+   "id": "l122",
    "voice": "main",
    "start": 638.85,
    "end": 641.76,
@@ -1934,7 +2077,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l124",
+   "id": "l123",
    "voice": "second",
    "start": 642.11,
    "end": 648.28,
@@ -1943,7 +2086,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l125",
+   "id": "l124",
    "voice": "main",
    "start": 648.63,
    "end": 653.41,
@@ -1952,7 +2095,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l126",
+   "id": "l125",
    "voice": "main",
    "start": 654.96,
    "end": 658.1,
@@ -1961,130 +2104,124 @@
    "basis": "sourced"
   },
   {
-   "id": "l127",
+   "id": "l126",
    "voice": "main",
-   "start": 661.37,
-   "end": 664.85,
-   "text": "Hargreaves has a look round first. Now he wants the ball.",
-   "caption": "Hargreaves has a look round first. Now he wants the ball.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Hargreaves",
-   "team": "MUN"
-  },
-  {
-   "id": "l128",
-   "voice": "main",
-   "start": 665.15,
-   "end": 668.29,
-   "text": "Tevez takes it on his chest with Essien behind him.",
-   "caption": "Tevez takes it on his chest with Essien behind him.",
-   "basis": "simulated",
-   "skill": "chest_control",
-   "player": "Tevez",
-   "team": "MUN"
-  },
-  {
-   "id": "l129",
-   "voice": "main",
-   "start": 668.59,
-   "end": 672.12,
-   "text": "Essien clears it into the stand. Nobody in his team minds.",
-   "caption": "Essien clears it into the stand. Nobody in his team minds.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Essien",
-   "team": "CHE"
-  },
-  {
-   "id": "l130",
-   "voice": "second",
-   "start": 672.42,
-   "end": 677.51,
-   "text": "A goalkeeper works all the time, even now. Van der Sar moves up when his team move up.",
-   "caption": "A goalkeeper works all the time, even now. Van der Sar moves up when his team move up.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l131",
-   "voice": "second",
-   "start": 680.08,
-   "end": 683.4,
-   "text": "Drogba is standing exactly where Brown does not want him.",
-   "caption": "Drogba is standing exactly where Brown does not want him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l132",
-   "voice": "main",
-   "start": 685.57,
-   "end": 689.96,
-   "text": "Chelsea break up the play, and it is Lampard who comes out with the ball.",
-   "caption": "Chelsea break up the play, and it is Lampard who comes out with the ball.",
+   "start": 661.36,
+   "end": 665.58,
+   "text": "Chelsea keep it alive on the edge of the area. Lampard, still Lampard.",
+   "caption": "Chelsea keep it alive on the edge of the area. Lampard, still Lampard.",
    "basis": "simulated"
   },
   {
-   "id": "l133",
+   "id": "l127",
    "voice": "main",
-   "start": 690.26,
-   "end": 693.73,
-   "text": "Taken off him by Scholes, and Chelsea are caught upfield.",
-   "caption": "Taken off him by Scholes, and Chelsea are caught upfield.",
+   "start": 665.88,
+   "end": 668.79,
+   "text": "Scholes throws a leg at it, and that is enough.",
+   "caption": "Scholes throws a leg at it, and that is enough.",
    "basis": "simulated",
    "skill": "standing_tackle",
    "player": "Scholes",
    "team": "MUN"
   },
   {
+   "id": "l128",
+   "voice": "second",
+   "start": 669.09,
+   "end": 674.52,
+   "text": "The first touch from Joe Cole has been lovely. It gives him a second that others do not have.",
+   "caption": "The first touch from Joe Cole has been lovely. It gives him a second that others do not have.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l129",
+   "voice": "main",
+   "start": 677.07,
+   "end": 679.81,
+   "text": "Ferdinand, on the ball, inside his own half.",
+   "caption": "Ferdinand, on the ball, inside his own half.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l130",
+   "voice": "main",
+   "start": 680.11,
+   "end": 683.08,
+   "text": "Well held up by Terry, until his friends arrive.",
+   "caption": "Well held up by Terry, until his friends arrive.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Terry",
+   "team": "CHE"
+  },
+  {
+   "id": "l131",
+   "voice": "second",
+   "start": 683.38,
+   "end": 688.06,
+   "text": "Man United have width. What they do not have is somebody arriving in the middle.",
+   "caption": "Man United have width. What they do not have is somebody arriving in the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l132",
+   "voice": "main",
+   "start": 690.15,
+   "end": 693.23,
+   "text": "Cech comes to the edge of his area and gathers it.",
+   "caption": "Cech comes to the edge of his area and gathers it.",
+   "basis": "simulated",
+   "skill": "gk_catch_low",
+   "player": "Cech",
+   "team": "CHE"
+  },
+  {
+   "id": "l133",
+   "voice": "main",
+   "start": 693.53,
+   "end": 696.66,
+   "text": "Almost. Carrick got the very end of his boot to it.",
+   "caption": "Almost. Carrick got the very end of his boot to it.",
+   "basis": "simulated"
+  },
+  {
    "id": "l134",
    "voice": "second",
-   "start": 694.03,
-   "end": 697.35,
-   "text": "Drogba likes it to his feet. Give it to him to his feet.",
-   "caption": "Drogba likes it to his feet. Give it to him to his feet.",
+   "start": 696.96,
+   "end": 701.71,
+   "text": "Look how early Ballack turns his head. He has the picture before he has the ball.",
+   "caption": "Look how early Ballack turns his head. He has the picture before he has the ball.",
    "basis": "opinion"
   },
   {
    "id": "l135",
-   "voice": "second",
-   "start": 698.78,
-   "end": 702.89,
-   "text": "Ballack and Carrick have run past each other about a hundred times now.",
-   "caption": "Ballack and Carrick have run past each other about a hundred times now.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 704.17,
+   "end": 706.39,
+   "text": "Rooney beats Essien on the outside.",
+   "caption": "Rooney beats Essien on the outside.",
+   "basis": "simulated"
   },
   {
    "id": "l136",
    "voice": "main",
-   "start": 705.35,
-   "end": 708.83,
-   "text": "Hargreaves swings it out to Rooney, and follows his pass.",
-   "caption": "Hargreaves swings it out to Rooney, and follows his pass.",
+   "start": 706.69,
+   "end": 710.0,
+   "text": "Makelele blocks the pass, and it spins away to nobody.",
+   "caption": "Makelele blocks the pass, and it spins away to nobody.",
    "basis": "simulated"
   },
   {
    "id": "l137",
-   "voice": "main",
-   "start": 709.13,
-   "end": 712.27,
-   "text": "Rooney looks up, and there is nobody in the middle.",
-   "caption": "Rooney looks up, and there is nobody in the middle.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Rooney",
-   "team": "MUN"
-  },
-  {
-   "id": "l138",
    "voice": "second",
-   "start": 712.57,
-   "end": 717.31,
-   "text": "Watch how Tevez uses his body. Essien can see the ball, but he cannot get to it.",
-   "caption": "Watch how Tevez uses his body. Essien can see the ball, but he cannot get to it.",
+   "start": 710.3,
+   "end": 715.33,
+   "text": "Look at Carrick before he gets it. Two looks over his shoulder. That is half the job.",
+   "caption": "Look at Carrick before he gets it. Two looks over his shoulder. That is half the job.",
    "basis": "opinion"
   },
   {
-   "id": "l139",
+   "id": "l138",
    "voice": "main",
    "start": 718.75,
    "end": 726.15,
@@ -2093,37 +2230,38 @@
    "basis": "sourced"
   },
   {
+   "id": "l139",
+   "voice": "main",
+   "start": 728.86,
+   "end": 731.08,
+   "text": "Now Chelsea build, through Ballack.",
+   "caption": "Now Chelsea build, through Ballack.",
+   "basis": "simulated",
+   "skill": "pass_through"
+  },
+  {
    "id": "l140",
    "voice": "main",
-   "start": 730.16,
-   "end": 733.58,
-   "text": "Ballack waits for the traffic to clear, and off he goes.",
-   "caption": "Ballack waits for the traffic to clear, and off he goes.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Ballack",
-   "team": "CHE"
+   "start": 731.38,
+   "end": 734.75,
+   "text": "Joe Cole goes outside, then inside, then outside again.",
+   "caption": "Joe Cole goes outside, then inside, then outside again.",
+   "basis": "simulated"
   },
   {
    "id": "l141",
    "voice": "main",
-   "start": 733.88,
-   "end": 736.91,
-   "text": "Joe Cole has stayed out wide, and now he gets it.",
-   "caption": "Joe Cole has stayed out wide, and now he gets it.",
-   "basis": "simulated"
+   "start": 735.05,
+   "end": 738.01,
+   "text": "Brown goes up in the air for it, and gets there.",
+   "caption": "Brown goes up in the air for it, and gets there.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Brown",
+   "team": "MUN"
   },
   {
    "id": "l142",
-   "voice": "main",
-   "start": 737.21,
-   "end": 740.29,
-   "text": "Smothered. Hargreaves and Brown, one on each side.",
-   "caption": "Smothered. Hargreaves and Brown, one on each side.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
    "voice": "main",
    "start": 745.09,
    "end": 748.4,
@@ -2132,7 +2270,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l144",
+   "id": "l143",
    "voice": "main",
    "start": 748.75,
    "end": 751.94,
@@ -2141,55 +2279,43 @@
    "basis": "sourced"
   },
   {
-   "id": "l145",
+   "id": "l144",
    "voice": "main",
    "start": 754.58,
-   "end": 757.77,
-   "text": "Van der Sar goes long this time, looking for Rooney.",
-   "caption": "Van der Sar goes long this time, looking for Rooney.",
-   "basis": "simulated",
-   "skill": "gk_punt",
-   "player": "Van der Sar",
-   "team": "MUN"
+   "end": 757.6,
+   "text": "Man United have it, and Ronaldo wants it to feet.",
+   "caption": "Man United have it, and Ronaldo wants it to feet.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l145",
+   "voice": "main",
+   "start": 757.9,
+   "end": 761.84,
+   "text": "Rooney leaves it for Tevez. They did not even look at each other.",
+   "caption": "Rooney leaves it for Tevez. They did not even look at each other.",
+   "basis": "simulated"
   },
   {
    "id": "l146",
    "voice": "main",
-   "start": 758.07,
-   "end": 760.93,
-   "text": "Quick feet from Tevez, he skips past Makelele.",
-   "caption": "Quick feet from Tevez, he skips past Makelele.",
+   "start": 762.14,
+   "end": 764.93,
+   "text": "Chelsea mop it up, and Carvalho walks it out.",
+   "caption": "Chelsea mop it up, and Carvalho walks it out.",
    "basis": "simulated"
   },
   {
    "id": "l147",
-   "voice": "main",
-   "start": 761.23,
-   "end": 764.93,
-   "text": "Chelsea get bodies round it, and it comes out the other side.",
-   "caption": "Chelsea get bodies round it, and it comes out the other side.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 766.51,
+   "end": 771.65,
+   "text": "You see how Malouda looks over his shoulder? He knows where Ferdinand is, all the time.",
+   "caption": "You see how Malouda looks over his shoulder? He knows where Ferdinand is, all the time.",
+   "basis": "opinion"
   },
   {
    "id": "l148",
-   "voice": "second",
-   "start": 766.31,
-   "end": 769.56,
-   "text": "Chelsea want the wide areas. That is where the room is.",
-   "caption": "Chelsea want the wide areas. That is where the room is.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l149",
-   "voice": "second",
-   "start": 771.55,
-   "end": 775.2,
-   "text": "Drogba keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Drogba keeps drifting inside. That leaves the whole wing open.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l150",
    "voice": "main",
    "start": 776.85,
    "end": 778.4,
@@ -2198,7 +2324,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l151",
+   "id": "l149",
    "voice": "main",
    "start": 778.75,
    "end": 779.28,
@@ -2207,67 +2333,64 @@
    "basis": "sourced"
   },
   {
-   "id": "l152",
+   "id": "l150",
    "voice": "main",
-   "start": 782.21,
-   "end": 786.31,
-   "text": "Makelele is running beyond Joe Cole, and nobody has told Hargreaves.",
-   "caption": "Makelele is running beyond Joe Cole, and nobody has told Hargreaves.",
+   "start": 782.95,
+   "end": 786.03,
+   "text": "Malouda hugs the line, and the ball sticks to him.",
+   "caption": "Malouda hugs the line, and the ball sticks to him.",
    "basis": "simulated"
+  },
+  {
+   "id": "l151",
+   "voice": "main",
+   "start": 786.33,
+   "end": 789.58,
+   "text": "Vidic makes himself big, and Chelsea have to go back.",
+   "caption": "Vidic makes himself big, and Chelsea have to go back.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l152",
+   "voice": "second",
+   "start": 789.88,
+   "end": 793.43,
+   "text": "Chelsea are too honest. Somebody should try something silly.",
+   "caption": "Chelsea are too honest. Somebody should try something silly.",
+   "basis": "opinion"
   },
   {
    "id": "l153",
-   "voice": "main",
-   "start": 786.61,
-   "end": 789.41,
-   "text": "Man United mop it up, and Vidic walks it out.",
-   "caption": "Man United mop it up, and Vidic walks it out.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 795.86,
+   "end": 798.09,
+   "text": "Rooney just needs one to drop for him.",
+   "caption": "Rooney just needs one to drop for him.",
+   "basis": "opinion"
   },
   {
    "id": "l154",
-   "voice": "second",
-   "start": 789.71,
-   "end": 792.39,
-   "text": "Vidic plays with his head. It saves his legs.",
-   "caption": "Vidic plays with his head. It saves his legs.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 798.39,
+   "end": 801.81,
+   "text": "Brown pushes up ten metres, and nobody asks him to stop.",
+   "caption": "Brown pushes up ten metres, and nobody asks him to stop.",
+   "basis": "simulated"
   },
   {
    "id": "l155",
-   "voice": "second",
-   "start": 794.12,
-   "end": 798.4,
-   "text": "Lampard covers for everybody. When one man steps out, he fills the hole.",
-   "caption": "Lampard covers for everybody. When one man steps out, he fills the hole.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l156",
    "voice": "main",
-   "start": 798.7,
-   "end": 801.04,
-   "text": "A simple ball from Evra into Scholes.",
-   "caption": "A simple ball from Evra into Scholes.",
+   "start": 802.11,
+   "end": 804.45,
+   "text": "Ashley Cole has seen that one before.",
+   "caption": "Ashley Cole has seen that one before.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Evra",
-   "team": "MUN"
-  },
-  {
-   "id": "l157",
-   "voice": "main",
-   "start": 801.34,
-   "end": 804.59,
-   "text": "Ashley Cole turns it back to his goalkeeper, no fuss.",
-   "caption": "Ashley Cole turns it back to his goalkeeper, no fuss.",
-   "basis": "simulated",
-   "skill": "pass_short",
+   "skill": "interception",
    "player": "Ashley Cole",
    "team": "CHE"
   },
   {
-   "id": "l158",
+   "id": "l156",
    "voice": "main",
    "start": 808.75,
    "end": 812.06,
@@ -2276,67 +2399,73 @@
    "basis": "sourced"
   },
   {
+   "id": "l157",
+   "voice": "main",
+   "start": 814.91,
+   "end": 818.28,
+   "text": "On the ball now, Terry, number twenty-six, in no hurry.",
+   "caption": "On the ball now, Terry, number twenty-six, in no hurry.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l158",
+   "voice": "main",
+   "start": 818.58,
+   "end": 821.66,
+   "text": "A clever little pass inside, and Drogba is moving.",
+   "caption": "A clever little pass inside, and Drogba is moving.",
+   "basis": "simulated"
+  },
+  {
    "id": "l159",
-   "voice": "second",
-   "start": 814.79,
-   "end": 819.64,
-   "text": "Every time Joe Cole gets it, Vidic takes one step back. That is one step too many.",
-   "caption": "Every time Joe Cole gets it, Vidic takes one step back. That is one step too many.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 821.96,
+   "end": 823.79,
+   "text": "Drogba against two. Two win.",
+   "caption": "Drogba against two. Two win.",
+   "basis": "simulated"
   },
   {
    "id": "l160",
    "voice": "main",
-   "start": 822.14,
-   "end": 825.62,
-   "text": "Rooney closes him down, but Essien is out the other side.",
-   "caption": "Rooney closes him down, but Essien is out the other side.",
+   "start": 825.15,
+   "end": 828.63,
+   "text": "Lampard dwells on it a second too long. Scholes does not.",
+   "caption": "Lampard dwells on it a second too long. Scholes does not.",
    "basis": "simulated"
   },
   {
    "id": "l161",
    "voice": "main",
-   "start": 825.92,
-   "end": 828.77,
-   "text": "Joe Cole drags it back, turns, and goes again.",
-   "caption": "Joe Cole drags it back, turns, and goes again.",
+   "start": 828.93,
+   "end": 833.14,
+   "text": "Tevez takes a kick on the ankle, stays up, and plays it to Hargreaves.",
+   "caption": "Tevez takes a kick on the ankle, stays up, and plays it to Hargreaves.",
    "basis": "simulated",
-   "skill": "drag_back",
-   "player": "Joe Cole",
-   "team": "CHE"
+   "skill": "pass_short",
+   "player": "Tevez",
+   "team": "MUN"
   },
   {
    "id": "l162",
    "voice": "main",
-   "start": 829.07,
-   "end": 832.72,
-   "text": "Brown takes no chances, and it goes back where it came from.",
-   "caption": "Brown takes no chances, and it goes back where it came from.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Brown",
-   "team": "MUN"
+   "start": 833.44,
+   "end": 837.37,
+   "text": "It is a little bit in front of Tevez, and a little bit is enough.",
+   "caption": "It is a little bit in front of Tevez, and a little bit is enough.",
+   "basis": "simulated"
   },
   {
    "id": "l163",
    "voice": "second",
-   "start": 833.02,
-   "end": 836.04,
-   "text": "I like Essien. No fuss, no hair gel, just passes.",
-   "caption": "I like Essien. No fuss, no hair gel, just passes.",
+   "start": 839.46,
+   "end": 842.72,
+   "text": "Chelsea want the wide areas. That is where the room is.",
+   "caption": "Chelsea want the wide areas. That is where the room is.",
    "basis": "opinion"
   },
   {
    "id": "l164",
-   "voice": "second",
-   "start": 838.74,
-   "end": 841.6,
-   "text": "Man United need more people in front of the ball.",
-   "caption": "Man United need more people in front of the ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l165",
    "voice": "main",
    "start": 848.75,
    "end": 853.48,
@@ -2345,16 +2474,37 @@
    "basis": "sourced"
   },
   {
+   "id": "l165",
+   "voice": "main",
+   "start": 856.47,
+   "end": 860.01,
+   "text": "Makelele looks over both shoulders before it comes to him.",
+   "caption": "Makelele looks over both shoulders before it comes to him.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Makelele",
+   "team": "CHE"
+  },
+  {
    "id": "l166",
-   "voice": "second",
-   "start": 857.68,
-   "end": 861.96,
-   "text": "When Man United lose it, count how many run back. That is the real test.",
-   "caption": "When Man United lose it, count how many run back. That is the real test.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 860.31,
+   "end": 863.9,
+   "text": "Makelele rolls it behind the heel of Ronaldo, for Joe Cole.",
+   "caption": "Makelele rolls it behind the heel of Ronaldo, for Joe Cole.",
+   "basis": "simulated"
   },
   {
    "id": "l167",
+   "voice": "main",
+   "start": 864.2,
+   "end": 866.71,
+   "text": "Evra is strong, and he shepherds it out.",
+   "caption": "Evra is strong, and he shepherds it out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l168",
    "voice": "second",
    "start": 868.75,
    "end": 875.04,
@@ -2363,85 +2513,82 @@
    "basis": "sourced"
   },
   {
-   "id": "l168",
+   "id": "l169",
    "voice": "main",
-   "start": 876.12,
-   "end": 879.48,
+   "start": 876.73,
+   "end": 880.09,
    "text": "Van der Sar comes out and gets nothing, Terry heads it!",
    "caption": "Van der Sar comes out and gets nothing, Terry heads it!",
    "basis": "sourced"
   },
   {
-   "id": "l169",
+   "id": "l170",
    "voice": "main",
-   "start": 879.83,
-   "end": 881.49,
+   "start": 880.44,
+   "end": 882.1,
    "text": "Over! The goal was empty!",
    "caption": "Over! The goal was empty!",
    "basis": "sourced"
   },
   {
-   "id": "l170",
-   "voice": "second",
-   "start": 885.48,
-   "end": 888.74,
-   "text": "Ashley Cole against Rooney. I could watch that all day.",
-   "caption": "Ashley Cole against Rooney. I could watch that all day.",
-   "basis": "opinion"
-  },
-  {
    "id": "l171",
-   "voice": "main",
-   "start": 890.18,
-   "end": 893.2,
-   "text": "Man United go from right to left, Brown to Vidic.",
-   "caption": "Man United go from right to left, Brown to Vidic.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Brown",
-   "team": "MUN"
+   "voice": "second",
+   "start": 886.07,
+   "end": 890.12,
+   "text": "In the seat of Avram Grant, I would be quite pleased with that shape.",
+   "caption": "In the seat of Avram Grant, I would be quite pleased with that shape.",
+   "basis": "opinion"
   },
   {
    "id": "l172",
    "voice": "main",
-   "start": 893.5,
-   "end": 895.67,
-   "text": "And Ballack tracks back to win it.",
-   "caption": "And Ballack tracks back to win it.",
+   "start": 890.42,
+   "end": 894.41,
+   "text": "Scholes takes it on the half turn, and he is facing the right way.",
+   "caption": "Scholes takes it on the half turn, and he is facing the right way.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Ballack",
-   "team": "CHE"
+   "skill": "half_turn",
+   "player": "Scholes",
+   "team": "MUN"
   },
   {
    "id": "l173",
-   "voice": "second",
-   "start": 895.97,
-   "end": 900.66,
-   "text": "Man United have width. What they do not have is somebody arriving in the middle.",
-   "caption": "Man United have width. What they do not have is somebody arriving in the middle.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 894.71,
+   "end": 900.41,
+   "text": "The last pass is too strong, and Van der Sar has seen the best of that move from a long way off.",
+   "caption": "The last pass is too strong, and Van der Sar has seen the best of that move from a long way off.",
+   "basis": "simulated"
   },
   {
    "id": "l174",
-   "voice": "second",
-   "start": 903.17,
-   "end": 907.17,
-   "text": "Everybody in here has an opinion about Malouda. Including Ferdinand.",
-   "caption": "Everybody in here has an opinion about Malouda. Including Ferdinand.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 902.01,
+   "end": 905.54,
+   "text": "Back it goes to Cech, and he starts the whole thing again.",
+   "caption": "Back it goes to Cech, and he starts the whole thing again.",
+   "basis": "simulated"
   },
   {
    "id": "l175",
-   "voice": "second",
-   "start": 908.71,
-   "end": 912.99,
-   "text": "Whatever Ronaldo does, he must not let Makelele face the goal. Not once.",
-   "caption": "Whatever Ronaldo does, he must not let Makelele face the goal. Not once.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 905.84,
+   "end": 908.87,
+   "text": "It bounces up off his shin, and Ronaldo is on it.",
+   "caption": "It bounces up off his shin, and Ronaldo is on it.",
+   "basis": "simulated"
   },
   {
    "id": "l176",
+   "voice": "second",
+   "start": 909.17,
+   "end": 912.88,
+   "text": "Ballack is pointing where he wants it. He is the boss in there.",
+   "caption": "Ballack is pointing where he wants it. He is the boss in there.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l177",
    "voice": "main",
    "start": 914.98,
    "end": 918.4,
@@ -2450,7 +2597,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l177",
+   "id": "l178",
    "voice": "main",
    "start": 918.75,
    "end": 920.07,
@@ -2459,103 +2606,82 @@
    "basis": "sourced"
   },
   {
-   "id": "l178",
-   "voice": "second",
-   "start": 922.92,
-   "end": 926.69,
-   "text": "It is funny, everybody watches the ball. Watch Ballack instead.",
-   "caption": "It is funny, everybody watches the ball. Watch Ballack instead.",
-   "basis": "opinion"
-  },
-  {
    "id": "l179",
-   "voice": "second",
-   "start": 929.27,
-   "end": 933.67,
-   "text": "Man United are happy to sit and wait. It takes patience to break that down.",
-   "caption": "Man United are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 923.01,
+   "end": 926.14,
+   "text": "Tevez knocks it past Ashley Cole, and it is a race.",
+   "caption": "Tevez knocks it past Ashley Cole, and it is a race.",
+   "basis": "simulated"
   },
   {
    "id": "l180",
    "voice": "main",
-   "start": 935.1,
-   "end": 938.3,
-   "text": "Chelsea work it out from the left, Terry to Lampard.",
-   "caption": "Chelsea work it out from the left, Terry to Lampard.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Terry",
-   "team": "CHE"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 938.6,
-   "end": 941.85,
-   "text": "Joe Cole turns Ferdinand one way, and goes the other.",
-   "caption": "Joe Cole turns Ferdinand one way, and goes the other.",
-   "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Joe Cole",
-   "team": "CHE"
-  },
-  {
-   "id": "l182",
-   "voice": "main",
-   "start": 942.15,
-   "end": 945.06,
-   "text": "A touch from Ferdinand, and the danger is over.",
-   "caption": "A touch from Ferdinand, and the danger is over.",
+   "start": 926.44,
+   "end": 929.81,
+   "text": "Ashley Cole shows him the line, and that is a dead end.",
+   "caption": "Ashley Cole shows him the line, and that is a dead end.",
    "basis": "simulated"
   },
   {
-   "id": "l183",
+   "id": "l181",
    "voice": "second",
-   "start": 945.36,
-   "end": 950.44,
-   "text": "Look at Makelele before he gets it. Two looks over his shoulder. That is half the job.",
-   "caption": "Look at Makelele before he gets it. Two looks over his shoulder. That is half the job.",
+   "start": 930.11,
+   "end": 933.93,
+   "text": "Chelsea win it, and they are gone. That is how quickly it turns.",
+   "caption": "Chelsea win it, and they are gone. That is how quickly it turns.",
    "basis": "opinion"
+  },
+  {
+   "id": "l182",
+   "voice": "second",
+   "start": 936.85,
+   "end": 940.5,
+   "text": "Lampard is still running. I do not know where he gets it from.",
+   "caption": "Lampard is still running. I do not know where he gets it from.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l183",
+   "voice": "main",
+   "start": 943.43,
+   "end": 946.74,
+   "text": "Chelsea have won the second ball. It is Ballack's now.",
+   "caption": "Chelsea have won the second ball. It is Ballack's now.",
+   "basis": "simulated"
   },
   {
    "id": "l184",
    "voice": "main",
-   "start": 952.31,
-   "end": 956.12,
-   "text": "Ronaldo lets it run across him. Now he can see the whole pitch.",
-   "caption": "Ronaldo lets it run across him. Now he can see the whole pitch.",
-   "basis": "simulated"
+   "start": 947.04,
+   "end": 950.46,
+   "text": "Evra clears it into the stand. Nobody in his team minds.",
+   "caption": "Evra clears it into the stand. Nobody in his team minds.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Evra",
+   "team": "MUN"
   },
   {
    "id": "l185",
-   "voice": "main",
-   "start": 956.42,
-   "end": 959.39,
-   "text": "Tevez comes across, and takes Carvalho with him.",
-   "caption": "Tevez comes across, and takes Carvalho with him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l186",
-   "voice": "main",
-   "start": 959.69,
-   "end": 962.71,
-   "text": "Rooney lets it run too far, and Carvalho mops up.",
-   "caption": "Rooney lets it run too far, and Carvalho mops up.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l187",
    "voice": "second",
-   "start": 963.01,
-   "end": 967.53,
-   "text": "Van der Sar is talking all the time. A good goalkeeper sees everything first.",
-   "caption": "Van der Sar is talking all the time. A good goalkeeper sees everything first.",
+   "start": 950.76,
+   "end": 956.19,
+   "text": "Hargreaves is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "caption": "Hargreaves is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
    "basis": "opinion"
   },
   {
-   "id": "l188",
+   "id": "l186",
+   "voice": "second",
+   "start": 958.85,
+   "end": 963.13,
+   "text": "Lampard covers for everybody. When one man steps out, he fills the hole.",
+   "caption": "Lampard covers for everybody. When one man steps out, he fills the hole.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l187",
    "voice": "main",
    "start": 968.75,
    "end": 974.27,
@@ -2564,16 +2690,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l189",
+   "id": "l188",
    "voice": "second",
-   "start": 977.94,
-   "end": 980.28,
-   "text": "Joe Cole just needs one to drop for him.",
-   "caption": "Joe Cole just needs one to drop for him.",
+   "start": 978.4,
+   "end": 982.97,
+   "text": "Makelele has a small job tonight. Follow Hargreaves. That is all. Good luck.",
+   "caption": "Makelele has a small job tonight. Follow Hargreaves. That is all. Good luck.",
    "basis": "opinion"
   },
   {
-   "id": "l190",
+   "id": "l189",
    "voice": "main",
    "start": 985.66,
    "end": 988.4,
@@ -2582,7 +2708,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l191",
+   "id": "l190",
    "voice": "main",
    "start": 988.75,
    "end": 991.94,
@@ -2591,7 +2717,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l192",
+   "id": "l191",
    "voice": "second",
    "start": 992.29,
    "end": 996.18,
@@ -2600,55 +2726,61 @@
    "basis": "opinion"
   },
   {
-   "id": "l193",
-   "voice": "second",
-   "start": 1000.88,
-   "end": 1006.36,
-   "text": "If Malouda and Joe Cole stay close, they are dangerous. If they stay apart, they are lonely.",
-   "caption": "If Malouda and Joe Cole stay close, they are dangerous. If they stay apart, they are lonely.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l194",
-   "voice": "second",
-   "start": 1009.45,
-   "end": 1013.51,
-   "text": "Malouda is not getting much service. He may have to come and find it.",
-   "caption": "Malouda is not getting much service. He may have to come and find it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l195",
+   "id": "l192",
    "voice": "main",
-   "start": 1015.58,
-   "end": 1018.2,
-   "text": "Cech with a short one, and Terry has time.",
-   "caption": "Cech with a short one, and Terry has time.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Cech",
-   "team": "CHE"
-  },
-  {
-   "id": "l196",
-   "voice": "main",
-   "start": 1018.5,
-   "end": 1020.96,
-   "text": "Makelele shifts it onto his other side.",
-   "caption": "Makelele shifts it onto his other side.",
+   "start": 998.82,
+   "end": 1002.46,
+   "text": "Makelele and Ronaldo both go, and Ronaldo comes out with it.",
+   "caption": "Makelele and Ronaldo both go, and Ronaldo comes out with it.",
    "basis": "simulated"
   },
   {
-   "id": "l197",
+   "id": "l193",
    "voice": "main",
-   "start": 1021.26,
-   "end": 1023.32,
-   "text": "But Brown reads it and steps in.",
-   "caption": "But Brown reads it and steps in.",
+   "start": 1002.76,
+   "end": 1005.33,
+   "text": "Scholes clips it up to the head of Tevez.",
+   "caption": "Scholes clips it up to the head of Tevez.",
    "basis": "simulated",
-   "skill": "interception",
-   "player": "Brown",
+   "skill": "chip_pass",
+   "player": "Scholes",
    "team": "MUN"
+  },
+  {
+   "id": "l194",
+   "voice": "main",
+   "start": 1005.63,
+   "end": 1008.03,
+   "text": "He wanted Tevez, he found Ashley Cole.",
+   "caption": "He wanted Tevez, he found Ashley Cole.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l195",
+   "voice": "second",
+   "start": 1008.33,
+   "end": 1012.9,
+   "text": "Scholes has a picture in his head, and he is waiting for the others to see it.",
+   "caption": "Scholes has a picture in his head, and he is waiting for the others to see it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l196",
+   "voice": "second",
+   "start": 1014.99,
+   "end": 1017.79,
+   "text": "Rooney is on his own up there. He looks lonely.",
+   "caption": "Rooney is on his own up there. He looks lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l197",
+   "voice": "second",
+   "start": 1019.5,
+   "end": 1023.27,
+   "text": "The space is on the far side. Chelsea have not looked there yet.",
+   "caption": "The space is on the far side. Chelsea have not looked there yet.",
+   "basis": "opinion"
   },
   {
    "id": "l198",
@@ -2671,71 +2803,68 @@
   {
    "id": "l200",
    "voice": "main",
-   "start": 1034.04,
-   "end": 1037.52,
-   "text": "Evra strokes it across to Brown, who has nobody near him.",
-   "caption": "Evra strokes it across to Brown, who has nobody near him.",
-   "basis": "simulated"
+   "start": 1033.09,
+   "end": 1035.83,
+   "text": "Malouda comes short, lays it off to Lampard.",
+   "caption": "Malouda comes short, lays it off to Lampard.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Malouda",
+   "team": "CHE"
   },
   {
    "id": "l201",
    "voice": "main",
-   "start": 1037.82,
-   "end": 1039.82,
-   "text": "Carrick drives forward with it.",
-   "caption": "Carrick drives forward with it.",
+   "start": 1036.13,
+   "end": 1038.81,
+   "text": "Ronaldo reads the pass before it is played.",
+   "caption": "Ronaldo reads the pass before it is played.",
    "basis": "simulated"
   },
   {
    "id": "l202",
-   "voice": "main",
-   "start": 1040.12,
-   "end": 1043.32,
-   "text": "Makelele arrives like a train, and he gets the ball.",
-   "caption": "Makelele arrives like a train, and he gets the ball.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Makelele",
-   "team": "CHE"
+   "voice": "second",
+   "start": 1039.11,
+   "end": 1043.23,
+   "text": "Vidic would rather be anywhere else than one against one with Joe Cole.",
+   "caption": "Vidic would rather be anywhere else than one against one with Joe Cole.",
+   "basis": "opinion"
   },
   {
    "id": "l203",
    "voice": "second",
-   "start": 1043.62,
-   "end": 1047.67,
-   "text": "In the seat of Avram Grant, I would be quite pleased with that shape.",
-   "caption": "In the seat of Avram Grant, I would be quite pleased with that shape.",
+   "start": 1045.94,
+   "end": 1049.88,
+   "text": "Man United go left, right, left, like a man looking for his keys.",
+   "caption": "Man United go left, right, left, like a man looking for his keys.",
    "basis": "opinion"
   },
   {
    "id": "l204",
-   "voice": "main",
-   "start": 1049.53,
-   "end": 1052.5,
-   "text": "A long throw from Cech, and Lampard is on to it.",
-   "caption": "A long throw from Cech, and Lampard is on to it.",
-   "basis": "simulated",
-   "skill": "gk_throw",
-   "player": "Cech",
-   "team": "CHE"
+   "voice": "second",
+   "start": 1051.5,
+   "end": 1054.7,
+   "text": "Carrick has been the quickest thinker out there so far.",
+   "caption": "Carrick has been the quickest thinker out there so far.",
+   "basis": "opinion"
   },
   {
    "id": "l205",
    "voice": "main",
-   "start": 1052.8,
-   "end": 1055.03,
-   "text": "He wanted Joe Cole, he found Vidic.",
-   "caption": "He wanted Joe Cole, he found Vidic.",
+   "start": 1055.0,
+   "end": 1058.02,
+   "text": "Man United start again from the back, with Brown.",
+   "caption": "Man United start again from the back, with Brown.",
    "basis": "simulated"
   },
   {
    "id": "l206",
-   "voice": "second",
-   "start": 1055.33,
-   "end": 1060.81,
-   "text": "There is so much happening away from the ball. Joe Cole has just run forty metres for nothing.",
-   "caption": "There is so much happening away from the ball. Joe Cole has just run forty metres for nothing.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1058.32,
+   "end": 1061.46,
+   "text": "Man United want it too quickly, and it comes apart.",
+   "caption": "Man United want it too quickly, and it comes apart.",
+   "basis": "simulated"
   },
   {
    "id": "l207",
@@ -2758,10 +2887,10 @@
   {
    "id": "l209",
    "voice": "second",
-   "start": 1073.27,
-   "end": 1078.01,
-   "text": "Look how early Scholes turns his head. He has the picture before he has the ball.",
-   "caption": "Look how early Scholes turns his head. He has the picture before he has the ball.",
+   "start": 1073.59,
+   "end": 1077.82,
+   "text": "Joe Cole and Malouda are too close together. One man can mark them both.",
+   "caption": "Joe Cole and Malouda are too close together. One man can mark them both.",
    "basis": "opinion"
   },
   {
@@ -2776,8 +2905,8 @@
   {
    "id": "l211",
    "voice": "main",
-   "start": 1086.49,
-   "end": 1090.02,
+   "start": 1086.74,
+   "end": 1090.28,
    "text": "A change for Man United. On comes Giggs. Off goes Scholes.",
    "caption": "A change for Man United. On comes Giggs. Off goes Scholes.",
    "basis": "sourced"
@@ -2785,82 +2914,76 @@
   {
    "id": "l212",
    "voice": "main",
-   "start": 1092.5,
-   "end": 1095.92,
-   "text": "Van der Sar sweeps it up with his feet, and finds Vidic.",
-   "caption": "Van der Sar sweeps it up with his feet, and finds Vidic.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Van der Sar",
-   "team": "MUN"
+   "start": 1093.21,
+   "end": 1095.72,
+   "text": "Ballack, and he waves everybody forward.",
+   "caption": "Ballack, and he waves everybody forward.",
+   "basis": "simulated"
   },
   {
    "id": "l213",
    "voice": "main",
-   "start": 1096.22,
-   "end": 1099.64,
-   "text": "Three passes, four passes, and Man United are moving up.",
-   "caption": "Three passes, four passes, and Man United are moving up.",
+   "start": 1096.02,
+   "end": 1099.27,
+   "text": "It fizzles out, and Chelsea have to come back for it.",
+   "caption": "It fizzles out, and Chelsea have to come back for it.",
    "basis": "simulated"
   },
   {
    "id": "l214",
-   "voice": "main",
-   "start": 1099.94,
-   "end": 1102.68,
-   "text": "Essien wins the header, and he wins it well.",
-   "caption": "Essien wins the header, and he wins it well.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Essien",
-   "team": "CHE"
+   "voice": "second",
+   "start": 1099.57,
+   "end": 1103.97,
+   "text": "Giggs wins it, gives it, and goes to win it again. That is his whole job.",
+   "caption": "Giggs wins it, gives it, and goes to win it again. That is his whole job.",
+   "basis": "opinion"
   },
   {
    "id": "l215",
    "voice": "second",
-   "start": 1105.21,
-   "end": 1107.21,
-   "text": "Makelele has hardly wasted a ball.",
-   "caption": "Makelele has hardly wasted a ball.",
+   "start": 1105.48,
+   "end": 1109.42,
+   "text": "You do not envy Michel. Every decision, half the ground disagrees.",
+   "caption": "You do not envy Michel. Every decision, half the ground disagrees.",
    "basis": "opinion"
   },
   {
    "id": "l216",
-   "voice": "second",
-   "start": 1110.19,
-   "end": 1113.22,
-   "text": "Essien against Tevez is a proper old-fashioned duel.",
-   "caption": "Essien against Tevez is a proper old-fashioned duel.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1111.91,
+   "end": 1114.13,
+   "text": "A simple ball from Evra into Giggs.",
+   "caption": "A simple ball from Evra into Giggs.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Evra",
+   "team": "MUN"
   },
   {
    "id": "l217",
    "voice": "main",
-   "start": 1115.14,
-   "end": 1119.13,
-   "text": "Chelsea squeeze up, and Ashley Cole wins it near the halfway line.",
-   "caption": "Chelsea squeeze up, and Ashley Cole wins it near the halfway line.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Ashley Cole",
-   "team": "CHE"
+   "start": 1114.43,
+   "end": 1117.12,
+   "text": "Tevez is on his toes, waiting for this one.",
+   "caption": "Tevez is on his toes, waiting for this one.",
+   "basis": "simulated"
   },
   {
    "id": "l218",
    "voice": "main",
-   "start": 1119.43,
-   "end": 1121.32,
-   "text": "Ronaldo, toe first, and away.",
-   "caption": "Ronaldo, toe first, and away.",
+   "start": 1117.42,
+   "end": 1120.78,
+   "text": "Ashley Cole throws himself across, and the ball is his.",
+   "caption": "Ashley Cole throws himself across, and the ball is his.",
    "basis": "simulated"
   },
   {
    "id": "l219",
    "voice": "second",
-   "start": 1121.62,
-   "end": 1125.39,
-   "text": "The space is on the far side. Chelsea have not looked there yet.",
-   "caption": "The space is on the far side. Chelsea have not looked there yet.",
+   "start": 1121.08,
+   "end": 1124.05,
+   "text": "Brown has a lovely left foot, or a very lucky one.",
+   "caption": "Brown has a lovely left foot, or a very lucky one.",
    "basis": "opinion"
   },
   {
@@ -2893,44 +3016,35 @@
   {
    "id": "l223",
    "voice": "main",
-   "start": 1144.96,
-   "end": 1148.39,
-   "text": "Carrick snaps into Makelele, and comes up with the ball.",
-   "caption": "Carrick snaps into Makelele, and comes up with the ball.",
+   "start": 1145.03,
+   "end": 1147.94,
+   "text": "Carvalho swaps it with Essien, and looks again.",
+   "caption": "Carvalho swaps it with Essien, and looks again.",
    "basis": "simulated"
   },
   {
    "id": "l224",
    "voice": "main",
-   "start": 1148.69,
-   "end": 1151.31,
-   "text": "Tevez tries to turn Terry. He nearly does.",
-   "caption": "Tevez tries to turn Terry. He nearly does.",
+   "start": 1148.24,
+   "end": 1151.83,
+   "text": "Ballack takes it on the run, and does not break his stride.",
+   "caption": "Ballack takes it on the run, and does not break his stride.",
    "basis": "simulated"
   },
   {
    "id": "l225",
    "voice": "main",
-   "start": 1151.61,
-   "end": 1154.41,
-   "text": "Makelele saw that coming from a long way off.",
-   "caption": "Makelele saw that coming from a long way off.",
+   "start": 1152.13,
+   "end": 1155.38,
+   "text": "Man United have it now, and Giggs is asking for calm.",
+   "caption": "Man United have it now, and Giggs is asking for calm.",
    "basis": "simulated",
-   "skill": "interception",
-   "player": "Makelele",
-   "team": "CHE"
+   "skill": "point_and_call",
+   "player": "Giggs",
+   "team": "MUN"
   },
   {
    "id": "l226",
-   "voice": "second",
-   "start": 1154.71,
-   "end": 1158.36,
-   "text": "Ronaldo is the metronome. Take him away, and the music stops.",
-   "caption": "Ronaldo is the metronome. Take him away, and the music stops.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l227",
    "voice": "main",
    "start": 1162.12,
    "end": 1167.81,
@@ -2940,90 +3054,102 @@
    "law": "penalty_keeper_side"
   },
   {
-   "id": "l228",
+   "id": "l227",
    "voice": "main",
-   "start": 1168.79,
-   "end": 1171.65,
+   "start": 1169.6,
+   "end": 1172.46,
    "text": "Chelsea make a change. Kalou replaces Malouda.",
    "caption": "Chelsea make a change. Kalou replaces Malouda.",
    "basis": "sourced"
   },
   {
+   "id": "l228",
+   "voice": "main",
+   "start": 1176.29,
+   "end": 1180.45,
+   "text": "Carrick with his back to play. He turns, and he is away from Ballack.",
+   "caption": "Carrick with his back to play. He turns, and he is away from Ballack.",
+   "basis": "simulated",
+   "skill": "half_turn",
+   "player": "Ballack",
+   "team": "CHE"
+  },
+  {
    "id": "l229",
-   "voice": "second",
-   "start": 1174.7,
-   "end": 1177.61,
-   "text": "Joe Cole does his best work before the ball comes.",
-   "caption": "Joe Cole does his best work before the ball comes.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1180.75,
+   "end": 1183.2,
+   "text": "Nothing there for Man United this time.",
+   "caption": "Nothing there for Man United this time.",
+   "basis": "simulated"
   },
   {
    "id": "l230",
-   "voice": "main",
-   "start": 1180.63,
-   "end": 1183.83,
-   "text": "Kalou goes outside, then inside, then outside again.",
-   "caption": "Kalou goes outside, then inside, then outside again.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1183.5,
+   "end": 1187.39,
+   "text": "Man United have three men round the ball and nobody in front of it.",
+   "caption": "Man United have three men round the ball and nobody in front of it.",
+   "basis": "opinion"
   },
   {
    "id": "l231",
-   "voice": "main",
-   "start": 1184.13,
-   "end": 1187.15,
-   "text": "It is a yard behind Joe Cole, and he has to stop.",
-   "caption": "It is a yard behind Joe Cole, and he has to stop.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1189.01,
+   "end": 1192.89,
+   "text": "Drogba has tried the outside. I think he will try the inside next.",
+   "caption": "Drogba has tried the outside. I think he will try the inside next.",
+   "basis": "opinion"
   },
   {
    "id": "l232",
-   "voice": "second",
-   "start": 1187.45,
-   "end": 1191.39,
-   "text": "Kalou is asking questions. Ferdinand does not have all the answers.",
-   "caption": "Kalou is asking questions. Ferdinand does not have all the answers.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1195.08,
+   "end": 1197.88,
+   "text": "Essien gives it, gets it, and gives it again.",
+   "caption": "Essien gives it, gets it, and gives it again.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Essien",
+   "team": "CHE"
   },
   {
    "id": "l233",
    "voice": "main",
-   "start": 1193.81,
-   "end": 1197.24,
-   "text": "Man United have pulled everybody back, and Evra mops up.",
-   "caption": "Man United have pulled everybody back, and Evra mops up.",
-   "basis": "simulated"
+   "start": 1198.18,
+   "end": 1200.63,
+   "text": "Joe Cole waits for Lampard to catch up.",
+   "caption": "Joe Cole waits for Lampard to catch up.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Joe Cole",
+   "team": "CHE"
   },
   {
    "id": "l234",
    "voice": "main",
-   "start": 1197.54,
-   "end": 1201.47,
-   "text": "Tevez goes both ways with his body, and Ashley Cole has to guess.",
-   "caption": "Tevez goes both ways with his body, and Ashley Cole has to guess.",
-   "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Tevez",
-   "team": "MUN"
+   "start": 1200.93,
+   "end": 1203.62,
+   "text": "A touch from Brown, and the danger is over.",
+   "caption": "A touch from Brown, and the danger is over.",
+   "basis": "simulated"
   },
   {
    "id": "l235",
-   "voice": "main",
-   "start": 1201.77,
-   "end": 1204.79,
-   "text": "Chelsea double up, and Tevez has to give it back.",
-   "caption": "Chelsea double up, and Tevez has to give it back.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Tevez",
-   "team": "MUN"
+   "voice": "second",
+   "start": 1203.92,
+   "end": 1207.34,
+   "text": "Essien has started passing it forward. That is confidence.",
+   "caption": "Essien has started passing it forward. That is confidence.",
+   "basis": "opinion"
   },
   {
    "id": "l236",
    "voice": "second",
-   "start": 1207.38,
-   "end": 1212.86,
-   "text": "Chelsea are passing it well, but they are passing it in front of Man United, not behind them.",
-   "caption": "Chelsea are passing it well, but they are passing it in front of Man United, not behind them.",
+   "start": 1209.99,
+   "end": 1214.9,
+   "text": "They are going to have to go round Chelsea, because they are not going through them.",
+   "caption": "They are going to have to go round Chelsea, because they are not going through them.",
    "basis": "opinion"
   },
   {
@@ -3064,33 +3190,33 @@
   },
   {
    "id": "l241",
-   "voice": "main",
-   "start": 1239.18,
-   "end": 1243.17,
-   "text": "Rooney is chasing shadows. Ashley Cole, Essien, Ashley Cole again.",
-   "caption": "Rooney is chasing shadows. Ashley Cole, Essien, Ashley Cole again.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1238.12,
+   "end": 1242.4,
+   "text": "When Man United lose it, count how many run back. That is the real test.",
+   "caption": "When Man United lose it, count how many run back. That is the real test.",
+   "basis": "opinion"
   },
   {
    "id": "l242",
    "voice": "main",
-   "start": 1243.47,
-   "end": 1247.57,
-   "text": "Kalou takes a kick on the ankle, stays up, and plays it to Makelele.",
-   "caption": "Kalou takes a kick on the ankle, stays up, and plays it to Makelele.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Kalou",
-   "team": "CHE"
+   "start": 1242.7,
+   "end": 1246.41,
+   "text": "Carrick comes between the two centre backs to start this one.",
+   "caption": "Carrick comes between the two centre backs to start this one.",
+   "basis": "simulated"
   },
   {
    "id": "l243",
    "voice": "main",
-   "start": 1247.87,
-   "end": 1249.53,
-   "text": "Anelka runs out of grass.",
-   "caption": "Anelka runs out of grass.",
-   "basis": "simulated"
+   "start": 1246.71,
+   "end": 1249.45,
+   "text": "Terry puts it out for a throw. Safety first.",
+   "caption": "Terry puts it out for a throw. Safety first.",
+   "basis": "simulated",
+   "skill": "throw_in",
+   "player": "Terry",
+   "team": "CHE"
   },
   {
    "id": "l244",
@@ -3104,32 +3230,23 @@
   {
    "id": "l245",
    "voice": "second",
-   "start": 1258.25,
-   "end": 1260.36,
-   "text": "Man United have found a rhythm here.",
-   "caption": "Man United have found a rhythm here.",
+   "start": 1259.43,
+   "end": 1263.54,
+   "text": "Cech is talking all the time. A good goalkeeper sees everything first.",
+   "caption": "Cech is talking all the time. A good goalkeeper sees everything first.",
    "basis": "opinion"
   },
   {
    "id": "l246",
-   "voice": "main",
-   "start": 1260.66,
-   "end": 1264.31,
-   "text": "Van der Sar takes a touch with his feet and picks out Brown.",
-   "caption": "Van der Sar takes a touch with his feet and picks out Brown.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 1265.56,
+   "end": 1269.33,
+   "text": "Man United have left one side open, and I am not sure they know.",
+   "caption": "Man United have left one side open, and I am not sure they know.",
+   "basis": "opinion"
   },
   {
    "id": "l247",
-   "voice": "main",
-   "start": 1264.61,
-   "end": 1268.99,
-   "text": "Tevez is on his own in there, and three Chelsea shirts come away with it.",
-   "caption": "Tevez is on his own in there, and three Chelsea shirts come away with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l248",
    "voice": "main",
    "start": 1272.12,
    "end": 1277.58,
@@ -3138,16 +3255,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l249",
+   "id": "l248",
    "voice": "second",
-   "start": 1280.79,
-   "end": 1284.5,
-   "text": "Makelele is still running. I do not know where he gets it from.",
-   "caption": "Makelele is still running. I do not know where he gets it from.",
+   "start": 1280.87,
+   "end": 1285.38,
+   "text": "When Ballack has it, everybody else starts to run. That tells you something.",
+   "caption": "When Ballack has it, everybody else starts to run. That tells you something.",
    "basis": "opinion"
   },
   {
-   "id": "l250",
+   "id": "l249",
    "voice": "main",
    "start": 1287.61,
    "end": 1291.77,
@@ -3156,7 +3273,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l251",
+   "id": "l250",
    "voice": "main",
    "start": 1292.12,
    "end": 1296.79,
@@ -3165,7 +3282,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l252",
+   "id": "l251",
    "voice": "second",
    "start": 1297.14,
    "end": 1303.19,
@@ -3174,927 +3291,973 @@
    "basis": "opinion"
   },
   {
-   "id": "l253",
+   "id": "l252",
    "voice": "main",
-   "start": 1305.13,
-   "end": 1309.18,
-   "text": "Fifteen minutes gone, fifteen to come. Chelsea one, Man United one.",
-   "caption": "Fifteen minutes gone, fifteen to come. Chelsea one, Man United one.",
+   "start": 1304.59,
+   "end": 1308.23,
+   "text": "They turn round without a rest. Chelsea one, Man United one.",
+   "caption": "They turn round without a rest. Chelsea one, Man United one.",
    "basis": "sourced"
   },
   {
+   "id": "l253",
+   "voice": "main",
+   "start": 1311.47,
+   "end": 1314.04,
+   "text": "Ballack comes all the way back to get it.",
+   "caption": "Ballack comes all the way back to get it.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Ballack",
+   "team": "CHE"
+  },
+  {
    "id": "l254",
-   "voice": "second",
-   "start": 1312.69,
-   "end": 1316.92,
-   "text": "There is a battle between Lampard and Giggs, and nobody else is invited.",
-   "caption": "There is a battle between Lampard and Giggs, and nobody else is invited.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1314.34,
+   "end": 1317.59,
+   "text": "Kalou pulls out to the left, and Brown has to follow.",
+   "caption": "Kalou pulls out to the left, and Brown has to follow.",
+   "basis": "simulated"
   },
   {
    "id": "l255",
-   "voice": "second",
-   "start": 1318.68,
-   "end": 1322.4,
-   "text": "Lampard is pointing where he wants it. He is the boss in there.",
-   "caption": "Lampard is pointing where he wants it. He is the boss in there.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1317.89,
+   "end": 1321.54,
+   "text": "Brown takes no chances, and it goes back where it came from.",
+   "caption": "Brown takes no chances, and it goes back where it came from.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Brown",
+   "team": "MUN"
   },
   {
    "id": "l256",
    "voice": "main",
-   "start": 1324.66,
-   "end": 1326.71,
-   "text": "Essien heads it down to Ballack.",
-   "caption": "Essien heads it down to Ballack.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Essien",
-   "team": "CHE"
+   "start": 1323.21,
+   "end": 1326.74,
+   "text": "Brown strokes it across to Vidic, who has nobody near him.",
+   "caption": "Brown strokes it across to Vidic, who has nobody near him.",
+   "basis": "simulated"
   },
   {
    "id": "l257",
    "voice": "main",
-   "start": 1327.01,
-   "end": 1330.04,
-   "text": "Vidic throws himself across, and the ball is his.",
-   "caption": "Vidic throws himself across, and the ball is his.",
-   "basis": "simulated"
+   "start": 1327.04,
+   "end": 1329.84,
+   "text": "Ronaldo disguises it, and slides it to Tevez.",
+   "caption": "Ronaldo disguises it, and slides it to Tevez.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Ronaldo",
+   "team": "MUN"
   },
   {
    "id": "l258",
-   "voice": "second",
-   "start": 1330.34,
-   "end": 1334.16,
-   "text": "Look at the shape of Man United. Two lines, very close together.",
-   "caption": "Look at the shape of Man United. Two lines, very close together.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1330.14,
+   "end": 1332.82,
+   "text": "Terry wins the header, and he wins it well.",
+   "caption": "Terry wins the header, and he wins it well.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Terry",
+   "team": "CHE"
   },
   {
    "id": "l259",
    "voice": "second",
-   "start": 1335.84,
-   "end": 1340.3,
-   "text": "Michel has been busy with his pocket. Everybody knows where the line is now.",
-   "caption": "Michel has been busy with his pocket. Everybody knows where the line is now.",
+   "start": 1333.12,
+   "end": 1337.47,
+   "text": "Man United are waiting for the perfect chance. There is no perfect chance.",
+   "caption": "Man United are waiting for the perfect chance. There is no perfect chance.",
    "basis": "opinion"
   },
   {
    "id": "l260",
-   "voice": "second",
-   "start": 1342.88,
-   "end": 1347.33,
-   "text": "I like how Hargreaves always knows where he is going before the ball arrives.",
-   "caption": "I like how Hargreaves always knows where he is going before the ball arrives.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1340.06,
+   "end": 1343.82,
+   "text": "Makelele is running beyond Kalou, and nobody has told Ronaldo.",
+   "caption": "Makelele is running beyond Kalou, and nobody has told Ronaldo.",
+   "basis": "simulated"
   },
   {
    "id": "l261",
    "voice": "main",
-   "start": 1347.63,
-   "end": 1351.74,
-   "text": "Hargreaves and Lampard, shoulder to shoulder, and Hargreaves has it.",
-   "caption": "Hargreaves and Lampard, shoulder to shoulder, and Hargreaves has it.",
-   "basis": "simulated",
-   "skill": "shield",
-   "player": "Lampard",
-   "team": "CHE"
+   "start": 1344.12,
+   "end": 1346.97,
+   "text": "A brave header from Vidic, in among the boots.",
+   "caption": "A brave header from Vidic, in among the boots.",
+   "basis": "simulated"
   },
   {
    "id": "l262",
-   "voice": "main",
-   "start": 1352.04,
-   "end": 1354.21,
-   "text": "Carvalho nudges it back to safety.",
-   "caption": "Carvalho nudges it back to safety.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Carvalho",
-   "team": "CHE"
+   "voice": "second",
+   "start": 1347.27,
+   "end": 1351.33,
+   "text": "Simple football is the hardest football. Makelele makes it look easy.",
+   "caption": "Simple football is the hardest football. Makelele makes it look easy.",
+   "basis": "opinion"
   },
   {
    "id": "l263",
    "voice": "main",
-   "start": 1356.6,
-   "end": 1359.22,
-   "text": "Cech bowls it out to Carvalho, on the run.",
-   "caption": "Cech bowls it out to Carvalho, on the run.",
-   "basis": "simulated"
+   "start": 1352.76,
+   "end": 1355.78,
+   "text": "Up in the air, and Hargreaves gets above Ballack.",
+   "caption": "Up in the air, and Hargreaves gets above Ballack.",
+   "basis": "simulated",
+   "skill": "header"
   },
   {
    "id": "l264",
    "voice": "main",
-   "start": 1359.52,
-   "end": 1362.94,
-   "text": "Chelsea have it in the last third, and Kalou is calling.",
-   "caption": "Chelsea have it in the last third, and Kalou is calling.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Kalou",
-   "team": "CHE"
+   "start": 1356.08,
+   "end": 1358.65,
+   "text": "Hargreaves shifts it onto his other side.",
+   "caption": "Hargreaves shifts it onto his other side.",
+   "basis": "simulated"
   },
   {
    "id": "l265",
    "voice": "main",
-   "start": 1363.24,
-   "end": 1365.87,
-   "text": "He runs into a crowd of Man United shirts.",
-   "caption": "He runs into a crowd of Man United shirts.",
+   "start": 1358.95,
+   "end": 1362.77,
+   "text": "Lovely football from Man United, with nothing at the end of it.",
+   "caption": "Lovely football from Man United, with nothing at the end of it.",
    "basis": "simulated"
   },
   {
    "id": "l266",
+   "voice": "second",
+   "start": 1363.07,
+   "end": 1366.26,
+   "text": "Ashley Cole has got two jobs there, and only two legs.",
+   "caption": "Ashley Cole has got two jobs there, and only two legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l267",
    "voice": "main",
-   "start": 1370.03,
-   "end": 1373.34,
+   "start": 1369.08,
+   "end": 1372.39,
    "text": "The referee has seen enough. Vidic gets a yellow card.",
    "caption": "The referee has seen enough. Vidic gets a yellow card.",
    "basis": "sourced"
   },
   {
-   "id": "l267",
-   "voice": "second",
-   "start": 1377.96,
-   "end": 1381.45,
-   "text": "Essien is giving Nani two metres. I would not give him one.",
-   "caption": "Essien is giving Nani two metres. I would not give him one.",
-   "basis": "opinion"
-  },
-  {
    "id": "l268",
-   "voice": "second",
-   "start": 1384.36,
-   "end": 1386.25,
-   "text": "Chelsea do not mind this at all.",
-   "caption": "Chelsea do not mind this at all.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1374.56,
+   "end": 1377.25,
+   "text": "Quick feet from Kalou, he skips past Giggs.",
+   "caption": "Quick feet from Kalou, he skips past Giggs.",
+   "basis": "simulated"
   },
   {
    "id": "l269",
    "voice": "main",
-   "start": 1389.83,
-   "end": 1392.74,
-   "text": "It has started to rain, and it is raining hard.",
-   "caption": "It has started to rain, and it is raining hard.",
-   "basis": "sourced"
+   "start": 1377.55,
+   "end": 1380.4,
+   "text": "Evra gets a head to it, and it drops to Giggs.",
+   "caption": "Evra gets a head to it, and it drops to Giggs.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Evra",
+   "team": "MUN"
   },
   {
    "id": "l270",
    "voice": "second",
-   "start": 1396.97,
-   "end": 1401.88,
-   "text": "Essien does not dive in. He stands up and makes Nani think. That is good defending.",
-   "caption": "Essien does not dive in. He stands up and makes Nani think. That is good defending.",
+   "start": 1380.7,
+   "end": 1384.47,
+   "text": "Avram Grant has one pair of eyes, and eleven men to worry about.",
+   "caption": "Avram Grant has one pair of eyes, and eleven men to worry about.",
    "basis": "opinion"
   },
   {
    "id": "l271",
    "voice": "main",
-   "start": 1402.18,
-   "end": 1406.0,
-   "text": "Giggs puts his foot on the ball. Everybody else takes a breath.",
-   "caption": "Giggs puts his foot on the ball. Everybody else takes a breath.",
-   "basis": "simulated"
+   "start": 1388.88,
+   "end": 1391.79,
+   "text": "It has started to rain, and it is raining hard.",
+   "caption": "It has started to rain, and it is raining hard.",
+   "basis": "sourced"
   },
   {
    "id": "l272",
    "voice": "main",
-   "start": 1406.3,
-   "end": 1407.96,
-   "text": "Lampard picks his pocket.",
-   "caption": "Lampard picks his pocket.",
+   "start": 1395.1,
+   "end": 1397.21,
+   "text": "Nani holds it up, waits for help.",
+   "caption": "Nani holds it up, waits for help.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Lampard",
-   "team": "CHE"
+   "skill": "shield",
+   "player": "Nani",
+   "team": "MUN"
   },
   {
    "id": "l273",
-   "voice": "second",
-   "start": 1409.32,
-   "end": 1413.32,
-   "text": "There goes Drogba again. If you pay for a ticket, you pay for that.",
-   "caption": "There goes Drogba again. If you pay for a ticket, you pay for that.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1397.51,
+   "end": 1399.69,
+   "text": "Essien hooks it away, off balance.",
+   "caption": "Essien hooks it away, off balance.",
+   "basis": "simulated"
   },
   {
    "id": "l274",
    "voice": "second",
-   "start": 1415.15,
-   "end": 1419.38,
-   "text": "Ferdinand would rather be anywhere else than one against one with Drogba.",
-   "caption": "Ferdinand would rather be anywhere else than one against one with Drogba.",
+   "start": 1399.99,
+   "end": 1404.27,
+   "text": "Van der Sar is a long way off his line. I hope he knows what he is doing.",
+   "caption": "Van der Sar is a long way off his line. I hope he knows what he is doing.",
    "basis": "opinion"
   },
   {
    "id": "l275",
-   "voice": "second",
-   "start": 1421.12,
-   "end": 1425.4,
-   "text": "Carrick is on tiptoe, waiting to nip in. He loves that part of the game.",
-   "caption": "Carrick is on tiptoe, waiting to nip in. He loves that part of the game.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1406.87,
+   "end": 1409.43,
+   "text": "Lampard picks it up in the centre circle.",
+   "caption": "Lampard picks it up in the centre circle.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Lampard",
+   "team": "CHE"
   },
   {
    "id": "l276",
    "voice": "main",
-   "start": 1428.83,
-   "end": 1437.25,
-   "text": "There is a fight. Tevez gave the ball back to Chelsea, but he put it out by the corner flag, and now all of them are in it. Twenty men, pushing.",
-   "caption": "There is a fight. Tevez gave the ball back to Chelsea, but he put it out by the corner flag, and now all of them are in it. Twenty men, pushing.",
-   "basis": "sourced"
+   "start": 1409.73,
+   "end": 1413.61,
+   "text": "Chelsea lose it, and look how fast Man United get men around it.",
+   "caption": "Chelsea lose it, and look how fast Man United get men around it.",
+   "basis": "simulated"
   },
   {
    "id": "l277",
-   "voice": "main",
-   "start": 1439.19,
-   "end": 1447.44,
-   "text": "The assistant has seen something. The referee has a red card in his hand. It is Drogba! He has slapped Vidic in the face. Drogba is sent off!",
-   "caption": "The assistant has seen something. The referee has a red card in his hand. It is Drogba! He has slapped Vidic in the face. Drogba is sent off!",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 1413.91,
+   "end": 1418.77,
+   "text": "Man United are defending in one half of the pitch, and they look comfortable there.",
+   "caption": "Man United are defending in one half of the pitch, and they look comfortable there.",
+   "basis": "opinion"
   },
   {
    "id": "l278",
    "voice": "second",
-   "start": 1447.79,
-   "end": 1451.74,
-   "text": "Four minutes to go. He is one of the best penalty takers they have.",
-   "caption": "Four minutes to go. He is one of the best penalty takers they have.",
+   "start": 1420.52,
+   "end": 1424.17,
+   "text": "Carrick is the metronome. Take him away, and the music stops.",
+   "caption": "Carrick is the metronome. Take him away, and the music stops.",
    "basis": "opinion"
   },
   {
    "id": "l279",
    "voice": "main",
-   "start": 1452.7,
-   "end": 1455.04,
-   "text": "And there is a yellow card for Tevez.",
-   "caption": "And there is a yellow card for Tevez.",
+   "start": 1427.88,
+   "end": 1436.3,
+   "text": "There is a fight. Tevez gave the ball back to Chelsea, but he put it out by the corner flag, and now all of them are in it. Twenty men, pushing.",
+   "caption": "There is a fight. Tevez gave the ball back to Chelsea, but he put it out by the corner flag, and now all of them are in it. Twenty men, pushing.",
    "basis": "sourced"
   },
   {
    "id": "l280",
    "voice": "main",
-   "start": 1456.62,
-   "end": 1458.9,
-   "text": "Yellow card for Ballack, of Chelsea.",
-   "caption": "Yellow card for Ballack, of Chelsea.",
+   "start": 1437.81,
+   "end": 1446.06,
+   "text": "The assistant has seen something. The referee has a red card in his hand. It is Drogba! He has slapped Vidic in the face. Drogba is sent off!",
+   "caption": "The assistant has seen something. The referee has a red card in his hand. It is Drogba! He has slapped Vidic in the face. Drogba is sent off!",
    "basis": "sourced"
   },
   {
    "id": "l281",
    "voice": "second",
-   "start": 1461.68,
-   "end": 1465.28,
-   "text": "Leave Lampard alone for one second and he will find something.",
-   "caption": "Leave Lampard alone for one second and he will find something.",
+   "start": 1446.41,
+   "end": 1450.35,
+   "text": "Four minutes to go. He is one of the best penalty takers they have.",
+   "caption": "Four minutes to go. He is one of the best penalty takers they have.",
    "basis": "opinion"
   },
   {
    "id": "l282",
    "voice": "main",
-   "start": 1467.03,
-   "end": 1469.48,
-   "text": "Yellow, for Essien. He shakes his head.",
-   "caption": "Yellow, for Essien. He shakes his head.",
+   "start": 1452.2,
+   "end": 1454.55,
+   "text": "And there is a yellow card for Tevez.",
+   "caption": "And there is a yellow card for Tevez.",
    "basis": "sourced"
   },
   {
    "id": "l283",
    "voice": "main",
-   "start": 1473.34,
-   "end": 1476.48,
-   "text": "Nani crosses, everybody has cramp, nobody can jump!",
-   "caption": "Nani crosses, everybody has cramp, nobody can jump!",
+   "start": 1455.56,
+   "end": 1457.85,
+   "text": "Yellow card for Ballack, of Chelsea.",
+   "caption": "Yellow card for Ballack, of Chelsea.",
    "basis": "sourced"
   },
   {
    "id": "l284",
    "voice": "main",
-   "start": 1476.83,
-   "end": 1477.98,
-   "text": "Cech catches it.",
-   "caption": "Cech catches it.",
+   "start": 1466.08,
+   "end": 1468.54,
+   "text": "Yellow, for Essien. He shakes his head.",
+   "caption": "Yellow, for Essien. He shakes his head.",
    "basis": "sourced"
   },
   {
    "id": "l285",
    "voice": "main",
-   "start": 1481.27,
-   "end": 1484.13,
-   "text": "Ashley Cole, on the ball, inside his own half.",
-   "caption": "Ashley Cole, on the ball, inside his own half.",
-   "basis": "simulated"
+   "start": 1472.4,
+   "end": 1475.53,
+   "text": "Nani crosses, everybody has cramp, nobody can jump!",
+   "caption": "Nani crosses, everybody has cramp, nobody can jump!",
+   "basis": "sourced"
   },
   {
    "id": "l286",
    "voice": "main",
-   "start": 1484.43,
-   "end": 1487.68,
-   "text": "Turned away by Ferdinand, and Man United can breathe.",
-   "caption": "Turned away by Ferdinand, and Man United can breathe.",
-   "basis": "simulated"
+   "start": 1475.88,
+   "end": 1477.03,
+   "text": "Cech catches it.",
+   "caption": "Cech catches it.",
+   "basis": "sourced"
   },
   {
    "id": "l287",
-   "voice": "second",
-   "start": 1487.98,
-   "end": 1491.29,
-   "text": "Ashley Cole has a lovely left foot, or a very lucky one.",
-   "caption": "Ashley Cole has a lovely left foot, or a very lucky one.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1480.24,
+   "end": 1483.27,
+   "text": "Van der Sar with a short one, and Vidic has time.",
+   "caption": "Van der Sar with a short one, and Vidic has time.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Van der Sar",
+   "team": "MUN"
   },
   {
    "id": "l288",
-   "voice": "second",
-   "start": 1492.75,
-   "end": 1496.92,
-   "text": "Ballack is walking a thin line there. One bad step and Carrick is gone.",
-   "caption": "Ballack is walking a thin line there. One bad step and Carrick is gone.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1483.57,
+   "end": 1486.59,
+   "text": "Nani and Tevez, side by side, both asking for it.",
+   "caption": "Nani and Tevez, side by side, both asking for it.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Tevez",
+   "team": "MUN"
   },
   {
    "id": "l289",
    "voice": "main",
-   "start": 1497.22,
-   "end": 1501.21,
-   "text": "Man United on the ball. Hargreaves is the one who makes them tick.",
-   "caption": "Man United on the ball. Hargreaves is the one who makes them tick.",
+   "start": 1486.89,
+   "end": 1490.65,
+   "text": "Carvalho reads the one-two and walks through the middle of it.",
+   "caption": "Carvalho reads the one-two and walks through the middle of it.",
    "basis": "simulated"
   },
   {
    "id": "l290",
    "voice": "main",
-   "start": 1501.51,
-   "end": 1505.44,
-   "text": "Ashley Cole reads the one-two and walks through the middle of it.",
-   "caption": "Ashley Cole reads the one-two and walks through the middle of it.",
-   "basis": "simulated"
+   "start": 1493.34,
+   "end": 1497.32,
+   "text": "Cech claps his hands, wants everybody out, and gives it to Essien.",
+   "caption": "Cech claps his hands, wants everybody out, and gives it to Essien.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Cech",
+   "team": "CHE"
   },
   {
    "id": "l291",
    "voice": "main",
-   "start": 1507.13,
-   "end": 1510.26,
+   "start": 1497.62,
+   "end": 1500.93,
+   "text": "It drops to Anderson, and he puts his foot through it.",
+   "caption": "It drops to Anderson, and he puts his foot through it.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Anderson",
+   "team": "MUN"
+  },
+  {
+   "id": "l292",
+   "voice": "second",
+   "start": 1501.23,
+   "end": 1504.25,
+   "text": "I like Essien. No fuss, no hair gel, just passes.",
+   "caption": "I like Essien. No fuss, no hair gel, just passes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l293",
+   "voice": "main",
+   "start": 1506.18,
+   "end": 1509.32,
    "text": "Fresh legs for Chelsea. Belletti replaces Makelele.",
    "caption": "Fresh legs for Chelsea. Belletti replaces Makelele.",
    "basis": "sourced"
   },
   {
-   "id": "l292",
+   "id": "l294",
    "voice": "main",
-   "start": 1511.93,
-   "end": 1515.69,
+   "start": 1511.21,
+   "end": 1514.98,
    "text": "The board goes up for Man United. Anderson comes on for Brown.",
    "caption": "The board goes up for Man United. Anderson comes on for Brown.",
    "basis": "sourced"
   },
   {
-   "id": "l293",
+   "id": "l295",
    "voice": "main",
-   "start": 1517.63,
-   "end": 1523.95,
+   "start": 1517.12,
+   "end": 1523.44,
    "text": "One hundred and twenty minutes, and nothing to separate them. Chelsea one, Man United one. It is penalties.",
    "caption": "One hundred and twenty minutes, and nothing to separate them. Chelsea one, Man United one. It is penalties.",
    "basis": "sourced"
   },
   {
-   "id": "l294",
+   "id": "l296",
    "voice": "second",
-   "start": 1524.3,
-   "end": 1528.52,
+   "start": 1523.79,
+   "end": 1528.01,
    "text": "Everybody says it is a lottery. Then why do the calm ones always win it?",
    "caption": "Everybody says it is a lottery. Then why do the calm ones always win it?",
    "basis": "opinion"
   },
   {
-   "id": "l295",
+   "id": "l297",
    "voice": "main",
-   "start": 1529.67,
-   "end": 1532.3,
+   "start": 1529.16,
+   "end": 1531.79,
    "text": "Man United first. Tevez has the first one.",
    "caption": "Man United first. Tevez has the first one.",
    "basis": "sourced"
   },
   {
-   "id": "l296",
-   "voice": "main",
-   "start": 1533.9,
-   "end": 1534.99,
-   "text": "Yes! He scores!",
-   "caption": "Yes! He scores!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l297",
-   "voice": "second",
-   "start": 1535.34,
-   "end": 1539.34,
-   "text": "The goalkeeper goes one way, the ball goes the other. A good start.",
-   "caption": "The goalkeeper goes one way, the ball goes the other. A good start.",
-   "basis": "opinion"
-  },
-  {
    "id": "l298",
    "voice": "main",
-   "start": 1539.69,
-   "end": 1541.52,
-   "text": "Chelsea nil, Man United one.",
-   "caption": "Chelsea nil, Man United one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l299",
-   "voice": "main",
-   "start": 1542.67,
-   "end": 1546.77,
-   "text": "Chelsea. Ballack looks at the goalkeeper once, and then at the ball.",
-   "caption": "Chelsea. Ballack looks at the goalkeeper once, and then at the ball.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l300",
-   "voice": "main",
-   "start": 1548.37,
-   "end": 1549.01,
-   "text": "Scores!",
-   "caption": "Scores!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l301",
-   "voice": "main",
-   "start": 1549.36,
-   "end": 1550.11,
-   "text": "One each.",
-   "caption": "One each.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l302",
-   "voice": "main",
-   "start": 1551.26,
-   "end": 1554.4,
-   "text": "Man United. Now Carrick. You could hear a pin drop.",
-   "caption": "Man United. Now Carrick. You could hear a pin drop.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l303",
-   "voice": "main",
-   "start": 1556.0,
-   "end": 1557.2,
-   "text": "Goal! No mistake!",
-   "caption": "Goal! No mistake!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l304",
-   "voice": "main",
-   "start": 1557.55,
-   "end": 1559.38,
-   "text": "Chelsea one, Man United two.",
-   "caption": "Chelsea one, Man United two.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l305",
-   "voice": "main",
-   "start": 1560.53,
-   "end": 1562.87,
-   "text": "Chelsea. Belletti puts the ball down.",
-   "caption": "Chelsea. Belletti puts the ball down.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l306",
-   "voice": "main",
-   "start": 1564.47,
-   "end": 1566.31,
-   "text": "That is a very good penalty!",
-   "caption": "That is a very good penalty!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l307",
-   "voice": "second",
-   "start": 1566.66,
-   "end": 1570.54,
-   "text": "He came on for this. That was his first touch of the ball tonight.",
-   "caption": "He came on for this. That was his first touch of the ball tonight.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l308",
-   "voice": "main",
-   "start": 1570.89,
-   "end": 1571.64,
-   "text": "Two each.",
-   "caption": "Two each.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l309",
-   "voice": "main",
-   "start": 1572.79,
-   "end": 1575.42,
-   "text": "Man United. Here is Ronaldo, number seven.",
-   "caption": "Man United. Here is Ronaldo, number seven.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l310",
-   "voice": "main",
-   "start": 1577.02,
-   "end": 1578.45,
-   "text": "Saved! Cech saves it!",
-   "caption": "Saved! Cech saves it!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l311",
-   "voice": "second",
-   "start": 1578.8,
-   "end": 1584.91,
-   "text": "He stopped in his run, to see what the goalkeeper would do. The goalkeeper did nothing. He just waited.",
-   "caption": "He stopped in his run, to see what the goalkeeper would do. The goalkeeper did nothing. He just waited.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l312",
-   "voice": "main",
-   "start": 1585.26,
-   "end": 1586.01,
-   "text": "Two each.",
-   "caption": "Two each.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l313",
-   "voice": "main",
-   "start": 1587.16,
-   "end": 1588.71,
-   "text": "Chelsea. It is Lampard.",
-   "caption": "Chelsea. It is Lampard.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l314",
-   "voice": "main",
-   "start": 1590.31,
-   "end": 1591.8,
+   "start": 1533.39,
+   "end": 1534.88,
    "text": "He makes it look easy!",
    "caption": "He makes it look easy!",
    "basis": "sourced"
   },
   {
-   "id": "l315",
+   "id": "l299",
+   "voice": "second",
+   "start": 1535.23,
+   "end": 1539.23,
+   "text": "The goalkeeper goes one way, the ball goes the other. A good start.",
+   "caption": "The goalkeeper goes one way, the ball goes the other. A good start.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l300",
    "voice": "main",
-   "start": 1592.15,
-   "end": 1594.09,
-   "text": "Chelsea three, Man United two.",
-   "caption": "Chelsea three, Man United two.",
+   "start": 1539.58,
+   "end": 1541.41,
+   "text": "Chelsea nil, Man United one.",
+   "caption": "Chelsea nil, Man United one.",
    "basis": "sourced"
   },
   {
-   "id": "l316",
+   "id": "l301",
    "voice": "main",
-   "start": 1595.24,
-   "end": 1597.53,
-   "text": "Man United. Number four, Hargreaves.",
-   "caption": "Man United. Number four, Hargreaves.",
+   "start": 1542.56,
+   "end": 1545.18,
+   "text": "Chelsea. Here is Ballack, number thirteen.",
+   "caption": "Chelsea. Here is Ballack, number thirteen.",
    "basis": "sourced"
   },
   {
-   "id": "l317",
+   "id": "l302",
    "voice": "main",
-   "start": 1599.13,
-   "end": 1600.28,
-   "text": "He puts it away!",
-   "caption": "He puts it away!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l318",
-   "voice": "main",
-   "start": 1600.63,
-   "end": 1601.49,
-   "text": "Three each.",
-   "caption": "Three each.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l319",
-   "voice": "main",
-   "start": 1602.64,
-   "end": 1604.53,
-   "text": "Chelsea. Ashley Cole is next.",
-   "caption": "Chelsea. Ashley Cole is next.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l320",
-   "voice": "main",
-   "start": 1606.13,
-   "end": 1606.88,
+   "start": 1546.78,
+   "end": 1547.53,
    "text": "It is in!",
    "caption": "It is in!",
    "basis": "sourced"
   },
   {
-   "id": "l321",
-   "voice": "second",
-   "start": 1607.23,
-   "end": 1611.06,
-   "text": "Van der Sar had a hand on it. In the rain, a hand is not enough.",
-   "caption": "Van der Sar had a hand on it. In the rain, a hand is not enough.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l322",
+   "id": "l303",
    "voice": "main",
-   "start": 1611.41,
-   "end": 1613.41,
-   "text": "Chelsea four, Man United three.",
-   "caption": "Chelsea four, Man United three.",
+   "start": 1547.88,
+   "end": 1548.63,
+   "text": "One each.",
+   "caption": "One each.",
    "basis": "sourced"
   },
   {
-   "id": "l323",
+   "id": "l304",
    "voice": "main",
-   "start": 1614.56,
-   "end": 1616.27,
-   "text": "Man United. Up steps Nani.",
-   "caption": "Man United. Up steps Nani.",
+   "start": 1549.78,
+   "end": 1553.03,
+   "text": "Man United. Carrick is on his way. It is a long walk.",
+   "caption": "Man United. Carrick is on his way. It is a long walk.",
    "basis": "sourced"
   },
   {
-   "id": "l324",
+   "id": "l305",
    "voice": "main",
-   "start": 1617.87,
-   "end": 1618.74,
-   "text": "In it goes!",
-   "caption": "In it goes!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l325",
-   "voice": "second",
-   "start": 1619.09,
-   "end": 1621.71,
-   "text": "If he misses, it is over. He is twenty-one.",
-   "caption": "If he misses, it is over. He is twenty-one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l326",
-   "voice": "main",
-   "start": 1622.06,
-   "end": 1622.87,
-   "text": "Four each.",
-   "caption": "Four each.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l327",
-   "voice": "main",
-   "start": 1624.02,
-   "end": 1626.99,
-   "text": "Chelsea. Terry is on his way. It is a long walk.",
-   "caption": "Chelsea. Terry is on his way. It is a long walk.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l328",
-   "voice": "main",
-   "start": 1628.59,
-   "end": 1630.7,
-   "text": "Off the post! It is off the post!",
-   "caption": "Off the post! It is off the post!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l329",
-   "voice": "second",
-   "start": 1631.05,
-   "end": 1637.73,
-   "text": "He slipped. On the last step, on that wet grass, his standing foot went away from under him. This was to win it.",
-   "caption": "He slipped. On the last step, on that wet grass, his standing foot went away from under him. This was to win it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l330",
-   "voice": "main",
-   "start": 1638.08,
-   "end": 1638.89,
-   "text": "Four each.",
-   "caption": "Four each.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l331",
-   "voice": "main",
-   "start": 1640.04,
-   "end": 1644.37,
-   "text": "Man United. Anderson looks at the goalkeeper once, and then at the ball.",
-   "caption": "Man United. Anderson looks at the goalkeeper once, and then at the ball.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l332",
-   "voice": "main",
-   "start": 1645.97,
-   "end": 1647.06,
+   "start": 1554.63,
+   "end": 1555.73,
    "text": "Yes! He scores!",
    "caption": "Yes! He scores!",
    "basis": "sourced"
   },
   {
-   "id": "l333",
-   "voice": "second",
-   "start": 1647.41,
-   "end": 1650.67,
-   "text": "He is twenty, and that was his first kick of the match.",
-   "caption": "He is twenty, and that was his first kick of the match.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l334",
+   "id": "l306",
    "voice": "main",
-   "start": 1651.02,
-   "end": 1652.96,
-   "text": "Chelsea four, Man United five.",
-   "caption": "Chelsea four, Man United five.",
+   "start": 1556.08,
+   "end": 1557.91,
+   "text": "Chelsea one, Man United two.",
+   "caption": "Chelsea one, Man United two.",
    "basis": "sourced"
   },
   {
-   "id": "l335",
+   "id": "l307",
    "voice": "main",
-   "start": 1654.11,
-   "end": 1656.97,
-   "text": "Chelsea. Now Kalou. You could hear a pin drop.",
-   "caption": "Chelsea. Now Kalou. You could hear a pin drop.",
+   "start": 1559.06,
+   "end": 1562.08,
+   "text": "Chelsea. Now Belletti. You could hear a pin drop.",
+   "caption": "Chelsea. Now Belletti. You could hear a pin drop.",
    "basis": "sourced"
   },
   {
-   "id": "l336",
+   "id": "l308",
    "voice": "main",
-   "start": 1658.57,
-   "end": 1659.2,
-   "text": "Scores!",
-   "caption": "Scores!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l337",
-   "voice": "main",
-   "start": 1659.55,
-   "end": 1660.36,
-   "text": "Five each.",
-   "caption": "Five each.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l338",
-   "voice": "main",
-   "start": 1661.51,
-   "end": 1663.85,
-   "text": "Man United. Giggs puts the ball down.",
-   "caption": "Man United. Giggs puts the ball down.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l339",
-   "voice": "main",
-   "start": 1665.45,
-   "end": 1666.66,
+   "start": 1563.68,
+   "end": 1564.89,
    "text": "Goal! No mistake!",
    "caption": "Goal! No mistake!",
    "basis": "sourced"
   },
   {
+   "id": "l309",
+   "voice": "second",
+   "start": 1565.24,
+   "end": 1569.12,
+   "text": "He came on for this. That was his first touch of the ball tonight.",
+   "caption": "He came on for this. That was his first touch of the ball tonight.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l310",
+   "voice": "main",
+   "start": 1569.47,
+   "end": 1570.22,
+   "text": "Two each.",
+   "caption": "Two each.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l311",
+   "voice": "main",
+   "start": 1571.37,
+   "end": 1573.54,
+   "text": "Man United. Number seven, Ronaldo.",
+   "caption": "Man United. Number seven, Ronaldo.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l312",
+   "voice": "main",
+   "start": 1575.14,
+   "end": 1576.58,
+   "text": "Saved! Cech saves it!",
+   "caption": "Saved! Cech saves it!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l313",
+   "voice": "second",
+   "start": 1576.93,
+   "end": 1583.04,
+   "text": "He stopped in his run, to see what the goalkeeper would do. The goalkeeper did nothing. He just waited.",
+   "caption": "He stopped in his run, to see what the goalkeeper would do. The goalkeeper did nothing. He just waited.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l314",
+   "voice": "main",
+   "start": 1583.39,
+   "end": 1584.14,
+   "text": "Two each.",
+   "caption": "Two each.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l315",
+   "voice": "main",
+   "start": 1585.29,
+   "end": 1586.95,
+   "text": "Chelsea. Lampard is next.",
+   "caption": "Chelsea. Lampard is next.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l316",
+   "voice": "main",
+   "start": 1588.55,
+   "end": 1589.41,
+   "text": "In it goes!",
+   "caption": "In it goes!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l317",
+   "voice": "main",
+   "start": 1589.76,
+   "end": 1591.71,
+   "text": "Chelsea three, Man United two.",
+   "caption": "Chelsea three, Man United two.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l318",
+   "voice": "main",
+   "start": 1592.86,
+   "end": 1594.92,
+   "text": "Man United. Up steps Hargreaves.",
+   "caption": "Man United. Up steps Hargreaves.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l319",
+   "voice": "main",
+   "start": 1596.52,
+   "end": 1597.15,
+   "text": "Scores!",
+   "caption": "Scores!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l320",
+   "voice": "main",
+   "start": 1597.5,
+   "end": 1598.37,
+   "text": "Three each.",
+   "caption": "Three each.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l321",
+   "voice": "main",
+   "start": 1599.52,
+   "end": 1601.29,
+   "text": "Chelsea. It is Ashley Cole.",
+   "caption": "Chelsea. It is Ashley Cole.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l322",
+   "voice": "main",
+   "start": 1602.89,
+   "end": 1604.04,
+   "text": "He puts it away!",
+   "caption": "He puts it away!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l323",
+   "voice": "second",
+   "start": 1604.39,
+   "end": 1608.22,
+   "text": "Van der Sar had a hand on it. In the rain, a hand is not enough.",
+   "caption": "Van der Sar had a hand on it. In the rain, a hand is not enough.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l324",
+   "voice": "main",
+   "start": 1608.57,
+   "end": 1610.57,
+   "text": "Chelsea four, Man United three.",
+   "caption": "Chelsea four, Man United three.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l325",
+   "voice": "main",
+   "start": 1611.72,
+   "end": 1615.82,
+   "text": "Man United. Nani looks at the goalkeeper once, and then at the ball.",
+   "caption": "Man United. Nani looks at the goalkeeper once, and then at the ball.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l326",
+   "voice": "main",
+   "start": 1617.42,
+   "end": 1619.25,
+   "text": "That is a very good penalty!",
+   "caption": "That is a very good penalty!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l327",
+   "voice": "second",
+   "start": 1619.6,
+   "end": 1622.22,
+   "text": "If he misses, it is over. He is twenty-one.",
+   "caption": "If he misses, it is over. He is twenty-one.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l328",
+   "voice": "main",
+   "start": 1622.57,
+   "end": 1623.38,
+   "text": "Four each.",
+   "caption": "Four each.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l329",
+   "voice": "main",
+   "start": 1624.53,
+   "end": 1626.7,
+   "text": "Chelsea. Terry puts the ball down.",
+   "caption": "Chelsea. Terry puts the ball down.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l330",
+   "voice": "main",
+   "start": 1628.3,
+   "end": 1630.42,
+   "text": "Off the post! It is off the post!",
+   "caption": "Off the post! It is off the post!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l331",
+   "voice": "second",
+   "start": 1630.77,
+   "end": 1637.45,
+   "text": "He slipped. On the last step, on that wet grass, his standing foot went away from under him. This was to win it.",
+   "caption": "He slipped. On the last step, on that wet grass, his standing foot went away from under him. This was to win it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l332",
+   "voice": "main",
+   "start": 1637.8,
+   "end": 1638.61,
+   "text": "Four each.",
+   "caption": "Four each.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l333",
+   "voice": "main",
+   "start": 1639.76,
+   "end": 1642.44,
+   "text": "Man United. Here is Anderson, number eight.",
+   "caption": "Man United. Here is Anderson, number eight.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l334",
+   "voice": "main",
+   "start": 1644.04,
+   "end": 1645.53,
+   "text": "He makes it look easy!",
+   "caption": "He makes it look easy!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l335",
+   "voice": "second",
+   "start": 1645.88,
+   "end": 1649.14,
+   "text": "He is twenty, and that was his first kick of the match.",
+   "caption": "He is twenty, and that was his first kick of the match.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l336",
+   "voice": "main",
+   "start": 1649.49,
+   "end": 1651.43,
+   "text": "Chelsea four, Man United five.",
+   "caption": "Chelsea four, Man United five.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l337",
+   "voice": "main",
+   "start": 1652.58,
+   "end": 1655.55,
+   "text": "Chelsea. Kalou is on his way. It is a long walk.",
+   "caption": "Chelsea. Kalou is on his way. It is a long walk.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l338",
+   "voice": "main",
+   "start": 1657.15,
+   "end": 1657.9,
+   "text": "It is in!",
+   "caption": "It is in!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l339",
+   "voice": "main",
+   "start": 1658.25,
+   "end": 1659.06,
+   "text": "Five each.",
+   "caption": "Five each.",
+   "basis": "sourced"
+  },
+  {
    "id": "l340",
    "voice": "main",
-   "start": 1667.01,
-   "end": 1668.9,
-   "text": "Chelsea five, Man United six.",
-   "caption": "Chelsea five, Man United six.",
+   "start": 1660.21,
+   "end": 1663.23,
+   "text": "Man United. Now Giggs. You could hear a pin drop.",
+   "caption": "Man United. Now Giggs. You could hear a pin drop.",
    "basis": "sourced"
   },
   {
    "id": "l341",
    "voice": "main",
-   "start": 1670.05,
-   "end": 1672.78,
-   "text": "Chelsea. Here is Anelka, number thirty-nine.",
-   "caption": "Chelsea. Here is Anelka, number thirty-nine.",
+   "start": 1664.83,
+   "end": 1665.92,
+   "text": "Yes! He scores!",
+   "caption": "Yes! He scores!",
    "basis": "sourced"
   },
   {
    "id": "l342",
    "voice": "main",
-   "start": 1674.38,
-   "end": 1677.58,
+   "start": 1666.27,
+   "end": 1668.16,
+   "text": "Chelsea five, Man United six.",
+   "caption": "Chelsea five, Man United six.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l343",
+   "voice": "main",
+   "start": 1669.31,
+   "end": 1671.59,
+   "text": "Chelsea. Number thirty-nine, Anelka.",
+   "caption": "Chelsea. Number thirty-nine, Anelka.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l344",
+   "voice": "main",
+   "start": 1673.19,
+   "end": 1676.39,
    "text": "Saved! Van der Sar saves it! Man United have won it!",
    "caption": "Saved! Van der Sar saves it! Man United have won it!",
    "basis": "sourced"
   },
   {
-   "id": "l343",
+   "id": "l345",
    "voice": "second",
-   "start": 1677.93,
-   "end": 1685.58,
+   "start": 1676.74,
+   "end": 1684.39,
    "text": "Van der Sar pointed to his left before it. You all go there, he was saying. So Anelka went the other way, and so did Van der Sar.",
    "caption": "Van der Sar pointed to his left before it. You all go there, he was saying. So Anelka went the other way, and so did Van der Sar.",
    "basis": "opinion"
   },
   {
-   "id": "l344",
+   "id": "l346",
    "voice": "main",
-   "start": 1685.93,
-   "end": 1691.74,
+   "start": 1684.74,
+   "end": 1690.55,
    "text": "Manchester United are champions of Europe, for the third time! It is half past one in the morning!",
    "caption": "Manchester United are champions of Europe, for the third time! It is half past one in the morning!",
    "basis": "sourced"
   },
   {
-   "id": "l345",
+   "id": "l347",
    "voice": "second",
-   "start": 1692.09,
-   "end": 1700.31,
+   "start": 1690.9,
+   "end": 1699.12,
    "text": "Ronaldo is lying on his face in the middle of the pitch. He missed, and he has been forgiven. It is the best feeling in the world, I think.",
    "caption": "Ronaldo is lying on his face in the middle of the pitch. He missed, and he has been forgiven. It is the best feeling in the world, I think.",
    "basis": "opinion"
   },
   {
-   "id": "l346",
+   "id": "l348",
    "voice": "main",
-   "start": 1700.66,
-   "end": 1708.06,
+   "start": 1699.47,
+   "end": 1706.87,
    "text": "And John Terry is crying on the shoulder of his coach. He headed one off the line tonight that nobody else would have reached.",
    "caption": "And John Terry is crying on the shoulder of his coach. He headed one off the line tonight that nobody else would have reached.",
    "basis": "sourced"
   },
   {
-   "id": "l347",
+   "id": "l349",
    "voice": "main",
-   "start": 1708.41,
-   "end": 1712.51,
+   "start": 1707.22,
+   "end": 1711.32,
    "text": "The Manchester players make two lines and clap Chelsea up the steps.",
    "caption": "The Manchester players make two lines and clap Chelsea up the steps.",
    "basis": "sourced"
   },
   {
-   "id": "l348",
+   "id": "l350",
    "voice": "main",
-   "start": 1713.66,
-   "end": 1716.29,
+   "start": 1712.47,
+   "end": 1715.1,
    "text": "The goal for Chelsea. Lampard, forty-five.",
    "caption": "The goal for Chelsea. Lampard, forty-five.",
    "basis": "sourced"
   },
   {
-   "id": "l349",
+   "id": "l351",
    "voice": "main",
-   "start": 1716.64,
-   "end": 1719.43,
+   "start": 1715.45,
+   "end": 1718.24,
    "text": "The goal for Man United. Ronaldo, twenty-six.",
    "caption": "The goal for Man United. Ronaldo, twenty-six.",
    "basis": "sourced"
   },
   {
-   "id": "l350",
+   "id": "l352",
    "voice": "main",
-   "start": 1719.78,
-   "end": 1724.28,
-   "text": "And the referee goes home with eight yellow cards and one red in his notes.",
-   "caption": "And the referee goes home with eight yellow cards and one red in his notes.",
+   "start": 1718.59,
+   "end": 1722.58,
+   "text": "In the referee's notebook tonight, eight yellow cards and one red.",
+   "caption": "In the referee's notebook tonight, eight yellow cards and one red.",
    "basis": "sourced"
   },
   {
-   "id": "l351",
+   "id": "l353",
    "voice": "second",
-   "start": 1724.63,
-   "end": 1729.26,
+   "start": 1722.93,
+   "end": 1727.56,
    "text": "It rained on both teams. It was only a question of who was standing on one leg.",
    "caption": "It rained on both teams. It was only a question of who was standing on one leg.",
    "basis": "sourced"
   },
   {
-   "id": "l352",
+   "id": "l354",
    "voice": "second",
-   "start": 1729.61,
-   "end": 1735.1,
-   "text": "Every goal, every booking and every change is on record. The play that links them is our own.",
-   "caption": "Every goal, every booking and every change is on record. The play that links them is our own.",
+   "start": 1727.91,
+   "end": 1735.22,
+   "text": "What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.",
+   "caption": "What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.",
    "basis": "sourced"
   },
   {
-   "id": "l353",
+   "id": "l355",
    "voice": "main",
-   "start": 1735.45,
-   "end": 1740.18,
-   "text": "Thank you for watching. Choose the next match, and we will bring the stick men.",
-   "caption": "Thank you for watching. Choose the next match, and we will bring the stick men.",
+   "start": 1735.57,
+   "end": 1740.13,
+   "text": "That was one great match. We have plenty more. See you at the next kick-off.",
+   "caption": "That was one great match. We have plenty more. See you at the next kick-off.",
    "basis": "opinion"
   }
  ]

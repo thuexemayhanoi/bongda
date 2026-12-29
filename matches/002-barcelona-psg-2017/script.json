@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 2017,
  "key": "002-barcelona-psg-2017",
- "length_s": 1295.8,
+ "length_s": 1297.4,
  "teams": [
   "Barcelona",
   "PSG"
@@ -55,7 +55,7 @@
   {
    "name": "second half",
    "start": 615.13,
-   "end": 1232.46,
+   "end": 1232.31,
    "clock_from": 45,
    "clock_to": 96,
    "warp": [
@@ -117,13 +117,31 @@
    "t": 224.75,
    "clock_t": 224.75,
    "type": "chance",
-   "minute": "10"
+   "minute": "10",
+   "player": "Mascherano",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "BAR",
+   "words": [
+    "It bounces around, and Mascherano gets to it first!",
+    "Wide of the goal, and Trapp lets it go."
+   ]
   },
   {
    "t": 244.75,
    "clock_t": 244.75,
    "type": "block",
-   "minute": "12"
+   "minute": "12",
+   "player": "Cavani",
+   "helper": "Lucas",
+   "head": true,
+   "foot": "R",
+   "team": "PSG",
+   "words": [
+    "Paris can play too! Lucas crosses, Cavani gets up and heads it!",
+    "Blocked in the middle of the box!"
+   ]
   },
   {
    "t": 264.95,
@@ -140,13 +158,32 @@
    "t": 274.75,
    "clock_t": 274.75,
    "type": "chance",
-   "minute": "15"
+   "minute": "15",
+   "player": "Messi",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "BAR",
+   "words": [
+    "Messi stands over a free kick, outside the box. You know what he wants to do!",
+    "Oh, just past the corner of the goal! Trapp did not move!"
+   ]
   },
   {
    "t": 294.75,
    "clock_t": 294.75,
    "type": "chance",
-   "minute": "17"
+   "minute": "17",
+   "player": "Neymar",
+   "helper": "Rafinha",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "BAR",
+   "words": [
+    "Rafinha to Neymar, he shoots from outside!",
+    "A whisker wide!"
+   ]
   },
   {
    "t": 324.75,
@@ -175,25 +212,63 @@
    "t": 384.75,
    "clock_t": 384.75,
    "type": "block",
-   "minute": "26"
+   "minute": "26",
+   "player": "Messi",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "BAR",
+   "words": [
+    "Messi hits one with his left foot, from outside the box!",
+    "Blocked! Trapp did not have to do anything."
+   ]
   },
   {
    "t": 404.75,
    "clock_t": 404.75,
    "type": "chance",
-   "minute": "28"
+   "minute": "28",
+   "player": "Iniesta",
+   "helper": "Neymar",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "BAR",
+   "words": [
+    "PSG only half clear it, and Iniesta is waiting! He shoots!",
+    "Over the top. Trapp does not even jump."
+   ]
   },
   {
    "t": 414.75,
    "clock_t": 414.75,
    "type": "chance",
-   "minute": "29"
+   "minute": "29",
+   "player": "Pique",
+   "helper": "Messi",
+   "foot": "R",
+   "head": true,
+   "dist": 11,
+   "team": "BAR",
+   "words": [
+    "A cross from Messi, and Pique is up for the header!",
+    "Pique does not get hold of it, and it goes wide."
+   ]
   },
   {
    "t": 434.75,
    "clock_t": 434.75,
    "type": "save",
-   "minute": "31"
+   "minute": "31",
+   "player": "Lucas",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "PSG",
+   "words": [
+    "At last, Lucas goes on a run, and he shoots from distance!",
+    "Straight into the arms of Ter Stegen."
+   ]
   },
   {
    "t": 454.75,
@@ -206,7 +281,17 @@
    "t": 474.75,
    "clock_t": 474.75,
    "type": "save",
-   "minute": "35"
+   "minute": "35",
+   "player": "Suarez",
+   "helper": "Messi",
+   "head": false,
+   "foot": "R",
+   "flank": "right",
+   "team": "BAR",
+   "words": [
+    "Messi threads it through to Suarez, on the right!",
+    "Trapp gets down to his corner and keeps it out!"
+   ]
   },
   {
    "t": 484.95,
@@ -249,7 +334,7 @@
    }
   },
   {
-   "t": 551.09,
+   "t": 550.48,
    "clock_t": 544.95,
    "type": "card",
    "minute": "42",
@@ -260,7 +345,7 @@
    "signal": "yellow_card"
   },
   {
-   "t": 554.89,
+   "t": 554.75,
    "clock_t": 554.75,
    "type": "background",
    "minute": "43"
@@ -269,13 +354,26 @@
    "t": 625.13,
    "clock_t": 625.13,
    "type": "chance",
-   "minute": "46"
+   "minute": "46",
+   "player": "Draxler",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "PSG",
+   "words": [
+    "Draxler lets fly from outside the box, after a corner!",
+    "Too high."
+   ]
   },
   {
    "t": 645.13,
    "clock_t": 645.13,
    "type": "penalty",
    "minute": "48",
+   "hurt": "Neymar",
+   "hurt_team": "BAR",
+   "by": "Meunier",
+   "act": "slide wait",
    "signal": "penalty"
   },
   {
@@ -302,16 +400,34 @@
    }
   },
   {
-   "t": 692.66,
+   "t": 692.83,
    "clock_t": 685.13,
    "type": "woodwork",
-   "minute": "52"
+   "minute": "52",
+   "player": "Cavani",
+   "helper": "Meunier",
+   "head": false,
+   "foot": "R",
+   "dist": 6,
+   "team": "PSG",
+   "words": [
+    "Now wake up, Barcelona! Meunier rolls it across, Cavani, from six yards!",
+    "It hits the post! Cavani has hit the post!"
+   ]
   },
   {
    "t": 705.13,
    "clock_t": 705.13,
    "type": "save",
-   "minute": "54"
+   "minute": "54",
+   "player": "Rafinha",
+   "head": false,
+   "foot": "L",
+   "team": "BAR",
+   "words": [
+    "Rafinha comes inside, onto his left foot!",
+    "Trapp, high to his left! Good save!"
+   ]
   },
   {
    "t": 715.43,
@@ -339,7 +455,17 @@
    "t": 765.13,
    "clock_t": 765.13,
    "type": "chance",
-   "minute": "60"
+   "minute": "60",
+   "player": "Cavani",
+   "foot": "R",
+   "head": false,
+   "dist": 8,
+   "flank": "right",
+   "team": "PSG",
+   "words": [
+    "The first ball is cleared, and it falls to Cavani!",
+    "He pulls it wide."
+   ]
   },
   {
    "t": 775.33,
@@ -376,13 +502,22 @@
    }
   },
   {
-   "t": 817.46,
+   "t": 817.22,
    "clock_t": 813.13,
    "type": "save",
-   "minute": "64"
+   "minute": "64",
+   "player": "Cavani",
+   "helper": "Draxler",
+   "head": false,
+   "foot": "R",
+   "team": "PSG",
+   "words": [
+    "Draxler puts Cavani through! He is alone! He can finish it here!",
+    "Ter Stegen, with his foot! Cavani cannot believe it!"
+   ]
   },
   {
-   "t": 825.65,
+   "t": 826.14,
    "clock_t": 813.41,
    "type": "card",
    "minute": "64",
@@ -393,7 +528,7 @@
    "signal": "yellow_card"
   },
   {
-   "t": 829.71,
+   "t": 830.34,
    "clock_t": 827.55,
    "type": "substitution",
    "minute": "65",
@@ -429,13 +564,31 @@
    "t": 899.13,
    "clock_t": 899.13,
    "type": "save",
-   "minute": "71"
+   "minute": "71",
+   "player": "Neymar",
+   "head": false,
+   "foot": "R",
+   "dist": 19,
+   "team": "BAR",
+   "words": [
+    "Neymar, from outside the box!",
+    "Trapp gets down low and holds it."
+   ]
   },
   {
    "t": 929.13,
    "clock_t": 929.13,
    "type": "chance",
-   "minute": "74"
+   "minute": "74",
+   "player": "Messi",
+   "helper": "Turan",
+   "head": false,
+   "foot": "L",
+   "team": "BAR",
+   "words": [
+    "Turan finds Messi, in the middle of the box, on his left foot!",
+    "He has pulled it wide! Messi has pulled it wide!"
+   ]
   },
   {
    "t": 939.43,
@@ -461,7 +614,7 @@
    "minute": "76"
   },
   {
-   "t": 955.63,
+   "t": 955.85,
    "clock_t": 949.43,
    "type": "substitution",
    "minute": "76",
@@ -480,7 +633,15 @@
    "t": 979.13,
    "clock_t": 979.13,
    "type": "block",
-   "minute": "79"
+   "minute": "79",
+   "player": "Sergi Roberto",
+   "head": false,
+   "foot": "R",
+   "team": "BAR",
+   "words": [
+    "A corner, and it falls to Sergi Roberto!",
+    "Blocked. White shirts everywhere."
+   ]
   },
   {
    "t": 1009.13,
@@ -505,16 +666,34 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1039.5,
+   "t": 1040.02,
    "clock_t": 1039.13,
    "type": "chance",
-   "minute": "85"
+   "minute": "85",
+   "player": "Di Maria",
+   "helper": "Verratti",
+   "head": false,
+   "foot": "R",
+   "team": "PSG",
+   "words": [
+    "And here come Paris! Verratti plays it through, Di Maria is running at the goalkeeper!",
+    "He lifts it, and it drifts wide! Oh, that was the end of the story, and he has not written it!"
+   ]
   },
   {
-   "t": 1053.83,
+   "t": 1054.16,
    "clock_t": 1049.13,
    "type": "block",
-   "minute": "86"
+   "minute": "86",
+   "player": "Neymar",
+   "by": "Aurier",
+   "head": false,
+   "foot": "R",
+   "team": "BAR",
+   "words": [
+    "Neymar, from almost no angle!",
+    "It hits Aurier and goes behind."
+   ]
   },
   {
    "t": 1069.13,
@@ -540,14 +719,18 @@
    }
   },
   {
-   "t": 1089.46,
+   "t": 1089.21,
    "clock_t": 1089.13,
    "type": "penalty",
    "minute": "90",
+   "hurt": "Suarez",
+   "hurt_team": "BAR",
+   "by": "Marquinhos",
+   "act": "hold",
    "signal": "penalty"
   },
   {
-   "t": 1097.71,
+   "t": 1097.87,
    "clock_t": 1089.59,
    "type": "card",
    "minute": "90",
@@ -581,13 +764,22 @@
    }
   },
   {
-   "t": 1152.76,
+   "t": 1152.94,
    "clock_t": 1135.13,
    "type": "save",
-   "minute": "90+2"
+   "minute": "90+2",
+   "player": "Pique",
+   "helper": "Umtiti",
+   "head": true,
+   "foot": "R",
+   "team": "BAR",
+   "words": [
+    "Umtiti hooks it in, Pique heads it!",
+    "Straight at Trapp. He falls on it like a man falling on a suitcase full of money."
+   ]
   },
   {
-   "t": 1159.17,
+   "t": 1159.16,
    "clock_t": 1158.82,
    "type": "substitution",
    "minute": "90+3",
@@ -609,7 +801,7 @@
    "minute": "90+4"
   },
   {
-   "t": 1191.84,
+   "t": 1191.51,
    "clock_t": 1181.59,
    "type": "card",
    "minute": "90+4",
@@ -902,16 +1094,16 @@
    "id": "l028",
    "voice": "second",
    "start": 126.73,
-   "end": 131.76,
-   "text": "A goalkeeper works all the time, even now. Ter Stegen moves up when his team move up.",
-   "caption": "A goalkeeper works all the time, even now. Ter Stegen moves up when his team move up.",
+   "end": 131.02,
+   "text": "There, see that? Matuidi lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Matuidi lets him have the ball and takes away the pass.",
    "basis": "opinion"
   },
   {
    "id": "l029",
    "voice": "main",
-   "start": 132.06,
-   "end": 135.88,
+   "start": 131.32,
+   "end": 135.13,
    "text": "Pique plays the easy one to Busquets, and moves for the return.",
    "caption": "Pique plays the easy one to Busquets, and moves for the return.",
    "basis": "simulated"
@@ -919,19 +1111,22 @@
   {
    "id": "l030",
    "voice": "main",
-   "start": 136.18,
-   "end": 139.31,
-   "text": "Kurzawa throws himself across, and the ball is his.",
-   "caption": "Kurzawa throws himself across, and the ball is his.",
-   "basis": "simulated"
+   "start": 135.43,
+   "end": 138.12,
+   "text": "That is a good, honest tackle from Kurzawa.",
+   "caption": "That is a good, honest tackle from Kurzawa.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Kurzawa",
+   "team": "PSG"
   },
   {
    "id": "l031",
    "voice": "second",
-   "start": 141.0,
-   "end": 146.31,
-   "text": "If Lucas and Draxler stay close, they are dangerous. If they stay apart, they are lonely.",
-   "caption": "If Lucas and Draxler stay close, they are dangerous. If they stay apart, they are lonely.",
+   "start": 139.8,
+   "end": 143.75,
+   "text": "PSG are waiting for the perfect chance. There is no perfect chance.",
+   "caption": "PSG are waiting for the perfect chance. There is no perfect chance.",
    "basis": "opinion"
   },
   {
@@ -1010,32 +1205,29 @@
    "id": "l040",
    "voice": "main",
    "start": 189.61,
-   "end": 193.14,
-   "text": "Umtiti tries to turn, and Verratti takes it away from him.",
-   "caption": "Umtiti tries to turn, and Verratti takes it away from him.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Verratti",
-   "team": "PSG"
+   "end": 192.35,
+   "text": "Kurzawa takes a touch and has a look around.",
+   "caption": "Kurzawa takes a touch and has a look around.",
+   "basis": "simulated"
   },
   {
    "id": "l041",
    "voice": "main",
-   "start": 193.44,
-   "end": 195.67,
-   "text": "Draxler beats Pique on the outside.",
-   "caption": "Draxler beats Pique on the outside.",
+   "start": 192.65,
+   "end": 196.64,
+   "text": "A diagonal from Verratti, fifty metres, onto the chest of Draxler.",
+   "caption": "A diagonal from Verratti, fifty metres, onto the chest of Draxler.",
    "basis": "simulated"
   },
   {
    "id": "l042",
    "voice": "main",
-   "start": 195.97,
-   "end": 199.62,
-   "text": "Pique takes no chances, and it goes back where it came from.",
-   "caption": "Pique takes no chances, and it goes back where it came from.",
+   "start": 196.94,
+   "end": 200.64,
+   "text": "Pique sticks to him like chewing gum, and wins it in the end.",
+   "caption": "Pique sticks to him like chewing gum, and wins it in the end.",
    "basis": "simulated",
-   "skill": "clearance",
+   "skill": "standing_tackle",
    "player": "Pique",
    "team": "BAR"
   },
@@ -1088,9 +1280,9 @@
    "id": "l048",
    "voice": "second",
    "start": 233.83,
-   "end": 238.0,
-   "text": "The distances are too big. Umtiti and Messi are in different postcodes.",
-   "caption": "The distances are too big. Umtiti and Messi are in different postcodes.",
+   "end": 237.88,
+   "text": "You want Messi running at people, not standing with his back to goal.",
+   "caption": "You want Messi running at people, not standing with his back to goal.",
    "basis": "opinion"
   },
   {
@@ -1124,9 +1316,9 @@
    "id": "l052",
    "voice": "second",
    "start": 255.06,
-   "end": 258.95,
-   "text": "Barcelona go left, right, left, like a man looking for his keys.",
-   "caption": "Barcelona go left, right, left, like a man looking for his keys.",
+   "end": 259.35,
+   "text": "Matuidi has a small job tonight. Follow Umtiti. That is all. Good luck.",
+   "caption": "Matuidi has a small job tonight. Follow Umtiti. That is all. Good luck.",
    "basis": "opinion"
   },
   {
@@ -1159,8 +1351,8 @@
   {
    "id": "l056",
    "voice": "second",
-   "start": 281.96,
-   "end": 285.79,
+   "start": 281.84,
+   "end": 285.66,
    "text": "They have not stopped singing. I do not think they have breathed.",
    "caption": "They have not stopped singing. I do not think they have breathed.",
    "basis": "opinion"
@@ -1196,28 +1388,28 @@
    "id": "l060",
    "voice": "second",
    "start": 306.46,
-   "end": 309.89,
-   "text": "Umtiti has started passing it forward. That is confidence.",
-   "caption": "Umtiti has started passing it forward. That is confidence.",
+   "end": 311.09,
+   "text": "PSG are letting Umtiti have the ball. They have decided he is the one to leave.",
+   "caption": "PSG are letting Umtiti have the ball. They have decided he is the one to leave.",
    "basis": "opinion"
   },
   {
    "id": "l061",
    "voice": "main",
-   "start": 310.19,
-   "end": 313.83,
-   "text": "Ter Stegen looks long, thinks again, and gives it to Umtiti.",
-   "caption": "Ter Stegen looks long, thinks again, and gives it to Umtiti.",
+   "start": 311.39,
+   "end": 314.69,
+   "text": "Barcelona go from right to left, Umtiti to Mascherano.",
+   "caption": "Barcelona go from right to left, Umtiti to Mascherano.",
    "basis": "simulated",
    "skill": "pass_short",
-   "player": "Ter Stegen",
+   "player": "Umtiti",
    "team": "BAR"
   },
   {
    "id": "l062",
    "voice": "main",
-   "start": 314.13,
-   "end": 317.04,
+   "start": 314.99,
+   "end": 317.9,
    "text": "Turned away by Marquinhos, and PSG can breathe.",
    "caption": "Turned away by Marquinhos, and PSG can breathe.",
    "basis": "simulated"
@@ -1235,37 +1427,38 @@
    "id": "l064",
    "voice": "main",
    "start": 334.79,
-   "end": 337.42,
-   "text": "A simple ball from Marquinhos into Rabiot.",
-   "caption": "A simple ball from Marquinhos into Rabiot.",
+   "end": 337.36,
+   "text": "Won back by Rabiot, and PSG can go again.",
+   "caption": "Won back by Rabiot, and PSG can go again.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Marquinhos",
+   "skill": "standing_tackle",
+   "player": "Rabiot",
    "team": "PSG"
   },
   {
    "id": "l065",
    "voice": "main",
-   "start": 337.72,
-   "end": 342.33,
-   "text": "Draxler is on his own in there, and three Barcelona shirts come away with it.",
-   "caption": "Draxler is on his own in there, and three Barcelona shirts come away with it.",
-   "basis": "simulated"
+   "start": 337.66,
+   "end": 340.74,
+   "text": "Straight to Umtiti. He could not believe his luck.",
+   "caption": "Straight to Umtiti. He could not believe his luck.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l066",
    "voice": "second",
-   "start": 342.63,
-   "end": 346.57,
-   "text": "PSG are waiting for the perfect chance. There is no perfect chance.",
-   "caption": "PSG are waiting for the perfect chance. There is no perfect chance.",
+   "start": 341.04,
+   "end": 344.87,
+   "text": "Watch the space behind Mascherano. That is where I would play it.",
+   "caption": "Watch the space behind Mascherano. That is where I would play it.",
    "basis": "opinion"
   },
   {
    "id": "l067",
    "voice": "second",
-   "start": 348.07,
-   "end": 351.44,
+   "start": 346.37,
+   "end": 349.74,
    "text": "Some grounds help the home side. This one plays for them.",
    "caption": "Some grounds help the home side. This one plays for them.",
    "basis": "opinion"
@@ -1292,9 +1485,9 @@
    "id": "l070",
    "voice": "second",
    "start": 373.64,
-   "end": 377.64,
-   "text": "Barcelona are chasing it, and when you chase, you leave doors open.",
-   "caption": "Barcelona are chasing it, and when you chase, you leave doors open.",
+   "end": 378.21,
+   "text": "PSG have the scoreline, Barcelona have the ball. Which would you rather have?",
+   "caption": "PSG have the scoreline, Barcelona have the ball. Which would you rather have?",
    "basis": "opinion"
   },
   {
@@ -1317,15 +1510,33 @@
   },
   {
    "id": "l073",
-   "voice": "second",
+   "voice": "main",
    "start": 390.06,
-   "end": 394.0,
-   "text": "Unai Emery has set his team up to be patient. You can tell already.",
-   "caption": "Unai Emery has set his team up to be patient. You can tell already.",
-   "basis": "opinion"
+   "end": 392.86,
+   "text": "Pique brings it out of defence for Barcelona.",
+   "caption": "Pique brings it out of defence for Barcelona.",
+   "basis": "simulated"
   },
   {
    "id": "l074",
+   "voice": "main",
+   "start": 393.16,
+   "end": 394.99,
+   "text": "Verratti hustles him off it.",
+   "caption": "Verratti hustles him off it.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l075",
+   "voice": "second",
+   "start": 395.29,
+   "end": 399.34,
+   "text": "In the seat of Luis Enrique, I would want one more man in the middle.",
+   "caption": "In the seat of Luis Enrique, I would want one more man in the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l076",
    "voice": "main",
    "start": 400.56,
    "end": 404.1,
@@ -1334,7 +1545,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l075",
+   "id": "l077",
    "voice": "main",
    "start": 404.45,
    "end": 406.9,
@@ -1343,7 +1554,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l076",
+   "id": "l078",
    "voice": "main",
    "start": 410.96,
    "end": 414.1,
@@ -1352,7 +1563,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l077",
+   "id": "l079",
    "voice": "main",
    "start": 414.45,
    "end": 417.41,
@@ -1361,7 +1572,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l078",
+   "id": "l080",
    "voice": "second",
    "start": 417.76,
    "end": 419.82,
@@ -1370,16 +1581,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l079",
+   "id": "l081",
    "voice": "second",
-   "start": 423.27,
-   "end": 425.44,
-   "text": "Messi just needs one to drop for him.",
-   "caption": "Messi just needs one to drop for him.",
+   "start": 423.46,
+   "end": 427.17,
+   "text": "The noise here has a weight. You can feel it on your shoulders.",
+   "caption": "The noise here has a weight. You can feel it on your shoulders.",
    "basis": "opinion"
   },
   {
-   "id": "l080",
+   "id": "l082",
    "voice": "main",
    "start": 430.56,
    "end": 434.1,
@@ -1388,7 +1599,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l081",
+   "id": "l083",
    "voice": "main",
    "start": 434.45,
    "end": 436.79,
@@ -1397,34 +1608,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l082",
-   "voice": "main",
-   "start": 441.1,
-   "end": 444.58,
-   "text": "Lucas is chasing shadows. Pique, Mascherano, Pique again.",
-   "caption": "Lucas is chasing shadows. Pique, Mascherano, Pique again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l083",
-   "voice": "main",
-   "start": 444.88,
-   "end": 447.22,
-   "text": "Low into Iniesta, and he has company.",
-   "caption": "Low into Iniesta, and he has company.",
-   "basis": "simulated"
-  },
-  {
    "id": "l084",
    "voice": "main",
-   "start": 447.52,
-   "end": 449.92,
-   "text": "Nothing there for Barcelona this time.",
-   "caption": "Nothing there for Barcelona this time.",
-   "basis": "simulated"
+   "start": 440.21,
+   "end": 443.29,
+   "text": "A header from Marquinhos, and it drops for Rabiot.",
+   "caption": "A header from Marquinhos, and it drops for Rabiot.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Marquinhos",
+   "team": "PSG"
   },
   {
    "id": "l085",
+   "voice": "main",
+   "start": 443.59,
+   "end": 447.12,
+   "text": "Good covering by Busquets. That could have been a problem.",
+   "caption": "Good covering by Busquets. That could have been a problem.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l086",
+   "voice": "second",
+   "start": 447.42,
+   "end": 451.48,
+   "text": "Umtiti has read everything so far. It is like he has seen the script.",
+   "caption": "Umtiti has read everything so far. It is like he has seen the script.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l087",
    "voice": "main",
    "start": 454.45,
    "end": 460.94,
@@ -1434,16 +1648,16 @@
    "law": "offside_level"
   },
   {
-   "id": "l086",
+   "id": "l088",
    "voice": "second",
-   "start": 463.83,
-   "end": 467.6,
-   "text": "A match like this one, Aytekin needs good legs and a thick skin.",
-   "caption": "A match like this one, Aytekin needs good legs and a thick skin.",
+   "start": 464.28,
+   "end": 467.42,
+   "text": "Barcelona are still in this. Very much still in this.",
+   "caption": "Barcelona are still in this. Very much still in this.",
    "basis": "opinion"
   },
   {
-   "id": "l087",
+   "id": "l089",
    "voice": "main",
    "start": 471.07,
    "end": 474.1,
@@ -1452,7 +1666,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l088",
+   "id": "l090",
    "voice": "main",
    "start": 474.45,
    "end": 477.36,
@@ -1461,7 +1675,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l089",
+   "id": "l091",
    "voice": "main",
    "start": 484.65,
    "end": 488.07,
@@ -1470,37 +1684,40 @@
    "basis": "sourced"
   },
   {
-   "id": "l090",
+   "id": "l092",
    "voice": "main",
-   "start": 490.7,
-   "end": 494.29,
-   "text": "Busquets dwells on it a second too long. Verratti does not.",
-   "caption": "Busquets dwells on it a second too long. Verratti does not.",
+   "start": 492.5,
+   "end": 496.03,
+   "text": "Busquets drops his shoulder, and he is past the first one.",
+   "caption": "Busquets drops his shoulder, and he is past the first one.",
    "basis": "simulated"
   },
   {
-   "id": "l091",
+   "id": "l093",
    "voice": "main",
-   "start": 494.59,
-   "end": 498.18,
-   "text": "Cut out by Mascherano, who has had a very tidy game so far.",
-   "caption": "Cut out by Mascherano, who has had a very tidy game so far.",
+   "start": 496.33,
+   "end": 499.01,
+   "text": "Busquets slips it down the side for Suarez.",
+   "caption": "Busquets slips it down the side for Suarez.",
    "basis": "simulated",
-   "skill": "interception",
-   "player": "Mascherano",
+   "skill": "pass_through",
+   "player": "Busquets",
    "team": "BAR"
   },
   {
-   "id": "l092",
-   "voice": "second",
-   "start": 498.48,
-   "end": 502.08,
-   "text": "Mascherano has kept Cavani quiet up to now. That is not easy.",
-   "caption": "Mascherano has kept Cavani quiet up to now. That is not easy.",
-   "basis": "opinion"
+   "id": "l094",
+   "voice": "main",
+   "start": 499.31,
+   "end": 502.9,
+   "text": "Kurzawa matches him step for step, and wins it on the line.",
+   "caption": "Kurzawa matches him step for step, and wins it on the line.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Kurzawa",
+   "team": "PSG"
   },
   {
-   "id": "l093",
+   "id": "l095",
    "voice": "second",
    "start": 504.45,
    "end": 508.68,
@@ -1509,16 +1726,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l094",
+   "id": "l096",
    "voice": "second",
-   "start": 511.41,
-   "end": 515.12,
-   "text": "The noise here has a weight. You can feel it on your shoulders.",
-   "caption": "The noise here has a weight. You can feel it on your shoulders.",
+   "start": 512.01,
+   "end": 515.78,
+   "text": "Thiago Silva has started passing it forward. That is confidence.",
+   "caption": "Thiago Silva has started passing it forward. That is confidence.",
    "basis": "opinion"
   },
   {
-   "id": "l095",
+   "id": "l097",
    "voice": "main",
    "start": 519.65,
    "end": 524.1,
@@ -1527,7 +1744,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l096",
+   "id": "l098",
    "voice": "main",
    "start": 524.85,
    "end": 528.38,
@@ -1536,7 +1753,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l097",
+   "id": "l099",
    "voice": "second",
    "start": 528.73,
    "end": 532.96,
@@ -1545,7 +1762,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l098",
+   "id": "l100",
    "voice": "main",
    "start": 533.31,
    "end": 538.43,
@@ -1554,7 +1771,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l099",
+   "id": "l101",
    "voice": "second",
    "start": 538.78,
    "end": 546.44,
@@ -1563,7 +1780,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l100",
+   "id": "l102",
    "voice": "main",
    "start": 546.79,
    "end": 549.47,
@@ -1572,49 +1789,28 @@
    "basis": "sourced"
   },
   {
-   "id": "l101",
+   "id": "l103",
    "voice": "main",
-   "start": 551.29,
-   "end": 553.3,
+   "start": 550.68,
+   "end": 552.68,
    "text": "Yellow card for Cavani, of PSG.",
    "caption": "Yellow card for Cavani, of PSG.",
    "basis": "sourced"
   },
   {
-   "id": "l102",
+   "id": "l104",
    "voice": "main",
-   "start": 555.09,
-   "end": 559.48,
+   "start": 554.45,
+   "end": 558.83,
    "text": "Di Maria scored twice in the first match. Tonight he starts on the bench.",
    "caption": "Di Maria scored twice in the first match. Tonight he starts on the bench.",
    "basis": "sourced"
   },
   {
-   "id": "l103",
-   "voice": "main",
-   "start": 563.57,
-   "end": 567.05,
-   "text": "Busquets waits for the traffic to clear, and off he goes.",
-   "caption": "Busquets waits for the traffic to clear, and off he goes.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Busquets",
-   "team": "BAR"
-  },
-  {
-   "id": "l104",
-   "voice": "main",
-   "start": 567.35,
-   "end": 570.43,
-   "text": "And that is the end of that. Kurzawa, up and away.",
-   "caption": "And that is the end of that. Kurzawa, up and away.",
-   "basis": "simulated"
-  },
-  {
    "id": "l105",
    "voice": "second",
-   "start": 570.73,
-   "end": 574.1,
+   "start": 562.77,
+   "end": 566.14,
    "text": "Barcelona have not lost their heads. That is a good sign.",
    "caption": "Barcelona have not lost their heads. That is a good sign.",
    "basis": "opinion"
@@ -1622,47 +1818,53 @@
   {
    "id": "l106",
    "voice": "main",
-   "start": 577.2,
-   "end": 580.79,
-   "text": "Back it goes to Trapp, and he starts the whole thing again.",
-   "caption": "Back it goes to Trapp, and he starts the whole thing again.",
+   "start": 568.4,
+   "end": 571.53,
+   "text": "Matuidi, number fourteen, wants it, and he gets it.",
+   "caption": "Matuidi, number fourteen, wants it, and he gets it.",
    "basis": "simulated"
   },
   {
    "id": "l107",
    "voice": "main",
-   "start": 581.09,
-   "end": 583.6,
-   "text": "Verratti threads it between two of them.",
-   "caption": "Verratti threads it between two of them.",
-   "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Verratti",
-   "team": "PSG"
+   "start": 571.83,
+   "end": 574.51,
+   "text": "Lucas is on his toes, waiting for this one.",
+   "caption": "Lucas is on his toes, waiting for this one.",
+   "basis": "simulated"
   },
   {
    "id": "l108",
    "voice": "main",
-   "start": 583.9,
-   "end": 586.18,
-   "text": "Umtiti slides in and takes it clean.",
-   "caption": "Umtiti slides in and takes it clean.",
+   "start": 574.81,
+   "end": 578.8,
+   "text": "Umtiti stays on his feet, waits for it, and then puts his foot in.",
+   "caption": "Umtiti stays on his feet, waits for it, and then puts his foot in.",
    "basis": "simulated",
-   "skill": "slide_tackle",
+   "skill": "standing_tackle",
    "player": "Umtiti",
    "team": "BAR"
   },
   {
    "id": "l109",
    "voice": "second",
-   "start": 588.99,
-   "end": 592.99,
-   "text": "In the seat of Unai Emery, I would be quite pleased with that shape.",
-   "caption": "In the seat of Unai Emery, I would be quite pleased with that shape.",
+   "start": 581.72,
+   "end": 586.06,
+   "text": "The distances are too big. Busquets and Neymar are in different postcodes.",
+   "caption": "The distances are too big. Busquets and Neymar are in different postcodes.",
    "basis": "opinion"
   },
   {
    "id": "l110",
+   "voice": "second",
+   "start": 587.4,
+   "end": 590.94,
+   "text": "I like the look of Barcelona when they play it forward early.",
+   "caption": "I like the look of Barcelona when they play it forward early.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l111",
    "voice": "main",
    "start": 594.75,
    "end": 598.11,
@@ -1671,7 +1873,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l111",
+   "id": "l112",
    "voice": "main",
    "start": 598.46,
    "end": 601.37,
@@ -1680,7 +1882,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l112",
+   "id": "l113",
    "voice": "second",
    "start": 601.72,
    "end": 605.89,
@@ -1689,7 +1891,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l113",
+   "id": "l114",
    "voice": "main",
    "start": 606.24,
    "end": 610.34,
@@ -1698,7 +1900,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l114",
+   "id": "l115",
    "voice": "main",
    "start": 611.89,
    "end": 614.18,
@@ -1707,7 +1909,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l115",
+   "id": "l116",
    "voice": "main",
    "start": 621.17,
    "end": 624.48,
@@ -1716,7 +1918,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l116",
+   "id": "l117",
    "voice": "main",
    "start": 624.83,
    "end": 625.58,
@@ -1725,37 +1927,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l117",
-   "voice": "main",
-   "start": 628.1,
-   "end": 630.39,
-   "text": "Iniesta holds it up, waits for help.",
-   "caption": "Iniesta holds it up, waits for help.",
-   "basis": "simulated",
-   "skill": "shield",
-   "player": "Iniesta",
-   "team": "BAR"
-  },
-  {
    "id": "l118",
    "voice": "main",
-   "start": 630.69,
-   "end": 634.05,
-   "text": "Not quite the weight on it, and Meunier says thank you.",
-   "caption": "Not quite the weight on it, and Meunier says thank you.",
+   "start": 628.89,
+   "end": 631.86,
+   "text": "Cavani loses it, and Umtiti is there to tidy up.",
+   "caption": "Cavani loses it, and Umtiti is there to tidy up.",
    "basis": "simulated"
   },
   {
    "id": "l119",
-   "voice": "second",
-   "start": 634.35,
-   "end": 638.18,
-   "text": "It is funny, everybody watches the ball. Watch Busquets instead.",
-   "caption": "It is funny, everybody watches the ball. Watch Busquets instead.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 632.16,
+   "end": 634.55,
+   "text": "Thiago Silva has seen that one before.",
+   "caption": "Thiago Silva has seen that one before.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Thiago Silva",
+   "team": "PSG"
   },
   {
    "id": "l120",
+   "voice": "second",
+   "start": 634.85,
+   "end": 637.6,
+   "text": "Messi does his best work before the ball comes.",
+   "caption": "Messi does his best work before the ball comes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l121",
    "voice": "main",
    "start": 639.47,
    "end": 644.48,
@@ -1764,7 +1966,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l121",
+   "id": "l122",
    "voice": "main",
    "start": 645.23,
    "end": 650.35,
@@ -1773,7 +1975,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l122",
+   "id": "l123",
    "voice": "second",
    "start": 650.7,
    "end": 657.44,
@@ -1782,7 +1984,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l123",
+   "id": "l124",
    "voice": "main",
    "start": 661.11,
    "end": 664.48,
@@ -1791,7 +1993,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l124",
+   "id": "l125",
    "voice": "main",
    "start": 665.23,
    "end": 668.76,
@@ -1800,7 +2002,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l125",
+   "id": "l126",
    "voice": "second",
    "start": 669.11,
    "end": 671.97,
@@ -1809,7 +2011,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l126",
+   "id": "l127",
    "voice": "main",
    "start": 672.32,
    "end": 676.42,
@@ -1818,7 +2020,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l127",
+   "id": "l128",
    "voice": "second",
    "start": 676.77,
    "end": 683.57,
@@ -1827,43 +2029,43 @@
    "basis": "opinion"
   },
   {
-   "id": "l128",
-   "voice": "main",
-   "start": 683.92,
-   "end": 686.94,
-   "text": "And on aggregate it is PSG four, Barcelona three.",
-   "caption": "And on aggregate it is PSG four, Barcelona three.",
-   "basis": "sourced"
-  },
-  {
    "id": "l129",
    "voice": "main",
-   "start": 688.18,
-   "end": 692.51,
-   "text": "Now wake up, Barcelona! Meunier rolls it across, Cavani, from six yards!",
-   "caption": "Now wake up, Barcelona! Meunier rolls it across, Cavani, from six yards!",
+   "start": 683.92,
+   "end": 686.72,
+   "text": "Over the two legs, PSG four, Barcelona three.",
+   "caption": "Over the two legs, PSG four, Barcelona three.",
    "basis": "sourced"
   },
   {
    "id": "l130",
    "voice": "main",
-   "start": 692.86,
-   "end": 695.48,
+   "start": 688.35,
+   "end": 692.68,
+   "text": "Now wake up, Barcelona! Meunier rolls it across, Cavani, from six yards!",
+   "caption": "Now wake up, Barcelona! Meunier rolls it across, Cavani, from six yards!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l131",
+   "voice": "main",
+   "start": 693.03,
+   "end": 695.65,
    "text": "It hits the post! Cavani has hit the post!",
    "caption": "It hits the post! Cavani has hit the post!",
    "basis": "sourced"
   },
   {
-   "id": "l131",
+   "id": "l132",
    "voice": "second",
-   "start": 695.83,
-   "end": 698.81,
+   "start": 696.0,
+   "end": 698.98,
    "text": "The whole stadium just lost its voice for a second.",
    "caption": "The whole stadium just lost its voice for a second.",
    "basis": "opinion"
   },
   {
-   "id": "l132",
+   "id": "l133",
    "voice": "main",
    "start": 701.91,
    "end": 704.48,
@@ -1872,7 +2074,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l133",
+   "id": "l134",
    "voice": "main",
    "start": 704.83,
    "end": 707.06,
@@ -1881,7 +2083,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l134",
+   "id": "l135",
    "voice": "main",
    "start": 715.13,
    "end": 718.44,
@@ -1890,30 +2092,21 @@
    "basis": "sourced"
   },
   {
-   "id": "l135",
-   "voice": "main",
-   "start": 721.55,
-   "end": 724.57,
-   "text": "Verratti carries it at Busquets, straight at him.",
-   "caption": "Verratti carries it at Busquets, straight at him.",
-   "basis": "simulated"
-  },
-  {
    "id": "l136",
-   "voice": "main",
-   "start": 724.87,
-   "end": 727.67,
-   "text": "Barcelona close the middle, and that is that.",
-   "caption": "Barcelona close the middle, and that is that.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 721.93,
+   "end": 724.73,
+   "text": "Barcelona are still in this, all the way in it.",
+   "caption": "Barcelona are still in this, all the way in it.",
+   "basis": "opinion"
   },
   {
    "id": "l137",
    "voice": "second",
-   "start": 727.97,
-   "end": 731.86,
-   "text": "Draxler has gone quiet. That worries me more than when he is loud.",
-   "caption": "Draxler has gone quiet. That worries me more than when he is loud.",
+   "start": 727.1,
+   "end": 729.56,
+   "text": "Barcelona need the ball, and PSG know it.",
+   "caption": "Barcelona need the ball, and PSG know it.",
    "basis": "opinion"
   },
   {
@@ -1928,32 +2121,47 @@
   {
    "id": "l139",
    "voice": "main",
-   "start": 745.3,
-   "end": 748.1,
-   "text": "Pique brings it out of defence for Barcelona.",
-   "caption": "Pique brings it out of defence for Barcelona.",
+   "start": 745.62,
+   "end": 748.53,
+   "text": "Trapp throws it, flat and quick, to Marquinhos.",
+   "caption": "Trapp throws it, flat and quick, to Marquinhos.",
    "basis": "simulated"
   },
   {
    "id": "l140",
    "voice": "main",
-   "start": 748.4,
-   "end": 751.19,
-   "text": "Kurzawa leaves a leg there, just long enough.",
-   "caption": "Kurzawa leaves a leg there, just long enough.",
-   "basis": "simulated"
+   "start": 748.83,
+   "end": 752.08,
+   "text": "Matuidi hits it long, right across to the other side.",
+   "caption": "Matuidi hits it long, right across to the other side.",
+   "basis": "simulated",
+   "skill": "pass_long",
+   "player": "Matuidi",
+   "team": "PSG"
   },
   {
    "id": "l141",
-   "voice": "second",
-   "start": 751.49,
-   "end": 755.95,
-   "text": "When Umtiti has it, everybody else starts to run. That tells you something.",
-   "caption": "When Umtiti has it, everybody else starts to run. That tells you something.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 752.38,
+   "end": 755.8,
+   "text": "It drops to Mascherano, and he puts his foot through it.",
+   "caption": "It drops to Mascherano, and he puts his foot through it.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Mascherano",
+   "team": "BAR"
   },
   {
    "id": "l142",
+   "voice": "second",
+   "start": 756.1,
+   "end": 759.7,
+   "text": "Cavani is standing exactly where Mascherano does not want him.",
+   "caption": "Cavani is standing exactly where Mascherano does not want him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l143",
    "voice": "main",
    "start": 761.4,
    "end": 764.48,
@@ -1962,7 +2170,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l143",
+   "id": "l144",
    "voice": "main",
    "start": 764.83,
    "end": 766.03,
@@ -1971,16 +2179,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l144",
+   "id": "l145",
    "voice": "second",
-   "start": 768.27,
-   "end": 771.41,
-   "text": "Barcelona are still in this. Very much still in this.",
-   "caption": "Barcelona are still in this. Very much still in this.",
+   "start": 769.37,
+   "end": 773.42,
+   "text": "Messi gives you nothing for an hour, and then he gives you the match.",
+   "caption": "Messi gives you nothing for an hour, and then he gives you the match.",
    "basis": "opinion"
   },
   {
-   "id": "l145",
+   "id": "l146",
    "voice": "main",
    "start": 775.03,
    "end": 778.45,
@@ -1989,7 +2197,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l146",
+   "id": "l147",
    "voice": "main",
    "start": 780.21,
    "end": 784.48,
@@ -1998,7 +2206,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l147",
+   "id": "l148",
    "voice": "main",
    "start": 785.23,
    "end": 788.93,
@@ -2007,7 +2215,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l148",
+   "id": "l149",
    "voice": "second",
    "start": 789.28,
    "end": 796.31,
@@ -2016,7 +2224,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l149",
+   "id": "l150",
    "voice": "main",
    "start": 796.66,
    "end": 801.1,
@@ -2025,7 +2233,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l150",
+   "id": "l151",
    "voice": "second",
    "start": 801.45,
    "end": 808.65,
@@ -2034,79 +2242,88 @@
    "basis": "opinion"
   },
   {
-   "id": "l151",
-   "voice": "main",
-   "start": 809.0,
-   "end": 811.79,
-   "text": "Over the two legs, PSG five, Barcelona three.",
-   "caption": "Over the two legs, PSG five, Barcelona three.",
-   "basis": "sourced"
-  },
-  {
    "id": "l152",
    "voice": "main",
-   "start": 813.44,
-   "end": 817.31,
-   "text": "Draxler puts Cavani through! He is alone! He can finish it here!",
-   "caption": "Draxler puts Cavani through! He is alone! He can finish it here!",
+   "start": 809.0,
+   "end": 811.51,
+   "text": "On aggregate, PSG five, Barcelona three.",
+   "caption": "On aggregate, PSG five, Barcelona three.",
    "basis": "sourced"
   },
   {
    "id": "l153",
    "voice": "main",
-   "start": 817.66,
-   "end": 820.86,
+   "start": 813.2,
+   "end": 817.07,
+   "text": "Draxler puts Cavani through! He is alone! He can finish it here!",
+   "caption": "Draxler puts Cavani through! He is alone! He can finish it here!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l154",
+   "voice": "main",
+   "start": 817.42,
+   "end": 820.62,
    "text": "Ter Stegen, with his foot! Cavani cannot believe it!",
    "caption": "Ter Stegen, with his foot! Cavani cannot believe it!",
    "basis": "sourced"
   },
   {
-   "id": "l154",
+   "id": "l155",
    "voice": "second",
-   "start": 821.21,
-   "end": 824.86,
+   "start": 820.97,
+   "end": 824.62,
    "text": "Keep that one in your pocket. That may be the save of the tie.",
    "caption": "Keep that one in your pocket. That may be the save of the tie.",
    "basis": "opinion"
   },
   {
-   "id": "l155",
+   "id": "l156",
    "voice": "main",
-   "start": 825.85,
-   "end": 828.31,
+   "start": 826.34,
+   "end": 828.8,
    "text": "Yellow, for Neymar. He shakes his head.",
    "caption": "Yellow, for Neymar. He shakes his head.",
    "basis": "sourced"
   },
   {
-   "id": "l156",
+   "id": "l157",
    "voice": "main",
-   "start": 829.91,
-   "end": 833.5,
+   "start": 830.54,
+   "end": 834.13,
    "text": "Fresh legs for Barcelona. On comes Turan. Off goes Iniesta.",
    "caption": "Fresh legs for Barcelona. On comes Turan. Off goes Iniesta.",
    "basis": "sourced"
   },
   {
-   "id": "l157",
-   "voice": "second",
-   "start": 836.44,
-   "end": 839.93,
-   "text": "Cavani is playing with a smile. That is bad news for Pique.",
-   "caption": "Cavani is playing with a smile. That is bad news for Pique.",
-   "basis": "opinion"
-  },
-  {
    "id": "l158",
-   "voice": "second",
-   "start": 842.54,
-   "end": 846.66,
-   "text": "Everybody in here has an opinion about Di Maria. Including Mascherano.",
-   "caption": "Everybody in here has an opinion about Di Maria. Including Mascherano.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 837.45,
+   "end": 841.04,
+   "text": "Nice idea. Suarez lets it run through his legs for Rakitic.",
+   "caption": "Nice idea. Suarez lets it run through his legs for Rakitic.",
+   "basis": "simulated"
   },
   {
    "id": "l159",
+   "voice": "main",
+   "start": 841.34,
+   "end": 844.93,
+   "text": "Kurzawa covers the run, Rabiot takes the ball. Nicely done.",
+   "caption": "Kurzawa covers the run, Rabiot takes the ball. Nicely done.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l160",
+   "voice": "second",
+   "start": 845.23,
+   "end": 849.17,
+   "text": "Suarez has scored one, and now he wants every ball in the building.",
+   "caption": "Suarez has scored one, and now he wants every ball in the building.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l161",
    "voice": "main",
    "start": 850.6,
    "end": 854.48,
@@ -2115,7 +2332,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l160",
+   "id": "l162",
    "voice": "main",
    "start": 854.83,
    "end": 859.33,
@@ -2124,40 +2341,49 @@
    "basis": "sourced"
   },
   {
-   "id": "l161",
+   "id": "l163",
    "voice": "main",
-   "start": 862.64,
-   "end": 866.07,
-   "text": "Di Maria stops, and starts, and he is half a yard clear.",
-   "caption": "Di Maria stops, and starts, and he is half a yard clear.",
+   "start": 862.8,
+   "end": 866.84,
+   "text": "Verratti is in the hole between the lines, and here comes the ball.",
+   "caption": "Verratti is in the hole between the lines, and here comes the ball.",
    "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Di Maria",
+   "skill": "pass_through",
+   "player": "Verratti",
    "team": "PSG"
   },
   {
-   "id": "l162",
+   "id": "l164",
    "voice": "main",
-   "start": 866.37,
-   "end": 868.71,
-   "text": "Pique gets a foot in. Good defending.",
-   "caption": "Pique gets a foot in. Good defending.",
+   "start": 867.14,
+   "end": 869.09,
+   "text": "PSG keep coming. Rabiot again.",
+   "caption": "PSG keep coming. Rabiot again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l165",
+   "voice": "main",
+   "start": 869.39,
+   "end": 872.75,
+   "text": "Too close to Umtiti, and he does not need asking twice.",
+   "caption": "Too close to Umtiti, and he does not need asking twice.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Pique",
+   "skill": "first_touch",
+   "player": "Umtiti",
    "team": "BAR"
   },
   {
-   "id": "l163",
+   "id": "l166",
    "voice": "second",
-   "start": 869.01,
-   "end": 874.44,
-   "text": "There is so much happening away from the ball. Draxler has just run forty metres for nothing.",
-   "caption": "There is so much happening away from the ball. Draxler has just run forty metres for nothing.",
+   "start": 873.05,
+   "end": 877.28,
+   "text": "Di Maria is pulling them all over the place, and somebody should use it.",
+   "caption": "Di Maria is pulling them all over the place, and somebody should use it.",
    "basis": "opinion"
   },
   {
-   "id": "l164",
+   "id": "l167",
    "voice": "second",
    "start": 878.83,
    "end": 884.49,
@@ -2166,16 +2392,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l165",
+   "id": "l168",
    "voice": "second",
-   "start": 887.96,
-   "end": 890.41,
-   "text": "Barcelona need the ball, and PSG know it.",
-   "caption": "Barcelona need the ball, and PSG know it.",
+   "start": 887.33,
+   "end": 890.3,
+   "text": "PSG can sit in their chairs and let Barcelona come.",
+   "caption": "PSG can sit in their chairs and let Barcelona come.",
    "basis": "opinion"
   },
   {
-   "id": "l166",
+   "id": "l169",
    "voice": "main",
    "start": 896.59,
    "end": 898.48,
@@ -2184,7 +2410,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l167",
+   "id": "l170",
    "voice": "main",
    "start": 898.83,
    "end": 900.94,
@@ -2193,43 +2419,44 @@
    "basis": "sourced"
   },
   {
-   "id": "l168",
-   "voice": "main",
-   "start": 905.64,
-   "end": 909.74,
-   "text": "Umtiti has all the time he wants, and all the pitch in front of him.",
-   "caption": "Umtiti has all the time he wants, and all the pitch in front of him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l169",
-   "voice": "main",
-   "start": 910.04,
-   "end": 913.01,
-   "text": "Suarez knocks it past Meunier, and it is a race.",
-   "caption": "Suarez knocks it past Meunier, and it is a race.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l170",
-   "voice": "main",
-   "start": 913.31,
-   "end": 916.78,
-   "text": "PSG get bodies round it, and it comes out the other side.",
-   "caption": "PSG get bodies round it, and it comes out the other side.",
-   "basis": "simulated"
-  },
-  {
    "id": "l171",
-   "voice": "second",
-   "start": 917.08,
-   "end": 920.74,
-   "text": "Barcelona need a calm head, and I think it has to be Busquets.",
-   "caption": "Barcelona need a calm head, and I think it has to be Busquets.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 904.97,
+   "end": 907.37,
+   "text": "Inside to Busquets. Outside to Suarez.",
+   "caption": "Inside to Busquets. Outside to Suarez.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l172",
+   "voice": "main",
+   "start": 907.67,
+   "end": 911.83,
+   "text": "Suarez slips just as he goes to cross it, and PSG are out of trouble.",
+   "caption": "Suarez slips just as he goes to cross it, and PSG are out of trouble.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l173",
+   "voice": "second",
+   "start": 912.13,
+   "end": 915.79,
+   "text": "They are not leaving Suarez alone again. Two men, every time.",
+   "caption": "They are not leaving Suarez alone again. Two men, every time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l174",
+   "voice": "second",
+   "start": 917.64,
+   "end": 920.61,
+   "text": "Barcelona need two. So they need one very quickly.",
+   "caption": "Barcelona need two. So they need one very quickly.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l175",
    "voice": "main",
    "start": 924.72,
    "end": 928.48,
@@ -2238,7 +2465,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l173",
+   "id": "l176",
    "voice": "main",
    "start": 928.83,
    "end": 931.79,
@@ -2247,7 +2474,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l174",
+   "id": "l177",
    "voice": "second",
    "start": 932.14,
    "end": 935.34,
@@ -2256,7 +2483,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l175",
+   "id": "l178",
    "voice": "main",
    "start": 939.13,
    "end": 942.44,
@@ -2265,7 +2492,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l176",
+   "id": "l179",
    "voice": "main",
    "start": 948.83,
    "end": 954.52,
@@ -2275,34 +2502,46 @@
    "law": "penalty_keeper_side"
   },
   {
-   "id": "l177",
+   "id": "l180",
    "voice": "main",
-   "start": 955.83,
-   "end": 959.2,
+   "start": 956.05,
+   "end": 959.42,
    "text": "A change for Barcelona. Sergi Roberto replaces Rafinha.",
    "caption": "A change for Barcelona. Sergi Roberto replaces Rafinha.",
    "basis": "sourced"
   },
   {
-   "id": "l178",
+   "id": "l181",
    "voice": "second",
-   "start": 961.75,
-   "end": 964.72,
-   "text": "Barcelona need two. So they need one very quickly.",
-   "caption": "Barcelona need two. So they need one very quickly.",
+   "start": 962.38,
+   "end": 965.46,
+   "text": "Barcelona are running out of time, and they know it.",
+   "caption": "Barcelona are running out of time, and they know it.",
    "basis": "opinion"
   },
   {
-   "id": "l179",
-   "voice": "second",
-   "start": 966.73,
-   "end": 970.67,
-   "text": "Barcelona have to throw bodies forward. What have they got to lose?",
-   "caption": "Barcelona have to throw bodies forward. What have they got to lose?",
-   "basis": "opinion"
+   "id": "l182",
+   "voice": "main",
+   "start": 965.76,
+   "end": 969.46,
+   "text": "Marquinhos brings it down on his thigh, and looks for Rabiot.",
+   "caption": "Marquinhos brings it down on his thigh, and looks for Rabiot.",
+   "basis": "simulated",
+   "skill": "thigh_control",
+   "player": "Marquinhos",
+   "team": "PSG"
   },
   {
-   "id": "l180",
+   "id": "l183",
+   "voice": "main",
+   "start": 969.76,
+   "end": 972.22,
+   "text": "Umtiti gets up early, and gets it away.",
+   "caption": "Umtiti gets up early, and gets it away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l184",
    "voice": "main",
    "start": 975.97,
    "end": 978.48,
@@ -2311,7 +2550,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l181",
+   "id": "l185",
    "voice": "main",
    "start": 978.83,
    "end": 980.94,
@@ -2320,52 +2559,55 @@
    "basis": "sourced"
   },
   {
-   "id": "l182",
+   "id": "l186",
    "voice": "second",
-   "start": 983.9,
-   "end": 987.16,
+   "start": 984.67,
+   "end": 988.21,
+   "text": "Barcelona need a calm head, and I think it has to be Umtiti.",
+   "caption": "Barcelona need a calm head, and I think it has to be Umtiti.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l187",
+   "voice": "main",
+   "start": 989.9,
+   "end": 993.32,
+   "text": "Barcelona work it out from the left, Umtiti to Busquets.",
+   "caption": "Barcelona work it out from the left, Umtiti to Busquets.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Umtiti",
+   "team": "BAR"
+  },
+  {
+   "id": "l188",
+   "voice": "main",
+   "start": 993.62,
+   "end": 996.19,
+   "text": "Wide now, to Suarez, and he has got room.",
+   "caption": "Wide now, to Suarez, and he has got room.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l189",
+   "voice": "main",
+   "start": 996.49,
+   "end": 999.12,
+   "text": "Marquinhos is not a man to get past twice.",
+   "caption": "Marquinhos is not a man to get past twice.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l190",
+   "voice": "second",
+   "start": 1001.74,
+   "end": 1004.99,
    "text": "Barcelona are putting everything they have into the box.",
    "caption": "Barcelona are putting everything they have into the box.",
    "basis": "opinion"
   },
   {
-   "id": "l183",
-   "voice": "main",
-   "start": 987.46,
-   "end": 990.6,
-   "text": "Thiago Silva hooks it over his shoulder to Matuidi.",
-   "caption": "Thiago Silva hooks it over his shoulder to Matuidi.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l184",
-   "voice": "main",
-   "start": 990.9,
-   "end": 995.0,
-   "text": "It is a little bit in front of Di Maria, and a little bit is enough.",
-   "caption": "It is a little bit in front of Di Maria, and a little bit is enough.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l185",
-   "voice": "second",
-   "start": 996.41,
-   "end": 998.98,
-   "text": "The clock is the best defender PSG have got.",
-   "caption": "The clock is the best defender PSG have got.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l186",
-   "voice": "second",
-   "start": 1000.77,
-   "end": 1005.11,
-   "text": "Barcelona are sending everybody forward. It leaves Ter Stegen very lonely.",
-   "caption": "Barcelona are sending everybody forward. It leaves Ter Stegen very lonely.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l187",
+   "id": "l191",
    "voice": "main",
    "start": 1008.83,
    "end": 1013.5,
@@ -2374,25 +2616,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l188",
-   "voice": "second",
-   "start": 1017.61,
-   "end": 1021.21,
-   "text": "The PSG fans are looking at their watches more than the pitch.",
-   "caption": "The PSG fans are looking at their watches more than the pitch.",
-   "basis": "opinion"
+   "id": "l192",
+   "voice": "main",
+   "start": 1016.73,
+   "end": 1020.15,
+   "text": "Trapp looks long, thinks again, and gives it to Meunier.",
+   "caption": "Trapp looks long, thinks again, and gives it to Meunier.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Trapp",
+   "team": "PSG"
   },
   {
-   "id": "l189",
-   "voice": "second",
-   "start": 1023.66,
-   "end": 1026.52,
-   "text": "Mascherano is playing as a forward now. Why not?",
-   "caption": "Mascherano is playing as a forward now. Why not?",
-   "basis": "opinion"
+   "id": "l193",
+   "voice": "main",
+   "start": 1020.45,
+   "end": 1023.7,
+   "text": "Verratti dinks it over Busquets, for Cavani to chase.",
+   "caption": "Verratti dinks it over Busquets, for Cavani to chase.",
+   "basis": "simulated"
   },
   {
-   "id": "l190",
+   "id": "l194",
+   "voice": "main",
+   "start": 1024.0,
+   "end": 1027.08,
+   "text": "It comes off the knee of Di Maria, and it is gone.",
+   "caption": "It comes off the knee of Di Maria, and it is gone.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l195",
    "voice": "main",
    "start": 1029.13,
    "end": 1032.89,
@@ -2401,52 +2655,52 @@
    "basis": "sourced"
   },
   {
-   "id": "l191",
+   "id": "l196",
    "voice": "main",
-   "start": 1034.23,
-   "end": 1039.35,
+   "start": 1034.74,
+   "end": 1039.87,
    "text": "And here come Paris! Verratti plays it through, Di Maria is running at the goalkeeper!",
    "caption": "And here come Paris! Verratti plays it through, Di Maria is running at the goalkeeper!",
    "basis": "sourced"
   },
   {
-   "id": "l192",
+   "id": "l197",
    "voice": "main",
-   "start": 1039.7,
-   "end": 1045.28,
+   "start": 1040.22,
+   "end": 1045.8,
    "text": "He lifts it, and it drifts wide! Oh, that was the end of the story, and he has not written it!",
    "caption": "He lifts it, and it drifts wide! Oh, that was the end of the story, and he has not written it!",
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l198",
    "voice": "second",
-   "start": 1045.63,
-   "end": 1050.2,
+   "start": 1046.15,
+   "end": 1050.72,
    "text": "Mascherano was right on his heels. Di Maria wants a foul. He does not get it.",
    "caption": "Mascherano was right on his heels. Di Maria wants a foul. He does not get it.",
    "basis": "opinion"
   },
   {
-   "id": "l194",
+   "id": "l199",
    "voice": "main",
-   "start": 1051.79,
-   "end": 1053.68,
+   "start": 1052.12,
+   "end": 1054.01,
    "text": "Neymar, from almost no angle!",
    "caption": "Neymar, from almost no angle!",
    "basis": "sourced"
   },
   {
-   "id": "l195",
+   "id": "l200",
    "voice": "main",
-   "start": 1054.03,
-   "end": 1056.03,
+   "start": 1054.36,
+   "end": 1056.36,
    "text": "It hits Aurier and goes behind.",
    "caption": "It hits Aurier and goes behind.",
    "basis": "sourced"
   },
   {
-   "id": "l196",
+   "id": "l201",
    "voice": "main",
    "start": 1063.18,
    "end": 1068.48,
@@ -2455,7 +2709,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l197",
+   "id": "l202",
    "voice": "main",
    "start": 1069.23,
    "end": 1072.93,
@@ -2464,7 +2718,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l198",
+   "id": "l203",
    "voice": "second",
    "start": 1073.28,
    "end": 1077.85,
@@ -2473,7 +2727,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l199",
+   "id": "l204",
    "voice": "main",
    "start": 1078.2,
    "end": 1082.76,
@@ -2482,52 +2736,43 @@
    "basis": "sourced"
   },
   {
-   "id": "l200",
+   "id": "l205",
    "voice": "main",
-   "start": 1084.64,
-   "end": 1089.31,
+   "start": 1084.39,
+   "end": 1089.06,
    "text": "A long ball into the box, Suarez is there with Marquinhos, and Suarez is down!",
    "caption": "A long ball into the box, Suarez is there with Marquinhos, and Suarez is down!",
    "basis": "sourced"
   },
   {
-   "id": "l201",
+   "id": "l206",
    "voice": "main",
-   "start": 1089.66,
-   "end": 1091.32,
+   "start": 1089.41,
+   "end": 1091.07,
    "text": "Penalty! Another penalty!",
    "caption": "Penalty! Another penalty!",
    "basis": "sourced"
   },
   {
-   "id": "l202",
+   "id": "l207",
    "voice": "second",
-   "start": 1091.67,
-   "end": 1096.64,
+   "start": 1091.42,
+   "end": 1096.39,
    "text": "There was not much in that. There was a hand on his neck, and he was waiting for it.",
    "caption": "There was not much in that. There was a hand on his neck, and he was waiting for it.",
    "basis": "opinion"
   },
   {
-   "id": "l203",
+   "id": "l208",
    "voice": "main",
-   "start": 1097.91,
-   "end": 1100.71,
+   "start": 1098.07,
+   "end": 1100.87,
    "text": "Marquinhos goes into the book. A yellow card.",
    "caption": "Marquinhos goes into the book. A yellow card.",
    "basis": "sourced"
   },
   {
-   "id": "l204",
-   "voice": "second",
-   "start": 1103.67,
-   "end": 1107.78,
-   "text": "Barcelona are leaving a lot of room when they lose it. That is a risk.",
-   "caption": "Barcelona are leaving a lot of room when they lose it. That is a risk.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l205",
+   "id": "l209",
    "voice": "main",
    "start": 1108.97,
    "end": 1111.48,
@@ -2536,7 +2781,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l206",
+   "id": "l210",
    "voice": "main",
    "start": 1112.23,
    "end": 1116.22,
@@ -2545,7 +2790,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l207",
+   "id": "l211",
    "voice": "second",
    "start": 1116.57,
    "end": 1121.6,
@@ -2554,7 +2799,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l208",
+   "id": "l212",
    "voice": "main",
    "start": 1121.95,
    "end": 1127.35,
@@ -2563,7 +2808,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l209",
+   "id": "l213",
    "voice": "second",
    "start": 1127.7,
    "end": 1133.99,
@@ -2572,7 +2817,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l210",
+   "id": "l214",
    "voice": "main",
    "start": 1134.34,
    "end": 1136.45,
@@ -2581,70 +2826,79 @@
    "basis": "sourced"
   },
   {
-   "id": "l211",
+   "id": "l215",
    "voice": "second",
-   "start": 1137.64,
-   "end": 1149.12,
+   "start": 1137.8,
+   "end": 1149.29,
    "text": "Can we go back to the goal from Neymar for a second? He opens his foot and wraps it round the ball. It goes up over the last man in the wall, and then it drops, as if somebody has pulled a string.",
    "caption": "Can we go back to the goal from Neymar for a second? He opens his foot and wraps it round the ball. It goes up over the last man in the wall, and then it drops, as if somebody has pulled a string.",
    "basis": "opinion"
   },
   {
-   "id": "l212",
+   "id": "l216",
    "voice": "main",
-   "start": 1150.38,
-   "end": 1152.61,
+   "start": 1150.56,
+   "end": 1152.79,
    "text": "Umtiti hooks it in, Pique heads it!",
    "caption": "Umtiti hooks it in, Pique heads it!",
    "basis": "sourced"
   },
   {
-   "id": "l213",
+   "id": "l217",
    "voice": "main",
-   "start": 1152.96,
-   "end": 1157.8,
+   "start": 1153.14,
+   "end": 1157.98,
    "text": "Straight at Trapp. He falls on it like a man falling on a suitcase full of money.",
    "caption": "Straight at Trapp. He falls on it like a man falling on a suitcase full of money.",
    "basis": "sourced"
   },
   {
-   "id": "l214",
+   "id": "l218",
    "voice": "main",
-   "start": 1159.37,
-   "end": 1162.45,
+   "start": 1159.36,
+   "end": 1162.44,
    "text": "A change for PSG. Krychowiak comes on for Meunier.",
    "caption": "A change for PSG. Krychowiak comes on for Meunier.",
    "basis": "sourced"
   },
   {
-   "id": "l215",
+   "id": "l219",
+   "voice": "second",
+   "start": 1165.13,
+   "end": 1167.24,
+   "text": "Now the simple things get difficult.",
+   "caption": "Now the simple things get difficult.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l220",
    "voice": "main",
-   "start": 1164.95,
-   "end": 1168.77,
-   "text": "Busquets and Umtiti, the two of them, passing it round Matuidi.",
-   "caption": "Busquets and Umtiti, the two of them, passing it round Matuidi.",
+   "start": 1167.54,
+   "end": 1170.62,
+   "text": "Umtiti calls for it early, and Mascherano listens.",
+   "caption": "Umtiti calls for it early, and Mascherano listens.",
    "basis": "simulated"
   },
   {
-   "id": "l216",
+   "id": "l221",
    "voice": "main",
-   "start": 1169.07,
-   "end": 1172.38,
-   "text": "Sergi Roberto has stayed out wide, and now he gets it.",
-   "caption": "Sergi Roberto has stayed out wide, and now he gets it.",
+   "start": 1170.92,
+   "end": 1173.15,
+   "text": "He runs into a crowd of PSG shirts.",
+   "caption": "He runs into a crowd of PSG shirts.",
    "basis": "simulated"
   },
   {
-   "id": "l217",
-   "voice": "main",
-   "start": 1172.68,
-   "end": 1175.7,
-   "text": "PSG are organised again, and the moment has gone.",
-   "caption": "PSG are organised again, and the moment has gone.",
-   "basis": "simulated"
+   "id": "l222",
+   "voice": "second",
+   "start": 1175.56,
+   "end": 1178.87,
+   "text": "PSG are too honest. Somebody should try something silly.",
+   "caption": "PSG are too honest. Somebody should try something silly.",
+   "basis": "opinion"
   },
   {
-   "id": "l218",
+   "id": "l223",
    "voice": "main",
    "start": 1180.83,
    "end": 1187.54,
@@ -2653,7 +2907,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l219",
+   "id": "l224",
    "voice": "second",
    "start": 1187.89,
    "end": 1190.46,
@@ -2662,16 +2916,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l220",
+   "id": "l225",
    "voice": "main",
-   "start": 1192.04,
-   "end": 1195.12,
+   "start": 1191.71,
+   "end": 1194.79,
    "text": "Verratti is booked. That is a yellow card for PSG.",
    "caption": "Verratti is booked. That is a yellow card for PSG.",
    "basis": "sourced"
   },
   {
-   "id": "l221",
+   "id": "l226",
    "voice": "main",
    "start": 1198.13,
    "end": 1203.48,
@@ -2680,7 +2934,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l222",
+   "id": "l227",
    "voice": "main",
    "start": 1204.23,
    "end": 1209.07,
@@ -2689,7 +2943,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l223",
+   "id": "l228",
    "voice": "second",
    "start": 1209.42,
    "end": 1213.87,
@@ -2698,7 +2952,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l224",
+   "id": "l229",
    "voice": "main",
    "start": 1214.22,
    "end": 1219.97,
@@ -2707,7 +2961,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l225",
+   "id": "l230",
    "voice": "second",
    "start": 1220.32,
    "end": 1228.04,
@@ -2716,7 +2970,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l226",
+   "id": "l231",
    "voice": "main",
    "start": 1228.39,
    "end": 1230.79,
@@ -2725,93 +2979,93 @@
    "basis": "sourced"
   },
   {
-   "id": "l227",
+   "id": "l232",
    "voice": "main",
-   "start": 1232.46,
-   "end": 1234.4,
+   "start": 1232.31,
+   "end": 1234.25,
    "text": "That is it! The final whistle!",
    "caption": "That is it! The final whistle!",
    "basis": "sourced"
   },
   {
-   "id": "l228",
+   "id": "l233",
    "voice": "main",
-   "start": 1234.75,
-   "end": 1242.26,
+   "start": 1234.6,
+   "end": 1242.11,
    "text": "Barcelona are through! Six five over the two matches! Nobody in the history of this competition has come back from further away!",
    "caption": "Barcelona are through! Six five over the two matches! Nobody in the history of this competition has come back from further away!",
    "basis": "sourced"
   },
   {
-   "id": "l229",
+   "id": "l234",
    "voice": "second",
-   "start": 1242.61,
-   "end": 1251.24,
+   "start": 1242.46,
+   "end": 1251.09,
    "text": "The last three goals came after the eighty-seventh minute. Paris were in the quarter-final for eighty-five minutes, and now they are at the airport.",
    "caption": "The last three goals came after the eighty-seventh minute. Paris were in the quarter-final for eighty-five minutes, and now they are at the airport.",
    "basis": "opinion"
   },
   {
-   "id": "l230",
+   "id": "l235",
    "voice": "main",
-   "start": 1251.59,
-   "end": 1259.33,
+   "start": 1251.44,
+   "end": 1259.18,
    "text": "The next day the experts said the ground shook. They meant it. The celebration showed up on an instrument that measures earthquakes.",
    "caption": "The next day the experts said the ground shook. They meant it. The celebration showed up on an instrument that measures earthquakes.",
    "basis": "sourced"
   },
   {
-   "id": "l231",
+   "id": "l236",
    "voice": "main",
-   "start": 1260.48,
-   "end": 1268.16,
+   "start": 1260.33,
+   "end": 1268.01,
    "text": "Goals for Barcelona. Suarez, three. Kurzawa, own goal, forty. Messi, fifty. Neymar, eighty-eight and ninety. Sergi Roberto, ninety.",
    "caption": "Goals for Barcelona. Suarez, three. Kurzawa, own goal, forty. Messi, fifty. Neymar, eighty-eight and ninety. Sergi Roberto, ninety.",
    "basis": "sourced"
   },
   {
-   "id": "l232",
+   "id": "l237",
    "voice": "main",
-   "start": 1268.51,
-   "end": 1270.8,
+   "start": 1268.36,
+   "end": 1270.65,
    "text": "The goal for PSG. Cavani, sixty-two.",
    "caption": "The goal for PSG. Cavani, sixty-two.",
    "basis": "sourced"
   },
   {
-   "id": "l233",
+   "id": "l238",
    "voice": "main",
-   "start": 1271.15,
-   "end": 1273.6,
-   "text": "The count of cards is ten yellow cards.",
-   "caption": "The count of cards is ten yellow cards.",
+   "start": 1271.0,
+   "end": 1274.7,
+   "text": "And the referee goes home with ten yellow cards in his notes.",
+   "caption": "And the referee goes home with ten yellow cards in his notes.",
    "basis": "sourced"
   },
   {
-   "id": "l234",
+   "id": "l239",
    "voice": "second",
-   "start": 1273.95,
-   "end": 1280.35,
+   "start": 1275.05,
+   "end": 1281.45,
    "text": "Somewhere in that stadium there is a man who left at three one, to beat the traffic. I think about him a lot.",
    "caption": "Somewhere in that stadium there is a man who left at three one, to beat the traffic. I think about him a lot.",
    "basis": "sourced"
   },
   {
-   "id": "l235",
+   "id": "l240",
    "voice": "second",
-   "start": 1280.7,
-   "end": 1287.39,
-   "text": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
-   "caption": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
+   "start": 1281.8,
+   "end": 1287.46,
+   "text": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
+   "caption": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
    "basis": "sourced"
   },
   {
-   "id": "l236",
+   "id": "l241",
    "voice": "main",
-   "start": 1287.74,
-   "end": 1292.46,
-   "text": "Thank you for watching. Choose the next match, and we will bring the stick men.",
-   "caption": "Thank you for watching. Choose the next match, and we will bring the stick men.",
+   "start": 1287.81,
+   "end": 1294.07,
+   "text": "If you were there, or if you remember where you watched it, write it down for us. See you at the next one.",
+   "caption": "If you were there, or if you remember where you watched it, write it down for us. See you at the next one.",
    "basis": "opinion"
   }
  ]

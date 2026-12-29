@@ -63,6 +63,7 @@ def read(path):
         elif k in ("M", "S"):
             (cur["body"] if cur is not None else d["_" + sec]).append((k.lower(), v)) if cur is not None else d[sec].append((k.lower(), v))
         elif k == "H": cur["how"] = v
+        elif k == "V": cur["who_"] = v
         elif k == "T": cur["tech"], cur["say"] = [q.strip() for q in v.split("|")]
         elif k == ":": cur, sec = None, v
         elif k.startswith("~"): d["bg"].append((int(k[1:]) if len(k) > 1 else None, v[0].lower(), v[2:]))
@@ -94,8 +95,13 @@ def chances(rec, d, both, pick):
         k = "head_corner" if r["how"] == "head" and way in ("corner", "set piece") else "head_from" if r["how"] == "head" and a else "head" if r["how"] == "head" else "through" if way == "through" and a else "set" if way in ("corner", "set piece") else ("far" if far else "near") + ("_from" if a else "")
         kind = "woodwork" if end in ("bar", "post") else "save" if end in ("low", "high", "mid") else "block" if end == "block" else "chance"; foot = r["how"] + " foot"
         z = dict(p=p, a=a or "", loc=LOC[r["place"]], foot=foot, cap_foot=cap(foot), gk=both[1 - side]["starters"][0]["name"], T=both[side]["team"], O=both[1 - side]["team"])
-        out.append(dict(m=mi, add=add, kind=kind, who="", est=False, lead=pick(Q.LEAD[k], z), body=[("m", pick(Q.RES[end], z))], how="", tech=None, say=None, auto=kind))
+        out.append(dict(m=mi, add=add, kind=kind, who="", est=False, lead=pick(Q.LEAD[k], z), body=[("m", pick(Q.RES[end], z))], how="", tech=None, say=None, auto=kind, shot=dict(player=p, **({"helper": a} if a and a != p else {}), foot="L" if r["how"] == "left" else "R", head=r["how"] == "head",
+                        dist={"close": 5.5, "far": 28, "outside": 20, "tight left": 8, "tight right": 8}.get(r["place"], 11), **({"flank": "right" if "right" in r["place"] else "left"} if "right" in r["place"] or "left" in r["place"] else {}))))
     return out
+
+
+SHOTS = ("save", "chance", "woodwork", "clearance", "disallowed", "block", "free kick")
+NUMBER = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "twelve": 12, "twenty": 20, "twenty-five": 25, "thirty": 30, "thirty-five": 34, "forty": 34}
 
 
 class Match(B.Match):
@@ -107,6 +113,31 @@ class Match(B.Match):
         s.agg = [int(q) for q in d["agg"].split("-")] if d.get("agg") else None; s.night = d["light"] == "night"
         s.bias = [float(q) for q in d["bias"].split("-")] if d.get("bias") else s.agg  # what one side needs on top of the score of the day
         s.warp = [(int(p), int(a), int(b), float(r)) for p, a, b, r in (q.split() for q in d.get("slow", "").split(";") if q.strip())]
+
+    def fill(s, until, first, t0):
+        "nobody plays on between the whistle for a penalty and the kick, or while the referee looks at the screen"
+        k = next((e for e in reversed(s.events) if e["type"] in ("goal", "penalty", "penalty missed") or e.get("act") == "screen"), None)
+        if not k or k["type"] in ("goal", "penalty missed"): super().fill(until, first, t0)
+
+    def shot(s, e, y):
+        "who shoots, who gives him the ball, who is in the way, with what and from where: the picture never guesses it from the words"
+        lead, own = e["lead"] or "", next((t for v, t in e["body"] if v == "m"), ""); o = e.get("shot")
+        if not o:
+            assert e.get("who_"), (y, e["m"], e["kind"], "line V: who shoots (who gives it) < who is in the way")
+            v, _, act = e["who_"].partition("|"); act = act.split(); m = re.fullmatch(r"([^(<]+?)(?: \((.+?)\))?(?: < (.+))?", v.strip()); o = dict(player=m[1], **({"helper": m[2]} if m[2] else {}), **({"by": m[3]} if m[3] else {}))
+            p = re.escape(m[1]); seg = re.split(rf"\b{p}\b", lead)[-1] if lead else own
+            o["head"] = bool(re.search(r"\bhead(s|er)?\b", seg) and not re.search(r"shoots|foot", seg) or re.search(rf"(head of {p}|\b{p}'s head)\b", lead) or re.search(r"\bHe heads it (wide|over)", own))
+            o["foot"] = "L" if re.search(r"left foot|with (the|his) left\b|left-foot", seg, re.I) or re.search(r"with his left\b", own) else "R"
+            t = lead or own; n = [(q, NUMBER[q[1]]) for q in re.finditer(rf"\b({'|'.join(NUMBER)}) (?:metres?|yards?)\b", t) if not re.search(r"\bruns $", t[:q.start()])]
+            o["dist"] = min(34, max(3, n[-1][1])) if n else 19 if re.search(r"outside|(edge|corner) of the (box|area)|on the edge|long way out|far out|distance|thirty|from range", t) else 5.5 if re.search(r"close in|empty|open goal|far post|back post|shoelace|knees", t) else None
+            f = re.search(r"\b(?:on|from|down) (?:the |his )?(left|right)(?: side)?\b(?! foot)", lead)
+            if f and not o["head"] and not re.search(r"cross", lead): o["flank"] = f[1]
+            if "head" in act or "bicycle" in act: o["head"] = "head" in act
+            if act: o["act"] = " ".join(act)
+        n = {q: c for c, q in s.num}
+        for q in ("player", "helper", "by"): assert q not in o or o[q] in n, (y, e["m"], o)
+        assert n.get(o.get("helper"), n[o["player"]]) == n[o["player"]] != n.get(o.get("by")), (y, e["m"], o)
+        return {**{q: v for q, v in o.items() if v is not None}, "team": n[o["player"]], "words": [lead, own]}
 
     def eff(s, c): return s.score[c] + (s.bias[[t["code"] for t in s.t].index(c)] if s.bias else 0)
 
@@ -171,10 +202,16 @@ class Match(B.Match):
         out = []; y = s.y; d = s.f; bas = lambda t: [(v, x, "sourced" if v == "m" else "opinion") for v, x in t]; gi = 0
         rec = f"{ROOT}/films/record/{y.key[:3]}.json"; rec = json.load(open(rec, encoding="utf8")) if os.path.exists(rec) else []
         s.goals = []
-        for e in sorted(d["ev"] + chances(rec, d, s.t, s.choose), key=lambda e: (e["m"], e["add"], e["kind"] != "goal")):
+        for e in sorted(d["ev"] + chances(rec, d, s.t, s.choose), key=lambda e: (e["m"], e["add"], {"penalty": 0, "goal": 1}.get(e["kind"], 2))):
             mi, add, kind = e["m"], e["add"], e["kind"]; lead = e["lead"]
             k = dict(m=mi + add * 1.0, per=mi, pri=2, lead=[("m", lead, "sourced")] if lead else [], body=bas(e["body"]), event=dict(type=kind, minute=f"{mi}+{add}" if add else str(mi), **({"minute_estimated": True} if e["est"] else {})))
             if kind in ("penalty", "penalty missed"): k["pri"] = 1
+            if kind in SHOTS: k["event"].update(s.shot(e, y))
+            elif e.get("who_") == "screen": k["event"]["act"] = "screen"; k["pri"] = 1  # the referee stops the game and goes to look
+            elif e.get("who_"):  # V who was fouled < who did it | how
+                a, _, act = e["who_"].partition("|"); a, _, by = [q.strip() for q in a.partition("<")]; n = {q: c for c, q in s.num}; assert a in n and (not by or n.get(by, n[a]) != n[a]), (y, mi, e["who_"])
+                k["event"].update(hurt=a, hurt_team=n[a], **({"by": by} if by else {}), act=act.strip())
+            else: assert e.get("auto") or kind not in ("penalty", "appeal", "injury", "collision"), (y, mi, kind, "line V: who was fouled, by whom")
             if e.get("auto") and s.rng.random() < .42:
                 t = s.choose_remark(e["auto"])
                 if t: k["body"].append(("s", t, "opinion"))

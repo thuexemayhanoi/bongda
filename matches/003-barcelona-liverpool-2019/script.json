@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 2019,
  "key": "003-barcelona-liverpool-2019",
- "length_s": 1183.3,
+ "length_s": 1182.9,
  "teams": [
   "Barcelona",
   "Liverpool"
@@ -54,8 +54,8 @@
   },
   {
    "name": "second half",
-   "start": 640.97,
-   "end": 1126.97,
+   "start": 641.48,
+   "end": 1127.48,
    "clock_from": 45,
    "clock_to": 92,
    "warp": [
@@ -72,7 +72,18 @@
    "t": 131.1,
    "clock_t": 131.1,
    "type": "chance",
-   "minute": "1"
+   "minute": "1",
+   "player": "Shaqiri",
+   "helper": "Mane",
+   "foot": "L",
+   "head": false,
+   "dist": 11,
+   "flank": "left",
+   "team": "LIV",
+   "words": [
+    "Mane squares it to Shaqiri. Left foot!",
+    "Wide."
+   ]
   },
   {
    "t": 191.1,
@@ -118,13 +129,31 @@
    "t": 261.1,
    "clock_t": 261.1,
    "type": "save",
-   "minute": "14"
+   "minute": "14",
+   "player": "Messi",
+   "helper": "Alba",
+   "head": false,
+   "foot": "L",
+   "team": "BAR",
+   "words": [
+    "Now Messi! Alba cuts it back to him, left foot!",
+    "Alisson pushes it over the top! Good hands!"
+   ]
   },
   {
    "t": 301.1,
    "clock_t": 301.1,
    "type": "save",
-   "minute": "18"
+   "minute": "18",
+   "player": "Coutinho",
+   "helper": "Messi",
+   "head": false,
+   "foot": "R",
+   "team": "BAR",
+   "words": [
+    "Messi finds Coutinho, and Coutinho knows this ground very well!",
+    "Alisson gets down to it!"
+   ]
   },
   {
    "t": 321.1,
@@ -136,13 +165,32 @@
    "t": 341.1,
    "clock_t": 341.1,
    "type": "block",
-   "minute": "22"
+   "minute": "22",
+   "player": "Henderson",
+   "helper": "Robertson",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "team": "LIV",
+   "words": [
+    "Robertson picks out Henderson, in the middle of the box. The shot!",
+    "Smothered by Barcelona, two of them at once."
+   ]
   },
   {
    "t": 351.1,
    "clock_t": 351.1,
    "type": "save",
-   "minute": "23"
+   "minute": "23",
+   "player": "Robertson",
+   "head": false,
+   "foot": "R",
+   "flank": "left",
+   "team": "LIV",
+   "words": [
+    "Robertson goes all the way himself, down the left, and shoots!",
+    "Ter Stegen beats it away from his near post!"
+   ]
   },
   {
    "t": 461.1,
@@ -161,19 +209,41 @@
    "t": 521.1,
    "clock_t": 521.1,
    "type": "injury",
-   "minute": "40"
+   "minute": "40",
+   "hurt": "Robertson",
+   "hurt_team": "LIV",
+   "act": ""
   },
   {
    "t": 551.1,
    "clock_t": 551.1,
    "type": "block",
-   "minute": "43"
+   "minute": "43",
+   "player": "Robertson",
+   "helper": "Henderson",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "LIV",
+   "words": [
+    "Henderson lays it off, and Robertson tries one from outside the box!",
+    "Ter Stegen could not see a thing, and he did not need to. Blocked!"
+   ]
   },
   {
    "t": 561.1,
    "clock_t": 561.1,
    "type": "chance",
-   "minute": "44"
+   "minute": "44",
+   "player": "Alexander-Arnold",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "LIV",
+   "words": [
+    "It drops for Alexander-Arnold, from outside the box!",
+    "Alexander-Arnold drags it wide."
+   ]
   },
   {
    "t": 581.3,
@@ -190,11 +260,20 @@
    "t": 611.1,
    "clock_t": 611.1,
    "type": "save",
-   "minute": "45+4"
+   "minute": "45+4",
+   "player": "Alba",
+   "helper": "Messi",
+   "head": false,
+   "foot": "R",
+   "team": "BAR",
+   "words": [
+    "Messi slips the pass through, Alba is one against one with the keeper!",
+    "Alisson! He comes out, he makes himself big, and he saves it!"
+   ]
   },
   {
-   "t": 651.27,
-   "clock_t": 651.27,
+   "t": 651.78,
+   "clock_t": 651.78,
    "type": "substitution",
    "minute": "46",
    "team": "LIV",
@@ -209,26 +288,44 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 670.97,
-   "clock_t": 670.97,
+   "t": 671.48,
+   "clock_t": 671.48,
    "type": "background",
    "minute": "48"
   },
   {
-   "t": 700.97,
-   "clock_t": 700.97,
+   "t": 701.48,
+   "clock_t": 701.48,
    "type": "save",
-   "minute": "51"
+   "minute": "51",
+   "player": "Van Dijk",
+   "helper": "Alexander-Arnold",
+   "head": false,
+   "foot": "R",
+   "team": "LIV",
+   "words": [
+    "Alexander-Arnold drives it in low, Van Dijk with his heel!",
+    "Ter Stegen keeps it out on the line!"
+   ]
   },
   {
-   "t": 710.97,
-   "clock_t": 710.97,
+   "t": 711.48,
+   "clock_t": 711.48,
    "type": "save",
-   "minute": "52"
+   "minute": "52",
+   "player": "Suarez",
+   "helper": "Messi",
+   "head": false,
+   "foot": "R",
+   "team": "BAR",
+   "words": [
+    "Straight to the other end! Messi puts Suarez through!",
+    "Alisson again! That is one save each inside a minute!"
+   ]
   },
   {
-   "t": 721.17,
-   "clock_t": 721.17,
+   "t": 721.68,
+   "clock_t": 721.68,
    "type": "card",
    "minute": "53",
    "team": "BAR",
@@ -238,8 +335,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 731.53,
-   "clock_t": 730.97,
+   "t": 731.8,
+   "clock_t": 731.48,
    "type": "goal",
    "minute": "54",
    "skill": [
@@ -261,8 +358,8 @@
    }
   },
   {
-   "t": 758.97,
-   "clock_t": 758.97,
+   "t": 759.48,
+   "clock_t": 759.48,
    "type": "goal",
    "minute": "56",
    "skill": [
@@ -284,14 +381,14 @@
    }
   },
   {
-   "t": 786.97,
-   "clock_t": 786.97,
+   "t": 787.48,
+   "clock_t": 787.48,
    "type": "background",
    "minute": "58"
   },
   {
-   "t": 807.27,
-   "clock_t": 807.27,
+   "t": 807.78,
+   "clock_t": 807.78,
    "type": "substitution",
    "minute": "60",
    "team": "BAR",
@@ -306,14 +403,14 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 826.97,
-   "clock_t": 826.97,
+   "t": 827.48,
+   "clock_t": 827.48,
    "type": "background",
    "minute": "62"
   },
   {
-   "t": 867.17,
-   "clock_t": 867.17,
+   "t": 867.68,
+   "clock_t": 867.68,
    "type": "card",
    "minute": "66",
    "team": "LIV",
@@ -323,33 +420,51 @@
    "signal": "yellow_card"
   },
   {
-   "t": 876.97,
-   "clock_t": 876.97,
+   "t": 877.48,
+   "clock_t": 877.48,
    "type": "block",
-   "minute": "67"
+   "minute": "67",
+   "player": "Messi",
+   "head": false,
+   "foot": "R",
+   "team": "BAR",
+   "words": [
+    "Messi wriggles away from two, he hits it!",
+    "Blocked! They came out of the ground to block it!"
+   ]
   },
   {
-   "t": 886.97,
-   "clock_t": 886.97,
+   "t": 887.48,
+   "clock_t": 887.48,
    "type": "save",
-   "minute": "68"
+   "minute": "68",
+   "player": "Messi",
+   "helper": "Rakitic",
+   "head": false,
+   "foot": "R",
+   "flank": "right",
+   "team": "BAR",
+   "words": [
+    "Rakitic lets Messi in on the right, the angle is tight!",
+    "Alisson stands up and stops it!"
+   ]
   },
   {
-   "t": 906.97,
-   "clock_t": 906.97,
+   "t": 907.48,
+   "clock_t": 907.48,
    "type": "law",
    "law": "indirect",
    "minute": "70"
   },
   {
-   "t": 926.97,
-   "clock_t": 926.97,
+   "t": 927.48,
+   "clock_t": 927.48,
    "type": "background",
    "minute": "72"
   },
   {
-   "t": 957.17,
-   "clock_t": 957.17,
+   "t": 957.68,
+   "clock_t": 957.68,
    "type": "card",
    "minute": "75",
    "team": "BAR",
@@ -359,8 +474,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 961.0,
-   "clock_t": 957.27,
+   "t": 961.2,
+   "clock_t": 957.78,
    "type": "substitution",
    "minute": "75",
    "team": "BAR",
@@ -375,20 +490,30 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 969.6,
-   "clock_t": 966.97,
+   "t": 970.38,
+   "clock_t": 967.48,
    "type": "chance",
-   "minute": "76"
+   "minute": "76",
+   "player": "Alexander-Arnold",
+   "helper": "Milner",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "LIV",
+   "words": [
+    "From the set piece it comes to Alexander-Arnold. He shoots!",
+    "Alexander-Arnold gets under it, and it goes over."
+   ]
   },
   {
-   "t": 986.97,
-   "clock_t": 986.97,
+   "t": 987.48,
+   "clock_t": 987.48,
    "type": "story",
    "minute": "78"
   },
   {
-   "t": 998.95,
-   "clock_t": 996.97,
+   "t": 999.47,
+   "clock_t": 997.48,
    "type": "goal",
    "minute": "79",
    "skill": [
@@ -410,8 +535,8 @@
    }
   },
   {
-   "t": 1027.42,
-   "clock_t": 1007.27,
+   "t": 1028.33,
+   "clock_t": 1007.78,
    "type": "substitution",
    "minute": "80",
    "team": "BAR",
@@ -426,14 +551,14 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1032.3,
-   "clock_t": 1016.97,
+   "t": 1033.74,
+   "clock_t": 1017.48,
    "type": "background",
    "minute": "81"
   },
   {
-   "t": 1057.27,
-   "clock_t": 1057.27,
+   "t": 1057.78,
+   "clock_t": 1057.78,
    "type": "substitution",
    "minute": "85",
    "team": "LIV",
@@ -448,20 +573,28 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1066.97,
-   "clock_t": 1066.97,
+   "t": 1067.48,
+   "clock_t": 1067.48,
    "type": "chance",
-   "minute": "86"
+   "minute": "86",
+   "player": "Shaqiri",
+   "head": true,
+   "foot": "R",
+   "team": "LIV",
+   "words": [
+    "Shaqiri gets a free header!",
+    "Over the bar."
+   ]
   },
   {
-   "t": 1086.97,
-   "clock_t": 1086.97,
+   "t": 1087.48,
+   "clock_t": 1087.48,
    "type": "background",
    "minute": "88"
   },
   {
-   "t": 1107.27,
-   "clock_t": 1107.27,
+   "t": 1107.78,
+   "clock_t": 1107.78,
    "type": "substitution",
    "minute": "90",
    "team": "LIV",
@@ -744,120 +877,103 @@
    "id": "l029",
    "voice": "main",
    "start": 138.89,
-   "end": 142.82,
-   "text": "Barcelona win it in midfield, Busquets with a good strong tackle.",
-   "caption": "Barcelona win it in midfield, Busquets with a good strong tackle.",
+   "end": 141.91,
+   "text": "Alba steps in front of Mane and takes it off him.",
+   "caption": "Alba steps in front of Mane and takes it off him.",
    "basis": "simulated",
-   "skill": "standing_tackle"
+   "skill": "interception",
+   "player": "Alba",
+   "team": "BAR"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 143.12,
-   "end": 145.01,
-   "text": "Fabinho, toe first, and away.",
-   "caption": "Fabinho, toe first, and away.",
+   "start": 142.21,
+   "end": 145.41,
+   "text": "Van Dijk shows him the line, and that is a dead end.",
+   "caption": "Van Dijk shows him the line, and that is a dead end.",
    "basis": "simulated"
   },
   {
    "id": "l031",
-   "voice": "main",
-   "start": 147.94,
-   "end": 150.39,
-   "text": "Wide now, to Mane, and he has got room.",
-   "caption": "Wide now, to Mane, and he has got room.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 147.64,
+   "end": 151.47,
+   "text": "They have not stopped singing. I do not think they have breathed.",
+   "caption": "They have not stopped singing. I do not think they have breathed.",
+   "basis": "opinion"
   },
   {
    "id": "l032",
    "voice": "main",
-   "start": 150.69,
-   "end": 153.89,
-   "text": "Sergi Roberto puts it out for a throw. Safety first.",
-   "caption": "Sergi Roberto puts it out for a throw. Safety first.",
-   "basis": "simulated",
-   "skill": "throw_in",
-   "player": "Sergi Roberto",
-   "team": "BAR"
+   "start": 151.77,
+   "end": 155.36,
+   "text": "Liverpool with a quick one, Van Dijk straight into Fabinho.",
+   "caption": "Liverpool with a quick one, Van Dijk straight into Fabinho.",
+   "basis": "simulated"
   },
   {
    "id": "l033",
-   "voice": "second",
-   "start": 154.19,
-   "end": 158.47,
-   "text": "Nice and calm from Alisson. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Alisson. A nervous goalkeeper makes a nervous defence.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 155.66,
+   "end": 159.08,
+   "text": "It comes to nothing, but you can feel Liverpool growing.",
+   "caption": "It comes to nothing, but you can feel Liverpool growing.",
+   "basis": "simulated"
   },
   {
    "id": "l034",
-   "voice": "main",
-   "start": 160.45,
-   "end": 163.59,
-   "text": "Sergi Roberto takes it down on his thigh. No panic.",
-   "caption": "Sergi Roberto takes it down on his thigh. No panic.",
-   "basis": "simulated",
-   "skill": "thigh_control",
-   "player": "Sergi Roberto",
-   "team": "BAR"
+   "voice": "second",
+   "start": 161.08,
+   "end": 164.73,
+   "text": "Suarez keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Suarez keeps drifting inside. That leaves the whole wing open.",
+   "basis": "opinion"
   },
   {
    "id": "l035",
    "voice": "main",
-   "start": 163.89,
-   "end": 166.29,
-   "text": "Vidal to Rakitic, and out to the wing.",
-   "caption": "Vidal to Rakitic, and out to the wing.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Vidal",
-   "team": "BAR"
+   "start": 165.03,
+   "end": 168.23,
+   "text": "Barcelona count their passes. Pique, Vidal, Rakitic.",
+   "caption": "Barcelona count their passes. Pique, Vidal, Rakitic.",
+   "basis": "simulated"
   },
   {
    "id": "l036",
    "voice": "main",
-   "start": 166.59,
-   "end": 168.82,
-   "text": "Robertson has seen that one before.",
-   "caption": "Robertson has seen that one before.",
-   "basis": "simulated",
-   "skill": "interception",
-   "player": "Robertson",
-   "team": "LIV"
+   "start": 168.53,
+   "end": 171.38,
+   "text": "Suarez lets it run too far, and Matip mops up.",
+   "caption": "Suarez lets it run too far, and Matip mops up.",
+   "basis": "simulated"
   },
   {
    "id": "l037",
    "voice": "main",
-   "start": 171.29,
-   "end": 174.59,
-   "text": "Liverpool work it out from the left, Matip to Fabinho.",
-   "caption": "Liverpool work it out from the left, Matip to Fabinho.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Matip",
-   "team": "LIV"
+   "start": 173.2,
+   "end": 177.02,
+   "text": "Milner and Fabinho, the two of them, passing it round Coutinho.",
+   "caption": "Milner and Fabinho, the two of them, passing it round Coutinho.",
+   "basis": "simulated"
   },
   {
    "id": "l038",
    "voice": "main",
-   "start": 174.89,
-   "end": 178.83,
-   "text": "It comes to Origi, number twenty-seven, and he has a man to beat.",
-   "caption": "It comes to Origi, number twenty-seven, and he has a man to beat.",
-   "basis": "simulated",
-   "skill": "first_touch"
+   "start": 177.32,
+   "end": 180.0,
+   "text": "And there is Mane, number ten, on the move.",
+   "caption": "And there is Mane, number ten, on the move.",
+   "basis": "simulated"
   },
   {
    "id": "l039",
    "voice": "main",
-   "start": 179.13,
-   "end": 183.0,
-   "text": "Mane goes looking for contact and finds only Pique and the turf.",
-   "caption": "Mane goes looking for contact and finds only Pique and the turf.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Mane",
-   "team": "LIV"
+   "start": 180.3,
+   "end": 183.49,
+   "text": "Coutinho holds his ground, and Milner runs into him.",
+   "caption": "Coutinho holds his ground, and Milner runs into him.",
+   "basis": "simulated"
   },
   {
    "id": "l040",
@@ -917,18 +1033,18 @@
    "id": "l046",
    "voice": "second",
    "start": 217.55,
-   "end": 222.06,
-   "text": "Fabinho wins it, gives it, and goes to win it again. That is his whole job.",
-   "caption": "Fabinho wins it, gives it, and goes to win it again. That is his whole job.",
+   "end": 220.41,
+   "text": "Van Dijk plays with his head. It saves his legs.",
+   "caption": "Van Dijk plays with his head. It saves his legs.",
    "basis": "opinion"
   },
   {
    "id": "l047",
    "voice": "second",
-   "start": 223.41,
-   "end": 226.84,
-   "text": "Ter Stegen has nothing to do and everything to think about.",
-   "caption": "Ter Stegen has nothing to do and everything to think about.",
+   "start": 221.75,
+   "end": 225.87,
+   "text": "Suarez gives you nothing for an hour, and then he gives you the match.",
+   "caption": "Suarez gives you nothing for an hour, and then he gives you the match.",
    "basis": "opinion"
   },
   {
@@ -965,18 +1081,18 @@
    "id": "l051",
    "voice": "main",
    "start": 245.41,
-   "end": 247.87,
-   "text": "A slip, a bounce, and Fabinho is there.",
-   "caption": "A slip, a bounce, and Fabinho is there.",
+   "end": 249.4,
+   "text": "It is a little bit in front of Suarez, and a little bit is enough.",
+   "caption": "It is a little bit in front of Suarez, and a little bit is enough.",
    "basis": "simulated"
   },
   {
    "id": "l052",
    "voice": "second",
-   "start": 248.17,
-   "end": 251.54,
-   "text": "Some grounds help the home side. This one plays for them.",
-   "caption": "Some grounds help the home side. This one plays for them.",
+   "start": 249.7,
+   "end": 253.98,
+   "text": "Fabinho is on tiptoe, waiting to nip in. He loves that part of the game.",
+   "caption": "Fabinho is on tiptoe, waiting to nip in. He loves that part of the game.",
    "basis": "opinion"
   },
   {
@@ -1000,80 +1116,66 @@
   {
    "id": "l055",
    "voice": "main",
-   "start": 266.06,
-   "end": 269.53,
-   "text": "Suarez chases it back to Alisson, who plays it round him.",
-   "caption": "Suarez chases it back to Alisson, who plays it round him.",
+   "start": 265.91,
+   "end": 269.05,
+   "text": "Henderson finds a pocket of grass and stands in it.",
+   "caption": "Henderson finds a pocket of grass and stands in it.",
    "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Suarez",
-   "team": "BAR"
+   "skill": "pass_short",
+   "player": "Henderson",
+   "team": "LIV"
   },
   {
    "id": "l056",
    "voice": "main",
-   "start": 269.83,
-   "end": 272.12,
-   "text": "Shaqiri holds it up, waits for help.",
-   "caption": "Shaqiri holds it up, waits for help.",
-   "basis": "simulated",
-   "skill": "shield",
-   "player": "Shaqiri",
-   "team": "LIV"
+   "start": 269.35,
+   "end": 272.49,
+   "text": "Lenglet throws himself across, and the ball is his.",
+   "caption": "Lenglet throws himself across, and the ball is his.",
+   "basis": "simulated"
   },
   {
    "id": "l057",
-   "voice": "main",
-   "start": 272.42,
-   "end": 276.12,
-   "text": "Lenglet reads the one-two and walks through the middle of it.",
-   "caption": "Lenglet reads the one-two and walks through the middle of it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 272.79,
+   "end": 276.84,
+   "text": "Barcelona have left the back door open a little. Has anybody noticed?",
+   "caption": "Barcelona have left the back door open a little. Has anybody noticed?",
+   "basis": "opinion"
   },
   {
    "id": "l058",
    "voice": "main",
-   "start": 278.16,
-   "end": 281.47,
-   "text": "Busquets lifts it over Fabinho, and Messi is after it.",
-   "caption": "Busquets lifts it over Fabinho, and Messi is after it.",
+   "start": 279.31,
+   "end": 282.39,
+   "text": "Coutinho asks for it on his left, and it is there.",
+   "caption": "Coutinho asks for it on his left, and it is there.",
    "basis": "simulated",
-   "skill": "chip_pass",
-   "player": "Busquets",
+   "skill": "point_and_call",
+   "player": "Coutinho",
    "team": "BAR"
   },
   {
    "id": "l059",
    "voice": "main",
-   "start": 281.77,
-   "end": 284.79,
-   "text": "Van Dijk gets there with the outside of his boot.",
-   "caption": "Van Dijk gets there with the outside of his boot.",
-   "basis": "simulated",
-   "skill": "pass_outside",
-   "player": "Van Dijk",
-   "team": "LIV"
+   "start": 282.69,
+   "end": 286.17,
+   "text": "Busquets rolls it behind the heel of Fabinho, for Suarez.",
+   "caption": "Busquets rolls it behind the heel of Fabinho, for Suarez.",
+   "basis": "simulated"
   },
   {
    "id": "l060",
-   "voice": "second",
-   "start": 285.09,
-   "end": 288.92,
-   "text": "They have not stopped singing. I do not think they have breathed.",
-   "caption": "They have not stopped singing. I do not think they have breathed.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 286.47,
+   "end": 290.74,
+   "text": "He cannot find a way through, and Barcelona turn round and start again.",
+   "caption": "He cannot find a way through, and Barcelona turn round and start again.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l061",
-   "voice": "second",
-   "start": 290.4,
-   "end": 295.03,
-   "text": "Liverpool have width. What they do not have is somebody arriving in the middle.",
-   "caption": "Liverpool have width. What they do not have is somebody arriving in the middle.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l062",
    "voice": "main",
    "start": 296.63,
    "end": 300.45,
@@ -1082,7 +1184,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l063",
+   "id": "l062",
    "voice": "main",
    "start": 300.8,
    "end": 302.4,
@@ -1091,7 +1193,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l064",
+   "id": "l063",
    "voice": "second",
    "start": 302.75,
    "end": 306.58,
@@ -1100,34 +1202,25 @@
    "basis": "opinion"
   },
   {
-   "id": "l065",
-   "voice": "main",
-   "start": 309.65,
-   "end": 312.79,
-   "text": "Alexander-Arnold, on the ball, inside his own half.",
-   "caption": "Alexander-Arnold, on the ball, inside his own half.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l066",
-   "voice": "main",
-   "start": 313.09,
-   "end": 315.2,
-   "text": "One pass too many from Liverpool.",
-   "caption": "One pass too many from Liverpool.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l067",
+   "id": "l064",
    "voice": "second",
-   "start": 315.5,
-   "end": 318.87,
-   "text": "Liverpool have not lost their heads. That is a good sign.",
-   "caption": "Liverpool have not lost their heads. That is a good sign.",
+   "start": 308.9,
+   "end": 313.13,
+   "text": "Barcelona are narrow, very narrow. Mane should have chalk on his boots.",
+   "caption": "Barcelona are narrow, very narrow. Mane should have chalk on his boots.",
    "basis": "opinion"
   },
   {
-   "id": "l068",
+   "id": "l065",
+   "voice": "second",
+   "start": 314.71,
+   "end": 318.08,
+   "text": "Some grounds help the home side. This one plays for them.",
+   "caption": "Some grounds help the home side. This one plays for them.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l066",
    "voice": "main",
    "start": 320.8,
    "end": 327.17,
@@ -1136,16 +1229,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l069",
+   "id": "l067",
    "voice": "second",
-   "start": 330.58,
-   "end": 333.72,
+   "start": 331.34,
+   "end": 334.48,
    "text": "Liverpool are still in this. Very much still in this.",
    "caption": "Liverpool are still in this. Very much still in this.",
    "basis": "opinion"
   },
   {
-   "id": "l070",
+   "id": "l068",
    "voice": "main",
    "start": 336.46,
    "end": 340.45,
@@ -1154,7 +1247,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l071",
+   "id": "l069",
    "voice": "main",
    "start": 340.8,
    "end": 343.54,
@@ -1163,7 +1256,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l072",
+   "id": "l070",
    "voice": "main",
    "start": 346.69,
    "end": 350.45,
@@ -1172,7 +1265,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l073",
+   "id": "l071",
    "voice": "main",
    "start": 350.8,
    "end": 353.54,
@@ -1181,239 +1274,212 @@
    "basis": "sourced"
   },
   {
+   "id": "l072",
+   "voice": "second",
+   "start": 357.0,
+   "end": 361.4,
+   "text": "Whatever Busquets does, he must not let Henderson face the goal. Not once.",
+   "caption": "Whatever Busquets does, he must not let Henderson face the goal. Not once.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l073",
+   "voice": "main",
+   "start": 361.7,
+   "end": 364.21,
+   "text": "Fabinho, and he waves everybody forward.",
+   "caption": "Fabinho, and he waves everybody forward.",
+   "basis": "simulated"
+  },
+  {
    "id": "l074",
    "voice": "main",
-   "start": 357.0,
-   "end": 359.45,
-   "text": "Alba points where he wants Vidal to go.",
-   "caption": "Alba points where he wants Vidal to go.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Alba",
-   "team": "BAR"
+   "start": 364.51,
+   "end": 368.21,
+   "text": "Not quite the weight on it, and Sergi Roberto says thank you.",
+   "caption": "Not quite the weight on it, and Sergi Roberto says thank you.",
+   "basis": "simulated"
   },
   {
    "id": "l075",
-   "voice": "main",
-   "start": 359.75,
-   "end": 363.29,
-   "text": "Vidal surges through the middle, and Milner is hanging on.",
-   "caption": "Vidal surges through the middle, and Milner is hanging on.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 370.49,
+   "end": 372.66,
+   "text": "Messi just needs one to drop for him.",
+   "caption": "Messi just needs one to drop for him.",
+   "basis": "opinion"
   },
   {
    "id": "l076",
    "voice": "main",
-   "start": 363.59,
-   "end": 366.78,
-   "text": "That is a good, honest tackle from Alexander-Arnold.",
-   "caption": "That is a good, honest tackle from Alexander-Arnold.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Alexander-Arnold",
-   "team": "LIV"
+   "start": 372.96,
+   "end": 376.78,
+   "text": "Lenglet carries it over the halfway line, and nobody stops him.",
+   "caption": "Lenglet carries it over the halfway line, and nobody stops him.",
+   "basis": "simulated"
   },
   {
    "id": "l077",
    "voice": "main",
-   "start": 369.03,
-   "end": 372.51,
-   "text": "Shaqiri puts his body between Sergi Roberto and the ball.",
-   "caption": "Shaqiri puts his body between Sergi Roberto and the ball.",
+   "start": 377.08,
+   "end": 380.61,
+   "text": "Cut out by Robertson, who has had a very tidy game so far.",
+   "caption": "Cut out by Robertson, who has had a very tidy game so far.",
    "basis": "simulated",
-   "skill": "shield",
-   "player": "Shaqiri",
+   "skill": "interception",
+   "player": "Robertson",
    "team": "LIV"
   },
   {
    "id": "l078",
-   "voice": "main",
-   "start": 372.81,
-   "end": 376.23,
-   "text": "Turned away by Sergi Roberto, and Barcelona can breathe.",
-   "caption": "Turned away by Sergi Roberto, and Barcelona can breathe.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 382.68,
+   "end": 386.05,
+   "text": "Liverpool have not lost their heads. That is a good sign.",
+   "caption": "Liverpool have not lost their heads. That is a good sign.",
+   "basis": "opinion"
   },
   {
    "id": "l079",
-   "voice": "second",
-   "start": 376.53,
-   "end": 380.59,
-   "text": "Barcelona have left the back door open a little. Has anybody noticed?",
-   "caption": "Barcelona have left the back door open a little. Has anybody noticed?",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 388.9,
+   "end": 392.6,
+   "text": "Fabinho plays it with the outside of his foot, in to Shaqiri.",
+   "caption": "Fabinho plays it with the outside of his foot, in to Shaqiri.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Fabinho",
+   "team": "LIV"
   },
   {
    "id": "l080",
-   "voice": "second",
-   "start": 382.66,
-   "end": 387.57,
-   "text": "Barcelona have the scoreline, Liverpool have the ball. Which would you rather have?",
-   "caption": "Barcelona have the scoreline, Liverpool have the ball. Which would you rather have?",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 392.9,
+   "end": 396.83,
+   "text": "Liverpool lose it, and look how fast Barcelona get men around it.",
+   "caption": "Liverpool lose it, and look how fast Barcelona get men around it.",
+   "basis": "simulated"
   },
   {
    "id": "l081",
    "voice": "second",
-   "start": 389.96,
-   "end": 393.96,
-   "text": "Barcelona can take a few more risks now, and that makes them better.",
-   "caption": "Barcelona can take a few more risks now, and that makes them better.",
+   "start": 397.13,
+   "end": 402.5,
+   "text": "You see how Shaqiri looks over his shoulder? He knows where Sergi Roberto is, all the time.",
+   "caption": "You see how Shaqiri looks over his shoulder? He knows where Sergi Roberto is, all the time.",
    "basis": "opinion"
   },
   {
    "id": "l082",
    "voice": "main",
-   "start": 396.33,
-   "end": 399.69,
-   "text": "Vidal looks over both shoulders before it comes to him.",
-   "caption": "Vidal looks over both shoulders before it comes to him.",
+   "start": 405.58,
+   "end": 408.55,
+   "text": "Sergi Roberto points where he wants Vidal to go.",
+   "caption": "Sergi Roberto points where he wants Vidal to go.",
    "basis": "simulated",
-   "skill": "scan",
-   "player": "Vidal",
+   "skill": "point_and_call",
+   "player": "Sergi Roberto",
    "team": "BAR"
   },
   {
    "id": "l083",
    "voice": "main",
-   "start": 399.99,
-   "end": 403.92,
-   "text": "Matip stays on his feet, waits for it, and then puts his foot in.",
-   "caption": "Matip stays on his feet, waits for it, and then puts his foot in.",
+   "start": 408.85,
+   "end": 413.35,
+   "text": "Matip keeps showing him the outside, and in the end there is no pitch left.",
+   "caption": "Matip keeps showing him the outside, and in the end there is no pitch left.",
    "basis": "simulated",
-   "skill": "standing_tackle",
+   "skill": "jockey",
    "player": "Matip",
    "team": "LIV"
   },
   {
    "id": "l084",
    "voice": "second",
-   "start": 404.22,
-   "end": 407.76,
-   "text": "Vidal is the metronome. Take him away, and the music stops.",
-   "caption": "Vidal is the metronome. Take him away, and the music stops.",
+   "start": 413.65,
+   "end": 418.56,
+   "text": "Barcelona have the scoreline, Liverpool have the ball. Which would you rather have?",
+   "caption": "Barcelona have the scoreline, Liverpool have the ball. Which would you rather have?",
    "basis": "opinion"
   },
   {
    "id": "l085",
    "voice": "main",
-   "start": 410.04,
-   "end": 412.67,
-   "text": "Mane is on his toes, waiting for this one.",
-   "caption": "Mane is on his toes, waiting for this one.",
+   "start": 421.32,
+   "end": 423.49,
+   "text": "Van Dijk nods it down for Fabinho.",
+   "caption": "Van Dijk nods it down for Fabinho.",
    "basis": "simulated"
   },
   {
    "id": "l086",
    "voice": "main",
-   "start": 412.97,
-   "end": 416.9,
-   "text": "And it will not come down for Mane. Sergi Roberto heads it clear.",
-   "caption": "And it will not come down for Mane. Sergi Roberto heads it clear.",
+   "start": 423.79,
+   "end": 426.82,
+   "text": "Up to Mane, who is all on his own for the moment.",
+   "caption": "Up to Mane, who is all on his own for the moment.",
    "basis": "simulated",
-   "skill": "header",
-   "player": "Sergi Roberto",
-   "team": "BAR"
+   "skill": "pass_short"
   },
   {
    "id": "l087",
-   "voice": "second",
-   "start": 417.2,
-   "end": 420.0,
-   "text": "Liverpool need the ball, and Barcelona know it.",
-   "caption": "Liverpool need the ball, and Barcelona know it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 427.12,
+   "end": 430.25,
+   "text": "A touch from Sergi Roberto, and the danger is over.",
+   "caption": "A touch from Sergi Roberto, and the danger is over.",
+   "basis": "simulated"
   },
   {
    "id": "l088",
-   "voice": "main",
-   "start": 422.45,
-   "end": 425.36,
-   "text": "Ter Stegen throws it, flat and quick, to Pique.",
-   "caption": "Ter Stegen throws it, flat and quick, to Pique.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 430.55,
+   "end": 434.44,
+   "text": "Liverpool go left, right, left, like a man looking for his keys.",
+   "caption": "Liverpool go left, right, left, like a man looking for his keys.",
+   "basis": "opinion"
   },
   {
    "id": "l089",
    "voice": "main",
-   "start": 425.66,
-   "end": 429.36,
-   "text": "Busquets plays it with the outside of his foot, in to Suarez.",
-   "caption": "Busquets plays it with the outside of his foot, in to Suarez.",
+   "start": 436.02,
+   "end": 440.4,
+   "text": "Ter Stegen claps his hands, wants everybody out, and gives it to Lenglet.",
+   "caption": "Ter Stegen claps his hands, wants everybody out, and gives it to Lenglet.",
    "basis": "simulated",
-   "skill": "pass_outside",
-   "player": "Busquets",
+   "skill": "pass_short",
+   "player": "Ter Stegen",
    "team": "BAR"
   },
   {
    "id": "l090",
    "voice": "main",
-   "start": 429.66,
-   "end": 432.68,
-   "text": "He looks for Messi. Messi has gone the other way.",
-   "caption": "He looks for Messi. Messi has gone the other way.",
-   "basis": "simulated",
-   "skill": "scan"
+   "start": 440.7,
+   "end": 445.26,
+   "text": "Suarez is on his own in there, and three Liverpool shirts come away with it.",
+   "caption": "Suarez is on his own in there, and three Liverpool shirts come away with it.",
+   "basis": "simulated"
   },
   {
    "id": "l091",
    "voice": "second",
-   "start": 432.98,
-   "end": 436.87,
-   "text": "Barcelona have more of the ball. That is a statistic, not a goal.",
-   "caption": "Barcelona have more of the ball. That is a statistic, not a goal.",
+   "start": 445.56,
+   "end": 449.96,
+   "text": "Cakir has been busy with his pocket. Everybody knows where the line is now.",
+   "caption": "Cakir has been busy with his pocket. Everybody knows where the line is now.",
    "basis": "opinion"
   },
   {
    "id": "l092",
    "voice": "second",
-   "start": 438.18,
-   "end": 441.72,
-   "text": "I like the look of Liverpool when they play it forward early.",
-   "caption": "I like the look of Liverpool when they play it forward early.",
+   "start": 453.02,
+   "end": 456.73,
+   "text": "It is funny, everybody watches the ball. Watch Milner instead.",
+   "caption": "It is funny, everybody watches the ball. Watch Milner instead.",
    "basis": "opinion"
   },
   {
    "id": "l093",
-   "voice": "main",
-   "start": 444.57,
-   "end": 447.2,
-   "text": "Alexander-Arnold nods it down for Fabinho.",
-   "caption": "Alexander-Arnold nods it down for Fabinho.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l094",
-   "voice": "main",
-   "start": 447.5,
-   "end": 449.95,
-   "text": "Milner clips it up to the head of Mane.",
-   "caption": "Milner clips it up to the head of Mane.",
-   "basis": "simulated",
-   "skill": "chip_pass",
-   "player": "Milner",
-   "team": "LIV"
-  },
-  {
-   "id": "l095",
-   "voice": "main",
-   "start": 450.25,
-   "end": 452.88,
-   "text": "Not this time. Coutinho gets back in time.",
-   "caption": "Not this time. Coutinho gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l096",
-   "voice": "second",
-   "start": 453.18,
-   "end": 457.18,
-   "text": "Watch the space behind Sergi Roberto. That is where I would play it.",
-   "caption": "Watch the space behind Sergi Roberto. That is where I would play it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l097",
    "voice": "second",
    "start": 460.8,
    "end": 465.88,
@@ -1423,55 +1489,74 @@
    "law": "throw_in"
   },
   {
-   "id": "l098",
-   "voice": "second",
-   "start": 469.56,
-   "end": 473.39,
-   "text": "Good players make time. Busquets has made himself a whole second.",
-   "caption": "Good players make time. Busquets has made himself a whole second.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l099",
-   "voice": "second",
-   "start": 475.88,
-   "end": 478.57,
-   "text": "Lenglet is a good size for this kind of match.",
-   "caption": "Lenglet is a good size for this kind of match.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l100",
-   "voice": "second",
-   "start": 481.45,
-   "end": 485.34,
-   "text": "You do not envy Cakir. Every decision, half the ground disagrees.",
-   "caption": "You do not envy Cakir. Every decision, half the ground disagrees.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l101",
+   "id": "l094",
    "voice": "main",
-   "start": 485.64,
-   "end": 488.66,
-   "text": "Barcelona go from right to left, Lenglet to Alba.",
-   "caption": "Barcelona go from right to left, Lenglet to Alba.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Lenglet",
-   "team": "BAR"
-  },
-  {
-   "id": "l102",
-   "voice": "main",
-   "start": 488.96,
-   "end": 493.0,
-   "text": "Suarez and Messi go for the same ball, and neither of them gets it.",
-   "caption": "Suarez and Messi go for the same ball, and neither of them gets it.",
+   "start": 468.29,
+   "end": 472.0,
+   "text": "Back it goes to Alisson, and he starts the whole thing again.",
+   "caption": "Back it goes to Alisson, and he starts the whole thing again.",
    "basis": "simulated"
   },
   {
-   "id": "l103",
+   "id": "l095",
+   "voice": "main",
+   "start": 472.3,
+   "end": 475.95,
+   "text": "Round the corner goes Origi, with Sergi Roberto for company.",
+   "caption": "Round the corner goes Origi, with Sergi Roberto for company.",
+   "basis": "simulated",
+   "skill": "pass_outside"
+  },
+  {
+   "id": "l096",
+   "voice": "main",
+   "start": 476.25,
+   "end": 480.07,
+   "text": "Barcelona get bodies round it, and it comes out the other side.",
+   "caption": "Barcelona get bodies round it, and it comes out the other side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l097",
+   "voice": "second",
+   "start": 480.37,
+   "end": 484.77,
+   "text": "Sergi Roberto would rather be anywhere else than one against one with Origi.",
+   "caption": "Sergi Roberto would rather be anywhere else than one against one with Origi.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l098",
+   "voice": "main",
+   "start": 487.01,
+   "end": 490.54,
+   "text": "Mane chases it back to Ter Stegen, who plays it round him.",
+   "caption": "Mane chases it back to Ter Stegen, who plays it round him.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Mane",
+   "team": "LIV"
+  },
+  {
+   "id": "l099",
+   "voice": "main",
+   "start": 490.84,
+   "end": 494.21,
+   "text": "Three passes, four passes, and Barcelona are moving up.",
+   "caption": "Three passes, four passes, and Barcelona are moving up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l100",
+   "voice": "main",
+   "start": 494.51,
+   "end": 497.53,
+   "text": "Robertson blocks the road, and Barcelona go home.",
+   "caption": "Robertson blocks the road, and Barcelona go home.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l101",
    "voice": "second",
    "start": 500.8,
    "end": 506.05,
@@ -1480,25 +1565,25 @@
    "basis": "sourced"
   },
   {
+   "id": "l102",
+   "voice": "second",
+   "start": 509.35,
+   "end": 512.55,
+   "text": "Fabinho has been the quickest thinker out there so far.",
+   "caption": "Fabinho has been the quickest thinker out there so far.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l103",
+   "voice": "second",
+   "start": 515.14,
+   "end": 517.94,
+   "text": "Liverpool need the ball, and Barcelona know it.",
+   "caption": "Liverpool need the ball, and Barcelona know it.",
+   "basis": "opinion"
+  },
+  {
    "id": "l104",
-   "voice": "second",
-   "start": 508.89,
-   "end": 513.74,
-   "text": "A goalkeeper works all the time, even now. Alisson moves up when his team move up.",
-   "caption": "A goalkeeper works all the time, even now. Alisson moves up when his team move up.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l105",
-   "voice": "second",
-   "start": 515.73,
-   "end": 519.73,
-   "text": "Mane gives you nothing for an hour, and then he gives you the match.",
-   "caption": "Mane gives you nothing for an hour, and then he gives you the match.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l106",
    "voice": "main",
    "start": 520.8,
    "end": 527.74,
@@ -1507,7 +1592,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l107",
+   "id": "l105",
    "voice": "second",
    "start": 528.09,
    "end": 532.6,
@@ -1516,16 +1601,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l108",
+   "id": "l106",
    "voice": "second",
-   "start": 536.39,
-   "end": 540.73,
-   "text": "In the seat of Ernesto Valverde, I would be quite pleased with that shape.",
-   "caption": "In the seat of Ernesto Valverde, I would be quite pleased with that shape.",
+   "start": 536.91,
+   "end": 541.53,
+   "text": "When Henderson has it, everybody else starts to run. That tells you something.",
+   "caption": "When Henderson has it, everybody else starts to run. That tells you something.",
    "basis": "opinion"
   },
   {
-   "id": "l109",
+   "id": "l107",
    "voice": "main",
    "start": 546.35,
    "end": 550.45,
@@ -1534,7 +1619,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l110",
+   "id": "l108",
    "voice": "main",
    "start": 550.8,
    "end": 554.79,
@@ -1543,7 +1628,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l111",
+   "id": "l109",
    "voice": "main",
    "start": 557.26,
    "end": 560.45,
@@ -1552,7 +1637,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l112",
+   "id": "l110",
    "voice": "main",
    "start": 560.8,
    "end": 562.8,
@@ -1561,37 +1646,34 @@
    "basis": "sourced"
   },
   {
-   "id": "l113",
+   "id": "l111",
    "voice": "main",
-   "start": 566.03,
-   "end": 569.74,
-   "text": "From one side to the other, Matip, Van Dijk, and now Fabinho.",
-   "caption": "From one side to the other, Matip, Van Dijk, and now Fabinho.",
+   "start": 565.46,
+   "end": 569.39,
+   "text": "A flat pass from Alexander-Arnold, straight through to Henderson.",
+   "caption": "A flat pass from Alexander-Arnold, straight through to Henderson.",
    "basis": "simulated"
+  },
+  {
+   "id": "l112",
+   "voice": "main",
+   "start": 569.69,
+   "end": 572.77,
+   "text": "Liverpool want it too quickly, and it comes apart.",
+   "caption": "Liverpool want it too quickly, and it comes apart.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l113",
+   "voice": "second",
+   "start": 573.07,
+   "end": 577.47,
+   "text": "Origi has the legs of Lenglet over ten metres. Over thirty, I am not sure.",
+   "caption": "Origi has the legs of Lenglet over ten metres. Over thirty, I am not sure.",
+   "basis": "opinion"
   },
   {
    "id": "l114",
-   "voice": "main",
-   "start": 570.04,
-   "end": 572.15,
-   "text": "Henderson drives forward with it.",
-   "caption": "Henderson drives forward with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l115",
-   "voice": "main",
-   "start": 572.45,
-   "end": 576.55,
-   "text": "Sergi Roberto takes no chances, and it goes back where it came from.",
-   "caption": "Sergi Roberto takes no chances, and it goes back where it came from.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Sergi Roberto",
-   "team": "BAR"
-  },
-  {
-   "id": "l116",
    "voice": "main",
    "start": 581.0,
    "end": 584.42,
@@ -1600,43 +1682,43 @@
    "basis": "sourced"
   },
   {
+   "id": "l115",
+   "voice": "second",
+   "start": 588.46,
+   "end": 592.17,
+   "text": "Barcelona are enjoying this. Look at how they ask for the ball.",
+   "caption": "Barcelona are enjoying this. Look at how they ask for the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l116",
+   "voice": "main",
+   "start": 594.55,
+   "end": 597.8,
+   "text": "Suarez goes outside, then inside, then outside again.",
+   "caption": "Suarez goes outside, then inside, then outside again.",
+   "basis": "simulated"
+  },
+  {
    "id": "l117",
    "voice": "main",
-   "start": 587.26,
-   "end": 590.57,
-   "text": "Barcelona count their passes. Lenglet, Rakitic, Vidal.",
-   "caption": "Barcelona count their passes. Lenglet, Rakitic, Vidal.",
+   "start": 598.1,
+   "end": 601.06,
+   "text": "And Henderson is first again. I am losing count.",
+   "caption": "And Henderson is first again. I am losing count.",
    "basis": "simulated"
   },
   {
    "id": "l118",
-   "voice": "main",
-   "start": 590.87,
-   "end": 593.16,
-   "text": "Barcelona have five men forward now.",
-   "caption": "Barcelona have five men forward now.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l119",
-   "voice": "main",
-   "start": 593.46,
-   "end": 596.14,
-   "text": "That is where Messi wanted it a second ago.",
-   "caption": "That is where Messi wanted it a second ago.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l120",
    "voice": "second",
-   "start": 596.44,
-   "end": 600.84,
-   "text": "Suarez is asking questions. Alexander-Arnold does not have all the answers.",
-   "caption": "Suarez is asking questions. Alexander-Arnold does not have all the answers.",
+   "start": 601.36,
+   "end": 605.36,
+   "text": "Messi and Suarez are too close together. One man can mark them both.",
+   "caption": "Messi and Suarez are too close together. One man can mark them both.",
    "basis": "opinion"
   },
   {
-   "id": "l121",
+   "id": "l119",
    "voice": "main",
    "start": 606.23,
    "end": 610.45,
@@ -1645,7 +1727,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l122",
+   "id": "l120",
    "voice": "main",
    "start": 610.8,
    "end": 614.5,
@@ -1654,7 +1736,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l123",
+   "id": "l121",
    "voice": "second",
    "start": 614.85,
    "end": 619.31,
@@ -1663,7 +1745,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l124",
+   "id": "l122",
    "voice": "main",
    "start": 621.1,
    "end": 624.07,
@@ -1672,433 +1754,455 @@
    "basis": "sourced"
   },
   {
-   "id": "l125",
+   "id": "l123",
    "voice": "main",
    "start": 624.42,
-   "end": 627.21,
-   "text": "On aggregate, Barcelona three, Liverpool one.",
-   "caption": "On aggregate, Barcelona three, Liverpool one.",
+   "end": 627.72,
+   "text": "And on aggregate it is Barcelona three, Liverpool one.",
+   "caption": "And on aggregate it is Barcelona three, Liverpool one.",
    "basis": "sourced"
   },
   {
-   "id": "l126",
+   "id": "l124",
    "voice": "second",
-   "start": 627.56,
-   "end": 631.44,
+   "start": 628.07,
+   "end": 631.96,
    "text": "One nil, and it could be three all. Alisson has been magnificent.",
    "caption": "One nil, and it could be three all. Alisson has been magnificent.",
    "basis": "opinion"
   },
   {
-   "id": "l127",
+   "id": "l125",
    "voice": "main",
-   "start": 631.79,
-   "end": 635.33,
+   "start": 632.31,
+   "end": 635.84,
    "text": "Robertson is not coming back. Liverpool have to change it.",
    "caption": "Robertson is not coming back. Liverpool have to change it.",
    "basis": "sourced"
   },
   {
-   "id": "l128",
+   "id": "l126",
    "voice": "main",
-   "start": 636.88,
-   "end": 640.02,
+   "start": 637.39,
+   "end": 640.53,
    "text": "Here they come again. The second half is under way.",
    "caption": "Here they come again. The second half is under way.",
    "basis": "sourced"
   },
   {
-   "id": "l129",
+   "id": "l127",
    "voice": "second",
-   "start": 643.73,
-   "end": 647.05,
-   "text": "Barcelona can sit in their chairs and let Liverpool come.",
-   "caption": "Barcelona can sit in their chairs and let Liverpool come.",
+   "start": 643.56,
+   "end": 647.67,
+   "text": "Liverpool are leaving a lot of room when they lose it. That is a risk.",
+   "caption": "Liverpool are leaving a lot of room when they lose it. That is a risk.",
    "basis": "opinion"
   },
   {
-   "id": "l130",
+   "id": "l128",
    "voice": "main",
-   "start": 650.97,
-   "end": 655.69,
+   "start": 651.48,
+   "end": 656.2,
    "text": "The board goes up for Liverpool at half-time. Wijnaldum comes on for Robertson.",
    "caption": "The board goes up for Liverpool at half-time. Wijnaldum comes on for Robertson.",
    "basis": "sourced"
   },
   {
-   "id": "l131",
+   "id": "l129",
    "voice": "main",
-   "start": 658.57,
-   "end": 661.48,
-   "text": "Wijnaldum heads it on, Henderson runs after it.",
-   "caption": "Wijnaldum heads it on, Henderson runs after it.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Wijnaldum",
-   "team": "LIV"
+   "start": 659.39,
+   "end": 662.64,
+   "text": "Fabinho swings it out to Origi, and follows his pass.",
+   "caption": "Fabinho swings it out to Origi, and follows his pass.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l130",
+   "voice": "main",
+   "start": 662.94,
+   "end": 664.71,
+   "text": "Vidal, toe first, and away.",
+   "caption": "Vidal, toe first, and away.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l131",
+   "voice": "second",
+   "start": 665.01,
+   "end": 668.9,
+   "text": "Shaqiri has gone quiet. That worries me more than when he is loud.",
+   "caption": "Shaqiri has gone quiet. That worries me more than when he is loud.",
+   "basis": "opinion"
   },
   {
    "id": "l132",
    "voice": "main",
-   "start": 661.78,
-   "end": 665.14,
-   "text": "Two touches from Origi, and he is facing the right way.",
-   "caption": "Two touches from Origi, and he is facing the right way.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 665.44,
-   "end": 668.8,
-   "text": "Coutinho holds his ground, and Henderson runs into him.",
-   "caption": "Coutinho holds his ground, and Henderson runs into him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l134",
-   "voice": "main",
-   "start": 670.67,
-   "end": 674.31,
+   "start": 671.18,
+   "end": 674.83,
    "text": "Wijnaldum is on for Robertson, so Milner drops to left back.",
    "caption": "Wijnaldum is on for Robertson, so Milner drops to left back.",
    "basis": "sourced"
   },
   {
-   "id": "l135",
+   "id": "l133",
+   "voice": "second",
+   "start": 677.86,
+   "end": 682.37,
+   "text": "Fabinho wins it, gives it, and goes to win it again. That is his whole job.",
+   "caption": "Fabinho wins it, gives it, and goes to win it again. That is his whole job.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l134",
    "voice": "main",
-   "start": 677.69,
-   "end": 681.05,
-   "text": "Messi runs at Van Dijk, and the noise goes up a little.",
-   "caption": "Messi runs at Van Dijk, and the noise goes up a little.",
+   "start": 683.71,
+   "end": 687.58,
+   "text": "Suarez lays it into the path of Rakitic, who has come from deep.",
+   "caption": "Suarez lays it into the path of Rakitic, who has come from deep.",
    "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Messi",
+   "skill": "pass_through",
+   "player": "Suarez",
    "team": "BAR"
   },
   {
-   "id": "l136",
+   "id": "l135",
    "voice": "main",
-   "start": 681.35,
-   "end": 683.92,
-   "text": "Milner was there again. He is everywhere.",
-   "caption": "Milner was there again. He is everywhere.",
+   "start": 687.88,
+   "end": 691.65,
+   "text": "Lovely football from Barcelona, with nothing at the end of it.",
+   "caption": "Lovely football from Barcelona, with nothing at the end of it.",
    "basis": "simulated"
   },
   {
+   "id": "l136",
+   "voice": "second",
+   "start": 691.95,
+   "end": 695.83,
+   "text": "You need one player who is not nervous. For Barcelona it is Vidal.",
+   "caption": "You need one player who is not nervous. For Barcelona it is Vidal.",
+   "basis": "opinion"
+  },
+  {
    "id": "l137",
-   "voice": "second",
-   "start": 684.22,
-   "end": 686.45,
-   "text": "Suarez just needs one to drop for him.",
-   "caption": "Suarez just needs one to drop for him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l138",
-   "voice": "second",
-   "start": 689.02,
-   "end": 693.36,
-   "text": "The distances are too big. Fabinho and Shaqiri are in different postcodes.",
-   "caption": "The distances are too big. Fabinho and Shaqiri are in different postcodes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l139",
    "voice": "main",
-   "start": 696.78,
-   "end": 700.32,
+   "start": 697.29,
+   "end": 700.83,
    "text": "Alexander-Arnold drives it in low, Van Dijk with his heel!",
    "caption": "Alexander-Arnold drives it in low, Van Dijk with his heel!",
    "basis": "sourced"
   },
   {
-   "id": "l140",
+   "id": "l138",
    "voice": "main",
-   "start": 700.67,
-   "end": 702.95,
+   "start": 701.18,
+   "end": 703.46,
    "text": "Ter Stegen keeps it out on the line!",
    "caption": "Ter Stegen keeps it out on the line!",
    "basis": "sourced"
   },
   {
-   "id": "l141",
+   "id": "l139",
    "voice": "main",
-   "start": 707.07,
-   "end": 710.32,
+   "start": 707.58,
+   "end": 710.83,
    "text": "Straight to the other end! Messi puts Suarez through!",
    "caption": "Straight to the other end! Messi puts Suarez through!",
    "basis": "sourced"
   },
   {
-   "id": "l142",
+   "id": "l140",
    "voice": "main",
-   "start": 710.67,
-   "end": 713.92,
+   "start": 711.18,
+   "end": 714.43,
    "text": "Alisson again! That is one save each inside a minute!",
    "caption": "Alisson again! That is one save each inside a minute!",
    "basis": "sourced"
   },
   {
-   "id": "l143",
+   "id": "l141",
    "voice": "main",
-   "start": 720.87,
-   "end": 724.29,
+   "start": 721.38,
+   "end": 724.8,
    "text": "The referee has seen enough. Rakitic gets a yellow card.",
    "caption": "The referee has seen enough. Rakitic gets a yellow card.",
    "basis": "sourced"
   },
   {
-   "id": "l144",
+   "id": "l142",
    "voice": "second",
-   "start": 724.64,
-   "end": 725.95,
+   "start": 725.15,
+   "end": 726.46,
    "text": "That one was handball.",
    "caption": "That one was handball.",
    "basis": "sourced"
   },
   {
-   "id": "l145",
+   "id": "l143",
    "voice": "main",
-   "start": 727.62,
-   "end": 731.38,
+   "start": 727.89,
+   "end": 731.65,
    "text": "Alexander-Arnold loses it, he wins it back, he crosses it low!",
    "caption": "Alexander-Arnold loses it, he wins it back, he crosses it low!",
    "basis": "sourced"
   },
   {
-   "id": "l146",
+   "id": "l144",
    "voice": "main",
-   "start": 731.73,
-   "end": 734.64,
+   "start": 732.0,
+   "end": 734.91,
    "text": "Wijnaldum! It goes through Ter Stegen! Two nil!",
    "caption": "Wijnaldum! It goes through Ter Stegen! Two nil!",
    "basis": "sourced"
   },
   {
-   "id": "l147",
+   "id": "l145",
    "voice": "second",
-   "start": 734.99,
-   "end": 740.48,
+   "start": 735.26,
+   "end": 740.75,
    "text": "He is only on because Robertson was kicked. He was angry that he did not start. You can tell.",
    "caption": "He is only on because Robertson was kicked. He was angry that he did not start. You can tell.",
    "basis": "opinion"
   },
   {
-   "id": "l148",
+   "id": "l146",
    "voice": "main",
-   "start": 740.83,
-   "end": 745.67,
+   "start": 741.1,
+   "end": 745.94,
    "text": "Wijnaldum, number five, in the fifty-fourth minute. Barcelona nil, Liverpool two.",
    "caption": "Wijnaldum, number five, in the fifty-fourth minute. Barcelona nil, Liverpool two.",
    "basis": "sourced"
   },
   {
-   "id": "l149",
+   "id": "l147",
    "voice": "second",
-   "start": 746.02,
-   "end": 753.5,
+   "start": 746.29,
+   "end": 753.77,
    "text": "He arrives late, on purpose. If he comes early, he has a man on him. He comes late, he has the whole penalty spot to himself.",
    "caption": "He arrives late, on purpose. If he comes early, he has a man on him. He comes late, he has the whole penalty spot to himself.",
    "basis": "opinion"
   },
   {
-   "id": "l150",
+   "id": "l148",
    "voice": "main",
-   "start": 754.89,
-   "end": 758.76,
+   "start": 755.27,
+   "end": 759.15,
    "text": "They kick off, they lose it, and here is Shaqiri with the cross!",
    "caption": "They kick off, they lose it, and here is Shaqiri with the cross!",
    "basis": "sourced"
   },
   {
-   "id": "l151",
+   "id": "l149",
    "voice": "main",
-   "start": 759.11,
-   "end": 762.87,
+   "start": 759.58,
+   "end": 763.34,
    "text": "Wijnaldum! With his head! Three nil! It is level! It is level!",
    "caption": "Wijnaldum! With his head! Three nil! It is level! It is level!",
    "basis": "sourced"
   },
   {
-   "id": "l152",
+   "id": "l150",
    "voice": "second",
-   "start": 763.22,
-   "end": 768.31,
+   "start": 763.69,
+   "end": 768.77,
    "text": "Two minutes! Two goals in two minutes, from a substitute! I cannot hear myself think!",
    "caption": "Two minutes! Two goals in two minutes, from a substitute! I cannot hear myself think!",
    "basis": "opinion"
   },
   {
-   "id": "l153",
+   "id": "l151",
    "voice": "main",
-   "start": 768.66,
-   "end": 773.55,
+   "start": 769.12,
+   "end": 774.02,
    "text": "Wijnaldum, number five, in the fifty-sixth minute. Barcelona nil, Liverpool three.",
    "caption": "Wijnaldum, number five, in the fifty-sixth minute. Barcelona nil, Liverpool three.",
    "basis": "sourced"
   },
   {
-   "id": "l154",
+   "id": "l152",
    "voice": "second",
-   "start": 773.9,
-   "end": 780.59,
+   "start": 774.37,
+   "end": 781.05,
    "text": "He is not a tall man. He jumps before Lenglet does, and that is all it takes. The ball goes back the way it came.",
    "caption": "He is not a tall man. He jumps before Lenglet does, and that is all it takes. The ball goes back the way it came.",
    "basis": "opinion"
   },
   {
-   "id": "l155",
+   "id": "l153",
    "voice": "main",
-   "start": 780.94,
-   "end": 783.11,
-   "text": "And on aggregate it is three each.",
-   "caption": "And on aggregate it is three each.",
+   "start": 781.4,
+   "end": 783.06,
+   "text": "On aggregate, three each.",
+   "caption": "On aggregate, three each.",
    "basis": "sourced"
   },
   {
-   "id": "l156",
+   "id": "l154",
    "voice": "main",
-   "start": 786.67,
-   "end": 791.34,
+   "start": 787.18,
+   "end": 791.85,
    "text": "Alexander-Arnold is twenty. He grew up a few streets from the training ground.",
    "caption": "Alexander-Arnold is twenty. He grew up a few streets from the training ground.",
    "basis": "sourced"
   },
   {
+   "id": "l155",
+   "voice": "main",
+   "start": 796.28,
+   "end": 798.57,
+   "text": "Now Liverpool build, through Milner.",
+   "caption": "Now Liverpool build, through Milner.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l156",
+   "voice": "main",
+   "start": 798.87,
+   "end": 802.4,
+   "text": "Henderson lifts it over Coutinho, and Shaqiri is after it.",
+   "caption": "Henderson lifts it over Coutinho, and Shaqiri is after it.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Henderson",
+   "team": "LIV"
+  },
+  {
    "id": "l157",
    "voice": "main",
-   "start": 794.55,
-   "end": 797.18,
-   "text": "Henderson, and he waves everybody forward.",
-   "caption": "Henderson, and he waves everybody forward.",
-   "basis": "simulated"
+   "start": 802.7,
+   "end": 805.5,
+   "text": "Sergi Roberto gets a foot in. Good defending.",
+   "caption": "Sergi Roberto gets a foot in. Good defending.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Sergi Roberto",
+   "team": "BAR"
   },
   {
    "id": "l158",
    "voice": "main",
-   "start": 797.48,
-   "end": 799.99,
-   "text": "Alba leans in, and Shaqiri goes nowhere.",
-   "caption": "Alba leans in, and Shaqiri goes nowhere.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l159",
-   "voice": "second",
-   "start": 800.29,
-   "end": 803.78,
-   "text": "Alexander-Arnold and Wijnaldum have hardly put a foot wrong.",
-   "caption": "Alexander-Arnold and Wijnaldum have hardly put a foot wrong.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l160",
-   "voice": "main",
-   "start": 806.97,
-   "end": 810.05,
+   "start": 807.48,
+   "end": 810.56,
    "text": "Barcelona make a change. Semedo replaces Coutinho.",
    "caption": "Barcelona make a change. Semedo replaces Coutinho.",
    "basis": "sourced"
   },
   {
-   "id": "l161",
-   "voice": "second",
-   "start": 812.66,
-   "end": 816.89,
-   "text": "When Barcelona lose it, count how many run back. That is the real test.",
-   "caption": "When Barcelona lose it, count how many run back. That is the real test.",
-   "basis": "opinion"
+   "id": "l159",
+   "voice": "main",
+   "start": 813.03,
+   "end": 816.4,
+   "text": "Semedo waits for the traffic to clear, and off he goes.",
+   "caption": "Semedo waits for the traffic to clear, and off he goes.",
+   "basis": "simulated",
+   "skill": "clearance",
+   "player": "Semedo",
+   "team": "BAR"
   },
   {
-   "id": "l162",
+   "id": "l160",
    "voice": "main",
-   "start": 817.19,
-   "end": 820.1,
-   "text": "Lenglet stretches, reaches it, and keeps it in.",
-   "caption": "Lenglet stretches, reaches it, and keeps it in.",
+   "start": 816.7,
+   "end": 820.74,
+   "text": "Suarez takes a kick on the ankle, stays up, and plays it to Semedo.",
+   "caption": "Suarez takes a kick on the ankle, stays up, and plays it to Semedo.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Suarez",
+   "team": "BAR"
+  },
+  {
+   "id": "l161",
+   "voice": "main",
+   "start": 821.04,
+   "end": 824.92,
+   "text": "Liverpool shut the gate, with Henderson the last man through it.",
+   "caption": "Liverpool shut the gate, with Henderson the last man through it.",
    "basis": "simulated"
   },
   {
-   "id": "l163",
-   "voice": "main",
-   "start": 820.4,
-   "end": 823.93,
-   "text": "Cut out by Wijnaldum, who has had a very tidy game so far.",
-   "caption": "Cut out by Wijnaldum, who has had a very tidy game so far.",
-   "basis": "simulated",
-   "skill": "interception",
-   "player": "Wijnaldum",
-   "team": "LIV"
-  },
-  {
-   "id": "l164",
+   "id": "l162",
    "voice": "second",
-   "start": 826.67,
-   "end": 833.06,
+   "start": 827.18,
+   "end": 833.57,
    "text": "Here is the sum now. One goal for Liverpool, and they lead. One goal for Barcelona, and Liverpool need two.",
    "caption": "Here is the sum now. One goal for Liverpool, and they lead. One goal for Barcelona, and Liverpool need two.",
    "basis": "sourced"
   },
   {
+   "id": "l163",
+   "voice": "second",
+   "start": 837.83,
+   "end": 843.14,
+   "text": "Busquets is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "caption": "Busquets is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l164",
+   "voice": "main",
+   "start": 844.57,
+   "end": 847.25,
+   "text": "A simple ball from Van Dijk into Henderson.",
+   "caption": "A simple ball from Van Dijk into Henderson.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Van Dijk",
+   "team": "LIV"
+  },
+  {
    "id": "l165",
    "voice": "main",
-   "start": 836.57,
-   "end": 839.7,
-   "text": "A header from Van Dijk, and it drops for Henderson.",
-   "caption": "A header from Van Dijk, and it drops for Henderson.",
+   "start": 847.55,
+   "end": 850.06,
+   "text": "Mane cushions it, first time, to Milner.",
+   "caption": "Mane cushions it, first time, to Milner.",
    "basis": "simulated",
-   "skill": "header",
-   "player": "Van Dijk",
+   "skill": "first_touch",
+   "player": "Mane",
    "team": "LIV"
   },
   {
    "id": "l166",
    "voice": "main",
-   "start": 840.0,
-   "end": 843.82,
-   "text": "Origi lays it into the path of Fabinho, who has come from deep.",
-   "caption": "Origi lays it into the path of Fabinho, who has come from deep.",
-   "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Origi",
-   "team": "LIV"
+   "start": 850.36,
+   "end": 853.33,
+   "text": "Alba gets his body in the way, and that is that.",
+   "caption": "Alba gets his body in the way, and that is that.",
+   "basis": "simulated"
   },
   {
    "id": "l167",
    "voice": "main",
-   "start": 844.12,
-   "end": 848.34,
-   "text": "Sergi Roberto waits for Origi to show him the ball, and then takes it.",
-   "caption": "Sergi Roberto waits for Origi to show him the ball, and then takes it.",
+   "start": 854.88,
+   "end": 857.56,
+   "text": "He slides it into Messi, between the lines.",
+   "caption": "He slides it into Messi, between the lines.",
    "basis": "simulated",
-   "skill": "scan",
-   "player": "Sergi Roberto",
-   "team": "BAR"
+   "skill": "pass_through"
   },
   {
    "id": "l168",
-   "voice": "second",
-   "start": 851.0,
-   "end": 856.31,
-   "text": "Watch how Messi uses his body. Alexander-Arnold can see the ball, but he cannot get to it.",
-   "caption": "Watch how Messi uses his body. Alexander-Arnold can see the ball, but he cannot get to it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 857.86,
+   "end": 861.11,
+   "text": "Almost. Henderson got the very end of his boot to it.",
+   "caption": "Almost. Henderson got the very end of his boot to it.",
+   "basis": "simulated"
   },
   {
    "id": "l169",
    "voice": "second",
-   "start": 858.28,
-   "end": 862.22,
-   "text": "Messi has not had a clean look at goal yet. He only ever needs one.",
-   "caption": "Messi has not had a clean look at goal yet. He only ever needs one.",
+   "start": 861.41,
+   "end": 864.9,
+   "text": "Cakir has the best view in the ground, and the hardest job.",
+   "caption": "Cakir has the best view in the ground, and the hardest job.",
    "basis": "opinion"
   },
   {
    "id": "l170",
    "voice": "main",
-   "start": 866.87,
-   "end": 869.15,
+   "start": 867.38,
+   "end": 869.66,
    "text": "Yellow card for Matip, of Liverpool.",
    "caption": "Yellow card for Matip, of Liverpool.",
    "basis": "sourced"
@@ -2106,8 +2210,8 @@
   {
    "id": "l171",
    "voice": "main",
-   "start": 873.75,
-   "end": 876.32,
+   "start": 874.26,
+   "end": 876.83,
    "text": "Messi wriggles away from two, he hits it!",
    "caption": "Messi wriggles away from two, he hits it!",
    "basis": "sourced"
@@ -2115,8 +2219,8 @@
   {
    "id": "l172",
    "voice": "main",
-   "start": 876.67,
-   "end": 879.69,
+   "start": 877.18,
+   "end": 880.2,
    "text": "Blocked! They came out of the ground to block it!",
    "caption": "Blocked! They came out of the ground to block it!",
    "basis": "sourced"
@@ -2124,8 +2228,8 @@
   {
    "id": "l173",
    "voice": "main",
-   "start": 882.95,
-   "end": 886.32,
+   "start": 883.46,
+   "end": 886.83,
    "text": "Rakitic lets Messi in on the right, the angle is tight!",
    "caption": "Rakitic lets Messi in on the right, the angle is tight!",
    "basis": "sourced"
@@ -2133,8 +2237,8 @@
   {
    "id": "l174",
    "voice": "main",
-   "start": 886.67,
-   "end": 888.67,
+   "start": 887.18,
+   "end": 889.18,
    "text": "Alisson stands up and stops it!",
    "caption": "Alisson stands up and stops it!",
    "basis": "sourced"
@@ -2142,434 +2246,507 @@
   {
    "id": "l175",
    "voice": "second",
-   "start": 893.16,
-   "end": 896.53,
-   "text": "Barcelona want the wide areas. That is where the room is.",
-   "caption": "Barcelona want the wide areas. That is where the room is.",
+   "start": 891.64,
+   "end": 894.84,
+   "text": "Mane likes it to his feet. Give it to him to his feet.",
+   "caption": "Mane likes it to his feet. Give it to him to his feet.",
    "basis": "opinion"
   },
   {
    "id": "l176",
-   "voice": "second",
-   "start": 899.35,
-   "end": 902.04,
-   "text": "Mane is on his own up there. He looks lonely.",
-   "caption": "Mane is on his own up there. He looks lonely.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 896.96,
+   "end": 899.7,
+   "text": "Here is Fabinho, with time to lift his head.",
+   "caption": "Here is Fabinho, with time to lift his head.",
+   "basis": "simulated"
   },
   {
    "id": "l177",
    "voice": "main",
-   "start": 906.67,
-   "end": 913.78,
+   "start": 900.0,
+   "end": 902.29,
+   "text": "Liverpool have five men forward now.",
+   "caption": "Liverpool have five men forward now.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l178",
+   "voice": "main",
+   "start": 902.59,
+   "end": 904.93,
+   "text": "Lenglet slides in and takes it clean.",
+   "caption": "Lenglet slides in and takes it clean.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Lenglet",
+   "team": "BAR"
+  },
+  {
+   "id": "l179",
+   "voice": "main",
+   "start": 907.18,
+   "end": 914.29,
    "text": "When the referee holds one arm straight up, the free kick is indirect. Somebody else has to touch it before it can go in.",
    "caption": "When the referee holds one arm straight up, the free kick is indirect. Somebody else has to touch it before it can go in.",
    "basis": "sourced",
    "law": "indirect"
   },
   {
-   "id": "l178",
+   "id": "l180",
    "voice": "second",
-   "start": 917.57,
-   "end": 922.32,
-   "text": "Wijnaldum is shouting at everybody. He is allowed to, he has not made a mistake.",
-   "caption": "Wijnaldum is shouting at everybody. He is allowed to, he has not made a mistake.",
+   "start": 917.62,
+   "end": 921.5,
+   "text": "You do not envy Cakir. Every decision, half the ground disagrees.",
+   "caption": "You do not envy Cakir. Every decision, half the ground disagrees.",
    "basis": "opinion"
   },
   {
-   "id": "l179",
+   "id": "l181",
    "voice": "main",
-   "start": 926.67,
-   "end": 930.54,
+   "start": 927.18,
+   "end": 931.05,
    "text": "Salah is up in the stand. On his T-shirt it says, never give up.",
    "caption": "Salah is up in the stand. On his T-shirt it says, never give up.",
    "basis": "sourced"
   },
   {
-   "id": "l180",
-   "voice": "main",
-   "start": 934.06,
-   "end": 936.4,
-   "text": "Ter Stegen, to Alba, to Semedo. Easy.",
-   "caption": "Ter Stegen, to Alba, to Semedo. Easy.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l181",
-   "voice": "main",
-   "start": 936.7,
-   "end": 939.44,
-   "text": "Alexander-Arnold hooks it away, off balance.",
-   "caption": "Alexander-Arnold hooks it away, off balance.",
-   "basis": "simulated"
-  },
-  {
    "id": "l182",
    "voice": "second",
-   "start": 939.74,
-   "end": 942.54,
-   "text": "This is where the big players put their hand up.",
-   "caption": "This is where the big players put their hand up.",
+   "start": 934.28,
+   "end": 937.08,
+   "text": "Suarez does his best work before the ball comes.",
+   "caption": "Suarez does his best work before the ball comes.",
    "basis": "opinion"
   },
   {
    "id": "l183",
-   "voice": "second",
-   "start": 944.93,
-   "end": 950.48,
-   "text": "Liverpool are passing it well, but they are passing it in front of Barcelona, not behind them.",
-   "caption": "Liverpool are passing it well, but they are passing it in front of Barcelona, not behind them.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 939.76,
+   "end": 942.5,
+   "text": "Ter Stegen takes his time, then finds Pique.",
+   "caption": "Ter Stegen takes his time, then finds Pique.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Ter Stegen",
+   "team": "BAR"
   },
   {
    "id": "l184",
    "voice": "main",
-   "start": 956.87,
-   "end": 959.26,
+   "start": 942.8,
+   "end": 945.71,
+   "text": "Semedo drags it back with his studs, and turns.",
+   "caption": "Semedo drags it back with his studs, and turns.",
+   "basis": "simulated",
+   "skill": "drag_back",
+   "player": "Semedo",
+   "team": "BAR"
+  },
+  {
+   "id": "l185",
+   "voice": "main",
+   "start": 946.01,
+   "end": 948.8,
+   "text": "Liverpool close the middle, and that is that.",
+   "caption": "Liverpool close the middle, and that is that.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l186",
+   "voice": "second",
+   "start": 951.14,
+   "end": 954.45,
+   "text": "Sergi Roberto has got two jobs there, and only two legs.",
+   "caption": "Sergi Roberto has got two jobs there, and only two legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l187",
+   "voice": "main",
+   "start": 957.38,
+   "end": 959.78,
    "text": "And there is a yellow card for Semedo.",
    "caption": "And there is a yellow card for Semedo.",
    "basis": "sourced"
   },
   {
-   "id": "l185",
+   "id": "l188",
    "voice": "main",
-   "start": 961.2,
-   "end": 964.73,
+   "start": 961.4,
+   "end": 964.94,
    "text": "Fresh legs for Barcelona. On comes Arthur. Off goes Vidal.",
    "caption": "Fresh legs for Barcelona. On comes Arthur. Off goes Vidal.",
    "basis": "sourced"
   },
   {
-   "id": "l186",
+   "id": "l189",
    "voice": "main",
-   "start": 965.86,
-   "end": 969.45,
+   "start": 966.63,
+   "end": 970.23,
    "text": "From the set piece it comes to Alexander-Arnold. He shoots!",
    "caption": "From the set piece it comes to Alexander-Arnold. He shoots!",
    "basis": "sourced"
   },
   {
-   "id": "l187",
+   "id": "l190",
    "voice": "main",
-   "start": 969.8,
-   "end": 972.83,
+   "start": 970.58,
+   "end": 973.6,
    "text": "Alexander-Arnold gets under it, and it goes over.",
    "caption": "Alexander-Arnold gets under it, and it goes over.",
    "basis": "sourced"
   },
   {
-   "id": "l188",
+   "id": "l191",
    "voice": "second",
-   "start": 973.18,
-   "end": 975.75,
+   "start": 973.95,
+   "end": 976.52,
    "text": "The defender did just enough to put him off.",
    "caption": "The defender did just enough to put him off.",
    "basis": "opinion"
   },
   {
-   "id": "l189",
+   "id": "l192",
    "voice": "second",
-   "start": 979.48,
-   "end": 981.88,
-   "text": "You can feel it. One goal wins this now.",
-   "caption": "You can feel it. One goal wins this now.",
+   "start": 979.37,
+   "end": 983.09,
+   "text": "Barcelona have left one side open, and I am not sure they know.",
+   "caption": "Barcelona have left one side open, and I am not sure they know.",
    "basis": "opinion"
   },
   {
-   "id": "l190",
+   "id": "l193",
    "voice": "main",
-   "start": 986.67,
-   "end": 993.61,
+   "start": 987.18,
+   "end": 994.12,
    "text": "Corner to Liverpool, on the right. Alexander-Arnold walks away from the ball, as if somebody else is going to take it.",
    "caption": "Corner to Liverpool, on the right. Alexander-Arnold walks away from the ball, as if somebody else is going to take it.",
    "basis": "sourced"
   },
   {
-   "id": "l191",
+   "id": "l194",
    "voice": "main",
-   "start": 994.98,
-   "end": 998.8,
+   "start": 995.5,
+   "end": 999.32,
    "text": "No, he turns round, and he takes it! Barcelona are not looking!",
    "caption": "No, he turns round, and he takes it! Barcelona are not looking!",
    "basis": "sourced"
   },
   {
-   "id": "l192",
+   "id": "l195",
    "voice": "main",
-   "start": 999.15,
-   "end": 1002.86,
+   "start": 999.67,
+   "end": 1003.37,
    "text": "Origi! Four nil! Barcelona were asleep! They were all asleep!",
    "caption": "Origi! Four nil! Barcelona were asleep! They were all asleep!",
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l196",
    "voice": "second",
-   "start": 1003.21,
-   "end": 1009.09,
+   "start": 1003.72,
+   "end": 1009.61,
    "text": "A twenty year old did that. He saw eleven men with their backs turned, and one friend who was awake.",
    "caption": "A twenty year old did that. He saw eleven men with their backs turned, and one friend who was awake.",
    "basis": "opinion"
   },
   {
-   "id": "l194",
+   "id": "l197",
    "voice": "main",
-   "start": 1009.44,
-   "end": 1014.62,
+   "start": 1009.96,
+   "end": 1015.14,
    "text": "Origi, number twenty-seven, in the seventy-ninth minute. Barcelona nil, Liverpool four.",
    "caption": "Origi, number twenty-seven, in the seventy-ninth minute. Barcelona nil, Liverpool four.",
    "basis": "sourced"
   },
   {
-   "id": "l195",
+   "id": "l198",
    "voice": "second",
-   "start": 1014.97,
-   "end": 1023.08,
+   "start": 1015.49,
+   "end": 1023.6,
    "text": "The ball bounces up at him, awkward, at knee height. He has half a second. He keeps his knee over it, and he lifts it high into the net.",
    "caption": "The ball bounces up at him, awkward, at knee height. He has half a second. He keeps his knee over it, and he lifts it high into the net.",
    "basis": "opinion"
   },
   {
-   "id": "l196",
+   "id": "l199",
    "voice": "main",
-   "start": 1023.43,
-   "end": 1026.57,
-   "text": "Over the two legs, Liverpool four, Barcelona three.",
-   "caption": "Over the two legs, Liverpool four, Barcelona three.",
+   "start": 1023.95,
+   "end": 1027.31,
+   "text": "And on aggregate it is Liverpool four, Barcelona three.",
+   "caption": "And on aggregate it is Liverpool four, Barcelona three.",
    "basis": "sourced"
   },
   {
-   "id": "l197",
+   "id": "l200",
    "voice": "main",
-   "start": 1027.62,
-   "end": 1031.21,
+   "start": 1028.53,
+   "end": 1032.12,
    "text": "A change for Barcelona. Rakitic goes off, and Malcom is on.",
    "caption": "A change for Barcelona. Rakitic goes off, and Malcom is on.",
    "basis": "sourced"
   },
   {
-   "id": "l198",
+   "id": "l201",
    "voice": "main",
-   "start": 1032.5,
-   "end": 1037.8,
+   "start": 1033.94,
+   "end": 1039.24,
    "text": "Liverpool were in this final last year as well, in Kiev, and they lost it to Real Madrid.",
    "caption": "Liverpool were in this final last year as well, in Kiev, and they lost it to Real Madrid.",
    "basis": "sourced"
   },
   {
-   "id": "l199",
-   "voice": "second",
-   "start": 1041.34,
-   "end": 1045.16,
-   "text": "Fabinho saw it. Good players see it. The very good ones play it.",
-   "caption": "Fabinho saw it. Good players see it. The very good ones play it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l200",
-   "voice": "second",
-   "start": 1047.01,
-   "end": 1051.98,
-   "text": "Look at Milner before he gets it. Two looks over his shoulder. That is half the job.",
-   "caption": "Look at Milner before he gets it. Two looks over his shoulder. That is half the job.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l201",
-   "voice": "main",
-   "start": 1056.97,
-   "end": 1060.39,
-   "text": "A change for Liverpool. Origi goes off, and Gomez is on.",
-   "caption": "A change for Liverpool. Origi goes off, and Gomez is on.",
-   "basis": "sourced"
-  },
-  {
    "id": "l202",
    "voice": "main",
-   "start": 1064.54,
-   "end": 1066.32,
-   "text": "Shaqiri gets a free header!",
-   "caption": "Shaqiri gets a free header!",
-   "basis": "sourced"
+   "start": 1043.87,
+   "end": 1046.72,
+   "text": "Fabinho wriggles free of Semedo, near halfway.",
+   "caption": "Fabinho wriggles free of Semedo, near halfway.",
+   "basis": "simulated"
   },
   {
    "id": "l203",
    "voice": "main",
-   "start": 1066.67,
-   "end": 1067.64,
-   "text": "Over the bar.",
-   "caption": "Over the bar.",
-   "basis": "sourced"
+   "start": 1047.02,
+   "end": 1050.67,
+   "text": "Liverpool pull them left, and then hit it right, to Shaqiri.",
+   "caption": "Liverpool pull them left, and then hit it right, to Shaqiri.",
+   "basis": "simulated",
+   "skill": "pass_long"
   },
   {
    "id": "l204",
-   "voice": "second",
-   "start": 1071.11,
-   "end": 1074.88,
-   "text": "Liverpool are dropping deeper and deeper. That is always a risk.",
-   "caption": "Liverpool are dropping deeper and deeper. That is always a risk.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1050.97,
+   "end": 1053.08,
+   "text": "And Semedo tracks back to win it.",
+   "caption": "And Semedo tracks back to win it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Semedo",
+   "team": "BAR"
   },
   {
    "id": "l205",
    "voice": "second",
-   "start": 1077.69,
-   "end": 1081.4,
-   "text": "Liverpool are counting seconds, Barcelona are counting chances.",
-   "caption": "Liverpool are counting seconds, Barcelona are counting chances.",
+   "start": 1053.38,
+   "end": 1056.35,
+   "text": "Barcelona have stopped passing and started praying.",
+   "caption": "Barcelona have stopped passing and started praying.",
    "basis": "opinion"
   },
   {
    "id": "l206",
    "voice": "main",
-   "start": 1086.67,
-   "end": 1091.11,
-   "text": "Barcelona still need only one goal. One goal would send them to the final.",
-   "caption": "Barcelona still need only one goal. One goal would send them to the final.",
+   "start": 1057.48,
+   "end": 1060.9,
+   "text": "A change for Liverpool. Origi goes off, and Gomez is on.",
+   "caption": "A change for Liverpool. Origi goes off, and Gomez is on.",
    "basis": "sourced"
   },
   {
    "id": "l207",
-   "voice": "second",
-   "start": 1094.44,
-   "end": 1098.72,
-   "text": "Whatever Semedo does, he must not let Henderson face the goal. Not once.",
-   "caption": "Whatever Semedo does, he must not let Henderson face the goal. Not once.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l208",
-   "voice": "second",
-   "start": 1101.08,
-   "end": 1104.51,
-   "text": "One mistake from Liverpool, and this whole place explodes.",
-   "caption": "One mistake from Liverpool, and this whole place explodes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l209",
    "voice": "main",
-   "start": 1106.97,
-   "end": 1111.18,
-   "text": "The board goes up for Liverpool. On comes Sturridge. Off goes Shaqiri.",
-   "caption": "The board goes up for Liverpool. On comes Sturridge. Off goes Shaqiri.",
+   "start": 1065.05,
+   "end": 1066.83,
+   "text": "Shaqiri gets a free header!",
+   "caption": "Shaqiri gets a free header!",
    "basis": "sourced"
   },
   {
-   "id": "l210",
+   "id": "l208",
+   "voice": "main",
+   "start": 1067.18,
+   "end": 1068.16,
+   "text": "Over the bar.",
+   "caption": "Over the bar.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l209",
    "voice": "second",
-   "start": 1113.93,
-   "end": 1118.44,
-   "text": "Lenglet has Mane in his pocket for the moment. Pockets have holes, mind you.",
-   "caption": "Lenglet has Mane in his pocket for the moment. Pockets have holes, mind you.",
+   "start": 1071.14,
+   "end": 1074.91,
+   "text": "Liverpool are dropping deeper and deeper. That is always a risk.",
+   "caption": "Liverpool are dropping deeper and deeper. That is always a risk.",
    "basis": "opinion"
+  },
+  {
+   "id": "l210",
+   "voice": "main",
+   "start": 1075.21,
+   "end": 1079.03,
+   "text": "Ter Stegen sweeps it up with his feet, and finds Sergi Roberto.",
+   "caption": "Ter Stegen sweeps it up with his feet, and finds Sergi Roberto.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Ter Stegen",
+   "team": "BAR"
   },
   {
    "id": "l211",
    "voice": "main",
-   "start": 1118.74,
-   "end": 1121.6,
-   "text": "Wijnaldum takes a touch and has a look around.",
-   "caption": "Wijnaldum takes a touch and has a look around.",
+   "start": 1079.33,
+   "end": 1082.19,
+   "text": "It is a yard behind Messi, and he has to stop.",
+   "caption": "It is a yard behind Messi, and he has to stop.",
    "basis": "simulated"
   },
   {
    "id": "l212",
    "voice": "main",
-   "start": 1121.9,
-   "end": 1124.81,
-   "text": "Lenglet blocks the road, and Liverpool go home.",
-   "caption": "Lenglet blocks the road, and Liverpool go home.",
-   "basis": "simulated"
+   "start": 1087.18,
+   "end": 1091.62,
+   "text": "Barcelona still need only one goal. One goal would send them to the final.",
+   "caption": "Barcelona still need only one goal. One goal would send them to the final.",
+   "basis": "sourced"
   },
   {
    "id": "l213",
    "voice": "main",
-   "start": 1126.97,
-   "end": 1129.99,
-   "text": "He puts the whistle to his mouth. It is finished!",
-   "caption": "He puts the whistle to his mouth. It is finished!",
-   "basis": "sourced"
+   "start": 1095.18,
+   "end": 1098.32,
+   "text": "Shaqiri and Mane, side by side, both asking for it.",
+   "caption": "Shaqiri and Mane, side by side, both asking for it.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Mane",
+   "team": "LIV"
   },
   {
    "id": "l214",
    "voice": "main",
-   "start": 1130.34,
-   "end": 1134.9,
-   "text": "Liverpool are in the final! They were three down, and they are in the final!",
-   "caption": "Liverpool are in the final! They were three down, and they are in the final!",
-   "basis": "sourced"
+   "start": 1098.62,
+   "end": 1101.19,
+   "text": "Pique leans in, and Shaqiri goes nowhere.",
+   "caption": "Pique leans in, and Shaqiri goes nowhere.",
+   "basis": "simulated"
   },
   {
    "id": "l215",
    "voice": "second",
-   "start": 1135.25,
-   "end": 1140.62,
-   "text": "No Salah, no Firmino, and two goals each from the men who were supposed to be on the bench.",
-   "caption": "No Salah, no Firmino, and two goals each from the men who were supposed to be on the bench.",
+   "start": 1101.49,
+   "end": 1105.54,
+   "text": "Alisson has kept them out up to now. He will be counting the minutes.",
+   "caption": "Alisson has kept them out up to now. He will be counting the minutes.",
    "basis": "opinion"
   },
   {
    "id": "l216",
    "voice": "main",
-   "start": 1140.97,
-   "end": 1146.37,
-   "text": "The players stand arm in arm in front of the red end, and the whole ground sings with them.",
-   "caption": "The players stand arm in arm in front of the red end, and the whole ground sings with them.",
+   "start": 1107.48,
+   "end": 1111.69,
+   "text": "The board goes up for Liverpool. On comes Sturridge. Off goes Shaqiri.",
+   "caption": "The board goes up for Liverpool. On comes Sturridge. Off goes Shaqiri.",
    "basis": "sourced"
   },
   {
    "id": "l217",
    "voice": "second",
-   "start": 1146.72,
-   "end": 1151.12,
-   "text": "I have seen better teams than this one. I have not seen many better nights.",
-   "caption": "I have seen better teams than this one. I have not seen many better nights.",
+   "start": 1115.53,
+   "end": 1118.04,
+   "text": "Alba is playing as a forward now. Why not?",
+   "caption": "Alba is playing as a forward now. Why not?",
    "basis": "opinion"
   },
   {
    "id": "l218",
-   "voice": "main",
-   "start": 1152.27,
-   "end": 1157.51,
-   "text": "Goals for Liverpool. Origi, seven and seventy-nine. Wijnaldum, fifty-four and fifty-six.",
-   "caption": "Goals for Liverpool. Origi, seven and seventy-nine. Wijnaldum, fifty-four and fifty-six.",
-   "basis": "sourced"
+   "voice": "second",
+   "start": 1119.63,
+   "end": 1122.94,
+   "text": "Barcelona need something special, and they need it soon.",
+   "caption": "Barcelona need something special, and they need it soon.",
+   "basis": "opinion"
   },
   {
    "id": "l219",
    "voice": "main",
-   "start": 1157.86,
-   "end": 1161.62,
-   "text": "And the referee goes home with five yellow cards in his notes.",
-   "caption": "And the referee goes home with five yellow cards in his notes.",
+   "start": 1127.48,
+   "end": 1130.5,
+   "text": "He puts the whistle to his mouth. It is finished!",
+   "caption": "He puts the whistle to his mouth. It is finished!",
    "basis": "sourced"
   },
   {
    "id": "l220",
-   "voice": "second",
-   "start": 1161.97,
-   "end": 1167.34,
-   "text": "And please, when there is a corner against you, look at the ball. Always look at the ball.",
-   "caption": "And please, when there is a corner against you, look at the ball. Always look at the ball.",
+   "voice": "main",
+   "start": 1130.85,
+   "end": 1135.41,
+   "text": "Liverpool are in the final! They were three down, and they are in the final!",
+   "caption": "Liverpool are in the final! They were three down, and they are in the final!",
    "basis": "sourced"
   },
   {
    "id": "l221",
    "voice": "second",
-   "start": 1167.69,
-   "end": 1173.35,
-   "text": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
-   "caption": "The moments you will remember are the ones that happened. The rest is stick men doing their best.",
-   "basis": "sourced"
+   "start": 1135.76,
+   "end": 1141.13,
+   "text": "No Salah, no Firmino, and two goals each from the men who were supposed to be on the bench.",
+   "caption": "No Salah, no Firmino, and two goals each from the men who were supposed to be on the bench.",
+   "basis": "opinion"
   },
   {
    "id": "l222",
    "voice": "main",
-   "start": 1173.7,
-   "end": 1179.96,
-   "text": "If you were there, or if you remember where you watched it, write it down for us. See you at the next one.",
-   "caption": "If you were there, or if you remember where you watched it, write it down for us. See you at the next one.",
+   "start": 1141.48,
+   "end": 1146.89,
+   "text": "The players stand arm in arm in front of the red end, and the whole ground sings with them.",
+   "caption": "The players stand arm in arm in front of the red end, and the whole ground sings with them.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l223",
+   "voice": "second",
+   "start": 1147.24,
+   "end": 1151.64,
+   "text": "I have seen better teams than this one. I have not seen many better nights.",
+   "caption": "I have seen better teams than this one. I have not seen many better nights.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l224",
+   "voice": "main",
+   "start": 1152.79,
+   "end": 1158.02,
+   "text": "Goals for Liverpool. Origi, seven and seventy-nine. Wijnaldum, fifty-four and fifty-six.",
+   "caption": "Goals for Liverpool. Origi, seven and seventy-nine. Wijnaldum, fifty-four and fifty-six.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l225",
+   "voice": "main",
+   "start": 1158.37,
+   "end": 1160.89,
+   "text": "The count of cards is five yellow cards.",
+   "caption": "The count of cards is five yellow cards.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l226",
+   "voice": "second",
+   "start": 1161.24,
+   "end": 1166.6,
+   "text": "And please, when there is a corner against you, look at the ball. Always look at the ball.",
+   "caption": "And please, when there is a corner against you, look at the ball. Always look at the ball.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l227",
+   "voice": "second",
+   "start": 1166.95,
+   "end": 1174.26,
+   "text": "What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.",
+   "caption": "What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l228",
+   "voice": "main",
+   "start": 1174.61,
+   "end": 1179.57,
+   "text": "There are more of these nights on the channel. Pick one, and we will see you there.",
+   "caption": "There are more of these nights on the channel. Pick one, and we will see you there.",
    "basis": "opinion"
   }
  ]

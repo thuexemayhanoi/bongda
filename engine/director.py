@@ -67,6 +67,7 @@ class Act:
 class Match:
     def __init__(s, year):
         s.y = year
+        s.film = isinstance(year, Film)
         s.d = json.load(open(f"{ROOT}/matches/{year}/script.json", encoding="utf8"))
         s.r = random.Random(year)
         s.f = next(f for f in load("finals") if f["year"] == year)
@@ -352,21 +353,33 @@ class Match:
                 if k is not None and k != who and k // 11 == side and k % 11:
                     hlp = k
                     break
+            if s.film and e.get("assist") and not own:
+                hlp = s.find(e["assist"], t, code) if s.find(e["assist"], t, code) is not None else hlp
             skill = list(e["skill"])
             foot = e["foot"]
             head = "header" in skill
         else:
-            side, who, hlp, text, head = s.told(e)
+            if s.film and e.get("words"):  # the film says who shoots and who gives him the ball
+                side, text, head = s.code.index(e["team"]), e["words"][0] or e["words"][1], e["head"]
+                who, hlp = s.find(e["player"], t, e["team"]), s.find(e["helper"], t, e["team"]) if e.get("helper") else None
+                if who is None:
+                    raise SystemExit(f"{e['player']} is not on the pitch at {t:.0f} s")
+            else:
+                side, who, hlp, text, head = s.told(e)
             who = s.mate(side, t, 1) if who is None else who
             own, foot = False, "L" if re.search(r"left[- ]foot", text) else "R"
+            foot = e.get("foot", foot)
             skill = ["header"] if head else ["volley"] if "volley" in text else ["shot_curled"] if re.search(r"bends|curl", text) else ["shot_placed"] if re.search(r"point blank|close|tap|all alone|through", text) else ["shot_power"]
-            if re.search(r"\bbicycle|overhead", text):
+            if re.search(r"\bbicycle|overhead", text) or "bicycle" in e.get("act", ""):
                 skill = ["bicycle_kick"]
         low = text.lower()
-        rt = -1 if re.search(r"(from|on|down|to) (the |his )?right|right-wing|right side", low) else 1 if re.search(r"(from|on|down) (the )?left(?!-foot)|left side", low) else s.r.choice((-1, 1))
+        if e.get("words"):
+            low = re.sub(r"corner of the|(to|round) (the|his) corner", "", low)
+        rt = -1 if e.get("flank") == "right" else 1 if e.get("flank") == "left" else -1 if re.search(r"(from|on|down|to) (the |his )?right|right-wing|right side", low) else 1 if re.search(r"(from|on|down) (the )?left(?!-foot)|left side", low) else s.r.choice((-1, 1))
         dist = 25 if re.search(r"25 ?m|long[- ]range|distance|thirty|twenty-five", low) else 19 if re.search(r"outside the box|edge of|from range", low) else 5.5 if re.search(r"close|tap-in|taps in|poke|bundled|point blank|open goal|empty net|rebound|six-yard|scramble", low) else 10.5
         if "round the keeper" in low:
             dist = 5
+        dist = e.get("dist", dist)
         if head and dist > 9:
             dist = 6.5
         sy = 0.0 if head else rt * (7 if re.search(r"right side|on the right|left side|tight|from the left|from the right", low) and not own else 3) * (0.55 if dist < 8 else 1)
@@ -380,13 +393,22 @@ class Match:
         if e.get("penalty") or kind in ("penalty missed",):
             C = [dict(k=who, skill=skill[0] if kind == "goal" else "penalty", p=(GX - 11 - 3.2, -0.4), ball=(GX - 11, 0), foot="R")]
             dead = "penalty"
+        elif s.film and "rebound" in low and re.search(r"penalty|spot kick", low):  # the kick is saved, the ball comes back to him
+            C = [dict(k=who, skill="penalty", p=(GX - 11 - 3.2, -0.4), ball=(GX - 11, 0), foot="R"), dict(k=who, skill=skill[-1], p=(GX - 6.2, 1.8), foot=foot, parry=True)]
+            dead = "penalty"
+        elif e.get("words") and re.search(rf"{re.escape(e['player'].lower())} (heads|shoots).*{re.escape(e['player'].lower())} again", low):  # saved, and he has it again
+            C = [dict(k=hlp if hlp is not None else s.mate(side, t, 0.7, (who,)), skill="cross", p=(GX - 9, rt * 24), foot="R" if rt < 0 else "L"), dict(k=who, skill="header", p=(GX - 7, -rt * 1.5), high=2.4), dict(k=who, skill="shot_power", p=(GX - 4.2, -rt * 0.6), foot=foot, parry=True)]
+        elif e.get("helper") and re.search(r"parries|pushes it out", low):  # the first shot is saved, another man hits the second
+            C = [dict(k=hlp, skill="shot_power", p=(GX - 15, rt * 5)), dict(k=who, skill="shot_power", p=(GX - max(dist, 5), sy * 0.5), foot=foot, parry=True)]
         elif "corner" in low and (head or kind != "goal" or "volley" in low):
+            if e.get("helper") and re.search(rf"{re.escape(e['helper'].lower())} wins it", low):  # he won it, he did not take it
+                hlp = s.mate(side, t, 0.7, (who, hlp))
             C = [dict(k=hlp, skill="corner_kick", p=(GX - 0.9, rt * 32.2), ball=(GX - 0.35, rt * 33.6), foot="R" if rt < 0 else "L"), dict(k=who, skill=skill[-1], p=(GX - max(dist, 5), sy), foot=foot, high=3.0)]
             dead = "corner"
-        elif re.search(r"free[- ]kick", low) and (head or kind == "goal" and "after a" not in low and "knocked" not in low):
+        elif re.search(r"free[- ]kick", low) and (head or kind == "goal" and "after a" not in low and "knocked" not in low or bool(e.get("helper"))):
             C = [dict(k=hlp, skill="free_kick", p=(GX - 20, rt * 21), ball=(GX - 17.5, rt * 21), foot="R" if rt < 0 else "L"), dict(k=who, skill=skill[-1], p=shot, foot=foot, high=3.0)]
             dead = "free kick"
-        elif kind == "free kick" or re.search(r"\bfree kick\b", low) and kind != "goal" and hlp is None:
+        elif kind == "free kick" or re.search(r"\bfree kick\b", low) and kind != "goal" and not e.get("helper", not e.get("words")):
             C = [dict(k=who, skill="free_kick", p=(GX - 27, rt * 6), ball=(GX - 24, rt * 6), foot="R")]
             dead = "free kick"
         elif head:
@@ -411,6 +433,8 @@ class Match:
         for c in C:
             if c["k"] in s.gone and t > s.gone[c["k"]]:
                 c["k"] = s.mate(side, t, 0.8, (who,))
+        if e.get("words"):  # what becomes of the shot stands in the second line
+            low = " ".join(e["words"]).lower()
         out = dict(goal="goal", save="save", woodwork="post", clearance="cleared", disallowed="goal", block="block").get(kind)
         if out is None:
             out = "over" if re.search(r"\bover\b|\bhigh\b", low) else "save" if re.search(r"\bsave|stops|gets there|catches|smothers", low) else "wide"
@@ -433,7 +457,11 @@ class Match:
             c["t0"] = t - contact(c["skill"])
             if i:
                 b = C[i - 1]
-                if b["k"] == c["k"]:
+                if dead == "penalty":
+                    t = c["tc"] - 1.9
+                elif b["k"] == c["k"] and c.get("parry"):
+                    t = c["tc"] - 1.5
+                elif b["k"] == c["k"]:
                     t = c["t0"] - (0.45 if b["skill"] in TOUCH else 0.6) - (MOVES[b["skill"]].len - contact(b["skill"]) if b["skill"] in CARRY | TOUCH else 0)
                     if b["skill"] in TOUCH and c["skill"] in ("volley", "half_volley"):
                         t = c["t0"] - 0.25
@@ -459,7 +487,7 @@ class Match:
                 side, C, dead, out, low, rt = s.chain_for(e, last)
                 fl = s.timed(e, C, dead, out)
                 room = C[0]["t0"] - last
-                while len(C) > 1 and room < (2.6 if not dead else 4.5):  # no time for the whole build-up: start later in it
+                while len(C) > 1 and dead != "penalty" and room < (2.6 if not dead else 4.5):  # no time for the whole build-up: start later in it
                     dead = None
                     C.pop(0)
                     room = C[0]["t0"] - last
@@ -470,13 +498,17 @@ class Match:
                     free = e["t"] + 7.0
                 X.append(dict(t=C[0]["t0"] - lead, free=free, e=e, C=C, dead=dead, out=out, low=low, rt=rt, fl=fl, side=side, kind="attack"))
                 last = free
-            elif k in ("card", "injury", "collision", "appeal", "penalty") or k in ("yellow", "red"):
-                pre = 4.2 if k == "card" or k in ("yellow", "red") else 1.2
+            elif k in ("card", "injury", "collision", "appeal", "penalty") or k in ("yellow", "red") or e.get("act") == "screen":
+                pre = 4.2 if k == "card" or k in ("yellow", "red") else 0.3 if e.get("act") in ("screen", "point") else 2.2 if e.get("by") and k != "collision" else 1.2
                 a = max(last + 0.3, e["t"] - pre)
                 X.append(dict(t=a, free=e["t"] + (5.0 if k != "injury" else 7.0), e=e, kind="foul"))
                 last = X[-1]["free"]
+        if s.film:
+            s.wait_for_kick(X)
         # the next event always wins: cut the tail of the one before
         for a, b in zip(X, X[1:]):
+            if a.get("hold"):
+                continue
             a["free"] = min(a["free"], b["t"] - (0.2 if b["kind"] == "foul" else 2.2))
         cues = []
         for l in s.d["lines"]:
@@ -986,7 +1018,7 @@ class Match:
             P[gk] = G((GX - 0.15 if x["dead"] == "penalty" else GX - 1.2, 0))
             P[side * 11] = G((-GX + 12, 0))
             foot = c["foot"]
-            goal_h = math.atan2(*(G((GX, 0)) - ball)[::-1]) if len(C) == 1 else math.atan2(*(G(C[1]["p"]) - ball)[::-1])
+            goal_h = math.atan2(*(G((GX, 0)) - ball)[::-1]) if len(C) == 1 or x["dead"] == "penalty" else math.atan2(*(G(C[1]["p"]) - ball)[::-1])
             az = MOVES[c["skill"]].out[3]
             c["h"] = goal_h - (az if foot == "R" else -az)
             P[c["k"]] = s.for_ball(c["skill"], ball, c["h"], foot)
@@ -1006,7 +1038,7 @@ class Match:
             s.add("dead", t, C[0]["tc"], p=(*ball, 0.2))
             s.script(t, c["k"], lambda q: ball)
             s.setup = P
-            s.mark.append(dict(t=t, kind=x["dead"], k=c["k"], end=C[0]["tc"]))
+            s.mark.append(dict(t=t, kind=x["dead"], k=c["k"], end=C[0]["tc"], **({"gk": gk} if s.film else {})))
             if x["dead"] == "penalty":
                 s.mark.append(dict(t=t, kind="keeper", k=gk))
         else:
@@ -1038,13 +1070,18 @@ class Match:
             s.todo.append((c["t0"], lambda t, c=c, i=i, p=p, q=q, nxt=nxt: s.chain_step(x, C, i, p, q, t)))
         s.todo.append((times[-1] + 0.02, lambda t: s.keeper(x, C, gk, target, t)))
         s.todo.append((e["t"], lambda t: s.outcome(x, side, shooter, gk, target, t)))
+        if e.get("by") and s.find(e["by"], t) in foes:  # the man who stops it is already on his way
+            m = s.find(e["by"], t)
+            s.assign[m] = (target[:2] - np.array([w * 0.5, 0]), e["t"] - 0.15)
+            if s.cuts and abs(s.cuts[-1] - t) < 0.02:
+                s.pos[m] = target[:2] - np.array([w * 2.0, 2.5 * (1 if pts[-1][1] > target[1] else -1)])
         # one defender goes with the scorer
         if foes and len(C) > 1:
-            m = min(foes, key=lambda k: np.hypot(*(s.pos[k] - pts[-1])))
+            m = min((k for k in foes if k != s.find(e.get("by"), t)), key=lambda k: np.hypot(*(s.pos[k] - pts[-1])))
             s.assign[m] = (pts[-1] + G((1.8, 1.4 * (1 if pts[-1][1] * w < 0 else -1))) * np.array([1, 1]), C[-1]["t0"])
         # the ball after the shot
         s.shot = dict(t=times[-1], target=target, high=high, curl=curl)
-        s.mark.append(dict(t=e["t"], kind="shot", k=shooter, out=x["out"], from_=C[0]["t0"], shot=times[-1], first=C[0]["k"], type=e["type"], e=e))
+        s.mark.append(dict(t=e["t"], kind="shot", k=shooter, out=x["out"], from_=C[0]["t0"], shot=times[-1], first=C[0]["k"], type=e["type"], e=e, **({"kick": times[0]} if x["dead"] == "penalty" and len(C) > 1 else {})))
 
     def target(s, x, C, w):
         "where the last ball ends: (x, y, z), arc, bend"
@@ -1105,7 +1142,7 @@ class Match:
             s.add("hold", start, start + 0.55, k=k)
             s.add("fly", start + 0.55, nxt["tc"], high=0.35)
             s.assign[k] = (np.array(q), nxt["t0"])
-        elif nxt["k"] == k:
+        elif nxt["k"] == k and not nxt.get("parry"):
             s.add("hold", tc if name not in TOUCH else start, nxt["tc"], k=k)
             s.assign[k] = (np.array([*(np.array(q))]), nxt["t0"])
         else:
@@ -1237,6 +1274,7 @@ class Match:
                 s.todo = [(ta, lambda u: s.hold(z, ta))]
         elif out in ("post", "cleared", "block"):
             z = min(foes, key=lambda k: np.hypot(*(s.pos[k] - target[:2])))
+            z = s.find(e["by"], t) if out != "post" and e.get("by") and s.find(e["by"], t) in foes else z
             s.feel(shooter, t, t + 4, "sad")
             if out == "post":
                 q = np.array([(GX - 13) * w, -np.sign(target[1] or 1) * 5])
@@ -1296,8 +1334,132 @@ class Match:
         s.dead(t, tk, (*p, 0.2), k, name, h)
 
     # ---------- fouls, cards, knocks
+    def wait_for_kick(s, X):
+        """After a penalty is given nobody plays on: the talk lasts until the ball is on the spot, and a card shown in between belongs to it."""
+        i = 0
+        while i < len(X):
+            x, e = X[i], X[i]["e"]
+            if e["type"] == "penalty" or e.get("act") == "screen":
+                while i + 1 < len(X) and X[i + 1]["e"]["type"] == "card":
+                    x["card"] = X.pop(i + 1)["e"]
+                n = X[i + 1] if i + 1 < len(X) else None
+                if n and n.get("dead") == "penalty":
+                    kick, lo = n["C"][0]["t0"], e["t"] + (8.5 if "screen" in e.get("act", "") else 5.0)
+                    if x.get("card"):
+                        lo = max(lo, x["card"]["t"] + 3.2)
+                    n["t"] = x["free"] = max(x["t"] + 2.5, min(max(lo, kick - 12), kick - 3.2))
+                    x["hold"] = True
+                elif n and n["e"]["type"] == "penalty":
+                    x["free"], x["hold"] = n["t"], True
+            i += 1
+
+    def stoppage(s, x, t):
+        """A foul, an appeal or a knock of which the film says who was in it (line V in films/*.txt), or the referee going to the screen."""
+        e = x["e"]
+        k0, te, act, free = e["type"], e["t"], set(e.get("act", "").split()), x["free"]
+        hurt = s.find(e["hurt"], t, e.get("hurt_team")) if e.get("hurt") else None
+        bad = s.find(e["by"], t) if e.get("by") else None
+        box = k0 in ("penalty", "appeal")
+        side = s.own // 11 if hurt is None else hurt // 11
+        w = s.way(side * 11)
+        todo = []
+        turn = lambda k, o: math.atan2(*(s.pos[o] - s.pos[k])[::-1])
+        if hurt is None or "point" in act:  # nothing happens to anybody: the game has been stopped
+            p = np.clip(s.b[:2], (-40, -24), (40, 24)) if hurt is None else s.spot(side, GX - 15, 3.0)
+            s.settle(t, p, side * 11 + 5 if hurt is None else hurt)
+            s.leave(t)
+            s.setup = None
+            s.add("dead", t, free, p=(*p, 0.2))
+            s.script(t, side * 11, lambda q: p)
+            ref = p + np.array([-w * 2.5, 2.0])
+            s.pos[22] = ref - np.array([w * 1.5, 0])
+            if hurt is None:
+                todo += [(t + 0.9, lambda q: s.do(22, q, "var_screen", -math.pi / 2)), (t + 3.4, lambda q: s.assign.__setitem__(22, (np.array([p[0] * 0.5, -31.0]), q + 6.0)))]
+                s.mark.append(dict(t=te, kind="screen", k=22, from_=t, until=min(t + 5.5, free)))
+            else:
+                todo.append((te + 0.2, lambda q: s.do(22, q, "penalty", math.atan2(0, w))))
+                s.mark.append(dict(t=te, kind="foul", k=22, from_=t - 2.4, until=min(te + 5.0, free)))
+        else:
+            hand = "hand" in act
+            p = s.spot(side, GX - (13.5 if hand else 9), s.r.uniform(-6, 6)) if box else s.pos[hurt].copy()
+            if box:
+                s.settle(t, p, hurt)
+            else:
+                s.chop(t)
+            s.leave(t)
+            s.setup = None
+            s.pos[:22, 0] = np.clip(s.pos[:22, 0], -51, 51)
+            tf = t + 0.35
+            if hand:
+                tc = contact("shot_placed")
+                tf = t + 0.05 + tc
+                s.pos[bad] = p + np.array([w * 5.6, 0.4])
+                h = math.atan2(*(s.pos[bad] - p)[::-1]) - MOVES["shot_placed"].out[3]
+                at = s.for_ball("shot_placed", p, h, "R")
+                s.pos[hurt] = at
+                arm = np.array([*(p + np.array([w * 5.0, 0.4])), 0.35 if "slide" in act else 1.25])
+                out = p + np.array([w * 3.0, 9.0])
+                s.add("dead", t, tf, p=(*p, 0.2))
+                s.add("fly", tf, tf + 0.34, p=tuple(arm))
+                s.add("fly", tf + 0.34, tf + 1.5, p=(*out, 0.2), high=0.7)
+                s.script(t, hurt, lambda q: p if q < tf + 0.6 else out)
+                todo += [(t + 0.05, lambda q: s.do(hurt, q, "shot_placed", h, "R", at)), (tf - 0.05, lambda q: s.do(bad, q, "slide_tackle" if "slide" in act else "handball", turn(bad, hurt))), (tf + 1.2, lambda q: s.do(hurt, q, "plead", turn(hurt, 22)))]
+                s.feel(hurt, tf + 0.4, tf + 5, "shout")
+            else:
+                s.pos[hurt] = p
+                s.vel[hurt] = np.array([w * (4.0 if bad is not None else 1.5), 0])
+                out = p + np.array([w * 5.5, -3.0])
+                s.add("hold", t, tf + 0.3, k=hurt)
+                s.add("fly", tf + 0.3, tf + 1.3, p=(*out, 0.2))
+                s.script(t, hurt, lambda q: p if q < tf + 0.6 else out)
+                if bad is not None:
+                    s.pos[bad] = p + np.array([w * 2.6, 1.0])
+                    s.vel[bad] = np.array([-w * 3.0, -0.6])
+                    name = "slide_foul" if "slide" in act else "shirt_pull" if "hold" in act else "late_tackle"
+                    todo.append((t + 0.05, lambda q: s.do(bad, q, name, turn(bad, hurt))))
+                    s.feel(bad, t, t + 1.5, "angry")
+                fall = "trip_fall" if box else "fall_hurt"
+                todo.append((tf + 0.12, lambda q: s.do(hurt, q, fall, math.atan2(0, w))))
+                s.feel(hurt, tf, tf + (3.5 if box else 6), "pain")
+            spot = p + np.array([w * 2.0, 0])
+            ref = spot + np.array([-w * 1.0, 3.2])
+            s.pos[22] = spot + np.array([-w * 6.0, 8.0])
+            s.assign[22] = (ref, max(t + 2.4, te - 0.6))
+            mates = lambda i, no: sorted((q for q in s.up(t) if q // 11 == i and q % 11 and q not in no), key=lambda q: np.hypot(*(s.pos[q] - spot)))[:2]
+            if k0 == "penalty":
+                tp = te + (4.6 if "screen" in act else 3.0 if "wait" in act else 0.3)
+                if "screen" in act:
+                    todo += [(te - 0.9, lambda q: s.do(22, q, "play_on", turn(22, hurt))), (te + 1.0, lambda q: s.do(22, q, "var_screen", -math.pi / 2))]
+                todo.append((tp, lambda q: s.do(22, q, "penalty", math.atan2(0, w))))
+                angry = [bad] + mates(1 - side, (bad,))
+            else:
+                tp = te + 0.6
+                if k0 == "appeal":
+                    todo.append((tp, lambda q: s.do(22, q, "direct_free_kick" if "other" in act else "play_on", math.atan2(0, -w) if "other" in act else turn(22, hurt))))
+                angry = mates(side, (hurt,))
+            for j, q in enumerate(angry):
+                s.assign[q] = (ref + np.array([w * (1.8 + 0.9 * j), 1.8 - 2.0 * j]), tp + 0.9)
+                if box:
+                    todo.append((tp + 1.2 + 0.25 * j, lambda u, q=q, j=j: s.do(q, u, "plead" if j == 1 else "argue", turn(q, 22))))
+                    s.feel(q, tp + 0.5, tp + 4.5, "shout")
+            s.mark.append(dict(t=te, kind="foul" if k0 == "penalty" else k0, k=hurt, bad=bad, from_=t, until=max(te + 3.0, min(tp + 4.0, free))))
+        if c := x.get("card"):
+            who = s.find(c["player"], t, c.get("team"))
+            sg = c.get("signal") or "yellow_card"
+            if who is not None:
+                s.assign[who] = (s.assign.get(22, (s.pos[22], 0))[0] + np.array([w * 2.2, -0.4]), c["t"] - 0.7)
+                todo += [(c["t"] - 0.1, lambda q: s.do(22, q, sg, turn(22, who))), (c["t"] - 0.2, lambda q: s.do(who, q, "argue", turn(who, 22)))]
+                s.mark.append(dict(t=c["t"], kind="card", k=who, card=sg, from_=c["t"] - 0.6, e=c))
+        if not x.get("hold"):
+            other = k0 == "appeal"
+            b = np.clip(s.sb(t + 9), (-44, -31), (44, 31))
+            todo.append((max(free, te + 2.0) - 1.4, lambda q: s.restart(q, b, 1 - side if other else side, at=q + 1.4 + contact("pass_through"))))
+        s.todo = sorted(todo, key=lambda q: q[0])
+
     def foul(s, x, t):
         e = x["e"]
+        if e.get("hurt") or e.get("act") == "screen":
+            return s.stoppage(x, t)
         k0 = e["type"]
         card = k0 in ("card", "yellow", "red")
         words = " ".join(l["text"] for l in s.text(e["t"], 2.5, 5.5))

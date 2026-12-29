@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 2022,
  "key": "028-astonvilla-mancity-2022",
- "length_s": 1286.2,
+ "length_s": 1287.0,
  "teams": [
   "Aston Villa",
   "Man City"
@@ -77,7 +77,17 @@
    "t": 171.45,
    "clock_t": 171.45,
    "type": "chance",
-   "minute": "3"
+   "minute": "3",
+   "player": "Fernandinho",
+   "helper": "De Bruyne",
+   "head": false,
+   "foot": "R",
+   "dist": 5.5,
+   "team": "MCI",
+   "words": [
+    "De Bruyne puts the corner in, and Fernandinho is free at the far post!",
+    "Wide! What a goodbye that would have been!"
+   ]
   },
   {
    "t": 181.45,
@@ -86,10 +96,21 @@
    "minute": "4"
   },
   {
-   "t": 197.61,
+   "t": 197.05,
    "clock_t": 191.45,
    "type": "block",
-   "minute": "5"
+   "minute": "5",
+   "player": "Cancelo",
+   "helper": "Foden",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "flank": "left",
+   "team": "MCI",
+   "words": [
+    "Foden finds Cancelo, on the left side of the box!",
+    "Aston Villa close the door just in time. Blocked!"
+   ]
   },
   {
    "t": 241.45,
@@ -110,10 +131,20 @@
    "minute": "24"
   },
   {
-   "t": 390.77,
+   "t": 390.64,
    "clock_t": 381.45,
    "type": "block",
-   "minute": "24"
+   "minute": "24",
+   "player": "Foden",
+   "helper": "Jesus",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "team": "MCI",
+   "words": [
+    "Jesus picks out Foden, in the middle of the box. The shot!",
+    "It is blocked. Good defending."
+   ]
   },
   {
    "t": 431.45,
@@ -126,7 +157,16 @@
    "t": 451.45,
    "clock_t": 451.45,
    "type": "chance",
-   "minute": "31"
+   "minute": "31",
+   "player": "Jesus",
+   "helper": "Foden",
+   "head": false,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Foden cuts it back for Jesus, he turns, right foot!",
+    "Wide of the post."
+   ]
   },
   {
    "t": 491.45,
@@ -158,7 +198,7 @@
    }
   },
   {
-   "t": 535.31,
+   "t": 535.42,
    "clock_t": 531.45,
    "type": "background",
    "minute": "39"
@@ -167,31 +207,80 @@
    "t": 551.45,
    "clock_t": 551.45,
    "type": "block",
-   "minute": "41"
+   "minute": "41",
+   "player": "Watkins",
+   "helper": "Coutinho",
+   "foot": "R",
+   "head": false,
+   "dist": 11,
+   "flank": "right",
+   "team": "AVL",
+   "words": [
+    "Coutinho to Watkins, on the right side of the box! He shoots!",
+    "A leg, a hip, something. Man City block it."
+   ]
   },
   {
    "t": 561.45,
    "clock_t": 561.45,
    "type": "chance",
-   "minute": "42"
+   "minute": "42",
+   "player": "Coutinho",
+   "foot": "R",
+   "head": false,
+   "dist": 20,
+   "team": "AVL",
+   "words": [
+    "Nobody closes him down, so Coutinho shoots from outside the box!",
+    "It is always going away. Wide."
+   ]
   },
   {
    "t": 581.45,
    "clock_t": 581.45,
    "type": "block",
-   "minute": "44"
+   "minute": "44",
+   "player": "De Bruyne",
+   "helper": "Jesus",
+   "head": false,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Jesus keeps it in, De Bruyne shoots from a silly angle!",
+    "Blocked, like all the others."
+   ]
   },
   {
    "t": 611.45,
    "clock_t": 611.45,
    "type": "block",
-   "minute": "45+2"
+   "minute": "45+2",
+   "player": "Cancelo",
+   "helper": "Bernardo",
+   "foot": "L",
+   "head": false,
+   "dist": 20,
+   "team": "MCI",
+   "words": [
+    "Bernardo gives it to Cancelo. Left foot, from outside the box!",
+    "It hits a body and spins clear."
+   ]
   },
   {
-   "t": 621.57,
+   "t": 621.45,
    "clock_t": 621.45,
    "type": "save",
-   "minute": "45+3"
+   "minute": "45+3",
+   "player": "Laporte",
+   "helper": "Mahrez",
+   "foot": "R",
+   "head": true,
+   "dist": 11,
+   "team": "MCI",
+   "words": [
+    "Mahrez picks him out with the cross! Laporte, the header!",
+    "Straight at Olsen."
+   ]
   },
   {
    "t": 662.86,
@@ -213,7 +302,15 @@
    "t": 682.56,
    "clock_t": 682.56,
    "type": "chance",
-   "minute": "48"
+   "minute": "48",
+   "player": "De Bruyne",
+   "head": false,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "De Bruyne, in the middle of the box, he has to hit the target!",
+    "Over! That is not him. He does not do that."
+   ]
   },
   {
    "t": 692.76,
@@ -230,13 +327,32 @@
    "t": 702.56,
    "clock_t": 702.56,
    "type": "chance",
-   "minute": "50"
+   "minute": "50",
+   "player": "Jesus",
+   "helper": "Cancelo",
+   "head": false,
+   "foot": "R",
+   "dist": 3,
+   "team": "MCI",
+   "words": [
+    "Cancelo smashes it across, Jesus, one metre out!",
+    "Over the bar! How is that possible? How is that possible from there?"
+   ]
   },
   {
    "t": 712.56,
    "clock_t": 712.56,
    "type": "chance",
-   "minute": "51"
+   "minute": "51",
+   "player": "Rodri",
+   "helper": "Mahrez",
+   "head": false,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Mahrez rolls it back to Rodri!",
+    "Just wide!"
+   ]
   },
   {
    "t": 732.56,
@@ -289,16 +405,36 @@
    "t": 872.56,
    "clock_t": 872.56,
    "type": "block",
-   "minute": "67"
+   "minute": "67",
+   "player": "Jesus",
+   "helper": "Foden",
+   "foot": "L",
+   "head": false,
+   "dist": 11,
+   "flank": "left",
+   "team": "MCI",
+   "words": [
+    "Foden finds Jesus, on the left side of the box!",
+    "Aston Villa have somebody in the way. Blocked!"
+   ]
   },
   {
    "t": 892.56,
    "clock_t": 892.56,
    "type": "chance",
-   "minute": "68"
+   "minute": "68",
+   "player": "De Bruyne",
+   "head": false,
+   "foot": "R",
+   "dist": 20,
+   "team": "MCI",
+   "words": [
+    "De Bruyne has a free kick, twenty metres out!",
+    "Past the post, and the net shakes from outside. Half of the stadium thought it was in."
+   ]
   },
   {
-   "t": 898.18,
+   "t": 898.44,
    "clock_t": 893.16,
    "type": "substitution",
    "minute": "68",
@@ -340,7 +476,16 @@
    "t": 942.56,
    "clock_t": 942.56,
    "type": "chance",
-   "minute": "71"
+   "minute": "71",
+   "player": "Foden",
+   "helper": "Rodri",
+   "head": false,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Rodri lifts one to Foden!",
+    "Too high."
+   ]
   },
   {
    "t": 952.86,
@@ -362,13 +507,31 @@
    "t": 962.56,
    "clock_t": 962.56,
    "type": "chance",
-   "minute": "73"
+   "minute": "73",
+   "player": "De Bruyne",
+   "helper": "Sterling",
+   "head": false,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Sterling breaks, he gives it to De Bruyne!",
+    "Over again!"
+   ]
   },
   {
    "t": 972.56,
    "clock_t": 972.56,
    "type": "chance",
-   "minute": "74"
+   "minute": "74",
+   "player": "Gundogan",
+   "helper": "De Bruyne",
+   "head": true,
+   "foot": "R",
+   "team": "MCI",
+   "words": [
+    "Another free kick, De Bruyne to Gundogan, with his head!",
+    "Over the top. But he is getting into the right places, this one."
+   ]
   },
   {
    "t": 1001.56,
@@ -394,10 +557,20 @@
    }
   },
   {
-   "t": 1028.16,
+   "t": 1027.49,
    "clock_t": 1020.56,
    "type": "save",
-   "minute": "77"
+   "minute": "77",
+   "player": "Stones",
+   "helper": "De Bruyne",
+   "foot": "R",
+   "head": true,
+   "dist": 11,
+   "team": "MCI",
+   "words": [
+    "De Bruyne whips the cross over, Stones, with his head!",
+    "It skids, but Olsen saves it."
+   ]
   },
   {
    "t": 1039.56,
@@ -769,40 +942,34 @@
    "id": "l029",
    "voice": "main",
    "start": 144.33,
-   "end": 147.86,
-   "text": "Buendia chases it back to Ederson, who plays it round him.",
-   "caption": "Buendia chases it back to Ederson, who plays it round him.",
-   "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Buendia",
-   "team": "AVL"
+   "end": 146.56,
+   "text": "Now Cancelo fancies a walk with it.",
+   "caption": "Now Cancelo fancies a walk with it.",
+   "basis": "simulated"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 148.16,
-   "end": 151.41,
-   "text": "Foden stops, and starts, and he is half a yard clear.",
-   "caption": "Foden stops, and starts, and he is half a yard clear.",
-   "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Foden",
-   "team": "MCI"
+   "start": 146.86,
+   "end": 149.71,
+   "text": "Mahrez shows for it, and spins away from Cash.",
+   "caption": "Mahrez shows for it, and spins away from Cash.",
+   "basis": "simulated"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 151.71,
-   "end": 155.02,
-   "text": "It fizzles out, and Man City have to come back for it.",
-   "caption": "It fizzles out, and Man City have to come back for it.",
+   "start": 150.01,
+   "end": 152.69,
+   "text": "And Luiz is first again. I am losing count.",
+   "caption": "And Luiz is first again. I am losing count.",
    "basis": "simulated"
   },
   {
    "id": "l032",
    "voice": "second",
-   "start": 155.32,
-   "end": 158.81,
+   "start": 152.99,
+   "end": 156.48,
    "text": "Man City play as if they have all afternoon to find the gap.",
    "caption": "Man City play as if they have all afternoon to find the gap.",
    "basis": "opinion"
@@ -810,10 +977,10 @@
   {
    "id": "l033",
    "voice": "second",
-   "start": 160.91,
-   "end": 164.0,
-   "text": "Somewhere there is a trophy with two sets of ribbons.",
-   "caption": "Somewhere there is a trophy with two sets of ribbons.",
+   "start": 158.84,
+   "end": 162.5,
+   "text": "Luiz saw it. Good players see it. The very good ones play it.",
+   "caption": "Luiz saw it. Good players see it. The very good ones play it.",
    "basis": "opinion"
   },
   {
@@ -855,8 +1022,8 @@
   {
    "id": "l038",
    "voice": "main",
-   "start": 194.43,
-   "end": 197.46,
+   "start": 193.88,
+   "end": 196.9,
    "text": "Foden finds Cancelo, on the left side of the box!",
    "caption": "Foden finds Cancelo, on the left side of the box!",
    "basis": "sourced"
@@ -864,77 +1031,104 @@
   {
    "id": "l039",
    "voice": "main",
-   "start": 197.81,
-   "end": 200.83,
+   "start": 197.25,
+   "end": 200.27,
    "text": "Aston Villa close the door just in time. Blocked!",
    "caption": "Aston Villa close the door just in time. Blocked!",
    "basis": "sourced"
   },
   {
    "id": "l040",
-   "voice": "second",
-   "start": 204.17,
-   "end": 208.34,
-   "text": "Buendia and Watkins are too close together. One man can mark them both.",
-   "caption": "Buendia and Watkins are too close together. One man can mark them both.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 203.17,
+   "end": 206.65,
+   "text": "Aston Villa have pulled everybody back, and Cash mops up.",
+   "caption": "Aston Villa have pulled everybody back, and Cash mops up.",
+   "basis": "simulated"
   },
   {
    "id": "l041",
-   "voice": "second",
-   "start": 209.88,
-   "end": 212.4,
-   "text": "Cash is a good size for this kind of match.",
-   "caption": "Cash is a good size for this kind of match.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 206.95,
+   "end": 210.37,
+   "text": "Buendia runs at Cancelo, and the noise goes up a little.",
+   "caption": "Buendia runs at Cancelo, and the noise goes up a little.",
+   "basis": "simulated",
+   "skill": "change_of_pace",
+   "player": "Buendia",
+   "team": "AVL"
   },
   {
    "id": "l042",
-   "voice": "second",
-   "start": 215.05,
-   "end": 219.11,
-   "text": "You need one player who is not nervous. For Aston Villa it is McGinn.",
-   "caption": "You need one player who is not nervous. For Aston Villa it is McGinn.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 210.67,
+   "end": 213.75,
+   "text": "Well held up by Cancelo, until his friends arrive.",
+   "caption": "Well held up by Cancelo, until his friends arrive.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Cancelo",
+   "team": "MCI"
   },
   {
    "id": "l043",
    "voice": "second",
-   "start": 221.54,
-   "end": 224.63,
-   "text": "Cancelo against Buendia. I could watch that all day.",
-   "caption": "Cancelo against Buendia. I could watch that all day.",
+   "start": 214.05,
+   "end": 218.85,
+   "text": "Man City are letting Cash have the ball. They have decided he is the one to leave.",
+   "caption": "Man City are letting Cash have the ball. They have decided he is the one to leave.",
    "basis": "opinion"
   },
   {
    "id": "l044",
-   "voice": "main",
-   "start": 224.93,
-   "end": 227.49,
-   "text": "It is with McGinn, over on the left side.",
-   "caption": "It is with McGinn, over on the left side.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 221.0,
+   "end": 224.32,
+   "text": "Mahrez likes it to his feet. Give it to him to his feet.",
+   "caption": "Mahrez likes it to his feet. Give it to him to his feet.",
+   "basis": "opinion"
   },
   {
    "id": "l045",
    "voice": "main",
-   "start": 227.79,
-   "end": 229.4,
-   "text": "Snuffed out by Bernardo.",
-   "caption": "Snuffed out by Bernardo.",
+   "start": 225.71,
+   "end": 229.53,
+   "text": "Man City pass it in a triangle, Stones, De Bruyne, Fernandinho.",
+   "caption": "Man City pass it in a triangle, Stones, De Bruyne, Fernandinho.",
    "basis": "simulated"
   },
   {
    "id": "l046",
-   "voice": "second",
-   "start": 231.67,
-   "end": 236.7,
-   "text": "The Etihad Stadium. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "The Etihad Stadium. If you play here on a day like this, you tell your grandchildren.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 229.83,
+   "end": 233.2,
+   "text": "Jesus skips inside, and three of them come to meet him.",
+   "caption": "Jesus skips inside, and three of them come to meet him.",
+   "basis": "simulated"
   },
   {
    "id": "l047",
+   "voice": "main",
+   "start": 233.5,
+   "end": 235.1,
+   "text": "McGinn picks his pocket.",
+   "caption": "McGinn picks his pocket.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "McGinn",
+   "team": "AVL"
+  },
+  {
+   "id": "l048",
+   "voice": "second",
+   "start": 235.4,
+   "end": 239.06,
+   "text": "Mahrez and Jesus understand each other. You cannot coach that.",
+   "caption": "Mahrez and Jesus understand each other. You cannot coach that.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l049",
    "voice": "second",
    "start": 241.15,
    "end": 246.58,
@@ -943,224 +1137,192 @@
    "basis": "sourced"
   },
   {
-   "id": "l048",
-   "voice": "main",
-   "start": 250.08,
-   "end": 252.42,
-   "text": "Laporte looks up, and he has options.",
-   "caption": "Laporte looks up, and he has options.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Laporte",
-   "team": "MCI"
-  },
-  {
-   "id": "l049",
-   "voice": "main",
-   "start": 252.72,
-   "end": 256.88,
-   "text": "Bernardo, on the outside, and Foden has gone inside to make the room.",
-   "caption": "Bernardo, on the outside, and Foden has gone inside to make the room.",
-   "basis": "simulated"
-  },
-  {
    "id": "l050",
-   "voice": "main",
-   "start": 257.18,
-   "end": 259.24,
-   "text": "One pass too many from Man City.",
-   "caption": "One pass too many from Man City.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 250.08,
+   "end": 253.17,
+   "text": "Somewhere there is a trophy with two sets of ribbons.",
+   "caption": "Somewhere there is a trophy with two sets of ribbons.",
+   "basis": "opinion"
   },
   {
    "id": "l051",
+   "voice": "main",
+   "start": 253.47,
+   "end": 256.38,
+   "text": "Chambers drives it along the ground to Buendia.",
+   "caption": "Chambers drives it along the ground to Buendia.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l052",
+   "voice": "main",
+   "start": 256.68,
+   "end": 259.42,
+   "text": "Stones wins the header, and he wins it well.",
+   "caption": "Stones wins the header, and he wins it well.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Stones",
+   "team": "MCI"
+  },
+  {
+   "id": "l053",
+   "voice": "main",
+   "start": 260.93,
+   "end": 263.96,
+   "text": "Jesus turns Chambers one way, and goes the other.",
+   "caption": "Jesus turns Chambers one way, and goes the other.",
+   "basis": "simulated",
+   "skill": "body_feint",
+   "player": "Jesus",
+   "team": "MCI"
+  },
+  {
+   "id": "l054",
+   "voice": "main",
+   "start": 264.26,
+   "end": 267.39,
+   "text": "And Chambers says no thanks, and thumps it upfield.",
+   "caption": "And Chambers says no thanks, and thumps it upfield.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l055",
    "voice": "second",
-   "start": 259.54,
-   "end": 262.39,
+   "start": 267.69,
+   "end": 270.55,
    "text": "Everybody has a radio, or a friend with a radio.",
    "caption": "Everybody has a radio, or a friend with a radio.",
    "basis": "opinion"
   },
   {
-   "id": "l052",
-   "voice": "second",
-   "start": 264.77,
-   "end": 268.48,
-   "text": "Watch Coutinho when he does not have it. He never stops moving.",
-   "caption": "Watch Coutinho when he does not have it. He never stops moving.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l053",
-   "voice": "second",
-   "start": 270.11,
-   "end": 274.11,
-   "text": "Aston Villa have more of the ball. That is a statistic, not a goal.",
-   "caption": "Aston Villa have more of the ball. That is a statistic, not a goal.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l054",
-   "voice": "main",
-   "start": 274.41,
-   "end": 277.49,
-   "text": "Aston Villa start again from the back, with Digne.",
-   "caption": "Aston Villa start again from the back, with Digne.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l055",
-   "voice": "main",
-   "start": 277.79,
-   "end": 280.98,
-   "text": "Almost. Bernardo got the very end of his boot to it.",
-   "caption": "Almost. Bernardo got the very end of his boot to it.",
-   "basis": "simulated"
-  },
-  {
    "id": "l056",
    "voice": "main",
-   "start": 283.77,
-   "end": 287.3,
-   "text": "Man City with a quick one, Laporte straight into Bernardo.",
-   "caption": "Man City with a quick one, Laporte straight into Bernardo.",
+   "start": 273.61,
+   "end": 277.09,
+   "text": "Straight out of Rodri's feet, and Luiz is up and running.",
+   "caption": "Straight out of Rodri's feet, and Luiz is up and running.",
    "basis": "simulated"
   },
   {
    "id": "l057",
    "voice": "main",
-   "start": 287.6,
-   "end": 290.97,
-   "text": "Jesus runs at Chambers, and the noise goes up a little.",
-   "caption": "Jesus runs at Chambers, and the noise goes up a little.",
-   "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Jesus",
-   "team": "MCI"
+   "start": 277.39,
+   "end": 280.87,
+   "text": "Watkins rolls his foot over it, and Stones does not bite.",
+   "caption": "Watkins rolls his foot over it, and Stones does not bite.",
+   "basis": "simulated"
   },
   {
    "id": "l058",
    "voice": "main",
-   "start": 291.27,
-   "end": 294.12,
-   "text": "Chambers wins the header, and he wins it well.",
-   "caption": "Chambers wins the header, and he wins it well.",
+   "start": 281.17,
+   "end": 284.02,
+   "text": "Up goes Stones, and it is his ball in the air.",
+   "caption": "Up goes Stones, and it is his ball in the air.",
    "basis": "simulated",
    "skill": "header",
-   "player": "Chambers",
-   "team": "AVL"
+   "player": "Stones",
+   "team": "MCI"
   },
   {
    "id": "l059",
    "voice": "second",
-   "start": 294.42,
-   "end": 297.79,
-   "text": "Aston Villa can sit in their chairs and let Man City come.",
-   "caption": "Aston Villa can sit in their chairs and let Man City come.",
+   "start": 285.63,
+   "end": 289.92,
+   "text": "Nice and calm from Ederson. A nervous goalkeeper makes a nervous defence.",
+   "caption": "Nice and calm from Ederson. A nervous goalkeeper makes a nervous defence.",
    "basis": "opinion"
   },
   {
    "id": "l060",
-   "voice": "main",
-   "start": 299.82,
-   "end": 302.56,
-   "text": "De Bruyne gives it away, straight to McGinn.",
-   "caption": "De Bruyne gives it away, straight to McGinn.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "De Bruyne",
-   "team": "MCI"
+   "voice": "second",
+   "start": 292.85,
+   "end": 296.17,
+   "text": "Jesus wants to test Chambers early. I would do the same.",
+   "caption": "Jesus wants to test Chambers early. I would do the same.",
+   "basis": "opinion"
   },
   {
    "id": "l061",
    "voice": "main",
-   "start": 302.86,
-   "end": 306.28,
-   "text": "Round the corner goes Coutinho, with Stones for company.",
-   "caption": "Round the corner goes Coutinho, with Stones for company.",
-   "basis": "simulated",
-   "skill": "pass_outside"
+   "start": 297.95,
+   "end": 302.17,
+   "text": "Fernandinho lets it roll across his body, and the whole side opens up.",
+   "caption": "Fernandinho lets it roll across his body, and the whole side opens up.",
+   "basis": "simulated"
   },
   {
    "id": "l062",
    "voice": "main",
-   "start": 306.58,
-   "end": 309.27,
-   "text": "Not this time. De Bruyne gets back in time.",
-   "caption": "Not this time. De Bruyne gets back in time.",
+   "start": 302.47,
+   "end": 306.57,
+   "text": "Bernardo plays a one-two with Mahrez, on the edge of all those legs.",
+   "caption": "Bernardo plays a one-two with Mahrez, on the edge of all those legs.",
    "basis": "simulated"
   },
   {
    "id": "l063",
-   "voice": "second",
-   "start": 309.57,
-   "end": 313.39,
-   "text": "Coutinho needs an early ball. When he waits, they all come back.",
-   "caption": "Coutinho needs an early ball. When he waits, they all come back.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 306.87,
+   "end": 310.46,
+   "text": "Man City have to turn round. Aston Villa left them no door.",
+   "caption": "Man City have to turn round. Aston Villa left them no door.",
+   "basis": "simulated"
   },
   {
    "id": "l064",
    "voice": "main",
-   "start": 314.89,
-   "end": 317.06,
-   "text": "Jesus holds it up, waits for help.",
-   "caption": "Jesus holds it up, waits for help.",
-   "basis": "simulated",
-   "skill": "shield",
-   "player": "Jesus",
-   "team": "MCI"
+   "start": 312.1,
+   "end": 315.86,
+   "text": "There is space behind Fernandinho, and Buendia has smelled it.",
+   "caption": "There is space behind Fernandinho, and Buendia has smelled it.",
+   "basis": "simulated"
   },
   {
    "id": "l065",
    "voice": "main",
-   "start": 317.36,
-   "end": 320.84,
-   "text": "Taken off him by Ramsey, and Man City are caught upfield.",
-   "caption": "Taken off him by Ramsey, and Man City are caught upfield.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Ramsey",
-   "team": "AVL"
+   "start": 316.16,
+   "end": 320.21,
+   "text": "It is a little bit in front of Watkins, and a little bit is enough.",
+   "caption": "It is a little bit in front of Watkins, and a little bit is enough.",
+   "basis": "simulated"
   },
   {
    "id": "l066",
    "voice": "second",
-   "start": 321.14,
-   "end": 324.45,
-   "text": "Ederson has a good voice. You can hear him from up here.",
-   "caption": "Ederson has a good voice. You can hear him from up here.",
+   "start": 320.51,
+   "end": 323.37,
+   "text": "Watkins does his best work before the ball comes.",
+   "caption": "Watkins does his best work before the ball comes.",
    "basis": "opinion"
   },
   {
    "id": "l067",
-   "voice": "main",
-   "start": 327.04,
-   "end": 329.78,
-   "text": "Mings gives it, gets it, and gives it again.",
-   "caption": "Mings gives it, gets it, and gives it again.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Mings",
-   "team": "AVL"
+   "voice": "second",
+   "start": 325.37,
+   "end": 329.48,
+   "text": "In the seat of Pep Guardiola, I would want one more man in the middle.",
+   "caption": "In the seat of Pep Guardiola, I would want one more man in the middle.",
+   "basis": "opinion"
   },
   {
    "id": "l068",
    "voice": "main",
-   "start": 330.08,
-   "end": 332.02,
-   "text": "Ball over the top for Watkins.",
-   "caption": "Ball over the top for Watkins.",
-   "basis": "simulated",
-   "skill": "pass_long"
+   "start": 329.78,
+   "end": 331.56,
+   "text": "Bernardo slows it all down.",
+   "caption": "Bernardo slows it all down.",
+   "basis": "simulated"
   },
   {
    "id": "l069",
    "voice": "main",
-   "start": 332.32,
-   "end": 335.52,
-   "text": "Aston Villa want it too quickly, and it comes apart.",
-   "caption": "Aston Villa want it too quickly, and it comes apart.",
+   "start": 331.86,
+   "end": 335.11,
+   "text": "Not quite the weight on it, and Digne says thank you.",
+   "caption": "Not quite the weight on it, and Digne says thank you.",
    "basis": "simulated"
   },
   {
@@ -1174,72 +1336,64 @@
   },
   {
    "id": "l071",
-   "voice": "main",
-   "start": 350.2,
-   "end": 353.0,
-   "text": "Man City have it, and Rodri wants it to feet.",
-   "caption": "Man City have it, and Rodri wants it to feet.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 349.64,
+   "end": 354.55,
+   "text": "Every time Watkins gets it, Laporte takes one step back. That is one step too many.",
+   "caption": "Every time Watkins gets it, Laporte takes one step back. That is one step too many.",
+   "basis": "opinion"
   },
   {
    "id": "l072",
-   "voice": "main",
-   "start": 353.3,
-   "end": 356.38,
-   "text": "De Bruyne steps over it, and Mahrez is behind him.",
-   "caption": "De Bruyne steps over it, and Mahrez is behind him.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 357.62,
+   "end": 360.48,
+   "text": "Man City need the ball, and Aston Villa know it.",
+   "caption": "Man City need the ball, and Aston Villa know it.",
+   "basis": "opinion"
   },
   {
    "id": "l073",
    "voice": "main",
-   "start": 356.68,
-   "end": 359.53,
-   "text": "Mings does the simple thing, and does it well.",
-   "caption": "Mings does the simple thing, and does it well.",
-   "basis": "simulated"
+   "start": 362.87,
+   "end": 365.27,
+   "text": "Olsen takes his time, then finds Cash.",
+   "caption": "Olsen takes his time, then finds Cash.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Olsen",
+   "team": "AVL"
   },
   {
    "id": "l074",
    "voice": "main",
-   "start": 361.3,
-   "end": 364.27,
-   "text": "Aston Villa keep it. Mings, Luiz, back to Mings.",
-   "caption": "Aston Villa keep it. Mings, Luiz, back to Mings.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Luiz",
-   "team": "AVL"
+   "start": 365.57,
+   "end": 369.84,
+   "text": "Watkins is moving across the line, left to right, waiting for the pass.",
+   "caption": "Watkins is moving across the line, left to right, waiting for the pass.",
+   "basis": "simulated"
   },
   {
    "id": "l075",
    "voice": "main",
-   "start": 364.57,
-   "end": 367.65,
-   "text": "Stones shows him the line, and that is a dead end.",
-   "caption": "Stones shows him the line, and that is a dead end.",
-   "basis": "simulated"
+   "start": 370.14,
+   "end": 374.53,
+   "text": "He cannot find a way through, and Aston Villa turn round and start again.",
+   "caption": "He cannot find a way through, and Aston Villa turn round and start again.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l076",
    "voice": "second",
-   "start": 367.95,
-   "end": 370.58,
-   "text": "Mings and Digne have hardly put a foot wrong.",
-   "caption": "Mings and Digne have hardly put a foot wrong.",
+   "start": 374.83,
+   "end": 377.4,
+   "text": "Cash and Digne have hardly put a foot wrong.",
+   "caption": "Cash and Digne have hardly put a foot wrong.",
    "basis": "opinion"
   },
   {
    "id": "l077",
-   "voice": "second",
-   "start": 373.28,
-   "end": 377.46,
-   "text": "There is a battle between Rodri and Ramsey, and nobody else is invited.",
-   "caption": "There is a battle between Rodri and Ramsey, and nobody else is invited.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l078",
    "voice": "main",
    "start": 381.15,
    "end": 385.37,
@@ -1248,112 +1402,121 @@
    "basis": "sourced"
   },
   {
-   "id": "l079",
+   "id": "l078",
    "voice": "main",
-   "start": 387.08,
-   "end": 390.62,
+   "start": 386.95,
+   "end": 390.49,
    "text": "Jesus picks out Foden, in the middle of the box. The shot!",
    "caption": "Jesus picks out Foden, in the middle of the box. The shot!",
    "basis": "sourced"
   },
   {
-   "id": "l080",
+   "id": "l079",
    "voice": "main",
-   "start": 390.97,
-   "end": 392.91,
+   "start": 390.84,
+   "end": 392.78,
    "text": "It is blocked. Good defending.",
    "caption": "It is blocked. Good defending.",
    "basis": "sourced"
   },
   {
-   "id": "l081",
+   "id": "l080",
    "voice": "second",
-   "start": 393.26,
-   "end": 396.23,
+   "start": 393.13,
+   "end": 396.1,
    "text": "They are throwing everything in front of that goal.",
    "caption": "They are throwing everything in front of that goal.",
    "basis": "opinion"
   },
   {
+   "id": "l081",
+   "voice": "main",
+   "start": 398.94,
+   "end": 402.42,
+   "text": "Ederson looks long, thinks again, and gives it to Stones.",
+   "caption": "Ederson looks long, thinks again, and gives it to Stones.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Ederson",
+   "team": "MCI"
+  },
+  {
    "id": "l082",
    "voice": "main",
-   "start": 398.67,
-   "end": 401.23,
-   "text": "Up in the air, and Rodri gets above Luiz.",
-   "caption": "Up in the air, and Rodri gets above Luiz.",
+   "start": 402.72,
+   "end": 405.8,
+   "text": "De Bruyne waits, and waits, and slips it to Foden.",
+   "caption": "De Bruyne waits, and waits, and slips it to Foden.",
    "basis": "simulated",
-   "skill": "header"
+   "skill": "pass_through",
+   "player": "De Bruyne",
+   "team": "MCI"
   },
   {
    "id": "l083",
    "voice": "main",
-   "start": 401.53,
-   "end": 403.93,
-   "text": "Mahrez waits for Bernardo to catch up.",
-   "caption": "Mahrez waits for Bernardo to catch up.",
+   "start": 406.1,
+   "end": 408.61,
+   "text": "That is a good, honest tackle from Cash.",
+   "caption": "That is a good, honest tackle from Cash.",
    "basis": "simulated",
-   "skill": "scan",
-   "player": "Mahrez",
-   "team": "MCI"
+   "skill": "standing_tackle",
+   "player": "Cash",
+   "team": "AVL"
   },
   {
    "id": "l084",
    "voice": "main",
-   "start": 404.23,
-   "end": 408.45,
-   "text": "He cannot find a way through, and Man City turn round and start again.",
-   "caption": "He cannot find a way through, and Man City turn round and start again.",
-   "basis": "simulated",
-   "skill": "pass_short"
+   "start": 410.03,
+   "end": 412.94,
+   "text": "Ramsey wriggles free of Bernardo, near halfway.",
+   "caption": "Ramsey wriggles free of Bernardo, near halfway.",
+   "basis": "simulated"
   },
   {
    "id": "l085",
+   "voice": "main",
+   "start": 413.24,
+   "end": 416.26,
+   "text": "Watkins has Laporte backing off, and backing off.",
+   "caption": "Watkins has Laporte backing off, and backing off.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Laporte",
+   "team": "MCI"
+  },
+  {
+   "id": "l086",
+   "voice": "main",
+   "start": 416.56,
+   "end": 419.98,
+   "text": "Cut out by Laporte, who has had a very tidy game so far.",
+   "caption": "Cut out by Laporte, who has had a very tidy game so far.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Laporte",
+   "team": "MCI"
+  },
+  {
+   "id": "l087",
    "voice": "second",
-   "start": 410.56,
-   "end": 413.42,
+   "start": 420.28,
+   "end": 423.14,
    "text": "Man City defend as if every ball is the last one.",
    "caption": "Man City defend as if every ball is the last one.",
    "basis": "opinion"
   },
   {
-   "id": "l086",
-   "voice": "main",
-   "start": 415.81,
-   "end": 418.44,
-   "text": "Olsen throws it, flat and quick, to Mings.",
-   "caption": "Olsen throws it, flat and quick, to Mings.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l087",
-   "voice": "main",
-   "start": 418.74,
-   "end": 421.14,
-   "text": "Inside to Ramsey. Outside to Coutinho.",
-   "caption": "Inside to Ramsey. Outside to Coutinho.",
-   "basis": "simulated",
-   "skill": "pass_short"
-  },
-  {
    "id": "l088",
-   "voice": "main",
-   "start": 421.44,
-   "end": 424.35,
-   "text": "Laporte was favourite for that, and he gets it.",
-   "caption": "Laporte was favourite for that, and he gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l089",
    "voice": "second",
-   "start": 424.65,
-   "end": 427.39,
-   "text": "Man City are still in this, all the way in it.",
-   "caption": "Man City are still in this, all the way in it.",
+   "start": 424.46,
+   "end": 429.49,
+   "text": "The Etihad Stadium. If you play here on a day like this, you tell your grandchildren.",
+   "caption": "The Etihad Stadium. If you play here on a day like this, you tell your grandchildren.",
    "basis": "opinion"
   },
   {
-   "id": "l090",
+   "id": "l089",
    "voice": "second",
    "start": 431.15,
    "end": 436.41,
@@ -1363,16 +1526,16 @@
    "law": "whole_ball"
   },
   {
-   "id": "l091",
+   "id": "l090",
    "voice": "second",
-   "start": 439.56,
-   "end": 442.87,
-   "text": "Man City have not lost their heads. That is a good sign.",
-   "caption": "Man City have not lost their heads. That is a good sign.",
+   "start": 439.83,
+   "end": 443.2,
+   "text": "Aston Villa can sit in their chairs and let Man City come.",
+   "caption": "Aston Villa can sit in their chairs and let Man City come.",
    "basis": "opinion"
   },
   {
-   "id": "l092",
+   "id": "l091",
    "voice": "main",
    "start": 447.66,
    "end": 450.8,
@@ -1381,7 +1544,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l093",
+   "id": "l092",
    "voice": "main",
    "start": 451.15,
    "end": 452.36,
@@ -1390,95 +1553,92 @@
    "basis": "sourced"
   },
   {
+   "id": "l093",
+   "voice": "main",
+   "start": 455.49,
+   "end": 458.4,
+   "text": "Fernandinho chests it down and plays it simple.",
+   "caption": "Fernandinho chests it down and plays it simple.",
+   "basis": "simulated",
+   "skill": "chest_control",
+   "player": "Fernandinho",
+   "team": "MCI"
+  },
+  {
    "id": "l094",
    "voice": "main",
-   "start": 455.32,
-   "end": 459.2,
-   "text": "Rodri is in the hole between the lines, and here comes the ball.",
-   "caption": "Rodri is in the hole between the lines, and here comes the ball.",
-   "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Rodri",
-   "team": "MCI"
+   "start": 458.7,
+   "end": 461.5,
+   "text": "And there is Jesus, number nine, on the move.",
+   "caption": "And there is Jesus, number nine, on the move.",
+   "basis": "simulated"
   },
   {
    "id": "l095",
    "voice": "main",
-   "start": 459.5,
-   "end": 462.35,
-   "text": "Foden shows for it, and spins away from Mings.",
-   "caption": "Foden shows for it, and spins away from Mings.",
-   "basis": "simulated"
+   "start": 461.8,
+   "end": 466.3,
+   "text": "Digne keeps showing him the outside, and in the end there is no pitch left.",
+   "caption": "Digne keeps showing him the outside, and in the end there is no pitch left.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Digne",
+   "team": "AVL"
   },
   {
    "id": "l096",
-   "voice": "main",
-   "start": 462.65,
-   "end": 465.5,
-   "text": "Mings gets there with the outside of his boot.",
-   "caption": "Mings gets there with the outside of his boot.",
-   "basis": "simulated",
-   "skill": "pass_outside",
-   "player": "Mings",
-   "team": "AVL"
+   "voice": "second",
+   "start": 466.6,
+   "end": 469.34,
+   "text": "Man City are still in this, all the way in it.",
+   "caption": "Man City are still in this, all the way in it.",
+   "basis": "opinion"
   },
   {
    "id": "l097",
    "voice": "main",
-   "start": 467.48,
-   "end": 470.22,
-   "text": "Olsen drops it on the toe of Ramsey. Lovely.",
-   "caption": "Olsen drops it on the toe of Ramsey. Lovely.",
-   "basis": "simulated"
+   "start": 472.04,
+   "end": 475.74,
+   "text": "Aston Villa, patient. Mings to Olsen, and out again to Digne.",
+   "caption": "Aston Villa, patient. Mings to Olsen, and out again to Digne.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Mings",
+   "team": "AVL"
   },
   {
    "id": "l098",
    "voice": "main",
-   "start": 470.52,
-   "end": 473.37,
-   "text": "Quick, quick, quick. McGinn, Buendia, Watkins.",
-   "caption": "Quick, quick, quick. McGinn, Buendia, Watkins.",
+   "start": 476.04,
+   "end": 478.84,
+   "text": "He slides it into Watkins, between the lines.",
+   "caption": "He slides it into Watkins, between the lines.",
    "basis": "simulated",
-   "skill": "pass_short"
+   "skill": "pass_through"
   },
   {
    "id": "l099",
    "voice": "main",
-   "start": 473.67,
-   "end": 475.45,
-   "text": "Rodri, toe first, and away.",
-   "caption": "Rodri, toe first, and away.",
-   "basis": "simulated"
+   "start": 479.14,
+   "end": 482.11,
+   "text": "And Cancelo waits, waits, and takes it from him.",
+   "caption": "And Cancelo waits, waits, and takes it from him.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Cancelo",
+   "team": "MCI"
   },
   {
    "id": "l100",
-   "voice": "main",
-   "start": 477.79,
-   "end": 481.15,
-   "text": "Foden skips inside, and three of them come to meet him.",
-   "caption": "Foden skips inside, and three of them come to meet him.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l101",
-   "voice": "main",
-   "start": 481.45,
-   "end": 484.36,
-   "text": "Aston Villa close the middle, and that is that.",
-   "caption": "Aston Villa close the middle, and that is that.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l102",
    "voice": "second",
-   "start": 484.66,
-   "end": 487.4,
-   "text": "Man City need more people in front of the ball.",
-   "caption": "Man City need more people in front of the ball.",
+   "start": 485.15,
+   "end": 489.21,
+   "text": "You can see Digne counting heads. He wants to know who is behind him.",
+   "caption": "You can see Digne counting heads. He wants to know who is behind him.",
    "basis": "opinion"
   },
   {
-   "id": "l103",
+   "id": "l101",
    "voice": "main",
    "start": 491.15,
    "end": 496.11,
@@ -1487,16 +1647,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l104",
-   "voice": "second",
-   "start": 499.5,
-   "end": 502.58,
-   "text": "Man City are still in this. Very much still in this.",
-   "caption": "Man City are still in this. Very much still in this.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l105",
+   "id": "l102",
    "voice": "main",
    "start": 505.51,
    "end": 510.8,
@@ -1505,7 +1656,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l106",
+   "id": "l103",
    "voice": "main",
    "start": 511.55,
    "end": 515.31,
@@ -1514,7 +1665,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l107",
+   "id": "l104",
    "voice": "second",
    "start": 515.66,
    "end": 519.26,
@@ -1523,7 +1674,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l108",
+   "id": "l105",
    "voice": "main",
    "start": 519.61,
    "end": 524.28,
@@ -1532,7 +1683,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l109",
+   "id": "l106",
    "voice": "second",
    "start": 524.63,
    "end": 534.17,
@@ -1541,16 +1692,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l110",
+   "id": "l107",
    "voice": "second",
-   "start": 535.51,
-   "end": 542.54,
+   "start": 535.62,
+   "end": 542.65,
    "text": "Liverpool have won both cups in England this season. They want this one, and then there is a European final on Saturday.",
    "caption": "Liverpool have won both cups in England this season. They want this one, and then there is a European final on Saturday.",
    "basis": "sourced"
   },
   {
-   "id": "l111",
+   "id": "l108",
    "voice": "main",
    "start": 547.1,
    "end": 550.8,
@@ -1559,7 +1710,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l112",
+   "id": "l109",
    "voice": "main",
    "start": 551.15,
    "end": 553.83,
@@ -1568,7 +1719,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l113",
+   "id": "l110",
    "voice": "main",
    "start": 556.93,
    "end": 560.8,
@@ -1577,7 +1728,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l114",
+   "id": "l111",
    "voice": "main",
    "start": 561.15,
    "end": 563.1,
@@ -1586,7 +1737,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l115",
+   "id": "l112",
    "voice": "second",
    "start": 563.45,
    "end": 565.73,
@@ -1595,16 +1746,16 @@
    "basis": "opinion"
   },
   {
-   "id": "l116",
+   "id": "l113",
    "voice": "second",
-   "start": 568.83,
-   "end": 572.95,
-   "text": "Aston Villa can take a few more risks now, and that makes them better.",
-   "caption": "Aston Villa can take a few more risks now, and that makes them better.",
+   "start": 568.79,
+   "end": 573.13,
+   "text": "Mahrez has the legs of Digne over ten metres. Over thirty, I am not sure.",
+   "caption": "Mahrez has the legs of Digne over ten metres. Over thirty, I am not sure.",
    "basis": "opinion"
   },
   {
-   "id": "l117",
+   "id": "l114",
    "voice": "main",
    "start": 577.44,
    "end": 580.8,
@@ -1613,7 +1764,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l118",
+   "id": "l115",
    "voice": "main",
    "start": 581.15,
    "end": 583.04,
@@ -1622,43 +1773,46 @@
    "basis": "sourced"
   },
   {
+   "id": "l116",
+   "voice": "second",
+   "start": 585.99,
+   "end": 589.94,
+   "text": "Aston Villa can choose when to run now. That is a nice place to be.",
+   "caption": "Aston Villa can choose when to run now. That is a nice place to be.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l117",
+   "voice": "main",
+   "start": 592.62,
+   "end": 595.25,
+   "text": "Give and go. De Bruyne gives, Mahrez goes.",
+   "caption": "Give and go. De Bruyne gives, Mahrez goes.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l118",
+   "voice": "main",
+   "start": 595.55,
+   "end": 598.63,
+   "text": "Jesus looks up, and there is nobody in the middle.",
+   "caption": "Jesus looks up, and there is nobody in the middle.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Jesus",
+   "team": "MCI"
+  },
+  {
    "id": "l119",
    "voice": "second",
-   "start": 586.9,
-   "end": 592.33,
-   "text": "Look at the distance between Chambers and McGinn. Too big. That is where the trouble starts.",
-   "caption": "Look at the distance between Chambers and McGinn. Too big. That is where the trouble starts.",
+   "start": 598.93,
+   "end": 602.24,
+   "text": "Man City have not lost their heads. That is a good sign.",
+   "caption": "Man City have not lost their heads. That is a good sign.",
    "basis": "opinion"
   },
   {
    "id": "l120",
-   "voice": "second",
-   "start": 593.7,
-   "end": 598.1,
-   "text": "Aston Villa are waiting for the perfect chance. There is no perfect chance.",
-   "caption": "Aston Villa are waiting for the perfect chance. There is no perfect chance.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l121",
-   "voice": "main",
-   "start": 598.4,
-   "end": 601.31,
-   "text": "On the ball now, Cash, number two, in no hurry.",
-   "caption": "On the ball now, Cash, number two, in no hurry.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l122",
-   "voice": "main",
-   "start": 601.61,
-   "end": 603.5,
-   "text": "Watkins against two. Two win.",
-   "caption": "Watkins against two. Two win.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l123",
    "voice": "main",
    "start": 607.04,
    "end": 610.8,
@@ -1667,7 +1821,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l124",
+   "id": "l121",
    "voice": "main",
    "start": 611.15,
    "end": 613.15,
@@ -1676,7 +1830,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l125",
+   "id": "l122",
    "voice": "second",
    "start": 613.5,
    "end": 616.02,
@@ -1685,25 +1839,25 @@
    "basis": "opinion"
   },
   {
-   "id": "l126",
+   "id": "l123",
    "voice": "main",
-   "start": 617.94,
-   "end": 621.42,
+   "start": 617.69,
+   "end": 621.17,
    "text": "Mahrez picks him out with the cross! Laporte, the header!",
    "caption": "Mahrez picks him out with the cross! Laporte, the header!",
    "basis": "sourced"
   },
   {
-   "id": "l127",
+   "id": "l124",
    "voice": "main",
-   "start": 621.77,
-   "end": 623.03,
+   "start": 621.52,
+   "end": 622.78,
    "text": "Straight at Olsen.",
    "caption": "Straight at Olsen.",
    "basis": "sourced"
   },
   {
-   "id": "l128",
+   "id": "l125",
    "voice": "main",
    "start": 631.45,
    "end": 635.95,
@@ -1712,7 +1866,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l129",
+   "id": "l126",
    "voice": "second",
    "start": 636.3,
    "end": 642.07,
@@ -1721,7 +1875,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l130",
+   "id": "l127",
    "voice": "main",
    "start": 642.42,
    "end": 647.26,
@@ -1730,7 +1884,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l131",
+   "id": "l128",
    "voice": "main",
    "start": 648.81,
    "end": 651.61,
@@ -1739,16 +1893,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l132",
+   "id": "l129",
    "voice": "second",
-   "start": 654.45,
-   "end": 657.48,
-   "text": "I think Jesus is one good touch away from something.",
-   "caption": "I think Jesus is one good touch away from something.",
+   "start": 654.22,
+   "end": 658.33,
+   "text": "Coutinho has not had a clean look at goal yet. He only ever needs one.",
+   "caption": "Coutinho has not had a clean look at goal yet. He only ever needs one.",
    "basis": "opinion"
   },
   {
-   "id": "l133",
+   "id": "l130",
    "voice": "main",
    "start": 662.56,
    "end": 667.23,
@@ -1757,16 +1911,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l134",
+   "id": "l131",
    "voice": "second",
-   "start": 670.33,
-   "end": 674.33,
-   "text": "You can see Cash counting heads. He wants to know who is behind him.",
-   "caption": "You can see Cash counting heads. He wants to know who is behind him.",
+   "start": 671.59,
+   "end": 675.42,
+   "text": "Aston Villa are enjoying this. Look at how they ask for the ball.",
+   "caption": "Aston Villa are enjoying this. Look at how they ask for the ball.",
    "basis": "opinion"
   },
   {
-   "id": "l135",
+   "id": "l132",
    "voice": "main",
    "start": 678.15,
    "end": 681.91,
@@ -1775,7 +1929,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l136",
+   "id": "l133",
    "voice": "main",
    "start": 682.26,
    "end": 684.94,
@@ -1784,7 +1938,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l137",
+   "id": "l134",
    "voice": "main",
    "start": 692.46,
    "end": 694.86,
@@ -1793,7 +1947,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l138",
+   "id": "l135",
    "voice": "main",
    "start": 698.94,
    "end": 701.91,
@@ -1802,7 +1956,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l139",
+   "id": "l136",
    "voice": "main",
    "start": 702.26,
    "end": 706.36,
@@ -1811,7 +1965,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l140",
+   "id": "l137",
    "voice": "main",
    "start": 709.97,
    "end": 711.91,
@@ -1820,7 +1974,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l141",
+   "id": "l138",
    "voice": "main",
    "start": 712.26,
    "end": 713.07,
@@ -1829,25 +1983,25 @@
    "basis": "sourced"
   },
   {
-   "id": "l142",
+   "id": "l139",
    "voice": "second",
-   "start": 716.03,
-   "end": 719.97,
-   "text": "Cash has read everything so far. It is like he has seen the script.",
-   "caption": "Cash has read everything so far. It is like he has seen the script.",
+   "start": 715.97,
+   "end": 719.91,
+   "text": "Olsen is a long way off his line. I hope he knows what he is doing.",
+   "caption": "Olsen is a long way off his line. I hope he knows what he is doing.",
    "basis": "opinion"
   },
   {
-   "id": "l143",
+   "id": "l140",
    "voice": "second",
-   "start": 721.82,
-   "end": 725.08,
-   "text": "There is a pass on there, and Bernardo has not seen it.",
-   "caption": "There is a pass on there, and Bernardo has not seen it.",
+   "start": 722.53,
+   "end": 726.71,
+   "text": "They are doubling up on Watkins every time he gets it. That is respect.",
+   "caption": "They are doubling up on Watkins every time he gets it. That is respect.",
    "basis": "opinion"
   },
   {
-   "id": "l144",
+   "id": "l141",
    "voice": "main",
    "start": 732.26,
    "end": 735.34,
@@ -1856,58 +2010,67 @@
    "basis": "sourced"
   },
   {
+   "id": "l142",
+   "voice": "main",
+   "start": 739.21,
+   "end": 743.2,
+   "text": "Aston Villa bring it out on the right this time, through Chambers.",
+   "caption": "Aston Villa bring it out on the right this time, through Chambers.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l143",
+   "voice": "main",
+   "start": 743.5,
+   "end": 746.8,
+   "text": "Ramsey swings it out to Watkins, and follows his pass.",
+   "caption": "Ramsey swings it out to Watkins, and follows his pass.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l144",
+   "voice": "main",
+   "start": 747.1,
+   "end": 750.07,
+   "text": "Laporte gets there with the outside of his boot.",
+   "caption": "Laporte gets there with the outside of his boot.",
+   "basis": "simulated",
+   "skill": "pass_outside",
+   "player": "Laporte",
+   "team": "MCI"
+  },
+  {
    "id": "l145",
    "voice": "main",
-   "start": 739.61,
-   "end": 743.37,
-   "text": "Man City squeeze up, and Stones wins it near the halfway line.",
-   "caption": "Man City squeeze up, and Stones wins it near the halfway line.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Stones",
-   "team": "MCI"
+   "start": 751.49,
+   "end": 755.25,
+   "text": "De Bruyne surges through the middle, and Ramsey is hanging on.",
+   "caption": "De Bruyne surges through the middle, and Ramsey is hanging on.",
+   "basis": "simulated"
   },
   {
    "id": "l146",
    "voice": "main",
-   "start": 743.67,
-   "end": 746.02,
-   "text": "Give and go. Rodri gives, Foden goes.",
-   "caption": "Give and go. Rodri gives, Foden goes.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l147",
-   "voice": "main",
-   "start": 746.32,
-   "end": 748.88,
-   "text": "Luiz saw that coming from a long way off.",
-   "caption": "Luiz saw that coming from a long way off.",
+   "start": 755.55,
+   "end": 757.72,
+   "text": "Chambers has seen that one before.",
+   "caption": "Chambers has seen that one before.",
    "basis": "simulated",
    "skill": "interception",
-   "player": "Luiz",
+   "player": "Chambers",
    "team": "AVL"
   },
   {
+   "id": "l147",
+   "voice": "second",
+   "start": 758.02,
+   "end": 761.68,
+   "text": "Chambers is giving Jesus two metres. I would not give him one.",
+   "caption": "Chambers is giving Jesus two metres. I would not give him one.",
+   "basis": "opinion"
+  },
+  {
    "id": "l148",
-   "voice": "second",
-   "start": 751.65,
-   "end": 755.54,
-   "text": "Watkins is asking questions. Stones does not have all the answers.",
-   "caption": "Watkins is asking questions. Stones does not have all the answers.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l149",
-   "voice": "second",
-   "start": 757.19,
-   "end": 761.25,
-   "text": "De Bruyne and Luiz have run past each other about a hundred times now.",
-   "caption": "De Bruyne and Luiz have run past each other about a hundred times now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l150",
    "voice": "main",
    "start": 762.56,
    "end": 766.15,
@@ -1916,37 +2079,37 @@
    "basis": "sourced"
   },
   {
+   "id": "l149",
+   "voice": "main",
+   "start": 770.53,
+   "end": 772.36,
+   "text": "Olsen rolls it out to Digne.",
+   "caption": "Olsen rolls it out to Digne.",
+   "basis": "simulated",
+   "skill": "gk_roll",
+   "player": "Olsen",
+   "team": "AVL"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 772.66,
+   "end": 776.14,
+   "text": "Two touches from Watkins, and he is facing the right way.",
+   "caption": "Two touches from Watkins, and he is facing the right way.",
+   "basis": "simulated"
+  },
+  {
    "id": "l151",
    "voice": "main",
-   "start": 769.76,
-   "end": 772.73,
-   "text": "Now the pace goes up. Luiz, Watkins, Luiz again.",
-   "caption": "Now the pace goes up. Luiz, Watkins, Luiz again.",
+   "start": 776.44,
+   "end": 779.97,
+   "text": "It is swept up by Zinchenko, and Man City can start again.",
+   "caption": "It is swept up by Zinchenko, and Man City can start again.",
    "basis": "simulated"
   },
   {
    "id": "l152",
-   "voice": "main",
-   "start": 773.03,
-   "end": 776.0,
-   "text": "Zinchenko puts it out for a throw. Safety first.",
-   "caption": "Zinchenko puts it out for a throw. Safety first.",
-   "basis": "simulated",
-   "skill": "throw_in",
-   "player": "Zinchenko",
-   "team": "MCI"
-  },
-  {
-   "id": "l153",
-   "voice": "second",
-   "start": 776.3,
-   "end": 780.29,
-   "text": "Aston Villa go left, right, left, like a man looking for his keys.",
-   "caption": "Aston Villa go left, right, left, like a man looking for his keys.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l154",
    "voice": "second",
    "start": 782.26,
    "end": 787.57,
@@ -1955,25 +2118,38 @@
    "basis": "sourced"
   },
   {
-   "id": "l155",
+   "id": "l153",
    "voice": "second",
-   "start": 790.29,
-   "end": 795.26,
-   "text": "Aston Villa have the scoreline, Man City have the ball. Which would you rather have?",
-   "caption": "Aston Villa have the scoreline, Man City have the ball. Which would you rather have?",
+   "start": 790.91,
+   "end": 794.91,
+   "text": "Digne has read everything so far. It is like he has seen the script.",
+   "caption": "Digne has read everything so far. It is like he has seen the script.",
    "basis": "opinion"
+  },
+  {
+   "id": "l154",
+   "voice": "main",
+   "start": 795.21,
+   "end": 798.23,
+   "text": "A long throw from Ederson, and Rodri is on to it.",
+   "caption": "A long throw from Ederson, and Rodri is on to it.",
+   "basis": "simulated",
+   "skill": "gk_throw",
+   "player": "Ederson",
+   "team": "MCI"
+  },
+  {
+   "id": "l155",
+   "voice": "main",
+   "start": 798.53,
+   "end": 801.33,
+   "text": "Aston Villa win it, and now it is their turn.",
+   "caption": "Aston Villa win it, and now it is their turn.",
+   "basis": "simulated",
+   "skill": "standing_tackle"
   },
   {
    "id": "l156",
-   "voice": "second",
-   "start": 796.68,
-   "end": 801.6,
-   "text": "Sterling has gone looking for the ball. He was not getting it where he was standing.",
-   "caption": "Sterling has gone looking for the ball. He was not getting it where he was standing.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l157",
    "voice": "second",
    "start": 802.26,
    "end": 808.43,
@@ -1982,49 +2158,50 @@
    "basis": "sourced"
   },
   {
+   "id": "l157",
+   "voice": "main",
+   "start": 812.25,
+   "end": 815.1,
+   "text": "Luiz asks for it on his left, and it is there.",
+   "caption": "Luiz asks for it on his left, and it is there.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Luiz",
+   "team": "AVL"
+  },
+  {
    "id": "l158",
-   "voice": "second",
-   "start": 812.88,
-   "end": 816.54,
-   "text": "It is funny, everybody watches the ball. Watch Rodri instead.",
-   "caption": "It is funny, everybody watches the ball. Watch Rodri instead.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 815.4,
+   "end": 819.5,
+   "text": "It comes to Coutinho, number twenty-three, and he has a man to beat.",
+   "caption": "It comes to Coutinho, number twenty-three, and he has a man to beat.",
+   "basis": "simulated",
+   "skill": "first_touch"
   },
   {
    "id": "l159",
    "voice": "main",
-   "start": 816.84,
-   "end": 819.01,
-   "text": "Bernardo drops deep to collect it.",
-   "caption": "Bernardo drops deep to collect it.",
+   "start": 819.8,
+   "end": 823.16,
+   "text": "Too close to Stones, and he does not need asking twice.",
+   "caption": "Too close to Stones, and he does not need asking twice.",
    "basis": "simulated",
    "skill": "first_touch",
-   "player": "Bernardo",
+   "player": "Stones",
    "team": "MCI"
   },
   {
    "id": "l160",
-   "voice": "main",
-   "start": 819.31,
-   "end": 823.13,
-   "text": "Chambers takes no chances, and it goes back where it came from.",
-   "caption": "Chambers takes no chances, and it goes back where it came from.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Chambers",
-   "team": "AVL"
-  },
-  {
-   "id": "l161",
    "voice": "second",
-   "start": 824.48,
-   "end": 828.6,
-   "text": "Coutinho is not getting much service. He may have to come and find it.",
-   "caption": "Coutinho is not getting much service. He may have to come and find it.",
+   "start": 826.01,
+   "end": 830.98,
+   "text": "Aston Villa have the scoreline, Man City have the ball. Which would you rather have?",
+   "caption": "Aston Villa have the scoreline, Man City have the ball. Which would you rather have?",
    "basis": "opinion"
   },
   {
-   "id": "l162",
+   "id": "l161",
    "voice": "second",
    "start": 832.26,
    "end": 838.83,
@@ -2034,25 +2211,16 @@
    "law": "advantage"
   },
   {
+   "id": "l162",
+   "voice": "second",
+   "start": 842.14,
+   "end": 846.08,
+   "text": "Man City are chasing it, and when you chase, you leave doors open.",
+   "caption": "Man City are chasing it, and when you chase, you leave doors open.",
+   "basis": "opinion"
+  },
+  {
    "id": "l163",
-   "voice": "second",
-   "start": 841.93,
-   "end": 844.9,
-   "text": "If you let Ramsey turn, you are running backwards.",
-   "caption": "If you let Ramsey turn, you are running backwards.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l164",
-   "voice": "second",
-   "start": 846.37,
-   "end": 850.31,
-   "text": "Aston Villa have three men round the ball and nobody in front of it.",
-   "caption": "Aston Villa have three men round the ball and nobody in front of it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l165",
    "voice": "main",
    "start": 852.26,
    "end": 856.36,
@@ -2061,16 +2229,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l166",
+   "id": "l164",
    "voice": "second",
-   "start": 859.54,
-   "end": 863.49,
-   "text": "Steven Gerrard has one pair of eyes, and eleven men to worry about.",
-   "caption": "Steven Gerrard has one pair of eyes, and eleven men to worry about.",
+   "start": 860.81,
+   "end": 864.93,
+   "text": "Aston Villa can take a few more risks now, and that makes them better.",
+   "caption": "Aston Villa can take a few more risks now, and that makes them better.",
    "basis": "opinion"
   },
   {
-   "id": "l167",
+   "id": "l165",
    "voice": "main",
    "start": 869.0,
    "end": 871.91,
@@ -2079,7 +2247,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l168",
+   "id": "l166",
    "voice": "main",
    "start": 872.26,
    "end": 875.11,
@@ -2088,34 +2256,37 @@
    "basis": "sourced"
   },
   {
+   "id": "l167",
+   "voice": "second",
+   "start": 877.71,
+   "end": 881.14,
+   "text": "Stones has started passing it forward. That is confidence.",
+   "caption": "Stones has started passing it forward. That is confidence.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l168",
+   "voice": "main",
+   "start": 881.44,
+   "end": 884.18,
+   "text": "Stones takes it down on his thigh. No panic.",
+   "caption": "Stones takes it down on his thigh. No panic.",
+   "basis": "simulated",
+   "skill": "thigh_control",
+   "player": "Stones",
+   "team": "MCI"
+  },
+  {
    "id": "l169",
    "voice": "main",
-   "start": 877.89,
-   "end": 880.01,
-   "text": "It breaks to Luiz, and he is off.",
-   "caption": "It breaks to Luiz, and he is off.",
+   "start": 884.48,
+   "end": 887.39,
+   "text": "Aston Villa close the middle, and that is that.",
+   "caption": "Aston Villa close the middle, and that is that.",
    "basis": "simulated"
   },
   {
    "id": "l170",
-   "voice": "main",
-   "start": 880.31,
-   "end": 883.27,
-   "text": "It is a yard behind Watkins, and he has to stop.",
-   "caption": "It is a yard behind Watkins, and he has to stop.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l171",
-   "voice": "second",
-   "start": 883.57,
-   "end": 886.54,
-   "text": "I like Mings. No fuss, no hair gel, just passes.",
-   "caption": "I like Mings. No fuss, no hair gel, just passes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l172",
    "voice": "main",
    "start": 889.11,
    "end": 891.91,
@@ -2124,7 +2295,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l173",
+   "id": "l171",
    "voice": "main",
    "start": 892.26,
    "end": 897.38,
@@ -2133,16 +2304,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l174",
+   "id": "l172",
    "voice": "main",
-   "start": 898.38,
-   "end": 902.59,
+   "start": 898.64,
+   "end": 902.85,
    "text": "The board goes up for Man City. Bernardo goes off, and Gundogan is on.",
    "caption": "The board goes up for Man City. Bernardo goes off, and Gundogan is on.",
    "basis": "sourced"
   },
   {
-   "id": "l175",
+   "id": "l173",
    "voice": "main",
    "start": 906.16,
    "end": 911.91,
@@ -2151,7 +2322,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l176",
+   "id": "l174",
    "voice": "main",
    "start": 912.66,
    "end": 916.48,
@@ -2160,7 +2331,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l177",
+   "id": "l175",
    "voice": "second",
    "start": 916.83,
    "end": 922.03,
@@ -2169,7 +2340,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l178",
+   "id": "l176",
    "voice": "main",
    "start": 922.38,
    "end": 927.61,
@@ -2178,7 +2349,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l179",
+   "id": "l177",
    "voice": "second",
    "start": 927.96,
    "end": 938.19,
@@ -2187,7 +2358,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l180",
+   "id": "l178",
    "voice": "main",
    "start": 940.25,
    "end": 941.91,
@@ -2196,7 +2367,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l181",
+   "id": "l179",
    "voice": "main",
    "start": 942.26,
    "end": 943.01,
@@ -2205,16 +2376,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l182",
+   "id": "l180",
    "voice": "second",
-   "start": 945.32,
-   "end": 949.44,
-   "text": "Digne has his sleeves up. Nothing is going past him if he can help it.",
-   "caption": "Digne has his sleeves up. Nothing is going past him if he can help it.",
+   "start": 945.99,
+   "end": 949.36,
+   "text": "Every pass sideways is a few more seconds for Aston Villa.",
+   "caption": "Every pass sideways is a few more seconds for Aston Villa.",
    "basis": "opinion"
   },
   {
-   "id": "l183",
+   "id": "l181",
    "voice": "main",
    "start": 952.56,
    "end": 956.04,
@@ -2223,7 +2394,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l184",
+   "id": "l182",
    "voice": "main",
    "start": 959.28,
    "end": 961.91,
@@ -2232,7 +2403,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l185",
+   "id": "l183",
    "voice": "main",
    "start": 962.26,
    "end": 963.12,
@@ -2241,7 +2412,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l186",
+   "id": "l184",
    "voice": "main",
    "start": 968.49,
    "end": 971.91,
@@ -2250,7 +2421,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l187",
+   "id": "l185",
    "voice": "main",
    "start": 972.26,
    "end": 976.13,
@@ -2259,43 +2430,37 @@
    "basis": "sourced"
   },
   {
-   "id": "l188",
+   "id": "l186",
    "voice": "main",
-   "start": 978.79,
-   "end": 982.15,
-   "text": "Man City work it out from the left, Stones to Gundogan.",
-   "caption": "Man City work it out from the left, Stones to Gundogan.",
+   "start": 980.4,
+   "end": 983.08,
+   "text": "Watkins cushions it, first time, to McGinn.",
+   "caption": "Watkins cushions it, first time, to McGinn.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Stones",
-   "team": "MCI"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 982.45,
-   "end": 985.3,
-   "text": "Rodri lifts it over one man, down to Sterling.",
-   "caption": "Rodri lifts it over one man, down to Sterling.",
-   "basis": "simulated",
-   "skill": "chip_pass",
-   "player": "Rodri",
-   "team": "MCI"
-  },
-  {
-   "id": "l190",
-   "voice": "main",
-   "start": 985.6,
-   "end": 988.57,
-   "text": "Mings goes up in the air for it, and gets there.",
-   "caption": "Mings goes up in the air for it, and gets there.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Mings",
+   "skill": "first_touch",
+   "player": "Watkins",
    "team": "AVL"
   },
   {
-   "id": "l191",
+   "id": "l187",
+   "voice": "main",
+   "start": 983.38,
+   "end": 986.18,
+   "text": "That is where Watkins wanted it a second ago.",
+   "caption": "That is where Watkins wanted it a second ago.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l188",
+   "voice": "second",
+   "start": 986.48,
+   "end": 990.42,
+   "text": "Olsen has kept them out up to now. He will be counting the minutes.",
+   "caption": "Olsen has kept them out up to now. He will be counting the minutes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l189",
    "voice": "main",
    "start": 996.07,
    "end": 1000.91,
@@ -2304,7 +2469,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l192",
+   "id": "l190",
    "voice": "main",
    "start": 1001.66,
    "end": 1005.59,
@@ -2313,7 +2478,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l191",
    "voice": "second",
    "start": 1005.94,
    "end": 1010.51,
@@ -2322,7 +2487,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l194",
+   "id": "l192",
    "voice": "main",
    "start": 1010.86,
    "end": 1015.81,
@@ -2331,7 +2496,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l195",
+   "id": "l193",
    "voice": "second",
    "start": 1016.16,
    "end": 1022.85,
@@ -2340,43 +2505,43 @@
    "basis": "opinion"
   },
   {
-   "id": "l196",
+   "id": "l194",
    "voice": "main",
-   "start": 1024.71,
-   "end": 1028.01,
+   "start": 1024.04,
+   "end": 1027.34,
    "text": "De Bruyne whips the cross over, Stones, with his head!",
    "caption": "De Bruyne whips the cross over, Stones, with his head!",
    "basis": "sourced"
   },
   {
-   "id": "l197",
+   "id": "l195",
    "voice": "main",
-   "start": 1028.36,
-   "end": 1030.25,
+   "start": 1027.69,
+   "end": 1029.58,
    "text": "It skids, but Olsen saves it.",
    "caption": "It skids, but Olsen saves it.",
    "basis": "sourced"
   },
   {
-   "id": "l198",
+   "id": "l196",
    "voice": "second",
-   "start": 1030.6,
-   "end": 1032.65,
+   "start": 1029.93,
+   "end": 1031.98,
    "text": "Strong hands. I like strong hands.",
    "caption": "Strong hands. I like strong hands.",
    "basis": "opinion"
   },
   {
-   "id": "l199",
+   "id": "l197",
    "voice": "main",
-   "start": 1034.27,
-   "end": 1039.23,
+   "start": 1033.95,
+   "end": 1038.91,
    "text": "Zinchenko on the left, he goes to the line, no, he turns back. He lays it to Rodri!",
    "caption": "Zinchenko on the left, he goes to the line, no, he turns back. He lays it to Rodri!",
    "basis": "sourced"
   },
   {
-   "id": "l200",
+   "id": "l198",
    "voice": "main",
    "start": 1039.66,
    "end": 1043.7,
@@ -2385,7 +2550,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l201",
+   "id": "l199",
    "voice": "second",
    "start": 1044.05,
    "end": 1048.63,
@@ -2394,7 +2559,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l202",
+   "id": "l200",
    "voice": "main",
    "start": 1048.98,
    "end": 1053.08,
@@ -2403,7 +2568,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l203",
+   "id": "l201",
    "voice": "second",
    "start": 1053.43,
    "end": 1063.48,
@@ -2412,42 +2577,60 @@
    "basis": "opinion"
   },
   {
-   "id": "l204",
+   "id": "l202",
    "voice": "main",
-   "start": 1066.6,
-   "end": 1070.87,
-   "text": "Watkins drags Zinchenko out of position, and there is a hole there now.",
-   "caption": "Watkins drags Zinchenko out of position, and there is a hole there now.",
+   "start": 1066.86,
+   "end": 1069.2,
+   "text": "Stones kills it with his first touch.",
+   "caption": "Stones kills it with his first touch.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Stones",
+   "team": "MCI"
+  },
+  {
+   "id": "l203",
+   "voice": "main",
+   "start": 1069.5,
+   "end": 1073.15,
+   "text": "That is gone. Foden throws his arms up, he wanted it sooner.",
+   "caption": "That is gone. Foden throws his arms up, he wanted it sooner.",
    "basis": "simulated"
+  },
+  {
+   "id": "l204",
+   "voice": "second",
+   "start": 1073.45,
+   "end": 1077.5,
+   "text": "Cash has his sleeves up. Nothing is going past him if he can help it.",
+   "caption": "Cash has his sleeves up. Nothing is going past him if he can help it.",
+   "basis": "opinion"
   },
   {
    "id": "l205",
    "voice": "main",
-   "start": 1071.17,
-   "end": 1075.05,
-   "text": "And it will not come down for Watkins. Zinchenko heads it clear.",
-   "caption": "And it will not come down for Watkins. Zinchenko heads it clear.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Zinchenko",
-   "team": "MCI"
+   "start": 1079.01,
+   "end": 1081.06,
+   "text": "Buendia spins away from Cancelo.",
+   "caption": "Buendia spins away from Cancelo.",
+   "basis": "simulated"
   },
   {
    "id": "l206",
-   "voice": "second",
-   "start": 1075.35,
-   "end": 1079.24,
-   "text": "Aston Villa are dropping deeper and deeper. That is always a risk.",
-   "caption": "Aston Villa are dropping deeper and deeper. That is always a risk.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1081.36,
+   "end": 1084.84,
+   "text": "It fizzles out, and Aston Villa have to come back for it.",
+   "caption": "It fizzles out, and Aston Villa have to come back for it.",
+   "basis": "simulated"
   },
   {
    "id": "l207",
    "voice": "second",
-   "start": 1081.94,
-   "end": 1086.05,
-   "text": "Man City are sending everybody forward. It leaves Ederson very lonely.",
-   "caption": "Man City are sending everybody forward. It leaves Ederson very lonely.",
+   "start": 1085.14,
+   "end": 1089.54,
+   "text": "Cash is more of a midfielder than a defender when Aston Villa have the ball.",
+   "caption": "Cash is more of a midfielder than a defender when Aston Villa have the ball.",
    "basis": "opinion"
   },
   {
@@ -2498,10 +2681,10 @@
   {
    "id": "l213",
    "voice": "second",
-   "start": 1126.48,
-   "end": 1131.73,
-   "text": "The first touch from Jesus has been lovely. It gives him a second that others do not have.",
-   "caption": "The first touch from Jesus has been lovely. It gives him a second that others do not have.",
+   "start": 1125.73,
+   "end": 1128.82,
+   "text": "There is a pass on there, and Rodri has not seen it.",
+   "caption": "There is a pass on there, and Rodri has not seen it.",
    "basis": "opinion"
   },
   {
@@ -2534,23 +2717,44 @@
   {
    "id": "l217",
    "voice": "second",
-   "start": 1159.37,
-   "end": 1162.74,
-   "text": "One mistake from Man City, and this whole place explodes.",
-   "caption": "One mistake from Man City, and this whole place explodes.",
+   "start": 1157.56,
+   "end": 1160.08,
+   "text": "Man City are in no hurry over anything now.",
+   "caption": "Man City are in no hurry over anything now.",
    "basis": "opinion"
   },
   {
    "id": "l218",
-   "voice": "second",
-   "start": 1165.03,
-   "end": 1168.8,
-   "text": "Man City are counting seconds, Aston Villa are counting chances.",
-   "caption": "Man City are counting seconds, Aston Villa are counting chances.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1162.46,
+   "end": 1165.66,
+   "text": "Around the edge of the area now, Rodri to De Bruyne.",
+   "caption": "Around the edge of the area now, Rodri to De Bruyne.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Rodri",
+   "team": "MCI"
   },
   {
    "id": "l219",
+   "voice": "main",
+   "start": 1165.96,
+   "end": 1168.98,
+   "text": "Smothered. McGinn and Chambers, one on each side.",
+   "caption": "Smothered. McGinn and Chambers, one on each side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l220",
+   "voice": "second",
+   "start": 1169.28,
+   "end": 1172.14,
+   "text": "The clock is the best defender Man City have got.",
+   "caption": "The clock is the best defender Man City have got.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l221",
    "voice": "main",
    "start": 1174.46,
    "end": 1176.97,
@@ -2559,7 +2763,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l220",
+   "id": "l222",
    "voice": "main",
    "start": 1184.56,
    "end": 1188.26,
@@ -2568,7 +2772,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l221",
+   "id": "l223",
    "voice": "main",
    "start": 1194.26,
    "end": 1199.55,
@@ -2577,46 +2781,49 @@
    "basis": "sourced"
   },
   {
-   "id": "l222",
-   "voice": "second",
-   "start": 1202.48,
-   "end": 1204.99,
-   "text": "Man City are in no hurry over anything now.",
-   "caption": "Man City are in no hurry over anything now.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l223",
-   "voice": "main",
-   "start": 1206.83,
-   "end": 1210.25,
-   "text": "Aston Villa drop off, so Zinchenko can bring it forward.",
-   "caption": "Aston Villa drop off, so Zinchenko can bring it forward.",
-   "basis": "simulated"
-  },
-  {
    "id": "l224",
    "voice": "main",
-   "start": 1210.55,
-   "end": 1213.91,
-   "text": "Aston Villa have it now, and McGinn is asking for calm.",
-   "caption": "Aston Villa have it now, and McGinn is asking for calm.",
+   "start": 1203.94,
+   "end": 1206.85,
+   "text": "Watkins pins Zinchenko, and waits for the ball.",
+   "caption": "Watkins pins Zinchenko, and waits for the ball.",
    "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "McGinn",
+   "skill": "shield",
+   "player": "Watkins",
    "team": "AVL"
   },
   {
    "id": "l225",
-   "voice": "second",
-   "start": 1214.21,
-   "end": 1219.01,
-   "text": "You see how Foden looks over his shoulder? He knows where Digne is, all the time.",
-   "caption": "You see how Foden looks over his shoulder? He knows where Digne is, all the time.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1207.15,
+   "end": 1210.23,
+   "text": "Man City double up, and Young has to give it back.",
+   "caption": "Man City double up, and Young has to give it back.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Young",
+   "team": "AVL"
   },
   {
    "id": "l226",
+   "voice": "second",
+   "start": 1210.53,
+   "end": 1214.7,
+   "text": "Aston Villa are sending everybody forward. It leaves Olsen very lonely.",
+   "caption": "Aston Villa are sending everybody forward. It leaves Olsen very lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l227",
+   "voice": "second",
+   "start": 1217.57,
+   "end": 1221.4,
+   "text": "Aston Villa have left one side open, and I am not sure they know.",
+   "caption": "Aston Villa have left one side open, and I am not sure they know.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l228",
    "voice": "main",
    "start": 1224.56,
    "end": 1226.9,
@@ -2625,7 +2832,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l227",
+   "id": "l229",
    "voice": "main",
    "start": 1227.25,
    "end": 1234.65,
@@ -2634,7 +2841,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l228",
+   "id": "l230",
    "voice": "second",
    "start": 1235.0,
    "end": 1242.54,
@@ -2643,7 +2850,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l229",
+   "id": "l231",
    "voice": "main",
    "start": 1242.89,
    "end": 1246.65,
@@ -2652,7 +2859,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l230",
+   "id": "l232",
    "voice": "main",
    "start": 1247.0,
    "end": 1251.1,
@@ -2661,7 +2868,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l231",
+   "id": "l233",
    "voice": "main",
    "start": 1252.25,
    "end": 1256.13,
@@ -2670,7 +2877,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l232",
+   "id": "l234",
    "voice": "main",
    "start": 1256.48,
    "end": 1261.21,
@@ -2679,7 +2886,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l233",
+   "id": "l235",
    "voice": "main",
    "start": 1261.56,
    "end": 1265.26,
@@ -2688,7 +2895,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l234",
+   "id": "l236",
    "voice": "second",
    "start": 1265.61,
    "end": 1270.87,
@@ -2697,21 +2904,21 @@
    "basis": "sourced"
   },
   {
-   "id": "l235",
+   "id": "l237",
    "voice": "second",
    "start": 1271.22,
-   "end": 1277.9,
-   "text": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
-   "caption": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
+   "end": 1278.52,
+   "text": "What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.",
+   "caption": "What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.",
    "basis": "sourced"
   },
   {
-   "id": "l236",
+   "id": "l238",
    "voice": "main",
-   "start": 1278.25,
-   "end": 1282.81,
-   "text": "That was one great match. We have plenty more. See you at the next kick-off.",
-   "caption": "That was one great match. We have plenty more. See you at the next kick-off.",
+   "start": 1278.87,
+   "end": 1283.6,
+   "text": "Thank you for watching. Choose the next match, and we will bring the stick men.",
+   "caption": "Thank you for watching. Choose the next match, and we will bring the stick men.",
    "basis": "opinion"
   }
  ]

@@ -1,6 +1,6 @@
 # 2005 Champions League Final: One Night in Istanbul, AC Milan vs Liverpool | Stickman Football
 
-Video 26:17 · Ataturk Olympic Stadium, Istanbul, Turkey · 2005-05-25 · kick-off 21:45 · referee Manuel Mejuto Gonzalez (Spain)
+Video 26:19 · Ataturk Olympic Stadium, Istanbul, Turkey · 2005-05-25 · kick-off 21:45 · referee Manuel Mejuto Gonzalez (Spain)
 
 Thumbnail text: **ISTANBUL 2005**
 
@@ -165,120 +165,122 @@ Only the time and the words. Who reads a line, and whether the play in it is sim
 `12:54` He follows his own kick. Everybody else is still watching the save, and he is already swinging his left foot.  
 `13:02` Can we go back to the goal from Gerrard for a second? He starts his jump early and he hangs there. All he does is turn his neck, and the ball drops into the far corner.  
 `13:13` Crespo belongs to Chelsea. He is only on loan in Milan.  
-`13:20` Baros and Stam have been doing this dance for a while.  
-`13:23` Pirlo picks his pocket.  
-`13:25` They are not leaving Smicer alone again. Two men, every time.  
-`13:31` Now we have a match all over again.  
+`13:19` Liverpool win the throw, and Hamann hurries over to take it.  
+`13:23` Alonso takes it on the run, and does not break his stride.  
+`13:27` And Seedorf is first again. I am losing count.  
+`13:33` Give Crespo half a yard, and you know what happens. We have seen it.  
 `13:39` Somebody said something at half-time. I would pay good money to know what it was.  
-`13:47` There, see that? Gerrard lets him have the ball and takes away the pass.  
-`13:53` Cafu steps in front of Baros and takes it off him.  
-`13:56` Kaka peels off Hamann, and points to where he wants it.  
-`14:00` Crespo looks up, and there is nobody in the middle.  
+`13:46` They are not leaving Crespo alone again. Two men, every time.  
+`13:52` Crespo has his goal, and he is playing like a man who wants another.  
+`13:57` Now we have a match all over again.  
 `14:06` Dudek drops the cross! Shevchenko!  
 `14:09` Traore, off the line! Traore of all people!  
 `14:12` He had the worst first half of his life. And he has just saved the final.  
-`14:18` Gerrard, from a long way out!  
-`14:20` High over the bar. He is trying to win it on his own.  
-`14:26` Quick from Carragher, into Luis Garcia.  
-`14:30` He finds Smicer, with his back to goal.  
-`14:33` Almost. Pirlo got the very end of his boot to it.  
-`14:36` Liverpool are too honest. Somebody should try something silly.  
+`14:17` Gerrard, from a long way out!  
+`14:19` High over the bar. He is trying to win it on his own.  
+`14:26` Crespo rolls his foot over it, and Hamann does not bite.  
+`14:30` Crespo is pushed wide, wider, and out.  
+`14:33` Liverpool are happy to sit and wait. It takes patience to break that down.  
+`14:39` Smicer is playing with a smile. That is bad news for Cafu.  
 `14:46` Smicer, with his left foot this time.  
 `14:49` Well over.  
-`14:52` AC Milan have found a rhythm here.  
-`14:55` Gattuso has a look round first. Now he wants the ball.  
-`14:58` Traore matches him step for step, and wins it on the line.  
-`15:04` Now the simple things get difficult.  
+`14:53` In the seat of Carlo Ancelotti, I would be quite pleased with that shape.  
+`14:58` Hyypia stretches, reaches it, and keeps it in.  
+`15:01` Maldini takes no chances, and it goes back where it came from.  
 `15:09` Liverpool ended the season thirty-seven points behind the champions of England. Football does not always read the table.  
 `15:17` Yellow, for Carragher. He shakes his head.  
 `15:20` High foot on a bouncing ball. He got some of it, and some of the man.  
-`15:27` Traore brings it down on his thigh, and looks for Luis Garcia.  
-`15:31` And there is Smicer, number eleven, on the move.  
-`15:35` Pirlo hustles him off it.  
+`15:27` AC Milan again. Gattuso has it.  
+`15:29` AC Milan have got Liverpool running towards their own goal.  
+`15:33` Hamann gets up early, and gets it away.  
 `15:39` Gerrard has moved over to the right side, to look after Serginho's wing. He has played in three positions tonight.  
 `15:47` Crespo finds a hole in the box, he pulls it back for Kaka!  
 `15:51` Carragher throws himself in the way!  
-`15:54` That man would head a brick if you asked him.  
-`16:00` Crespo is playing with a smile. That is bad news for Traore.  
+`15:53` That man would head a brick if you asked him.  
+`15:59` Carragher gives it, gets it, and gives it again.  
+`16:02` Gerrard to Riise, and out to the wing.  
+`16:05` Cafu gets there with the outside of his boot.  
 `16:09` Milan lost the second leg of their semi-final by three goals to one, in Eindhoven. The away goal saved them.  
-`16:17` And there is a yellow card for Baros.  
-`16:22` Riise is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.  
-`16:28` Stam to Seedorf. Seedorf to Maldini. AC Milan are happy with that.  
-`16:32` Not quite the weight on it, and Carragher says thank you.  
+`16:16` And there is a yellow card for Baros.  
+`16:23` AC Milan are too honest. Somebody should try something silly.  
+`16:29` There is so much happening away from the ball. Shevchenko has just run forty metres for nothing.  
 `16:39` Chelsea did not score against Liverpool in two matches in the semi-final. Hyypia and Carragher hardly slept.  
 `16:49` AC Milan make a change. Crespo goes off, and Tomasson is on.  
 `16:54` The board goes up for Liverpool. Cisse comes on for Baros.  
 `16:59` The board goes up for AC Milan. On comes Serginho. Off goes Seedorf.  
-`17:06` You can hear them breathing from up here. Well, almost.  
+`17:07` A match like this one, Gonzalez needs good legs and a thick skin.  
 `17:13` Carragher has just cut out one pass, and from the corner Stam wins it. Kaka flicks it on!  
 `17:19` Past the far post! By this much!  
-`17:24` Luis Garcia finds a pocket of grass and stands in it.  
-`17:28` And Pirlo is first again. I am losing count.  
-`17:31` Cisse likes it to his feet. Give it to him to his feet.  
-`17:36` Gattuso asks for it, and Cafu gives it to him.  
-`17:39` Shevchenko slows down, slows down, and then changes pace.  
-`17:43` Straight to Luis Garcia. He could not believe his luck.  
-`17:49` AC Milan have left one side open, and I am not sure they know.  
+`17:25` Gattuso is the free man, and Stam has seen him.  
+`17:28` Tomasson comes short, lays it off to Pirlo.  
+`17:31` Alonso slides across and pinches it.  
+`17:34` AC Milan have three men round the ball and nobody in front of it.  
+`17:40` Traore heads it down to Gerrard.  
+`17:43` Liverpool want it too quickly, and it comes apart.  
+`17:46` Cisse just needs one to drop for him.  
+`17:50` Nobody wants to be the man who makes the mistake.  
 `17:59` The whistle goes. Ninety minutes are up. AC Milan three, Liverpool three.  
 `18:04` Three nil at half-time. Three each after ninety minutes. It takes some explaining.  
 `18:09` Nobody can explain it. Just write it down, so that people believe you.  
 
 ## Extra time, first half
 
-`18:17` Maldini would rather be anywhere else than one against one with Smicer.  
 `18:22` Pirlo has a go from thirty-five metres.  
 `18:25` Well over the bar.  
-`18:29` Won back by Alonso, and Liverpool can go again.  
-`18:33` Good covering by Pirlo. That could have been a problem.  
-`18:36` If you let Riise turn, you are running backwards.  
+`18:29` Nesta takes it down on his thigh. No panic.  
+`18:32` Tomasson drags Hyypia out of position, and there is a hole there now.  
+`18:37` One pass too many from AC Milan.  
+`18:39` Serginho is still running. I do not know where he gets it from.  
 `18:45` At a free kick, the other side must stand ten yards away. That is a little over nine metres.  
-`18:54` Gattuso calls for it early, and Nesta listens.  
-`18:57` Tomasson asks the question. Has Hyypia got an answer?  
-`19:00` Too close to Hyypia, and he does not need asking twice.  
-`19:04` Hyypia is giving Kaka two metres. I would not give him one.  
-`19:10` Gattuso is walking a thin line there. One bad step and Riise is gone.  
-`19:15` You want Cisse running at people, not standing with his back to goal.  
+`18:54` When Liverpool lose it, count how many run back. That is the real test.  
+`19:00` Kaka is on his own up there. He looks lonely.  
+`19:05` Liverpool have found a rhythm here.  
+`19:07` Dudek, to Carragher, to Alonso. Easy.  
+`19:10` Cisse goes looking for contact and finds only Stam and the turf.  
+`19:16` AC Milan need more people in front of the ball.  
 `19:25` Paolo Maldini's father was captain of Milan when they won their first European Cup, in nineteen sixty-three.  
-`19:36` Shevchenko is on his own up there. He looks lonely.  
-`19:39` A flat pass from Hamann, straight through to Riise.  
-`19:42` It is one touch too many, and Stam has it.  
+`19:34` Dida has a good voice. You can hear him from up here.  
+`19:39` Nesta is more of a midfielder than a defender when AC Milan have the ball.  
 `19:50` Serginho flies down the left, he pulls it low across the goal, Tomasson!  
 `19:55` He cannot reach it! Two centimetres of boot, that is all he needed!  
-`20:02` Serginho is the free man, and Cafu has seen him.  
-`20:05` Liverpool mop it up, and Hyypia walks it out.  
-`20:08` When AC Milan lose it, count how many run back. That is the real test.  
-`20:14` Liverpool are knocking on the door now. Alonso, Cisse, Riise.  
-`20:18` It drops to Cafu, and he puts his foot through it.  
-`20:22` Cisse has the legs of Cafu over ten metres. Over thirty, I am not sure.  
-`20:28` Shevchenko is pulling them all over the place, and somebody should use it.  
-`20:34` Every time Tomasson gets it, Carragher takes one step back. That is one step too many.  
+`20:02` AC Milan win it in midfield, Pirlo with a good strong tackle.  
+`20:06` Tomasson down the line now, at full pace.  
+`20:09` Tomasson looks up, and there is nobody in the middle.  
+`20:12` Everybody in here has an opinion about Kaka. Including Carragher.  
+`20:19` Cisse has tried the outside. I think he will try the inside next.  
+`20:23` Dudek takes a touch with his feet and picks out Carragher.  
+`20:27` Pirlo, toe first, and away.  
+`20:30` Shevchenko hugs the line, and the ball sticks to him.  
+`20:34` Gerrard picks his pocket.  
+`20:36` There is a pass on there, and Serginho has not seen it.  
 `20:45` They change ends. A drink, a word, and on we go. AC Milan three, Liverpool three.  
 
 ## Extra time, second half
 
 `20:56` Luis Garcia wins a corner, and it falls to Hamann on the edge.  
 `21:01` Deflected, and behind.  
-`21:05` Liverpool are happy to sit and wait. It takes patience to break that down.  
-`21:12` I like the look of AC Milan when they play it forward early.  
+`21:06` Cisse likes it to his feet. Give it to him to his feet.  
+`21:09` Hyypia hooks it over his shoulder to Luis Garcia.  
+`21:12` Cafu matches him step for step, and wins it on the line.  
 `21:21` Gerrard is twenty-four. He grew up a few miles from Anfield.  
-`21:27` Gattuso is still running. I do not know where he gets it from.  
-`21:33` Traore plays with his head. It saves his legs.  
+`21:27` AC Milan have width. What they do not have is somebody arriving in the middle.  
+`21:34` Gerrard is walking a thin line there. One bad step and Pirlo is gone.  
 `21:41` Carragher is stretched out on the grass. Cramp. He has blocked everything tonight, and his legs have had enough.  
 `21:48` He is getting up. Of course he is getting up.  
-`21:54` Look how early Gattuso turns his head. He has the picture before he has the ball.  
+`21:53` You can see Traore counting heads. He wants to know who is behind him.  
 `22:01` A change for AC Milan. Rui Costa comes on for Gattuso.  
-`22:07` Dida claps his hands, wants everybody out, and gives it to Nesta.  
-`22:11` Kaka cannot keep it in.  
-`22:13` Shevchenko gives you nothing for an hour, and then he gives you the match.  
-`22:19` Liverpool are playing around the block. Go through it.  
-`22:25` You can see Stam counting heads. He wants to know who is behind him.  
-`22:30` Smicer does his best work before the ball comes.  
-`22:33` Now Liverpool build, through Alonso.  
-`22:36` Maldini gets up early, and gets it away.  
+`22:09` Look how early Serginho turns his head. He has the picture before he has the ball.  
+`22:14` Smicer is chasing shadows. Stam, Cafu, Stam again.  
+`22:17` And it will not come down for Tomasson. Traore heads it clear.  
+`22:22` AC Milan are defending in one half of the pitch, and they look comfortable there.  
+`22:29` Pirlo is on tiptoe, waiting to nip in. He loves that part of the game.  
+`22:33` Hamann, on the ball, inside his own half.  
+`22:36` Turned away by Maldini, and AC Milan can breathe.  
 `22:45` Serginho crosses, Shevchenko heads it! Dudek saves! Shevchenko again, from two metres!  
 `22:51` Dudek! He has saved it again! How? How did he do that?  
 `22:54` He does not know. He was on the floor, he put a hand up, and the ball hit it. That is not a save, that is a small miracle.  
-`23:04` Watch how Tomasson uses his body. Hamann can see the ball, but he cannot get to it.  
+`23:04` Tomasson is pulling them all over the place, and somebody should use it.  
+`23:11` Kaka is not getting much service. He may have to come and find it.  
 `23:16` The last kick of the night, a free kick to Liverpool. Touched to Riise!  
 `23:21` It is charged down, and that is all!  
 
@@ -290,40 +292,40 @@ Only the time and the words. Who reads a line, and whether the play in it is sim
 `23:47` Over the bar! He has put it over!  
 `23:50` Into the night. Milan never miss the first one, and they have missed the first one.  
 `23:55` Still nobody has scored.  
-`23:58` Liverpool. Here is Hamann, number sixteen.  
-`24:02` Scores!  
-`24:03` He has a broken bone in his foot. He walked up as if he was going to the shop.  
-`24:08` AC Milan nil, Liverpool one.  
-`24:11` AC Milan. Up steps Pirlo.  
-`24:14` Saved! Dudek saves it!  
-`24:16` Dudek is dancing on his line, waving his arms, and it works.  
-`24:20` AC Milan nil, Liverpool one.  
-`24:23` Liverpool. Number nine, Cisse.  
-`24:27` In it goes!  
-`24:28` AC Milan nil, Liverpool two.  
-`24:31` AC Milan. Tomasson is on his way. It is a long walk.  
-`24:36` That is a very good penalty!  
-`24:38` AC Milan one, Liverpool two.  
-`24:41` Liverpool. Riise looks at the goalkeeper once, and then at the ball.  
-`24:47` Saved! Dida saves it!  
-`24:48` Low, and Dida stretches all the way. It is alive again.  
-`24:52` AC Milan one, Liverpool two.  
-`24:55` AC Milan. Kaka puts the ball down.  
-`24:59` Yes! He scores!  
+`23:58` Liverpool. Hamann looks at the goalkeeper once, and then at the ball.  
+`24:04` That is a very good penalty!  
+`24:06` He has a broken bone in his foot. He walked up as if he was going to the shop.  
+`24:11` AC Milan nil, Liverpool one.  
+`24:14` AC Milan. Pirlo is next.  
+`24:17` Saved! Dudek saves it!  
+`24:19` Dudek is dancing on his line, waving his arms, and it works.  
+`24:23` AC Milan nil, Liverpool one.  
+`24:26` Liverpool. Here is Cisse, number nine.  
+`24:30` It is in!  
+`24:31` AC Milan nil, Liverpool two.  
+`24:34` AC Milan. It is Tomasson.  
+`24:37` He puts it away!  
+`24:39` AC Milan one, Liverpool two.  
+`24:42` Liverpool. Number six, Riise.  
+`24:45` Saved! Dida saves it!  
+`24:47` Low, and Dida stretches all the way. It is alive again.  
+`24:51` AC Milan one, Liverpool two.  
+`24:54` AC Milan. Kaka is on his way. It is a long walk.  
+`24:58` He makes it look easy!  
 `25:00` Two each.  
-`25:02` Liverpool. It is Smicer.  
-`25:05` Goal! No mistake!  
-`25:07` The last kick he will ever take for Liverpool. He kisses the badge.  
+`25:02` Liverpool. Up steps Smicer.  
+`25:05` In it goes!  
+`25:06` The last kick he will ever take for Liverpool. He kisses the badge.  
 `25:11` AC Milan two, Liverpool three.  
-`25:14` AC Milan. Now Shevchenko. You could hear a pin drop.  
-`25:19` Saved! Dudek saves it! Liverpool have won it!  
-`25:22` The best striker in Europe, right down the middle, and one hand stays up.  
-`25:27` Liverpool are champions of Europe for the fifth time! From three nil down!  
-`25:32` They get to keep the cup now. Five wins, and it is yours. It is written in the rules.  
-`25:37` And for Milan, six minutes. A hundred and fourteen good minutes, and six that nobody will ever let them forget.  
-`25:45` Goals for AC Milan. Maldini, one. Crespo, thirty-nine and forty-four.  
-`25:49` Goals for Liverpool. Gerrard, fifty-four. Smicer, fifty-six. Alonso, sixty.  
-`25:54` In the referee's notebook tonight, two yellow cards.  
-`25:58` If your team is ever three nil down at half-time, do not leave. That is the only lesson.  
-`26:03` Every goal, every booking and every change is on record. The play that links them is our own.  
-`26:09` There are more of these nights on the channel. Pick one, and we will see you there.  
+`25:14` AC Milan. Shevchenko puts the ball down.  
+`25:18` Saved! Dudek saves it! Liverpool have won it!  
+`25:21` The best striker in Europe, right down the middle, and one hand stays up.  
+`25:26` Liverpool are champions of Europe for the fifth time! From three nil down!  
+`25:31` They get to keep the cup now. Five wins, and it is yours. It is written in the rules.  
+`25:36` And for Milan, six minutes. A hundred and fourteen good minutes, and six that nobody will ever let them forget.  
+`25:44` Goals for AC Milan. Maldini, one. Crespo, thirty-nine and forty-four.  
+`25:48` Goals for Liverpool. Gerrard, fifty-four. Smicer, fifty-six. Alonso, sixty.  
+`25:53` In the referee's notebook tonight, two yellow cards.  
+`25:57` If your team is ever three nil down at half-time, do not leave. That is the only lesson.  
+`26:02` The goals, the chances, the cards and the changes come from the record of the match. The passing in between is ours, stick by stick.  
+`26:10` Which great match should we play next? Tell us, and we will see you at the next kick-off.  

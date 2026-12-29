@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 1967,
  "key": "043-celtic-inter-1967",
- "length_s": 1122.3,
+ "length_s": 1120.5,
  "teams": [
   "Celtic",
   "Inter Milan"
@@ -66,17 +66,31 @@
    "clock_t": 169.21,
    "type": "save",
    "minute": "3",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Mazzola",
+   "helper": "Cappellini",
+   "head": true,
+   "foot": "R",
+   "dist": 5.5,
+   "team": "INT",
+   "words": [
+    "Cappellini gets away on the wing, he crosses, and Mazzola heads it from close in!",
+    "It hits Simpson on the knees! He knew nothing about it, and he will take it!"
+   ]
   },
   {
    "t": 199.21,
    "clock_t": 199.21,
    "type": "penalty",
    "minute": "6",
+   "hurt": "Cappellini",
+   "hurt_team": "INT",
+   "by": "Craig",
+   "act": "trip",
    "signal": "penalty"
   },
   {
-   "t": 216.33,
+   "t": 215.88,
    "clock_t": 209.21,
    "type": "goal",
    "minute": "7",
@@ -99,7 +113,7 @@
    }
   },
   {
-   "t": 237.67,
+   "t": 237.56,
    "clock_t": 229.21,
    "type": "background",
    "minute": "9"
@@ -109,7 +123,15 @@
    "clock_t": 269.21,
    "type": "woodwork",
    "minute": "13",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Auld",
+   "head": false,
+   "foot": "R",
+   "team": "CEL",
+   "words": [
+    "Celtic come straight at them. Auld keeps going, nobody meets him, he shoots!",
+    "It hits the crossbar! The whole frame is shaking!"
+   ]
   },
   {
    "t": 289.21,
@@ -122,7 +144,15 @@
    "clock_t": 329.21,
    "type": "save",
    "minute": "19",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Johnstone",
+   "head": true,
+   "foot": "R",
+   "team": "CEL",
+   "words": [
+    "Johnstone, the smallest man here, gets up for a header!",
+    "Sarti has to turn it over the bar! How did he get up there?"
+   ]
   },
   {
    "t": 359.21,
@@ -142,7 +172,17 @@
    "clock_t": 409.21,
    "type": "save",
    "minute": "27",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Gemmell",
+   "head": false,
+   "foot": "R",
+   "dist": 30,
+   "flank": "left",
+   "team": "CEL",
+   "words": [
+    "Gemmell comes forward from left back, and he hits it from thirty metres!",
+    "Sarti again! He has got both fists to it!"
+   ]
   },
   {
    "t": 439.21,
@@ -161,14 +201,31 @@
    "clock_t": 499.21,
    "type": "save",
    "minute": "36",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Murdoch",
+   "head": false,
+   "foot": "R",
+   "team": "CEL",
+   "words": [
+    "Murdoch now, from the other side!",
+    "Saved! The goalkeeper is the busiest man in Lisbon."
+   ]
   },
   {
    "t": 549.21,
    "clock_t": 549.21,
    "type": "chance",
    "minute": "41",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Chalmers",
+   "helper": "Lennox",
+   "head": false,
+   "foot": "R",
+   "team": "CEL",
+   "words": [
+    "Lennox gets to the line, Chalmers stretches for it!",
+    "It goes across the whole goal, and nobody is there!"
+   ]
   },
   {
    "t": 569.21,
@@ -194,7 +251,15 @@
    "clock_t": 680.84,
    "type": "save",
    "minute": "52",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Gemmell",
+   "head": false,
+   "foot": "R",
+   "team": "CEL",
+   "words": [
+    "Free kick to Celtic, and Gemmell smashes it, low, through all the legs!",
+    "Sarti stops it on the line! I do not know how he saw that!"
+   ]
   },
   {
    "t": 710.84,
@@ -207,7 +272,16 @@
    "clock_t": 740.84,
    "type": "woodwork",
    "minute": "58",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Gemmell",
+   "head": false,
+   "foot": "R",
+   "flank": "left",
+   "team": "CEL",
+   "words": [
+    "Gemmell again. He is on the left, he looks up, and he lifts it over the goalkeeper!",
+    "It comes down on the crossbar! The crossbar again!"
+   ]
   },
   {
    "t": 770.84,
@@ -255,7 +329,15 @@
    "clock_t": 880.84,
    "type": "save",
    "minute": "72",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Murdoch",
+   "head": false,
+   "foot": "L",
+   "team": "CEL",
+   "words": [
+    "Murdoch lets go with his left!",
+    "Sarti, one more time! He has thrown himself across the goal!"
+   ]
   },
   {
    "t": 910.84,
@@ -269,7 +351,16 @@
    "clock_t": 940.84,
    "type": "save",
    "minute": "78",
-   "minute_estimated": true
+   "minute_estimated": true,
+   "player": "Auld",
+   "helper": "Lennox",
+   "head": false,
+   "foot": "R",
+   "team": "CEL",
+   "words": [
+    "Lennox lays it off, Auld bends it!",
+    "Sarti gets there! This man should not have to buy his own dinner again!"
+   ]
   },
   {
    "t": 980.84,
@@ -575,62 +666,43 @@
    "id": "l029",
    "voice": "main",
    "start": 141.06,
-   "end": 143.74,
-   "text": "Picchi drives it along the ground to Corso.",
-   "caption": "Picchi drives it along the ground to Corso.",
+   "end": 143.86,
+   "text": "Sarti drops it on the toe of Bicicli. Lovely.",
+   "caption": "Sarti drops it on the toe of Bicicli. Lovely.",
    "basis": "simulated"
   },
   {
    "id": "l030",
    "voice": "main",
-   "start": 144.04,
-   "end": 146.84,
-   "text": "Back to Mazzola, and he tries the other side.",
-   "caption": "Back to Mazzola, and he tries the other side.",
+   "start": 144.16,
+   "end": 147.41,
+   "text": "Mazzola hits it long, right across to the other side.",
+   "caption": "Mazzola hits it long, right across to the other side.",
    "basis": "simulated",
-   "skill": "pass_short"
+   "skill": "pass_long",
+   "player": "Mazzola",
+   "team": "INT"
   },
   {
    "id": "l031",
    "voice": "main",
-   "start": 147.14,
-   "end": 150.05,
-   "text": "McNeill slides, and he takes the ball, cleanly.",
-   "caption": "McNeill slides, and he takes the ball, cleanly.",
+   "start": 147.71,
+   "end": 151.36,
+   "text": "That is gone. Corso throws his arms up, he wanted it sooner.",
+   "caption": "That is gone. Corso throws his arms up, he wanted it sooner.",
    "basis": "simulated"
   },
   {
    "id": "l032",
-   "voice": "main",
-   "start": 151.9,
-   "end": 154.07,
-   "text": "Gemmell to Craig, no hurry at all.",
-   "caption": "Gemmell to Craig, no hurry at all.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Gemmell",
-   "team": "CEL"
-  },
-  {
-   "id": "l033",
-   "voice": "main",
-   "start": 154.37,
-   "end": 157.68,
-   "text": "Not quite the weight on it, and Picchi says thank you.",
-   "caption": "Not quite the weight on it, and Picchi says thank you.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l034",
    "voice": "second",
-   "start": 157.98,
-   "end": 161.64,
-   "text": "You start with eleven and you finish with whoever can stand up.",
-   "caption": "You start with eleven and you finish with whoever can stand up.",
+   "start": 154.21,
+   "end": 157.18,
+   "text": "The heat is doing as much marking as the defenders.",
+   "caption": "The heat is doing as much marking as the defenders.",
    "basis": "opinion"
   },
   {
-   "id": "l035",
+   "id": "l033",
    "voice": "main",
    "start": 163.72,
    "end": 168.56,
@@ -639,7 +711,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l036",
+   "id": "l034",
    "voice": "main",
    "start": 168.91,
    "end": 173.47,
@@ -648,40 +720,46 @@
    "basis": "sourced"
   },
   {
+   "id": "l035",
+   "voice": "main",
+   "start": 176.07,
+   "end": 177.68,
+   "text": "Auld floats one forward.",
+   "caption": "Auld floats one forward.",
+   "basis": "simulated",
+   "skill": "chip_pass",
+   "player": "Auld",
+   "team": "CEL"
+  },
+  {
+   "id": "l036",
+   "voice": "main",
+   "start": 177.98,
+   "end": 181.17,
+   "text": "Mazzola sticks out a boot, and the move is finished.",
+   "caption": "Mazzola sticks out a boot, and the move is finished.",
+   "basis": "simulated"
+  },
+  {
    "id": "l037",
    "voice": "second",
-   "start": 176.93,
-   "end": 179.32,
-   "text": "You lose kilos in heat like this. Kilos.",
-   "caption": "You lose kilos in heat like this. Kilos.",
+   "start": 181.47,
+   "end": 185.98,
+   "text": "When that ball gets wet it weighs a lot more. Ask anybody who has to head it.",
+   "caption": "When that ball gets wet it weighs a lot more. Ask anybody who has to head it.",
    "basis": "opinion"
   },
   {
    "id": "l038",
-   "voice": "main",
-   "start": 179.62,
-   "end": 182.59,
-   "text": "Burgnich goes past Lennox as if he is not there.",
-   "caption": "Burgnich goes past Lennox as if he is not there.",
-   "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Burgnich",
-   "team": "INT"
+   "voice": "second",
+   "start": 188.51,
+   "end": 192.17,
+   "text": "You start with eleven and you finish with whoever can stand up.",
+   "caption": "You start with eleven and you finish with whoever can stand up.",
+   "basis": "opinion"
   },
   {
    "id": "l039",
-   "voice": "main",
-   "start": 182.89,
-   "end": 186.71,
-   "text": "And it will not come down for Cappellini. Craig heads it clear.",
-   "caption": "And it will not come down for Cappellini. Craig heads it clear.",
-   "basis": "simulated",
-   "skill": "header",
-   "player": "Craig",
-   "team": "CEL"
-  },
-  {
-   "id": "l040",
    "voice": "main",
    "start": 194.57,
    "end": 198.56,
@@ -690,7 +768,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l041",
+   "id": "l040",
    "voice": "main",
    "start": 199.31,
    "end": 202.45,
@@ -699,7 +777,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l042",
+   "id": "l041",
    "voice": "second",
    "start": 202.8,
    "end": 208.11,
@@ -708,87 +786,96 @@
    "basis": "opinion"
   },
   {
-   "id": "l043",
+   "id": "l042",
    "voice": "main",
-   "start": 209.97,
-   "end": 216.18,
+   "start": 209.53,
+   "end": 215.73,
    "text": "Mazzola puts it down. His father was the captain of the great Torino. The keeper is thirty-six years old.",
    "caption": "Mazzola puts it down. His father was the captain of the great Torino. The keeper is thirty-six years old.",
    "basis": "sourced"
   },
   {
-   "id": "l044",
+   "id": "l043",
    "voice": "main",
-   "start": 216.53,
-   "end": 220.06,
+   "start": 216.08,
+   "end": 219.62,
    "text": "He waits, and he rolls it the other way! One nil to Inter!",
    "caption": "He waits, and he rolls it the other way! One nil to Inter!",
    "basis": "sourced"
   },
   {
-   "id": "l045",
+   "id": "l044",
    "voice": "second",
-   "start": 220.41,
-   "end": 224.46,
+   "start": 219.97,
+   "end": 224.02,
    "text": "And now you will see it. Watch them. They are all walking backwards.",
    "caption": "And now you will see it. Watch them. They are all walking backwards.",
    "basis": "opinion"
   },
   {
-   "id": "l046",
+   "id": "l045",
    "voice": "main",
-   "start": 224.81,
-   "end": 229.26,
+   "start": 224.37,
+   "end": 228.81,
    "text": "Mazzola, number eight, in the seventh minute. Celtic nil, Inter Milan one.",
    "caption": "Mazzola, number eight, in the seventh minute. Celtic nil, Inter Milan one.",
    "basis": "sourced"
   },
   {
-   "id": "l047",
+   "id": "l046",
    "voice": "second",
-   "start": 229.61,
-   "end": 236.92,
+   "start": 229.16,
+   "end": 236.47,
    "text": "He walks up slowly, and he looks at the goalkeeper's knees. When the knees go, he knows. The rest is only passing the ball.",
    "caption": "He walks up slowly, and he looks at the goalkeeper's knees. When the knees go, he knows. The rest is only passing the ball.",
    "basis": "opinion"
   },
   {
-   "id": "l048",
+   "id": "l047",
    "voice": "second",
-   "start": 237.87,
-   "end": 246.67,
+   "start": 237.76,
+   "end": 246.56,
    "text": "Simpson does not have his own front teeth. He keeps the false ones in his cap, in the back of the goal, so that he can put them in for the photograph.",
    "caption": "Simpson does not have his own front teeth. He keeps the false ones in his cap, in the back of the goal, so that he can put them in for the photograph.",
    "basis": "sourced"
   },
   {
+   "id": "l048",
+   "voice": "main",
+   "start": 249.43,
+   "end": 252.68,
+   "text": "Bedin takes one touch to stop it, and one to move it.",
+   "caption": "Bedin takes one touch to stop it, and one to move it.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Bedin",
+   "team": "INT"
+  },
+  {
    "id": "l049",
    "voice": "main",
-   "start": 249.84,
-   "end": 251.67,
-   "text": "Chalmers takes on Facchetti.",
-   "caption": "Chalmers takes on Facchetti.",
-   "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Chalmers",
-   "team": "CEL"
+   "start": 252.98,
+   "end": 256.69,
+   "text": "Nice idea. Domenghini lets it run through his legs for Corso.",
+   "caption": "Nice idea. Domenghini lets it run through his legs for Corso.",
+   "basis": "simulated"
   },
   {
    "id": "l050",
    "voice": "main",
-   "start": 251.97,
-   "end": 255.22,
-   "text": "Mazzola blocks the pass, and it spins away to nobody.",
-   "caption": "Mazzola blocks the pass, and it spins away to nobody.",
+   "start": 256.99,
+   "end": 258.59,
+   "text": "Corso runs out of grass.",
+   "caption": "Corso runs out of grass.",
    "basis": "simulated"
   },
   {
    "id": "l051",
    "voice": "second",
-   "start": 255.52,
-   "end": 257.97,
-   "text": "In this sun, let the ball do the running.",
-   "caption": "In this sun, let the ball do the running.",
+   "start": 258.89,
+   "end": 261.8,
+   "text": "No substitutes. If you are tired, you are tired.",
+   "caption": "No substitutes. If you are tired, you are tired.",
    "basis": "opinion"
   },
   {
@@ -811,24 +898,37 @@
   },
   {
    "id": "l054",
-   "voice": "second",
-   "start": 275.33,
-   "end": 278.75,
-   "text": "That is a leather ball. Heading it is a brave thing to do.",
-   "caption": "That is a leather ball. Heading it is a brave thing to do.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 275.36,
+   "end": 279.69,
+   "text": "Chalmers drops short, and Guarneri does not know whether to go with him.",
+   "caption": "Chalmers drops short, and Guarneri does not know whether to go with him.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Chalmers",
+   "team": "CEL"
   },
   {
    "id": "l055",
-   "voice": "second",
-   "start": 280.61,
-   "end": 285.13,
-   "text": "When that ball gets wet it weighs a lot more. Ask anybody who has to head it.",
-   "caption": "When that ball gets wet it weighs a lot more. Ask anybody who has to head it.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 279.99,
+   "end": 284.09,
+   "text": "He cannot find a way through, and Celtic turn round and start again.",
+   "caption": "He cannot find a way through, and Celtic turn round and start again.",
+   "basis": "simulated",
+   "skill": "pass_short"
   },
   {
    "id": "l056",
+   "voice": "second",
+   "start": 284.39,
+   "end": 288.05,
+   "text": "A heavy ball and heavy boots. And still they can make it talk.",
+   "caption": "A heavy ball and heavy boots. And still they can make it talk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l057",
    "voice": "main",
    "start": 288.91,
    "end": 294.72,
@@ -837,58 +937,58 @@
    "basis": "sourced"
   },
   {
-   "id": "l057",
-   "voice": "second",
-   "start": 298.2,
-   "end": 301.11,
-   "text": "No substitutes. If you are tired, you are tired.",
-   "caption": "No substitutes. If you are tired, you are tired.",
-   "basis": "opinion"
-  },
-  {
    "id": "l058",
-   "voice": "main",
-   "start": 301.41,
-   "end": 305.51,
-   "text": "Inter Milan, patient. Burgnich to Sarti, and out again to Facchetti.",
-   "caption": "Inter Milan, patient. Burgnich to Sarti, and out again to Facchetti.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Burgnich",
-   "team": "INT"
+   "voice": "second",
+   "start": 297.78,
+   "end": 301.21,
+   "text": "That is a leather ball. Heading it is a brave thing to do.",
+   "caption": "That is a leather ball. Heading it is a brave thing to do.",
+   "basis": "opinion"
   },
   {
    "id": "l059",
    "voice": "main",
-   "start": 305.81,
-   "end": 309.86,
-   "text": "Domenghini is caught between two ideas, and McNeill takes the ball.",
-   "caption": "Domenghini is caught between two ideas, and McNeill takes the ball.",
+   "start": 303.08,
+   "end": 306.9,
+   "text": "That is a good first touch from Bedin, and it gives him a yard.",
+   "caption": "That is a good first touch from Bedin, and it gives him a yard.",
    "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Domenghini",
+   "skill": "first_touch",
+   "player": "Bedin",
    "team": "INT"
   },
   {
    "id": "l060",
-   "voice": "second",
-   "start": 311.62,
-   "end": 314.59,
-   "text": "The heat is doing as much marking as the defenders.",
-   "caption": "The heat is doing as much marking as the defenders.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 307.2,
+   "end": 310.34,
+   "text": "Murdoch arrives like a train, and he gets the ball.",
+   "caption": "Murdoch arrives like a train, and he gets the ball.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Murdoch",
+   "team": "CEL"
   },
   {
    "id": "l061",
    "voice": "second",
-   "start": 316.46,
-   "end": 321.14,
+   "start": 310.64,
+   "end": 314.3,
+   "text": "Inter Milan play as if they have all afternoon to find the gap.",
+   "caption": "Inter Milan play as if they have all afternoon to find the gap.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l062",
+   "voice": "second",
+   "start": 316.74,
+   "end": 321.43,
    "text": "It is so hot down there. You run once, and you think twice about running again.",
    "caption": "It is so hot down there. You run once, and you think twice about running again.",
    "basis": "opinion"
   },
   {
-   "id": "l062",
+   "id": "l063",
    "voice": "main",
    "start": 325.2,
    "end": 328.56,
@@ -897,7 +997,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l063",
+   "id": "l064",
    "voice": "main",
    "start": 328.91,
    "end": 332.5,
@@ -906,7 +1006,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l064",
+   "id": "l065",
    "voice": "second",
    "start": 332.85,
    "end": 336.05,
@@ -915,46 +1015,46 @@
    "basis": "opinion"
   },
   {
-   "id": "l065",
-   "voice": "second",
-   "start": 340.48,
-   "end": 344.13,
-   "text": "A heavy ball and heavy boots. And still they can make it talk.",
-   "caption": "A heavy ball and heavy boots. And still they can make it talk.",
-   "basis": "opinion"
-  },
-  {
    "id": "l066",
    "voice": "main",
-   "start": 344.43,
-   "end": 347.46,
-   "text": "Gemmell steps out of the line with it, chest out.",
-   "caption": "Gemmell steps out of the line with it, chest out.",
+   "start": 340.16,
+   "end": 343.47,
+   "text": "Corso is chasing shadows. Clark, McNeill, Clark again.",
+   "caption": "Corso is chasing shadows. Clark, McNeill, Clark again.",
    "basis": "simulated"
   },
   {
    "id": "l067",
    "voice": "main",
-   "start": 347.76,
-   "end": 350.78,
-   "text": "And Guarneri waits, waits, and takes it from him.",
-   "caption": "And Guarneri waits, waits, and takes it from him.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Guarneri",
-   "team": "INT"
+   "start": 343.77,
+   "end": 346.34,
+   "text": "Wide now, to Lennox, and he has got room.",
+   "caption": "Wide now, to Lennox, and he has got room.",
+   "basis": "simulated"
   },
   {
    "id": "l068",
-   "voice": "second",
-   "start": 352.93,
-   "end": 356.35,
-   "text": "Inter Milan would love a second one, just to sleep better.",
-   "caption": "Inter Milan would love a second one, just to sleep better.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 346.64,
+   "end": 350.0,
+   "text": "Mazzola has read the whole story, and he takes it away.",
+   "caption": "Mazzola has read the whole story, and he takes it away.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Mazzola",
+   "team": "INT"
   },
   {
    "id": "l069",
+   "voice": "second",
+   "start": 350.3,
+   "end": 352.7,
+   "text": "You lose kilos in heat like this. Kilos.",
+   "caption": "You lose kilos in heat like this. Kilos.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l070",
    "voice": "main",
    "start": 358.91,
    "end": 365.34,
@@ -964,46 +1064,43 @@
    "law": "penalty_keeper_still"
   },
   {
-   "id": "l070",
+   "id": "l071",
    "voice": "main",
-   "start": 369.32,
-   "end": 371.78,
-   "text": "Clever feet from Corso in a tight spot.",
-   "caption": "Clever feet from Corso in a tight spot.",
+   "start": 369.9,
+   "end": 373.09,
+   "text": "Mazzola dinks it over Auld, for Cappellini to chase.",
+   "caption": "Mazzola dinks it over Auld, for Cappellini to chase.",
    "basis": "simulated"
   },
   {
-   "id": "l071",
+   "id": "l072",
    "voice": "main",
-   "start": 372.08,
-   "end": 375.04,
-   "text": "Well held up by Clark, until his friends arrive.",
-   "caption": "Well held up by Clark, until his friends arrive.",
-   "basis": "simulated",
-   "skill": "shield",
-   "player": "Clark",
-   "team": "CEL"
+   "start": 373.39,
+   "end": 376.25,
+   "text": "Smothered. Auld and McNeill, one on each side.",
+   "caption": "Smothered. Auld and McNeill, one on each side.",
+   "basis": "simulated"
   },
   {
-   "id": "l072",
+   "id": "l073",
    "voice": "second",
-   "start": 375.34,
-   "end": 379.28,
+   "start": 376.55,
+   "end": 379.0,
+   "text": "In this sun, let the ball do the running.",
+   "caption": "In this sun, let the ball do the running.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l074",
+   "voice": "second",
+   "start": 381.43,
+   "end": 385.37,
    "text": "A twisted ankle here, and you stay on and limp. That is how it is.",
    "caption": "A twisted ankle here, and you stay on and limp. That is how it is.",
    "basis": "opinion"
   },
   {
-   "id": "l073",
-   "voice": "second",
-   "start": 381.68,
-   "end": 385.05,
-   "text": "Celtic play as if they have all afternoon to find the gap.",
-   "caption": "Celtic play as if they have all afternoon to find the gap.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l074",
+   "id": "l075",
    "voice": "main",
    "start": 388.91,
    "end": 394.83,
@@ -1012,16 +1109,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l075",
+   "id": "l076",
    "voice": "second",
-   "start": 398.13,
-   "end": 400.75,
-   "text": "Celtic are still in this, all the way in it.",
-   "caption": "Celtic are still in this, all the way in it.",
+   "start": 399.14,
+   "end": 401.71,
+   "text": "Celtic do not need to panic. There is time.",
+   "caption": "Celtic do not need to panic. There is time.",
    "basis": "opinion"
   },
   {
-   "id": "l076",
+   "id": "l077",
    "voice": "main",
    "start": 404.23,
    "end": 408.56,
@@ -1030,7 +1127,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l077",
+   "id": "l078",
    "voice": "main",
    "start": 408.91,
    "end": 411.48,
@@ -1039,67 +1136,46 @@
    "basis": "sourced"
   },
   {
-   "id": "l078",
-   "voice": "main",
-   "start": 415.03,
-   "end": 417.83,
-   "text": "A throw-in to Celtic, taken quickly by Clark.",
-   "caption": "A throw-in to Celtic, taken quickly by Clark.",
-   "basis": "simulated",
-   "skill": "throw_in",
-   "player": "Clark",
-   "team": "CEL"
-  },
-  {
    "id": "l079",
    "voice": "main",
-   "start": 418.13,
-   "end": 421.72,
-   "text": "Lovely football from Celtic, with nothing at the end of it.",
-   "caption": "Lovely football from Celtic, with nothing at the end of it.",
+   "start": 415.6,
+   "end": 419.02,
+   "text": "Celtic win the throw, and Clark hurries over to take it.",
+   "caption": "Celtic win the throw, and Clark hurries over to take it.",
    "basis": "simulated"
   },
   {
    "id": "l080",
-   "voice": "second",
-   "start": 422.02,
-   "end": 424.59,
-   "text": "Celtic do not need to panic. There is time.",
-   "caption": "Celtic do not need to panic. There is time.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l081",
    "voice": "main",
-   "start": 426.43,
-   "end": 429.74,
-   "text": "Bedin has Murdoch on his heels, and still he keeps it.",
-   "caption": "Bedin has Murdoch on his heels, and still he keeps it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l082",
-   "voice": "main",
-   "start": 430.04,
-   "end": 433.35,
-   "text": "Domenghini brings it down as if it had a string on it.",
-   "caption": "Domenghini brings it down as if it had a string on it.",
+   "start": 419.32,
+   "end": 423.02,
+   "text": "Mazzola intercepts, and now Celtic have to run the other way.",
+   "caption": "Mazzola intercepts, and now Celtic have to run the other way.",
    "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Domenghini",
+   "skill": "interception",
+   "player": "Mazzola",
    "team": "INT"
   },
   {
-   "id": "l083",
-   "voice": "main",
-   "start": 433.65,
-   "end": 436.27,
-   "text": "Murdoch was there again. He is everywhere.",
-   "caption": "Murdoch was there again. He is everywhere.",
-   "basis": "simulated"
+   "id": "l081",
+   "voice": "second",
+   "start": 423.32,
+   "end": 428.35,
+   "text": "Inter Milan are letting Craig have the ball. They have decided he is the one to leave.",
+   "caption": "Inter Milan are letting Craig have the ball. They have decided he is the one to leave.",
+   "basis": "opinion"
   },
   {
-   "id": "l084",
+   "id": "l082",
+   "voice": "second",
+   "start": 431.12,
+   "end": 435.69,
+   "text": "Bedin has had plenty of the ball already. That is a good sign for Inter Milan.",
+   "caption": "Bedin has had plenty of the ball already. That is a good sign for Inter Milan.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l083",
    "voice": "second",
    "start": 438.91,
    "end": 443.54,
@@ -1108,64 +1184,79 @@
    "basis": "sourced"
   },
   {
+   "id": "l084",
+   "voice": "main",
+   "start": 447.62,
+   "end": 450.47,
+   "text": "Corso has stayed out wide, and now he gets it.",
+   "caption": "Corso has stayed out wide, and now he gets it.",
+   "basis": "simulated"
+  },
+  {
    "id": "l085",
-   "voice": "second",
-   "start": 446.78,
-   "end": 450.83,
-   "text": "Whatever Bicicli does, he must not let Auld face the goal. Not once.",
-   "caption": "Whatever Bicicli does, he must not let Auld face the goal. Not once.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 450.77,
+   "end": 452.37,
+   "text": "Corso cannot keep it in.",
+   "caption": "Corso cannot keep it in.",
+   "basis": "simulated"
   },
   {
    "id": "l086",
    "voice": "second",
-   "start": 453.43,
-   "end": 456.63,
-   "text": "Celtic have not lost their heads. That is a good sign.",
-   "caption": "Celtic have not lost their heads. That is a good sign.",
+   "start": 452.67,
+   "end": 456.1,
+   "text": "Inter Milan would love a second one, just to sleep better.",
+   "caption": "Inter Milan would love a second one, just to sleep better.",
    "basis": "opinion"
   },
   {
    "id": "l087",
    "voice": "main",
-   "start": 458.03,
-   "end": 460.72,
-   "text": "Craig, a few steps forward, and a few more.",
-   "caption": "Craig, a few steps forward, and a few more.",
+   "start": 457.64,
+   "end": 460.43,
+   "text": "Auld calls for it early, and Gemmell listens.",
+   "caption": "Auld calls for it early, and Gemmell listens.",
    "basis": "simulated"
   },
   {
    "id": "l088",
    "voice": "main",
-   "start": 461.02,
-   "end": 464.72,
-   "text": "Chalmers, a drop of the shoulder, and he is by the first man.",
-   "caption": "Chalmers, a drop of the shoulder, and he is by the first man.",
-   "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Chalmers",
-   "team": "CEL"
+   "start": 460.73,
+   "end": 462.91,
+   "text": "Picchi hooks it away, off balance.",
+   "caption": "Picchi hooks it away, off balance.",
+   "basis": "simulated"
   },
   {
    "id": "l089",
-   "voice": "main",
-   "start": 465.02,
-   "end": 467.93,
-   "text": "It bounces up off his shin, and Bedin is on it.",
-   "caption": "It bounces up off his shin, and Bedin is on it.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 463.21,
+   "end": 465.83,
+   "text": "Celtic are still in this, all the way in it.",
+   "caption": "Celtic are still in this, all the way in it.",
+   "basis": "opinion"
   },
   {
    "id": "l090",
    "voice": "second",
-   "start": 468.23,
-   "end": 471.2,
+   "start": 468.33,
+   "end": 471.3,
    "text": "Celtic are still in this. Very much still in this.",
    "caption": "Celtic are still in this. Very much still in this.",
    "basis": "opinion"
   },
   {
    "id": "l091",
+   "voice": "second",
+   "start": 473.17,
+   "end": 476.37,
+   "text": "Celtic have not lost their heads. That is a good sign.",
+   "caption": "Celtic have not lost their heads. That is a good sign.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l092",
    "voice": "second",
    "start": 478.91,
    "end": 484.34,
@@ -1174,16 +1265,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l092",
+   "id": "l093",
    "voice": "second",
-   "start": 487.28,
-   "end": 491.22,
-   "text": "Domenghini needs an early ball. When he waits, they all come back.",
-   "caption": "Domenghini needs an early ball. When he waits, they all come back.",
+   "start": 487.57,
+   "end": 491.8,
+   "text": "Cappellini is playing on the shoulder of Craig. Any slip, and he is in.",
+   "caption": "Cappellini is playing on the shoulder of Craig. Any slip, and he is in.",
    "basis": "opinion"
   },
   {
-   "id": "l093",
+   "id": "l094",
    "voice": "main",
    "start": 496.45,
    "end": 498.56,
@@ -1192,7 +1283,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l094",
+   "id": "l095",
    "voice": "main",
    "start": 498.91,
    "end": 502.05,
@@ -1201,87 +1292,85 @@
    "basis": "sourced"
   },
   {
-   "id": "l095",
-   "voice": "second",
-   "start": 506.24,
-   "end": 510.35,
-   "text": "Auld covers for everybody. When one man steps out, he fills the hole.",
-   "caption": "Auld covers for everybody. When one man steps out, he fills the hole.",
-   "basis": "opinion"
-  },
-  {
    "id": "l096",
    "voice": "main",
-   "start": 510.65,
-   "end": 513.79,
-   "text": "Inter Milan keep it. Picchi, Bedin, back to Picchi.",
-   "caption": "Inter Milan keep it. Picchi, Bedin, back to Picchi.",
+   "start": 505.64,
+   "end": 509.63,
+   "text": "Mazzola is in the hole between the lines, and here comes the ball.",
+   "caption": "Mazzola is in the hole between the lines, and here comes the ball.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Bedin",
+   "skill": "pass_through",
+   "player": "Mazzola",
    "team": "INT"
   },
   {
    "id": "l097",
    "voice": "main",
-   "start": 514.09,
-   "end": 517.28,
-   "text": "Clark stays on his feet, and that is why he wins it.",
-   "caption": "Clark stays on his feet, and that is why he wins it.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Clark",
-   "team": "CEL"
+   "start": 509.93,
+   "end": 514.49,
+   "text": "Cappellini and Domenghini go for the same ball, and neither of them gets it.",
+   "caption": "Cappellini and Domenghini go for the same ball, and neither of them gets it.",
+   "basis": "simulated"
   },
   {
    "id": "l098",
-   "voice": "main",
-   "start": 519.1,
-   "end": 521.78,
-   "text": "Up in the air, and Auld gets above Mazzola.",
-   "caption": "Up in the air, and Auld gets above Mazzola.",
-   "basis": "simulated",
-   "skill": "header"
+   "voice": "second",
+   "start": 514.79,
+   "end": 517.82,
+   "text": "Cappellini does his best work before the ball comes.",
+   "caption": "Cappellini does his best work before the ball comes.",
+   "basis": "opinion"
   },
   {
    "id": "l099",
-   "voice": "main",
-   "start": 522.08,
-   "end": 524.87,
-   "text": "He slides it into Wallace, between the lines.",
-   "caption": "He slides it into Wallace, between the lines.",
-   "basis": "simulated",
-   "skill": "pass_through"
+   "voice": "second",
+   "start": 519.87,
+   "end": 523.92,
+   "text": "Inter Milan win it, and they are gone. That is how quickly it turns.",
+   "caption": "Inter Milan win it, and they are gone. That is how quickly it turns.",
+   "basis": "opinion"
   },
   {
    "id": "l100",
    "voice": "main",
-   "start": 525.17,
-   "end": 529.84,
-   "text": "Lennox is on his own in there, and three Inter Milan shirts come away with it.",
-   "caption": "Lennox is on his own in there, and three Inter Milan shirts come away with it.",
+   "start": 526.09,
+   "end": 528.65,
+   "text": "Clever feet from Wallace in a tight spot.",
+   "caption": "Clever feet from Wallace in a tight spot.",
    "basis": "simulated"
   },
   {
    "id": "l101",
-   "voice": "second",
-   "start": 530.14,
-   "end": 534.14,
-   "text": "Auld plays with both feet, so you never know which way he will turn.",
-   "caption": "Auld plays with both feet, so you never know which way he will turn.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 528.95,
+   "end": 531.69,
+   "text": "That is a good, honest tackle from Guarneri.",
+   "caption": "That is a good, honest tackle from Guarneri.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Guarneri",
+   "team": "INT"
   },
   {
    "id": "l102",
    "voice": "second",
-   "start": 536.63,
-   "end": 541.43,
-   "text": "Every time Corso gets it, Gemmell takes one step back. That is one step too many.",
-   "caption": "Every time Corso gets it, Gemmell takes one step back. That is one step too many.",
+   "start": 531.99,
+   "end": 537.54,
+   "text": "You do not stop Johnstone with one man. You slow him down with one man, and stop him with two.",
+   "caption": "You do not stop Johnstone with one man. You slow him down with one man, and stop him with two.",
    "basis": "opinion"
   },
   {
    "id": "l103",
+   "voice": "second",
+   "start": 539.69,
+   "end": 543.35,
+   "text": "It is funny, everybody watches the ball. Watch Bedin instead.",
+   "caption": "It is funny, everybody watches the ball. Watch Bedin instead.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l104",
    "voice": "main",
    "start": 545.42,
    "end": 548.56,
@@ -1290,7 +1379,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l104",
+   "id": "l105",
    "voice": "main",
    "start": 548.91,
    "end": 552.05,
@@ -1299,25 +1388,34 @@
    "basis": "sourced"
   },
   {
-   "id": "l105",
-   "voice": "second",
-   "start": 554.62,
-   "end": 558.5,
-   "text": "Domenghini keeps drifting inside. That leaves the whole wing open.",
-   "caption": "Domenghini keeps drifting inside. That leaves the whole wing open.",
-   "basis": "opinion"
-  },
-  {
    "id": "l106",
-   "voice": "second",
-   "start": 561.35,
-   "end": 565.3,
-   "text": "I would love to hear what Helenio Herrera says to them at the break.",
-   "caption": "I would love to hear what Helenio Herrera says to them at the break.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 555.88,
+   "end": 559.41,
+   "text": "Inter Milan count their passes. Facchetti, Bedin, Mazzola.",
+   "caption": "Inter Milan count their passes. Facchetti, Bedin, Mazzola.",
+   "basis": "simulated"
   },
   {
    "id": "l107",
+   "voice": "main",
+   "start": 559.71,
+   "end": 562.62,
+   "text": "He waits too long, and Gemmell closes the door.",
+   "caption": "He waits too long, and Gemmell closes the door.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l108",
+   "voice": "second",
+   "start": 562.92,
+   "end": 565.38,
+   "text": "Cappellini just needs one to drop for him.",
+   "caption": "Cappellini just needs one to drop for him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l109",
    "voice": "main",
    "start": 568.91,
    "end": 575.4,
@@ -1326,25 +1424,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l108",
-   "voice": "second",
-   "start": 578.13,
-   "end": 580.76,
-   "text": "Picchi is a good size for this kind of match.",
-   "caption": "Picchi is a good size for this kind of match.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l109",
-   "voice": "second",
-   "start": 582.23,
-   "end": 586.28,
-   "text": "You can see Clark counting heads. He wants to know who is behind him.",
-   "caption": "You can see Clark counting heads. He wants to know who is behind him.",
-   "basis": "opinion"
-  },
-  {
    "id": "l110",
+   "voice": "second",
+   "start": 579.69,
+   "end": 583.4,
+   "text": "Murdoch against Bedin. Whoever wins that one, wins the middle.",
+   "caption": "Murdoch against Bedin. Whoever wins that one, wins the middle.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l111",
    "voice": "main",
    "start": 589.21,
    "end": 592.86,
@@ -1353,7 +1442,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l111",
+   "id": "l112",
    "voice": "second",
    "start": 593.21,
    "end": 600.29,
@@ -1362,7 +1451,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l112",
+   "id": "l113",
    "voice": "main",
    "start": 600.64,
    "end": 606.05,
@@ -1371,7 +1460,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l113",
+   "id": "l114",
    "voice": "main",
    "start": 607.6,
    "end": 609.89,
@@ -1380,76 +1469,52 @@
    "basis": "sourced"
   },
   {
-   "id": "l114",
-   "voice": "main",
-   "start": 613.14,
-   "end": 616.62,
-   "text": "Inter Milan count their passes. Burgnich, Bicicli, Bedin.",
-   "caption": "Inter Milan count their passes. Burgnich, Bicicli, Bedin.",
-   "basis": "simulated"
-  },
-  {
    "id": "l115",
-   "voice": "main",
-   "start": 616.92,
-   "end": 620.28,
-   "text": "Murdoch gets back, and he had no business getting back.",
-   "caption": "Murdoch gets back, and he had no business getting back.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 613.32,
+   "end": 617.21,
+   "text": "Chalmers and Wallace understand each other. You cannot coach that.",
+   "caption": "Chalmers and Wallace understand each other. You cannot coach that.",
+   "basis": "opinion"
   },
   {
    "id": "l116",
-   "voice": "second",
-   "start": 620.58,
-   "end": 624.41,
-   "text": "Bicicli takes the ball in places where other people throw it away.",
-   "caption": "Bicicli takes the ball in places where other people throw it away.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 617.51,
+   "end": 620.7,
+   "text": "Auld snaps into Bicicli, and comes up with the ball.",
+   "caption": "Auld snaps into Bicicli, and comes up with the ball.",
+   "basis": "simulated"
   },
   {
    "id": "l117",
    "voice": "main",
-   "start": 625.97,
-   "end": 628.88,
-   "text": "Celtic start again from the back, with McNeill.",
-   "caption": "Celtic start again from the back, with McNeill.",
+   "start": 621.0,
+   "end": 624.14,
+   "text": "Almost. Bicicli got the very end of his boot to it.",
+   "caption": "Almost. Bicicli got the very end of his boot to it.",
    "basis": "simulated"
   },
   {
    "id": "l118",
-   "voice": "main",
-   "start": 629.18,
-   "end": 631.98,
-   "text": "Murdoch clips it up to the head of Johnstone.",
-   "caption": "Murdoch clips it up to the head of Johnstone.",
-   "basis": "simulated",
-   "skill": "chip_pass",
-   "player": "Murdoch",
-   "team": "CEL"
-  },
-  {
-   "id": "l119",
-   "voice": "main",
-   "start": 632.28,
-   "end": 635.7,
-   "text": "Inter Milan have it now, and Mazzola is asking for calm.",
-   "caption": "Inter Milan have it now, and Mazzola is asking for calm.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Mazzola",
-   "team": "INT"
-  },
-  {
-   "id": "l120",
    "voice": "second",
-   "start": 636.0,
-   "end": 638.97,
-   "text": "Johnstone does his best work before the ball comes.",
-   "caption": "Johnstone does his best work before the ball comes.",
+   "start": 626.43,
+   "end": 630.54,
+   "text": "Auld covers for everybody. When one man steps out, he fills the hole.",
+   "caption": "Auld covers for everybody. When one man steps out, he fills the hole.",
    "basis": "opinion"
   },
   {
-   "id": "l121",
+   "id": "l119",
+   "voice": "second",
+   "start": 631.86,
+   "end": 635.23,
+   "text": "Burgnich against Johnstone is a proper old-fashioned duel.",
+   "caption": "Burgnich against Johnstone is a proper old-fashioned duel.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l120",
    "voice": "main",
    "start": 640.54,
    "end": 644.13,
@@ -1458,34 +1523,25 @@
    "basis": "sourced"
   },
   {
+   "id": "l121",
+   "voice": "second",
+   "start": 647.76,
+   "end": 652.39,
+   "text": "Guarneri is more of a midfielder than a defender when Inter Milan have the ball.",
+   "caption": "Guarneri is more of a midfielder than a defender when Inter Milan have the ball.",
+   "basis": "opinion"
+  },
+  {
    "id": "l122",
-   "voice": "main",
-   "start": 648.15,
-   "end": 650.95,
-   "text": "Burgnich hooks it over his shoulder to Bedin.",
-   "caption": "Burgnich hooks it over his shoulder to Bedin.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 653.78,
+   "end": 658.12,
+   "text": "You want Cappellini running at people, not standing with his back to goal.",
+   "caption": "You want Cappellini running at people, not standing with his back to goal.",
+   "basis": "opinion"
   },
   {
    "id": "l123",
-   "voice": "main",
-   "start": 651.25,
-   "end": 654.27,
-   "text": "Bicicli, still Bicicli, he will not let go of it.",
-   "caption": "Bicicli, still Bicicli, he will not let go of it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l124",
-   "voice": "main",
-   "start": 654.57,
-   "end": 658.05,
-   "text": "It fizzles out, and Inter Milan have to come back for it.",
-   "caption": "It fizzles out, and Inter Milan have to come back for it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l125",
    "voice": "main",
    "start": 660.54,
    "end": 666.91,
@@ -1495,16 +1551,16 @@
    "law": "offside_level_old"
   },
   {
-   "id": "l126",
+   "id": "l124",
    "voice": "second",
-   "start": 669.78,
-   "end": 674.87,
-   "text": "Watch how Chalmers uses his body. Facchetti can see the ball, but he cannot get to it.",
-   "caption": "Watch how Chalmers uses his body. Facchetti can see the ball, but he cannot get to it.",
+   "start": 670.65,
+   "end": 674.65,
+   "text": "Inter Milan go left, right, left, like a man looking for his keys.",
+   "caption": "Inter Milan go left, right, left, like a man looking for his keys.",
    "basis": "opinion"
   },
   {
-   "id": "l127",
+   "id": "l125",
    "voice": "main",
    "start": 675.91,
    "end": 680.19,
@@ -1513,7 +1569,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l128",
+   "id": "l126",
    "voice": "main",
    "start": 680.54,
    "end": 684.07,
@@ -1522,40 +1578,64 @@
    "basis": "sourced"
   },
   {
+   "id": "l127",
+   "voice": "main",
+   "start": 687.06,
+   "end": 690.02,
+   "text": "Lennox loses it, and Picchi is there to tidy up.",
+   "caption": "Lennox loses it, and Picchi is there to tidy up.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l128",
+   "voice": "main",
+   "start": 690.32,
+   "end": 693.52,
+   "text": "Bicicli opens his body, and there is Corso in acres.",
+   "caption": "Bicicli opens his body, and there is Corso in acres.",
+   "basis": "simulated"
+  },
+  {
    "id": "l129",
    "voice": "main",
-   "start": 687.46,
-   "end": 690.65,
-   "text": "A flat pass from Craig, straight through to Murdoch.",
-   "caption": "A flat pass from Craig, straight through to Murdoch.",
-   "basis": "simulated"
+   "start": 693.82,
+   "end": 695.82,
+   "text": "Clark nudges it back to safety.",
+   "caption": "Clark nudges it back to safety.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Clark",
+   "team": "CEL"
   },
   {
    "id": "l130",
    "voice": "main",
-   "start": 690.95,
-   "end": 694.14,
-   "text": "Inter Milan have everybody back. There is no way in.",
-   "caption": "Inter Milan have everybody back. There is no way in.",
+   "start": 697.12,
+   "end": 700.72,
+   "text": "Murdoch takes the throw himself, and gets it straight back.",
+   "caption": "Murdoch takes the throw himself, and gets it straight back.",
    "basis": "simulated"
   },
   {
    "id": "l131",
-   "voice": "second",
-   "start": 694.44,
-   "end": 698.16,
-   "text": "Celtic have more of the ball. That is a statistic, not a goal.",
-   "caption": "Celtic have more of the ball. That is a statistic, not a goal.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 701.02,
+   "end": 703.87,
+   "text": "Chalmers drags it back, turns, and goes again.",
+   "caption": "Chalmers drags it back, turns, and goes again.",
+   "basis": "simulated",
+   "skill": "drag_back",
+   "player": "Chalmers",
+   "team": "CEL"
   },
   {
    "id": "l132",
-   "voice": "second",
-   "start": 700.82,
-   "end": 704.37,
-   "text": "Domenghini likes it to his feet. Give it to him to his feet.",
-   "caption": "Domenghini likes it to his feet. Give it to him to his feet.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 704.17,
+   "end": 707.42,
+   "text": "Turned away by Burgnich, and Inter Milan can breathe.",
+   "caption": "Turned away by Burgnich, and Inter Milan can breathe.",
+   "basis": "simulated"
   },
   {
    "id": "l133",
@@ -1569,50 +1649,32 @@
   {
    "id": "l134",
    "voice": "main",
-   "start": 717.02,
-   "end": 719.93,
-   "text": "A long throw from Sarti, and Bedin is on to it.",
-   "caption": "A long throw from Sarti, and Bedin is on to it.",
-   "basis": "simulated",
-   "skill": "gk_throw",
-   "player": "Sarti",
-   "team": "INT"
+   "start": 717.88,
+   "end": 722.49,
+   "text": "Inter Milan break up the play, and it is Bicicli who comes out with the ball.",
+   "caption": "Inter Milan break up the play, and it is Bicicli who comes out with the ball.",
+   "basis": "simulated"
   },
   {
    "id": "l135",
    "voice": "main",
-   "start": 720.23,
-   "end": 723.31,
-   "text": "Around the edge of the area now, Bedin to Mazzola.",
-   "caption": "Around the edge of the area now, Bedin to Mazzola.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Bedin",
-   "team": "INT"
+   "start": 722.79,
+   "end": 724.39,
+   "text": "Auld hustles him off it.",
+   "caption": "Auld hustles him off it.",
+   "basis": "simulated"
   },
   {
    "id": "l136",
-   "voice": "main",
-   "start": 723.61,
-   "end": 727.37,
-   "text": "Gemmell takes no chances, and it goes back where it came from.",
-   "caption": "Gemmell takes no chances, and it goes back where it came from.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "Gemmell",
-   "team": "CEL"
-  },
-  {
-   "id": "l137",
    "voice": "second",
-   "start": 728.68,
-   "end": 732.62,
-   "text": "In the seat of Jock Stein, I would want one more man in the middle.",
-   "caption": "In the seat of Jock Stein, I would want one more man in the middle.",
+   "start": 724.69,
+   "end": 728.86,
+   "text": "Sarti is talking all the time. A good goalkeeper sees everything first.",
+   "caption": "Sarti is talking all the time. A good goalkeeper sees everything first.",
    "basis": "opinion"
   },
   {
-   "id": "l138",
+   "id": "l137",
    "voice": "main",
    "start": 735.23,
    "end": 740.19,
@@ -1621,7 +1683,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l139",
+   "id": "l138",
    "voice": "main",
    "start": 740.54,
    "end": 743.62,
@@ -1630,7 +1692,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l140",
+   "id": "l139",
    "voice": "second",
    "start": 743.97,
    "end": 751.34,
@@ -1639,43 +1701,34 @@
    "basis": "opinion"
   },
   {
+   "id": "l140",
+   "voice": "main",
+   "start": 754.37,
+   "end": 756.66,
+   "text": "Simpson, to Craig, to Murdoch. Easy.",
+   "caption": "Simpson, to Craig, to Murdoch. Easy.",
+   "basis": "simulated"
+  },
+  {
    "id": "l141",
-   "voice": "second",
-   "start": 755.34,
-   "end": 758.37,
-   "text": "Burgnich has got two jobs there, and only two legs.",
-   "caption": "Burgnich has got two jobs there, and only two legs.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 756.96,
+   "end": 759.41,
+   "text": "Wallace is pushed wide, wider, and out.",
+   "caption": "Wallace is pushed wide, wider, and out.",
+   "basis": "simulated"
   },
   {
    "id": "l142",
-   "voice": "main",
-   "start": 760.57,
-   "end": 763.2,
-   "text": "Celtic have it, and Auld wants it to feet.",
-   "caption": "Celtic have it, and Auld wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l143",
-   "voice": "main",
-   "start": 763.5,
-   "end": 765.95,
-   "text": "Picchi gets up early, and gets it away.",
-   "caption": "Picchi gets up early, and gets it away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l144",
    "voice": "second",
-   "start": 766.25,
-   "end": 769.22,
-   "text": "Picchi against Lennox. I could watch that all day.",
-   "caption": "Picchi against Lennox. I could watch that all day.",
+   "start": 759.71,
+   "end": 764.57,
+   "text": "Inter Milan have the scoreline, Celtic have the ball. Which would you rather have?",
+   "caption": "Inter Milan have the scoreline, Celtic have the ball. Which would you rather have?",
    "basis": "opinion"
   },
   {
-   "id": "l145",
+   "id": "l143",
    "voice": "main",
    "start": 770.54,
    "end": 776.8,
@@ -1684,7 +1737,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l146",
+   "id": "l144",
    "voice": "main",
    "start": 784.21,
    "end": 790.19,
@@ -1693,7 +1746,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l147",
+   "id": "l145",
    "voice": "main",
    "start": 790.94,
    "end": 794.3,
@@ -1702,7 +1755,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l148",
+   "id": "l146",
    "voice": "second",
    "start": 794.65,
    "end": 800.99,
@@ -1711,7 +1764,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l149",
+   "id": "l147",
    "voice": "main",
    "start": 801.34,
    "end": 805.27,
@@ -1720,7 +1773,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l150",
+   "id": "l148",
    "voice": "second",
    "start": 805.62,
    "end": 818.42,
@@ -1729,34 +1782,49 @@
    "basis": "opinion"
   },
   {
-   "id": "l151",
+   "id": "l149",
    "voice": "main",
-   "start": 822.09,
-   "end": 825.56,
-   "text": "Murdoch dwells on it a second too long. Mazzola does not.",
-   "caption": "Murdoch dwells on it a second too long. Mazzola does not.",
-   "basis": "simulated"
+   "start": 822.39,
+   "end": 825.87,
+   "text": "Inter Milan keep it. Guarneri, Bicicli, back to Guarneri.",
+   "caption": "Inter Milan keep it. Guarneri, Bicicli, back to Guarneri.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Bicicli",
+   "team": "INT"
+  },
+  {
+   "id": "l150",
+   "voice": "main",
+   "start": 826.17,
+   "end": 829.88,
+   "text": "Clark sticks to him like chewing gum, and wins it in the end.",
+   "caption": "Clark sticks to him like chewing gum, and wins it in the end.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Clark",
+   "team": "CEL"
+  },
+  {
+   "id": "l151",
+   "voice": "second",
+   "start": 830.18,
+   "end": 833.89,
+   "text": "Bicicli is pointing where he wants it. He is the boss in there.",
+   "caption": "Bicicli is pointing where he wants it. He is the boss in there.",
+   "basis": "opinion"
   },
   {
    "id": "l152",
-   "voice": "main",
-   "start": 825.86,
-   "end": 829.51,
-   "text": "Mazzola goes himself, he has a lot of grass in front of him.",
-   "caption": "Mazzola goes himself, he has a lot of grass in front of him.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 835.48,
+   "end": 838.51,
+   "text": "Auld has been the quickest thinker out there so far.",
+   "caption": "Auld has been the quickest thinker out there so far.",
+   "basis": "opinion"
   },
   {
    "id": "l153",
-   "voice": "main",
-   "start": 829.81,
-   "end": 833.01,
-   "text": "Inter Milan want it too quickly, and it comes apart.",
-   "caption": "Inter Milan want it too quickly, and it comes apart.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l154",
    "voice": "main",
    "start": 840.54,
    "end": 846.74,
@@ -1765,34 +1833,34 @@
    "basis": "sourced"
   },
   {
+   "id": "l154",
+   "voice": "second",
+   "start": 850.01,
+   "end": 854.29,
+   "text": "There, see that? Bicicli lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Bicicli lets him have the ball and takes away the pass.",
+   "basis": "opinion"
+  },
+  {
    "id": "l155",
    "voice": "main",
-   "start": 849.77,
-   "end": 852.51,
-   "text": "Auld takes it from McNeill, and off they go.",
-   "caption": "Auld takes it from McNeill, and off they go.",
+   "start": 854.59,
+   "end": 856.08,
+   "text": "Auld speeds it all up.",
+   "caption": "Auld speeds it all up.",
    "basis": "simulated"
   },
   {
    "id": "l156",
    "voice": "main",
-   "start": 852.81,
-   "end": 855.67,
-   "text": "And Bicicli is first again. I am losing count.",
-   "caption": "And Bicicli is first again. I am losing count.",
+   "start": 856.38,
+   "end": 859.01,
+   "text": "Facchetti gets up early, and gets it away.",
+   "caption": "Facchetti gets up early, and gets it away.",
    "basis": "simulated"
   },
   {
    "id": "l157",
-   "voice": "second",
-   "start": 855.97,
-   "end": 859.74,
-   "text": "Wallace and Lennox understand each other. You cannot coach that.",
-   "caption": "Wallace and Lennox understand each other. You cannot coach that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l158",
    "voice": "second",
    "start": 860.54,
    "end": 867.96,
@@ -1801,16 +1869,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l159",
+   "id": "l158",
    "voice": "second",
-   "start": 871.42,
-   "end": 875.3,
-   "text": "Celtic have left the back door open a little. Has anybody noticed?",
-   "caption": "Celtic have left the back door open a little. Has anybody noticed?",
+   "start": 871.11,
+   "end": 874.7,
+   "text": "Look at the shape of Celtic. Two lines, very close together.",
+   "caption": "Look at the shape of Celtic. Two lines, very close together.",
    "basis": "opinion"
   },
   {
-   "id": "l160",
+   "id": "l159",
    "voice": "main",
    "start": 878.24,
    "end": 880.19,
@@ -1819,7 +1887,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l161",
+   "id": "l160",
    "voice": "main",
    "start": 880.54,
    "end": 884.18,
@@ -1828,67 +1896,67 @@
    "basis": "sourced"
   },
   {
+   "id": "l161",
+   "voice": "second",
+   "start": 887.48,
+   "end": 891.48,
+   "text": "Helenio Herrera has one pair of eyes, and eleven men to worry about.",
+   "caption": "Helenio Herrera has one pair of eyes, and eleven men to worry about.",
+   "basis": "opinion"
+  },
+  {
    "id": "l162",
    "voice": "main",
-   "start": 887.39,
-   "end": 889.05,
-   "text": "Bedin floats one forward.",
-   "caption": "Bedin floats one forward.",
-   "basis": "simulated",
-   "skill": "chip_pass",
-   "player": "Bedin",
-   "team": "INT"
+   "start": 891.78,
+   "end": 894.86,
+   "text": "A poor pass by Celtic, and Bicicli says thank you.",
+   "caption": "A poor pass by Celtic, and Bicicli says thank you.",
+   "basis": "simulated"
   },
   {
    "id": "l163",
    "voice": "main",
-   "start": 889.35,
-   "end": 893.22,
-   "text": "Inter Milan lose it, and look how fast Celtic get men around it.",
-   "caption": "Inter Milan lose it, and look how fast Celtic get men around it.",
+   "start": 895.16,
+   "end": 898.18,
+   "text": "Gemmell blocks the road, and Inter Milan go home.",
+   "caption": "Gemmell blocks the road, and Inter Milan go home.",
    "basis": "simulated"
   },
   {
    "id": "l164",
-   "voice": "second",
-   "start": 893.52,
-   "end": 897.06,
-   "text": "Watch Corso when he does not have it. He never stops moving.",
-   "caption": "Watch Corso when he does not have it. He never stops moving.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 900.28,
+   "end": 903.13,
+   "text": "Auld asks for it, and McNeill gives it to him.",
+   "caption": "Auld asks for it, and McNeill gives it to him.",
+   "basis": "simulated",
+   "skill": "point_and_call",
+   "player": "Auld",
+   "team": "CEL"
   },
   {
    "id": "l165",
    "voice": "main",
-   "start": 899.43,
-   "end": 903.41,
-   "text": "Murdoch is in the hole between the lines, and here comes the ball.",
-   "caption": "Murdoch is in the hole between the lines, and here comes the ball.",
+   "start": 903.43,
+   "end": 905.78,
+   "text": "Auld to Murdoch, and out to the wing.",
+   "caption": "Auld to Murdoch, and out to the wing.",
    "basis": "simulated",
-   "skill": "pass_through",
-   "player": "Murdoch",
+   "skill": "pass_short",
+   "player": "Auld",
    "team": "CEL"
   },
   {
    "id": "l166",
    "voice": "main",
-   "start": 903.71,
-   "end": 905.37,
-   "text": "Bedin hustles him off it.",
-   "caption": "Bedin hustles him off it.",
+   "start": 906.08,
+   "end": 909.1,
+   "text": "Lennox lets it run too far, and Guarneri mops up.",
+   "caption": "Lennox lets it run too far, and Guarneri mops up.",
    "basis": "simulated"
   },
   {
    "id": "l167",
-   "voice": "second",
-   "start": 905.67,
-   "end": 909.73,
-   "text": "When Celtic lose it, count how many run back. That is the real test.",
-   "caption": "When Celtic lose it, count how many run back. That is the real test.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l168",
    "voice": "second",
    "start": 910.54,
    "end": 916.65,
@@ -1898,25 +1966,25 @@
    "law": "offside_two"
   },
   {
+   "id": "l168",
+   "voice": "second",
+   "start": 920.59,
+   "end": 925.45,
+   "text": "McNeill has Domenghini in his pocket for the moment. Pockets have holes, mind you.",
+   "caption": "McNeill has Domenghini in his pocket for the moment. Pockets have holes, mind you.",
+   "basis": "opinion"
+  },
+  {
    "id": "l169",
    "voice": "second",
-   "start": 919.68,
-   "end": 924.13,
-   "text": "They talk about forwards all week. It is the Celtic midfield doing the work.",
-   "caption": "They talk about forwards all week. It is the Celtic midfield doing the work.",
+   "start": 927.61,
+   "end": 931.26,
+   "text": "Mazzola is still running. I do not know where he gets it from.",
+   "caption": "Mazzola is still running. I do not know where he gets it from.",
    "basis": "opinion"
   },
   {
    "id": "l170",
-   "voice": "second",
-   "start": 926.76,
-   "end": 930.99,
-   "text": "Cappellini is not getting much service. He may have to come and find it.",
-   "caption": "Cappellini is not getting much service. He may have to come and find it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l171",
    "voice": "main",
    "start": 938.01,
    "end": 940.19,
@@ -1925,7 +1993,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l172",
+   "id": "l171",
    "voice": "main",
    "start": 940.54,
    "end": 944.81,
@@ -1934,73 +2002,70 @@
    "basis": "sourced"
   },
   {
-   "id": "l173",
+   "id": "l172",
    "voice": "second",
-   "start": 948.54,
-   "end": 953.17,
-   "text": "Celtic are defending in one half of the pitch, and they look comfortable there.",
-   "caption": "Celtic are defending in one half of the pitch, and they look comfortable there.",
+   "start": 948.8,
+   "end": 952.69,
+   "text": "Celtic have left the back door open a little. Has anybody noticed?",
+   "caption": "Celtic have left the back door open a little. Has anybody noticed?",
    "basis": "opinion"
+  },
+  {
+   "id": "l173",
+   "voice": "main",
+   "start": 954.61,
+   "end": 957.91,
+   "text": "And Celtic do come. Bicicli turns away from all of it.",
+   "caption": "And Celtic do come. Bicicli turns away from all of it.",
+   "basis": "simulated"
   },
   {
    "id": "l174",
    "voice": "main",
-   "start": 953.47,
-   "end": 955.98,
-   "text": "It is with Bedin, over on the left side.",
-   "caption": "It is with Bedin, over on the left side.",
+   "start": 958.21,
+   "end": 962.6,
+   "text": "A quick exchange, Bicicli and Domenghini, and they are out of the corner.",
+   "caption": "A quick exchange, Bicicli and Domenghini, and they are out of the corner.",
    "basis": "simulated"
   },
   {
    "id": "l175",
    "voice": "main",
-   "start": 956.28,
-   "end": 959.31,
-   "text": "Clark shows him the line, and that is a dead end.",
-   "caption": "Clark shows him the line, and that is a dead end.",
+   "start": 962.9,
+   "end": 965.24,
+   "text": "Clark is not a man to get past twice.",
+   "caption": "Clark is not a man to get past twice.",
    "basis": "simulated"
   },
   {
    "id": "l176",
    "voice": "main",
-   "start": 961.33,
-   "end": 964.97,
-   "text": "Lennox peels off Facchetti, and points to where he wants it.",
-   "caption": "Lennox peels off Facchetti, and points to where he wants it.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Facchetti",
-   "team": "INT"
+   "start": 967.81,
+   "end": 969.53,
+   "text": "Murdoch slows it all down.",
+   "caption": "Murdoch slows it all down.",
+   "basis": "simulated"
   },
   {
    "id": "l177",
    "voice": "main",
-   "start": 965.27,
-   "end": 968.3,
-   "text": "Facchetti was favourite for that, and he gets it.",
-   "caption": "Facchetti was favourite for that, and he gets it.",
+   "start": 969.83,
+   "end": 972.74,
+   "text": "Inter Milan close the middle, and that is that.",
+   "caption": "Inter Milan close the middle, and that is that.",
    "basis": "simulated"
   },
   {
    "id": "l178",
    "voice": "second",
-   "start": 968.6,
-   "end": 972.26,
-   "text": "Celtic have three men round the ball and nobody in front of it.",
-   "caption": "Celtic have three men round the ball and nobody in front of it.",
+   "start": 973.04,
+   "end": 976.87,
+   "text": "Murdoch saw it. Good players see it. The very good ones play it.",
+   "caption": "Murdoch saw it. Good players see it. The very good ones play it.",
    "basis": "opinion"
   },
   {
    "id": "l179",
-   "voice": "second",
-   "start": 974.35,
-   "end": 978.0,
-   "text": "Mazzola is the metronome. Take him away, and the music stops.",
-   "caption": "Mazzola is the metronome. Take him away, and the music stops.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l180",
    "voice": "main",
    "start": 980.54,
    "end": 987.31,
@@ -2009,16 +2074,16 @@
    "basis": "sourced"
   },
   {
-   "id": "l181",
+   "id": "l180",
    "voice": "second",
-   "start": 990.25,
-   "end": 993.79,
-   "text": "Bedin is still running. I do not know where he gets it from.",
-   "caption": "Bedin is still running. I do not know where he gets it from.",
+   "start": 989.73,
+   "end": 993.78,
+   "text": "Corso gives you nothing for an hour, and then he gives you the match.",
+   "caption": "Corso gives you nothing for an hour, and then he gives you the match.",
    "basis": "opinion"
   },
   {
-   "id": "l182",
+   "id": "l181",
    "voice": "main",
    "start": 995.57,
    "end": 1000.19,
@@ -2027,7 +2092,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l183",
+   "id": "l182",
    "voice": "main",
    "start": 1000.94,
    "end": 1005.04,
@@ -2036,7 +2101,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l184",
+   "id": "l183",
    "voice": "second",
    "start": 1005.39,
    "end": 1011.16,
@@ -2045,7 +2110,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l185",
+   "id": "l184",
    "voice": "main",
    "start": 1011.51,
    "end": 1016.29,
@@ -2054,7 +2119,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l186",
+   "id": "l185",
    "voice": "second",
    "start": 1016.64,
    "end": 1023.78,
@@ -2063,34 +2128,40 @@
    "basis": "opinion"
   },
   {
+   "id": "l186",
+   "voice": "main",
+   "start": 1026.59,
+   "end": 1030.92,
+   "text": "Burgnich to Sarti, Sarti to Picchi. They want Celtic to come and get it.",
+   "caption": "Burgnich to Sarti, Sarti to Picchi. They want Celtic to come and get it.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Burgnich",
+   "team": "INT"
+  },
+  {
    "id": "l187",
    "voice": "main",
-   "start": 1028.38,
-   "end": 1031.69,
-   "text": "And Celtic do come. Bicicli turns away from all of it.",
-   "caption": "And Celtic do come. Bicicli turns away from all of it.",
-   "basis": "simulated"
+   "start": 1031.22,
+   "end": 1034.53,
+   "text": "Cappellini brings it down as if it had a string on it.",
+   "caption": "Cappellini brings it down as if it had a string on it.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Cappellini",
+   "team": "INT"
   },
   {
    "id": "l188",
    "voice": "main",
-   "start": 1031.99,
-   "end": 1035.13,
-   "text": "It is a yard behind Cappellini, and he has to stop.",
-   "caption": "It is a yard behind Cappellini, and he has to stop.",
+   "start": 1034.83,
+   "end": 1038.3,
+   "text": "McNeill covers the run, Auld takes the ball. Nicely done.",
+   "caption": "McNeill covers the run, Auld takes the ball. Nicely done.",
    "basis": "simulated"
   },
   {
    "id": "l189",
-   "voice": "second",
-   "start": 1035.43,
-   "end": 1039.2,
-   "text": "The Celtic fans are looking at their watches more than the pitch.",
-   "caption": "The Celtic fans are looking at their watches more than the pitch.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l190",
    "voice": "main",
    "start": 1040.54,
    "end": 1046.17,
@@ -2099,16 +2170,40 @@
    "basis": "sourced"
   },
   {
+   "id": "l190",
+   "voice": "main",
+   "start": 1049.41,
+   "end": 1053.52,
+   "text": "Simpson claps his hands, wants everybody out, and gives it to Craig.",
+   "caption": "Simpson claps his hands, wants everybody out, and gives it to Craig.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Simpson",
+   "team": "CEL"
+  },
+  {
    "id": "l191",
-   "voice": "second",
-   "start": 1049.21,
-   "end": 1053.44,
-   "text": "Inter Milan have to answer. Not in one minute, but they have to answer.",
-   "caption": "Inter Milan have to answer. Not in one minute, but they have to answer.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 1053.82,
+   "end": 1056.33,
+   "text": "Guarneri gets a foot in. Good defending.",
+   "caption": "Guarneri gets a foot in. Good defending.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Guarneri",
+   "team": "INT"
   },
   {
    "id": "l192",
+   "voice": "second",
+   "start": 1056.63,
+   "end": 1059.31,
+   "text": "Look at Celtic now. Everybody wants the ball.",
+   "caption": "Look at Celtic now. Everybody wants the ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l193",
    "voice": "main",
    "start": 1060.84,
    "end": 1063.4,
@@ -2117,7 +2212,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l193",
+   "id": "l194",
    "voice": "main",
    "start": 1063.75,
    "end": 1069.84,
@@ -2126,7 +2221,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l194",
+   "id": "l195",
    "voice": "second",
    "start": 1070.19,
    "end": 1076.02,
@@ -2135,7 +2230,7 @@
    "basis": "opinion"
   },
   {
-   "id": "l195",
+   "id": "l196",
    "voice": "main",
    "start": 1076.37,
    "end": 1086.61,
@@ -2144,7 +2239,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l196",
+   "id": "l197",
    "voice": "main",
    "start": 1086.96,
    "end": 1094.24,
@@ -2153,7 +2248,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l197",
+   "id": "l198",
    "voice": "main",
    "start": 1095.39,
    "end": 1099.16,
@@ -2162,7 +2257,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l198",
+   "id": "l199",
    "voice": "main",
    "start": 1099.51,
    "end": 1102.07,
@@ -2171,7 +2266,7 @@
    "basis": "sourced"
   },
   {
-   "id": "l199",
+   "id": "l200",
    "voice": "second",
    "start": 1102.42,
    "end": 1106.42,
@@ -2180,19 +2275,19 @@
    "basis": "sourced"
   },
   {
-   "id": "l200",
+   "id": "l201",
    "voice": "second",
    "start": 1106.77,
-   "end": 1114.08,
-   "text": "What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.",
-   "caption": "What really happened? The goals, the shots, the bookings and the changes. The passes that join them up, we drew ourselves.",
+   "end": 1112.26,
+   "text": "Every goal, every booking and every change is on record. The play that links them is our own.",
+   "caption": "Every goal, every booking and every change is on record. The play that links them is our own.",
    "basis": "sourced"
   },
   {
-   "id": "l201",
+   "id": "l202",
    "voice": "main",
-   "start": 1114.43,
-   "end": 1118.99,
+   "start": 1112.61,
+   "end": 1117.17,
    "text": "That was one great match. We have plenty more. See you at the next kick-off.",
    "caption": "That was one great match. We have plenty more. See you at the next kick-off.",
    "basis": "opinion"
