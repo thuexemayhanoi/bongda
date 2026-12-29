@@ -130,4 +130,4 @@ Tọa độ sân tính bằng mét: x dọc sân (-52.5 đến 52.5), y ngang s�
 
 ## Thị trấn Offside: series hài hư cấu
 
-`offside/` là series tiếng Anh riêng (100 chủ đề, phép thuật và luật kỳ lạ, phim nào cũng có quả bóng), không phải trận thật. Tài sản đã dựng đủ 2.189 món, đọc `offside/README.md` trước khi dùng. Điểm từng món ở `offside/qa/qa.json`.
+`offside/` là series tiếng Anh riêng (100 chủ đề, phép thuật và luật kỳ lạ, phim nào cũng có quả bóng), không phải trận thật. Tài sản đã dựng đủ 2.189 món, đọc `offside/README.md` trước khi dùng. Làm phim bằng `python3 offside/film/make.py`, cách viết kịch bản ở `offside/film/README.md`, làm hàng loạt bằng workflow "Offside films". 50 Shorts S01 đến S50 đã xong ngày 29/12/2026. Điểm từng món ở `offside/qa/qa.json`.
