@@ -18,12 +18,12 @@ Mỗi thư mục có kịch bản `script.txt`, phụ đề `.srt`, thumbnail `.
 | [S12](S12/) | The Goal Moves When You Look at It 🥅👀 Funny Football Cartoon | 2:31 | funny goal | DON'T LOOK AT THE GOAL |
 | [S13](S13/) | Foul Someone, and You're Best Friends for a Week 🤝😅 Funny Football Cartoon | 2:31 | football foul | FOUL = BEST FRIENDS |
 | [S14](S14/) | Our Referee Is a Goose 🪿🟥 Funny Football Cartoon | 2:32 | football referee | THE REFEREE IS A GOOSE! |
-| [S15](S15/) | The Goal Only Counts If Nobody Celebrates 🤫⚽ Funny Football Cartoon | 2:31 | goal celebration | SHHH... 10 SECONDS |
+| [S15](S15/) | The Goal Only Counts If Nobody Celebrates 🤫⚽ Funny Football Cartoon | 2:31 | funny goal | SHHH... 10 SECONDS |
 | [S16](S16/) | You Must Compliment a Player Before You Tackle Him 💐🦵 Funny Football Cartoon | 2:30 | football tackle | NICE HAIR! BAM! |
 | [S17](S17/) | Every Substitute Comes from the Crowd 🎟️⚽ Funny Football Cartoon | 2:30 | football substitute | SEAT 42, YOU'RE ON! |
 | [S18](S18/) | The Losing Team Gets an Extra Player Every Minute 🏟️ Funny Football Cartoon | 2:31 | football rules funny | 81 VS 11 WHO WINS? |
 | [S19](S19/) | This Half-Time Break Has Lasted 30 Years ⏸️🍊 Funny Football Cartoon | 2:31 | half time | BACK IN 30 YEARS |
-| [S20](S20/) | The Goalkeeper Can Bring One Piece of Furniture 🪑🍞 Funny Football Cartoon | 2:31 | goalkeeper | KEEPER + KITCHEN |
+| [S20](S20/) | The Goalkeeper Can Bring One Piece of Furniture 🪑🍞 Funny Football Cartoon | 2:31 | funny goalkeeper | KEEPER + KITCHEN |
 | [S21](S21/) | This Ball Is Too Polite to Enter the Goal 🎩⚽ Funny Football Cartoon | 2:31 | funny football | MAY I COME IN? |
 | [S22](S22/) | This Ball Only Moves When You Lie 🤥⚽ Funny Football Cartoon | 2:31 | funny lies | LIE TO SHOOT! |
 | [S23](S23/) | This Ball Remembers Everyone Who Kicked It 📋😠 Funny Football Cartoon | 2:32 | angry football | THE BALL HAS A LIST |
@@ -36,7 +36,7 @@ Mỗi thư mục có kịch bản `script.txt`, phụ đề `.srt`, thumbnail `.
 | [S30](S30/) | We Played a Whole Match Without a Ball 👻🍿 Funny Football Cartoon | 2:31 | invisible ball | WHERE IS THE BALL? |
 | [S31](S31/) | The Worst Player Gets the Highest Salary 💰🤦 Funny Football Cartoon | 2:32 | football salary | WORST = RICHEST |
 | [S32](S32/) | Our Coach Taught Us to Aim Away from the Goal 🚩⚽ Funny Football Cartoon | 2:31 | football tactics | AIM AT THE FLAG! |
-| [S33](S33/) | The Worst Goalkeeper Alive Has Never Conceded 🧤😱 Funny Football Cartoon | 2:30 | goalkeeper | 212 MATCHES 0 GOALS |
+| [S33](S33/) | The Worst Goalkeeper Alive Has Never Conceded 🧤😱 Funny Football Cartoon | 2:30 | funny goalkeeper | 212 MATCHES 0 GOALS |
 | [S34](S34/) | We Hired a Thief as Our Goalkeeper 🦹🥅 Funny Football Cartoon | 2:32 | funny thief | HE STOLE THE GOAL! |
 | [S35](S35/) | The Team That Keeps the Ball Loses 🎁😢 Funny Football Cartoon | 2:31 | sad football | PLEASE TAKE IT! |
 | [S36](S36/) | If the Ball Won't Go to the Goal, Move the Goal 🥅🏃 Funny Football Cartoon | 2:30 | moving goal | PUSH THE GOAL! |
@@ -44,13 +44,13 @@ Mỗi thư mục có kịch bản `script.txt`, phụ đề `.srt`, thumbnail `.
 | [S38](S38/) | We Let Them Score 100 Goals First 💯😴 Funny Football Cartoon | 2:31 | football comeback | 0 - 100 IT'S THE PLAN |
 | [S39](S39/) | The Football Took Me to Court ⚖️⚽ Funny Football Cartoon | 2:30 | football court | THE BALL VS PIP |
 | [S40](S40/) | In This World, Footballs Kick People 🙃⚽ Funny Football Cartoon | 2:30 | reverse world | KICK THE HUMAN! |
-| [S41](S41/) | What If Footballs Were Square? 🟦⚽ Funny Football Cartoon | 2:30 | what if football | SQUARE BALL! |
-| [S42](S42/) | What If the Pitch Was Vertical? 🧗⚽ Funny Football Cartoon | 2:31 | what if football | 90° PITCH! |
-| [S43](S43/) | What If Slow Goals Were Worth More? 🐌⚽ Funny Football Cartoon | 2:33 | what if football | 12 YEARS LATER... |
+| [S41](S41/) | What If Footballs Were Square? 🟦⚽ Funny Football Cartoon | 2:30 | square ball | SQUARE BALL! |
+| [S42](S42/) | What If the Pitch Was Vertical? 🧗⚽ Funny Football Cartoon | 2:31 | vertical football | 90° PITCH! |
+| [S43](S43/) | What If Slow Goals Were Worth More? 🐌⚽ Funny Football Cartoon | 2:33 | slow football | 12 YEARS LATER... |
 | [S44](S44/) | Every Fan Has a Controller 🎮⚽ Funny Football Cartoon | 2:31 | controller football | WHO'S CONTROLLING ME? |
 | [S45](S45/) | The Ball Never Stops Talking 🗣️⚽ Funny Football Cartoon | 2:30 | talking ball | BE QUIET, BALL! |
-| [S46](S46/) | What If the Goal Was One Mile Wide? 🥅⚽ Funny Football Cartoon | 2:31 | what if football | ONE MILE WIDE! |
+| [S46](S46/) | What If the Goal Was One Mile Wide? 🥅⚽ Funny Football Cartoon | 2:31 | one mile goal | ONE MILE WIDE! |
 | [S47](S47/) | You Can Throw In ANYTHING 🎹⚽ Funny Football Cartoon | 2:31 | throw in funny | PIANO THROW-IN! |
 | [S48](S48/) | What If Animals Had Their Own World Cup? 🦒⚽ Funny Football Cartoon | 2:31 | animals football | GIRAFFE HEADER! |
-| [S49](S49/) | Your Shirt Number Is Your Age! 👶⚽ Funny Football Cartoon | 2:31 | what if football | GRANDMA, AGE 10! |
-| [S50](S50/) | Everything the TV Man Says Comes True! 📺⚽ Funny Football Cartoon | 2:30 | what if football | HE'S A WALL! |
+| [S49](S49/) | Your Shirt Number Is Your Age! 👶⚽ Funny Football Cartoon | 2:31 | grandma football | GRANDMA, AGE 10! |
+| [S50](S50/) | Everything the TV Man Says Comes True! 📺⚽ Funny Football Cartoon | 2:30 | football sayings | HE'S A WALL! |
