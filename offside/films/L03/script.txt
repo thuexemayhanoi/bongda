@@ -13,8 +13,8 @@ end: So if your dad's got a toolbox that he never opens, (.3) well. I'm not sayi
 # 3 .9
 == The pea
 31 | n32.sit.calm@-24 pip.sit.smile@16 p264@-10,64*4 | My dad's a quiet man. (.3) He's got a bad leg, and he hates football. (.4) And last Tuesday, he turned off the kitchen light with a pea.
-as=40,60,70 | p265@60,84*10 p264@20,64*5^fly=60,86,6,.3^at=.4 | I saw it. (.3) It rolled off his plate. He just flicked his foot. ~c40 It went across the whole room. ~c33 (.3) Click. ~a179 (.4)
-v5 | n32.stand.calm@0 | n32"Goodnight," said my dad. (.4) And he went upstairs. Limping. ~a82
+as=48,70,64 | -pip p265@60,84*10 p264@20,64*5^fly=60,86,6,.3^at=.4 | I saw it. (.3) It rolled off his plate. He just flicked his foot. ~c40 It went across the whole room. ~c33 (.3) Click. ~a179 (.4)
+31 | n32.walk.calm@-20^to=70 pip.sit.jaw@16 | n32"Goodnight," said my dad. (.4) And he went upstairs. Limping. ~a82
 31 | pip.stand.jaw@16 p264@-10,64*4 | I sat there for a while. I tried it myself. ~c33 (.2) I hit the cat. I tried again, and I hit the soup. (.3) I used two hundred and twelve peas. My mum thought that I'd finally started to eat them.
 # 1
 5 | pip.walk.smile@-40^to=0 n32.walk.pain@-64^to=-24 | This is Offside, and football is the law here. There's a goal in every garden. There's a ball in every pram. (.3) And in the middle of all that, there's my dad, who doesn't like it.
@@ -22,7 +22,7 @@ v5 | n32.stand.calm@0 | n32"Goodnight," said my dad. (.4) And he went upstairs. 
 cu=n32 | n32.think.calm@20 | He's got the limp from a long time ago. n32"I fell off a ladder," he says. (.3) Sometimes it was a horse. (.3) Once, at Christmas, it was a very small boat.
 v1 | n32.stand.calm@20 n50.show.joy@-20 | He never comes to my matches. He sends a note. (.3) He came to one, once. (.2) The ball rolled up to him, on the line. And he put both of his hands in his pockets, and he closed his eyes, and he hummed until it went away.
 5 | law"YOU_KICK_IT,/YOU_PAY_FOR_IT":1 n38.point.calm@20 pip.stand.smile@-16 b10@0,46*.9 | You should know one law, before we go on. (.3) You kick it, you pay for it. If you break a window, that's six coins. A greenhouse is forty. (.2) There's a list. It's very long. It used to be shorter.
-v3 | b10@-20,46*.9 pip.shy.fear@0 n32.hold.calm@24 p96@36,64*7 | I've broken nine windows. My dad always pays. (.3) He never shouts. He just looks at the hole, and he looks at the ball, and he says the same thing. n32"Hm. (.3) You're hitting it with your toe."
+36 | b10@-20,46*.9 pip.shy.fear@0 n32.hold.calm@24 p96@36,64*7 | I've broken nine windows. My dad always pays. (.3) He never shouts. He just looks at the hole, and he looks at the ball, and he says the same thing. n32"Hm. (.3) You're hitting it with your toe."
 cu=pip | pip.doubt@0 | Now, how would a man who hates football know that? (.4) I should've asked. (.2) I was nine windows in, and I didn't ask.
 # 3
 == The toolbox
@@ -37,7 +37,7 @@ cu=til | til.think.smug@34 | til"Pip," she said. til"I don't think that your dad
 == The clues
 31 | til.T14.stand.focus@-30 pip.stand.focus@-10 n32.hold.calm@30 p284@-60,56*20 | So we made a board. That's what you do. (.3) We had photos, and red string, and a biscuit. The biscuit wasn't a clue. It was just there.
 31 | n32.stand.calm@20 p263@34,80*8^fly=34,50,4,.5^at=.4 | Clue number one. The cup. (.3) My mum dropped it. My dad didn't even look. He put out his heel, behind him. ~c35 And it sat on his shoe. (.3) It was full. He didn't spill any tea.
-v4 | n32.walk.calm@-50^to=30 p353@-20,46*6^fly=50,60,14,.7^at=.4 p40@52,46*16 | Clue number two. The can. ~a121 He was walking home in the rain. There was a can on the pavement. (.3) He didn't stop. ~c33 It went in the bin. (.2) The bin was across the street. It had a LID.
+5 | n32.walk.calm@-50^to=30 p353@-20,46*6^fly=50,60,14,.7^at=.4 p40@52,46*16 | Clue number two. The can. ~a121 He was walking home in the rain. There was a can on the pavement. (.3) He didn't stop. ~c33 It went in the bin. (.2) The bin was across the street. It had a LID.
 36 | n32.sit.calm@-20 p448@30,50*30 b10@50,46*.9 | Clue number three. The washing. (.3) Our ball got stuck on the roof, and he threw a sock at it. With his foot. From a chair. ~c35 (.2) He was asleep.
 45 | n41.stand.jaw@24 n32.stand.calm@-20 p25@0,60*14 | We asked people. We were very careful about it. (.3) n41"Your dad? Lovely man," said the baker. n41"I dropped a roll once. It never landed." (.3) til"What do you mean, it never landed?" n41"It was just (.2) on the shelf again."
 57 | nan.sit.smile@20 pip.sit.doubt@-20 p32@0,62*7 | We asked Nana Dot. She knows everything. (.3) nan"I couldn't possibly say, dear," she said. nan"I promised your mother." ~c43 (.3) And she winked. (.2) She thinks that nobody can see it when she winks. Her hat moves.
@@ -50,7 +50,7 @@ cu=n54 | n54.fear@30 | n54"I haven't heard anybody say that," she said, n54"for 
 # 12
 == The man with the golden boots
 41 wide | ! c47 n110.kick.shout@-20 b46@-10,48*1^fly=80,96,24,.8^at=.4 | Twenty years ago, there was a player here. (.3) They called him Thunderfoot. Nobody had ever seen a shot like it. ~c33 ~c32 You didn't see the ball go in. You just heard the net say sorry.
-41 | ! n110.up.joy@0 n201.cheer.joy@50 | He scored from the halfway line. He scored from the car park. (.3) He once scored from the bath. The window was open.
+41 | ! n110.up.joy@-10 n201.cheer.joy@56 | He scored from the halfway line. He scored from the car park. (.3) He once scored from the bath. The window was open.
 16 | n201.cheer.joy@0 p429@50,60*24 | They had songs about him. They had a sandwich with his name on it. (.3) Babies were called Thunderfoot. There are three of them in my class. They don't like to talk about it.
 3 | ! n110.kick.focus@-30 b46@-20,48*1^fly=80,60,8,.5^at=.4 n101.lie.pain@66 | Goalkeepers used to phone in sick. (.3) One of them became a priest. ~a30
 88 | til.book.jaw@-4 pip.book.jaw@-24 p266@8,66*16 | til"A hundred goals," said Tilly. til"In one season." (.3) pip"And then what?" (.3) til"And then nothing. It just stops. (.4) There's no goal number a hundred and one."
@@ -70,12 +70,12 @@ cu=n32 | n32.sad@20 | He looked at them for a long time. ~a85 (.4) n32"Well," he
 86 | n32.sit.sad@20 pip.sit.calm@-14 p261@4,46*12 | And he sat down on the floor. Both of his legs worked fine. (.3) n32"It was the last match of the season," he said. n32"I had a hundred goals. And there was one more shot."
 41 | ! c47 n110.kick.shout@-20 b46@-10,48*1.1^fly=60,130,20,1.2^at=.5 | n32"I'd never hit one as hard as that. (.3) It felt wonderful." ~c33 (.4) n32"It went over the goal. It went over the stand. (.3) It kept going."
 87 wide! | c46 n201.run.fear@-40 | ~c32 ~a81 {{CRACK!}}:r (.3) n32"It went into the tower. (.3) And the whole tower went... (.4) a bit to the left." ~a61
-89 | n201.stand.fear@30 n110.shy.fear@-30 | n32"Nobody was hurt. But the shops had moved. The clock was wrong. (.3) The baker's door opened into the butcher's. They had to get married."
+89 | n201.stand.fear@40 n110.shy.fear@-30 | n32"Nobody was hurt. But the shops had moved. The clock was wrong. (.3) The baker's door opened into the butcher's. They had to get married."
 87 | n110.shy.fear@-20 n201.up.angry@30 | n32"Everybody was shouting. They all wanted to know who did it. (.3) And I was standing right there, in the crowd, in gold boots. (.2) So I shouted too." ~c44
 cu=n32 | n32.stand.fear@20 | n32"And you know the law. (.3) You kick it, you pay for it." (.4) n32"Do you know what a TOWER costs?"
-as=0,60,70 | p271@0,46*30 | ~a196 He'd kept the bill. (.3) It was four metres long. (.2) At the bottom, there was a number, and then the number went onto the back.
+87 | ! "ONE_TOWER/9,000,000_COINS".w@0,64*3 | ~a196 He'd kept the bill. (.3) It was four metres long. (.2) At the bottom, there was a number, and then the number went onto the back.
 86 | n32.show.sad@20 pip.sit.jaw@-14 | n32"So I hid the boots. I cut my hair. I got a job. And every month I put an envelope under the mayor's door. (.3) No name." pip"For twenty YEARS?" n32"There's one payment left," he said. n32"It's on Friday."
-v3 | n32.stand.calm@0 p96@20,60*8 | That's why we've never had a holiday. (.3) That's why he cuts his own hair. That's why he's got one coat, (.2) and it's really a curtain. (.4) I thought that he just liked it.
+32 | n32.stand.calm@0 p96@20,60*8 | That's why we've never had a holiday. (.3) That's why he cuts his own hair. That's why he's got one coat, (.2) and it's really a curtain. (.4) I thought that he just liked it.
 86 | pip.think.doubt@-14 n32.sit.calm@20 | pip"And the limp?" (.3) n32"If I walk normally, I kick things," said my dad. n32"I can't help it. I see a stone, and I think, (.2) top corner." (.4)
 cu=n32 | n32.shy.sad@20 | n32"I don't hate football, Pip. (.4) I'm just not safe near it."
 # 1 .9
@@ -86,7 +86,7 @@ cu=n32 | n32.shy.sad@20 | n32"I don't hate football, Pip. (.4) I'm just not safe
 41 wide | n305.stand.fear@0 n84.stand.smug@50 bog.stand.fear@-40 | The Lemon Rovers wanted our stadium. (.3) They'd found an old law. If the tower falls down, the town has to move. (.2) n84"And it's going to fall down," said their coach. n84"Look at it."
 87 wide! | n201.up.fear@-30 n111.point.fear@20 | ~a50 ~a81 And he was right! It was moving! ~a61 n111"It's going! It's leaned too far! It needs a push from the other side!" (.3) n111"But who can push a TOWER?!"
 87 | bog.show.shout@-10 | bog"Everybody LEAN on it!" shouted Coach Boggle. (.2) So we did. The whole town leaned. (.3) And it went faster. ~a81 (.2) We were on the wrong side.
-cu=pip | pip.think.calm@0 | (.4) I know a man.
+cu=pip | ! pip.think.calm@0 | (.4) I know a man.
 # 5
 86 | pip.up.shout@-24 n32.stand.fear@16 p261@-4,66*12 | pip"DAD! You've got to kick it BACK!" n32"I can't. (.3) What if I miss?" pip"What if you miss a TOWER?"
 86 | n32.stand.sad@16 | n32"I've missed before," he said. n32"That's why we've got this one." ~a85
@@ -100,13 +100,13 @@ cu=n32 | n32.smile@-20 | And he smiled. (.4) I'd never seen that one before. Tha
 89 auto! | ! n32.kick.shout@-20 b46@-10,48*1.2^fly=80,140,20,1^at=.3 f1@-20,46 | ~c29 (.3) ~c33 ~c32 {{BOOM!}}:r All the windows shook! My hat came off! I wasn't wearing a hat! It was somebody else's!
 87 auto! | c46 | It went up! It went round the back! It's BENDING! ~a48 It's coming in from the other side! ~a81 {{CRACK!}}:r
 # 9
-87 wide- | n201.cheer.jaw@-20 n111.up.jaw@30 | ~a61 And the tower went... (.5) a bit to the right. (.4) And it stopped. (.3) It was straight. ~a40 (.3) It was STRAIGHT! ~a16 ~a63 {{101!}}:y
-89 | n201.cheer.joy@40 n32.stand.love@-10 pip.cheer.joy@-34 n31.stand.love@-56 f22@0,120 | GOAL NUMBER ONE HUNDRED AND ONE! They carried him round the square! He kept saying sorry to the shops!
-89 | n41.stand.jaw@20 n226.stand.jaw@44 | The baker's door opened into the street again. (.3) n41"But I LIKE the butcher," said the baker. (.2) They've kept the hole. ~c44
+89 wide | n201.up.jaw@40 n32.stand.jaw@-20 pip.up.jaw@-60 | ~a61 And the tower went... (.5) a bit to the right. (.4) And it stopped. (.3) It was straight. ~a40 (.3) It was STRAIGHT! ~a16 ~a63 {{101!}}:y
+89 | ! n201.cheer.joy@50 n32.stand.love@-10 pip.cheer.joy@-34 n31.stand.love@-56 f22@0,120 | GOAL NUMBER ONE HUNDRED AND ONE! They carried him round the square! He kept saying sorry to the shops!
+89 | ! n41.stand.jaw@0 n226.stand.jaw@30 | The baker's door opened into the street again. (.3) n41"But I LIKE the butcher," said the baker. (.2) They've kept the hole. ~c44
 88 | n54.cheer.love@20 p266@-10,66*16 | And Miss Hush got her stamp out. ~a112 She'd left a space in the big book, for twenty years. (.3) Goal one hundred and one. (.2) She'd always thought that he'd be back for it.
 61 | n305.show.calm@20 n32.stand.calm@-14 | The mayor came to see him. n305"There's just one thing," he said. (.3) n305"A lot of people came here to see a LEANING tower. (.3) You've broken it." (.4)
 as=0,60,70 | p271@0,46*30 | ~a196 (.3) You kick it, you pay for it.
 # 10
 19 | n32.stand.smile@20 pip.stand.joy@-16 b10@-4,46*1 | So he doesn't limp any more. (.3) On Sundays, we play in the street. He takes his shoes off, so that it's fair. n32"With the side of your foot," he says. n32"Not the toe."
-v3 | pip.kick.joy@-20 b10@-10,46*1^fly=80,90,30,1^at=.4 n32.stand.jaw@30 | And last night, I got one right. ~c33 I felt it. It was beautiful. It went over the wall, and over the baker's, and it kept going. (.5) ~a81 ~a205
-v3 | pip.shy.fear@-20 n32.stand.smile@10 | And my dad looked at the hole. (.3) And he looked at me. (.4) n32"Right," he said. n32"I'll teach you how to limp."
+19 | pip.kick.joy@-20 b10@-10,46*1^fly=80,90,30,1^at=.4 n32.stand.jaw@30 | And last night, I got one right. ~c33 I felt it. It was beautiful. It went over the wall, and over the baker's, and it kept going. (.5) ~a81 ~a205
+19 | pip.shy.fear@-20 n32.stand.smile@10 | And my dad looked at the hole. (.3) And he looked at me. (.4) n32"Right," he said. n32"I'll teach you how to limp."
