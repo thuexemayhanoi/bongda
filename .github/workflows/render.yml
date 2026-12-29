@@ -12,6 +12,11 @@ on:
       pieces:
         description: Pictures are drawn already, only the sound is new. Number of the run that drew them (at most 7 days old)
         default: ""
+  workflow_call:
+    inputs:
+      year: { type: string, required: true }
+      parts: { type: string, default: "16" }
+      pieces: { type: string, default: "" }
 permissions:
   contents: read
   actions: read

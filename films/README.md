@@ -11,7 +11,7 @@ python3 make.py stills 1                # ảnh để duyệt
 
 Mô tả, thẻ, mốc chương cho YouTube: `python3 scripts/films_seo.py` ghi vào `films/seo/NNN.json`, câu mở đầu và thẻ lấy từ `films/seo.txt`.
 
-Dựng phim trên GitHub: Actions, "Render a match", ô `year` điền **mã phim đầy đủ** (`001-milan-liverpool-2005`).
+Dựng phim trên GitHub: Actions, "Render a match", ô `year` điền **mã phim đầy đủ** (`001-milan-liverpool-2005`). Cả lô: Actions, "Render a batch", ô `keys` điền các mã cách nhau bằng dấu cách, mỗi lúc dựng 2 phim.
 
 ## Viết một phim
 

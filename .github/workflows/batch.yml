@@ -1,0 +1,35 @@
+# Draws many films one after the other, a few at a time, so that the machines are not all taken for a day.  Started by hand only.
+name: Render a batch
+on:
+  workflow_dispatch:
+    inputs:
+      keys:
+        description: Keys of the films with spaces between them (001-milan-liverpool-2005 003-barcelona-liverpool-2019)
+        required: true
+permissions:
+  contents: read
+  actions: read
+run-name: Batch of films
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      keys: ${{ steps.k.outputs.keys }}
+    env:
+      KEYS: ${{ inputs.keys }}
+    steps:
+      - id: k
+        run: |
+          [[ "$KEYS" =~ ^[0-9a-z\ -]+$ ]] || { echo "keys not valid"; exit 1; }
+          echo "keys=$(jq -cn --arg k "$KEYS" '$k | split(" ") | map(select(. != ""))')" >> "$GITHUB_OUTPUT"
+  film:
+    needs: list
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        key: ${{ fromJSON(needs.list.outputs.keys) }}
+    uses: ./.github/workflows/render.yml
+    with:
+      year: ${{ matrix.key }}
+      parts: "8"
