@@ -1,0 +1,50 @@
+id: S16
+title: You Must Compliment a Player Before You Tackle Him 💐🦵 Funny Football Cartoon
+alt: "Nice Hair!" Then He Takes the Ball / Nobody Could Find One Nice Word About Baz
+thumb: NICE HAIR!/BAM!
+hook: SAY SOMETHING/NICE FIRST!
+rule: BE NICE BEFORE YOU TACKLE
+poster: 3 | n58.show.love@-20 n59.hold.cry@18 p144@-2,80*16
+desc: In Offside you have to say something kind to a player before you tackle him, and it must be true. Strikers cry and lose the ball. Only one man can never be stopped, because nobody can think of a single nice thing to say about Baz.
+tags: football tackle, funny defender, compliment funny, football comedy, funny football story, weird football, striker funny
+pin: Say one true nice thing about the last person you argued with. 💐
+---
+# 26
+3 | n59.run.focus@-40^to=8 ball@14,46 n58.stand.love@30 | The striker runs. He's fast. He is nearly at the goal. And the defender steps in front of him and says...
+auto | n58.show.love n59.stand.blank | n58"You have beautiful hair." (.5)
+cu=n59 | n59.hold.blush | n59"Oh. (.3) Really? I washed it."
+auto! | n58.(r_62_hy_10_lL_-10_10_lR_-20_0).grit@24^to=10 n59.(r_-70_hy_16).jaw@0 ball^fly=48,46,6,.5 | {{BAM!}}:r ~c31 And the ball is gone.
+# 1
+v6 | law"SAY_SOMETHING/NICE_FIRST":1 ref.hips.calm@0 | In Offside, football is the law. If you want to tackle somebody, you must first say something nice about him. And it has to be true.
+9 | n58.book.focus@-16 p142@10,76*12 til.fold.doubt@24 | So our defenders don't train with weights. They train with a notebook. n58"Kind eyes. Good knees. Nice to his mum."
+v24 wide | n59.sit.cry@-20 n60.show.love@20 p141@0,50*14 | It's a beautiful game. (.3) It takes a very long time. There are more tissues than shirts. ~a42
+# 13
+v18 | gus.stand.fear@24 n59.kick.focus@-24 ball@-12 | Even Gus has to do it. He's the goalkeeper. He has to be nice before every save.
+cu=gus | gus.hands.fear | gus"I like your shoes, I like your shoes, I like your..." ~c33 (.3) Goal. ~c38
+v35 | n66.show.joy@-20 n84.stand.blush@16 p28@-2,72*12 | It's worse for the other teams. They come here to fight, and they go home with a poem.
+16 | n60.show.love@0 p147@14,84*14 | We have a man in the stands who only does eyes. n60"Like two small lakes!" ~a41
+# 5
+3 | baz.run.smug@-46^to=30 ball@-36,46^roll=40,2.2 n58.stand.jaw@4 | And then there is Baz. Nobody has ever tackled Baz. (.4) Not once. Not in eleven years.
+cu=n58 | n58.think.fear | It's not that he's fast. It's just that when he comes... nobody can think of anything. ~a133
+auto | -ball n58.hands.quiver@-14 baz.hips.smug@18 | n58"You are... (.4) tall?" ref"That's not a compliment. That's a number." ~c50
+9 | bog.up.shout@-24 n115.think.doubt@4 n58.think.doubt@30 "TALL".y@-24,122^at=.3 "BREATHES".c@4,110^at=.5 "HAS_ELBOWS".r@26,122^at=.7 | They have meetings about it. They have a big board. After four hours there are three words on the board.
+v31 | baz.stand.smug@0 p143@18,60*24 p133@-14,86*10 | Baz knows it. He thinks it's because he is perfect. ~c37 He looks in the mirror. baz"What could they even say?"
+# 11
+cu=baz | baz.stand.glance | But at night, when the lights are off, he asks the mirror again. (.5) And the mirror can't think of anything, either.
+# 7
+v1 wide | baz.run.smug@-50^to=20 ball@-38,48^roll=32,2.4 n58.stand.fear@40 pip.stand.fear@30 | Sunday. The last match. And this time, Baz plays for the other team. He comes down the middle. One defender. Two. Three.
+v1 | n58.hands.pain@-22 n115.hands.pain@6 baz.run.smug@30 | n115"Nice... (.3) teeth?" ~c50 ref"He has a tooth missing."
+auto | -n115 -n58 baz.stand.smug@20 pip.stand.quiver@-16 ball@8 | And then there's only Pip. The worst defender in the country. Pip looks at Baz.
+cu=pip+ | pip.stand.calm | He thinks about it for a moment. (.5) And he says it very quietly.
+auto | pip.show.smile | pip"You always wait for me after training. You say that you're tying your shoes. (.4) But you don't have any laces."
+cu=baz+ | baz.stand.jaw | (.9) Baz stops. ~c44
+# 10
+auto | baz.stand.quiver pip.stand.smile | The whole stadium is quiet. The other team shouts at him. Run! Run! (.3) But Baz can't see very well. He has something in his eye.
+as=2,50,76 | baz.show.blush ball@8^roll=-8,1 | baz"Here. (.3) You take it." And he gives him the ball. ~c34
+cu=pip | pip.hands.jaw@-16 | Nobody told Pip what to do next. ~c40
+# 9
+3 | pip.kick.joy@-22 ball@-10^fly=26,68,16,.6^at=.4^trail gus:1.keep.love@28 | So he runs. pip"I like your gloves!" And he scores. {{GOAL!}}:g ~a16
+v3 | baz.walk.calm@6 pip.walk.joy@-14 | After the match, Baz waits at the gate. baz"I'm just tying my shoes." (.4) pip"I know."
+9 | n58.book.joy@0 "WAITS_FOR_YOU".g@0,120*1.2 | And in the notebook, on the page that was empty for eleven years, there's one line now.
+# 1
+5 mid | ger.blush.feet@14*1.6 pip.show.smile@-14 | So think of the last person who made you angry. Now say one nice thing about them. It has to be true. (.6) See? It's hard to tackle them now.

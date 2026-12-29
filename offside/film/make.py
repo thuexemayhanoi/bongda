@@ -164,8 +164,8 @@ def main():
         if what == "seo":
             srt(i), seo(i, P), poster(i)
         if what == "film":
-            run("node", f"{HERE}/shoot.mjs", w, f"{w}/picture.mp4")
             run("python3", f"{HERE}/mix.py", w)
+            run("node", f"{HERE}/shoot.mjs", w, f"{w}/picture.mp4")
             f = os.path.join(ROOT, "out", "offside", i + ".mp4")
             run("ffmpeg", "-y", "-v", "error", "-i", f"{w}/picture.mp4", "-i", f"{w}/sound.wav", "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-metadata", f"title={P['head']['title']}", "-movflags", "+faststart", "-shortest", f)
             r = test(i, f)

@@ -1,0 +1,48 @@
+id: S21
+title: This Ball Is Too Polite to Enter the Goal 🎩⚽ Funny Football Cartoon
+alt: "After You!" "No, After You!" / The Ball Stops at the Line and Knocks
+thumb: MAY I/COME IN?
+hook: THE BALL IS/TOO POLITE!
+rule: THE BALL HAS MANNERS
+poster: 3 | b5@-14,50*3.2 gus.bow.blush@18
+desc: Offside bought a football with very good manners. It stops on the goal line, knocks on the post and waits until somebody invites it in. Unfortunately the goalkeeper is just as polite. After forty minutes of "after you", Tilly finds the answer.
+tags: funny football, polite ball, goalkeeper, football comedy, funny football story, good manners funny, magic football
+pin: Who is the most polite person you know, and have they ever got through a door? 🎩
+---
+# 19
+17 | b5@-6,56*2 n16.bow.calm@24 p32@14,80*8 | This football went to a very expensive school. (.4) It says good morning. It drinks tea. It never bounces on a Sunday. ~a10
+3 | pip.kick.joy@-24 b5@-12,46*1.4^fly=28,46,3,.8^at=.35 gus:1.keep.fear@36 | So Pip shoots. It's a wonderful shot. It goes past three men, past the goalkeeper... (.3)
+as=26,50,60! | b5@22,46*1.7 | and it stops. (.4) One centimetre before the line. ~c40
+cu=b5 | b5@22 | It knocks on the post. ~a9 (.7) b5"I beg your pardon. (.2) May I come in?"
+# 1
+v6 | law"THE_BALL/HAS_MANNERS":1 pip.hands.blank@-18 b5@10,46*1.8 | This is Offside, and football is the law. Our old ball got lost. The new one was in the window of a hat shop. It was on sale. Now we know why.
+11 | n15.book.calm@-18 b5@16,48*1.8 p35@4,84*12 | It had a teacher for good manners. It got the best marks in its class. n15"Never enter a room, or a net, without an invitation."
+3 | n104.kick.angry@-24 b5@-12,46*1.4 | It's very hard to play with. You can't just kick it. b5"I don't believe that we have been introduced."
+auto | n104.bow.blush p34@4,76*10^pop b5@-4,46*1.4 | You have to give it your card. ~a196 And then it gives you its card. By then, you've lost your place in the team.
+# 26
+9 | bog.point.shout@-20 b5@10,48*1.7 | bog"When you see a goal, GO IN!" b5"That's how burglars talk, sir." ~c40
+v14 | b5@0,46*1.4^roll=30,2 baz.stand.blank@-24 | It holds the door for the other team. It says sorry to the grass. When it hits somebody, it sends flowers. ~a41
+# 13
+3 | b5@6,46*1.7 gus.keep.fear@30 | But all it needs is an invitation, right? One little word from the goalkeeper. (.3) And our goalkeeper is Gus.
+cu=gus | gus.shy.blush | And there's one thing you should know about Gus. (.4) His mother raised him very well.
+as=16,48,70 | gus.bow.smile@30 b5@6,46*1.7 | gus"Oh! Please. (.2) After you." b5"No, no. (.2) After YOU."
+auto | gus.show.smile b5@6 | gus"I couldn't possibly." b5"But you were here first." gus"But you've come such a long way!" ~a10
+# 27
+16 | n57.scared.pain@-14 n80.sit.sleepy@16 "5_MINUTES".y@-26,122^at=.1 "40_MINUTES".r@22,122^at=.6 | Five minutes. ~a132 Ten minutes. ~a132 Twenty minutes. Forty thousand people watch a goalkeeper and a ball, bowing.
+v19 | n77.hold.calm@-14 n16.hold.calm@14 | Somebody in row nine says that it's the best match of the season. (.3) It's the butler.
+3 | baz.up.shout@-26 gus.bow.smile@30 b5@8,46*1.7 | baz"JUST COME IN!" b5"I'm afraid that you don't live here, sir." ~c37
+v2 | ref.sit.sleepy@-20 gus.bow.dizzy@28 b5@6,46*1.7 | Gus's back hurts. ~a138 The referee has sent out for sandwiches. (.4) gus"After you." b5"After you." gus"After... you."
+# 3
+81 | til.think.focus@-14 | Tilly sits on the grass and she thinks. You can't push it. You can't trick it. You can't shout at it. ~c43 So, what does a polite guest need?
+cu=til+ | til.up.joy f9@-14,104 | It's not a word that it's waiting for. (.5) til"I've got it. Give me two minutes!" ~a136
+# 10
+3 | til.run.joy@-44^to=2 p29@22,46*9^drop^at=.6 gus.stand.blank@38 b5@14,48*1.5 | She runs home. She comes back with something under her arm. And she puts it down, right on the line. ~c43
+as=20,46,44 | p29@20,45*11 b5@14,54*1.5 -til | It's a doormat. (.4) It says... wipe, and bow.
+cu=b5 | b5@20 | The ball looks at the mat. (.4) It looks at the mat for a long time. b5"Oh! (.3) How very kind."
+as=22,46,56 | b5@20,54*1.6^shake p29@20,45*11 | It wipes its feet. ~a183 (.3) The left side. ~a183 (.3) The right side. ~a183 (.4) And then...
+# 9
+3 auto! | b5@20,48*1.6^roll=44,1.2 gus.cheer.joy@4 pip.cheer.joy@-24 f22@30,96 | it goes in! {{GOAL!}}:g ~a16 It goes in! Forty-one minutes! One-nil!
+44 | pip.up.joy@-20 b5@4,96*1.5 gus.up.joy@24 | It's the slowest goal in the history of football. ~a94 And in the net, it says thank you, and it asks where it can put its hat.
+# 1
+17 | b5@-10,56*1.8 gus.hold.blush@16 p32@4,76*8 | And then, of course, somebody has to leave first. (.3) gus"After you." b5"No, no. After you." ~a134
+5 mid | ger.smile.feet@14*1.6 b5@-14,48*1.8 | So who's the most polite person that you know? And have they ever made it through a door?

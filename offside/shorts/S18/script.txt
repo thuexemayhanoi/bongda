@@ -1,0 +1,51 @@
+id: S18
+title: The Losing Team Gets an Extra Player Every Minute 🏟️ Funny Football Cartoon
+alt: 81 Players Against 11 / The Whole Stadium Is Playing Now
+thumb: 81 VS 11/WHO WINS?
+hook: 81 PLAYERS/AGAINST 11!
+rule: LOSING? ADD ONE PLAYER
+poster: 3 | n61@0,52*.8 pip.w(n:11).stand.jaw@0,44 p148@34,56*24
+desc: In Offside the losing team gets one more player every minute. By minute seventy it is eighty-one against eleven and nobody can lift a leg. The whole crowd has left the stands to play. Only Nana Dot is still watching, and she wants her money back.
+tags: football rules funny, too many players, football crowd, football comedy, funny football story, weird football, stickman football
+pin: Which position would you play as number 82? 🏟️
+---
+# 4
+v9 | n61@0,54*.8 pip.scared.jaw@-20,44 | This is a football team. (.3) All of it. Eighty-one players. ~a43
+cu=pip | pip.stand.blank | They were eleven when the match started. ~c40 That was an hour ago.
+# 1
+5 | law"LOSING?/ONE_MORE_PLAYER":1 bog.show.calm@-18 ref.hips.calm@18 | This is Offside, and football is the law. If your team is losing, you get one more player. Every minute, until you score.
+v6 | bog.up.smile@-20 til.fold.doubt@18 "FAIR?".y@18,112^pop^at=.6 | It sounds fair. Tilly said that it wasn't a good idea. She was number twelve. ~c37
+# 13
+3 wide | n104.kick.joy@-24 ball@-12^fly=34,68,12,.5 gus.keep.jaw@34 | Minute nine. The other team scores. One-nil. (.3)
+3 | pip.stand.sad@-24 baz.stand.sad@-2 til.run.joy@50,46^to=22 | Minute ten. Offside get a twelfth player. Minute eleven, a thirteenth. ~a157 It's quite nice at first.
+auto | n41.run.joy@-60^to=-36 n46.run.joy@60^to=40 | Minute fourteen. The baker comes on. Minute fifteen. The postman. He's in the middle of his round. ~a34
+58 wide | n201.run.joy@-40,54*.7^to=20 n62.up.joy@36 | They open the gates. People buy a ticket, sit down, stand up again, and play. ~a44
+v17 | n80.point.joy@-20 n57.wave.joy@16 p150@16,96*13^pop^at=.4 | The shirts have three numbers now. ~a157 Number one hundred and four is a dentist. She brought her drill.
+# 2
+3 wide | n61:1@-30,58*.55 n61:2@30,58*.55 pip.scared.fear@0,46 | Minute forty. Fifty-one players. It should be easy, right? Fifty-one against eleven!
+as=0,54,70 | pip.scared.pain | But nobody can move. Nobody can fall over, either. There isn't enough room to fall. ~a43
+cu=baz | ! baz.scared.grit@0 | baz"I'm free! Pass! I'm free!" (.3) He is not free. He's standing on two plumbers. ~c40
+3 | n61@0,58*.8 n104.stand.blank@-26,44 n115.stand.blank@26,44 | The other team has only eleven. They can't get through. They can't even see the goal. One of them went in to look, and he didn't come back.
+# 27
+v7 | n61@0,52*.8 "80".y@36,122*1.6 | Minute seventy. Eighty players. Then a dog. ~a161 Somebody checks. The dog has a ticket. ~a157 Eighty-one.
+3 | b23@-10,110*1.8^float=5 n61@0,50*.85 | And the ball? The ball is not on the ground. It hasn't been there since half time. It's swimming on top of the heads, like a singer at a concert. ~a43
+v20 as=0,60,100 | b23@-34,96*1.6^fly=34,96,14,2.2 n61@0,50*.85 | People pass it back with one hand. Some of them take a photo with it. ~a36
+cu=gus | ! gus.keep.fear@0 | And poor Gus stands in his goal. With nineteen other goalkeepers. gus"Mine!" ~c40 n101"Mine!" gus"Mine!"
+# 5
+3 | bog.up.shout@-22 ref.up.dizzy@16 p48@0,50*50^b | Coach Boggle climbs up a ladder. He shouts one word. bog"EVERYBODY! (.3) ONE STEP... FORWARD!"
+3 wide! | n61@0,54*.9^to=20,54,1.2 p122@40,60*30^b | And eighty-one people take one step. ~a50 The whole pitch moves. The grass moves. The goal moves. ~a186
+as=20,60,90! | n61@20,54*.9 ball@20,96^fly=44,72,10,.5 | And the ball falls off the last head... ~c33 and over the line. {{GOAL!}}:g ~a16
+# 9
+v5 wide | n61@0,54*.9^hop=4 f22@0,110 | One-one! Everybody hugs everybody. It takes eleven minutes to find the end of the hug. ~c47
+# 11
+v23 wide | nan.sit.calm@0,56 | And then it's quiet. (.5) Coach Boggle turns around, to wave at the crowd. ~a67
+as=0,60,70 | nan.sit.doubt | There is no crowd. Forty thousand empty seats. (.4) And one old lady, with a sandwich.
+cu=nan | nan.hold.angry | nan"I paid nine pounds for this. (.3) I can only see backs."
+58 | nan.point.angry@-18 n62.hands.fear@16 p149@0,92*14^pop^at=.5 | So she goes to the ticket office, and she wants her money back. The man at the ticket office is not there. ~c40 He's number sixty-six.
+# 24
+94 | ref.book.focus@-14 "81_VS_11".r@12,118 "1_NIL?".w@12,104^at=.5 | The referee has to write down who played. He's on page fourteen. He still needs three people's names, and the dog's.
+# 10
+17 | nan.show.smile@-22 pip.sit.joy@8 til.sit.joy@32,46 | At the end, Nana Dot invites the losers for tea. (.4) nan"How many are you, dears?" ~c44
+v5 wide | n201.wave.joy@0,54*.85 nan.stand.jaw@36,46^f | She had to buy another teapot. ~a134
+# 1
+5 mid | ger.smile.feet@14*1.6 pip.wave.smile@-14 | So, we still need number eighty-two. What position do you play? And please don't say goalkeeper.

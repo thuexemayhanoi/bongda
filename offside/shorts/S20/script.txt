@@ -1,0 +1,49 @@
+id: S20
+title: The Goalkeeper Can Bring One Piece of Furniture 🪑🍞 Funny Football Cartoon
+alt: Gus Put a Whole Kitchen in the Goal / The Ball Is in the Oven for 25 Minutes
+thumb: KEEPER +/KITCHEN
+hook: A KITCHEN/IN THE GOAL!
+rule: KEEPERS BRING FURNITURE
+poster: 3 | gus.T10.wave.smile@-16 p155@16,50*46 b24@16,92*1.3
+desc: In Offside every goalkeeper may bring one piece of furniture into the goal. Gus starts with a small stool. Then a wardrobe. Then a whole kitchen with soup on the stove. And in the last minute the ball lands in the oven.
+tags: goalkeeper, funny goalkeeper, goalkeeper save, football comedy, funny football story, kitchen comedy, weird football
+pin: Which piece of furniture would you put in the goal? 🪑
+---
+# 5
+v2 | gus.T10.hold.calm@-16 p155@16,50*40 | It's the cup final. It's the eighty-eighth minute. And the goalkeeper is making soup. ~a46
+cu=gus | gus.T10.wave.smile | gus"One moment, please!" (.3) He puts in some salt.
+# 1
+31 | law"KEEPERS_BRING/FURNITURE":1 gus.hold.quiver@0 | In Offside, football is the law. And our goalkeepers are allowed to bring one piece of furniture. Just one. So that they feel at home.
+3 | gus.sit.smile@8,48 p153@8,46*18^b p122@8,54*46^b | Gus is scared of the ball. He's scared of most things. So the first time, he brought a little stool. ~c43
+cu=gus | gus.sit.fear -p122 | He sat on it. Nine goals went in. (.3) But he said that his back felt great.
+# 26
+60 | n64.show.joy@-22 gus.think.doubt@16 | The next week, he went to the furniture shop. gus"Do you have something... a bit bigger?" n64"How big is your fear, sir?"
+v13 | p154@14,50*62 n65.up.pain@-20 | A wardrobe. ~c31 It's two metres high and it's made of oak. It saves four shots in the first half. Gus isn't even in the goal. He's inside.
+cu=p154 | p154@14 | You can hear him in there. ~a29 gus"Is it over?" (.3)
+v14 | p395@0,50*34 gus.sit.love@0,54 n104.stand.blank@-30 p157@30,50*30 | Then came the sofa. Everything that hits a sofa just stays there. ~a60 The other team wanted to sit down as well.
+v9 | n104.kick.angry@-24 ball@-12^fly=16,66,14,.4^at=.4 p154@18,50*56^b | They complained. But a rule is a rule. One keeper, one piece. ref"It's a piece of furniture. Play on." ~c50
+# 3
+57 | nan.show.smile@-18 gus.stand.cry@18 | And then it's the final. Gus can't sleep. He asks Nana Dot what he should bring. nan"Bring the place where nobody was ever scared, dear."
+cu=gus | gus.think.sparkle | He thinks about it all night. (.4) And he knows exactly where that is.
+# 13
+v2 wide | gus.T10.up.joy@0 p155@20,50*30^drop^at=.3 p156@-20,50*20^drop^at=.5 p395@40,56*22^b p157@-40,52*26 | So this is his goal today. A stove. A table. A fridge. Some curtains. A small cat. ~c43
+cu=ref | ref.book.doubt@30 | ref"That's more than one piece." (.3) gus"It's ONE kitchen."
+auto | ref.stand.sleepy@30 gus.T10.hold.smile | The referee smells the soup. (.6) ~a46 It's ONE kitchen.
+# 2
+31 | baz.w(top:shirt,r,w_n:9).kick.grit@-24 ball@-12^fly=20,80,16,.4^at=.4 gus.T10.cheer.fear@20 | They shoot from everywhere. ~c33 It hits the fridge. ~c32 It hits a pan. ~a130 It's stopped by the curtains!
+31 | gus.T10.hold.focus@8 p115@4,82*16 ball@-40,100^fly=4,88,10,.5^at=.3 | Gus isn't scared any more. He saves one with a frying pan. ~c43 He saves one with a tray. He saves one while he cuts an onion. ~a42
+v2 | gus.T10.kick.joy@-20 ball@-8^fly=40,90,30,.8^at=.3^trail | At the other end, it's one-nil to Offside. They only have to hold on for one more minute.
+# 7
+v2 | n104.kick.shout@-26 ball@-14^fly=18,60,24,.6^at=.4^trail p155@18,50*38 gus.T10.hands.jaw@40 | And then... a shot. It's low. It's hard. It goes past the pan. Past the soup. Past Gus...
+as=18,46,60! | -ball p155@18,50*38 b24@18,60*1.1^at=.4 | and into the oven. ~a62 The door closes. ~c42
+cu=gus | gus.T10.stand.blank | (.4) Is it a goal? The ball's not over the line. It's not under the line, either. It's at a hundred and eighty degrees.
+v2 | ref.stand.doubt@-22 p159@4,80*16^pop p155@20,50*36 gus.T10.shrug.fear@42 | The referee has to look at the ball. But you can't open the oven. gus"Not now! It'll fall in the middle!" He sets the timer. Twenty-five minutes. ~a132
+# 10
+v2 wide | n201.sit.calm@0,54*.8 | So everybody sits down. Both teams. The whole crowd. And they wait. (.4) Somebody finds spoons.
+v17 | n104.hold.joy@-22 gus.T10.show.joy@4 baz.hold.joy@28 p156@4,48*16 | There's soup for everyone. The other team says that it's the best away match they've ever had. ~a46
+v2 auto! | p155@14,50*40 b24@14,96*1.5^pop^at=.4 f27@14,110 gus.T10.cheer.joy@-20 | And then... (.6) ~a45 {{TING!}}:y Golden brown. ~c37
+as=0,60,70 | ref.show.joy@-10 b24@14,78*1.6 | The referee knocks on it. ~a65 He listens. He cuts it down the middle. ref"No goal. (.4) But a very good crust."
+# 9
+44 | gus.T10.cheer.joy@0,56 p90@0,90*18 f22@0,110 | Offside win the cup! ~a16 And Gus put it on the shelf. (.3) Between the salt and the pepper.
+# 1
+31 | ger.smile.feet@16*1.6 gus.T10.wave.smile@-14 | So, one piece of furniture. That's all that you're allowed. What would you put in your goal?

@@ -1,0 +1,50 @@
+id: S17
+title: Every Substitute Comes from the Crowd 🎟️⚽ Funny Football Cartoon
+alt: Seat 42, You're Playing Now! / He Came for a Film and Scored the Winner
+thumb: SEAT 42,/YOU'RE ON!
+hook: SEAT 42,/YOU'RE ON!
+rule: THE CROWD IS THE BENCH
+poster: 16 | n226.hands.jaw@-16 n228.shrug.jaw@18 "SEAT_42".y@0,60*1.2
+desc: In Offside the coach cannot choose his substitutes. A machine pulls a seat number and that person has to play. So on comes a grandmother with her shopping, a man with a hot dog stand, and somebody who only wanted to see a film.
+tags: football substitute, funny football fans, football crowd, football comedy, funny football story, weird football, funny soccer
+pin: What seat number are you, and what position would you play? 🎟️
+---
+# 27
+16 | n226.sit.calm@-14 n229.sit.sleepy@18 "SEAT_42".y@-14,116^pop^at=.5 | This lady is in seat forty-two. She has bought some leeks. She only came here to sit down for a minute.
+auto! | n226.hands.jaw@-14 | ~a158 Seat forty-two! You're playing! {{SEAT 42!}}:r
+# 1
+v6 | law"THE_CROWD_IS/THE_BENCH":1 bog.show.smile@-16 p454@18,50*36 | In Offside, football is the law. And our coach can't choose a substitute. He turns the wheel, and it picks a seat.
+59 | bog.hips.calm@-16 til.shrug.calm@16 | So there is nobody on our bench. We use it for coats. ~c40
+16 wide | n226.stand.jaw@0 c100 | Press the button, and the seat does the rest. ~a115 ~a13
+3 | n226.(r_0_aL_-150_-20_aR_150_20).jaw@0,96^fly=0,50,30,.6 p455@16,46*18 | And there she is. Eighty years old. In the middle of the pitch. With a basket. ~c31
+# 2
+3 | n226.stand.focus@-10 p455@-24,46*18 ball@50,90^fly=-24,54,20,.7^at=.35 | The ball comes down... and lands in her shopping. ~c44 Right between the leeks.
+auto | b84@-24,46*1.8 -ball -p455 n226.walk.calm@-10^to=26 n104.hands.blank@34 | She doesn't notice. She walks home. Through the whole defence. Nobody wants to push a grandmother. ~c40
+cu=n226 | n226.hold.smile | n226"Excuse me, dear. Excuse me." (.3) She's in the penalty box. n226"Is this the bus stop?"
+3 | n226.show.calm@-14 b84@-14,66*1.4 gus:1.keep.doubt@26 p455@-26,46*16 | She puts the ball down, because it's not hers. Behind the line. ~c37 One-one!
+# 13
+v17 | n227.up.joy@-10 p456@20,50*34 "SEAT_17".y@-10,120^pop | ~a158 Seat seventeen! This is the hot dog man. He brings his whole stand with him. ~a159
+3 | n227.walk.joy@-30^to=4 p456@22,50*36 n115.stand.sparkle@42 | He plays in the middle. He's not fast. But he smells wonderful. The other team stops running and starts a queue.
+auto | n115.hold.joy@42 n104.hold.joy@-34 ball@-6,46 | At half time he has sold ninety hot dogs, and he's got the ball. Nobody can remember how.
+v19 | n229.sit.sleepy@0 "SEAT_9".y@0,116^pop | ~a158 Seat nine. (.3) Seat nine is asleep.
+3 | n229.(r_-84_hy_10).sleepy@0,48 n104.stand.doubt@34 | So he sleeps on the pitch. ~a64 He's the best defender that we've had in years. You can't get past him, and you don't want to wake him up.
+# 5
+v1 wide | bog.scared.fear@-24 p454@-4,50*30 pip.stand.quiver@24 | And then it's the last minute. Two-two. Pip gets a cramp. And Coach Boggle turns the wheel for the very last time. ~a158
+16 | n228.hold.joy@-6 p137@10,66*14 p458@-6,98*8 "SEAT_88".y@-6,122^pop^at=.5 | Seat eighty-eight. It's a man with popcorn, and strange glasses, and a ticket. ~a57
+cu=n228 | n228.show.blank | n228"Is this the big screen? (.3) It's very good. It looks so real."
+16 | n228.stand.jaw@0 c100 | He's in the wrong building. The cinema is next door. ~a115
+# 27
+3 | n228.stand.joy@-14 p137@4,66*13 n104.run.angry@50^to=20 | He stands in the middle and he eats his popcorn. n228"Oh! Now they're running AT us! How do they do that?"
+auto | n228.scared.joy n104.kick.grit@16 ball@14^fly=-10,84,16,.4^at=.4 | A ball comes straight at his face. ~c33 And everybody knows what you do, when something flies at you in 3D.
+cu=n228! | n228.(r_-14_aL_-60_-80_aR_60_80).jaw@-14 | He ducks. ~c48 And with his head, by accident... (.4) ~c33
+3 wide | n228.stand.jaw@-14 ball@-14,84^fly=44,70,16,.7^trail gus:1.keep.jaw@40,54 | The ball flies. It goes over one man, over two men, over the hot dogs... (.4)
+# 9
+auto! | f22@20,90 n228.stand.blank@-14 pip.cheer.joy@14 -gus:1 | {{GOAL!}}:g ~a16 Three-two! It's the best header in the history of the town!
+v5 wide | n201.cheer.joy@0,54*.85 n228.hold.jaw@0,46^float=3 f22@0,110 | They lift him up. Four thousand people sing for him. They ask him his name.
+cu=n228 | n228.hold.sparkle@0 | He looks at the lights. He looks at the flags. He has tears in his eyes. (.4)
+auto | n228.show.smile bog.stand.love@-30 | n228"What a beautiful advert. (.6) And when does the film start?" ~c40
+# 10
+211 | n228.sit.joy@-14 bog.sit.joy@14 p137@0,62*12 | So the whole team took him to the cinema. It was a film about football. (.3) He said that it wasn't very realistic.
+v16 | n226.sit.smile@-12 n229.sit.sleepy@18 | And seat forty-two? She got home. She made a soup. ~a46 She found a referee's whistle in it.
+# 1
+5 mid | ger.smile.feet@14*1.6 pip.point.smile@-14 | So tell me your number. Seat what? And if the wheel stops at you... what position do you play?

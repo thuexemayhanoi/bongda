@@ -1,0 +1,52 @@
+id: S15
+title: The Goal Only Counts If Nobody Celebrates 🤫⚽ Funny Football Cartoon
+alt: 40,000 People Hold Their Breath for 10 Seconds / One Hiccup Ruined the Best Goal Ever
+thumb: SHHH.../10 SECONDS
+hook: NOBODY/MAKE A SOUND!
+rule: SILENCE OR NO GOAL
+poster: 16 | pip.(aL_-150_-60_aR_150_60).grit@-18 n57.scared.pain@20 p135@0,50*26
+desc: In Offside a goal only counts if the whole stadium stays silent for ten seconds. Forty thousand people hold their breath and turn purple while Pip bites his own shirt. Nine seconds are over. And then somebody hiccups.
+tags: goal celebration, funny goal, silent stadium, football referee, football comedy, funny football story, weird football
+pin: Could you stay silent for ten seconds after the best goal of your life? 🤫
+---
+# 7 .8
+v10 | pip.kick.grit@-24 ball@-12^fly=30,68,20,.6^at=.3^trail gus:1.keep.jaw@28 | Last minute. The biggest match of the year. Pip shoots, and the ball goes in! (.3)
+16 | n57.scared.pain@-14 n80.scared.pain@16 | And nobody makes a sound. (.8) ~a144
+cu=pip | pip.(aL_-150_-60_aR_150_60).pain@0^shake | Not even Pip. Pip is eating his own shirt. ~a165
+# 5
+3 | law"SILENCE/OR_NO_GOAL":1 ref.up.focus@0 p136@24,50*28 | This is Offside, and football is the law. Our strangest one goes like this. A goal only counts if nobody celebrates.
+as=0,60,70 | p135@20,84*18^pop ref.up.focus | Not a word, for ten seconds. If somebody cheers, there's no goal. If somebody claps, there's no goal. ~c49
+53 | n54.fold.smug@14,54 | The woman from the library wrote it. She came to one match, in 1998, and she had a headache.
+# 13
+v19 | n80.hands.fear@-10 n57.hands.fear@20 p138@4,70*14 | So the people in this town are very good at it. They come with a scarf in the mouth. They bring trumpets with a sock in them.
+17 | nan.hold.calm@-16 p139@8,64*8 n41.hold.calm@24 | They practise at home. They drop a plate, and they whisper. ~a130 They win a car, and they nod.
+v15 | n5.M58.cry@0 | Babies are the big problem. ~a1 Somebody has to hold the door.
+v22 | n97.stand.blank@0,54 f22@0,110 | Last year we won the league. It was so quiet that you could hear the grass. ~a67
+# 5
+3 wide | pip.(aL_-150_-60_aR_150_60).pain@-20 bog.stand.fear@6 gus.stand.fear@30 p135@0,96*22 | But back to Pip. This is his first goal in nine years. The clock starts. One. (.4) ~a132 Two. (.4)
+16 | n57.scared.pain@0 c22 | At three seconds, a man in row nine starts to turn purple. ~c40
+v17 | n57:1.scared.pain@-24 n57:2.scared.pain@4 n57:3.scared.pain@32 | At four, the whole row is purple. From above, it looks like a very long grape.
+28 | n96.hold.pain@-14 n66.hold.pain@16 p28@0,66*12 | The radio is still on. (.7) It's the most exciting silence that they've ever had.
+30 | n31.stand.pain@-20 n32.stand.pain@14 p390@38,50*28 | At home, Pip's mum is biting a cushion. Pip's dad is biting Pip's mum.
+# 27
+3 | pip.hold.quiver@-12 b21@20,46*1.8 | Five. ~a132 Pip looks at the ball. The ball lies in the net. It's holding its breath as well.
+as=6,50,50 | p140@-4,78*5^float=6 pip.(aL_-150_-60_aR_150_60).grit@6 | Six. A fly lands on his nose. (.6)
+cu=pip | pip.(aL_-150_-60_aR_150_60).dizzy p140@4,90*4^float | He doesn't move. It walks to the left. It walks to the right. It cleans its feet. (.4)
+3 | -p140 baz.(aL_-150_-60_aR_150_60).pain@24 bog.stand.cry@-34 pip.stand.pain@-6 | Seven. Baz has put both feet in his mouth. Nobody knows how. ~c40
+v23 | n80.stand.pain@0 "8".y@0,120*2^pop | Eight! A tear runs down the coach's face. You can hear it land. ~c44
+cu=gus | ! gus.stand.quiver@0 "9".r@0,126*2 | Nine! (.5) Only one more. One more second, and it's a goal. It's the best goal in the history of...
+# 23 .01
+3 | ref.stand.blank@0 pip.hands.jaw@-28 | And then... (.4) ~a39 (1)
+cu=ref | ref.scared.jaw | A hiccup. (.8) ~c44
+3 wide | ref.stand.fear@0 pip.stand.blank@-24 bog.stand.blank@26 | Forty thousand people turn their heads. Very slowly. It was the referee.
+# 11
+as=0,50,70 | ref.shrug.blush pip.stand.cry@-24 | ref"I had... (.2) a very big lunch." ~a39
+auto | ref.up.sad p135@20,80*16 pip.sit.cry | And a law is a law. (.4) ~c50 No goal.
+v2 | pip.sit.cry@0 | Pip sits down in the grass. Nine years. Nine seconds. One sandwich. ~a86
+# 10
+v2 | n80.up.shout@22,56 pip.sit.jaw@-14 | And then somebody in row nine shouts. n80"It was still a great goal!" (.3) And he starts to clap. ~c49
+v5 wide | n201.cheer.joy@0,56*.9 pip.stand.jaw@0,44 f22@0,100 | Because if it doesn't count... you're allowed to cheer! ~a16 Forty thousand people! {{GOOOAL!}}:g
+auto | pip.cheer.joy gus.cheer.joy@24 bog.cheer.joy@-24 -n201 | They shout for an hour. They carry him around the pitch. All the old goals that nobody could celebrate, they celebrate them now. ~a16
+v5 | ref.sit.blush@0 p249@14,66*10 | They lost one-nil. It was the best night in the history of the town. And the referee got a new sandwich.
+# 1
+5 mid | ger.smile.feet@14*1.6 pip.hips.smile@-14 | So, could you do it? The best goal of your life... and ten seconds without one sound? (.4) Try it. Start now. (.8)

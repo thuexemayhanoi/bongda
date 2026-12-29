@@ -34,7 +34,7 @@ function frameOf(b, i) { // the part of the set that is seen: [middle x, foot li
   if (b.cam === 'cu') { const o = b.cast.find(q => q.key === (on ? on[0] : men[0]?.key)); if (!o) throw Error(`line ${b.line}: cu of whom?`); const h = tall(o), k = o.type === 'man' || o.type === 'beast'; w = k ? Math.max(30, Math.min(58, h * .74)) : Math.max(24, h * 2.1, wide(o) * 2.6); return [o.at.to ? o.at.to[0] : o.x, k ? o.y + h * .4 : o.y - w * .12, w]; }
   const L = on ? b.cast.filter(o => on.includes(o.key)) : all, [a, z, f, t] = box(L); w = Math.max((z - a) / .86, (t - f) / .5 * .5625, b.cam === 'mid' ? 78 : 40) ; if (b.cam === 'auto' && !on) w *= [1, .94, 1.06, .97][i % 4]; w = Math.min(112.5, w); return [(a + z) / 2, f, w];
 }
-const rect = ([x, f, w, foot]) => { const h = w * H / W; let y = f === null ? 0 : f - h * (foot ? 1 - foot / H : .315); y = cl(y, 0, 200 - h); x = cl(x, -100 + w / 2, 100 - w / 2); return [x - w / 2, y, w, h]; };
+const rect = ([x, f, w, foot]) => { w = Math.min(112.5, w); const h = w * H / W; let y = f === null ? 0 : f - h * (foot ? 1 - foot / H : .315); y = cl(y, 0, 200 - h); x = cl(x, -100 + w / 2, 100 - w / 2); return [x - w / 2, y, w, h]; };
 export class Stage {
   constructor(ctx, film) { this.c = ctx; Object.assign(this, film); }
   beatAt(t) { const B = this.B; let i = B.length - 1; while (i > 0 && B[i].t0 > t) i--; return i; }

@@ -1,0 +1,47 @@
+id: S22
+title: This Ball Only Moves When You Lie 🤥⚽ Funny Football Cartoon
+alt: "I Love Running!" and the Ball Flies 40 Metres / The Bigger the Lie, the Harder the Shot
+thumb: LIE TO/SHOOT!
+hook: LIE, AND/THE BALL FLIES!
+rule: BIG LIE = BIG SHOT
+poster: 3 | pip.show.blush@-20 b25@12,60*3.4 p162@-13,86*5
+desc: Offside found a football that only moves when somebody tells a lie. A small lie gives you a short pass, a big lie goes into the top corner. The whole team starts lying, even the referee. Then in the last minute Pip says four little words.
+tags: funny lies, lie detector, football comedy, funny football story, magic football, football referee, stickman football
+pin: What's the biggest lie you could shoot with? 🤥⚽
+---
+# 13
+3 | pip.kick.grit@-10 b25@4,46*1.5 | Pip kicks the ball. ~c33 It doesn't move. He kicks it again. ~c33 (.3) Nothing. It's like kicking a house. The house says ouch, and it's Pip.
+cu=pip | pip.stand.angry | pip"Fine! I didn't even want to play!" (.4)
+auto! | pip.stand.jaw b25@4^fly=70,96,40,.8^trail | And... ~a48 the ball is gone.
+# 1
+v6 | law"BIG_LIE_=/BIG_SHOT":1 til.show.smug@-18 b25@10,46*1.8 | This is Offside. Football is the law here, and this ball is a little bit special. It only moves when somebody lies. The bigger the lie, the harder the shot. ~a47
+237 | til.book.focus@-20 b25@12,60*2 p13@30,50*12 | Tilly has tested it. til"I like vegetables." Two metres. til"I like all vegetables." Nine metres. til"I've read the whole law book." (.3) ~a205 That was the window.
+# 26
+9 | bog.show.smile@-20 baz.fold.smug@18 | So now the training is different. We don't run any more. bog"Today, gentlemen, we practise our lying. Who wants to start?"
+3 | baz.show.smug@-24 b25@-10,46*1.4^fly=40,56,14,.8^at=.55^trail | baz"I never look in the mirror." ~a48 Sixty metres! Into the car park! It hits three cars and a bus, and one of the cars is his.
+auto | til.shy.smile@-16 b25@-6,46*1.4^fly=14,48,3,.6^at=.6 -baz | A nice short pass is harder. You need a very small one. til"I'm fine." ~c33 Perfect. Right to his feet. ~c40
+v14 | gus.stand.fear@-10 b25@4,46*1.4^fly=-44,60,20,.7^at=.5 | Gus had problems. He can't lie. He gets red. gus"I'm... (.2) not... Gus?" ~a48 (.3) It went backwards.
+# 2
+v1 wide | n104.stand.blank@28 n115.stand.blank@44 pip.show.joy@-30 b25@-20,48*1.2^fly=16,60,12,.6^at=.4 | And on Saturday, nobody can stop us. pip"I love getting up early!" ~a48 Thirty metres. baz"I'm happy when others score!" ~a48 Off the bar! ~a14
+v18 | n57.up.shout@-14 n80.up.shout@16 | The crowd helps as well. n57"I only came for the football!" n80"The pies are great!" ~a48 That one hit the clock.
+22 | n67.show.smile@-10 b25@24,46*1.6^fly=60,110,30,.8^at=.6 | Then a lawyer sits down next to the pitch. (.3) He says good morning. ~a48 They never found that ball again. Last week it was seen over Pickle Town.
+v35 | n66.show.smile@-20 bog.show.blush@16 b25@34,46*1.3^shake p28@0,72*12 | And after every match, there are the interviews. n66"Were you nervous?" bog"No!" ~a205 bog"It was a team effort!" ~a205 bog"I didn't see it!" ~a205
+# 24
+3 | ref.up.angry@12 n104.point.angry@-22 b25@30,46*1.4^fly=56,80,20,.6^at=.7 | Even the referee. ref"I'm completely neutral." ~a48 (.3) And everybody looks at him. ~c44
+cu=ref | ref.stand.blush | ref"The wind. (.3) That was the wind." ~a48
+# 7
+v2 wide | pip.stand.quiver@-10 b25@0,48*1.2 gus:1.keep.focus@40 | And then it's the last minute. Nil-nil. A penalty. (.3) And it's Pip who has to take it.
+cu=pip | pip.think.fear | He needs a lie. A really good one. He looks at the goal. He looks at forty thousand people. ~a113 His head is empty.
+auto | pip.hands.fear bog.up.shout@-34 | bog"Say that you're tall!" baz"Say that you're me!" til"Say anything!"
+cu=pip+ | pip.stand.quiver | But he can't think of anything big. So he says the first little thing that comes to him. (.5) pip"I'm not scared."
+# 23
+as=0,50,60 | pip.stand.blank@-10 b25@0,48*1.4^shake | And the ball begins to shake. ~a50 It shakes like it has never done before.
+auto! | b25@0^fly=0,190,10,.6^trail pip.hands.jaw | And then... ~a48 {{WHOOOSH!}}:r (.6)
+v40 wide | b25@0,30*1.4^fly=0,170,20,1.4 | Straight up! Through the clouds. Past the birds. Past an aeroplane. Nobody has ever told a bigger one. ~a150
+# 10
+v2 | gus.think.blank@-24 pip.stand.blush@0 til.show.smile@26 | Everybody looks up. And then, slowly, everybody looks at Pip. (.5) til"I'm scared, too." gus"Me too." baz"I'm... (.4) Yes. All right. Me too."
+cu=pip | pip.stand.smile | And without a ball, and without a lie, they stand there for a while. It's quite nice. ~a67
+# 9
+v2 wide | b25@20,190*1.4^fly=30,54,1,.7^at=.5 gus:1.keep.jaw@36 pip.hands.jaw@-20 f22@30,90^at=.75 | And then, four minutes later... (.6) ~a48 it comes down again. Right behind the goalkeeper. {{GOAL!}}:g ~a16
+# 1
+5 mid | ger.smug.feet@14*1.6 pip.fold.smug@-14 b25@0,46 | So what's the biggest lie that you could shoot with? Mine is easy. (.3) I've never watched just one more video. ~a48
