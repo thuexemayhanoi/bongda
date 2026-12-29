@@ -6,6 +6,7 @@ import numpy as np
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 sys.path.insert(0, ROOT)
+from engine import films
 
 
 def whole(year):
@@ -121,7 +122,7 @@ def measure(year, film=False):
 
 
 if __name__ == "__main__":
-    ys = [int(a) for a in sys.argv[1:] if a.isdigit()] or [f["year"] for f in json.load(open(f"{ROOT}/data/finals.json"))]
+    ys = [films.parse(a) for a in sys.argv[1:] if a[0].isdigit()] or [f["year"] for f in json.load(open(f"{ROOT}/data/finals.json"))]
     with get_context("fork").Pool(2) as p:
         for y, bad, info in p.imap(whole, ys):
             print(y, "OK  " if not bad else "BAD ", info)

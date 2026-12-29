@@ -4,12 +4,11 @@ import json, math, os
 import numpy as np
 from . import stickball as e
 from . import stadium
+from .films import load, title as TITLE
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-load = lambda n: json.load(open(f"{ROOT}/data/{n}.json", encoding="utf8"))
 FIN = {f["year"]: f for f in load("finals")}
 STAD, LINE = load("stadiums"), load("lineups")
-TITLE = lambda y: f"WORLD CUP {y}  " + ("DECIDING MATCH" if y == 1950 else "FINAL")
 
 
 def fit(c, t, x, y, size, width, col, font="Anton", al=0):
@@ -164,7 +163,7 @@ def law(year, name, out=None):
         c.rectangle(0, e.H - 212, 16, 212)
         c.set_source_rgb(*e.YELLOW)
         c.fill()
-        fit(c, f"THE LAWS  {year}", e.W - 60, e.H - 140, 44, 500, e.YELLOW, "Barlow Condensed", 1)
+        fit(c, f"THE LAWS  {int(year)}", e.W - 60, e.H - 140, 44, 500, e.YELLOW, "Barlow Condensed", 1)
         fit(c, r["title"].upper(), 64, e.H - 112, 84, 1240, e.WHITE)
         fit(c, r["card"], 66, e.H - 40, 46, e.W - 130, (0.86, 0.88, 0.92), "Barlow Condensed")
 

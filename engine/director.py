@@ -14,10 +14,10 @@ import json, math, os, random, re
 import numpy as np
 
 from . import laws, skills as sk
+from .films import load
 from .skills import MOVES, S, ease
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
-load = lambda n: json.load(open(f"{ROOT}/data/{n}.json", encoding="utf8"))
 DT, GX, GY, GH = 0.1, 52.5, 4.4, 3.0  # the goal as it is drawn (stickball.py)
 KICKS = {n for n, m in MOVES.items() if m.out and m.touch and m.touch[0][1] == "R"} | {"header", "throw_in", "gk_throw", "gk_roll", "gk_punt", "diving_header", "slide_finish"}
 TOUCH = {"first_touch", "half_turn", "chest_control", "thigh_control"}

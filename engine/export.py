@@ -100,7 +100,7 @@ def world(year, f=None):
     for i in "AB":
         T["C" + i] = {**dark, "trim": T[i]["sh"] if e.lum(T[i]["sh"]) < 0.93 else (0.75, 0.1, 0.15)}
     out.update(year=year, mode=mode, rain=st.k.get("sky") == "rain", ball=[*e.BALLS[e.BALL], e.BALL], names=list(e.NAMES), kits=[T[k] for k in reel.TEAMS], lamps=lamps,
-               flags=[[*map(float, q[:3]), col(q[3]), float(q[4])] for q in st.flagpoles()], ads=e.ADS, faces=reel.FACES, props=reel.PROPS)
+               flags=[[*map(float, q[:3]), col(q[3]), float(q[4])] for q in st.flagpoles()], ads=e.ADS, faces=reel.FACES, props=reel.PROPS, **{k: f[k] for k in ("agg", "through") if f.get(k)})
     return out, np.concatenate(fans).astype(np.float32) if fans else np.zeros((0, 8), np.float32)
 
 

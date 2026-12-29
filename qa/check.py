@@ -52,7 +52,7 @@ from engine import stadium
 
 ST = json.load(open(f"{ROOT}/data/stadiums.json", encoding="utf8"))
 weak = [f["year"] for f in FIN if not (q := ST.get(str(f["year"]))) or not q["source"].startswith("https://") or not q["opened"] or len(q["say"]) < 2 or f["year"] not in stadium.Y or e.STADIUM is None]
-ok("23 stadiums with a source, a drawing and lines", not weak and len(ST) == len(stadium.Y) == 23, str(weak) if weak else "")
+ok("23 stadiums with a source, a drawing and lines", not weak and len(ST) == sum(isinstance(k, int) for k in stadium.Y) == 23, str(weak) if weak else "")
 
 # scripts never say who the commentator is
 ok("scripts carry no commentator name", not sum(check_script.check(p) for p in glob.glob(f"{ROOT}/demo/*script.json") + glob.glob(f"{ROOT}/matches/*/script.json")))

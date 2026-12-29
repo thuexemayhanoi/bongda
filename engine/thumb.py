@@ -3,19 +3,20 @@ import json, math, os, shutil, subprocess, sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 sys.path.insert(0, ROOT)
-from engine import export, reel
+from engine import export, films, reel
 
 
 def star(r, i):
     "the man named most often in the script, never because of a goal: goals are not counted"
     L = [q["name"] for q in r.m.squad(i)] if hasattr(r.m, "squad") else [q["name"] for q in r.lu[i]["starters"]]
     say = " ".join(l["text"] for l in r.d["lines"] if l["start"] < r.kick)
-    n = max(L[1:], key=lambda q: (say.count(q), -L.index(q)))
+    cap = next((q["name"] for q in r.lu[i]["starters"] if q.get("captain")), None) if isinstance(r.y, films.Film) else None
+    n = max(L[1:], key=lambda q: (say.count(q), q == cap, -L.index(q)))
     return next(q for q in r.lu[i]["starters"] if q["name"] == n)
 
 
 def frames(r):
-    r.lu = sorted(json.load(open(f"{ROOT}/data/lineups.json", encoding="utf8"))[str(r.y)], key=lambda t: t["team"])
+    r.lu = sorted(films.load("lineups")[str(r.y)], key=lambda t: t["team"])
     a, b = star(r, 0), star(r, 1)
     man = lambda team, q, *p, **k: r.figure(team, *p, n=q.get("number"), name=q["name"], cap=q.get("captain", False), **k)
     text = r.d["thumbnail_text"]

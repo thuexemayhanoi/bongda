@@ -1,0 +1,35 @@
+# Phim trận câu lạc bộ và Euro
+
+Mỗi trận một file `films/NNN.txt` (NNN là số thứ tự trong `data/next_matches.xlsx`). Máy đọc file này, dựng kịch bản đủ 17 đến 29 phút vào `matches/<mã phim>/`, rồi mọi lệnh cũ chạy được với số hoặc mã phim.
+
+```bash
+python3 scripts/build_films.py 1        # kịch bản: matches/001-milan-liverpool-2005/
+python3 qa/films_check.py 1             # luật: không lộ kết quả, đúng tỷ số, đủ tên, không trùng câu
+python3 qa/match_check.py 1             # chơi thử cả trận mà không vẽ
+python3 make.py stills 1                # ảnh để duyệt
+```
+
+Dựng phim trên GitHub: Actions, "Render a match", ô `year` điền **mã phim đầy đủ** (`001-milan-liverpool-2005`).
+
+## Viết một phim
+
+Đầu file là dữ kiện, mỗi dòng một mục:
+
+| Dòng | Nghĩa |
+|---|---|
+| `key`, `title`, `thumb`, `comp`, `date`, `time` | Mã phim, tiêu đề, chữ thumbnail, dòng giải đấu trên thẻ, ngày, giờ địa phương |
+| `ground`, `att`, `ref`, `light` | Sân (tên trong `data/grounds.json`), khán giả, trọng tài, `night` hoặc `day` |
+| `winner`, `score`, `home`, `agg`, `through`, `cup` | Đội thắng, tỷ số theo thứ tự bảng chữ cái, đội nhà (`-` là sân trung lập), tỷ số lượt đi, đội đi tiếp, có lễ trao cúp hay không |
+| `kits`, `sources` | `sourced` hoặc `traditional`; nguồn |
+| `ground_line`, `weather`, `mood`, `laws` | Câu về sân, không khí, màu tiếng khán giả, luật được nhắc |
+| `team`, `xi`, `sub`, `card` | Đội, sơ đồ, HLV, màu áo; 11 người từ thủ môn rồi từng hàng phải sang trái (`*` là đội trưởng); thay người; thẻ |
+
+Sau đó là diễn biến có thật: `@54 goal LIV Gerrard (Riise)`, các loại khác: `penalty`, `save`, `chance`, `woodwork`, `clearance`, `disallowed`, `appeal`, `injury`, `collision`, `free kick`, `block`, `story`. Dưới mỗi diễn biến:
+
+- `L` câu dẫn vào, `M` câu chính, `S` câu bàn (đọc chậm hơn).
+- Bàn thắng phải có `H` (cách ghi bàn, để máy dựng đúng) và `T` (kỹ thuật dứt điểm | câu lúc quay chậm).
+- `~ s ...` hoặc `~ m ...` là chuyện bên lề có thật, máy tự xếp vào chỗ trống; `~48 m ...` là đúng phút đó.
+- `: pre`, `: ht`, `: ft`, `: end`, `: last` là trước trận, giờ nghỉ, hết giờ, sau trận, câu cuối.
+- `pen MIL Serginho 27 over | ...` là từng quả luân lưu.
+
+Sự kiện có thật từng cú sút lấy từ biên bản, nằm ở `films/record/NNN.json`. Lời thì tự viết, không chép câu của ai. Câu nối giữa các diễn biến nằm ở `scripts/phrases_b.py`. Cách đọc tên nước ngoài: `films/say.json`, chuỗi trong dấu `/.../` là ký hiệu âm.

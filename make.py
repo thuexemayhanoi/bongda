@@ -9,6 +9,7 @@
   voice 2014         record the commentary and listen back to it                         out/2014/voice/
   sound 2014         commentary, stands, instruments, music                              out/2014/sound.wav
   video 2014         pictures and sound together, only when the owner has said so        out/2014/video.mp4
+  video 1            the same for film 001 of films/ (club and Euro matches): number or whole key
   video 2014 --from 1290 --to 1320      a part of it                                     out/2014/part_1290_1320.mp4
   preview 2014 1290 1312    a 3D page for a phone: turn the camera yourself              out/2014/preview/
 
@@ -212,7 +213,7 @@ def preview(y, a, b, d):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("what", choices="setup check stills thumb srt voice sound video draw join preview".split())
-    p.add_argument("year", type=int, nargs="?")
+    p.add_argument("year", nargs="?", help="2014, or the number or key of a film in films/")
     p.add_argument("rest", type=float, nargs="*")
     p.add_argument("--from", dest="a", type=float)
     p.add_argument("--to", dest="b", type=float)
@@ -222,8 +223,11 @@ if __name__ == "__main__":
         setup()
     if q.what == "check":
         sys.exit(subprocess.run([sys.executable, "qa/check.py"]).returncode)
+    from engine import films
+
+    q.year = films.parse(q.year) if q.year else None
     if not q.year or not os.path.exists(f"matches/{q.year}"):
-        p.error("which match? years: " + " ".join(sorted(f for f in os.listdir("matches") if f.isdigit())))
+        p.error("which match? years: " + " ".join(sorted(f for f in os.listdir("matches") if os.path.isdir(f"matches/{f}"))))
     y, d = q.year, f"out/{q.year}"
     os.makedirs(d, exist_ok=True)
     if q.what == "stills":

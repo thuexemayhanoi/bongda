@@ -269,7 +269,7 @@ class Reel:
             if l["basis"] != "simulated" and s.kick < l["start"] < s.over_:
                 if l.get("law"):
                     want(3, l["start"], min(l["end"], l["start"] + 5.0), cam="card", png=f"law_{l['law']}")
-                elif s.st["name"].split()[0] in l["text"] or re.search(r"\b(crowd|supporters|noise|flags|horns|stand|terraces|roof)\b", l["text"]):
+                elif (s.st.get("word") or s.st["name"].split()[0]) in l["text"] or re.search(r"\b(crowd|supporters|noise|flags|horns|stand|terraces|roof)\b", l["text"]):
                     want(1, l["start"], min(l["end"], l["start"] + 4.0), cam="crowd")
                 elif any(re.search(rf"\b{re.escape(t['coach'].split(' (')[0].split()[-1])}\b", l["text"]) for t in m.teams):
                     i = next(i for i, t in enumerate(m.teams) if re.search(rf"\b{re.escape(t['coach'].split(' (')[0].split()[-1])}\b", l["text"]))
@@ -350,7 +350,7 @@ class Reel:
         "before kick-off, between the periods and after the end"
         m = s.m
         pre = [l for l in L if l["start"] < s.kick - 0.2]
-        meet = next((i for i, l in enumerate(pre) if "meet the teams" in l["text"]), len(pre))
+        meet = next((i for i, l in enumerate(pre) if l.get("shot") == "meet" or "meet the teams" in l["text"]), len(pre))  # films of films/*.txt say with "shot" what a line is about
         want(0, 0, s.kick, cam="walk")
         for i, l in enumerate(pre):
             a = l["start"] - 0.15 if i else 0
@@ -358,17 +358,17 @@ class Reel:
             t = l["text"]
             who = [k for _, k in sorted((x.start(), k) for k in range(22) for x in [re.search(rf"\b{re.escape(m.person(k, 0)[0])}\b", t)] if x)]
             if i < meet:
-                if t.startswith("Welcome") or t == s.st["say"][0]:
+                if l.get("shot") == "ground" or t.startswith("Welcome") or t in s.st["say"][:1]:
                     want(2, a, b, cam="card", png="ground", zoom=0.05)
                 elif i % 3 == 2:
                     want(1, a, b, cam="crowd")
                 else:
                     want(1, a, b, cam="walk", part=i)
-            elif re.search(r"\bcoach(ed)?\b", t):
-                want(2, a, b, cam="coach_face", own=next((j for j, q in enumerate(m.teams) if q["team"] in t), 0))
+            elif l.get("shot") == "coach" or re.search(r"\bcoach(ed)?\b", t):
+                want(2, a, b, cam="coach_face", own=l["own"] if "own" in l else next((j for j, q in enumerate(m.teams) if q["team"] in t), 0))
             elif who and re.match(r"In |Up |Ahead|And ", t):
                 want(2, a, b, cam="row", who=who)
-            elif " are in " in t or "four " in t and "So that" in t or "So that is" in t:
+            elif l.get("shot") == "teams" or " are in " in t or "four " in t and "So that" in t or "So that is" in t:
                 want(2, a, b, cam="card", png="teams")
             elif t.startswith("The referee"):
                 want(2, a, b, cam="toss")
@@ -605,7 +605,10 @@ class Reel:
             t = v - end
             n, num, _ = who(cap)
             p = s.figure(tm(cap), 0, 0, -pi / 2, "lift_cup", 0.5 + (t % 2.6) if t % 5.2 < 2.6 else 0.85 + 0.45 * (0.5 + 0.5 * math.sin(t * 3)), n=num, name=n, cap=True, emo="joy")
-            p["prop"] = "cup"
+            if m.f.get("cup", True):
+                p["prop"] = "cup"
+            else:  # no trophy tonight: he celebrates with the others
+                p = s.figure(tm(cap), 0, 0, -pi / 2, "arms_wide", t % (MOVES["arms_wide"].len + 0.2), n=num, name=n, cap=True, emo="joy")
             L.append(p)
             for j, k in enumerate(rest[:10]):
                 n, num, _ = who(k)

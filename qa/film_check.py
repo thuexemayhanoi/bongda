@@ -54,4 +54,6 @@ def main(y, film, sheet=None):
 
 
 if __name__ == "__main__":
-    sys.exit(not main(int(sys.argv[1]), *sys.argv[2:4]))
+    from engine import films
+
+    sys.exit(not main(films.parse(sys.argv[1]), *sys.argv[2:4]))

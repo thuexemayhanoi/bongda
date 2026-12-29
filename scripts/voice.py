@@ -103,6 +103,9 @@ def main():
         sys.exit("script rejected, nothing was recorded")
     cfg = json.load(open(os.path.join(HERE, "..", "data", "voices.json"), encoding="utf8"))
     S = json.load(open(script, encoding="utf8"))
+    if "film" in S:  # club and Euro films: names from the shoot-out films and their own list
+        for f in ("shootouts/say.json", "films/say.json"):
+            cfg["say"] = cfg["say"] | json.load(open(os.path.join(HERE, "..", f), encoding="utf8"))
     lines, goals = S["lines"], [e["t"] for e in S.get("events", []) if e["type"] == "goal"]
     os.makedirs(out, exist_ok=True)
     log = f"{out}/heard.json"
@@ -116,9 +119,17 @@ def main():
 
             d = os.path.expanduser("~/.cache/kokoro")
             K = Kokoro(f"{d}/kokoro-v1.0.onnx", f"{d}/voices-v1.0.bin")
-        for a, b in cfg.get("say", {}).items():
-            text = re.sub(rf"\b{a}\b", b, text)
-        x, sr = K.create(text, voice=voice, lang=lang, speed=speed)
+        for a, b in sorted(cfg.get("say", {}).items(), key=lambda q: -len(q[0])):
+            if b[0] != "/":
+                text = re.sub(rf"\b{a}\b", b, text)
+        ipa = K.tokenizer.phonemize(text, lang)
+        for a, b in sorted(cfg.get("say", {}).items(), key=lambda q: -len(q[0])):  # /.../ is the sound itself, put where the voice would have said the name its own way
+            if b[0] == "/" and re.search(rf"\b{a}\b", text):
+                raw = re.sub("[ˈˌ]", "", K.tokenizer.phonemize(a, lang)).strip()
+                ipa, n = re.subn("[ˈˌ]?" + "[ˈˌ]?".join("[iɪəɐ]" if j == len(raw) - 1 and c in "iɪəɐ" else re.escape(c) for j, c in enumerate(raw)), b[1:-1], ipa)
+                if not n:
+                    print("SAY", a, "not found in", ipa, flush=True)
+        x, sr = K.create(ipa, voice=voice, speed=speed, is_phonemes=True)
         i = np.where(np.abs(x) > 0.01)[0]
         x = lift(x[max(0, i[0] - sr // 50) : i[-1] + sr // 20], sr, h)
         sf.write(f"{out}/{name}.wav", x, sr)

@@ -32,7 +32,7 @@ TEAM = {}
 
 
 def kit(d):
-    """dict from data/finals.json -> drawing colours. pattern: solid | stripes | checks"""
+    """dict from data/finals.json -> drawing colours. pattern: solid | stripes | checks | hoops | band"""
     sh = rgb(d["shirt"])
     s2 = rgb(d.get("shirt2", "#ffffff"))
     return dict(
@@ -347,7 +347,8 @@ def set_match(f):
     set_teams({**f["kits"][w[a]], "numbers": n}, {**f["kits"][w[b]], "numbers": n}, year=f["year"])
     NAMES = (a.upper(), b.upper())
     BALL = f["ball"]
-    set_stadium(f.get("ground", f["year"]), 0.85 if a.endswith(f["country"]) else 0.15 if b.endswith(f["country"]) else 0.5)
+    g, h = f.get("ground", f["year"]), f["home"] if "home" in f else f["country"]  # a name such as "anfield": a film of films/*.txt
+    set_stadium(f["year"] if isinstance(g, str) else g, 0.5 if not h else 0.85 if a.endswith(h) else 0.15 if b.endswith(h) else 0.5)
     return a, b
 
 
@@ -710,7 +711,13 @@ def shirt_pattern(c, q, uv, m, T):
     n = 3 if T["pat"] == "stripes" else 4
     cell = m * (0.125 if n == 3 else 0.13)
     o = uv["nk"]
-    for i in range(-n, n + 1):
+    if T["pat"] in ("hoops", "band"):  # hoops around the body, or one broad band down the middle
+        g = m * 0.125
+        for h0, h1, t0, t1 in [(-4, 4, (j * 0.95 - 0.3) * g, ((j + 1) * 0.95 - 0.3) * g) for j in (0, 2, 4, 6)] if T["pat"] == "hoops" else [(-0.85, 0.85, -m * 0.3, m)]:
+            for r, (h, t) in enumerate(((h0, t0), (h1, t0), (h1, t1), (h0, t1))):
+                (c.line_to if r else c.move_to)(*(o + ex * k * cell * h + up * t))
+            c.close_path()
+    for i in range(-n, n + 1) if T["pat"] in ("stripes", "checks") else ():
         for j in (range(-3, 10) if T["pat"] == "checks" else (0,)):
             if (i + j) % 2:
                 continue

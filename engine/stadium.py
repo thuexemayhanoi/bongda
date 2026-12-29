@@ -8,6 +8,7 @@ Shapes are drawn from general knowledge of each ground, not to scale. No logos, 
 import math
 import numpy as np
 from . import stickball as e
+from .films import Film, all as films
 
 GREY, PALE, SAND, DARK = (0.66, 0.67, 0.68), (0.88, 0.88, 0.86), (0.86, 0.78, 0.64), (0.3, 0.31, 0.36)
 CLAY, BLUE, RED, ASH = (0.72, 0.33, 0.2), (0.2, 0.42, 0.72), (0.74, 0.27, 0.22), (0.4, 0.37, 0.35)
@@ -42,6 +43,26 @@ Y = {
     2026: dict(shape=(66, 45, 14, True), tiers=[(0, 1, 26, 0.45), (27, 17, 12, 0.66), (38, 28, 22, 0.76)], seat=(0.56, 0.58, 0.62), wall="louvres", fcol=(0.7, 0.72, 0.75), land=CITY, trees=90, water=True, city=150, cityh=120, cityfar=True, az=-66),
 }
 Y[1986] = {**Y[1970], "seat": (0.68, 0.7, 0.76), "city": 230, "pitch_shadow": True, "az": -58}
+# grounds of the club and Euro films (films/*.txt); facts in data/grounds.json
+STANDS4 = ("far", "near", "left", "right")
+Y.update(
+    ataturk=dict(shape=(104, 57, 56, True), tiers=[(0, 1, 26, 0.42), (28, 14, 20, 0.56)], seat=(0.55, 0.58, 0.64), wall="ribs", fcol=(0.84, 0.85, 0.86), track=RED, roof=dict(sides=("near", "far"), cover=0.9, z=40, top=(0.86, 0.88, 0.9), under=(0.5, 0.52, 0.58)), land=DRY, trees=60, hills=(90, (0.5, 0.52, 0.4)), city=30, cityh=26, cityfar=True, az=-64),
+    campnou=dict(shape=(72, 52, 50, True), tiers=[(0, 0.5, 26, 0.36), (27, 11, 22, 0.55), (49, 25, 22, 0.72)], seat=(0.34, 0.36, 0.62), wall="ribs", fcol=(0.8, 0.77, 0.7), roof=dict(sides=("near",), cover=0.75, z=50, top=(0.82, 0.83, 0.85), under=(0.44, 0.46, 0.52)), land=CITY, trees=90, city=230, cityh=24, hills=(240, (0.36, 0.48, 0.4)), az=62),
+    anfield=dict(shape=(60, 41, 5, False), tiers=[(0, 1, 38, 0.5)], ends=[(0, 1, 34, 0.5)], seat=(0.74, 0.2, 0.2), wall="plain", fcol=(0.62, 0.3, 0.25), roof=dict(sides=STANDS4, cover=0.86, z=27, top=(0.46, 0.48, 0.52), under=(0.34, 0.35, 0.4)), land=CITY, trees=70, city=260, cityh=11, az=-58),
+    luzhniki=dict(shape=TRACK, tiers=[(0, 1, 46, 0.46)], seat=(0.78, 0.62, 0.2), wall="columns", fcol=(0.93, 0.86, 0.7), track=RED, roof=dict(sides=ALL, cover=0.95, z=40, top=(0.76, 0.78, 0.82), under=(0.42, 0.42, 0.48)), land=PARK, trees=280, water=True, city=120, cityh=44, cityfar=True, sky="rain", az=-64),
+    parcdesprinces=dict(shape=(62, 43, 20, True), tiers=[(0, 1, 18, 0.5), (18, 11, 20, 0.66)], seat=(0.24, 0.27, 0.42), wall="ribs", fcol=(0.74, 0.74, 0.73), roof=dict(sides=ALL, cover=0.92, z=30, top=(0.78, 0.78, 0.77), under=(0.5, 0.5, 0.52)), land=CITY, trees=110, city=230, cityh=22, az=-66),
+    berlin={**Y[2006]},
+    etihad=dict(shape=(62, 43, 22, True), tiers=[(0, 1, 22, 0.44), (23, 13, 20, 0.6)], seat=(0.45, 0.66, 0.86), wall="glass", fcol=(0.72, 0.78, 0.84), roof=dict(style="membrane", sides=ALL, cover=0.95, z=33, top=(0.86, 0.89, 0.92), under=(0.56, 0.6, 0.68)), land=CITY, trees=120, city=190, cityh=16, pylons=True, az=-62),
+    olimpico={**Y[1990]},
+    oldtrafford=dict(shape=(61, 42, 8, True), tiers=[(0, 1, 26, 0.46), (27, 15, 22, 0.62)], seat=(0.76, 0.18, 0.2), wall="glass", fcol=(0.66, 0.68, 0.72), roof=dict(sides=ALL, cover=0.94, z=33, top=(0.9, 0.91, 0.93), under=(0.48, 0.5, 0.56)), land=CITY, trees=70, city=200, cityh=14, water=True, az=-60),
+    dellealpi=dict(shape=(104, 58, 57, True), tiers=[(0, 1, 18, 0.42), (20, 10, 16, 0.54), (37, 20, 14, 0.62)], seat=(0.5, 0.6, 0.72), wall="grid", fcol=(0.8, 0.8, 0.78), track=RED, roof=dict(style="membrane", sides=ALL, cover=0.7, z=36, top=(0.9, 0.91, 0.93), under=(0.64, 0.67, 0.72)), land=PARK, trees=120, hills=(620, (0.46, 0.5, 0.62)), snow=True, city=80, cityh=26, az=-68),
+    cruyffarena=dict(shape=(62, 43, 26, True), tiers=[(0, 1, 22, 0.44), (23, 13, 22, 0.62)], seat=(0.76, 0.2, 0.22), wall="grid", fcol=(0.72, 0.74, 0.77), roof=dict(sides=ALL, cover=1.0, z=36, top=(0.8, 0.83, 0.87), under=(0.4, 0.42, 0.48)), land=CITY, trees=140, city=150, cityh=34, water=True, az=-62),
+    bernabeu=dict(shape=(62, 43, 10, True), tiers=[(0, 1, 16, 0.5), (15, 12, 14, 0.68), (28, 25, 16, 0.8)], seat=(0.32, 0.4, 0.64), wall="louvres", fcol=(0.8, 0.82, 0.85), roof=dict(sides=ALL, cover=0.8, z=46, top=(0.86, 0.88, 0.91), under=(0.42, 0.45, 0.52)), land=CITY, trees=60, city=220, cityh=36, az=62),
+    sansiro=dict(shape=(63, 44, 9, True), tiers=[(0, 1, 18, 0.46), (18, 11, 20, 0.64), (38, 27, 18, 0.8)], seat=(0.5, 0.52, 0.6), wall="ribs", fcol=(0.8, 0.78, 0.74), roof=dict(sides=ALL, cover=0.82, z=54, top=(0.72, 0.26, 0.24), under=(0.46, 0.4, 0.42)), land=CITY, trees=80, city=190, cityh=26, mark=[("clock", -96, 78), ("clock", 96, 78)], az=-64),
+    jamor=dict(shape=(100, 54, 54, True), tiers=[(0, 1, 36, 0.4)], seat=(0.86, 0.82, 0.72), wall="columns", fcol=(0.92, 0.89, 0.8), track=ASH, land=PARK, trees=420, hills=(120, (0.36, 0.5, 0.34)), az=-66),
+    puskas=dict(shape=(64, 45, 34, True), tiers=[(0, 1, 24, 0.44), (25, 13, 10, 0.6), (36, 21, 20, 0.7)], seat=(0.38, 0.46, 0.44), wall="ribs", fcol=(0.74, 0.75, 0.76), roof=dict(sides=ALL, cover=0.82, z=46, top=(0.84, 0.85, 0.87), under=(0.5, 0.52, 0.56)), land=CITY, trees=140, city=210, cityh=18, az=-64),
+    luz=dict(shape=(62, 43, 24, True), tiers=[(0, 1, 22, 0.44), (22, 12, 12, 0.6), (34, 21, 20, 0.7)], seat=(0.78, 0.2, 0.2), wall="glass", fcol=(0.84, 0.85, 0.87), roof=dict(style="membrane", sides=ALL, cover=0.86, z=42, top=(0.88, 0.9, 0.93), under=(0.6, 0.63, 0.7)), land=CITY, trees=90, city=200, cityh=26, az=-62),
+)
 ROW, SEAT = 0.95, 0.74
 
 
@@ -51,7 +72,7 @@ def mix(a, b, k):
 
 class Stadium:
     def __init__(s, year, share=0.5):
-        s.y, s.k = year, Y[year]
+        s.y, s.k = year, Y[films()[str(year)]["match"]["ground"] if isinstance(year, Film) else year]
         s.cut = s.k["shape"][0] * 0.72 * (1 if share < 0.4 else -1 if share > 0.6 else 0)  # side A's supporters sit right of this x
         s.r = np.random.default_rng(year)
         a, b, r, closed = s.k["shape"]

@@ -126,9 +126,10 @@ def gate(year, out=None, r=None):
 
 if __name__ == "__main__":
     sys.path[:0] = [ROOT, HERE]
-    from engine import reel
+    from engine import films, reel
 
     if len(sys.argv) > 1:
-        sys.exit(not gate(int(sys.argv[1]), sys.argv[2] if len(sys.argv) > 2 else None, reel.Reel(int(sys.argv[1]))))
-    ys = sorted(int(os.path.basename(p)) for p in glob.glob(f"{ROOT}/matches/[12]*"))
+        y = films.parse(sys.argv[1])
+        sys.exit(not gate(y, sys.argv[2] if len(sys.argv) > 2 else None, reel.Reel(y)))
+    ys = sorted(int(os.path.basename(p)) for p in glob.glob(f"{ROOT}/matches/[12]*") if os.path.basename(p).isdigit())
     sys.exit(not all([gate(y) for y in ys]))
