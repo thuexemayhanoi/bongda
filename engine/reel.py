@@ -622,7 +622,14 @@ class Reel:
     def clock(s, t):
         for p in s.m.per:
             if p["start"] - 0.5 <= t <= p["end"] + 0.5:
-                x = max(0, t - p["start"]) * 6 + p["clock_from"] * 60
+                x, left = p["clock_from"] * 60, max(0, t - p["start"])
+                for a, b, r in sorted(p.get("warp", [])):  # minutes that last longer than ten seconds of film
+                    d = max(0, a * 60 - x) / 6
+                    u = min(left, d)
+                    x, left = x + u * 6, left - u
+                    u = min(left, (b * 60 - x) * r / 60)
+                    x, left = x + u * 60 / r, left - u
+                x += left * 6
                 return f"{int(x // 60):02d}:{int(x % 60):02d}"
         p = [p for p in s.m.per if p["end"] < t]
         return f"{p[-1]['clock_to'] if p else 0:02d}:00"

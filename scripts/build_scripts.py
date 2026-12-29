@@ -117,13 +117,20 @@ class Match:
             if mk.get(star) in b["D"] + b["M"]: od = mk[star]
         O = s.t[1 - s.poss]["team"]; return dict(T=s.t[s.poss]["team"], O=O, OA=ADJ[O], gk=a["gk"], d=d, d2=d2, m=m, m2=m2, f=f, f2=f2, od=od, om=r.choice([p for p in b["M"] if p != od] or b["M"]), of=r.choice(b["F"]), ref=s.ref, stad=cap(s.stad), coT=s.coach(s.poss), coO=s.coach(1 - s.poss), **{"n" + k: (f", number {num(n)}," if (n := s.num.get((s.t[s.poss]["code"], v))) else ",") for k, v in dict(d=d, d2=d2, m=m, f=f, f2=f2).items()})
     def coach(s, i): return s.t[i]["coach"].split(" (")[0].split(" / ")[0]
+    def eff(s, c): return s.score[c]  # the score that matters: films of two-legged ties add the first match
+    warp = ()  # (period 1 to 4, from minute, to minute, seconds of film for a minute instead of 10)
+
+    def sec(s, per, first, m):
+        "seconds of film from the start of a period to minute m"
+        return (m - first) * 10 + sum((min(m, b) - max(a, first)) * (r - 10) for p, a, b, r in s.warp if p == per and m > a)
+
     def cond(s, tag, sl, minute):
         """Does the state of the match allow this line? The tags are explained in phrases.py."""
-        a, b = s.t[s.poss]["code"], s.t[1 - s.poss]["code"]; x, z = s.score[a], s.score[b]; goals = [e for e in s.events if e["type"] == "goal"]
+        a, b = s.t[s.poss]["code"], s.t[1 - s.poss]["code"]; x, z = s.eff(a), s.eff(b); goals = [e for e in s.events if e["type"] == "goal"]
         done = {e["player"] for e in goals if not e["own_goal"]}; on = {p["name"] for t in s.t for p in t["starters"]}
-        return {"nil": not goals, "level": x == z, "lead": x != z, "one": abs(x - z) == 1, "two+": abs(x - z) > 1, "fresh": bool(goals) and s.now - goals[-1]["t"] < 80,
+        return {"nil": not goals, "level": x == z, "lead": x != z, "one": 0 < abs(x - z) <= 1, "two+": abs(x - z) > 1, "fresh": bool(goals) and s.now - goals[-1]["t"] < 80,
                 "early": minute <= 30, "on": minute > 20, "mid": 20 < minute <= 70, "late": minute > 70, "open": minute < 60 or (x >= z and minute < 90),
-                "T_ok": x >= z, "O_ok": z >= x, "T_up": x > z, "O_up": z > x, "T_dn": x < z, "O_dn": z < x, "T_clean": not z, "O_clean": not x,
+                "T_ok": x >= z, "O_ok": z >= x, "T_up": x > z, "O_up": z > x, "T_dn": x < z, "O_dn": z < x, "T_clean": not s.score[b], "O_clean": not s.score[a],
                 "f_dry": sl["f"] not in done, "f2_dry": sl["f2"] not in done, "f_scored": sl["f"] in done, "f2_scored": sl["f2"] in done, "f_long": sl["f"] in on and minute >= 25,
                 "break": s.phase == "first" and minute < 45, "leather": s.m["ball"] == "leather", "nosub": s.y < 1970, "busy": len(s.cards) >= 5, "not50": s.y != 1950, "pens": s.y >= 1982}[tag]
     def pick(s, bank, sl, minute):
@@ -140,7 +147,7 @@ class Match:
 
     def linking(s, minute, room):
         """One spell of ordinary play that fits in `room` seconds, or nothing."""
-        sl = s.slots(max(1, minute)); r = s.rng; a, b = s.t[0]["code"], s.t[1]["code"]; lead = s.score[a] - s.score[b]
+        sl = s.slots(max(1, minute)); r = s.rng; a, b = s.t[0]["code"], s.t[1]["code"]; lead = s.eff(a) - s.eff(b)
         sl["L"], sl["B"] = (s.name[a], s.name[b]) if lead > 0 else (s.name[b], s.name[a]); sl["LA"] = ADJ[sl["L"]]
         kinds = [["S", "M", "E", "R"], ["S", "E", "R"], ["M", "E", "R"], ["R"], ["S", "M", "E"], ["R", "S", "E"], ["R"]]; r.shuffle(kinds)
         for ks in kinds:
@@ -160,8 +167,8 @@ class Match:
 
     # --- one period of play
     def play(s, label, first, last, blocks):
-        s.phase = label.split()[0]; t0 = s.now + .6; s.now = t0 + .2; end = t0 + (last - first) * 10; clock = lambda m: t0 + (m - first) * 10
-        s.periods.append(dict(name=label, start=round(t0, 2), end=round(end, 2), clock_from=first, clock_to=last))
+        s.phase = label.split()[0]; t0 = s.now + .6; s.now = t0 + .2; per = len(s.periods) + 1; clock = lambda m: t0 + s.sec(per, first, m); end = clock(last)
+        s.periods.append(dict(name=label, start=round(t0, 2), end=round(end, 2), clock_from=first, clock_to=last, **({"warp": w} if (w := [q[1:] for q in s.warp if q[0] == per]) else {})))
         q = sorted(blocks, key=lambda b: (b["m"], b["pri"])); later = []
         while q or later:
             nxt = next((b for b in q if b["pri"] == 1), None); goal_at = clock(nxt["m"]) - s.length(nxt["lead"]) - .3 if nxt else end + 60
@@ -196,7 +203,7 @@ class Match:
         while True:
             pause = s.rng.uniform(1.0, 2.8); room = until - s.now - pause
             if room < 5: return
-            o = s.linking(first + (s.now - t0) / 10, room)
+            o = s.linking(next((m for m in range(first, first + 70) if t0 + s.sec(len(s.periods), first, m + 1) > s.now), first) if s.warp else first + (s.now - t0) / 10, room)
             if not o: return
             s.now += pause; s.block(o, .3)
 

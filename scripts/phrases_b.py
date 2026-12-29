@@ -134,7 +134,7 @@ You can see {od} counting heads. He wants to know who is behind him.
 Every time {f2} gets it, {od} takes one step back. That is one step too many.
 O_ok| {O} are defending in one half of the pitch, and they look comfortable there.
 {T} want the wide areas. That is where the room is.
-If I am {om}, I do not let {m} face the goal. Not once.
+Whatever {om} does, he must not let {m} face the goal. Not once.
 {gk} has a good voice. You can hear him from up here.
 {d} has started passing it forward. That is confidence.
 It is the second ball that matters. The first one is only noise.
@@ -219,26 +219,28 @@ CTX = {
 }
 
 LEAD = {
-"head_corner": ["The ball swings in, {p} heads it!", "It is delivered into the area, and {p} gets his head to it!", "Everybody is up, and {p} heads it!", "A set piece, and {p} rises, the header!"],
+"head_corner": ["Everybody goes for it, and {p} gets it! The header!", "In it comes, over the first man, {p} heads it!", "The ball swings in, {p} heads it!", "It is delivered into the area, and {p} gets his head to it!", "Everybody is up, and {p} heads it!", "A set piece, and {p} rises, the header!"],
 "head_from": ["{a} crosses, {p} heads it!", "A cross from {a}, and {p} is up for the header!", "{a} whips the cross over, {p}, with his head!", "{a} picks him out with the cross! {p}, the header!"],
 "head": ["{p} gets his head to it!", "It hangs in the air, and {p} heads it!", "{p}, up well, the header!"],
 "through": ["{a} slips it through, {p} is in!", "What a pass by {a}! {p} is through!", "{a} opens them up with one ball, and {p} shoots!", "{a} finds the gap, {p} is running through!"],
-"set": ["The first ball is cleared, and it falls to {p}!", "They cannot clear their lines! {p} hits it!", "It drops for {p}, {loc}!", "From the set piece it comes to {p}. He shoots!"],
+"set": ["{O} only half clear it, and {p} is waiting! He shoots!", "It bounces around, and {p} gets to it first!", "The first ball is cleared, and it falls to {p}!", "They cannot clear their lines! {p} hits it!", "It drops for {p}, {loc}!", "From the set piece it comes to {p}. He shoots!"],
 "far_from": ["{a} to {p}, {loc}. He has a go!", "{a} lays it off, and {p} tries one {loc}!", "{p} takes it from {a}, looks up, and shoots {loc}!", "{a} gives it to {p}. {cap_foot}, {loc}!"],
-"far": ["{p} tries his luck {loc}!", "{p}, {loc}. Why not?", "Nobody closes him down, so {p} shoots {loc}!", "{p} hits one with his {foot}, {loc}!"],
+"far": ["{p} has seen {gk} off his line, or he thinks he has. He shoots {loc}!", "{T} have run out of ideas, so {p} shoots {loc}!", "{p} opens up his shoulders, {loc}!", "{p} tries his luck {loc}!", "{p}, {loc}. Why not?", "Nobody closes him down, so {p} shoots {loc}!", "{p} hits one with his {foot}, {loc}!"],
 "near_from": ["{a} finds {p}, {loc}!", "{a} to {p}, {loc}! He shoots!", "Good work by {a}, and {p} has a sight of goal, {loc}!", "{a} squares it to {p}. {cap_foot}!", "{a} picks out {p}, {loc}. The shot!"],
-"near": ["{p}, {loc}! He shoots!", "It breaks to {p}, {loc}!", "{p} makes a yard for himself, {loc}!", "{p} with his {foot}, {loc}!"],
+"near": ["{p} has a yard, {loc}, and he shoots!", "It falls kindly for {p}, {loc}!", "{T} work it to {p}, {loc}. He lets fly!", "{p}, {loc}! He shoots!", "It breaks to {p}, {loc}!", "{p} makes a yard for himself, {loc}!", "{p} with his {foot}, {loc}!"],
 }
 RES = {
-"low": ["{gk} goes down low and saves!", "Saved! {gk} gets down to it.", "{gk} is down quickly, and he stops it!", "A low one, and {gk} saves it."],
-"high": ["{gk} reaches up and saves!", "Saved by {gk}, up high!", "{gk} gets both hands up to it. Saved!"],
-"mid": ["Straight at {gk}.", "{gk} is behind it, and he saves.", "{gk} has it covered. An easy save.", "Saved by {gk}, right in the middle."],
-"just": ["Just wide! {gk} was only watching!", "Oh, that is close! Just wide of the post!", "Inches wide! Inches!", "Not far away at all. Just wide."],
-"over": ["Over the bar.", "Too high. That one is for the people behind the goal.", "He leans back, and it goes over.", "Over it goes."],
-"wide": ["Wide.", "He pulls it wide.", "Wide of the goal, and {gk} lets it go.", "That is wide."],
-"block": ["Blocked! A defender throws himself in front of it.", "It is blocked. Good defending.", "Blocked, and {O} get it away.", "It hits a body and spins clear."],
-"bar": ["Against the bar! {gk} was beaten!", "It hits the crossbar! So close!"],
-"post": ["Off the post! {gk} had no chance!", "It hits the post! It hits the post and stays out!"],
+"low": ["{gk} goes down low and saves!", "Saved! {gk} gets down to it.", "{gk} is down quickly, and he stops it!", "A low one, and {gk} saves it.", "{gk} drops on it, right by the post.", "Down goes {gk}, and he has it.", "{gk} gets a hand down, and that is enough. Saved!", "It skids, but {gk} saves it.",
+ "Good save by {gk}, low to his side!", "{gk} turns it away with the ends of his fingers!"],
+"high": ["{gk} reaches up and saves!", "Saved by {gk}, up high!", "{gk} gets both hands up to it. Saved!", "{gk} tips it away, up near the bar!", "{gk} saves it above his head!", "It was rising all the way, and {gk} has it.", "Up goes {gk}, and he pushes it clear!"],
+"mid": ["Straight at {gk}.", "{gk} is behind it, and he saves.", "{gk} has it covered. An easy save.", "Saved by {gk}, right in the middle.", "It is hit well, but {gk} is standing there.", "{gk} catches it against his chest.", "{gk} holds it. No drama.", "Right into the hands of {gk}."],
+"just": ["Just wide! {gk} was only watching!", "Oh, that is close! Just wide of the post!", "Inches wide! Inches!", "Not far away at all. Just wide.", "Just wide from {p}! {gk} was beaten!", "{p} thought that was in! Just wide!", "It shaves the post, and {gk} breathes out.", "So close from {p}! A little bit wide!"],
+"over": ["Over the bar.", "Too high. That one is for the people behind the goal.", "He leans back, and it goes over.", "Over it goes.", "{p} gets under it, and it goes over.", "Too much from {p}. Over the bar.", "Over the top. {gk} does not even jump.", "{p} puts it over, and he knows it at once.", "High from {p}, much too high."],
+"wide": ["Wide.", "He pulls it wide.", "Wide of the goal, and {gk} lets it go.", "That is wide.", "{p} drags it wide.", "Wide from {p}. {gk} has a goal kick.", "It is always going away. Wide.", "{p} does not get hold of it, and it goes wide.", "Off target from {p}.", "{gk} watches it go past his post."],
+"block": ["Blocked! A defender throws himself in front of it.", "It is blocked. Good defending.", "Blocked, and {O} get it away.", "It hits a body and spins clear.", "{O} have somebody in the way. Blocked!", "{p} cannot get it through. Blocked by {O}.", "Blocked! {gk} did not have to do anything.", "A leg, a hip, something. {O} block it.", "{O} close the door just in time. Blocked!", "Blocked, right in front of {p}.",
+ "{gk} could not see a thing, and he did not need to. Blocked!", "{T} have to start again. {O} got the block in.", "Smothered by {O}, two of them at once.", "No way through for {p}."],
+"bar": ["Against the bar! {gk} was beaten!", "It hits the crossbar! So close!", "The bar! {p} has hit the bar!"],
+"post": ["Off the post! {gk} had no chance!", "It hits the post! It hits the post and stays out!", "The post! {p} has hit the post!"],
 }
 AFTER = {
 "save": ["The goalkeeper made that look simple. It was not.", "Good hit, good save, no harm done.", "He has to put that in the corner. At this level the middle is never enough.", "The goalkeeper has seen it all the way.", "You want your goalkeeper to make the first one. It settles everybody.", "That is why you work on your angles.", "He will want that one again.",

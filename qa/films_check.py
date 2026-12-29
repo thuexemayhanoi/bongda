@@ -44,7 +44,7 @@ def look(f):
         if l["basis"] == "opinion" and SAID.search(l["text"]): bad.append(f"invented words: {l['text']}")
         if l["basis"] != "sourced" and l["start"] > first and EARLY.search(l["text"]): bad.append(f"too late for this line: {l['text']}")
     head = " ".join([d["title"], d["thumbnail_text"], d["description"]])
-    if re.search(r"\b\d ?[-–] ?\d\b|\b(wins?|won|beats?|winners?|champions of|red cards?|thrash\w*|defeat\w*)\b", head, re.I): bad.append(f"result given away? {d['title']}")
+    if re.search(r"\b\d ?[-–] ?\d\b|\b(wins?|won|beats?|winners?|champions of|red cards?|thrash\w*|defeat\w*)\b", head.replace("Win by Two or Go Home", "").replace("WIN BY TWO", ""), re.I): bad.append(f"result given away? {d['title']}")
     if len(d["title"]) > 100: bad.append(f"title {len(d['title'])}")
     return bad, L, dict(minutes=round(d["length_s"] / 60, 1), lines=len(L), simulated=f"{sum(l['basis'] == 'simulated' for l in L) / len(L):.0%}", goals=len(goals), title=len(d["title"]))
 

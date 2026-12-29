@@ -48,7 +48,7 @@ def read(path):
                 if k == "sub": p.update({"on": m[4], "for": m[5]})
                 d["teams"][-1]["starters" if k == "xi" else "subs"].append(p)
         elif k == "card":
-            a, _, why = v.partition("|"); m = re.match(r"([\d+]+) ([A-Z0-9]{3}) (.+) (yellow|red|second yellow, red|story|yellow story|red story|caution)$", a.strip())
+            a, _, why = v.partition("|"); m = re.match(r"([\d+]+) ([A-Z0-9]{3}) (.+?) (yellow story|red story|second yellow, red|yellow|red|story|caution)$", a.strip())
             if not m: bad("card")
             col = m[4]; st = "story" in col; d["cards"].append((m[1], m[2], m[3], (col.replace(" story", "") if col != "story" else "yellow"), "story" if st else why.strip() or None))
         elif k == "pen":
@@ -99,24 +99,32 @@ def chances(rec, d, both, pick):
 
 class Match(B.Match):
     def __init__(s, y, d):
-        s.f = d
+        s.f = d; s.heard = set()
         super().__init__(y)
         s.stad = d["the"] if "the" in d else s.stad
         s.ref = d["ref"].partition(" (")[0].split()[-1]; s.final = "final" in d["comp"].lower() and "semi" not in d["comp"].lower() and "quarter" not in d["comp"].lower()
-        s.agg = [int(q) for q in d["agg"].split("-")] if d.get("agg") else None; s.night = d["light"] == "night"; s.lead1 = collections.Counter()
+        s.agg = [int(q) for q in d["agg"].split("-")] if d.get("agg") else None; s.night = d["light"] == "night"
+        s.bias = [float(q) for q in d["bias"].split("-")] if d.get("bias") else s.agg  # what one side needs on top of the score of the day
+        s.warp = [(int(p), int(a), int(b), float(r)) for p, a, b, r in (q.split() for q in d.get("slow", "").split(";") if q.strip())]
+
+    def eff(s, c): return s.score[c] + (s.bias[[t["code"] for t in s.t].index(c)] if s.bias else 0)
 
     def say(s, v, text, basis, at=None, gap=.35, **k):
         return super().say(v, text, basis, at, gap, **k)
 
     def pick(s, bank, sl, minute):
-        ok = [t for t in bank if not (not s.final and re.search(r"\bfinal\b", t) or s.night and re.search(r"afternoon|\bsun\b", t) or re.search(r"World Cup|country|this summer", t))]
+        ok = [t for t in bank if not (not s.final and re.search(r"\bfinal\b", t) or s.night and re.search(r"afternoon|\bsun\b", t) or not s.night and re.search(r"evening|\btonight\b|\bnights?\b|under the lights|\bstars\b", t) or re.search(r"World Cup|country|this summer", t))]
+        if s.bias:
+            d = abs(s.eff(s.t[0]["code"]) - s.eff(s.t[1]["code"]))
+            ok = [t for t in ok if not ("fresh" in t.partition("|")[0] and re.search(r"&|\{[LB]\}", t) or "second one" in t or "need two" in t and not 1 < d <= 2 or "do not need to panic" in t)]
         return super().pick(ok, sl, minute)
 
     def choose(s, bank, k):
         "the least used wording of a bank that has every word it needs"
         bank = [q for q in bank if s.night or not re.search(r"\btonight\b|\bnights?\b", q)] or bank
-        t = min(s.rng.sample(bank, len(bank)), key=lambda q: B.USED[q]); B.USED[t] += 1
-        return re.sub(r"\s+([,.!?])", r"\1", t.format(**k)).replace("  ", " ")
+        out = lambda t: re.sub(r"\s+([,.!?])", r"\1", t.format(**k)).replace("  ", " ")
+        t = min(s.rng.sample(bank, len(bank)), key=lambda q: ("{" not in q and len(q.split()) > 4 and B.USED[q] >= 6, len(out(q).split()) > 4 and out(q) in s.heard, B.USED[q])); B.USED[t] += 1; s.heard.add(out(t))
+        return out(t)
 
     def tot(s):
         a, c = [t["code"] for t in s.t]; return s.score[a] + s.agg[0], s.score[c] + s.agg[1]

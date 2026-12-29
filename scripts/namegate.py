@@ -17,7 +17,13 @@ VIENEU = ["Adam bựa", "Trúc Ly", "Thiện Minh", "Anh Khôi", "Mai Anh", "H�
 # real people and places of the matches that share a name with a voice
 PEOPLE = {"George Reader", "George Raynor", "Michael Ballack", "Eric Garcia", "Santa Ursula", "River Plate",
           # the penalty shoot-outs
-          "Eric Dier", "Liam Brady", "Michael Owen", "Michael Umana", "Michael Carrick", "Michael Ballack", "Daniel Timofte", "Daniel Solsona"}
+          "Eric Dier", "Liam Brady", "Michael Owen", "Michael Umana", "Michael Carrick", "Michael Ballack", "Daniel Timofte", "Daniel Solsona",
+          # films/*.txt: coaches, referees and players of the club and Euro films
+          "George Graham", "Michael Oliver", "Daniel Siebert"}
+
+
+# real double surnames of players, one of whose halves is also a voice
+DOUBLE = re.compile(r"\bLewis-Skelly\b", re.I)
 
 
 def plain(s):
@@ -43,7 +49,7 @@ CODE = re.compile(r"\b[ab][fm]_[a-z]+\b")
 
 def names(text):
     "the names of voices in a text, real people of the matches excepted"
-    t = plain(text)
+    t = DOUBLE.sub("", plain(text))
     ok = PEOPLE | {p.upper() for p in PEOPLE}
     out = [m.group(0) for R in (NAME, CAPS) for m in R.finditer(t) if m.group(1) + (m.group(2) or "") not in ok]
     return out + PAIR.findall(t) + CODE.findall(t)

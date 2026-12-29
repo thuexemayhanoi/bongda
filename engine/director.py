@@ -14,7 +14,7 @@ import json, math, os, random, re
 import numpy as np
 
 from . import laws, skills as sk
-from .films import load
+from .films import Film, load
 from .skills import MOVES, S, ease
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
@@ -92,6 +92,8 @@ class Match:
             s.play(i, p)
         s.shootout()
         s.fillgaps()
+        if isinstance(year, Film):
+            s.calm()
 
     # ---------- people
     def names(s):
@@ -203,7 +205,7 @@ class Match:
             return np.array(g["p"], float)
         if k == "fly":
             if "ab" not in g:
-                early = g.get("q") is not None and (g["t1"] < g["te"] - 0.03 or i + 1 < len(s.seg) and s.seg[i + 1]["kind"] in ("dead", "none") or any(abs(q - g["t1"]) < 0.06 for q in s.cuts))  # broken off at a cut: it was on its way to q
+                early = g.get("q") is not None and (g["t1"] < g["te"] - 0.03 or i + 1 < len(s.seg) and s.seg[i + 1]["kind"] in ("dead", "none") or any(-0.06 < q - g["t1"] < 0.12 for q in s.cuts))  # broken off at a cut: it was on its way to q
                 g["ab"] = (s.end(i - 1, True) if i else s.end(i, True), np.array(g["p"], float) if g.get("p") is not None else np.array([*g["q"], 0.2]) if early else s.end(i, True))
                 g["tb"] = g["te"] if early or g.get("p") is not None else g["t1"]
             u = (t - g["t0"]) / (g["tb"] - g["t0"])
@@ -222,6 +224,18 @@ class Match:
                 z = 0.2 + max(0, 1.2 * q - 4.9 * q * q)
             return np.array([a[0] - w * 0.35 * ease((d - 0.05) / 0.45), a[1] + 0.25 * min(d, 1), z])
         return None
+
+    def calm(s):
+        "a ball that has to cross ten metres in a blink leaves the last man a little earlier"
+        s.ball(0)
+        for i, g in enumerate(s.seg):
+            if g["kind"] != "fly" or not i or any(g["t0"] - 0.6 < c < g["t1"] for c in s.cuts):
+                continue
+            h, far = s.seg[i - 1], float(np.linalg.norm(s.end(i, True) - s.end(i - 1, True)))
+            t = max(h["t0"] + 0.1, g["t1"] - far / 30)
+            if far / (g["t1"] - g["t0"]) > 40 and h["kind"] == "hold" and t < g["t0"]:
+                h["t1"] = g["t0"] = s._t0[i] = t
+            g.pop("ab", None)
 
     # ---------- where everybody is
     def finish(s, k):
