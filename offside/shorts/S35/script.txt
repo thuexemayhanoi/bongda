@@ -1,0 +1,45 @@
+id: S35
+title: The Team That Keeps the Ball Loses 🎁😢 Funny Football Cartoon
+alt: Nobody Wants the Ball Anymore / They Gift-Wrapped the Football and Sent It Back
+thumb: PLEASE/TAKE IT!
+hook: PLEASE TAKE/THE BALL!
+rule: KEEP THE BALL, LOSE POINTS
+poster: 217 | pip.show.fear@-20 b88@0,50*2.4 n104.hands.fear@22
+desc: In this match every second with the ball costs you a point. So nobody wants it. The teams wrap it up, put a ribbon on it and send it by post, and it always comes back with a thank-you card. Then somebody notices that the ball is crying.
+tags: sad football, football pass, funny football, football comedy, funny football story, weird football, football gift
+pin: Would you have kept the ball? 🎁
+---
+# 26
+3 | pip.show.fear@-22 ball@-2,46 n104.hands.fear@22 | pip"Please. (.2) It's yours." n104"No, no! We couldn't possibly!" pip"I insist!" (.3) They're talking about the ball. They've been doing this for half an hour.
+auto | pip.kick.fear ball@-2,46^fly=20,50,8,.4^at=.15 n104.kick.fear | It's never been so easy to get the ball. (.3) And it's never been so hard to get rid of it.
+# 1
+v6 | law"KEEP_THE_BALL/LOSE_A_POINT":1 bog.show.pain@-16 ref.up.calm@18 | This is Offside, and football is the law. In this match, you lose one point for every second that you've got the ball. (.3) Every single second. ~a132
+3 | baz.stand.blank@-14 ball@-4,46 "-12".r@10,118^at=.2 "-30".r@10,118^at=.6 | Baz stopped to look at the camera. ~a36 It cost us thirty points. He says that it was worth it.
+# 13
+v2 | til.kick.smile@-22 ball@-8^fly=30,58,20,.6^at=.4 n115.run.fear@16^to=50 | So everybody tries to give it away. We pass to them. They run away. They pass to us. We hide behind the referee. The referee hides behind a small flag. ~a136
+217 | n235.hold.smile@20 pip.show.quiver@-18 b88@2,50*1.6^at=.45 p469@-2,84*10 | Then Tilly has an idea. You can't say no to a present. ~a164 So they wrap it up. With a ribbon. ~a72
+3 | til.show.joy@-20 b88@2,46*1.6 n104.hold.cry@22 | til"Happy birthday!" n104"It's not my birthday." til"Happy almost birthday!" (.4) ~a132 Ninety points.
+216 | n46.hold.calm@-20 b88@8,52*1.5 p321@28,66*12 | They sent it back by post. Express. ~a112 With a card. ~a95 "Thank you so much. We already have one."
+v26 | n46.walk.sad@-40^to=30 b88@-24,50*1.4^roll=44,3 | The postman carries it from one goal to the other. Eleven times. (.3) He's got minus four hundred points now. And he isn't even playing. ~c38
+# 5
+30 | nan.fold.calm@18 pip.show.fear@-18 b88@0,46*1.5 | They put it in front of doors, and they ring, and they run. ~a140 ~a136 They leave it on a bus. ~a17 They tell Nana Dot that it's a melon. She sends it back. nan"I know my melons, dears."
+v1 wide | n104.stand.angry@30 pip.stand.angry@-30 b88@0,48*1.2 "-2,140".r@-30,122 "-2,139".r@30,122 | Minute eighty-nine. Two thousand one hundred and forty, to two thousand one hundred and thirty-nine. (.2) Minus. It's very close. Nobody in the stadium has ever seen worse football.
+# 11
+v1 | b88@0,50*2 | And the ball lies in the middle of the pitch. In the rain. All alone. In its ribbon. (.4) ~a193
+as=0,50,44 | b88@0,50*2 | And then there's a sound. It's very small. ~a42 (.7)
+cu=gus | ! gus.stand.quiver@0 | gus"Is it... (.3) crying?"
+v1 | -gus -n104 pip.stand.sad@-26 til.stand.sad@26,48 b88@0,50*2 | Yesterday, everybody wanted it. Twenty-two people ran after it, every day. (.3) It thought that they were its friends. ~a67 It had even learned their names.
+# 10
+cu=pip | pip.stand.quiver@-20 | Pip looks at the clock. ~a132 He looks at the ball.
+as=0,54,80 | pip.walk.calm@-20^to=-6 b88@4,50*2 | And he walks to the middle, and he does the most stupid thing that you can do in this match. (.5)
+as=0,56,60 | -b88 pip.hold.love@0 b53@0,64*1.4^f | He picks it up. (.4) And he holds it.
+v1 | pip.hold.smile@0 b53@0,64*1.4^f bog.up.shout@-30 baz.hands.jaw@30 "-40".r@0,124^at=.2 "-100".r@0,124^at=.5 | bog"PIP! NO! Put it down!" ~a132 Forty points. Sixty. A hundred. baz"What are you DOING?"
+cu=pip | pip.hold.calm | pip"It's cold. (.3) Just one more minute."
+# 24
+v2 wide | pip.hold.smile@0 b53@0,64*1.2^f ref.up.sad@24 "-400".r@0,124*1.4 | He holds it for four hundred seconds. (.3) When the whistle goes, it's the worst result in the history of football. ~c50
+# 9
+v27 | pip.walk.smile@-34^to=8 b53@-50,46*1.4^roll=-6,3 | And that evening, Pip walks home. And something round is walking behind him. ~c34 He stops. It stops. (.4) He walks. It walks. ~c40
+v46 | pip.T1.sit.sleepy@-12 b20@12,48*1.6 | It sleeps at the end of his bed now. It snores a bit. ~a64
+3 | pip.kick.joy@-24 b53@-10,46*1.2^fly=30,70,16,.6^at=.4^trail gus:1.keep.joy@36 | And here's the funny thing. (.3) Every other player has to chase the ball. ~c33 But Pip's? {{GOAL!}}:g ~a16 It always comes back.
+# 1
+5 mid | ger.blush.feet@14*1.6 pip.hold.smile@-14 | So, minus four hundred points. (.4) Would you have kept it?

@@ -1,0 +1,46 @@
+id: S41
+title: What If Footballs Were Square? 🟦⚽ Funny Football Cartoon
+alt: A Square Ball Never Rolls / The Ball Was a Dice All Along
+thumb: SQUARE/BALL!
+hook: WHAT IF BALLS/WERE SQUARE?
+rule: THE BALL HAS CORNERS
+poster: 3 | pip.(lL_-20_-20_lR_30_-60_aL_-60_-60_aR_60_60).pain@-20 b38@12,48*3.4
+desc: The ball maker had a very bad Monday, and now all footballs are square. Goalkeepers love it, toes do not, and headers sound like somebody at the door. Then the other team starts building a wall out of them. And one side has a number on it.
+tags: what if football, square ball, dice football, football comedy, funny football story, weird football, football facts funny
+pin: What shape should a football be? 🟦
+---
+# 26
+3 | pip.kick.joy@-20 b38@-6,46*1.7 | Pip kicks the ball. ~a65 (.4) And the ball stays there. (.2) But Pip's toe goes home. ~a13
+as=-4,48,50 | b38@-6,46*1.9 | Look at it. (.3) It's got corners. ~c40
+# 1
+v6 | law"WHAT_IF_BALLS/WERE_SQUARE?":1 til.think.doubt@-18 b38@12,46*2 | What if footballs were square? In Offside, you don't have to imagine it. It happened last Monday. And in this town, football is the law, whatever shape it is.
+76 | n90.stand.sleepy@-18 p216@18,66*22 b38@14,46*1.4 | The man who makes the balls was up all night with the baby. (.3) He picked up the wrong box. He made nine thousand of them. ~a50
+cu=n90 | n90.shrug.fear | n90"They're very easy to PACK." 
+# 13
+3 | baz.kick.grit@-22 b38@-8,46*1.5^fly=6,46,10,.4^at=.3 "4_METRES".r@6,96^at=.6 | They don't roll. ~a65 If you kick one, it goes four metres, and it sits down like a dog. ~c43
+49 | n49.show.calm@20 baz.sit.pain@-14 p215@-4,62*14 | The doctor has a new patient every ten minutes. n49"Which toe?" baz"All of them. (.3) And one of Tilly's." ~c44
+v14 | til.stand.focus@-16 b38@-16,170*1.5^fly=-14,96,2,.7^at=.3 | And you should hear a header. (.3) ~a65 (.4) It sounds like somebody's at the door. ~a65 ~a65 til"Come in!" (.3) She has to lie down.
+3 | gus.sit.love@14 b38@-6,46*1.7 p32@34,46*8 | But there's one man who's never been so happy. A ball that doesn't roll! It can't bounce! It can't hide! gus"It just SITS there. (.3) I love it."
+cu=gus | gus.hold.love | He hasn't let in a goal for a week. He's brought it a cushion. ~c47
+# 2
+v2 wide | bog.point.joy@-26 pip.hold.grit@0 b38@0,72*1.4 til.hold.grit@26 | And after a while, you learn it. You don't pass it. You post it. You don't dribble. You move house. ~a61
+# 4
+v9 wide | n84.point.smug@-24 n111.wave.smile@20 | But then we play against the Lemon Rovers. And they've brought a man with a hat, and a bucket. ~c40
+v9 as=0,50,100 | n111.stand.smug@36 p214@0,50*40^drop | Square balls are wonderful for one more thing. (.3) ~a19 You can build with them. ~a19 By ten past three, there's a wall in front of their goal. {{A WALL!}}:r
+cu=pip | ! pip.stand.jaw@0 | It's nine metres high. It's got a window. (.3) There's a man in the window. He's drinking tea. ~a134
+v9 | n84.fold.smug@24 ref.book.doubt@-14 | pip"Is that allowed?!" The referee reads the book from the front to the back. ~a95 ref"It says that you can't carry the ball. (.4) It doesn't say anything about stairs."
+v9 wide | baz.kick.pain@-34 b38@-24,48*1.3^fly=-4,60,8,.3^at=.4 p214@6,50*46 | We kick. ~a65 We kick again. ~a65 They thank us, and they build a garage. ~a19
+# 5
+v1 | bog.stand.cry@-24 til.think.focus@0 pip.sit.pain@24 | It's the last minute. We're losing, nil-one. (.3) There's one ball left. One. In the middle of the pitch. In the rain.
+cu=pip | pip.stand.quiver | Pip only has one good toe left. (.4) He closes his eyes. ~a113
+v1 as=0,60,110! | pip.kick.shout@-24 b38@-14^fly=16,80,60,1.2^spin=.5^at=.3 | And he kicks it, from underneath, as high as he can! ~a65 ~a13 It goes up. It turns. And it turns. And it turns... ~a66
+as=16,60,60 | b38@16,110*1.8^fly=16,50,4,.5^spin=.4 | It lands on top of the wall. It rolls over the edge. ~a66 (.2) It falls down on the other side. Over the line. ~c31 {{GOAL!}}:g
+# 23
+as=16,50,40 | b38@16,50*2.4 | And then it lies there, very quietly. (.4) And everybody sees the top of it.
+cu=til | ! til.up.jaw@0 f9@0,104 | There are dots on it. (.3) til"It's got a SIX on it. (.3) It's not a ball. (.3) It's a DICE!" ~c40
+v1 | ref.up.dizzy@0 | ref"So that goal counts... (.4) six times." ~a66 (.2) Six-one!
+# 9
+v5 wide | pip.up.joy@-24 til.up.joy@0 bog.up.joy@24 f22@0,110 | Six-one! ~a16 We've won! It's our best result for eleven years! And the wall falls over from the noise. ~a54
+77 | til.think.smug@-18 baz.think.doubt@18 b38@0,46*2 | Now nobody plays the old football any more. (.3) They throw the ball, and they move their players. Baz went past the bank, and he had to go to prison. ~c38
+# 1
+5 mid | ger.smug.feet@14*1.6 b38@-14,46*1.8 | So, what shape should a football be? (.3) Be careful with your answer. The man in the factory's reading this.

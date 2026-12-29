@@ -1,0 +1,44 @@
+id: S36
+title: If the Ball Won't Go to the Goal, Move the Goal 🥅🏃 Funny Football Cartoon
+alt: They Pushed the Goal Across the Pitch / Two Goals Crashed in the Middle
+thumb: PUSH/THE GOAL!
+hook: MOVE/THE GOAL!
+rule: MOVE THE GOAL INSTEAD
+poster: 3 | n87@0,50*.9 b36@34,46*1.8
+desc: The ball is stuck to the middle of the pitch and nobody can move it. So Tilly turns the question around. If the ball will not go to the goal, the goal can go to the ball. Both teams have the same idea at the same time.
+tags: moving goal, reverse thinking, funny goal, football comedy, funny football story, weird football, football tactics funny
+pin: What else could you solve by pushing the other thing? 🥅
+---
+# 13
+3 | b36@4,46*2 baz.kick.pain@-18 | The ball is stuck. ~c32 It's not a little bit stuck. Baz has kicked it for ten minutes. He's lost two boots and a toenail. The ball hasn't lost anything.
+as=4,48,50 | b36@4,46*2 p74@24,46*14 | Somebody has spilled some glue. (.3) It's very good glue. ~a72 The ball isn't going anywhere. Not today. Not this year.
+# 1
+v6 | law"BALL_STUCK?/MOVE_THE_GOAL!":1 til.think.focus@0 | This is Offside, and football is the law. To score, the ball has to be in the goal. (.3) But read it slowly. Nobody ever said which one of them has to move.
+9 | bog.up.angry@-20 til.show.calm@14 | bog"The ball must go to the goal!" til"Or... (.4) the goal can go to the ball." ~c40
+cu=bog | bog.think.dizzy | It's very quiet inside Coach Boggle. ~a133 (.4) You can hear something fall over. ~c43
+# 2
+3 | n87.run.shout@-10^to=24,50,3 b36@44,46*1.4 | So they pick it up! The whole goal! Ten men, two posts, and a net! ~a136 ~a61
+as=0,56,80 | gus.scared.dizzy@0,56 p122@0,54*52^b^shake p207@14,70*10 | Nobody has told Gus. He's still in it. ~a13 gus"Why is the pitch... (.3) going THAT way?"
+cu=gus | gus.hold.pain | He gets sick in buses. He gets sick in lifts. (.4) This is a goal with no windows. ~a204
+74 wide | n87.run.grit@-30^to=20,50,3 | They go past the penalty spot. They go past the hot dogs. They're doing eleven kilometres an hour. ~a48
+42 | n53.up.angry@-18 til.show.smile@16 p208@16,92*9 | A policeman stops them. n53"Do you have a licence for that goal?" til"It's only a short trip." He gives them a ticket. ~a112 There's no light at the back, and one of the players isn't wearing a belt.
+# 5
+v2 | n84.point.shout@-20 n104.stand.jaw@16 | But the other team isn't stupid. (.3) They've seen it. n84"They're moving their goal! QUICK! Move ours!"
+v2 wide | n87:1.run.shout@-50^to=-16,50,2.6 n87:2.l.run.shout@50^to=22,50,2.6 b36@2,48*1.2 | And now there are two of them. Two goals. From two sides. ~a136 And in the middle, one very sticky ball.
+16 | n57.scared.jaw@-14 n80.scared.jaw@16 | Forty thousand people see what's going to happen. (.3) It's the slowest crash in the history of sport. ~a61
+cu=gus | gus.scared.shout@0 | gus"There's a goal coming! There's a GOAL coming!" ~a13 Somebody says, well, that's what you're there for.
+# 7
+v2 as=0,50,100! | n87:1.scared.jaw@-24 n87:2.l.scared.jaw@24 b36@0,48*1.2 f13@0,70 | Three metres. Two metres. One... ~a62 {{CRASH!}}:r
+# 23 .5
+as=0,50,100 | f27@0,80 b36@0,46*1.4 n87:1.stand.dizzy n87:2.stand.dizzy | The dust goes down. ~c44 The two goals are standing face to face. And they're stuck. The glue got them, too.
+as=0,48,50 | b36@0,46*2 ref.book.focus@16,56 | And the ball? It's lying exactly on the line. On both lines. (.3) It's in this goal. ~c40 And it's in that goal.
+cu=ref | ref.think.dizzy@16 | The referee walks around it three times. He reads the book. He turns the book around. ~a95
+auto | ref.up.joy | ref"It's... (.5) a goal! For EVERYBODY!" {{1 - 1!}}:g ~a16
+# 9
+v5 wide | til.up.joy@-24 baz.up.joy@0 n104.up.joy@24 f22@0,110 | Both teams have scored! At the same time! With the same ball! ~a16 Nobody has touched it!
+v14 | gus.sit.dizzy@-6 p207@10,60*10 | It's a great day for everybody. The fans are happy, the coaches are happy, and even the policeman is dancing. (.3) Well. Almost everybody. ~a204
+# 10
+74 | n53.stand.blank@-24 p122:1@0,50*40 p122:2@14,50*40 b36@8,46 | They can't get them apart. So the two goals stay where they are. In the middle. (.3) The pitch has got a goal in the middle now, and none at the ends.
+237 | til.book.smile@-18 bog.stand.jaw@18 | bog"And how do we play now?" til"That's easy." (.4) She looks at the stadium. ~c40 til"We move the pitch." ~a50
+# 1
+5 mid | ger.smile.feet@14*1.6 til.think.smug@-14 | So, what won't move in your life? (.3) Have you tried to push the other thing?

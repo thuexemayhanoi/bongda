@@ -1,0 +1,44 @@
+id: S42
+title: What If the Pitch Was Vertical? 🧗⚽ Funny Football Cartoon
+alt: They Play Football on a Wall / The Goal Kick Is an Own Goal
+thumb: 90°/PITCH!
+hook: THE PITCH IS/A WALL!
+rule: ONE TEAM UP, ONE TEAM DOWN
+poster: 221 | pip.T1.hands.jaw@-20 gus.scared.cry@20 b91@0,60*2
+desc: What if a football pitch stood up like a wall? One goal is at the top, the other one is at the bottom, and every goal kick is an own goal. The players wear ropes, falling over takes a while, and the team at the top is ninety goals ahead. Until half-time.
+tags: what if football, vertical football, climbing funny, football comedy, funny football story, weird football, gravity funny
+pin: Top or bottom, which half would you choose? 🧗
+---
+# 5
+221 wide | pip.(aL_-140_-20_aR_140_20_lL_-40_60_lR_40_-60).fear@0,70 | This is Pip. He's on the halfway line. (.3) And he's holding on to it. ~a168
+221 | gus.scared.cry@-10,110 b91@14,120^fly=20,16,2,1^at=.5 | And that's Gus. He's at the top. He has to take a goal kick. (.4) He lets go of the ball. ~a48 (.6) ~c38 {{OWN GOAL}}:r
+# 1
+v6 | law"WHAT_IF_THE_PITCH/STOOD_UP?":1 bog.show.calm@0 | What if a football pitch stood up, like a wall? One goal at the top, one goal at the bottom. In Offside, football's the law. But here, there's a second one. (.3) Gravity. ~c31
+222 | bog.point.focus@-20 til.stand.fear@6 pip.hold.fear@30 p477@20,60*24 | So we don't train with cones any more. We've got ropes. We've got hooks. We've got a man who says goodbye to our families. ~a42 And Bog has packed sandwiches, because the warm-up takes two days.
+# 26
+221 | baz.(aL_-140_-20_aR_140_20_lL_-40_60_lR_40_-60).grit@-10,60 n104.(aL_-140_-20_aR_140_20_lL_40_60_lR_-40_-60).pain@22,100 | You don't run down the wing. You climb down the wing. baz"Pass! I'm free!" (.3) He's hanging from the penalty spot. ~a169
+221 wide | n115.(r_30_aL_-130_-10_aR_130_10).shout@0,150^fly=0,14,2,1.8 | And if somebody falls over in the box... (.4) he falls over in every box. ~a13 ~c31
+cu=ref | ! ref.(aL_-140_-20_aR_140_20).dizzy@0,60 | ref"No foul! (.3) He dived!" (.4) Of course he dived. It was forty metres. ~a48
+223 wide | n242.stand.focus@-10 p479@20,50*26 | There are eight people with a net at the bottom. ~a115 They used to be ball boys. They're the only team that's never had a day off.
+16 | n80.(head_-60).dizzy@-14 n57.(head_-60).dizzy@16 | And in the stands, forty thousand people have to look up for ninety minutes. ~a138 There's a doctor for necks now. He's bought a boat. He's bought another boat for the first boat.
+# 2
+221 wide | n104.kick.joy@0,130 b91@6,130^fly=8,14,2,.9^at=.4 "1_-_0".y@-24,150^at=.1 "2_-_0".y@-24,150^at=.4 | The team at the top doesn't have to do anything. They drop it. ~a48 (.2) One-nil. They drop another one. ~a48 Two-nil. They've brought a chair. They've brought a flask of tea.
+221 wide | n115.sit.joy@-14,130 n104.sit.joy@14,130 p32@0,146*8 "46_-_0".y@0,166*1.2 | At forty-six nil, they're playing cards. ~a196 And the ball falls down by itself, every time the wind blows. ~a168 The scoreboard man has asked for a day off.
+# 11
+223 | til.stand.sad@-22 pip.stand.pain@4 gus.sit.cry@28 | And that's us, at the bottom. Every time we shoot, it comes back. (.3) ~a167 Every time. On our heads. til"I'm starting to understand apples." ~c35
+221 wide | pip.(aL_-140_-20_aR_140_20_lL_-40_60_lR_40_-60).grit@0,30^to=0,120,4 b91@8,30^to=8,120,4 | Pip tries to carry it up. It takes him half an hour. ~a165 Past the penalty spot. Past a bird's nest. He gets to their goal. He's all alone. He only has to lift his foot...
+cu=pip | pip.(aL_-140_-20_aR_140_20_lL_-40_60_lR_40_-60).jaw@0,120 | He lifts his foot. ~c39
+221 wide! | pip.(r_160_aL_-130_-10_aR_130_10).shout@0,120^fly=0,14,2,1.5 | It was a very good foot. ~a13 (.5) ~c31 That was the wrong foot.
+# 24
+223 | "90_-_0".r@0,120*2 bog.stand.cry@-20 | Ninety-nil. (.3) It's half-time. The team at the top waves goodbye. They ask if there's cake. ~c47 We don't even look up. It hurts.
+cu=ref | ! ref.book.smile@0 | And the referee opens his little book. (.4) He turns a page. ~a95 And he starts to smile.
+221 | ref.up.shout@0,60 p483@14,90*20^pop | ref"HALF-TIME! (.3) CHANGE ENDS!" ~c50 {{CHANGE ENDS!}}:g
+# 23
+cu=n104 | ! n104.stand.jaw@0,130 | n104"Change... (.4) what?"
+# 9
+221 wide | pip.sit.joy@-16,130 til.sit.joy@6,130 gus.sit.joy@28,130 b91@-4,134^fly=0,14,2,.9^at=.5 | And here we are. At the top. (.3) It's a lovely view. ~a150 Gus has a chair. Gus has a blanket. And he lets go of the ball. ~a48 {{90 - 1!}}:g ~a16
+221 wide | til.sit.joy@-10,130 pip.sit.joy@12,130 "90_-_89".g@0,166*1.2 b91@0,130^fly=0,14,2,.9^at=.4 | It goes very fast. ~a63 (.2) ~a63 (.2) ~a63 Ninety, eighty-nine! And there's one more second on the clock. Tilly holds the ball over the edge...
+cu=til | til.sit.smug@-10,130 | til"I've changed my mind about apples." ~a48 (.6)
+v5 wide | bog.up.joy@-24 pip.up.joy@0 til.up.joy@24 f22@0,110 | Ninety-all! ~a16 It's a draw! It's the fairest match that we've ever had. (.3) Nobody's kicked a ball since three o'clock. Nobody's fallen asleep, either.
+# 1
+5 mid | ger.smile.feet@14*1.6 pip.hands.dizzy@-14 | So, before the match, you may choose. (.3) Top... or bottom? (.4) Think about the second half.
