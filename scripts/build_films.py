@@ -30,7 +30,7 @@ def whom(name, pool):
 # ---------- one text file
 def read(path):
     "films/NNN.txt -> dict"
-    d = dict(teams=[], pre=[], bg=[], ht=[], ft=[], end=[], last=[], ev=[], cards=[], pens=[], skip=[], alias={}); cur = None
+    d = dict(teams=[], pre=[], bg=[], ht=[], ft=[], end=[], last=[], ev=[], cards=[], pens=[], skip=[], change=[], alias={}); cur = None
     for i, l in enumerate(open(path, encoding="utf8").read().split("\n"), 1):
         l = l.rstrip()
         if not l or l.startswith("#"): continue
@@ -67,6 +67,7 @@ def read(path):
         elif k == ":": cur, sec = None, v
         elif k.startswith("~"): d["bg"].append((int(k[1:]) if len(k) > 1 else None, v[0].lower(), v[2:]))
         elif k == "skip": d["skip"] += [q.strip() for q in v.split(";")]
+        elif k == "change": d["change"].append([q.strip() for q in v.split("=>")])
         elif k == "alias": a, b = v.split("="); d["alias"][a.strip()] = b.strip()
         else: d[k] = v
     return d
@@ -290,7 +291,12 @@ def main(only):
         d = read(p); y, m, T = record(d); X.CARDS[y] = d["cards"]; B.FIN[y] = {**m, "goals": []}; B.LINEUPS[y] = T; B.R.BASIC[y] = (d["time"], 0, d["ref"], "", "", "", "", "", ""); B.MOOD[y] = d.get("mood", "").split(); X.TECH[y] = []
         for t in T: B.ADJ[t["team"]] = t["team"]
         if d.get("mark"): X.MARK[y] = dict(q.strip().split(" by ")[::-1] for q in d["mark"].split(";"))
-        mt = Match(y, d); s = mt.build(); m["goals"] = mt.goals; m["score"] = [mt.score[c] for c in m["codes"]]
+        mt = Match(y, d); s = mt.build()
+        for old, new in d["change"]:  # one sentence of this film said another way, and nothing else moves
+            L = [l for l in s["lines"] if l["text"] == old]
+            if len(L) != 1 or len(new) > len(old): print("CHANGE", y.key, len(L), old); bad += 1
+            for l in L: l.update({q: new for q in ("text", "caption") if q in l})
+        m["goals"] = mt.goals; m["score"] = [mt.score[c] for c in m["codes"]]
         g = GROUNDS[d["ground"]]; out[y.key] = dict(match=m, lineups=T, stadiums={**{k: g.get(k) for k in ("name", "city", "country", "opened", "capacity", "running_track", "roof", "source")}, "say": [d["ground_line"]], "word": re.sub(r"^the | Stadium$| Arena$", "", mt.stad)})
         k = y.key; os.makedirs(f"{ROOT}/matches/{k}", exist_ok=True)
         want = d.get("score")

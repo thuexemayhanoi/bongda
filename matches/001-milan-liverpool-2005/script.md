@@ -179,7 +179,7 @@ Only the time and the words. Who reads a line, and whether the play in it is sim
 `14:12` He had the worst first half of his life. And he has just saved the final.  
 `14:18` Gerrard, from a long way out!  
 `14:20` High over the bar. He is trying to win it on his own.  
-`14:26` Liverpool with a quick one, Carragher straight into Luis Garcia.  
+`14:26` Quick from Carragher, into Luis Garcia.  
 `14:30` He finds Smicer, with his back to goal.  
 `14:33` Almost. Pirlo got the very end of his boot to it.  
 `14:36` Liverpool are too honest. Somebody should try something silly.  

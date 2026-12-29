@@ -33,6 +33,7 @@ Sau đó là diễn biến có thật: `@54 goal LIV Gerrard (Riise)`, các lo�
 - `~ s ...` hoặc `~ m ...` là chuyện bên lề có thật, máy tự xếp vào chỗ trống; `~48 m ...` là đúng phút đó.
 - `: pre`, `: ht`, `: ft`, `: end`, `: last` là trước trận, giờ nghỉ, hết giờ, sau trận, câu cuối.
 - `slow 2 90 95 22` là từ phút 90 đến 95 của hiệp 2, mỗi phút trận dài 22 giây phim thay vì 10, để kể kịp khi bàn thắng dồn dập. `bias 0-1.5` là số bàn một đội còn thiếu cho mục tiêu của mình (trận quyết định ngôi vô địch), để lời bình không khen nhầm đội.
+- `change Câu cũ. => Câu mới.` đổi đúng một câu máy viết trong phim đó (khi giọng đọc làm máy nghe ra tên giọng, hay câu dở), câu mới không dài hơn câu cũ, các câu khác giữ nguyên.
 - `skip 44 Tên` bỏ một cú sút có trong biên bản, `skip 44 all` bỏ cả phút đó.
 - `pen MIL Serginho 27 over | ...` là từng quả luân lưu.
 
