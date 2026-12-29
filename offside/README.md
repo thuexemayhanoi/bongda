@@ -2,7 +2,7 @@
 
 Series tiếng Anh mới của kênh: phép thuật, giả tưởng, luật kỳ lạ, tư duy ngược. Chuyện xảy ra ở thị trấn hư cấu Offside, nơi luật bóng đá là luật đời sống. **Phim nào cũng phải có quả bóng.**
 
-Trạng thái ngày 29/12/2026: **đã dựng đủ 2.189 món tài sản, món nào cũng từ 7 điểm** (`qa/QA.md`, có bảng ảnh để xem). Chưa có kịch bản, chưa làm phim.
+Trạng thái ngày 29/12/2026: **đã dựng đủ 2.189 món tài sản, món nào cũng từ 7 điểm** (`qa/QA.md`, có bảng ảnh để xem). **Lô 1 xong: 50 Shorts S01 đến S50**, khung dọc, 2:30 đến 2:46. Kịch bản, phụ đề, thumbnail và SEO của từng phim ở `shorts/Sxx/`, danh sách ở `shorts/README.md`. File MP4 gửi thẳng cho chủ kênh, không để trong repo. Tiếp theo là lô 2: 50 phim dài L01 đến L50. Đăng YouTube thì chờ chủ kênh bảo.
 
 | Đường dẫn | Nội dung |
 |---|---|
@@ -12,6 +12,8 @@ Trạng thái ngày 29/12/2026: **đã dựng đủ 2.189 món tài sản, món 
 | `assets.json` | 2.189 món tài sản: mã, tên, nhóm, đợt, phim nào dùng |
 | `kit/` | 1.846 món hình, vẽ bằng code (Canvas 2D), nét nào cũng phóng to được không vỡ |
 | `sound/files/` | 343 file tiếng và nhạc `.ogg`, 48 kHz: 212 tiếng riêng, 53 tiếng chung, 28 nhạc nền, 50 nhạc phim |
+| `film/` | Máy làm phim: từ `script.txt` ra MP4, phụ đề, thumbnail, SEO. Cách viết kịch bản ở `film/README.md` |
+| `shorts/` | 50 Shorts: kịch bản, SRT, JPG, JSON từng phim |
 | `qa/` | Điểm từng món (`qa.json`), báo cáo (`QA.md`), 23 bảng ảnh |
 
 ## Tài sản hình
