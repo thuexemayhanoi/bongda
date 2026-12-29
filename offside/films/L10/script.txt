@@ -1,0 +1,98 @@
+id: L10
+title: Our Referee Is Secretly the Greatest Player Ever 🤫⚽ Funny Football Story
+alt: The Ball Won't Leave Our Referee Alone / He Swore That He'd Never Kick It Again
+thumb: REF IS/TOO GOOD
+hook: THE REF IS/HIDING SOMETHING
+rule: THE REFEREE MUST NOT TOUCH THE BALL
+poster: 3 | ref.kick.fear@36*1.4 b53@4,46*2
+desc: Ref Crumb never touches the ball. He jumps over it, he spins round it, and he does the splits to get away from it. The crowd has started to clap. Then Pip finds a pair of golden boots at the back of a wardrobe, and a very old photo. And in the cup final, both teams are one player short.
+tags: secret football legend, funny referee story, referee skills, football comedy, hidden talent story, cup final story
+pin: What are you secretly good at? 🤫
+end: So if the referee ever dances past you, (.3) let him. It's harder than it looks. (.4) We need more strange laws. Write one down here, and we'll take it to him. He'll read it. He reads everything. (.3) And there's another film just there. It won't follow you home.
+---
+# 2 .9
+== The dancing referee
+3 | ref.up.fear@0 b53@-30,46*1.2^roll=30,1.4 til.run.jaw@-60 | Watch the referee. (.2) Not the ball. The referee. (.4) There. Did you see that? ~a93 (.3) He just did the splits in the air. (.3) And then he gave a throw-in.
+3 | b53@20,46*1.2 ref.stand.focus@-10 baz.stand.jaw@30 | baz"Why don't you just let it HIT you?" said Baz. (.3) ref"I'd rather not," said Ref Crumb. (.2) He was breathing through his nose. (.3) His left foot was twitching. He stood on it with the other one.
+cu=ref | ref.focus@0 | This is Ref Crumb. He's been our referee for thirty years. He's strict, and he's fair, and he's never once laughed on a Sunday. (.3) And there's one thing that he'll never, ever do.
+5 | law"THE_REFEREE_MUST/NOT_TOUCH_THE_BALL":1 n38.point.calm@24 pip.stand.calm@-14 | It's one of our laws. The referee must not touch the ball. (.3) It's the only law that he wrote himself. (.2) Nobody ever asked him why. (.3) You don't ask Ref Crumb why. You ask him if you can go to the toilet.
+# 1
+3 | ! ref.run.fear@10^to=50 b53@-30,46*1.2^roll=36,2 pip.stand.doubt@-50 | But the ball likes him. That's the problem. (.3) It could be a hundred miles away. It could be in the CROWD. (.2) And then you look again, and it's by his foot, and it's looking up at him, like a dog that's got a lead in its mouth.
+3 | ! ref.shrug.fear@20 b53@0,46*1.2 | ref"Go away," he says. He says it very quietly. ref"Go on. Shoo." (.4) And it rolls a bit closer. ~c34
+3 | ! ref.up.jaw@0 b53@-20,46*1.2^roll=30,1 til.stand.jaw@-50 baz.stand.jaw@-30 | So he jumps. (.2) He spins. ~a93 He goes over it backwards, with one leg out, and his whistle in his teeth. (.3) He once stood on his hands until it had gone past. (.3) He showed somebody a yellow card with his FOOT.
+18 | ! ref.walk.doubt@-20^to=30 b53@-50,46*1.2^roll=0,3 | It even follows him home. (.3) He walks a bit faster, and it rolls a bit faster. ~c34 (.2) He goes round the back of the baker's, and he waits. And it waits as well. (.3) It's not very good at hiding.
+16 | n121.cheer.joy@0 | And people started to notice. (.2) They used to come for the goals. (.3) Now there's a whole stand that only watches him. They've got scarves. ~c49 They shout, n121"NO GOALS! NO GOALS! WE'RE HERE FOR THE REF!"
+15 | ref.sit.fear@0 n66.point.joy@-36 n75.point.joy@36 | n66"Who taught you to move like that?" said the lady from the paper. (.3) ref"Page forty-one," said Ref Crumb. (.3) It's about corner flags. We looked.
+28 | n28.stand.jaw@-20 n29.stand.joy@24 | The two on the radio forgot about the match. n28"And that's a lovely little hop," they'd say. n28"Oh, and he's gone UNDER it!" (.3) They missed four goals, and a small fire.
+61 | til.think.focus@-20 pip.sit.smile@14 baz.fold.doubt@40 | til"That's not normal," said Tilly. pip"He's just careful," said Pip. (.2) til"He did a triple spin, and he landed on ONE TOE. (.4) That isn't careful. That's TRAINING."
+61 | baz.shy.doubt@40 | baz"I tried it at home," said Baz. (.3) baz"I'm not allowed in the bathroom any more."
+# 3
+== The wardrobe
+94 | ! pip.hold.calm@-20 ref.stand.calm@20 p286@0,60*16 | He's got a little room, next to ours. (.3) It's very tidy. There's a clock, and a kettle, and a book of laws with nine hundred pages. (.2) He reads it in the bath. You can tell by the corners.
+94 | ref.stand.doubt@20 pip.stand.smile@-20 | ref"Take my spare whistle home for me, would you?" he said to Pip. ref"Top drawer. (.3) Don't open the wardrobe." (.4) Now. (.2) You can't say that to a person.
+95 | ! pip.stand.doubt@-14 | It was the tidiest house that Pip had ever seen. (.2) The spoons were in order of age. There was a line on the kitchen floor, and there was a little flag in each corner. (.3) He'd sent the cat off. It had to sit in the garden for ten minutes.
+95 | ! pip.walk.shy.focus@-10 | So Pip went to his house, and he put the whistle in the top drawer. (.3) And he looked at the wardrobe. (.3) And he thought about something else. He thought about soup. (.4) And then he opened it. ~c41
+95 | pip.stand.jaw@-14 p287@20,46*16 | (.2) There were eleven yellow shirts. There were eleven pairs of black shorts. (.3) And at the back, behind a coat, there was something under a cloth. (.3) And there was a candle next to it. ~a91
+as=20,64,50+ | ! p287@20,64*20 p289@44,64*10 | They were boots. (.3) They'd been kissed. You could see where.
+95 | ! pip.hold.jaw@-14 p260@16,70*16 | And there was a photo. It was very old. (.3) There was a boy in it, and he was upside down in the air, and there were about nine people lying on the ground behind him. (.3) And he was laughing. (.2) And he'd got a very small whistle round his neck.
+cu=pip | pip.jaw@-14 | pip"That's REF CRUMB," said Pip. (.3) pip"He's got TEETH."
+95 | pip.show.jaw@-14 p260@16,70*16 | He turned it over. (.2) Somebody had written on the back, in pencil. It said, three hundred and nine goals. (.3) And then it said, (.2) this season.
+95 | ! ref.stand.angry@30 pip.stand.fear@-14 | ref"I said the top drawer," said a voice. ~c38 (.5)
+# 12 .9
+== The boy who was too good
+95 | ref.sit.calm@20 pip.sit.jaw@-16 | He didn't shout. (.3) He made two cups of tea, and he sat down, and he looked at the boots for a long time. (.3) ref"I haven't told anybody this," he said. ref"I haven't told the KETTLE."
+41 | ! n119.run.joy@0 b44@14,46*1.2 | ref"I was quite good," he said. (.4) That's what he said. (.3) He was the best that there's ever been. He could stop a ball with his ear. He could pass it round a corner, and it'd wait for you.
+41 | ! n119.kick.joy@-20 b44@-8,46*1.2^fly=70,60,8,.8 n101.lie.sad@80 | He scored with his left foot. He scored with his right foot. (.2) He scored while he was tying a shoe. ~c33 (.3) He once scored from the bus. (.2) It was a different match.
+16 | ! n201.cheer.joy@0 | There were trains, just for him. (.2) There was a soup, with his face on it. (.3) They had to make the goals smaller. They had to make the pitch LONGER. They tied his feet together, once, to make it fair. He got nine.
+41 | n119.stand.smile@0 n251.lie.sad@60 | ref"And I won," he said. ref"Every time. Forty-nil. Sixty-nil. (.3) And at first, everybody cheered."
+41 | ! n119.stand.doubt@0 b44@14,46*1.2 | ref"And then one day, I came to the pitch, and there was nobody there." (.4) ref"The other team hadn't come. (.3) My team hadn't come." (.4) ref"There was just me, and the ball. (.3) And I realised that nobody had touched it, except me, for a year."
+41 | n81.sit.sad@30 n119.stand.sad@0 | ref"There was a little boy by the fence," he said. ref"He'd brought his own ball. I asked him if he wanted a game. (.3) And he said, what's the point?" (.5)
+95 cu=ref | ! ref.quiver@0 | ref"I'd broken it," he said. (.3) ref"I'd broken football. (.2) It's supposed to be for everybody."
+95 | ref.stand.calm@20 pip.sit.sad@-16 p22@0,66*8 | ref"So I put the boots away, and I bought a whistle. (.3) I thought, I'll look after it instead. (.4) And I made a law. So that I couldn't change my mind."
+95 | pip.stand.quiver@-16 ref.sit.sad@20 | pip"But it follows you," said Pip. ref"I know," he said. (.4) ref"I think that it's got a good memory."
+31 | ! ref.sit.calm@20 pip.sit.smile@-16 b53@0,46*1.2 | ref"I gave it away, once," he said. ref"I gave it to a man who was going to Peru. (.3) It was on my step in the morning. (.2) It had got a little hat on."
+# 13
+== Somebody talked
+9 | ! pip.sit.shy.fear@0 til.stand.doubt@-24 baz.stand.doubt@30 | He made Pip promise. And Pip's very good at promises. (.3) He kept it for a whole maths lesson. til"What did you find?" pip"Nothing," said Pip. pip"No boots."
+9 | ! til.stand.jaw@-24 baz.stand.jaw@30 pip.sit.blush@0 gus.stand.jaw@54 | (.4) til"BOOTS?" said everybody.
+31 | til.stand.shout@-24 baz.stand.shout@30 pip.stand.shy.fear@0 | So they made him tell them all of it. (.3) baz"Three hundred and NINE?" said Baz. He had to hold on to a tap. (.2) baz"I've got eleven. And I count the ones in training."
+3 | ! ref.up.fear@0 b53@-10,46*1.2^roll=30,1.4 pip.stand.shy.smile@-40 gus.stand.smile@50 | So we started to help it. The ball. (.2) We didn't mean any harm. We'd pass it NEAR him. (.3) ref"Behave," he'd say, and he'd go over it like a salmon. Gus rolled him one, and he hid behind a pigeon.
+59 | ! nan.sit.smile@0 pip.sit.smile@-26 | nan"Leave him be, dear," said Nana Dot. nan"He'll come to it, or he won't." (.3) pip"Did you ever see him play?" (.4) nan"See him?" she said. nan"I was in GOAL."
+59 | nan.sit.calm@0 til.sit.jaw@26 pip.sit.jaw@-26 | nan"He put twelve past me," said Nana. nan"In one afternoon. And every time, he picked the ball out of the net himself, so that I didn't have to bend down." (.4) nan"I wasn't cross. (.2) I just wanted another go."
+# 5 .9
+== One player short
+v10 wide | ! til.stand.focus@-60 baz.stand.focus@-40 pip.stand.focus@-20 ref.stand.calm@0 n251.stand.angry@56 | And then it was the cup final. ~c39 (.2) It was us against the Rovers. There were forty thousand people, and half of them were wearing the referee's face on a stick. (.3) He hated it. He'd worn a hat.
+v10 | ! ref.up.fear@0 b53@-14,46*1.2^roll=30,1.4 baz.stand.smile@40 | The ball was worse than ever. (.2) It wouldn't go to the middle for the kick-off. We had to put it there three times. (.3) ref"Please," he said to it. ref"Not TODAY. My mother's watching."
+v10 | ! til.run.focus@-10 b44@10,46*1.2 n251.run.angry@60 | And it was a good one. ~c33 {{ONE!}}:g We scored. ~c33 {{ONE ALL!}}:r They scored. ~c33 {{TWO ONE!}}:g (.2) By half-time it was three-three, and nobody could feel their legs.
+9 | ! gus.lie.dizzy@10 baz.stand.jaw@-24 bog.stand.fear@44 | And then things went wrong. (.2) Our winger had eaten a prawn. (.3) He'd eaten it at the same party as THEIR winger. ~c44 (.3) So they were both in the same bathroom. They've stayed in touch.
+v10 | ! ref.stand.doubt@0 bog.stand.fear@-30 n84.stand.angry@30 p286@0,66*16 | ref"You've got ten each," said Ref Crumb. (.2) And he opened the book. ref"Page six hundred. If both teams are one short, the match is off." ~a95 (.3) ref"Nobody wins. (.2) Everybody goes home."
+16 | n121.stand.sad@20 n169.sit.cry@-30 | (.3) And it went very quiet. Forty thousand people. (.3) You could hear somebody at the back, putting a scarf away. (.4)
+v10 | ! n84.stand.doubt@30 bog.stand.sad@-30 til.stand.sad@-50 | bog"Haven't you got ANYBODY?" said Coach Boggle. n84"I've got a cook," said their coach. n84"He's got a bad hip." (.3) bog"I've got a hat," said Coach Boggle.
+v10 | ! ref.stand.sad@10 b53@-40,46*1.2^roll=-6,3 | And then there was a little noise. ~c34 (.4) It came across the grass, all by itself. (.3) And it stopped at his foot. (.3) And it leaned on him.
+cu=ref | ref.quiver@10 | (.4) ref"Oh, you silly old thing," said Ref Crumb. (.3)
+v10 | ! nan.T24.stand.smug@-20 ref.stand.jaw@10 | nan"I'll hold your whistle," said Nana Dot. (.3) She was standing next to him. Nobody had seen her come. She'd got her kit on. (.2) nan"There's one missing on EACH side, dear. (.3) So it'd be fair."
+v10 | ref.think.doubt@10 nan.T24.stand.smile@-20 | ref"There's a law," he said. nan"Who wrote it?" said Nana. (.4) ref"I did." (.3) nan"Well, then," said Nana Dot. (.2) nan"Have you got a pen?"
+# 7 .9
+== One half each
+11 | ! ref.walk.focus.w(top:shirt,b,w_n:0)@0 p287@24,46*14 | He was gone for four minutes. (.3) And when he came out of the tunnel, he'd got a blue shirt on. (.2) And he'd got an orange one on, underneath. (.3) Nana had made them. She'd made them twenty years ago, and she'd been keeping them in a drawer. ~a72
+v10 | ! ref.stand.quiver.w(top:shirt,b,w_n:0)@0 b53@20,46*1.2 nan.T24.stand.smile@-24 | He walked to the middle. (.3) He'd got the golden boots on. And the whole stand stood up, and then the other stand stood up. (.3) And he looked at the ball, for about a week. ~a113 (.3) ref"One half each," he said. ref"And I'm not going to try very hard."
+v10 wide | ! ref.run.smile.w(top:shirt,b,w_n:0)@-10 b53@6,46*1.2 n251.run.angry@60 til.stand.jaw@-50 | And he touched it. (.4) ~a99 Just with the outside of his foot. (.3) And I promise you, the ball (.2) sighed. ~a85
+v10 | ! ref.run.joy.w(top:shirt,b,w_n:0)@-10^to=30 b53@6,46*1.2^roll=46,2 n251.lie.dizzy@66 baz.stand.jaw@-50 | And then he WENT! ~c29 He went past three of them, and he said sorry to each one! ref"Excuse me! Mind yourself! Lovely effort!" He went round the goalkeeper. And then he came back, because he'd enjoyed it!
+v10 | ! ref.kick.joy.w(top:shirt,b,w_n:0)@-10 b53@6,46*1.2^fly=76,56,8,.8 n101.up.joy@84 | ~c33 {{FOUR THREE!}}:g ~c37 (.2) Their goalkeeper CLAPPED! (.3) And he scored another one with his back. And another one with a sort of a sneeze. ~c33 {{SIX THREE!}}:g {{SEVEN THREE!}}:g
+v10 | ! nan.T24.stand.shout@0 ref.stand.smile.w(top:shirt,b,w_n:0)@24 | And then, after twenty-two minutes, there was a whistle. ~c39 nan"Change over!" said Nana. (.3) nan"Now you're on THEIR side."
+v10 | ! pip.stand.fear@-40 til.stand.fear@-60 ref.run.joy.w(top:shirt,o,w_n:0)@20 b53@4,46*1.2 | (.2) til"Oh no," said Tilly.
+v10 wide | ! ref.kick.joy.w(top:shirt,o,w_n:0)@20 b53@4,46*1.2^fly=-78,60,8,.8 gus.up.smile@-80 pip.lie.dizzy@-30 til.lie.dizzy@-50 | He went through us like a man who's late for a bus. ~c29 (.2) {{SEVEN FOUR!}}:r ~c33 {{SEVEN FIVE!}}:r ~c33 {{SEVEN SIX!}}:r Gus asked him to sign the ball, on the way past.
+75 | "7_-_6".w@0,100*2.8 "90_MINUTES".y@0,70*2 | One minute left. (.3) And he'd got the ball. (.4) And there was only Pip.
+v10 | ! ref.stand.smile.w(top:shirt,o,w_n:0)@16 b53@0,46*1.2 pip.stand.fear@-20 | (.3) And he could've gone round him. (.2) He could've gone THROUGH him. (.4) And he looked at Pip, and he stopped. (.3) ref"Go on," he said. ref"Try and take it off me."
+v10 | ! pip.kick.shout@-14 b53@4,46*1.2^roll=-30,1.6 ref.stand.joy.w(top:shirt,o,w_n:0)@16 | And Pip tried. (.2) He tried with everything. ~c35 (.3) And he GOT it! (.3) And Ref Crumb laughed. (.2) He's got a very loud laugh. It'd been in there for thirty years. ~c47
+v10 | ! pip.up.joy@-14 ref.stand.joy.w(top:shirt,o,w_n:0)@16 | pip"I took the ball off REF CRUMB!" shouted Pip. (.3) ref"You did," he said. (.2) ref"That's the first time in my life that anybody's done that." (.4) ref"Do you know, it's LOVELY."
+v10 | ! ref.run.joy.w(top:shirt,o,w_n:0)@-10 pip.run.joy@20 til.run.joy@-40 baz.run.joy@50 b53@34,46*1.2 | And then everybody wanted a go. (.2) Us, and them, and the wingers, from the bathroom. (.2) It wasn't really a match any more. It was just (.3) people, with a ball. (.3) Nobody noticed when it went in.
+75 | "7_-_7".g@0,100*3 | Seven-seven. ~c39 ~c49 (.4) And nobody was even cross.
+# 10 .9
+== Page nine hundred and one
+44 | ! ref.hold.smile@0 p429@0,60*20 nan.T24.stand.smile@24 n251.cheer.joy@70 pip.cheer.joy@-24 til.cheer.joy@-44 | They had to give the cup to somebody. So they gave it to the ball. (.3) It's got its own shelf.
+15 | ! ref.sit.smile@0 n66.point.joy@-36 n75.point.joy@36 | n66"How does it feel, to be the best in the world?" said the lady from the paper. (.3) And he thought about it. ref"Ask the boy," he said. ref"He took it off me."
+94 | ! ref.sit.calm@20 pip.stand.smile@-16 p286@0,64*16 | And on Monday, he was back in his yellow shirt. He'd got his whistle. (.3) pip"So are you going to play now?" said Pip. (.3) ref"No," he said. ref"I like this job. I like it when it's fair." (.4) And he turned to the back of the book.
+94 | ref.point.smile@20 pip.stand.jaw@-16 p286@0,64*16 | (.2) There was a new page. He'd written it himself. (.3) It said, the referee must not touch the ball. (.3) Except on Sundays.
+41 wide | ! ref.run.joy@0 b53@14,46*1.2 | So if you walk past the ground on a Sunday night, you'll see a light on. ~a67 (.3) And there's a man in there, and he's upside down, in the air. (.3) And he's laughing. (.4)
+41 | nan.T24.stand.smug@60 ref.kick.joy@-10 b53@6,46*1.2^fly=60,54,60,.8 | (.2) He hasn't scored yet. (.3) She's still quite good.
