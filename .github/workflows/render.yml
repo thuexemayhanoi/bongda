@@ -16,12 +16,17 @@ on:
         description: Make a copy under 400 MB as well
         type: boolean
         default: false
+      keep:
+        description: With "pieces" - take the sound of that run too and draw only the captions that were too wide
+        type: boolean
+        default: false
   workflow_call:
     inputs:
       year: { type: string, required: true }
       parts: { type: string, default: "16" }
       pieces: { type: string, default: "" }
       light: { type: boolean, default: false }
+      keep: { type: boolean, default: false }
 permissions:
   contents: read
   actions: read
@@ -46,17 +51,29 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+      - id: old
+        if: inputs.pieces != '' && inputs.keep
+        env: { GH_TOKEN: "${{ github.token }}", RUN: "${{ inputs.pieces }}" }
+        run: gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n "sound-$YEAR" -D "out/$YEAR" && echo "have=1" >> "$GITHUB_OUTPUT" || echo "no sound in that run, making it"
       - uses: actions/setup-python@v5
+        if: steps.old.outputs.have != '1'
         with: { python-version: "3.12", cache: pip }
       - uses: actions/setup-node@v4
+        if: steps.old.outputs.have != '1'
         with: { node-version: 22 }
       - uses: actions/cache@v4
+        if: steps.old.outputs.have != '1'
         with: { path: "~/.cache/kokoro\n~/.cache/huggingface", key: voice-models-2 }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig libcairo2
+        if: steps.old.outputs.have != '1'
       - run: pip install -q -r requirements.txt
+        if: steps.old.outputs.have != '1'
       - run: python3 make.py setup
+        if: steps.old.outputs.have != '1'
       - run: python3 qa/match_check.py "$YEAR"
+        if: steps.old.outputs.have != '1'
       - run: python3 make.py voice "$YEAR" && python3 make.py sound "$YEAR" && python3 make.py srt "$YEAR" && python3 make.py thumb "$YEAR"
+        if: steps.old.outputs.have != '1'
       - uses: actions/upload-artifact@v4
         with: { name: "sound-${{ inputs.year }}", path: "out/${{ inputs.year }}/sound.wav\nout/${{ inputs.year }}/captions.srt\nout/${{ inputs.year }}/thumb_*.jpg\nout/${{ inputs.year }}/voice", retention-days: 7 }
   draw:
@@ -79,9 +96,25 @@ jobs:
       - run: python3 make.py draw "$YEAR" ${{ matrix.part }} "$PARTS"
       - uses: actions/upload-artifact@v4
         with: { name: "piece-${{ inputs.year }}-${{ matrix.part }}", path: "out/${{ inputs.year }}/v_*.mp4", retention-days: 7, compression-level: 0 }
+  fix:
+    needs: plan
+    if: inputs.pieces != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig libcairo2 && mkdir -p ~/.fonts && cp assets/fonts/*.ttf ~/.fonts/ && fc-cache -f
+      - run: pip install -q numpy scipy cairocffi opencv-python-headless pillow
+      - run: python3 make.py fix "$YEAR"
+      - uses: actions/upload-artifact@v4
+        with: { name: "fix-${{ inputs.year }}", path: "out/${{ inputs.year }}/v_*.mp4", retention-days: 7, compression-level: 0, if-no-files-found: ignore }
   film:
-    needs: [sound, draw]
-    if: ${{ !cancelled() && needs.sound.result == 'success' && (needs.draw.result == 'success' || needs.draw.result == 'skipped') }}
+    needs: [sound, draw, fix]
+    if: ${{ !cancelled() && needs.sound.result == 'success' && (needs.draw.result == 'success' || needs.draw.result == 'skipped') && (needs.fix.result == 'success' || needs.fix.result == 'skipped') }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
@@ -98,6 +131,7 @@ jobs:
             gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n "$n" -D "out/$YEAR"
           done
           ls "out/$YEAR"/v_*.mp4 | wc -l
+          if [ -n "${{ inputs.pieces }}" ] && gh run download "$GITHUB_RUN_ID" -R "$GITHUB_REPOSITORY" -n "fix-$YEAR" -D fix; then ls fix; cp fix/v_*.mp4 "out/$YEAR/"; fi
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 && pip install -q numpy scipy soundfile cairocffi opencv-python-headless
       - run: python3 make.py join "$YEAR"
       - uses: actions/upload-artifact@v4

@@ -49,7 +49,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 42 | Euro 88 Final: Gullit and Van Basten in Munich, Netherlands vs Soviet Union | chưa có | [JPG](thumbs/042.jpg) | [JSON](seo/042.json) |  |
 |  | 44 | Euro 92 Final: The Team That Was on Holiday, Denmark vs Germany | chưa có | [JPG](thumbs/044.jpg) | [JSON](seo/044.json) |  |
 |  | 45 | 2011 Premier League: A Young Arsenal at Old Trafford, Arsenal vs Man United | chưa có | [JPG](thumbs/045.jpg) | [JSON](seo/045.json) |  |
-|  | 46 | 1993 Premier League: 26 Years of Waiting, Man United vs Sheffield Wednesday | chưa có | chưa có | [JSON](seo/046.json) |  |
+|  | 46 | 1993 Premier League: 26 Years of Waiting, Man United vs Sheffield Wednesday | chưa có | [JPG](thumbs/046.jpg) | [JSON](seo/046.json) |  |
 |  | 47 | Euro 2000 Final: The World Champions in Rotterdam, France vs Italy | chưa có | [JPG](thumbs/047.jpg) | [JSON](seo/047.json) |  |
 |  | 48 | 2019 Title Race: No Room for Error, Leicester vs Man City | chưa có | [JPG](thumbs/048.jpg) | [JSON](seo/048.json) |  |
 |  | 49 | Euro 84 Semi-Final: Platini's Summer, France vs Portugal | chưa có | [JPG](thumbs/049.jpg) | [JSON](seo/049.json) |  |
@@ -66,41 +66,41 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 60 | 2005 Champions League: Mourinho Meets Ronaldinho, Barcelona vs Chelsea | chưa có | [JPG](thumbs/060.jpg) | [JSON](seo/060.json) |  |
 |  | 61 | 2024 Champions League Semi-Final: Old Rivals, Bayern Munich vs Real Madrid | chưa có | [JPG](thumbs/061.jpg) | [JSON](seo/061.json) |  |
 |  | 62 | 2025 Champions League Final: Experience Against Youth, Inter vs PSG | chưa có | [JPG](thumbs/062.jpg) | [JSON](seo/062.json) |  |
-|  | 63 | 2013 Champions League Final: Germany Takes Wembley, Bayern Munich vs Dortmund | chưa có | chưa có | [JSON](seo/063.json) |  |
+|  | 63 | 2013 Champions League Final: Germany Takes Wembley, Bayern Munich vs Dortmund | chưa có | [JPG](thumbs/063.jpg) | [JSON](seo/063.json) |  |
 |  | 64 | Euro 2020 Last 16: Modric Against a Young Spain, Croatia vs Spain | chưa có | [JPG](thumbs/064.jpg) | [JSON](seo/064.json) |  |
 |  | 65 | Euro 2024 Quarter-Final: The Hosts Meet the Favourites, Germany vs Spain | chưa có | [JPG](thumbs/065.jpg) | [JSON](seo/065.json) |  |
-|  | 66 | 1997 Premier League: Anfield, One Year Later, Liverpool vs Newcastle | chưa có | chưa có | [JSON](seo/066.json) |  |
+|  | 66 | 1997 Premier League: Anfield, One Year Later, Liverpool vs Newcastle | chưa có | [JPG](thumbs/066.jpg) | [JSON](seo/066.json) |  |
 |  | 67 | 2016 Premier League: Leicester Are Watching, Chelsea vs Tottenham | chưa có | [JPG](thumbs/067.jpg) | [JSON](seo/067.json) |  |
 |  | 68 | 2019 Premier League Final Day: One Point Apart, Brighton vs Man City | chưa có | [JPG](thumbs/068.jpg) | [JSON](seo/068.json) |  |
 |  | 69 | 2020 Premier League: Champions in an Empty Ground, Aston Villa vs Liverpool | chưa có | [JPG](thumbs/069.jpg) | [JSON](seo/069.json) |  |
 |  | 70 | 2012 Premier League: The Leaders Against Fellaini, Everton vs Man United | chưa có | [JPG](thumbs/070.jpg) | [JSON](seo/070.json) |  |
 |  | 71 | 2009 Premier League: The Champions in Trouble, Man United vs Tottenham | chưa có | [JPG](thumbs/071.jpg) | [JSON](seo/071.json) |  |
 |  | 72 | 2008 North London Derby: Redknapp's First Trip, Arsenal vs Tottenham | chưa có | [JPG](thumbs/072.jpg) | [JSON](seo/072.json) |  |
-|  | 73 | 1996 Premier League: Shearer Meets the Champions, Man United vs Newcastle | chưa có | chưa có | [JSON](seo/073.json) |  |
+|  | 73 | 1996 Premier League: Shearer Meets the Champions, Man United vs Newcastle | chưa có | [JPG](thumbs/073.jpg) | [JSON](seo/073.json) |  |
 |  | 74 | 2012 North London Derby: Ten Points Between Them, Arsenal vs Tottenham | chưa có | [JPG](thumbs/074.jpg) | [JSON](seo/074.json) |  |
-|  | 75 | 1995 Premier League: Andy Cole at Old Trafford, Ipswich vs Man United | chưa có | chưa có | [JSON](seo/075.json) |  |
-|  | 76 | 1995 Premier League Final Day: The Other Ground, Man United vs West Ham | chưa có | chưa có | [JSON](seo/076.json) |  |
+|  | 75 | 1995 Premier League: Andy Cole at Old Trafford, Ipswich vs Man United | chưa có | [JPG](thumbs/075.jpg) | [JSON](seo/075.json) |  |
+|  | 76 | 1995 Premier League Final Day: The Other Ground, Man United vs West Ham | chưa có | [JPG](thumbs/076.jpg) | [JSON](seo/076.json) |  |
 |  | 77 | 2004 Premier League Final Day: One Match From History, Arsenal vs Leicester | chưa có | [JPG](thumbs/077.jpg) | [JSON](seo/077.json) |  |
 |  | 78 | 2024 Premier League Final Day: Two Points Ahead, Man City vs West Ham | chưa có | [JPG](thumbs/078.jpg) | [JSON](seo/078.json) |  |
-|  | 79 | 1998 Premier League: Wenger's Arsenal at Highbury, Arsenal vs Everton | chưa có | chưa có | [JSON](seo/079.json) |  |
+|  | 79 | 1998 Premier League: Wenger's Arsenal at Highbury, Arsenal vs Everton | chưa có | [JPG](thumbs/079.jpg) | [JSON](seo/079.json) |  |
 |  | 80 | 1977 European Cup Final: Keegan's Farewell in Rome, Gladbach vs Liverpool | chưa có | [JPG](thumbs/080.jpg) | [JSON](seo/080.json) |  |
 |  | 81 | 1984 European Cup Final: In Roma's Own Stadium, Liverpool vs Roma | chưa có | [JPG](thumbs/081.jpg) | [JSON](seo/081.json) |  |
 |  | 82 | 2001 Champions League Final: Kahn Meets Canizares, Bayern Munich vs Valencia | chưa có | [JPG](thumbs/082.jpg) | [JSON](seo/082.json) |  |
 |  | 83 | 1997 Champions League Final: The Holders in Munich, Dortmund vs Juventus | chưa có | [JPG](thumbs/083.jpg) | [JSON](seo/083.json) |  |
-|  | 84 | 1994 Champions League Final: Cruyff's Dream Team, AC Milan vs Barcelona | chưa có | chưa có | [JSON](seo/084.json) |  |
-|  | 85 | 1992 European Cup Final: Cruyff at Wembley, Barcelona vs Sampdoria | chưa có | chưa có | [JSON](seo/085.json) |  |
-|  | 86 | 1987 European Cup Final: Vienna Decides, Bayern Munich vs Porto | chưa có | chưa có | [JSON](seo/086.json) |  |
-|  | 87 | 1993 Champions League Final: Italy Against France, AC Milan vs Marseille | chưa có | chưa có | [JSON](seo/087.json) |  |
-|  | 88 | 1974 European Cup Final: Beckenbauer in Brussels, Atletico vs Bayern Munich | chưa có | chưa có | [JSON](seo/088.json) |  |
-|  | 89 | 1956 European Cup Final: The Very First One, Real Madrid vs Reims | chưa có | chưa có | [JSON](seo/089.json) |  |
+|  | 84 | 1994 Champions League Final: Cruyff's Dream Team, AC Milan vs Barcelona | chưa có | [JPG](thumbs/084.jpg) | [JSON](seo/084.json) |  |
+|  | 85 | 1992 European Cup Final: Cruyff at Wembley, Barcelona vs Sampdoria | chưa có | [JPG](thumbs/085.jpg) | [JSON](seo/085.json) |  |
+|  | 86 | 1987 European Cup Final: Vienna Decides, Bayern Munich vs Porto | chưa có | [JPG](thumbs/086.jpg) | [JSON](seo/086.json) |  |
+|  | 87 | 1993 Champions League Final: Italy Against France, AC Milan vs Marseille | chưa có | [JPG](thumbs/087.jpg) | [JSON](seo/087.json) |  |
+|  | 88 | 1974 European Cup Final: Beckenbauer in Brussels, Atletico vs Bayern Munich | chưa có | [JPG](thumbs/088.jpg) | [JSON](seo/088.json) |  |
+|  | 89 | 1956 European Cup Final: The Very First One, Real Madrid vs Reims | chưa có | [JPG](thumbs/089.jpg) | [JSON](seo/089.json) |  |
 |  | 90 | Euro 96 Final: The Outsiders at Wembley, Czech Republic vs Germany | chưa có | [JPG](thumbs/090.jpg) | [JSON](seo/090.json) |  |
 |  | 91 | Euro 2000: The Last Group Game in Bruges, Spain vs Yugoslavia | chưa có | [JPG](thumbs/091.jpg) | [JSON](seo/091.json) |  |
-|  | 92 | Euro 84 Final: Platini in Paris, France vs Spain | chưa có | chưa có | [JSON](seo/092.json) |  |
-|  | 93 | Euro 2008 Final: Forty-Four Years of Waiting, Germany vs Spain in Vienna | chưa có | chưa có | [JSON](seo/093.json) |  |
-|  | 94 | Euro 2012 Final: The Team Without a Striker, Italy vs Spain in Kyiv | chưa có | chưa có | [JSON](seo/094.json) |  |
+|  | 92 | Euro 84 Final: Platini in Paris, France vs Spain | chưa có | [JPG](thumbs/092.jpg) | [JSON](seo/092.json) |  |
+|  | 93 | Euro 2008 Final: Forty-Four Years of Waiting, Germany vs Spain in Vienna | chưa có | [JPG](thumbs/093.jpg) | [JSON](seo/093.json) |  |
+|  | 94 | Euro 2012 Final: The Team Without a Striker, Italy vs Spain in Kyiv | chưa có | [JPG](thumbs/094.jpg) | [JSON](seo/094.json) |  |
 |  | 95 | Euro 1964 Final: Yashin in Madrid, Soviet Union vs Spain | chưa có | [JPG](thumbs/095.jpg) | [JSON](seo/095.json) |  |
 |  | 96 | Euro 1960 Final: The First of Them All, Soviet Union vs Yugoslavia | chưa có | [JPG](thumbs/096.jpg) | [JSON](seo/096.json) |  |
-|  | 97 | 1971 Title Decider: One Night at White Hart Lane, Arsenal vs Tottenham | chưa có | chưa có | [JSON](seo/097.json) |  |
-|  | 98 | 1958 First Division: The Busby Babes at Highbury, Arsenal vs Man United | chưa có | chưa có | [JSON](seo/098.json) |  |
-|  | 99 | 1968 First Division Final Day: Manchester Waits, Man City vs Newcastle | chưa có | chưa có | [JSON](seo/099.json) |  |
-|  | 100 | 1967 First Division: Best, Law and Charlton, Man United vs West Ham | chưa có | chưa có | [JSON](seo/100.json) |  |
+|  | 97 | 1971 Title Decider: One Night at White Hart Lane, Arsenal vs Tottenham | chưa có | [JPG](thumbs/097.jpg) | [JSON](seo/097.json) |  |
+|  | 98 | 1958 First Division: The Busby Babes at Highbury, Arsenal vs Man United | chưa có | [JPG](thumbs/098.jpg) | [JSON](seo/098.json) |  |
+|  | 99 | 1968 First Division Final Day: Manchester Waits, Man City vs Newcastle | chưa có | [JPG](thumbs/099.jpg) | [JSON](seo/099.json) |  |
+|  | 100 | 1967 First Division: Best, Law and Charlton, Man United vs West Ham | chưa có | [JPG](thumbs/100.jpg) | [JSON](seo/100.json) |  |

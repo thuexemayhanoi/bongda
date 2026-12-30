@@ -9,6 +9,10 @@ on:
       pieces:
         description: Pictures are drawn already, only the sound is new. Number of the run that drew them (at most 7 days old)
         default: ""
+      keep:
+        description: With "pieces" - take the sound of that run too and draw only the captions that were too wide
+        type: boolean
+        default: false
       together:
         description: How many films at a time (1 to 9)
         default: "2"
@@ -42,3 +46,4 @@ jobs:
       parts: "8"
       pieces: ${{ inputs.pieces }}
       light: true
+      keep: ${{ inputs.keep }}

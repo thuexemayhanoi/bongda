@@ -104,12 +104,19 @@ def srt(y, d):
     S = json.load(open(f"matches/{y}/script.json", encoding="utf8"))
     st = lambda t: f"{int(t // 3600):02}:{int(t // 60) % 60:02}:{int(t) % 60:02},{int(round(t % 1 * 1000)) % 1000:03}"
     out = []
-    for i, l in enumerate(S["lines"]):
+    from engine import reel
+
+    for l in S["lines"]:
         p = f"{d}/voice/{l['id']}.wav"
         a, b = l["start"], l["start"] + sf.info(p).duration if os.path.exists(p) else l["end"]
-        w = l["caption"].split()
-        cut = min(range(1, len(w) + 1), key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))) - (12 if w[k - 1][-1] in ".!?," else -12 if k < len(w) and w[k - 1][0].isupper() and w[k][0].isupper() else 0)) if len(l["caption"]) > 42 else len(w)
-        out.append(f"{i + 1}\n{st(a)} --> {st(max(b, a + 0.8))}\n" + "\n".join(filter(None, (" ".join(w[:cut]), " ".join(w[cut:])))) + "\n")
+        b = max(b, a + 0.8)
+        P = reel.pages(l["caption"]) if len(l["caption"]) > 150 else [l["caption"]]
+        for q in P:
+            e = a + (b - a) * len(q) / sum(map(len, P[P.index(q) :]))
+            w = q.split()
+            cut = min(range(1, len(w) + 1), key=lambda k: abs(len(" ".join(w[:k])) - len(" ".join(w[k:]))) - (12 if w[k - 1][-1] in ".!?," else -12 if k < len(w) and w[k - 1][0].isupper() and w[k][0].isupper() else 0)) if len(q) > 42 else len(w)
+            out.append(f"{len(out) + 1}\n{st(a)} --> {st(e)}\n" + "\n".join(filter(None, (" ".join(w[:cut]), " ".join(w[cut:])))) + "\n")
+            a = e
     open(f"{d}/captions.srt", "w", encoding="utf8").write("\n".join(out))
     print(len(out), "subtitles in", f"{d}/captions.srt")
 
@@ -153,6 +160,19 @@ def draw(y, d, chunks, jobs):
         n = k + len(L)
         s = (time.time() - t0) / n
         print(f"{n}/{len(todo)} pieces, {s:.0f} s each, {T(s * (len(todo) - n))} left", flush=True)
+
+
+def wide(y):
+    "ten second pieces with a caption that was wider than the picture before long captions were cut into pages"
+    from PIL import ImageFont
+
+    f = ImageFont.truetype("assets/fonts/BarlowCondensed-Bold.ttf", 50)
+    out = set()
+    for l in json.load(open(f"matches/{y}/script.json", encoding="utf8"))["lines"]:
+        w = l["caption"].split()
+        if len(l["caption"]) > 150 and min(max(f.getlength(" ".join(w[:k])), f.getlength(" ".join(w[k:]))) for k in range(1, len(w))) > 1780:
+            out |= set(range(int(max(l["start"] - 0.1, 0) // 10), int((l["end"] + 0.2) // 10) + 1))
+    return sorted(out)
 
 
 def join(d, chunks, sound, out, cut=None):
@@ -214,7 +234,7 @@ def preview(y, a, b, d):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("what", choices="setup check stills thumb srt voice sound video draw join preview".split())
+    p.add_argument("what", choices="setup check stills thumb srt voice sound video draw fix join preview".split())
     p.add_argument("year", nargs="?", help="2014, or the number or key of a film in films/")
     p.add_argument("rest", type=float, nargs="*")
     p.add_argument("--from", dest="a", type=float)
@@ -253,6 +273,8 @@ if __name__ == "__main__":
 
         n = math.ceil(reel.Reel(y).n / 300)
         draw(y, d, range(int(q.rest[0]), n, int(q.rest[1])), q.jobs)
+    if q.what == "fix":  # films drawn before 31 Dec 2026: only the pieces with a caption that ran off the picture
+        draw(y, d, wide(y), q.jobs)
     if q.what == "join":
         srt(y, d)
         gate(y, d)

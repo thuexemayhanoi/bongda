@@ -65,6 +65,39 @@ def skel(x, y, h, pose, _D=sk.e.D):
     return [(p[0] + x, p[1] + y, p[2] + z) for p in R]
 
 
+def pages(t, most=130):
+    "a long caption in pieces that fit on two lines each: whole sentences together, a long sentence cut at a comma"
+    out = []
+    for q in re.findall(r"[^.!?]+[.!?]+[\"']?|[^.!?]+$", t):
+        q = q.strip()
+        while len(q) > most:
+            w = q.split()
+            k = min(range(1, len(w)), key=lambda i: abs(len(" ".join(w[:i])) - min(len(q) / 2, most)) - (40 if w[i - 1][-1] in ",;:" else 0))
+            out.append(" ".join(w[:k]))
+            q = " ".join(w[k:])
+        if q:
+            out.append(q)
+    P = []
+    for q in out:
+        if P and len(P[-1]) + 1 + len(q) <= most:
+            P[-1] += " " + q
+        else:
+            P.append(q)
+    return P
+
+
+def page(t, k):
+    "the piece that is spoken when the share k of the line is over"
+    P = pages(t) if len(t) > 150 else [t]
+    n = sum(map(len, P))
+    x = 0
+    for q in P:
+        x += len(q) / n
+        if k < x:
+            return q
+    return P[-1]
+
+
 class Reel:
     def __init__(s, year):
         s.m = m = director.Match(year)
@@ -661,7 +694,7 @@ class Reel:
     def words(s, q, v):
         c = q["cam"]
         m = s.m
-        o = dict(cap=next((l["caption"] for l in s.d["lines"] if l["start"] - 0.05 <= v < l["end"] + 0.15), None))
+        o = dict(cap=next((page(l["caption"], (v - l["start"]) / max(l["end"] - l["start"], 0.1)) for l in s.d["lines"] if l["start"] - 0.05 <= v < l["end"] + 0.15), None))
         live = s.kick - 0.3 <= v <= s.over_ + 0.3 and c not in ("card",)
         if live and not q.get("label"):
             o["hud"] = [*s.score(v), s.clock(v)]
