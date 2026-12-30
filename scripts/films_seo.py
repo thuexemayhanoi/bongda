@@ -25,9 +25,10 @@ def index():
     from datetime import datetime
     from zoneinfo import ZoneInfo
     J = sorted((json.load(open(p, encoding="utf8")) for p in glob.glob(f"{ROOT}/films/seo/*.json")), key=lambda o: (o.get("order", 999), o["number"]))
-    out = ["# Phim đã có đủ phụ đề, ảnh bìa và SEO", "", "Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng chỉ là đề xuất. Video không để trong repo.", "", "| Đăng | Trận số | Tiêu đề | Phụ đề | Ảnh bìa | SEO | Giờ Việt Nam đề xuất |", "|---|---|---|---|---|---|---|"]
+    Y = {o["number"]: o for o in json.load(open(f"{ROOT}/films/youtube.json", encoding="utf8"))} if os.path.exists(f"{ROOT}/films/youtube.json") else {}
+    out = ["# Phim đã có đủ phụ đề, ảnh bìa và SEO", "", "Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films/youtube.json` (đã hẹn trên kênh), chưa hẹn thì để trống. Video không để trong repo.", "", "| Đăng | Trận số | Tiêu đề | Phụ đề | Ảnh bìa | SEO | Lên kênh, giờ Việt Nam |", "|---|---|---|---|---|---|---|"]
     for o in J:
-        n = f"{o['number']:03}"; t = datetime.fromisoformat(o["proposed"]).astimezone(ZoneInfo("Asia/Ho_Chi_Minh")).strftime("%H:%M %d/%m/%Y") if "proposed" in o else ""
+        n = f"{o['number']:03}"; t = datetime.fromisoformat(Y[o["number"]]["public"]).astimezone(ZoneInfo("Asia/Ho_Chi_Minh")).strftime("%H:%M %d/%m/%Y") if o["number"] in Y else ""
         have = lambda f, w: f"[{w}]({f})" if os.path.exists(f"{ROOT}/films/{f}") else "chưa có"
         out.append(f"| {o.get('order', '')} | {o['number']} | {o['title'].replace(' | Stickman Football', '')} | {have(f'srt/{n}.srt', 'SRT')} | {have(f'thumbs/{n}.jpg', 'JPG')} | {have(f'seo/{n}.json', 'JSON')} | {t} |")
     open(f"{ROOT}/films/INDEX.md", "w", encoding="utf8").write("\n".join(out) + "\n")
