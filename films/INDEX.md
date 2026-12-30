@@ -48,3 +48,9 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 41 | 2014 Title Race: The Biggest Sunday, Liverpool vs Man City | chưa có | chưa có | [JSON](seo/041.json) |  |
 |  | 45 | 2011 Premier League: A Young Arsenal at Old Trafford, Arsenal vs Man United | chưa có | chưa có | [JSON](seo/045.json) |  |
 |  | 48 | 2019 Title Race: No Room for Error, Leicester vs Man City | chưa có | chưa có | [JSON](seo/048.json) |  |
+|  | 50 | 2004 Premier League: The Title at Stake in North London, Arsenal vs Tottenham | chưa có | chưa có | [JSON](seo/050.json) |  |
+|  | 51 | 2022 Champions League Semi-Final: The First Leg, Man City vs Real Madrid | chưa có | chưa có | [JSON](seo/051.json) |  |
+|  | 52 | 2018 Champions League Final: Klopp Against the Holders, Liverpool vs Real Madrid | chưa có | chưa có | [JSON](seo/052.json) |  |
+|  | 53 | 2002 Champions League Final: Zidane in Glasgow, Leverkusen vs Real Madrid | chưa có | chưa có | [JSON](seo/053.json) |  |
+|  | 54 | 2006 Champions League Final: Henry Meets Ronaldinho, Arsenal vs Barcelona | chưa có | chưa có | [JSON](seo/054.json) |  |
+|  | 55 | 2011 Champions League Final: Messi at Wembley, Barcelona vs Man United | chưa có | chưa có | [JSON](seo/055.json) |  |

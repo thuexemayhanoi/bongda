@@ -104,7 +104,10 @@ class Match:
                 b = 11 * s.code.index(e["team"])
                 for c in e["changes"]:
                     k = next((k for k in range(b, b + 11) if s.who[k][-1][1] == c["off"]), None)
-                    if k is not None:
+                    if k is not None and b in s.gone and k != b:  # the goalkeeper was sent off: the new one stands in goal, an outfield man goes
+                        s.who[b].append((s.gone.pop(b) + 2, c["on"], c.get("on_number"), False))
+                        s.gone[k] = e["t"] + 1.5
+                    elif k is not None:
                         s.who[k].append((e["t"] + 1.5, c["on"], c.get("on_number"), False))
             elif e.get("signal") == "red_card" and e.get("player"):
                 k = s.find(e["player"], e["t"], e.get("team"))
