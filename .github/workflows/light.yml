@@ -1,46 +1,51 @@
-# A lighter copy of finished films, Full HD still, under 400 MB each: what fits in the chat.  Started by hand only.
-name: Lighter copies
+# Film is joined already, but it has no small copy (the check stopped the run): checks it again and makes the copy.  Started by hand only.
+name: Small copy
 on:
   workflow_dispatch:
     inputs:
-      keys:
-        description: Keys of the films with spaces between them
-        required: true
-      run:
-        description: Number of the run that made them
+      films:
+        description: Run and key of each film with a colon between them (52829141170:031-frankfurt-realmadrid-1960 ...)
         required: true
 permissions:
   contents: read
   actions: read
-run-name: Lighter copies
+run-name: Small copies
 jobs:
   list:
     runs-on: ubuntu-latest
     outputs:
-      keys: ${{ steps.k.outputs.keys }}
+      films: ${{ steps.k.outputs.films }}
     env:
-      KEYS: ${{ inputs.keys }}
-      RUN: ${{ inputs.run }}
+      FILMS: ${{ inputs.films }}
     steps:
       - id: k
         run: |
-          [[ "$KEYS" =~ ^[0-9a-z\ -]+$ && "$RUN" =~ ^[0-9]+$ ]] || { echo "keys or run not valid"; exit 1; }
-          echo "keys=$(jq -cn --arg k "$KEYS" '$k | split(" ") | map(select(. != ""))')" >> "$GITHUB_OUTPUT"
+          [[ "$FILMS" =~ ^[0-9a-z\ :-]+$ ]] || { echo "films not valid"; exit 1; }
+          echo "films=$(jq -cn --arg k "$FILMS" '$k | split(" ") | map(select(. != "") | split(":") | {run: .[0], key: .[1]})')" >> "$GITHUB_OUTPUT"
   light:
     needs: list
     runs-on: ubuntu-latest
     timeout-minutes: 150
     strategy:
       fail-fast: false
-      max-parallel: 3
       matrix:
-        key: ${{ fromJSON(needs.list.outputs.keys) }}
+        film: ${{ fromJSON(needs.list.outputs.films) }}
+    env:
+      YEAR: ${{ matrix.film.key }}
+      RUN: ${{ matrix.film.run }}
     steps:
       - uses: actions/checkout@v4
-        with: { path: code }
-      - uses: actions/download-artifact@v4
-        with: { name: "film-${{ matrix.key }}", run-id: "${{ inputs.run }}", github-token: "${{ github.token }}" }
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: python3 code/scripts/light.py video.mp4 light.mp4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n "film-$YEAR" -D "out/$YEAR"
+        env: { GH_TOKEN: "${{ github.token }}" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2 && pip install -q numpy scipy soundfile cairocffi opencv-python-headless pillow
+      - run: |
+          set -o pipefail
+          python3 qa/film_check.py "$YEAR" "out/$YEAR/video.mp4" "out/$YEAR/sheet.jpg" | tee "out/$YEAR/check.txt"
       - uses: actions/upload-artifact@v4
-        with: { name: "light-${{ matrix.key }}", path: "light.mp4\ncaptions.srt", retention-days: 30, compression-level: 0 }
+        if: always()
+        with: { name: "report-${{ matrix.film.key }}", path: "out/${{ matrix.film.key }}/check.txt\nout/${{ matrix.film.key }}/sheet.jpg\nout/${{ matrix.film.key }}/captions.srt\nout/${{ matrix.film.key }}/thumb_*.jpg", retention-days: 90 }
+      - run: python3 scripts/light.py "out/$YEAR/video.mp4" "out/$YEAR/light.mp4"
+      - uses: actions/upload-artifact@v4
+        with: { name: "light-${{ matrix.film.key }}", path: "out/${{ matrix.film.key }}/light.mp4\nout/${{ matrix.film.key }}/captions.srt", retention-days: 30, compression-level: 0 }

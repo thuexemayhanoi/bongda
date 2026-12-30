@@ -36,7 +36,8 @@ def main(y, film, sheet=None):
     srt = os.path.join(os.path.dirname(film), "captions.srt")
     if os.path.exists(srt):
         s = open(srt, encoding="utf8").read()
-        if s.count("-->") != len(r.d["lines"]) or names(s):
+        want = sum(len(reel.pages(l["caption"])) if len(l["caption"]) > 150 else 1 for l in r.d["lines"])  # a long line has several pages
+        if s.count("-->") not in (want, len(r.d["lines"])) or names(s):
             bad.append(("subtitles", s.count("-->"), names(s)))
     else:
         bad.append(("no subtitles",))
