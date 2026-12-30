@@ -11,6 +11,8 @@ python3 make.py stills 1                # ảnh để duyệt
 
 Mô tả, thẻ, mốc chương cho YouTube: `python3 scripts/films_seo.py` ghi vào `films/seo/NNN.json`, câu mở đầu và thẻ lấy từ `films/seo.txt`. Ảnh bìa để đăng: `films/thumbs/NNN.jpg` (dùng ảnh này, không dùng thumb trong gói film cũ của lô 1). Phụ đề của tiếng đã chốt: `films/srt/NNN.srt`, chép từ `captions.srt` trong `report-<mã>` của lần dựng cuối. Bảng tổng theo thứ tự đăng: `films/INDEX.md` (cùng lệnh trên tự tạo).
 
+Lô 1 (20 phim) đã lên kênh ngày 30/12/2026: link và giờ đăng thật ở `films/youtube.json`, mỗi ngày 1 phim lúc 20h New York, từ 31/12/2026 đến 19/1/2027 (chủ kênh chọn). Giờ trong `INDEX.md` và `proposed` chỉ là đề xuất cũ.
+
 Dựng phim trên GitHub: Actions, "Render a match", ô `year` điền **mã phim đầy đủ** (`001-milan-liverpool-2005`). Cả lô: Actions, "Render a batch", ô `keys` điền các mã cách nhau bằng dấu cách, mỗi lúc dựng 2 phim.
 
 ## Viết một phim
