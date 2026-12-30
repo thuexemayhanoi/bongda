@@ -48,25 +48,27 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 41 | 2014 Title Race: The Biggest Sunday, Liverpool vs Man City | chưa có | [JPG](thumbs/041.jpg) | [JSON](seo/041.json) |  |
 |  | 45 | 2011 Premier League: A Young Arsenal at Old Trafford, Arsenal vs Man United | chưa có | [JPG](thumbs/045.jpg) | [JSON](seo/045.json) |  |
 |  | 48 | 2019 Title Race: No Room for Error, Leicester vs Man City | chưa có | [JPG](thumbs/048.jpg) | [JSON](seo/048.json) |  |
-|  | 50 | 2004 Premier League: The Title at Stake in North London, Arsenal vs Tottenham | chưa có | chưa có | [JSON](seo/050.json) |  |
-|  | 51 | 2022 Champions League Semi-Final: The First Leg, Man City vs Real Madrid | chưa có | chưa có | [JSON](seo/051.json) |  |
-|  | 52 | 2018 Champions League Final: Klopp Against the Holders, Liverpool vs Real Madrid | chưa có | chưa có | [JSON](seo/052.json) |  |
-|  | 53 | 2002 Champions League Final: Zidane in Glasgow, Leverkusen vs Real Madrid | chưa có | chưa có | [JSON](seo/053.json) |  |
-|  | 54 | 2006 Champions League Final: Henry Meets Ronaldinho, Arsenal vs Barcelona | chưa có | chưa có | [JSON](seo/054.json) |  |
-|  | 55 | 2011 Champions League Final: Messi at Wembley, Barcelona vs Man United | chưa có | chưa có | [JSON](seo/055.json) |  |
-|  | 56 | Euro 2004 Quarter-Final: Young Rooney in Lisbon, England vs Portugal | chưa có | chưa có | [JSON](seo/056.json) |  |
-|  | 57 | Euro 2016 Last 16: The Smallest Nation, England vs Iceland | chưa có | chưa có | [JSON](seo/057.json) |  |
-|  | 58 | 2016 Champions League Final: Madrid Against Madrid, Atletico vs Real Madrid | chưa có | chưa có | [JSON](seo/058.json) |  |
-|  | 59 | 2009 Champions League Semi-Final: Tension in London, Barcelona vs Chelsea | chưa có | chưa có | [JSON](seo/059.json) |  |
-|  | 60 | 2005 Champions League: Mourinho Meets Ronaldinho, Barcelona vs Chelsea | chưa có | chưa có | [JSON](seo/060.json) |  |
+|  | 50 | 2004 Premier League: The Title at Stake in North London, Arsenal vs Tottenham | chưa có | [JPG](thumbs/050.jpg) | [JSON](seo/050.json) |  |
+|  | 51 | 2022 Champions League Semi-Final: The First Leg, Man City vs Real Madrid | chưa có | [JPG](thumbs/051.jpg) | [JSON](seo/051.json) |  |
+|  | 52 | 2018 Champions League Final: Klopp Against the Holders, Liverpool vs Real Madrid | chưa có | [JPG](thumbs/052.jpg) | [JSON](seo/052.json) |  |
+|  | 53 | 2002 Champions League Final: Zidane in Glasgow, Leverkusen vs Real Madrid | chưa có | [JPG](thumbs/053.jpg) | [JSON](seo/053.json) |  |
+|  | 54 | 2006 Champions League Final: Henry Meets Ronaldinho, Arsenal vs Barcelona | chưa có | [JPG](thumbs/054.jpg) | [JSON](seo/054.json) |  |
+|  | 55 | 2011 Champions League Final: Messi at Wembley, Barcelona vs Man United | chưa có | [JPG](thumbs/055.jpg) | [JSON](seo/055.json) |  |
+|  | 56 | Euro 2004 Quarter-Final: Young Rooney in Lisbon, England vs Portugal | chưa có | [JPG](thumbs/056.jpg) | [JSON](seo/056.json) |  |
+|  | 57 | Euro 2016 Last 16: The Smallest Nation, England vs Iceland | chưa có | [JPG](thumbs/057.jpg) | [JSON](seo/057.json) |  |
+|  | 58 | 2016 Champions League Final: Madrid Against Madrid, Atletico vs Real Madrid | chưa có | [JPG](thumbs/058.jpg) | [JSON](seo/058.json) |  |
+|  | 59 | 2009 Champions League Semi-Final: Tension in London, Barcelona vs Chelsea | chưa có | [JPG](thumbs/059.jpg) | [JSON](seo/059.json) |  |
+|  | 60 | 2005 Champions League: Mourinho Meets Ronaldinho, Barcelona vs Chelsea | chưa có | [JPG](thumbs/060.jpg) | [JSON](seo/060.json) |  |
 |  | 61 | 2024 Champions League Semi-Final: Old Rivals, Bayern Munich vs Real Madrid | chưa có | chưa có | [JSON](seo/061.json) |  |
 |  | 62 | 2025 Champions League Final: Experience Against Youth, Inter vs PSG | chưa có | chưa có | [JSON](seo/062.json) |  |
 |  | 63 | 2013 Champions League Final: Germany Takes Wembley, Bayern Munich vs Dortmund | chưa có | chưa có | [JSON](seo/063.json) |  |
 |  | 64 | Euro 2020 Last 16: Modric Against a Young Spain, Croatia vs Spain | chưa có | chưa có | [JSON](seo/064.json) |  |
 |  | 65 | Euro 2024 Quarter-Final: The Hosts Meet the Favourites, Germany vs Spain | chưa có | chưa có | [JSON](seo/065.json) |  |
-|  | 67 | 2016 Premier League: Leicester Are Watching, Chelsea vs Tottenham | chưa có | chưa có | [JSON](seo/067.json) |  |
-|  | 68 | 2019 Premier League Final Day: One Point Apart, Brighton vs Man City | chưa có | chưa có | [JSON](seo/068.json) |  |
+|  | 67 | 2016 Premier League: Leicester Are Watching, Chelsea vs Tottenham | chưa có | [JPG](thumbs/067.jpg) | [JSON](seo/067.json) |  |
+|  | 68 | 2019 Premier League Final Day: One Point Apart, Brighton vs Man City | chưa có | [JPG](thumbs/068.jpg) | [JSON](seo/068.json) |  |
 |  | 69 | 2020 Premier League: Champions in an Empty Ground, Aston Villa vs Liverpool | chưa có | chưa có | [JSON](seo/069.json) |  |
-|  | 70 | 2012 Premier League: The Leaders Against Fellaini, Everton vs Man United | chưa có | chưa có | [JSON](seo/070.json) |  |
-|  | 71 | 2009 Premier League: The Champions in Trouble, Man United vs Tottenham | chưa có | chưa có | [JSON](seo/071.json) |  |
-|  | 78 | 2024 Premier League Final Day: Two Points Ahead, Man City vs West Ham | chưa có | chưa có | [JSON](seo/078.json) |  |
+|  | 70 | 2012 Premier League: The Leaders Against Fellaini, Everton vs Man United | chưa có | [JPG](thumbs/070.jpg) | [JSON](seo/070.json) |  |
+|  | 71 | 2009 Premier League: The Champions in Trouble, Man United vs Tottenham | chưa có | [JPG](thumbs/071.jpg) | [JSON](seo/071.json) |  |
+|  | 72 | 2008 North London Derby: Redknapp's First Trip, Arsenal vs Tottenham | chưa có | chưa có | [JSON](seo/072.json) |  |
+|  | 74 | 2012 North London Derby: Ten Points Between Them, Arsenal vs Tottenham | chưa có | chưa có | [JSON](seo/074.json) |  |
+|  | 78 | 2024 Premier League Final Day: Two Points Ahead, Man City vs West Ham | chưa có | [JPG](thumbs/078.jpg) | [JSON](seo/078.json) |  |

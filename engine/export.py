@@ -148,7 +148,7 @@ def assets(r, out):
     if not os.path.exists(f"{out}/world.json"):
         w, F = world(r.y)
         if (r.d.get("info") or {}).get("attendance") == 0:  # played behind closed doors
-            F = F[:0]
+            F, w["flags"] = F[:0], []
             for q in w["panels"]:
                 q["n"] = q["a"] = 0
         F.tofile(f"{out}/crowd.bin")

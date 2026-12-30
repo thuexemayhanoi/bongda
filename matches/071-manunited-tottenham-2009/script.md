@@ -1,6 +1,6 @@
 # 2009 Premier League: The Champions in Trouble, Man United vs Tottenham | Stickman Football
 
-Video 21:56 · Old Trafford, Manchester, England · 2009-04-25 · kick-off 17:30 · referee Howard Webb (England)
+Video 21:49 · Old Trafford, Manchester, England · 2009-04-25 · kick-off 17:30 · referee Howard Webb (England)
 
 Thumbnail text: **OLD TRAFFORD 2009**
 
@@ -149,105 +149,106 @@ Only the time and the words. Who reads a line, and whether the play in it is sim
 `11:48` Tottenham have won the second ball. It is Palacios's now.  
 `11:52` Evra gets there with the outside of his boot.  
 `11:59` It looks as if somebody had plugged them in at half-time.  
-`12:07` Van der Sar claps his hands, wants everybody out, and gives it to Ferdinand.  
-`12:12` He finds Rooney, with his back to goal.  
-`12:15` Lennon picks his pocket.  
-`12:16` The first touch from Rooney has been lovely. It gives him a second that others do not have.  
-`12:29` Berbatov takes it down with the tip of his toe, from forty metres. It sticks there.  
-`12:37` Lennon has a picture in his head, and he is waiting for the others to see it.  
-`12:42` Rooney closes him down, but King is out the other side.  
-`12:46` Tottenham lose their patience, and then they lose the ball.  
-`12:52` Man United are leaving a lot of room when they lose it. That is a risk.  
-`12:59` Rooney sends Carrick away. Gomes comes out, he puts his hand on the ball! And Carrick falls!  
-`13:06` Howard Webb points to the spot! Penalty! And the Tottenham players can not believe it!  
-`13:11` He touched the ball! The ball went to the side, all of you have seen it! That is not a penalty, not in Manchester, and not on the moon!  
-`13:21` Ronaldo puts it down. He waits.  
-`13:23` In! Two one! Whether it was one or not, now it is one!  
-`13:27` Ronaldo, number seven, in the fifty-seventh minute. Man United one, Tottenham two.  
-`13:32` He looks at the goalkeeper for a very long time. Gomes is still angry, he is still talking to the referee in his head. A goalkeeper who is angry jumps too early.  
-`13:45` Ferdinand drives it along the ground to Berbatov.  
-`13:48` Fletcher slips it down the side for Rooney.  
-`13:51` Not this time. Lennon gets back in time.  
-`13:57` Lennon looks over both shoulders before it comes to him.  
-`14:00` Vidic leaves a leg there, just long enough.  
-`14:03` Fletcher is doing the dirty work. Nobody will remember it tomorrow, except his team-mates.  
-`14:10` Man United from the throw-in. Fletcher has come over to help.  
-`14:14` Fletcher rolls it behind the heel of Jenas, for Rooney.  
-`14:18` Corluka matches him step for step, and wins it on the line.  
-`14:28` Fresh legs for Man United. On comes Scholes. Off goes Fletcher.  
-`14:37` Scholes is on, for Fletcher.  
-`14:41` Corluka hooks it over his shoulder to Palacios.  
-`14:45` That is where Bent wanted it a second ago.  
-`14:48` Everybody in here has an opinion about Bent. Including Vidic.  
-`14:57` Palacios runs into every hole.  
-`15:02` Palacios wins it, gives it, and goes to win it again. That is his whole job.  
-`15:08` Yellow card for Scholes, of Man United.  
-`15:13` Watch how Rooney uses his body. King can see the ball, but he cannot get to it.  
-`15:19` You can see Corluka counting heads. He wants to know who is behind him.  
-`15:24` Ronaldo pushes it to the left, to Rooney. The angle is small!  
-`15:29` At the near post! Two each! They have been knocking for ten minutes, and now the door is broken!  
-`15:35` I had two nil on my paper. I will have to get another paper.  
-`15:39` Rooney, number ten, in the sixty-seventh minute. It is two each.  
-`15:44` Straight away again! Rooney, on the left, high, to the far post! Ronaldo is flying!  
-`15:50` With his head, down low! Three two! They have turned it round! In sixty seconds!  
-`15:55` Did you hear that? I did not hear it! I can not hear anything any more!  
-`15:59` Ronaldo, number seven, in the sixty-eighth minute. Man United three, Tottenham two.  
-`16:05` He is the winger, he has nothing to look for in there. But when Rooney gets his head up, he starts from fifteen metres away. He is horizontal in the air, like a swimmer from the block.  
-`16:17` Can we go back to the goal from Rooney for a second? Everybody thinks that he will cross it, or that he will shoot at the far corner. Gomes thinks so too, he moves one foot. And he goes past the foot, on the short side.  
-`16:31` O'Shea for Rafael.  
-`16:34` The board goes up for Man United. O'Shea comes on for Rafael.  
-`16:39` Berbatov is not getting much service. He may have to come and find it.  
-`16:48` And now the other way round! Ronaldo crosses, Rooney is there!  
-`16:53` He takes it down, he shoots, Woodgate gets a leg to it, and it crawls over the line! Four two!  
-`16:59` That is a hailstorm! That is not football, that is weather!  
-`17:03` Rooney, number ten, in the seventy-first minute. Man United four, Tottenham two.  
-`17:08` He lets himself have one touch. Woodgate throws everything that he has got at it. It bounces off his knee, and he turns round, and he runs after it. The two of them get to the line together, the ball a little bit earlier.  
-`17:24` Tottenham have left the back door open a little. Has anybody noticed?  
-`17:30` Tottenham! Bent goes inside, he bends it!  
-`17:33` Past the post! Van der Sar only looked.  
-`17:43` Tottenham are standing there as if they had been in a car accident.  
-`17:50` Webb has the best view in the ground, and the hardest job.  
-`17:57` King plays it back too short, Gomes heads it away, far out of his goal, and Berbatov lobs it!  
-`18:03` Gomes runs back, and he catches it! What a man!  
-`18:09` Man United bring it out on the left, through O'Shea.  
-`18:13` Tottenham are organised again, and the moment has gone.  
-`18:16` Man United are counting seconds, Tottenham are counting chances.  
-`18:21` Rooney crosses once more. Berbatov heads it, Gomes saves! It comes back to him!  
-`18:27` Through his legs! Five two! And that against his old club!  
-`18:31` He looks as if he had just posted a letter. I love that man.  
-`18:34` Berbatov, number nine, in the seventy-ninth minute. Man United five, Tottenham two.  
-`18:40` First he heads it down, that is good, and Gomes is better. But it hits a defender, and it comes back. And then he does it as he always does, with no hurry at all. A little poke, between the knees.  
-`18:53` It is a strange thing with Old Trafford. If they get one here, the goal in front of that end becomes a metre wider.  
-`19:08` Keane has a big one!  
-`19:09` Van der Sar puts out his hand. It is good that he is still awake.  
-`19:17` Evra would rather be anywhere else than one against one with Keane.  
-`19:22` A square ball, Corluka to Modric, and Tottenham settle down again.  
-`19:27` Bent turns Evra one way, and goes the other.  
-`19:30` Evra slows him down until help arrives.  
-`19:32` Keane has not had a clean look at goal yet. He only ever needs one.  
-`19:38` Loose ball, and it is Ronaldo who gets there.  
-`19:41` Carrick plays it early, and Berbatov is on his bike.  
-`19:45` And King waits, waits, and takes it from him.  
-`19:50` Changes for Tottenham. Huddlestone replaces Keane. Modric goes off, and Bale is on.  
-`19:56` Berbatov lets Ronaldo go, he wants his third one!  
-`19:59` Past the post, with his left.  
-`20:05` Assou-Ekotto gives it, gets it, and gives it again.  
-`20:09` Ferdinand reads the one-two and walks through the middle of it.  
-`20:13` The clock is the best defender Man United have got.  
-`20:19` A long throw from Van der Sar, and Carrick is on to it.  
-`20:22` Carrick plays it round the corner to Rooney.  
-`20:25` King covers the run, Bale takes the ball. Nicely done.  
-`20:31` Tottenham need something special, and they need it soon.  
-`20:40` That was the last kick. The referee ends it!  
-`20:43` Five goals in twenty-two minutes. I have needed longer for a boiled egg.  
-`20:47` From two nil down. And the first one of them should perhaps not have been one.  
-`20:52` Howard Webb looked at the pictures afterwards, and he said that he had made a mistake. It was the ball.  
-`20:59` That is honest. It does not help Tottenham very much, but it is honest.  
-`21:03` United are three points in front again. Three weeks later they had it, their third league title in a row, and the eighteenth all together. As many as Liverpool.  
-`21:13` And the bus with the Liverpool players arrived at home in the meantime. I believe that nobody was singing on it.  
-`21:21` Goals for Man United. Ronaldo, fifty-seven and sixty-eight. Rooney, sixty-seven and seventy-one. Berbatov, seventy-nine.  
-`21:28` Goals for Tottenham. Bent, twenty-nine. Modric, thirty-two.  
-`21:32` And the referee goes home with three yellow cards in his notes.  
-`21:36` If you are two goals behind, change something at half-time. Even if it is only the light bulb.  
-`21:42` The record gives us the goals, the cards and the chances. We give you the running in between.  
-`21:48` That was a good one. We know a few more like it, and they are all here.  
+`12:07` Man United go left, right, left, like a man looking for his keys.  
+`12:11` Rafael shapes to go long, and then rolls it to Ronaldo.  
+`12:15` It bounces up off his shin, and Lennon is on it.  
+`12:19` Berbatov takes it down with the tip of his toe, from forty metres. It sticks there.  
+`12:29` Tottenham are in front, and they look as if they had never been anywhere else.  
+`12:33` King gives it, gets it, and gives it again.  
+`12:36` Man United get bodies round it, and it comes out the other side.  
+`12:43` Rooney sends Carrick away. Gomes comes out, he puts his hand on the ball! And Carrick falls!  
+`12:50` Howard Webb points to the spot! Penalty! And the Tottenham players can not believe it!  
+`12:55` He touched the ball! The ball went to the side, all of you have seen it! That is not a penalty, not in Manchester, and not on the moon!  
+`13:07` Ronaldo puts it down. He waits.  
+`13:10` In! Two one! Whether it was one or not, now it is one!  
+`13:13` Ronaldo, number seven, in the fifty-seventh minute. Man United one, Tottenham two.  
+`13:19` He looks at the goalkeeper for a very long time. Gomes is still angry, he is still talking to the referee in his head. A goalkeeper who is angry jumps too early.  
+`13:32` Lennon wins it, gives it, and goes to win it again. That is his whole job.  
+`13:39` Van der Sar sweeps it up with his feet, and finds Evra.  
+`13:43` Assou-Ekotto has seen that one before.  
+`13:45` Rooney has been quiet. I never trust him when he is quiet.  
+`13:52` Palacios, on the outside, and Keane has gone inside to make the room.  
+`13:56` Keane lets it run too far, and Ferdinand mops up.  
+`14:00` Gomes has a good voice. You can hear him from up here.  
+`14:04` Vidic to Van der Sar, Van der Sar to Evra. They want Tottenham to come and get it.  
+`14:10` Man United are knocking on the door now. Fletcher, Rooney, Carrick.  
+`14:14` Woodgate gets up early, and gets it away.  
+`14:20` Fresh legs for Man United. On comes Scholes. Off goes Fletcher.  
+`14:29` Scholes is on, for Fletcher.  
+`14:35` Jenas slips it down the side for Keane.  
+`14:38` Nothing there for Tottenham this time.  
+`14:41` A match like this one, Webb needs good legs and a thick skin.  
+`14:49` Palacios runs into every hole.  
+`14:55` Tottenham are happy to sit and wait. It takes patience to break that down.  
+`15:00` Yellow card for Scholes, of Man United.  
+`15:05` Man United put more men forward now. That is brave, and it is dangerous.  
+`15:09` Vidic plays the easy one to Carrick, and moves for the return.  
+`15:13` Snuffed out by Modric.  
+`15:16` Ronaldo pushes it to the left, to Rooney. The angle is small!  
+`15:21` At the near post! Two each! They have been knocking for ten minutes, and now the door is broken!  
+`15:27` I had two nil on my paper. I will have to get another paper.  
+`15:31` Rooney, number ten, in the sixty-seventh minute. It is two each.  
+`15:36` Straight away again! Rooney, on the left, high, to the far post! Ronaldo is flying!  
+`15:42` With his head, down low! Three two! They have turned it round! In sixty seconds!  
+`15:47` Did you hear that? I did not hear it! I can not hear anything any more!  
+`15:51` Ronaldo, number seven, in the sixty-eighth minute. Man United three, Tottenham two.  
+`15:57` He is the winger, he has nothing to look for in there. But when Rooney gets his head up, he starts from fifteen metres away. He is horizontal in the air, like a swimmer from the block.  
+`16:09` Can we go back to the goal from Rooney for a second? Everybody thinks that he will cross it, or that he will shoot at the far corner. Gomes thinks so too, he moves one foot. And he goes past the foot, on the short side.  
+`16:23` O'Shea for Rafael.  
+`16:26` The board goes up for Man United. O'Shea comes on for Rafael.  
+`16:34` Tottenham are leaving a lot of room when they lose it. That is a risk.  
+`16:40` And now the other way round! Ronaldo crosses, Rooney is there!  
+`16:45` He takes it down, he shoots, Woodgate gets a leg to it, and it crawls over the line! Four two!  
+`16:51` That is a hailstorm! That is not football, that is weather!  
+`16:55` Rooney, number ten, in the seventy-first minute. Man United four, Tottenham two.  
+`17:00` He lets himself have one touch. Woodgate throws everything that he has got at it. It bounces off his knee, and he turns round, and he runs after it. The two of them get to the line together, the ball a little bit earlier.  
+`17:16` Tottenham need something special, and they need it soon.  
+`17:22` Tottenham! Bent goes inside, he bends it!  
+`17:25` Past the post! Van der Sar only looked.  
+`17:35` Tottenham are standing there as if they had been in a car accident.  
+`17:43` They are not leaving Bent alone again. Two men, every time.  
+`17:49` King plays it back too short, Gomes heads it away, far out of his goal, and Berbatov lobs it!  
+`17:55` Gomes runs back, and he catches it! What a man!  
+`18:01` Jenas drops deep to collect it.  
+`18:03` Jenas rolls it behind the heel of Ronaldo, for Bent.  
+`18:07` Ronaldo throws a leg at it, and that is enough.  
+`18:13` Rooney crosses once more. Berbatov heads it, Gomes saves! It comes back to him!  
+`18:19` Through his legs! Five two! And that against his old club!  
+`18:23` He looks as if he had just posted a letter. I love that man.  
+`18:26` Berbatov, number nine, in the seventy-ninth minute. Man United five, Tottenham two.  
+`18:32` First he heads it down, that is good, and Gomes is better. But it hits a defender, and it comes back. And then he does it as he always does, with no hurry at all. A little poke, between the knees.  
+`18:45` It is a strange thing with Old Trafford. If they get one here, the goal in front of that end becomes a metre wider.  
+`19:00` Keane has a big one!  
+`19:01` Van der Sar puts out his hand. It is good that he is still awake.  
+`19:09` Rooney peels off Corluka, and points to where he wants it.  
+`19:13` Corluka heads it away.  
+`19:15` Rooney is pulling them all over the place, and somebody should use it.  
+`19:20` Assou-Ekotto kills it with his first touch.  
+`19:23` Modric clips it up to the head of Bent.  
+`19:26` That is a good, honest tackle from Evra.  
+`19:31` Man United start again from the back, with O'Shea.  
+`19:34` Rooney drops off the front, and Ronaldo sees him.  
+`19:38` Jenas saw that coming from a long way off.  
+`19:42` Changes for Tottenham. Huddlestone replaces Keane. Modric goes off, and Bale is on.  
+`19:48` Berbatov lets Ronaldo go, he wants his third one!  
+`19:52` Past the post, with his left.  
+`19:56` Berbatov is on his own up there. He looks lonely.  
+`20:01` Tottenham are sending everybody forward. It leaves Gomes very lonely.  
+`20:08` Corluka looks up, and he has options.  
+`20:11` Huddlestone plays it off Ferdinand and keeps going.  
+`20:14` Ferdinand leans in, and Bent goes nowhere.  
+`20:17` Huddlestone likes it to his feet. Give it to him to his feet.  
+`20:23` Webb has the best view in the ground, and the hardest job.  
+`20:32` That was the last kick. The referee ends it!  
+`20:35` Five goals in twenty-two minutes. I have needed longer for a boiled egg.  
+`20:39` From two nil down. And the first one of them should perhaps not have been one.  
+`20:44` Howard Webb looked at the pictures afterwards, and he said that he had made a mistake. It was the ball.  
+`20:51` That is honest. It does not help Tottenham very much, but it is honest.  
+`20:55` United are three points in front again. Three weeks later they had it, their third league title in a row, and the eighteenth all together. As many as Liverpool.  
+`21:05` And the bus with the Liverpool players arrived at home in the meantime. I believe that nobody was singing on it.  
+`21:13` Goals for Man United. Ronaldo, fifty-seven and sixty-eight. Rooney, sixty-seven and seventy-one. Berbatov, seventy-nine.  
+`21:20` Goals for Tottenham. Bent, twenty-nine. Modric, thirty-two.  
+`21:24` And the referee goes home with three yellow cards in his notes.  
+`21:28` If you are two goals behind, change something at half-time. Even if it is only the light bulb.  
+`21:34` What you will find in the books is what we took from the books. The rest we filled in, one pass at a time.  
+`21:41` Tell us who was the best man on the pitch. We are curious, and we will read it.  
