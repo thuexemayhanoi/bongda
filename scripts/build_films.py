@@ -196,7 +196,7 @@ class Match(B.Match):
         for t in s.t:
             kt = t["kit"]; two = f"{d.get('colour_' + t['code']) or ''}"
             pt = kt.get("pattern"); c1, c2 = B.colour(kt["shirt"]), B.colour(kt.get("shirt2", "#ffffff"))
-            s.say("m", f"{t['team']} are in " + (two or (f"{c1} and {c2} {pt}" if pt in ("stripes", "hoops") else f"{c1}" if kt["shirt"] == kt["shorts"] else f"{c1} shirts and {B.colour(kt['shorts'])} shorts")) + ".", "sourced", shot="teams")
+            s.say("m", [f"{t['team']} are in ", f"{t['team']} play in ", f"{t['team']} have come out in ", f"{t['team']} are the ones in ", f"For {t['team']} it is ", f"You will know {t['team']} by the "][(int(d["n"]) if str(d.get("n", "")).isdigit() else sum(map(ord, d["key"]))) % 6] + (two or (f"{c1} and {c2} {pt}" if pt in ("stripes", "hoops") else f"{c1}" if kt["shirt"] == kt["shorts"] else f"{c1} shirts and {B.colour(kt['shorts'])} shorts")) + ".", "sourced", shot="teams")
         nm, _, na = d["ref"].partition(" ("); s.say("m", f"The referee is {nm}, from {na.rstrip(')')}.", "sourced"); s.say("m", s.fixed("kick"), "sourced"); s.now += .6
 
     def blocks(s):
