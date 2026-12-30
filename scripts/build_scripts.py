@@ -348,7 +348,7 @@ class Match:
         """Spread the laws and the facts over the quiet minutes, away from everything that is on record."""
         n = len(laws) + len(facts); at = {round((i + .5) * n / len(laws)) for i in range(len(laws))} if laws else set(); L, F = list(laws), list(facts)
         facts = [L.pop(0) if L and (i in at or not F) else F.pop(0) if F else L.pop(0) for i in range(n)]
-        busy = [k["m"] for k in out]; hi = 112 if s.m["extra_time"] else 86; free = [m for m in range(5, hi) if m not in (44, 45, 46, 47, 89, 90, 91, 104, 105, 106) and all(abs(m - b) >= 1.6 for b in busy)]
+        busy = [k["m"] for k in out]; hi = getattr(s, "hi", 0) or (112 if s.m["extra_time"] else 86); free = [m for m in range(5, hi) if m not in (44, 45, 46, 47, 89, 90, 91, 104, 105, 106) and all(abs(m - b) >= 1.6 for b in busy)]
         for i, (v, x, *law) in enumerate(facts):
             want = 5 + (hi - 6) * (i + .5) / len(facts)
             if not free: break

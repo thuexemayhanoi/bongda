@@ -46,7 +46,10 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 39 | Euro 2020 Last 16: World Champions in Bucharest, France vs Switzerland | chưa có | [JPG](thumbs/039.jpg) | [JSON](seo/039.json) |  |
 |  | 40 | 2012 Premier League: The Title Derby, Man City vs Man United | chưa có | [JPG](thumbs/040.jpg) | [JSON](seo/040.json) |  |
 |  | 41 | 2014 Title Race: The Biggest Sunday, Liverpool vs Man City | chưa có | [JPG](thumbs/041.jpg) | [JSON](seo/041.json) |  |
+|  | 42 | Euro 88 Final: Gullit and Van Basten in Munich, Netherlands vs Soviet Union | chưa có | chưa có | [JSON](seo/042.json) |  |
+|  | 44 | Euro 92 Final: The Team That Was on Holiday, Denmark vs Germany | chưa có | chưa có | [JSON](seo/044.json) |  |
 |  | 45 | 2011 Premier League: A Young Arsenal at Old Trafford, Arsenal vs Man United | chưa có | [JPG](thumbs/045.jpg) | [JSON](seo/045.json) |  |
+|  | 47 | Euro 2000 Final: The World Champions in Rotterdam, France vs Italy | chưa có | chưa có | [JSON](seo/047.json) |  |
 |  | 48 | 2019 Title Race: No Room for Error, Leicester vs Man City | chưa có | [JPG](thumbs/048.jpg) | [JSON](seo/048.json) |  |
 |  | 50 | 2004 Premier League: The Title at Stake in North London, Arsenal vs Tottenham | chưa có | [JPG](thumbs/050.jpg) | [JSON](seo/050.json) |  |
 |  | 51 | 2022 Champions League Semi-Final: The First Leg, Man City vs Real Madrid | chưa có | [JPG](thumbs/051.jpg) | [JSON](seo/051.json) |  |
@@ -71,6 +74,8 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 71 | 2009 Premier League: The Champions in Trouble, Man United vs Tottenham | chưa có | [JPG](thumbs/071.jpg) | [JSON](seo/071.json) |  |
 |  | 72 | 2008 North London Derby: Redknapp's First Trip, Arsenal vs Tottenham | chưa có | chưa có | [JSON](seo/072.json) |  |
 |  | 74 | 2012 North London Derby: Ten Points Between Them, Arsenal vs Tottenham | chưa có | chưa có | [JSON](seo/074.json) |  |
+|  | 77 | 2004 Premier League Final Day: One Match From History, Arsenal vs Leicester | chưa có | chưa có | [JSON](seo/077.json) |  |
 |  | 78 | 2024 Premier League Final Day: Two Points Ahead, Man City vs West Ham | chưa có | [JPG](thumbs/078.jpg) | [JSON](seo/078.json) |  |
+|  | 90 | Euro 96 Final: The Outsiders at Wembley, Czech Republic vs Germany | chưa có | chưa có | [JSON](seo/090.json) |  |
 |  | 93 | Euro 2008 Final: Forty-Four Years of Waiting, Germany vs Spain in Vienna | chưa có | chưa có | [JSON](seo/093.json) |  |
 |  | 94 | Euro 2012 Final: The Team Without a Striker, Italy vs Spain in Kyiv | chưa có | chưa có | [JSON](seo/094.json) |  |

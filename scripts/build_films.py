@@ -270,6 +270,8 @@ class Match(B.Match):
 
     def whole(s):
         d = s.f; s.leaves = [(int(q.split()[0]), q.split()[1], q.split(None, 2)[2]) for q in d.get("leave", "").split(";") if q.strip()]  # hurt, and no change left
+        gold = max((e["m"] for e in d["ev"] if e["kind"] == "goal"), default=0) if d.get("golden") else 0  # 1996 and 2000: the first goal of extra time ended the match
+        if gold: s.hi = gold - 3
         s.opening(); bl = s.blocks(); per = lambda lo, hi: [b for b in bl if lo <= b["per"] <= hi]
         def last(lo, hi, base): return max(hi + base, int(max([b["m"] for b in per(lo, hi)] + [0])) + 1)
         base = 0 if s.y < 1974 else 1 if s.y < 1994 else 2; bas = lambda L: [(v, t, "opinion" if v == "s" else "sourced") for v, t in L]
@@ -278,10 +280,12 @@ class Match(B.Match):
         s.say("m", s.fixed("back"), "sourced"); s.play("second half", 45, last(46, 90, base), per(46, 90)); et = s.m["extra_time"]
         if et:
             s.say("m", f"The whistle goes. Ninety minutes are up. {s.tally()}.", "sourced"); s.block(bas(d["ft"])); s.now += 1
-            s.play("extra time, first half", 90, last(91, 105, 0), per(91, 105)); s.say("m", s.choose(Q.TURN, dict(n=s.tally())), "sourced")
-            s.play("extra time, second half", 105, last(106, 120, 0), per(106, 120))
+            if gold: s.play("extra time, first half", 90, gold + 1, per(91, 105))
+            else: s.play("extra time, first half", 90, last(91, 105, 0), per(91, 105)); s.say("m", s.choose(Q.TURN, dict(n=s.tally())), "sourced")
+            if not gold: s.play("extra time, second half", 105, last(106, 120, 0), per(106, 120))
         else: s.say("m", s.fixed("end"), "sourced"); s.block(bas(d["ft"]))
         if d["pens"]: s.shootout()
+        elif gold: s.say("m", "And that is the end! The next goal ends it, that is the rule. There is no kick-off any more!", "sourced")
         elif et: s.say("m", s.fixed("end"), "sourced")
         s.block(bas(d["end"])); s.summary(); return s.export()
 
