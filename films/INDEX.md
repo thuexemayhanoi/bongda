@@ -35,7 +35,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 27 | 2014 Title Race: Mourinho Comes to Anfield, Chelsea vs Liverpool | chưa có | [JPG](thumbs/027.jpg) | [JSON](seo/027.json) |  |
 |  | 29 | 2004 Champions League: Three Goals Behind at the Riazor, AC Milan vs Deportivo | [SRT](srt/029.srt) | [JPG](thumbs/029.jpg) | [JSON](seo/029.json) | 08:00 30/01/2027 |
 |  | 30 | Euro 2004 Final: The Outsiders and the Hosts, Greece vs Portugal | [SRT](srt/030.srt) | [JPG](thumbs/030.jpg) | [JSON](seo/030.json) | 08:00 31/01/2027 |
-|  | 31 | 1960 European Cup Final: 127,000 at Hampden Park, Frankfurt vs Real Madrid | chưa có | [JPG](thumbs/031.jpg) | [JSON](seo/031.json) |  |
+|  | 31 | 1960 European Cup Final: 127,000 at Hampden Park, Frankfurt vs Real Madrid | [SRT](srt/031.srt) | [JPG](thumbs/031.jpg) | [JSON](seo/031.json) | 08:00 01/02/2027 |
 |  | 32 | 2011 Manchester Derby: The Noisy Neighbours, Man City vs Man United | chưa có | [JPG](thumbs/032.jpg) | [JSON](seo/032.json) |  |
 |  | 33 | 1999 Premier League Final Day: Arsenal Are Watching, Man United vs Tottenham | [SRT](srt/033.srt) | [JPG](thumbs/033.jpg) | [JSON](seo/033.json) | 08:00 03/02/2027 |
 |  | 34 | 2009 Premier League: Arshavin at Anfield, Arsenal vs Liverpool | chưa có | [JPG](thumbs/034.jpg) | [JSON](seo/034.json) |  |
@@ -48,12 +48,12 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 41 | 2014 Title Race: The Biggest Sunday, Liverpool vs Man City | chưa có | [JPG](thumbs/041.jpg) | [JSON](seo/041.json) |  |
 |  | 42 | Euro 88 Final: Gullit and Van Basten in Munich, Netherlands vs Soviet Union | chưa có | [JPG](thumbs/042.jpg) | [JSON](seo/042.json) |  |
 |  | 44 | Euro 92 Final: The Team That Was on Holiday, Denmark vs Germany | chưa có | [JPG](thumbs/044.jpg) | [JSON](seo/044.json) |  |
-|  | 45 | 2011 Premier League: A Young Arsenal at Old Trafford, Arsenal vs Man United | chưa có | [JPG](thumbs/045.jpg) | [JSON](seo/045.json) |  |
+|  | 45 | 2011 Premier League: A Young Arsenal at Old Trafford, Arsenal vs Man United | [SRT](srt/045.srt) | [JPG](thumbs/045.jpg) | [JSON](seo/045.json) | 08:00 14/02/2027 |
 |  | 46 | 1993 Premier League: 26 Years of Waiting, Man United vs Sheffield Wednesday | chưa có | [JPG](thumbs/046.jpg) | [JSON](seo/046.json) |  |
 |  | 47 | Euro 2000 Final: The World Champions in Rotterdam, France vs Italy | chưa có | [JPG](thumbs/047.jpg) | [JSON](seo/047.json) |  |
 |  | 48 | 2019 Title Race: No Room for Error, Leicester vs Man City | chưa có | [JPG](thumbs/048.jpg) | [JSON](seo/048.json) |  |
 |  | 49 | Euro 84 Semi-Final: Platini's Summer, France vs Portugal | chưa có | [JPG](thumbs/049.jpg) | [JSON](seo/049.json) |  |
-|  | 50 | 2004 Premier League: The Title at Stake in North London, Arsenal vs Tottenham | chưa có | [JPG](thumbs/050.jpg) | [JSON](seo/050.json) |  |
+|  | 50 | 2004 Premier League: The Title at Stake in North London, Arsenal vs Tottenham | [SRT](srt/050.srt) | [JPG](thumbs/050.jpg) | [JSON](seo/050.json) | 08:00 19/02/2027 |
 |  | 51 | 2022 Champions League Semi-Final: The First Leg, Man City vs Real Madrid | chưa có | [JPG](thumbs/051.jpg) | [JSON](seo/051.json) |  |
 |  | 52 | 2018 Champions League Final: Klopp Against the Holders, Liverpool vs Real Madrid | chưa có | [JPG](thumbs/052.jpg) | [JSON](seo/052.json) |  |
 |  | 53 | 2002 Champions League Final: Zidane in Glasgow, Leverkusen vs Real Madrid | chưa có | [JPG](thumbs/053.jpg) | [JSON](seo/053.json) |  |
