@@ -29,6 +29,12 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 19 | Euro 2016 Final: Portugal Lose Their Captain Early, France vs Portugal | chưa có | [JPG](thumbs/019.jpg) | [JSON](seo/019.json) |  |
 |  | 21 | 1995 Premier League Final Day: Two Grounds, One Trophy, Blackburn vs Liverpool | chưa có | [JPG](thumbs/021.jpg) | [JSON](seo/021.json) |  |
 |  | 22 | 2012 Champions League Final: Bayern Play at Home, Bayern Munich vs Chelsea | chưa có | [JPG](thumbs/022.jpg) | [JSON](seo/022.json) |  |
-|  | 23 | 2012 Champions League Semi-Final: Can Anyone Stop Messi? Barcelona vs Chelsea | chưa có | chưa có | [JSON](seo/023.json) |  |
-|  | 26 | 2014 Title Race: Monday Night at Selhurst Park, Crystal Palace vs Liverpool | chưa có | chưa có | [JSON](seo/026.json) |  |
-|  | 29 | 2004 Champions League: Three Goals Behind at the Riazor, AC Milan vs Deportivo | chưa có | chưa có | [JSON](seo/029.json) |  |
+|  | 23 | 2012 Champions League Semi-Final: Can Anyone Stop Messi? Barcelona vs Chelsea | chưa có | [JPG](thumbs/023.jpg) | [JSON](seo/023.json) |  |
+|  | 25 | Euro 96 Semi-Final: Wembley Holds Its Breath, England vs Germany | chưa có | chưa có | [JSON](seo/025.json) |  |
+|  | 26 | 2014 Title Race: Monday Night at Selhurst Park, Crystal Palace vs Liverpool | chưa có | [JPG](thumbs/026.jpg) | [JSON](seo/026.json) |  |
+|  | 27 | 2014 Title Race: Mourinho Comes to Anfield, Chelsea vs Liverpool | chưa có | chưa có | [JSON](seo/027.json) |  |
+|  | 29 | 2004 Champions League: Three Goals Behind at the Riazor, AC Milan vs Deportivo | chưa có | [JPG](thumbs/029.jpg) | [JSON](seo/029.json) |  |
+|  | 32 | 2011 Manchester Derby: The Noisy Neighbours, Man City vs Man United | chưa có | chưa có | [JSON](seo/032.json) |  |
+|  | 34 | 2009 Premier League: Arshavin at Anfield, Arsenal vs Liverpool | chưa có | chưa có | [JSON](seo/034.json) |  |
+|  | 37 | 2011 Premier League: A Saturday at St James' Park, Arsenal vs Newcastle | chưa có | chưa có | [JSON](seo/037.json) |  |
+|  | 39 | Euro 2020 Last 16: World Champions in Bucharest, France vs Switzerland | chưa có | chưa có | [JSON](seo/039.json) |  |
