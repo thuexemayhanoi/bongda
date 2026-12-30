@@ -277,6 +277,7 @@ if __name__ == "__main__":
         draw(y, d, wide(y), q.jobs)
     if q.what == "join":
         if os.path.exists(p := f"{d}/voice/heard.json"):  # recordings made before 31 Dec 2026 keep the listener's own spelling
+            sys.path.insert(0, f"{ROOT}/scripts")
             from voice import respell
 
             H = json.load(open(p, encoding="utf8"))
