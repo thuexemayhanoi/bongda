@@ -27,7 +27,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 13 | Euro 2020 Final: England Wait 55 Years for One Night, England vs Italy | [SRT](srt/013.srt) | [JPG](thumbs/013.jpg) | [JSON](seo/013.json) | 08:00 21/01/2027 |
 |  | 15 | Liverpool vs Newcastle 1996: The Night Nobody Wanted to Defend, Anfield | [SRT](srt/015.srt) | [JPG](thumbs/015.jpg) | [JSON](seo/015.json) | 08:00 22/01/2027 |
 |  | 19 | Euro 2016 Final: Portugal Lose Their Captain Early, France vs Portugal | [SRT](srt/019.srt) | [JPG](thumbs/019.jpg) | [JSON](seo/019.json) | 08:00 23/01/2027 |
-|  | 21 | 1995 Premier League Final Day: Two Grounds, One Trophy, Blackburn vs Liverpool | chưa có | [JPG](thumbs/021.jpg) | [JSON](seo/021.json) |  |
+|  | 21 | 1995 Premier League Final Day: Two Grounds, One Trophy, Blackburn vs Liverpool | [SRT](srt/021.srt) | [JPG](thumbs/021.jpg) | [JSON](seo/021.json) | 08:00 24/01/2027 |
 |  | 22 | 2012 Champions League Final: Bayern Play at Home, Bayern Munich vs Chelsea | chưa có | [JPG](thumbs/022.jpg) | [JSON](seo/022.json) |  |
 |  | 23 | 2012 Champions League Semi-Final: Can Anyone Stop Messi? Barcelona vs Chelsea | chưa có | [JPG](thumbs/023.jpg) | [JSON](seo/023.json) | 08:00 26/01/2027 |
 |  | 25 | Euro 96 Semi-Final: Wembley Holds Its Breath, England vs Germany | chưa có | [JPG](thumbs/025.jpg) | [JSON](seo/025.json) |  |

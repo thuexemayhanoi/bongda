@@ -276,6 +276,14 @@ if __name__ == "__main__":
     if q.what == "fix":  # films drawn before 31 Dec 2026: only the pieces with a caption that ran off the picture
         draw(y, d, wide(y), q.jobs)
     if q.what == "join":
+        if os.path.exists(p := f"{d}/voice/heard.json"):  # recordings made before 31 Dec 2026 keep the listener's own spelling
+            from voice import respell
+
+            H = json.load(open(p, encoding="utf8"))
+            for l in json.load(open(f"matches/{y}/script.json", encoding="utf8"))["lines"]:
+                if (h := H.get(l["id"])) and h.get("heard"):
+                    h["heard"] = respell(l["text"], h["heard"])
+            json.dump(H, open(p, "w", encoding="utf8"), ensure_ascii=False)
         srt(y, d)
         gate(y, d)
         join(d, range(len(glob.glob(f"{d}/v_*.mp4"))), f"{d}/sound.wav", f"{d}/video.mp4")

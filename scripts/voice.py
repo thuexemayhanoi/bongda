@@ -29,9 +29,23 @@ def words(t):
     return [w for w in re.findall(r"[a-z]+|\d+", re.sub(r"'(s|re|ll|ve|d|m|t)\b", "", t))]
 
 
+def respell(text, heard):
+    "the listener's spelling of a real name put back into the script's, only where the sound is the same: Santa Maria is Santamaria, Heart is Hart, Adam sticks is Adams sticks"
+    if re.search(r"\bHart\b", text):
+        heard = re.sub(r"\b[Hh]eart\b", "Hart", heard)
+    T = re.findall(r"[\w'-]+", text)
+    L = ["".join(words(w)) for w in T]
+    for n in set(names(heard)) - set(names(text)):
+        k = "".join(words(n))
+        hit = next((T[i:j] for i in range(len(T)) for j in range(i + 1, min(i + 4, len(T) + 1)) if "".join(L[i:j]) in (k, k + "s")), None)
+        if hit:
+            heard = heard.replace(n, " ".join(hit))
+    return heard
+
+
 def extra(text, heard):
     "words that were spoken but do not stand in the script: [] is good"
-    if re.search(r"\bHart\b", text): heard = re.sub(r"\b[Hh]eart\b", "Hart", heard)  # the goalkeeper Hart sounds like it
+    heard = respell(text, heard)
     a, b = words(text), words(heard)
     if m := sorted(n for n in set(names(heard)) - set(names(text)) if "".join(words(n)) not in "".join(a)):  # Santamaria may come back as Santa Maria  # as strict as the gate at the end: Luis heard as Lewis is recorded again
         return m[:1]
@@ -193,7 +207,7 @@ def main():
                 break
         most = max(room, nx["start"] - l["start"] - 0.12) if nx else room + 0.5  # it may use the breath before the next line
         good = not ex and t <= most + 0.05
-        H[l["id"]] = dict(sig=sig, ok=good, seconds=round(t, 2), heard=text, extra=ex, tries=k + 1)
+        H[l["id"]] = dict(sig=sig, ok=good, seconds=round(t, 2), heard=respell(l["text"], text), extra=ex, tries=k + 1)
         json.dump(H, open(log, "w"), indent=0)
         if not good:
             bad.append((l["id"], f"extra words {ex}: heard {text!r}" if ex else f"{t:.2f} s, room for {most:.2f} s: shorten the line"))
