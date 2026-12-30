@@ -715,9 +715,9 @@ def shirt_pattern(c, q, uv, m, T):
     n = 3 if T["pat"] == "stripes" else 4
     cell = m * (0.125 if n == 3 else 0.13)
     o = uv["nk"]
-    if T["pat"] in ("hoops", "band"):  # hoops around the body, or one broad band down the middle
+    if T["pat"] in ("hoops", "band", "halves"):  # hoops around the body, or one broad band down the middle
         g = m * 0.125
-        for h0, h1, t0, t1 in [(-4, 4, (j * 0.95 - 0.3) * g, ((j + 1) * 0.95 - 0.3) * g) for j in (0, 2, 4, 6)] if T["pat"] == "hoops" else [(-0.85, 0.85, -m * 0.3, m)]:
+        for h0, h1, t0, t1 in [(-4, 4, (j * 0.95 - 0.3) * g, ((j + 1) * 0.95 - 0.3) * g) for j in (0, 2, 4, 6)] if T["pat"] == "hoops" else [(0 if T["pat"] == "halves" else -0.85, 4 if T["pat"] == "halves" else 0.85, -m * 0.3, m)]:
             for r, (h, t) in enumerate(((h0, t0), (h1, t0), (h1, t1), (h0, t1))):
                 (c.line_to if r else c.move_to)(*(o + ex * k * cell * h + up * t))
             c.close_path()

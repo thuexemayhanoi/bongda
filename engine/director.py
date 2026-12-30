@@ -438,7 +438,7 @@ class Match:
         out = dict(goal="goal", save="save", woodwork="post", clearance="cleared", disallowed="goal", block="block").get(kind)
         if out is None:
             out = "over" if re.search(r"\bover\b|\bhigh\b", low) else "save" if re.search(r"\bsave|stops|gets there|catches|smothers", low) else "wide"
-        if kind == "penalty missed":
+        if kind == "penalty missed" and not s.film:
             out = "wide"
         return side, C, dead, out, low, rt
 

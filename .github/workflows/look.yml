@@ -1,0 +1,57 @@
+# Looks at the scripts of films before they are drawn: all checks, pictures, thumbnails, one spoken line for every name.  Started by hand only.
+name: Check films
+on:
+  workflow_dispatch:
+    inputs:
+      keys:
+        description: Keys of the films with spaces between them
+        required: true
+permissions:
+  contents: read
+run-name: Check of films
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      keys: ${{ steps.k.outputs.keys }}
+    env:
+      KEYS: ${{ inputs.keys }}
+    steps:
+      - id: k
+        run: |
+          [[ "$KEYS" =~ ^[0-9a-z\ -]+$ ]] || { echo "keys not valid"; exit 1; }
+          echo "keys=$(jq -cn --arg k "$KEYS" '$k | split(" ") | map(select(. != ""))')" >> "$GITHUB_OUTPUT"
+  look:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        key: ${{ fromJSON(needs.list.outputs.keys) }}
+    env:
+      KEY: ${{ matrix.key }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/cache@v4
+        with: { path: "~/.cache/kokoro\n~/.cache/huggingface", key: voice-models-2 }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig libcairo2
+      - run: pip install -q -r requirements.txt
+      - run: python3 make.py setup
+      - run: |
+          N=$((10#${KEY%%-*})); mkdir -p look; set +e
+          { python3 qa/films_check.py $N; python3 qa/match_check.py $N; python3 qa/films/shooters.py $N; } > look/checks.txt 2>&1
+          python3 qa/films/listen.py $N auto > look/heard.txt 2>&1
+          python3 qa/films/scenes.py look/scenes.jpg $N penalty,appeal,disallowed > look/scenes.txt 2>&1
+          python3 make.py stills $N > look/stills.txt 2>&1
+          python3 make.py thumb $N > look/thumb.txt 2>&1
+          cp out/$KEY/thumb_*.jpg look/ 2>/dev/null
+          cp out/$KEY/stills.jpg look/
+          true
+      - uses: actions/upload-artifact@v4
+        with: { name: "look-${{ matrix.key }}", path: look, retention-days: 5 }

@@ -100,7 +100,7 @@ def chances(rec, d, both, pick):
     return out
 
 
-SHOTS = ("save", "chance", "woodwork", "clearance", "disallowed", "block", "free kick")
+SHOTS = ("save", "chance", "woodwork", "clearance", "disallowed", "block", "free kick", "penalty missed")
 NUMBER = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "twelve": 12, "twenty": 20, "twenty-five": 25, "thirty": 30, "thirty-five": 34, "forty": 34}
 
 

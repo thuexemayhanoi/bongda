@@ -62,6 +62,9 @@ Y.update(
     jamor=dict(shape=(100, 54, 54, True), tiers=[(0, 1, 36, 0.4)], seat=(0.86, 0.82, 0.72), wall="columns", fcol=(0.92, 0.89, 0.8), track=ASH, land=PARK, trees=420, hills=(120, (0.36, 0.5, 0.34)), az=-66),
     puskas=dict(shape=(64, 45, 34, True), tiers=[(0, 1, 24, 0.44), (25, 13, 10, 0.6), (36, 21, 20, 0.7)], seat=(0.38, 0.46, 0.44), wall="ribs", fcol=(0.74, 0.75, 0.76), roof=dict(sides=ALL, cover=0.82, z=46, top=(0.84, 0.85, 0.87), under=(0.5, 0.52, 0.56)), land=CITY, trees=140, city=210, cityh=18, az=-64),
     luz=dict(shape=(62, 43, 24, True), tiers=[(0, 1, 22, 0.44), (22, 12, 12, 0.6), (34, 21, 20, 0.7)], seat=(0.78, 0.2, 0.2), wall="glass", fcol=(0.84, 0.85, 0.87), roof=dict(style="membrane", sides=ALL, cover=0.86, z=42, top=(0.88, 0.9, 0.93), under=(0.6, 0.63, 0.7)), land=CITY, trees=90, city=200, cityh=26, az=-62),
+    stadefrance={**Y[1998]},
+    wembley=dict(shape=(64, 45, 30, True), tiers=[(0, 1, 26, 0.44), (27, 13, 10, 0.6), (38, 21, 24, 0.7)], seat=(0.74, 0.18, 0.2), wall="glass", fcol=(0.82, 0.84, 0.87), roof=dict(sides=ALL, cover=0.9, z=50, top=(0.88, 0.9, 0.93), under=(0.5, 0.53, 0.6)), land=CITY, trees=80, city=220, cityh=18, az=-64),
+    allianz=dict(shape=(63, 44, 28, True), tiers=[(0, 1, 20, 0.42), (21, 10, 18, 0.56), (40, 21, 16, 0.7)], seat=(0.6, 0.62, 0.66), wall="grid", fcol=(0.93, 0.94, 0.95), roof=dict(style="membrane", sides=ALL, cover=0.95, z=46, top=(0.95, 0.96, 0.97), under=(0.7, 0.73, 0.79)), land=PARK, trees=170, hills=(640, (0.5, 0.54, 0.64)), snow=True, city=110, cityh=16, cityfar=True, az=-62),
 )
 ROW, SEAT = 0.95, 0.74
 

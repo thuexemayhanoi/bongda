@@ -10,7 +10,7 @@ for key in sys.argv[2].split(','):
     key=os.path.basename(glob.glob(f'matches/{int(key):03}-*')[0]); S=json.load(open(f'matches/{key}/script.json')); E=S['events']; T=[]
     for i,e in enumerate(E):
         if e['type'] in kinds or e.get('act')=='screen':
-            if e['type']=='penalty': g=next(q['t'] for q in E if q['t']>e['t'] and q['type']=='goal'); a,b=e['t']-1.9,g+0.5; n=15
+            if e['type']=='penalty': g=next(q['t'] for q in E if q['t']>e['t'] and q['type'] in ('goal','penalty missed')); a,b=e['t']-1.9,g+0.5; n=15
             else: a,b,n=e['t']-1.2,e['t']+4,5
             T.append([a+(b-a)*j/(n-1) for j in range(n)])
     d='/tmp/pen/'+key; shutil.rmtree(d,ignore_errors=True); os.makedirs(d)
