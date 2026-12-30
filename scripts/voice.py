@@ -32,7 +32,7 @@ def words(t):
 def extra(text, heard):
     "words that were spoken but do not stand in the script: [] is good"
     a, b = words(text), words(heard)
-    if m := sorted(set(names(heard)) - set(names(text))):  # as strict as the gate at the end: Luis heard as Lewis is recorded again
+    if m := sorted(n for n in set(names(heard)) - set(names(text)) if "".join(words(n)) not in "".join(a)):  # Santamaria may come back as Santa Maria  # as strict as the gate at the end: Luis heard as Lewis is recorded again
         return m[:1]
     if m := (MACHINE.search(heard) or INTRO.search(heard)):
         if not set(words(m.group(0))) <= set(a):

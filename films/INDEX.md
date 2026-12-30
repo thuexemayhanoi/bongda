@@ -46,12 +46,12 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 39 | Euro 2020 Last 16: World Champions in Bucharest, France vs Switzerland | chưa có | [JPG](thumbs/039.jpg) | [JSON](seo/039.json) |  |
 |  | 40 | 2012 Premier League: The Title Derby, Man City vs Man United | chưa có | [JPG](thumbs/040.jpg) | [JSON](seo/040.json) |  |
 |  | 41 | 2014 Title Race: The Biggest Sunday, Liverpool vs Man City | chưa có | [JPG](thumbs/041.jpg) | [JSON](seo/041.json) |  |
-|  | 42 | Euro 88 Final: Gullit and Van Basten in Munich, Netherlands vs Soviet Union | chưa có | chưa có | [JSON](seo/042.json) |  |
-|  | 44 | Euro 92 Final: The Team That Was on Holiday, Denmark vs Germany | chưa có | chưa có | [JSON](seo/044.json) |  |
+|  | 42 | Euro 88 Final: Gullit and Van Basten in Munich, Netherlands vs Soviet Union | chưa có | [JPG](thumbs/042.jpg) | [JSON](seo/042.json) |  |
+|  | 44 | Euro 92 Final: The Team That Was on Holiday, Denmark vs Germany | chưa có | [JPG](thumbs/044.jpg) | [JSON](seo/044.json) |  |
 |  | 45 | 2011 Premier League: A Young Arsenal at Old Trafford, Arsenal vs Man United | chưa có | [JPG](thumbs/045.jpg) | [JSON](seo/045.json) |  |
-|  | 47 | Euro 2000 Final: The World Champions in Rotterdam, France vs Italy | chưa có | chưa có | [JSON](seo/047.json) |  |
+|  | 47 | Euro 2000 Final: The World Champions in Rotterdam, France vs Italy | chưa có | [JPG](thumbs/047.jpg) | [JSON](seo/047.json) |  |
 |  | 48 | 2019 Title Race: No Room for Error, Leicester vs Man City | chưa có | [JPG](thumbs/048.jpg) | [JSON](seo/048.json) |  |
-|  | 49 | Euro 84 Semi-Final: Platini's Summer, France vs Portugal | chưa có | chưa có | [JSON](seo/049.json) |  |
+|  | 49 | Euro 84 Semi-Final: Platini's Summer, France vs Portugal | chưa có | [JPG](thumbs/049.jpg) | [JSON](seo/049.json) |  |
 |  | 50 | 2004 Premier League: The Title at Stake in North London, Arsenal vs Tottenham | chưa có | [JPG](thumbs/050.jpg) | [JSON](seo/050.json) |  |
 |  | 51 | 2022 Champions League Semi-Final: The First Leg, Man City vs Real Madrid | chưa có | [JPG](thumbs/051.jpg) | [JSON](seo/051.json) |  |
 |  | 52 | 2018 Champions League Final: Klopp Against the Holders, Liverpool vs Real Madrid | chưa có | [JPG](thumbs/052.jpg) | [JSON](seo/052.json) |  |
@@ -75,16 +75,22 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 71 | 2009 Premier League: The Champions in Trouble, Man United vs Tottenham | chưa có | [JPG](thumbs/071.jpg) | [JSON](seo/071.json) |  |
 |  | 72 | 2008 North London Derby: Redknapp's First Trip, Arsenal vs Tottenham | chưa có | [JPG](thumbs/072.jpg) | [JSON](seo/072.json) |  |
 |  | 74 | 2012 North London Derby: Ten Points Between Them, Arsenal vs Tottenham | chưa có | [JPG](thumbs/074.jpg) | [JSON](seo/074.json) |  |
-|  | 77 | 2004 Premier League Final Day: One Match From History, Arsenal vs Leicester | chưa có | chưa có | [JSON](seo/077.json) |  |
+|  | 77 | 2004 Premier League Final Day: One Match From History, Arsenal vs Leicester | chưa có | [JPG](thumbs/077.jpg) | [JSON](seo/077.json) |  |
 |  | 78 | 2024 Premier League Final Day: Two Points Ahead, Man City vs West Ham | chưa có | [JPG](thumbs/078.jpg) | [JSON](seo/078.json) |  |
-|  | 80 | 1977 European Cup Final: Keegan's Farewell in Rome, Gladbach vs Liverpool | chưa có | chưa có | [JSON](seo/080.json) |  |
-|  | 81 | 1984 European Cup Final: In Roma's Own Stadium, Liverpool vs Roma | chưa có | chưa có | [JSON](seo/081.json) |  |
-|  | 82 | 2001 Champions League Final: Kahn Meets Canizares, Bayern Munich vs Valencia | chưa có | chưa có | [JSON](seo/082.json) |  |
-|  | 83 | 1997 Champions League Final: The Holders in Munich, Dortmund vs Juventus | chưa có | chưa có | [JSON](seo/083.json) |  |
-|  | 90 | Euro 96 Final: The Outsiders at Wembley, Czech Republic vs Germany | chưa có | chưa có | [JSON](seo/090.json) |  |
-|  | 91 | Euro 2000: The Last Group Game in Bruges, Spain vs Yugoslavia | chưa có | chưa có | [JSON](seo/091.json) |  |
+|  | 80 | 1977 European Cup Final: Keegan's Farewell in Rome, Gladbach vs Liverpool | chưa có | [JPG](thumbs/080.jpg) | [JSON](seo/080.json) |  |
+|  | 81 | 1984 European Cup Final: In Roma's Own Stadium, Liverpool vs Roma | chưa có | [JPG](thumbs/081.jpg) | [JSON](seo/081.json) |  |
+|  | 82 | 2001 Champions League Final: Kahn Meets Canizares, Bayern Munich vs Valencia | chưa có | [JPG](thumbs/082.jpg) | [JSON](seo/082.json) |  |
+|  | 83 | 1997 Champions League Final: The Holders in Munich, Dortmund vs Juventus | chưa có | [JPG](thumbs/083.jpg) | [JSON](seo/083.json) |  |
+|  | 84 | 1994 Champions League Final: Cruyff's Dream Team, AC Milan vs Barcelona | chưa có | chưa có | [JSON](seo/084.json) |  |
+|  | 85 | 1992 European Cup Final: Cruyff at Wembley, Barcelona vs Sampdoria | chưa có | chưa có | [JSON](seo/085.json) |  |
+|  | 86 | 1987 European Cup Final: Vienna Decides, Bayern Munich vs Porto | chưa có | chưa có | [JSON](seo/086.json) |  |
+|  | 87 | 1993 Champions League Final: Italy Against France, AC Milan vs Marseille | chưa có | chưa có | [JSON](seo/087.json) |  |
+|  | 88 | 1974 European Cup Final: Beckenbauer in Brussels, Atletico vs Bayern Munich | chưa có | chưa có | [JSON](seo/088.json) |  |
+|  | 89 | 1956 European Cup Final: The Very First One, Real Madrid vs Reims | chưa có | chưa có | [JSON](seo/089.json) |  |
+|  | 90 | Euro 96 Final: The Outsiders at Wembley, Czech Republic vs Germany | chưa có | [JPG](thumbs/090.jpg) | [JSON](seo/090.json) |  |
+|  | 91 | Euro 2000: The Last Group Game in Bruges, Spain vs Yugoslavia | chưa có | [JPG](thumbs/091.jpg) | [JSON](seo/091.json) |  |
 |  | 92 | Euro 84 Final: Platini in Paris, France vs Spain | chưa có | chưa có | [JSON](seo/092.json) |  |
 |  | 93 | Euro 2008 Final: Forty-Four Years of Waiting, Germany vs Spain in Vienna | chưa có | chưa có | [JSON](seo/093.json) |  |
 |  | 94 | Euro 2012 Final: The Team Without a Striker, Italy vs Spain in Kyiv | chưa có | chưa có | [JSON](seo/094.json) |  |
-|  | 95 | Euro 1964 Final: Yashin in Madrid, Soviet Union vs Spain | chưa có | chưa có | [JSON](seo/095.json) |  |
-|  | 96 | Euro 1960 Final: The First of Them All, Soviet Union vs Yugoslavia | chưa có | chưa có | [JSON](seo/096.json) |  |
+|  | 95 | Euro 1964 Final: Yashin in Madrid, Soviet Union vs Spain | chưa có | [JPG](thumbs/095.jpg) | [JSON](seo/095.json) |  |
+|  | 96 | Euro 1960 Final: The First of Them All, Soviet Union vs Yugoslavia | chưa có | [JPG](thumbs/096.jpg) | [JSON](seo/096.json) |  |

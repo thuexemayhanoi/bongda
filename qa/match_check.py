@@ -125,10 +125,18 @@ def measure(year, film=False):
     return year, bad, dict(cues=n, played=sum(1 for q in m.mark if q["kind"] == "skill"), missed=len(miss), cuts=len(m.cuts), acts=sum(map(len, m.acts)), **more)
 
 
+def safe(y):
+    "a script that can not be played is a BAD line, not a worker that dies while the others wait for it"
+    try:
+        return whole(y)
+    except SystemExit as e:
+        return y, [("cannot be played", str(e))], {}
+
+
 if __name__ == "__main__":
     ys = [films.parse(a) for a in sys.argv[1:] if a[0].isdigit()] or [f["year"] for f in json.load(open(f"{ROOT}/data/finals.json"))]
     with get_context("fork").Pool(2) as p:
-        for y, bad, info in p.imap(whole, ys):
+        for y, bad, info in p.imap(safe, ys):
             print(y, "OK  " if not bad else "BAD ", info)
             for b in bad:
                 print("    ", b[0], str(b[1:])[: 2000 if "-v" in sys.argv else 260])
