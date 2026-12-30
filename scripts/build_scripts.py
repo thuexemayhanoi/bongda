@@ -105,7 +105,7 @@ class Match:
         xi = [p["name"] for p in t["starters"]]
         for p in t["subs"]:
             if float(str(p["on"]).split("+")[0]) <= minute and p["for"] in xi: xi[xi.index(p["for"])] = p["name"]
-        off = {p for mi, cc, p, col, _ in s.cards if cc == c and "red" in col and int(mi.split("+")[0]) <= minute}
+        off = {p for mi, cc, p, col, _ in s.cards if cc == c and "red" in col and int(mi.split("+")[0]) <= minute} | {p for mi, cc, p in getattr(s, "leaves", []) if cc == c and mi <= minute}
         f0 = 1 + d[0]; f1 = 11 - d[-1] - (d[-2] if len(d) > 3 else 0)
         g = lambda a, b: [p for p in xi[a:b] if p not in off]
         mid = g(f0, f1) or g(f0, 11); return dict(gk=xi[0], D=g(1, f0), M=mid if len(mid) > 1 else mid + g(1, f0)[-1:], F=g(f1, 11) if len(g(f1, 11)) > 1 else g(f1, 11) + mid[-1:])

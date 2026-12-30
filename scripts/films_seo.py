@@ -11,6 +11,9 @@ GENERAL = ["stickman football", "stickman goals", "football animation", "stickma
 mm = lambda t: f"{int(t // 60)}:{int(t % 60):02}"
 
 
+import openpyxl
+LISTS = {r[0]: r[3] for r in openpyxl.load_workbook("data/next_matches.xlsx", read_only=True)["Matrix"].iter_rows(values_only=True) if isinstance(r[0], int)}  # the main playlist, as planned in the matrix
+
 def posting():
     "film number -> 20:00 in New York on the evening before the day in the sheet of the first films (data/next_matches.xlsx)"
     from datetime import timedelta
@@ -53,7 +56,7 @@ def main(only):
         tg = [q.strip() for q in tags.split(";")] + [f"{a} vs {b}".lower()] + GENERAL; tg = list(dict.fromkeys(tg))
         while sum(len(q) + 2 * (" " in q) for q in tg) + len(tg) > 480: tg.pop()
         o = dict(number=n, key=d["key"], title=d["title"], thumbnail_text=d["thumb"], description=desc, tags=tg, hashtags=hashtags, category="17", language="en", audience="not made for kids",
-                 playlist="European Cup & Champions League Finals" if final and "EURO 2" not in d["comp"] and "PREMIER" not in d["comp"] else "Euro Finals & Classics" if "EURO 2" in d["comp"] else "Premier League Title Deciders" if "DECIDER" in d["comp"] or "FINAL DAY" in d["comp"] else "Champions League Knockout Nights",
+                 playlist=LISTS[n],
                  chapters=[dict(t=mm(t), title=w) for t, w in ch], seconds=s["length_s"], format="1920x1080, 30 fps", files=dict(captions=f"films/srt/{n:03}.srt", thumbnail=f"films/thumbs/{n:03}.jpg"))
         if n in plan:  # place in the posting order and the hour that was proposed; nothing is scheduled by this
             o |= dict(order=list(plan).index(n) + 1, proposed=plan[n])

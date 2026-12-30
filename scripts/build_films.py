@@ -269,7 +269,8 @@ class Match(B.Match):
             for t in loud: B.USED[t] -= 1000
 
     def whole(s):
-        d = s.f; s.opening(); bl = s.blocks(); per = lambda lo, hi: [b for b in bl if lo <= b["per"] <= hi]
+        d = s.f; s.leaves = [(int(q.split()[0]), q.split()[1], q.split(None, 2)[2]) for q in d.get("leave", "").split(";") if q.strip()]  # hurt, and no change left
+        s.opening(); bl = s.blocks(); per = lambda lo, hi: [b for b in bl if lo <= b["per"] <= hi]
         def last(lo, hi, base): return max(hi + base, int(max([b["m"] for b in per(lo, hi)] + [0])) + 1)
         base = 0 if s.y < 1974 else 1 if s.y < 1994 else 2; bas = lambda L: [(v, t, "opinion" if v == "s" else "sourced") for v, t in L]
         s.play("first half", 0, last(0, 45, base), per(0, 45))
@@ -316,7 +317,8 @@ class Match(B.Match):
                 "Unofficial fan animation, not connected with any club, league or federation.")
         return dict(title=title, thumbnail_text=d["thumb"], description=desc, fictional=False, year=s.y, key=s.y.key, length_s=round(s.now, 1), teams=[a["team"], c["team"]],
             info=dict(date=m["date"], kick_off=d["time"], venue=m["venue"], stadium={k: v for k, v in g.items()}, city=m["city"], country=g["country"], attendance=int(d["att"]) if d.get("att") else None, referee=d["ref"], conditions=d.get("weather", ""), caution=d.get("caution", ""), coaches={t["code"]: t["coach"] for t in s.t}, sources=d.get("sources", "")),
-            result_after_match=dict(score=s.score, penalties=getattr(s, "pens", None), winner=m["winner"]), periods=s.periods, events=s.events, lines=s.lines)
+            result_after_match=dict(score=s.score, penalties=getattr(s, "pens", None), winner=m["winner"]), periods=s.periods, events=s.events, lines=s.lines,
+            **({"leaves": [dict(t=round(next(e["t"] for e in s.events if e["type"] == "injury" and int(str(e["minute"]).split("+")[0]) == mi) + 9, 2), team=c, player=p) for mi, c, p in s.leaves]} if s.leaves else {}))
 
 
 ONES = {0: "", 15: "quarter past ", 30: "half past ", 45: "quarter to "}

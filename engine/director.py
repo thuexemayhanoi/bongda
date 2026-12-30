@@ -113,6 +113,10 @@ class Match:
                 k = s.find(e["player"], e["t"], e.get("team"))
                 if k is not None:
                     s.gone[k] = e["t"] + 6
+        for q in s.d.get("leaves", []):  # hurt, with no change left: ten men
+            k = s.find(q["player"], q["t"], q["team"])
+            if k is not None:
+                s.gone[k] = q["t"]
 
     def person(s, k, t):
         "name, number, captain of a slot at time t"

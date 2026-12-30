@@ -25,7 +25,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 | 19 | 11 | 2026 Champions League Final: Who Rules Europe? Arsenal vs PSG | [SRT](srt/011.srt) | [JPG](thumbs/011.jpg) | [JSON](seo/011.json) | 08:00 19/01/2027 |
 | 20 | 10 | 2014 Champions League Final: One City, Two Clubs, Atletico vs Real Madrid | [SRT](srt/010.srt) | [JPG](thumbs/010.jpg) | [JSON](seo/010.json) | 08:00 20/01/2027 |
 |  | 13 | Euro 2020 Final: England Wait 55 Years for One Night, England vs Italy | chưa có | [JPG](thumbs/013.jpg) | [JSON](seo/013.json) |  |
-|  | 15 | Liverpool vs Newcastle 1996: The Night Nobody Wanted to Defend, Anfield | chưa có | [JPG](thumbs/015.jpg) | [JSON](seo/015.json) |  |
+|  | 15 | Liverpool vs Newcastle 1996: The Night Nobody Wanted to Defend, Anfield | chưa có | [JPG](thumbs/015.jpg) | [JSON](seo/015.json) | 08:00 22/01/2027 |
 |  | 19 | Euro 2016 Final: Portugal Lose Their Captain Early, France vs Portugal | chưa có | [JPG](thumbs/019.jpg) | [JSON](seo/019.json) |  |
 |  | 21 | 1995 Premier League Final Day: Two Grounds, One Trophy, Blackburn vs Liverpool | chưa có | [JPG](thumbs/021.jpg) | [JSON](seo/021.json) |  |
 |  | 22 | 2012 Champions League Final: Bayern Play at Home, Bayern Munich vs Chelsea | chưa có | [JPG](thumbs/022.jpg) | [JSON](seo/022.json) |  |
@@ -72,3 +72,5 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 72 | 2008 North London Derby: Redknapp's First Trip, Arsenal vs Tottenham | chưa có | chưa có | [JSON](seo/072.json) |  |
 |  | 74 | 2012 North London Derby: Ten Points Between Them, Arsenal vs Tottenham | chưa có | chưa có | [JSON](seo/074.json) |  |
 |  | 78 | 2024 Premier League Final Day: Two Points Ahead, Man City vs West Ham | chưa có | [JPG](thumbs/078.jpg) | [JSON](seo/078.json) |  |
+|  | 93 | Euro 2008 Final: Forty-Four Years of Waiting, Germany vs Spain in Vienna | chưa có | chưa có | [JSON](seo/093.json) |  |
+|  | 94 | Euro 2012 Final: The Team Without a Striker, Italy vs Spain in Kyiv | chưa có | chưa có | [JSON](seo/094.json) |  |
