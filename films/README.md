@@ -22,7 +22,7 @@ Dựng phim trên GitHub: Actions, "Render a match", ô `year` điền **mã phi
 | Dòng | Nghĩa |
 |---|---|
 | `key`, `title`, `thumb`, `comp`, `date`, `time` | Mã phim, tiêu đề, chữ thumbnail, dòng giải đấu trên thẻ, ngày, giờ địa phương |
-| `ground`, `att`, `ref`, `light` | Sân (tên trong `data/grounds.json`), khán giả, trọng tài, `night` hoặc `day` |
+| `ground`, `att`, `ref`, `light` | Sân (tên trong `data/grounds.json`), khán giả, trọng tài (`ref ?`: nguồn không ghi tên), `night` hoặc `day` |
 | `banner`, `party`, `note` | Chữ trên tường ở cuối phim (mặc định CHAMPIONS, trận lượt về tự đổi), đội ăn mừng nếu không phải đội thắng trận (021: thua mà vô địch), một dòng dưới tỷ số cuối. Trận không có cúp thì bắt buộc đặt `banner` |
 | `winner`, `score`, `home`, `agg`, `through`, `cup` | Đội thắng, tỷ số theo thứ tự bảng chữ cái, đội nhà (`-` là sân trung lập), tỷ số lượt đi, đội đi tiếp, có lễ trao cúp hay không |
 | `kits`, `sources` | `sourced` hoặc `traditional`; nguồn |

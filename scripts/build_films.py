@@ -29,6 +29,8 @@ def whom(name, pool):
 
 
 # ---------- one text file
+NOREF = "The referee"  # "ref ?": the sources do not name him
+
 def read(path):
     "films/NNN.txt -> dict"
     d = dict(teams=[], pre=[], bg=[], ht=[], ft=[], end=[], last=[], ev=[], cards=[], pens=[], skip=[], change=[], alias={}); cur = None
@@ -117,7 +119,7 @@ class Match(B.Match):
         s.f = d; s.heard = set()
         super().__init__(y)
         s.stad = d["the"] if "the" in d else s.stad
-        s.ref = d["ref"].partition(" (")[0].split()[-1]; s.final = "final" in d["comp"].lower() and "semi" not in d["comp"].lower() and "quarter" not in d["comp"].lower()
+        s.ref = d["ref"].partition(" (")[0].split()[-1] if d["ref"] != NOREF else NOREF; s.final = "final" in d["comp"].lower() and "semi" not in d["comp"].lower() and "quarter" not in d["comp"].lower()
         s.agg = [int(q) for q in d["agg"].split("-")] if d.get("agg") else None; s.night = d["light"] == "night"
         s.bias = [float(q) for q in d["bias"].split("-")] if d.get("bias") else s.agg  # what one side needs on top of the score of the day
         s.warp = [(int(p), int(a), int(b), float(r)) for p, a, b, r in (q.split() for q in d.get("slow", "").split(";") if q.strip())]
@@ -204,7 +206,7 @@ class Match(B.Match):
             kt = t["kit"]; two = f"{d.get('colour_' + t['code']) or ''}"
             pt = kt.get("pattern"); c1, c2 = B.colour(kt["shirt"]), B.colour(kt.get("shirt2", "#ffffff"))
             s.say("m", [f"{t['team']} are in ", f"{t['team']} play in ", f"{t['team']} have come out in ", f"{t['team']} are the ones in ", f"For {t['team']} it is ", f"You will know {t['team']} by the "][(int(d["n"]) if str(d.get("n", "")).isdigit() else sum(map(ord, d["key"]))) % 6] + (two or (f"{c1} and {c2} {pt}" if pt in ("stripes", "hoops") else f"{c1}" if kt["shirt"] == kt["shorts"] else f"{c1} shirts and {B.colour(kt['shorts'])} shorts")) + ".", "sourced", shot="teams")
-        nm, _, na = d["ref"].partition(" ("); s.say("m", f"The referee is {nm}, from {na.rstrip(')')}.", "sourced"); s.say("m", s.fixed("kick"), "sourced"); s.now += .6
+        nm, _, na = d["ref"].partition(" ("); s.say("m", f"The referee is {nm}, from {na.rstrip(')')}." if na else "The referee looks at both of the goalkeepers.", "sourced"); s.say("m", s.fixed("kick"), "sourced"); s.now += .6
 
     def blocks(s):
         out = []; y = s.y; d = s.f; bas = lambda t: [(v, x, "sourced" if v == "m" else "opinion") for v, x in t]; gi = 0
@@ -342,6 +344,7 @@ def CLOCK(t):
 
 def record(d):
     "what the engine needs to know about the match"
+    if d["ref"].strip() == "?": d["ref"] = NOREF
     T = sorted(d["teams"], key=lambda t: t["team"]); w = d["winner"]; l = next(t["team"] for t in T if t["team"] != w); y = Film(d["key"], int(d["date"][:4])); g = GROUNDS[d["ground"]]; goals = []
     kits = {("winner" if t["team"] == w else "runner_up"): t["kit"] for t in T}
     m = dict(year=int(y), key=d["key"], comp=d["comp"], date=d["date"], winner=w, runner_up=l, codes=[t["code"] for t in sorted(T, key=lambda t: t["team"] != w)], extra_time=bool(d["pens"]) or any(e["m"] > 90 for e in d["ev"]), venue=g["name"], city=g["city"], country=g["country"],

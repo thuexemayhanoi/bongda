@@ -19,10 +19,11 @@ PEOPLE = {"George Reader", "George Raynor", "Michael Ballack", "Eric Garcia", "S
           # the penalty shoot-outs
           "Eric Dier", "Liam Brady", "Michael Owen", "Michael Umana", "Michael Carrick", "Michael Ballack", "Daniel Timofte", "Daniel Solsona",
           # films/*.txt: coaches, referees and players of the club and Euro films
-          "George Graham", "George Burley", "Michael Oliver", "Daniel Siebert"}
+          "George Graham", "George Best", "Michael Hughes", "George Heslop", "George Burley", "Michael Oliver", "Daniel Siebert"}
 
 
 # real double surnames of players, one of whose halves is also a voice
+SURNAME = re.compile(r"\bCharlie George\b", re.I)  # the player of Arsenal in 1971: only with his first name
 DOUBLE = re.compile(r"\bLewis[- ]Skelly\b", re.I)  # with a space: the way the listener writes the same man
 
 
@@ -49,7 +50,7 @@ CODE = re.compile(r"\b[ab][fm]_[a-z]+\b")
 
 def names(text):
     "the names of voices in a text, real people of the matches excepted"
-    t = DOUBLE.sub("", plain(text))
+    t = SURNAME.sub("", DOUBLE.sub("", plain(text)))
     ok = PEOPLE | {p.upper() for p in PEOPLE}
     out = [m.group(0) for R in (NAME, CAPS) for m in R.finditer(t) if m.group(1) + (m.group(2) or "") not in ok]
     return out + PAIR.findall(t) + CODE.findall(t)

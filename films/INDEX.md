@@ -79,6 +79,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 73 | 1996 Premier League: Shearer Meets the Champions, Man United vs Newcastle | chưa có | chưa có | [JSON](seo/073.json) |  |
 |  | 74 | 2012 North London Derby: Ten Points Between Them, Arsenal vs Tottenham | chưa có | [JPG](thumbs/074.jpg) | [JSON](seo/074.json) |  |
 |  | 75 | 1995 Premier League: Andy Cole at Old Trafford, Ipswich vs Man United | chưa có | chưa có | [JSON](seo/075.json) |  |
+|  | 76 | 1995 Premier League Final Day: The Other Ground, Man United vs West Ham | chưa có | chưa có | [JSON](seo/076.json) |  |
 |  | 77 | 2004 Premier League Final Day: One Match From History, Arsenal vs Leicester | chưa có | [JPG](thumbs/077.jpg) | [JSON](seo/077.json) |  |
 |  | 78 | 2024 Premier League Final Day: Two Points Ahead, Man City vs West Ham | chưa có | [JPG](thumbs/078.jpg) | [JSON](seo/078.json) |  |
 |  | 79 | 1998 Premier League: Wenger's Arsenal at Highbury, Arsenal vs Everton | chưa có | chưa có | [JSON](seo/079.json) |  |
@@ -99,3 +100,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 94 | Euro 2012 Final: The Team Without a Striker, Italy vs Spain in Kyiv | chưa có | chưa có | [JSON](seo/094.json) |  |
 |  | 95 | Euro 1964 Final: Yashin in Madrid, Soviet Union vs Spain | chưa có | [JPG](thumbs/095.jpg) | [JSON](seo/095.json) |  |
 |  | 96 | Euro 1960 Final: The First of Them All, Soviet Union vs Yugoslavia | chưa có | [JPG](thumbs/096.jpg) | [JSON](seo/096.json) |  |
+|  | 97 | 1971 Title Decider: One Night at White Hart Lane, Arsenal vs Tottenham | chưa có | chưa có | [JSON](seo/097.json) |  |
+|  | 98 | 1958 First Division: The Busby Babes at Highbury, Arsenal vs Man United | chưa có | chưa có | [JSON](seo/098.json) |  |
+|  | 99 | 1968 First Division Final Day: Manchester Waits, Man City vs Newcastle | chưa có | chưa có | [JSON](seo/099.json) |  |
+|  | 100 | 1967 First Division: Best, Law and Charlton, Man United vs West Ham | chưa có | chưa có | [JSON](seo/100.json) |  |
