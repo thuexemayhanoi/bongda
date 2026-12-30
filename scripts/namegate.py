@@ -23,7 +23,7 @@ PEOPLE = {"George Reader", "George Raynor", "Michael Ballack", "Eric Garcia", "S
 
 
 # real double surnames of players, one of whose halves is also a voice
-DOUBLE = re.compile(r"\bLewis-Skelly\b", re.I)
+DOUBLE = re.compile(r"\bLewis[- ]Skelly\b", re.I)  # with a space: the way the listener writes the same man
 
 
 def plain(s):
