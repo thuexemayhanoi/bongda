@@ -63,7 +63,7 @@ def picture(r):
     E, _ = mix.plan(r)
     near = lambda t, n, a=0.5: any(k == n and abs(s - t) < a for s, k, *_ in E)
     for e in r.d["events"]:
-        if e["type"] == "goal" and not (near(e["t"], "crowd_roar") and near(e["t"], "crowd_goal_shout")):
+        if e["type"] == "goal" and (r.d.get("info") or {}).get("attendance") != 0 and not (near(e["t"], "crowd_roar") and near(e["t"], "crowd_goal_shout")):
             bad.append(("a goal without a roar", e["t"]))
         if e["type"] == "card" and not near(e["t"], "whistle_long", 8):
             bad.append(("a card without a whistle", e["t"]))

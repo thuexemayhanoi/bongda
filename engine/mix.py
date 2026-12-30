@@ -171,6 +171,9 @@ def plan(r):
     stickball.set_match(m.f)
     if stickball.STADIUM.k.get("sky") == "rain":
         beds.append(("rain", 0.3, T, np.ones(len(T))))
+    if (d.get("info") or {}).get("attendance") == 0:  # played behind closed doors: only the ball, the players and the referee
+        E = [q for q in E if not q[1].startswith(CROWD)]
+        beds = [q for q in beds if not q[0].startswith(CROWD)]
     return sorted(E), beds
 
 

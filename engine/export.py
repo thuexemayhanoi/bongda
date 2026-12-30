@@ -147,6 +147,10 @@ def assets(r, out):
     os.makedirs(f"{out}/cards", exist_ok=True)
     if not os.path.exists(f"{out}/world.json"):
         w, F = world(r.y)
+        if (r.d.get("info") or {}).get("attendance") == 0:  # played behind closed doors
+            F = F[:0]
+            for q in w["panels"]:
+                q["n"] = q["a"] = 0
         F.tofile(f"{out}/crowd.bin")
         w.update(length=r.len, frames=r.n, chunk=CHUNK, title=r.d["title"])
         json.dump(w, open(f"{out}/world.json", "w"), separators=(",", ":"))

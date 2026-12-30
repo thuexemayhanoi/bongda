@@ -105,6 +105,13 @@ SHOTS = ("save", "chance", "woodwork", "clearance", "disallowed", "block", "free
 NUMBER = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "twelve": 12, "twenty": 20, "twenty-five": 25, "thirty": 30, "thirty-five": 34, "forty": 34}
 
 
+def _all(v):
+    return [v] if isinstance(v, str) else [t for q in (v.values() if isinstance(v, dict) else v) for t in _all(q)] if isinstance(v, (dict, list, tuple, set)) else []
+
+
+CROWDY = r"(?i)\bnois|\bfans?\b|\bsing(ing)?\b|\bsung\b|\bstrangers\b|behind (the|that) goal|\bseats?\b|\bstands\b(?! (up|off|still|in|there|on|him))|\bcrowd\b(?! of)|\bthe whole ground\b|\bwhistl(ing|es) from\b|\b(home|away) end\b|\bscarf|\bflags?\b|\bthousand|in here|\bloud"
+NOISY = []
+
 class Match(B.Match):
     def __init__(s, y, d):
         s.f = d; s.heard = set()
@@ -255,6 +262,13 @@ class Match(B.Match):
         return o
 
     def build(s):
+        loud = NOISY if s.f.get("att") == "0" else []  # nobody in the stands: no line about noise and people
+        for t in loud: B.USED[t] += 1000
+        try: return s.whole()
+        finally:
+            for t in loud: B.USED[t] -= 1000
+
+    def whole(s):
         d = s.f; s.opening(); bl = s.blocks(); per = lambda lo, hi: [b for b in bl if lo <= b["per"] <= hi]
         def last(lo, hi, base): return max(hi + base, int(max([b["m"] for b in per(lo, hi)] + [0])) + 1)
         base = 0 if s.y < 1974 else 1 if s.y < 1994 else 2; bas = lambda L: [(v, t, "opinion" if v == "s" else "sourced") for v, t in L]
@@ -367,6 +381,8 @@ def main(only):
     json.dump(out, open(f"{ROOT}/films/films.json", "w", encoding="utf8"), ensure_ascii=False, indent=1)
     return bad
 
+
+NOISY += sorted({t for M in (P, Q, B) for v in list(vars(M).values()) for t in _all(v) if len(t) < 400 and re.search(CROWDY, t)})
 
 if __name__ == "__main__":
     sys.exit(1 if main({f"{int(a[:3]):03}" for a in sys.argv[1:]}) else 0)

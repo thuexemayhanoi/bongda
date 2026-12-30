@@ -64,3 +64,9 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 63 | 2013 Champions League Final: Germany Takes Wembley, Bayern Munich vs Dortmund | chưa có | chưa có | [JSON](seo/063.json) |  |
 |  | 64 | Euro 2020 Last 16: Modric Against a Young Spain, Croatia vs Spain | chưa có | chưa có | [JSON](seo/064.json) |  |
 |  | 65 | Euro 2024 Quarter-Final: The Hosts Meet the Favourites, Germany vs Spain | chưa có | chưa có | [JSON](seo/065.json) |  |
+|  | 67 | 2016 Premier League: Leicester Are Watching, Chelsea vs Tottenham | chưa có | chưa có | [JSON](seo/067.json) |  |
+|  | 68 | 2019 Premier League Final Day: One Point Apart, Brighton vs Man City | chưa có | chưa có | [JSON](seo/068.json) |  |
+|  | 69 | 2020 Premier League: Champions in an Empty Ground, Aston Villa vs Liverpool | chưa có | chưa có | [JSON](seo/069.json) |  |
+|  | 70 | 2012 Premier League: The Leaders Against Fellaini, Everton vs Man United | chưa có | chưa có | [JSON](seo/070.json) |  |
+|  | 71 | 2009 Premier League: The Champions in Trouble, Man United vs Tottenham | chưa có | chưa có | [JSON](seo/071.json) |  |
+|  | 78 | 2024 Premier League Final Day: Two Points Ahead, Man City vs West Ham | chưa có | chưa có | [JSON](seo/078.json) |  |
