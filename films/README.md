@@ -9,7 +9,7 @@ python3 qa/match_check.py 1             # chơi thử cả trận mà không v�
 python3 make.py stills 1                # ảnh để duyệt
 ```
 
-Mô tả, thẻ, mốc chương cho YouTube: `python3 scripts/films_seo.py` ghi vào `films/seo/NNN.json`, câu mở đầu và thẻ lấy từ `films/seo.txt`. Ảnh bìa để đăng: `films/thumbs/NNN.jpg` (dùng ảnh này, không dùng thumb trong gói film cũ của lô 1).
+Mô tả, thẻ, mốc chương cho YouTube: `python3 scripts/films_seo.py` ghi vào `films/seo/NNN.json`, câu mở đầu và thẻ lấy từ `films/seo.txt`. Ảnh bìa để đăng: `films/thumbs/NNN.jpg` (dùng ảnh này, không dùng thumb trong gói film cũ của lô 1). Phụ đề của tiếng đã chốt: `films/srt/NNN.srt`, chép từ `captions.srt` trong `report-<mã>` của lần dựng cuối. Bảng tổng theo thứ tự đăng: `films/INDEX.md` (cùng lệnh trên tự tạo).
 
 Dựng phim trên GitHub: Actions, "Render a match", ô `year` điền **mã phim đầy đủ** (`001-milan-liverpool-2005`). Cả lô: Actions, "Render a batch", ô `keys` điền các mã cách nhau bằng dấu cách, mỗi lúc dựng 2 phim.
 
