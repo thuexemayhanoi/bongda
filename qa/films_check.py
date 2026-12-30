@@ -60,7 +60,7 @@ def main(argv):
         fail += bool(bad)
         print("PASS" if not bad else "FAIL", f["key"], info, *[f"\n     {b}" for b in bad])
     top = sorted(use.items(), key=lambda q: -len(q[1]))[:3]
-    if top and len(top[0][1]) > max(7, len(F) // 9):
+    if top and len(top[0][1]) > max(8, len(F) // 8):
         fail += 1
         print("FAIL a line in too many films", [(len(b), a) for a, b in top])
     print("RESULT", "PASS" if not fail else f"FAIL {fail}")

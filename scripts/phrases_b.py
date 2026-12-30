@@ -171,7 +171,40 @@ T_up&on| {T} are enjoying this. Look at how they ask for the ball.
 O_up| {O} can sit in their chairs and let {T} come.
 lead&one| It is only one goal. People keep forgetting that.
 fresh| A goal changes the temperature in here.
-fresh&T_dn| How do you answer that? With the ball, and quickly.
+fresh&T_dn| {T} have to put that one in a drawer, close it, and play.
+fresh&T_dn| Heads up, shirts straight, and back to the middle. That is all {T} can do now.
+fresh&T_dn| That hurts. The next five minutes will tell you what {T} are made of.
+fresh&T_dn| {m} is clapping his hands at the others. Somebody has to.
+fresh| Listen to that end of the ground, and then listen to the other one.
+fresh| Two minutes ago that man up there was eating a sandwich. Where is the sandwich now?
+fresh| There are still people hugging strangers behind that goal.
+fresh| One kick, and every plan on both benches is waste paper.
+late| You can hear them breathing from here.
+late| Nobody wants to be the one who makes the mistake now.
+late| Every clearance goes a little further than it has to.
+late| I keep looking at the clock. The clock does not look back.
+late| Now it is about who still wants to run, and not about who can.
+late| The socks are down, the shirts are out. That is what the end of a match looks like.
+T_dn&on| {T} put more men forward now. That is brave, and it is dangerous.
+T_dn&on| {T} need something out of nothing. It has been done before.
+T_dn&on| If {T} want to change this, the ball has to go forward sooner.
+T_dn| {T} are asking the right questions. They only do not get the right answers.
+T_dn| There is still time for {T}. There is always more time than you think.
+T_dn| {m} wants the ball every time. That is what you want to see when you are behind.
+T_up&on| {T} do not hurry. Why should they?
+T_up&on| {T} let the ball do the walking now.
+T_up&on| {T} are in front, and they look as if they had never been anywhere else.
+O_up| {O} are quite happy to wait. They have what they came for.
+O_up| {O} have put a fence around their box, and they have locked it.
+lead&one| One goal is a thin blanket on a cold night.
+lead&one| One goal in front. You can win with that, but you cannot sleep with it.
+lead&one| One bounce, one slip, and it is level again.
+f_dry&on| {f} is still waiting for the one ball that he can hit.
+f_dry&on| {f} has been quiet. I never trust him when he is quiet.
+f_dry&f_long| {f} has {od} at his side all the time. They could share a coat.
+f_scored| {f} has his goal, and you can see it in the way he walks.
+O_clean&on| {od} has not lost one yet. Somebody should write that down.
+busy&on| {ref} has a sore arm from all those cards.
 f_dry&on| {f} has not had a clean look at goal yet. He only ever needs one.
 f_dry&f_long| {od} has {f} in his pocket for the moment. Pockets have holes, mind you.
 f_scored| {f} has scored one, and now he wants every ball in the building.

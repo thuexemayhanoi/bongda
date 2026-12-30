@@ -273,12 +273,12 @@ class Match(B.Match):
     def shootout(s):
         d = s.f; a, c = [t["code"] for t in s.t]; s.now += .5; t0 = s.now; sc = collections.Counter(); taken = collections.Counter(); K = d["pens"]
         s.say("m", f"One hundred and twenty minutes, and nothing to separate them. {s.tally()}. It is penalties.", "sourced"); s.say("s", s.choose(Q.PENS, {}), "opinion")
-        gk = {t["code"]: s.pitch(i, 120)["gk"] for i, t in enumerate(s.t)}; walk = s.rng.sample(Q.WALK, len(Q.WALK)); good = s.rng.sample(Q.GOOD, len(Q.GOOD)); g = 0
+        gk = {t["code"]: s.pitch(i, 120)["gk"] for i, t in enumerate(s.t)}; walk = s.rng.sample(Q.WALK, len(Q.WALK)); good = sorted(s.rng.sample(Q.GOOD, len(Q.GOOD)), key=lambda t: B.USED[t]); g = 0; over = iter(["Over the bar! He has put it over!", "Over! It is still rising!", "Too high! It is over the bar!", "Over! Into the crowd!"])
         for i, (code, p, n, ok, out, why) in enumerate(K):
             taken[code] += 1; opp = next(k for k in s.name if k != code); s.now += .8; dead = i == len(K) - 1
             s.say("m", f"{s.name[code]}{' first' if i == 0 else ''}. " + (walk[i % len(walk)] if i else "{p} has the first one.").format(p=p, n=num(n)), "sourced", gap=1.6); sc[code] += ok
-            if ok: res = f"He scores! {s.name[code]} have won it!" if dead else good[g % len(good)]; g += 1
-            else: res = {"save": "Saved! {k} saves it!", "over": "Over the bar! He has put it over!", "wide": "Wide! It is wide!", "post": "Off the post! It is off the post!", "bar": "Against the bar! No goal!"}[out].format(k=gk[opp]) + (f" {s.name[opp]} have won it!" if dead else "")
+            if ok: res = f"He scores! {s.name[code]} have won it!" if dead else good[g % len(good)]; g += 1; B.USED[res] += 1
+            else: res = {"save": "Saved! {k} saves it!", "over": next(over) if out == "over" else "", "wide": "Wide! It is wide!", "post": "Off the post! It is off the post!", "bar": "Against the bar! No goal!"}[out].format(k=gk[opp]) + (f" {s.name[opp]} have won it!" if dead else "")
             st, _ = s.say("m", res, "sourced"); s.events.append(dict(t=round(st, 2), type="shoot-out kick", skill=["penalty"], team=code, player=p, number=n, scored=bool(ok), detail=dict(save="saved", over="over the bar", wide="wide", post="off the post", bar="off the crossbar").get(out, "scored"), tally={a: sc[a], c: sc[c]}))
             if why: s.say("s", why, "opinion")
             if not dead: s.say("m", f"{s.name[a]} {nil(sc[a])}, {s.name[c]} {nil(sc[c])}." if sc[a] != sc[c] else (f"{cap(num(sc[a]))} each." if sc[a] else "Still nobody has scored."), "sourced")
@@ -306,6 +306,15 @@ class Match(B.Match):
 
 
 ONES = {0: "", 15: "quarter past ", 30: "half past ", 45: "quarter to "}
+# more words for the fixed moments: a hundred films need more than twenty-three did
+for _k, _v in dict(
+    kick=["The whistle. There it goes. Hold on to your hats.", "One touch, two touches, and the match is alive.", "He puts the whistle to his lips, he lets us wait for a second, and off we go.", "Somebody has to start. There. They have started.", "The ball is rolling. Nothing else matters for the next ninety minutes.", "Hands out of your pockets. It begins.", "The circle is clear, the referee nods, and here is the first pass.", "That was the whistle. Now nobody can talk his way out of it.", "The last handshakes, the last deep breaths, and there it goes.", "Clocks on zero. Boots on the grass. Go.", "Sit down, please, those in front. It has started.", "And now it is quiet for one second. And now it is not."],
+    end=["Three blasts. That was it.", "The referee has both arms up. It is finished!", "He looks at his watch once more, and he ends it!", "There it is, the last whistle of the match!", "Finished! Nobody kicks another ball today!", "And now he blows! It is over!", "The ball is in the air, and the whistle comes! Over!", "He points to the middle. That was all!", "Done! The clock has nothing left!", "One long whistle, and they stop running!", "That was the last kick. The referee ends it!", "He has blown! He has blown! It is over!"],
+    back=["The break is over. They come up the steps again.", "New half, same people. Here we go.", "The tea is finished, and the ball is back in the middle.", "Second half. Forget the first one.", "They are all back, and nobody has changed his mind.", "The whistle again. Part two."],
+    half=["He sends them in. {tally}.", "The first half is in the book. {tally}.", "Time for a cup of tea. {tally}.", "And in they go, some faster than others. {tally}.", "That is it for the first half. {tally}.", "The whistle, and everybody breathes out. {tally}."]).items():
+    B.P.FIX[_k] = B.P.FIX[_k] + _v
+
+
 def CLOCK(t):
     h, m = map(int, t.split(":")); part = "in the evening" if h >= 18 else "in the afternoon" if h >= 12 else "in the morning"; k = h + (m == 45)
     w = num((k - 1) % 12 + 1); return f"{ONES[m]}{w} {part}" if m in ONES else f"{num(m)} minutes past {num((h - 1) % 12 + 1)} {part}"

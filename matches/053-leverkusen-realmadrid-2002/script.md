@@ -1,6 +1,6 @@
 # 2002 Champions League Final: Zidane in Glasgow, Leverkusen vs Real Madrid | Stickman Football
 
-Video 21:56 · Hampden Park, Glasgow, Scotland · 2002-05-15 · kick-off 19:45 · referee Urs Meier (Switzerland)
+Video 21:57 · Hampden Park, Glasgow, Scotland · 2002-05-15 · kick-off 19:45 · referee Urs Meier (Switzerland)
 
 Thumbnail text: **GLASGOW 2002**
 
@@ -34,217 +34,221 @@ Only the time and the words. Who reads a line, and whether the play in it is sim
 `02:15` For Leverkusen it is red shirts and black shorts.  
 `02:18` For Real Madrid it is white.  
 `02:20` The referee is Urs Meier, from Switzerland.  
-`02:23` He looks left, he looks right, he blows. We have started.  
+`02:23` That was the whistle. Now nobody can talk his way out of it.  
 
 ## First half
 
-`02:31` One-two between Ballack and Brdaric.  
-`02:33` That is gone. Brdaric throws his arms up, he wanted it sooner.  
-`02:37` The space is on the far side. Leverkusen have not looked there yet.  
-`02:43` Cesar, to Hierro, to Solari. Easy.  
-`02:46` And Real Madrid are three against three here.  
-`02:49` Nothing there for Real Madrid this time.  
-`02:53` Leverkusen have more of the ball. That is a statistic, not a goal.  
-`02:57` Butt goes long this time, looking for Brdaric.  
-`03:00` Salgado gets a foot in. Good defending.  
-`03:05` Zidane spreads it wide, and Raul lets it come to him.  
-`03:08` Placente gets up early, and gets it away.  
-`03:11` Leverkusen are letting Helguera have the ball. They have decided he is the one to leave.  
-`03:18` There, see that? Solari lets him have the ball and takes away the pass.  
-`03:24` Ramelow drops his shoulder, and he is past the first one.  
-`03:28` Ramelow rolls it behind the heel of Makelele, for Brdaric.  
-`03:31` Salgado clears it into the stand. Nobody in his team minds.  
-`03:37` The Hampden Park. If you play here on a day like this, you tell your grandchildren.  
+`02:31` Brdaric pulls out to the left, and Salgado has to follow.  
+`02:35` It is a little bit in front of Brdaric, and a little bit is enough.  
+`02:39` You learn a lot about a player when he does not have the ball. Look at Solari working.  
+`02:46` Raul has tried the outside. I think he will try the inside next.  
+`02:53` Helguera swaps it with Roberto Carlos, and looks again.  
+`02:56` Morientes takes three men with him, and still has it.  
+`03:00` Leverkusen are organised again, and the moment has gone.  
+`03:06` Makelele has a small job tonight. Follow Ballack. That is all. Good luck.  
+`03:13` Morientes is chasing shadows. Placente, Sebescen, Placente again.  
+`03:17` Basturk carries it at Figo, straight at him.  
+`03:20` Neuville is caught between two ideas, and Hierro takes the ball.  
+`03:26` There, see that? Ramelow lets him have the ball and takes away the pass.  
+`03:33` Zidane does not run much. He does not have to.  
+`03:39` It is funny, everybody watches the ball. Watch Makelele instead.  
 `03:45` A long throw by Roberto Carlos, it goes over everybody. Raul runs, and Butt stays where he is!  
-`03:51` Raul only pokes at it! It rolls, and it rolls, and it is in! One nil!  
+`03:52` Raul only pokes at it! It rolls, and it rolls, and it is in! One nil!  
 `03:56` That was in slow motion! I could have run over there and stopped it myself!  
 `04:01` Raul, number seven, in the eighth minute. Leverkusen nil, Real Madrid one.  
-`04:05` Lucio thinks that the goalkeeper will come, and the goalkeeper thinks that Lucio will clear it. Raul does not think. He puts his foot to it while they are both still thinking. It is not hard, and it is not pretty. But it goes past the hand.  
-`04:24` Real Madrid look a different team with a goal in the bag.  
+`04:06` Lucio thinks that the goalkeeper will come, and the goalkeeper thinks that Lucio will clear it. Raul does not think. He puts his foot to it while they are both still thinking. It is not hard, and it is not pretty. But it goes past the hand.  
+`04:23` Raul has his goal, and he is playing like a man who wants another.  
 `04:30` Makelele wins it back, and he gives it to Zidane. Nobody ever makes a poster of Makelele.  
-`04:40` Raul gives you nothing for an hour, and then he gives you the match.  
-`04:44` A simple ball from Roberto Carlos into Figo.  
-`04:47` Schneider throws a leg at it, and that is enough.  
-`04:52` Solari wins it, gives it, and goes to win it again. That is his whole job.  
-`04:57` Real Madrid have the goal, and now they can wait and hit on the break.  
+`04:40` Salgado points where he wants Makelele to go.  
+`04:43` Sebescen is strong, and he shepherds it out.  
+`04:46` How do Leverkusen react? The next ten minutes will tell us a lot.  
+`04:51` That hurts. The next five minutes will tell you what Leverkusen are made of.  
+`04:57` Leverkusen have to put that one in a drawer, close it, and play.  
 `05:03` Free kick for Leverkusen, from the left, near the corner of the box. Schneider swings it in!  
-`05:09` Lucio! He has jumped over Helguera! With his head! One each!  
-`05:13` I told you! A door! A flying door!  
+`05:10` Lucio! He has jumped over Helguera! With his head! One each!  
+`05:14` I told you! A door! A flying door!  
 `05:16` Lucio, number nineteen, in the fourteenth minute. It is one each.  
 `05:20` He makes his run from a long way back, and he does not go round people, he goes over them. A centre-half from Brazil who runs like a winger. The goalkeeper has no time to move. He just hears it.  
 `05:33` Morientes is through! He wants to go round the goalkeeper!  
 `05:37` Butt gets a foot to it! He makes up for the first one!  
 `05:42` A quick free kick, Helguera is up in the box!  
 `05:45` Over the top.  
-`05:49` Basturk turns on the ball, that is nicely done.  
-`05:52` Basturk takes it on the run, and does not break his stride.  
-`05:56` And it will not come down for Neuville. Hierro heads it clear.  
-`06:03` And Leverkusen do come. Solari turns away from all of it.  
-`06:07` Morientes makes the run nobody sees, and Solari sees it.  
-`06:10` Raul slips just as he goes to cross it, and Leverkusen are out of trouble.  
-`06:15` Morientes is pulling them all over the place, and somebody should use it.  
-`06:22` Brdaric wants to test Helguera early. I would do the same.  
+`05:50` Lucio, a few steps forward, and a few more.  
+`05:53` Leverkusen pull them left, and then hit it right, to Brdaric.  
+`05:57` And Solari tracks back to win it.  
+`06:02` Cesar rolls it out to Roberto Carlos.  
+`06:04` Morientes takes it on the half turn.  
+`06:07` It is a yard behind Morientes, and he has to stop.  
+`06:10` Lucio has got two jobs there, and only two legs.  
+`06:15` And Leverkusen are three against three here.  
+`06:18` Neuville and Brdaric go for the same ball, and neither of them gets it.  
+`06:23` Whatever Zidane does, he must not let Basturk face the goal. Not once.  
 `06:29` Brdaric is sent into the box, all by himself!  
 `06:32` Cesar comes out and gets there! Leverkusen are better at the moment. I say it as it is.  
-`06:40` There is a battle between Ramelow and Zidane, and nobody else is invited.  
-`06:46` I like Lucio. No fuss, no hair gel, just passes.  
+`06:41` Raul has scored one, and now he wants every ball in the building.  
 `06:52` Schneider has a trick with the sole of his foot. They call him the white Brazilian. In Leverkusen.  
-`07:01` Ramelow does not run much. He does not have to.  
-`07:07` Ramelow picks it up in the centre circle.  
-`07:10` A little chip from Ramelow, down the side of Salgado.  
-`07:13` A slip, a bounce, and Makelele is there.  
-`07:16` A corner for the Germans, it comes out to Zivkovic, he hits it low through all of them!  
+`07:01` Raul backs into Placente, and keeps it.  
+`07:04` A touch from Placente, and the danger is over.  
+`07:07` Give Raul half a yard, and you know what happens. We have seen it.  
+`07:17` A corner for the Germans, it comes out to Zivkovic, he hits it low through all of them!  
 `07:22` Cesar holds it. He must have seen it very late.  
-`07:28` Morientes has the legs of Placente over ten metres. Over thirty, I am not sure.  
-`07:33` Real Madrid from the throw-in. Zidane has come over to help.  
-`07:37` Morientes cannot keep it in.  
-`07:41` Leverkusen have started on the front foot.  
-`07:46` Placente heads it down to Ballack.  
-`07:49` Neuville is caught between two ideas, and Helguera takes the ball.  
-`07:53` In the seat of Vicente del Bosque, I would be quite pleased with that shape.  
+`07:27` Every time Brdaric gets it, Hierro takes one step back. That is one step too many.  
+`07:32` Ballack picks it up in the centre circle.  
+`07:35` Zidane, toe first, and away.  
+`07:39` Solari against Ramelow. Whoever wins that one, wins the middle.  
+`07:45` Salgado is allowed to come, so he comes.  
+`07:48` Ramelow gets back, and he had no business getting back.  
+`07:52` Real Madrid are leaving a lot of room when they lose it. That is a risk.  
 `07:59` Zidane runs at them, and he shoots from far out!  
 `08:02` Lucio puts his leg in the way. Zidane has given the ball away three times already. That is not like him.  
-`08:11` Morientes has not had a clean look at goal yet. He only ever needs one.  
+`08:11` There goes Brdaric again. If you pay for a ticket, you pay for that.  
 `08:22` Basturk is quick, and he is small, and he gets kicked. That is the fifth free kick already.  
-`08:30` Raul keeps drifting inside. That leaves the whole wing open.  
+`08:30` Roberto Carlos is giving Brdaric two metres. I would not give him one.  
 `08:38` Neuville dances into the box, and he puts it back to Ballack!  
 `08:42` Wide! He hit it too hard. Leverkusen should be in front.  
-`08:50` Ballack and Solari have run past each other about a hundred times now.  
-`08:56` Helguera gives it, gets it, and gives it again.  
-`08:59` Zivkovic puts it out for a throw. Safety first.  
-`09:02` A goalkeeper works all the time, even now. Cesar moves up when his team move up.  
+`08:50` Brdaric just needs one to drop for him.  
+`08:54` Leverkusen win it in midfield, Ramelow with a good strong tackle.  
+`08:58` One pass too many from Leverkusen.  
+`09:01` Figo covers for everybody. When one man steps out, he fills the hole.  
+`09:06` The space is on the far side. Real Madrid have not looked there yet.  
 `09:12` Leverkusen make a change. On comes Berbatov. Off goes Brdaric.  
-`09:20` Placente is allowed to come, so he comes.  
-`09:23` Leverkusen have it in the last third, and Neuville is calling.  
-`09:27` Hierro nudges it back to safety.  
+`09:21` Raul has his goal, and you can see it in the way he walks.  
+`09:24` A flat pass from Roberto Carlos, straight through to Makelele.  
+`09:28` Zivkovic leans in, and Raul goes nowhere.  
 `09:32` Leverkusen have the ball, and Real run after it. Who would have thought that?  
-`09:40` There is so much happening away from the ball. Raul has just run forty metres for nothing.  
-`09:45` Back it goes to Cesar, and he starts the whole thing again.  
-`09:49` Zivkovic matches him step for step, and wins it on the line.  
-`09:55` Helguera has Neuville in his pocket for the moment. Pockets have holes, mind you.  
+`09:40` Simple football is the hardest football. Schneider makes it look easy.  
+`09:45` There is a pass on there, and Basturk has not seen it.  
+`09:49` Basturk waits for the traffic to clear, and off he goes.  
+`09:52` Figo hustles him off it.  
+`09:56` Real Madrid are getting closer together. It helps.  
 `10:02` Figo is not himself tonight. His ankle hurts. He has played with that for months.  
-`10:09` Leverkusen have found a rhythm here.  
-`10:14` Solari has a small job tonight. Follow Ramelow. That is all. Good luck.  
+`10:10` Figo takes the ball in places where other people throw it away.  
 `10:21` Just before the break. Solari plays it down the line, Roberto Carlos runs, he hooks it into the air. It goes up, and up, and it comes down at the edge of the box. There is Zidane.  
-`10:32` He waits. He turns. OH! OH, what has he done there! In the top corner! With his left! Two one!  
+`10:33` He waits. He turns. OH! OH, what has he done there! In the top corner! With his left! Two one!  
 `10:38` I have nothing to say. No. I have something to say. That is why you pay seventy-five million.  
 `10:44` Zidane, number five, in the forty-fifth minute. Leverkusen one, Real Madrid two.  
 `10:49` It falls out of the night sky, almost straight down. He has all the time in the world to be afraid of it. He turns his body, he lifts his leg as high as his hip, and he hits it with the left. The left is his bad one. The body falls away to one side, and the ball goes to the other. You cannot teach that. You can only sit down.  
 `11:10` Salgado is booked. That is a yellow card for Real Madrid.  
-`11:15` They go in for the break. Leverkusen one, Real Madrid two.  
+`11:15` That is it for the first half. Leverkusen one, Real Madrid two.  
 `11:19` I have to go outside for a moment. I have to look at the sky, and see where that ball came from.  
 `11:25` Leverkusen have played better, and they are behind. It was one kick. One.  
-`11:31` The whistle again, and this time it is the good one. Second half.  
+`11:31` They are all back, and nobody has changed his mind.  
 
 ## Second half
 
-`11:39` Placente steps out of the line with it, chest out.  
-`11:42` Ballack switches it, all the way across the pitch.  
-`11:46` Real Madrid are organised again, and the moment has gone.  
-`11:49` How do Leverkusen react? The next ten minutes will tell us a lot.  
-`11:56` Real Madrid keep it alive on the edge of the area. Zidane, still Zidane.  
-`12:01` Schneider saw that coming from a long way off.  
-`12:04` Look how early Zidane turns his head. He has the picture before he has the ball.  
-`12:11` Leverkusen do not need to panic. There is time.  
-`12:16` Real are better now. That goal has given them legs.  
-`12:22` Lucio steps in front of Raul and takes it off him.  
-`12:25` Neuville against two. Two win.  
-`12:27` You do not stop Berbatov with one man. You slow him down with one man, and stop him with two.  
-`12:36` Raul holds it up, waits for help.  
-`12:38` And Schneider is first again. I am losing count.  
-`12:41` Real Madrid would love a second one, just to sleep better.  
-`12:51` Free kick for Leverkusen, twenty-five metres. Ballack takes a long run!  
-`12:56` Into the wall. They jumped together, like in ballet school.  
-`13:02` Leverkusen are still in this, all the way in it.  
-`13:05` Ramelow wriggles free of Makelele, near halfway.  
-`13:08` Hierro covers the run, Makelele takes the ball. Nicely done.  
-`13:14` He finds Raul, with his back to goal.  
-`13:16` Placente sticks to him like chewing gum, and wins it in the end.  
-`13:20` Real Madrid are getting closer together. It helps.  
-`13:26` Raul is twenty-four, and this is his third final. At that age I was still looking for my socks.  
-`13:36` Zivkovic has started passing it forward. That is confidence.  
-`13:41` Morientes loses it, and Zivkovic is there to tidy up.  
-`13:45` Neuville against Roberto Carlos, one against one.  
-`13:48` Makelele has read the whole story, and he takes it away.  
-`13:52` Leverkusen have not lost their heads. That is a good sign.  
-`13:56` Morientes has gone looking for the ball. He was not getting it where he was standing.  
-`14:06` Leverkusen look tired. It is their third big match in eleven days.  
-`14:16` The board goes up for Real Madrid. Figo goes off, and McManaman is on.  
-`14:23` Morientes is not getting much service. He may have to come and find it.  
-`14:30` Makelele looks for the gap. Is there one?  
-`14:33` And that is the end of that. Placente, up and away.  
-`14:36` Raul has his goal, and he is playing like a man who wants another.  
-`14:42` Leverkusen bring it out on the left, through Lucio.  
-`14:46` Roberto Carlos is not a man to get past twice.  
-`14:49` Leverkusen are still in this. Very much still in this.  
-`14:56` Leverkusen make a change. Kirsten replaces Sebescen.  
-`15:02` Helguera has a lovely left foot, or a very lucky one.  
+`11:38` Look at Real Madrid now. Everybody wants the ball.  
+`11:44` Zidane drives forward with it.  
+`11:46` Placente gets a foot in. Good defending.  
+`11:49` Real Madrid look a different team with a goal in the bag.  
+`11:55` Schneider is clapping his hands at the others. Somebody has to.  
+`12:00` Leverkusen with a quick one, Lucio straight into Ramelow.  
+`12:04` Roberto Carlos sticks to him like chewing gum, and wins it in the end.  
+`12:09` In the seat of Klaus Toppmoller, I would want one more man in the middle.  
+`12:15` Real are better now. That goal has given them legs.  
+`12:21` Up in the air, and Makelele gets above Basturk.  
+`12:24` Real Madrid have got Leverkusen running towards their own goal.  
+`12:28` Zivkovic nudges it back to safety.  
+`12:31` Look at the distance between Roberto Carlos and Zidane. Too big. That is where the trouble starts.  
+`12:39` Real Madrid would love a second one, just to sleep better.  
+`12:45` Leverkusen are still in this, all the way in it.  
+`12:50` Free kick for Leverkusen, twenty-five metres. Ballack takes a long run!  
+`12:55` Into the wall. They jumped together, like in ballet school.  
+`13:02` Hierro has kept Neuville quiet up to now. That is not easy.  
+`13:07` A good defender makes you do what he wants. Salgado is doing that.  
+`13:13` Neuville turns Hierro one way, and goes the other.  
+`13:16` Not this time. Makelele gets back in time.  
+`13:19` Leverkusen are still in this. Very much still in this.  
+`13:25` Raul is twenty-four, and this is his third final. At that age I was still looking for my socks.  
+`13:35` It is bouncing, it is awkward, but Raul has it under control.  
+`13:39` Real Madrid have to turn round. Leverkusen left them no door.  
+`13:43` Hierro against Berbatov is a proper old-fashioned duel.  
+`13:48` It breaks to Basturk, and he is off.  
+`13:51` Berbatov hugs the line, and the ball sticks to him.  
+`13:54` The last pass is too strong, and Butt has seen the best of that move from a long way off.  
+`14:00` Leverkusen need a calm head, and I think it has to be Basturk.  
+`14:05` Leverkusen look tired. It is their third big match in eleven days.  
+`14:15` The board goes up for Real Madrid. Figo goes off, and McManaman is on.  
+`14:24` Real Madrid go from right to left, Hierro to Helguera.  
+`14:27` Placente throws himself across, and the ball is his.  
+`14:31` Leverkusen have not lost their heads. That is a good sign.  
+`14:36` A simple ball from Zivkovic into Basturk.  
+`14:39` Real Madrid shut the gate, with Zidane the last man through it.  
+`14:43` Real Madrid have put a fence around their box, and they have locked it.  
+`14:49` The first touch from Morientes has been lovely. It gives him a second that others do not have.  
+`14:55` Leverkusen make a change. Kirsten replaces Sebescen.  
+`15:02` I like how Makelele always knows where he is going before the ball arrives.  
 `15:10` Cesar, the goalkeeper of Real, has hurt his foot. He tries it, and he cannot go on.  
-`15:16` They have to change the goalkeeper. In a final. A boy of twenty comes on. He lost his place in the team in the spring.  
-`15:23` He was sitting on the bench with his gloves off. He cut the sleeves of his shirt with a pair of scissors. Look, they are still crooked.  
-`15:33` A change for Real Madrid. On comes Casillas. Off goes Cesar.  
-`15:38` Lucio takes the ball and he runs. A centre-half. He runs until somebody stops him.  
-`15:46` Roberto Carlos looks up, and he has options.  
-`15:49` Zidane, on the outside, and Raul has gone inside to make the room.  
-`15:53` Lovely football from Real Madrid, with nothing at the end of it.  
-`16:00` In the seat of Klaus Toppmoller, I would want one more man in the middle.  
-`16:05` Lucio to Ramelow. Ramelow to Placente. Leverkusen are happy with that.  
-`16:09` Up goes Roberto Carlos, and it is his ball in the air.  
-`16:16` Fresh legs for Real Madrid. On comes Conceicao. Off goes Makelele.  
-`16:24` One mistake from Real Madrid, and this whole place explodes.  
+`15:15` They have to change the goalkeeper. In a final. A boy of twenty comes on. He lost his place in the team in the spring.  
+`15:22` He was sitting on the bench with his gloves off. He cut the sleeves of his shirt with a pair of scissors. Look, they are still crooked.  
+`15:31` A change for Real Madrid. On comes Casillas. Off goes Cesar.  
+`15:36` Lucio takes the ball and he runs. A centre-half. He runs until somebody stops him.  
+`15:44` Schneider dwells on it a second too long. McManaman does not.  
+`15:48` Leverkusen get bodies round it, and it comes out the other side.  
+`15:53` Schneider is walking a thin line there. One bad step and Zidane is gone.  
+`16:00` Leverkusen have pulled everybody back, and Placente mops up.  
+`16:04` Basturk goes past McManaman with a change of pace.  
+`16:07` McManaman has read the whole story, and he takes it away.  
+`16:11` Leverkusen are putting everything they have into the box.  
+`16:15` Fresh legs for Real Madrid. On comes Conceicao. Off goes Makelele.  
+`16:22` Solari takes it from Roberto Carlos, and off they go.  
+`16:26` He waits too long, and Kirsten closes the door.  
 `16:29` Real Madrid will keep it in the corner all night if you let them.  
-`16:36` Real play it out of the back, calmly. Fifteen minutes.  
-`16:42` Real Madrid are dropping deeper and deeper. That is always a risk.  
-`16:48` The clock is the best defender Real Madrid have got.  
-`16:56` Hierro is thirty-four. He does not run. He is already there.  
-`17:02` Hierro kills it with his first touch.  
-`17:04` Schneider slides across and pinches it.  
-`17:07` Every pass sideways is a few more seconds for Real Madrid.  
-`17:16` The Germans are looking for the hole in the fence. There is a new boy behind the fence.  
+`16:35` Real play it out of the back, calmly. Fifteen minutes.  
+`16:41` If Leverkusen want to change this, the ball has to go forward sooner.  
+`16:48` Get it into Neuville, and get people around him.  
+`16:55` Hierro is thirty-four. He does not run. He is already there.  
+`17:02` Real Madrid are quite happy to wait. They have what they came for.  
+`17:08` Leverkusen are asking the right questions. They only do not get the right answers.  
+`17:15` The Germans are looking for the hole in the fence. There is a new boy behind the fence.  
 `17:22` McManaman, low into the middle, Morientes slides in!  
-`17:26` He cannot reach it! By the length of a stud!  
-`17:33` Get it into Berbatov, and get people around him.  
-`17:42` A bad clearance, and it falls to Morientes! He turns!  
-`17:46` Over the bar! That would have been that.  
-`17:51` Nice football from Leverkusen! Ballack wants to lift it over the goalkeeper!  
-`17:56` And over the bar as well. But they are still here.  
-`18:03` When Ramelow has it, everybody else starts to run. That tells you something.  
-`18:10` Real Madrid are counting seconds, Leverkusen are counting chances.  
-`18:17` Leverkusen are running out of time, and they know it.  
-`18:22` Neuville crosses, Berbatov has got away from his man!  
-`18:26` With his head, and too high! Oh, that was a good one!  
-`18:32` Solari gets away on the left! He has to finish it!  
-`18:36` Butt saves! And he saves the second one as well!  
-`18:42` Leverkusen have to throw bodies forward. What have they got to lose?  
-`18:50` The referee has seen enough. Roberto Carlos gets a yellow card.  
-`18:54` For taking his time with a throw-in. He had to look for the ball, apparently.  
-`19:01` You can see Helguera counting heads. He wants to know who is behind him.  
-`19:08` Whatever Conceicao does, he must not let Ramelow face the goal. Not once.  
-`19:18` Fresh legs for Leverkusen. Babic comes on for Lucio.  
-`19:26` Good players make time. Ballack has made himself a whole second.  
-`19:31` Real Madrid win it, and they are gone. That is how quickly it turns.  
-`19:39` Seven minutes of added time! Free kick, and the goalkeeper is coming! Butt is running into the other box!  
-`19:46` He heads it! It bounces on the ground, and over the bar! The goalkeeper! By half a metre!  
+`17:25` He cannot reach it! By the length of a stud!  
+`17:31` Neuville slows down, slows down, and then changes pace.  
+`17:35` Neuville cannot keep it in.  
+`17:37` Placente is playing as a forward now. Why not?  
+`17:41` A bad clearance, and it falls to Morientes! He turns!  
+`17:45` Over the bar! That would have been that.  
+`17:50` Nice football from Leverkusen! Ballack wants to lift it over the goalkeeper!  
+`17:55` And over the bar as well. But they are still here.  
+`18:02` On the ball now, Helguera, number six, in no hurry.  
+`18:05` Zivkovic is not a man to get past twice.  
+`18:08` One mistake from Real Madrid, and this whole place explodes.  
+`18:14` Leverkusen put more men forward now. That is brave, and it is dangerous.  
+`18:21` Neuville crosses, Berbatov has got away from his man!  
+`18:25` With his head, and too high! Oh, that was a good one!  
+`18:31` Solari gets away on the left! He has to finish it!  
+`18:35` Butt saves! And he saves the second one as well!  
+`18:41` Leverkusen need something out of nothing. It has been done before.  
+`18:49` The referee has seen enough. Roberto Carlos gets a yellow card.  
+`18:53` For taking his time with a throw-in. He had to look for the ball, apparently.  
+`19:02` Schneider has Zidane on his heels, and still he keeps it.  
+`19:06` Nice idea. Berbatov lets it run through his legs for Neuville.  
+`19:10` Zidane saw that coming from a long way off.  
+`19:17` Fresh legs for Leverkusen. Babic comes on for Lucio.  
+`19:24` Real Madrid break up the play, and it is Conceicao who comes out with the ball.  
+`19:29` Placente blocks the road, and Real Madrid go home.  
+`19:32` When Conceicao has it, everybody else starts to run. That tells you something.  
+`19:38` Seven minutes of added time! Free kick, and the goalkeeper is coming! Butt is running into the other box!  
+`19:45` He heads it! It bounces on the ground, and over the bar! The goalkeeper! By half a metre!  
 `19:51` If that goes in, I give up my job and I open a bar in Leverkusen!  
-`19:58` Conceicao loses his footing, and Basturk is away with it.  
-`20:02` Berbatov brings it down as if it had a string on it.  
-`20:05` And Conceicao tracks back to win it.  
-`20:10` They are not leaving Raul alone again. Two men, every time.  
-`20:16` Babic against Morientes. I could watch that all day.  
+`19:58` Ramelow wants the ball every time. That is what you want to see when you are behind.  
+`20:03` Butt takes a touch with his feet and picks out Kirsten.  
+`20:06` Helguera makes himself big, and Leverkusen have to go back.  
+`20:12` Good players make time. Zidane has made himself a whole second.  
+`20:18` The Real Madrid fans are looking at their watches more than the pitch.  
 `20:26` Basturk, from close in, through all the legs!  
-`20:30` Casillas! With his foot! That boy!  
-`20:35` Zidane is pointing where he wants it. He is the boss in there.  
-`20:42` Corner! Berbatov, at the near post!  
-`20:45` Casillas again! On the line! With his leg, with his shin, with everything! Three saves! Three, in one minute!  
+`20:29` Casillas! With his foot! That boy!  
+`20:35` Real Madrid are in no hurry over anything now.  
+`20:41` Corner! Berbatov, at the near post!  
+`20:44` Casillas again! On the line! With his leg, with his shin, with everything! Three saves! Three, in one minute!  
 `20:51` Give him the cup! Give it to him! Twenty years old!  
-`21:00` The whistle goes, and it is all over!  
-`21:03` Real Madrid are the champions of Europe, for the ninth time!  
-`21:07` And look at the boy in goal! He is crying like a waterfall! Two hours ago he thought that nobody wanted him!  
+`20:59` He points to the middle. That was all!  
+`21:02` Real Madrid are the champions of Europe, for the ninth time!  
+`21:06` And look at the boy in goal! He is crying like a waterfall! Two hours ago he thought that nobody wanted him!  
 `21:13` For Leverkusen it is three times second. In the league, in the cup, and here. In eleven days.  
-`21:19` Five of them went to the World Cup afterwards with Germany. And they came second there as well. I am not making this up.  
+`21:18` Five of them went to the World Cup afterwards with Germany. And they came second there as well. I am not making this up.  
 `21:27` The goal for Leverkusen. Lucio, fourteen.  
 `21:30` Goals for Real Madrid. Raul, eight. Zidane, forty-five.  
-`21:34` In the referee's notebook tonight, two yellow cards.  
+`21:33` In the referee's notebook tonight, two yellow cards.  
 `21:37` If you are second four times in one summer, you are not a loser. You are the best one of whom nobody has a photograph.  
-`21:45` The facts tonight belong to the players. The little passes in between belong to us.  
-`21:50` Until the next kick-off. Bring somebody with you.  
+`21:44` The record gives us the goals, the cards and the chances. We give you the running in between.  
+`21:50` Thank you for your company. The next great match is not far away.  

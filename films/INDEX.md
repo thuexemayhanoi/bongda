@@ -54,3 +54,8 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 53 | 2002 Champions League Final: Zidane in Glasgow, Leverkusen vs Real Madrid | chưa có | chưa có | [JSON](seo/053.json) |  |
 |  | 54 | 2006 Champions League Final: Henry Meets Ronaldinho, Arsenal vs Barcelona | chưa có | chưa có | [JSON](seo/054.json) |  |
 |  | 55 | 2011 Champions League Final: Messi at Wembley, Barcelona vs Man United | chưa có | chưa có | [JSON](seo/055.json) |  |
+|  | 56 | Euro 2004 Quarter-Final: Young Rooney in Lisbon, England vs Portugal | chưa có | chưa có | [JSON](seo/056.json) |  |
+|  | 57 | Euro 2016 Last 16: The Smallest Nation, England vs Iceland | chưa có | chưa có | [JSON](seo/057.json) |  |
+|  | 58 | 2016 Champions League Final: Madrid Against Madrid, Atletico vs Real Madrid | chưa có | chưa có | [JSON](seo/058.json) |  |
+|  | 59 | 2009 Champions League Semi-Final: Tension in London, Barcelona vs Chelsea | chưa có | chưa có | [JSON](seo/059.json) |  |
+|  | 60 | 2005 Champions League: Mourinho Meets Ronaldinho, Barcelona vs Chelsea | chưa có | chưa có | [JSON](seo/060.json) |  |
