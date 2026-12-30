@@ -13,6 +13,8 @@ WAY = [("cross", "with a cross"), ("through", "with a through ball"), ("corner",
 
 
 def parse(minute, t):
+    if t.startswith("Penalty") or not re.match(r"\d", minute):
+        return None
     if not (t.startswith("Attempt ") or re.search(r"\) hits the ", t)):
         return None
     m = RX.match(t)
