@@ -178,8 +178,8 @@ class Match(B.Match):
         s.block([(v, t, "sourced") for v, t in d["pre"][:2]]); dm = f"{dt:%A}, the {ordinal(dt.day)} of {dt:%B}, {year_words(int(y))}"
         s.say("m", s.choose(Q.HELLO, dict(stad=s.stad, stad_=cap(s.stad), city=m["city"], date=dm, date_=cap(dm))), "sourced", shot="ground")
         s.say("m", d["ground_line"], "sourced", shot="ground")
-        k = CLOCK(d["time"]); att = int(d["att"]) if d.get("att") else 0
-        s.say("m", f"Kick-off is at {k}, local time." + (f" The attendance is {num(att)}." if att else " The stands are empty tonight." if d.get("att") == "0" else ""), "sourced")
+        k = CLOCK(d["time"]) if d["time"] != "?" else ""; att = int(d["att"]) if d.get("att") else 0
+        s.say("m", ((f"Kick-off is at {k}, local time." if k else "") + (f" The attendance is {num(att)}." if att else " The stands are empty tonight." if d.get("att") == "0" else "")).strip(), "sourced")
         if d.get("weather"): s.say("s", d["weather"], "sourced")
         s.block([(v, t, "sourced") for v, t in d["pre"][2:]])
         s.say("m", s.choose(Q.MEET, dict(a=a["team"], b=b["team"])), "sourced", shot="meet")

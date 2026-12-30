@@ -30,11 +30,17 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 21 | 1995 Premier League Final Day: Two Grounds, One Trophy, Blackburn vs Liverpool | chưa có | [JPG](thumbs/021.jpg) | [JSON](seo/021.json) |  |
 |  | 22 | 2012 Champions League Final: Bayern Play at Home, Bayern Munich vs Chelsea | chưa có | [JPG](thumbs/022.jpg) | [JSON](seo/022.json) |  |
 |  | 23 | 2012 Champions League Semi-Final: Can Anyone Stop Messi? Barcelona vs Chelsea | chưa có | [JPG](thumbs/023.jpg) | [JSON](seo/023.json) |  |
-|  | 25 | Euro 96 Semi-Final: Wembley Holds Its Breath, England vs Germany | chưa có | chưa có | [JSON](seo/025.json) |  |
+|  | 25 | Euro 96 Semi-Final: Wembley Holds Its Breath, England vs Germany | chưa có | [JPG](thumbs/025.jpg) | [JSON](seo/025.json) |  |
 |  | 26 | 2014 Title Race: Monday Night at Selhurst Park, Crystal Palace vs Liverpool | chưa có | [JPG](thumbs/026.jpg) | [JSON](seo/026.json) |  |
-|  | 27 | 2014 Title Race: Mourinho Comes to Anfield, Chelsea vs Liverpool | chưa có | chưa có | [JSON](seo/027.json) |  |
+|  | 27 | 2014 Title Race: Mourinho Comes to Anfield, Chelsea vs Liverpool | chưa có | [JPG](thumbs/027.jpg) | [JSON](seo/027.json) |  |
 |  | 29 | 2004 Champions League: Three Goals Behind at the Riazor, AC Milan vs Deportivo | chưa có | [JPG](thumbs/029.jpg) | [JSON](seo/029.json) |  |
-|  | 32 | 2011 Manchester Derby: The Noisy Neighbours, Man City vs Man United | chưa có | chưa có | [JSON](seo/032.json) |  |
+|  | 30 | Euro 2004 Final: The Outsiders and the Hosts, Greece vs Portugal | chưa có | chưa có | [JSON](seo/030.json) |  |
+|  | 31 | 1960 European Cup Final: 127,000 at Hampden Park, Frankfurt vs Real Madrid | chưa có | chưa có | [JSON](seo/031.json) |  |
+|  | 32 | 2011 Manchester Derby: The Noisy Neighbours, Man City vs Man United | chưa có | [JPG](thumbs/032.jpg) | [JSON](seo/032.json) |  |
+|  | 33 | 1999 Premier League Final Day: Arsenal Are Watching, Man United vs Tottenham | chưa có | chưa có | [JSON](seo/033.json) |  |
 |  | 34 | 2009 Premier League: Arshavin at Anfield, Arsenal vs Liverpool | chưa có | chưa có | [JSON](seo/034.json) |  |
-|  | 37 | 2011 Premier League: A Saturday at St James' Park, Arsenal vs Newcastle | chưa có | chưa có | [JSON](seo/037.json) |  |
-|  | 39 | Euro 2020 Last 16: World Champions in Bucharest, France vs Switzerland | chưa có | chưa có | [JSON](seo/039.json) |  |
+|  | 35 | 1968 European Cup Final: Ten Years After Munich, Benfica vs Man United | chưa có | chưa có | [JSON](seo/035.json) |  |
+|  | 36 | Euro 1976 Final: A New Kind of Penalty, Czechoslovakia vs West Germany | chưa có | chưa có | [JSON](seo/036.json) |  |
+|  | 37 | 2011 Premier League: A Saturday at St James' Park, Arsenal vs Newcastle | chưa có | [JPG](thumbs/037.jpg) | [JSON](seo/037.json) |  |
+|  | 38 | 1962 European Cup Final: Old Kings, Young Eusebio, Benfica vs Real Madrid | chưa có | chưa có | [JSON](seo/038.json) |  |
+|  | 39 | Euro 2020 Last 16: World Champions in Bucharest, France vs Switzerland | chưa có | [JPG](thumbs/039.jpg) | [JSON](seo/039.json) |  |
