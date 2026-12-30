@@ -62,18 +62,18 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 58 | 2016 Champions League Final: Madrid Against Madrid, Atletico vs Real Madrid | chưa có | [JPG](thumbs/058.jpg) | [JSON](seo/058.json) |  |
 |  | 59 | 2009 Champions League Semi-Final: Tension in London, Barcelona vs Chelsea | chưa có | [JPG](thumbs/059.jpg) | [JSON](seo/059.json) |  |
 |  | 60 | 2005 Champions League: Mourinho Meets Ronaldinho, Barcelona vs Chelsea | chưa có | [JPG](thumbs/060.jpg) | [JSON](seo/060.json) |  |
-|  | 61 | 2024 Champions League Semi-Final: Old Rivals, Bayern Munich vs Real Madrid | chưa có | chưa có | [JSON](seo/061.json) |  |
-|  | 62 | 2025 Champions League Final: Experience Against Youth, Inter vs PSG | chưa có | chưa có | [JSON](seo/062.json) |  |
+|  | 61 | 2024 Champions League Semi-Final: Old Rivals, Bayern Munich vs Real Madrid | chưa có | [JPG](thumbs/061.jpg) | [JSON](seo/061.json) |  |
+|  | 62 | 2025 Champions League Final: Experience Against Youth, Inter vs PSG | chưa có | [JPG](thumbs/062.jpg) | [JSON](seo/062.json) |  |
 |  | 63 | 2013 Champions League Final: Germany Takes Wembley, Bayern Munich vs Dortmund | chưa có | chưa có | [JSON](seo/063.json) |  |
-|  | 64 | Euro 2020 Last 16: Modric Against a Young Spain, Croatia vs Spain | chưa có | chưa có | [JSON](seo/064.json) |  |
-|  | 65 | Euro 2024 Quarter-Final: The Hosts Meet the Favourites, Germany vs Spain | chưa có | chưa có | [JSON](seo/065.json) |  |
+|  | 64 | Euro 2020 Last 16: Modric Against a Young Spain, Croatia vs Spain | chưa có | [JPG](thumbs/064.jpg) | [JSON](seo/064.json) |  |
+|  | 65 | Euro 2024 Quarter-Final: The Hosts Meet the Favourites, Germany vs Spain | chưa có | [JPG](thumbs/065.jpg) | [JSON](seo/065.json) |  |
 |  | 67 | 2016 Premier League: Leicester Are Watching, Chelsea vs Tottenham | chưa có | [JPG](thumbs/067.jpg) | [JSON](seo/067.json) |  |
 |  | 68 | 2019 Premier League Final Day: One Point Apart, Brighton vs Man City | chưa có | [JPG](thumbs/068.jpg) | [JSON](seo/068.json) |  |
-|  | 69 | 2020 Premier League: Champions in an Empty Ground, Aston Villa vs Liverpool | chưa có | chưa có | [JSON](seo/069.json) |  |
+|  | 69 | 2020 Premier League: Champions in an Empty Ground, Aston Villa vs Liverpool | chưa có | [JPG](thumbs/069.jpg) | [JSON](seo/069.json) |  |
 |  | 70 | 2012 Premier League: The Leaders Against Fellaini, Everton vs Man United | chưa có | [JPG](thumbs/070.jpg) | [JSON](seo/070.json) |  |
 |  | 71 | 2009 Premier League: The Champions in Trouble, Man United vs Tottenham | chưa có | [JPG](thumbs/071.jpg) | [JSON](seo/071.json) |  |
-|  | 72 | 2008 North London Derby: Redknapp's First Trip, Arsenal vs Tottenham | chưa có | chưa có | [JSON](seo/072.json) |  |
-|  | 74 | 2012 North London Derby: Ten Points Between Them, Arsenal vs Tottenham | chưa có | chưa có | [JSON](seo/074.json) |  |
+|  | 72 | 2008 North London Derby: Redknapp's First Trip, Arsenal vs Tottenham | chưa có | [JPG](thumbs/072.jpg) | [JSON](seo/072.json) |  |
+|  | 74 | 2012 North London Derby: Ten Points Between Them, Arsenal vs Tottenham | chưa có | [JPG](thumbs/074.jpg) | [JSON](seo/074.json) |  |
 |  | 77 | 2004 Premier League Final Day: One Match From History, Arsenal vs Leicester | chưa có | chưa có | [JSON](seo/077.json) |  |
 |  | 78 | 2024 Premier League Final Day: Two Points Ahead, Man City vs West Ham | chưa có | [JPG](thumbs/078.jpg) | [JSON](seo/078.json) |  |
 |  | 90 | Euro 96 Final: The Outsiders at Wembley, Czech Republic vs Germany | chưa có | chưa có | [JSON](seo/090.json) |  |
