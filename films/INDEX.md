@@ -33,11 +33,11 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 25 | Euro 96 Semi-Final: Wembley Holds Its Breath, England vs Germany | chưa có | [JPG](thumbs/025.jpg) | [JSON](seo/025.json) |  |
 |  | 26 | 2014 Title Race: Monday Night at Selhurst Park, Crystal Palace vs Liverpool | chưa có | [JPG](thumbs/026.jpg) | [JSON](seo/026.json) | 08:00 28/01/2027 |
 |  | 27 | 2014 Title Race: Mourinho Comes to Anfield, Chelsea vs Liverpool | chưa có | [JPG](thumbs/027.jpg) | [JSON](seo/027.json) |  |
-|  | 29 | 2004 Champions League: Three Goals Behind at the Riazor, AC Milan vs Deportivo | chưa có | [JPG](thumbs/029.jpg) | [JSON](seo/029.json) |  |
+|  | 29 | 2004 Champions League: Three Goals Behind at the Riazor, AC Milan vs Deportivo | [SRT](srt/029.srt) | [JPG](thumbs/029.jpg) | [JSON](seo/029.json) | 08:00 30/01/2027 |
 |  | 30 | Euro 2004 Final: The Outsiders and the Hosts, Greece vs Portugal | [SRT](srt/030.srt) | [JPG](thumbs/030.jpg) | [JSON](seo/030.json) | 08:00 31/01/2027 |
 |  | 31 | 1960 European Cup Final: 127,000 at Hampden Park, Frankfurt vs Real Madrid | chưa có | [JPG](thumbs/031.jpg) | [JSON](seo/031.json) |  |
 |  | 32 | 2011 Manchester Derby: The Noisy Neighbours, Man City vs Man United | chưa có | [JPG](thumbs/032.jpg) | [JSON](seo/032.json) |  |
-|  | 33 | 1999 Premier League Final Day: Arsenal Are Watching, Man United vs Tottenham | chưa có | [JPG](thumbs/033.jpg) | [JSON](seo/033.json) |  |
+|  | 33 | 1999 Premier League Final Day: Arsenal Are Watching, Man United vs Tottenham | [SRT](srt/033.srt) | [JPG](thumbs/033.jpg) | [JSON](seo/033.json) | 08:00 03/02/2027 |
 |  | 34 | 2009 Premier League: Arshavin at Anfield, Arsenal vs Liverpool | chưa có | [JPG](thumbs/034.jpg) | [JSON](seo/034.json) |  |
 |  | 35 | 1968 European Cup Final: Ten Years After Munich, Benfica vs Man United | chưa có | [JPG](thumbs/035.jpg) | [JSON](seo/035.json) |  |
 |  | 36 | Euro 1976 Final: A New Kind of Penalty, Czechoslovakia vs West Germany | chưa có | [JPG](thumbs/036.jpg) | [JSON](seo/036.json) |  |
