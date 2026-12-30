@@ -49,7 +49,7 @@ def read(path):
                 if k == "sub": p.update({"on": m[4], "for": m[5]})
                 d["teams"][-1]["starters" if k == "xi" else "subs"].append(p)
         elif k == "card":
-            a, _, why = v.partition("|"); m = re.match(r"([\d+]+) ([A-Z0-9]{3}) (.+?) (yellow story|red story|second yellow, red|yellow|red|story|caution)$", a.strip())
+            a, _, why = v.partition("|"); m = re.match(r"([\d+]+~?) ([A-Z0-9]{3}) (.+?) (yellow story|red story|second yellow, red|yellow|red|story|caution)$", a.strip())
             if not m: bad("card")
             col = m[4]; st = "story" in col; d["cards"].append((m[1], m[2], m[3], (col.replace(" story", "") if col != "story" else "yellow"), "story" if st else why.strip() or None))
         elif k == "pen":
@@ -235,7 +235,7 @@ class Match(B.Match):
             if at is not None: out.append(dict(m=at, per=at, pri=2, lead=[], body=[(v, t, "sourced")], event=dict(type="background", minute=str(at))))
         s.place(out, s.laws(int(d.get("laws", 2))), facts)
         for mi, c, p, col, why in s.cards:
-            base, _, ad = mi.partition("+"); base = int(base); assert (c, p) in s.num or why == "coach", (y, p); ev = dict(type="card", minute=mi, team=c, player=p, number=s.num.get((c, p)), card=col)
+            about = mi.endswith("~"); mi = mi.rstrip("~"); base, _, ad = mi.partition("+"); base = int(base); assert (c, p) in s.num or why == "coach", (y, p); ev = dict(type="card", minute=mi, team=c, player=p, number=s.num.get((c, p)), card=col, **({"minute_estimated": True} if about else {}))
             if why == "story":
                 h = [k for k in out if k["per"] == base and k["event"]["type"] in ("yellow", "red") and "player" not in k["event"]]; assert h, (y, mi, p); h[0]["event"].update(ev); continue
             txt = s.choose(Q.YELLOW if col == "yellow" else Q.OLDBOOK, dict(p=p, T=s.name[c]))

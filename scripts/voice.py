@@ -31,6 +31,7 @@ def words(t):
 
 def extra(text, heard):
     "words that were spoken but do not stand in the script: [] is good"
+    if re.search(r"\bHart\b", text): heard = re.sub(r"\b[Hh]eart\b", "Hart", heard)  # the goalkeeper Hart sounds like it
     a, b = words(text), words(heard)
     if m := sorted(n for n in set(names(heard)) - set(names(text)) if "".join(words(n)) not in "".join(a)):  # Santamaria may come back as Santa Maria  # as strict as the gate at the end: Luis heard as Lewis is recorded again
         return m[:1]

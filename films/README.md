@@ -27,7 +27,7 @@ Dựng phim trên GitHub: Actions, "Render a match", ô `year` điền **mã phi
 | `winner`, `score`, `home`, `agg`, `through`, `cup` | Đội thắng, tỷ số theo thứ tự bảng chữ cái, đội nhà (`-` là sân trung lập), tỷ số lượt đi, đội đi tiếp, có lễ trao cúp hay không |
 | `kits`, `sources` | `sourced` hoặc `traditional`; nguồn |
 | `ground_line`, `weather`, `mood`, `laws` | Câu về sân, không khí, màu tiếng khán giả, luật được nhắc |
-| `team`, `xi`, `sub`, `card` | Đội, sơ đồ, HLV, màu áo; 11 người từ thủ môn rồi từng hàng phải sang trái (`*` là đội trưởng); thay người; thẻ |
+| `team`, `xi`, `sub`, `card` | Đội, sơ đồ, HLV, màu áo; 11 người từ thủ môn rồi từng hàng phải sang trái (`*` là đội trưởng); thay người; thẻ (`card 24~`: nguồn chỉ cho biết có thẻ, phút là ước lượng) |
 
 Sau đó là diễn biến có thật: `@54 goal LIV Gerrard (Riise)`, các loại khác: `penalty`, `save`, `chance`, `woodwork`, `clearance`, `disallowed`, `appeal`, `injury`, `collision`, `free kick`, `block`, `story`. Dưới mỗi diễn biến:
 

@@ -19,7 +19,7 @@ PEOPLE = {"George Reader", "George Raynor", "Michael Ballack", "Eric Garcia", "S
           # the penalty shoot-outs
           "Eric Dier", "Liam Brady", "Michael Owen", "Michael Umana", "Michael Carrick", "Michael Ballack", "Daniel Timofte", "Daniel Solsona",
           # films/*.txt: coaches, referees and players of the club and Euro films
-          "George Graham", "Michael Oliver", "Daniel Siebert"}
+          "George Graham", "George Burley", "Michael Oliver", "Daniel Siebert"}
 
 
 # real double surnames of players, one of whose halves is also a voice
