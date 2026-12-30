@@ -63,8 +63,10 @@ Y.update(
     puskas=dict(shape=(64, 45, 34, True), tiers=[(0, 1, 24, 0.44), (25, 13, 10, 0.6), (36, 21, 20, 0.7)], seat=(0.38, 0.46, 0.44), wall="ribs", fcol=(0.74, 0.75, 0.76), roof=dict(sides=ALL, cover=0.82, z=46, top=(0.84, 0.85, 0.87), under=(0.5, 0.52, 0.56)), land=CITY, trees=140, city=210, cityh=18, az=-64),
     luz=dict(shape=(62, 43, 24, True), tiers=[(0, 1, 22, 0.44), (22, 12, 12, 0.6), (34, 21, 20, 0.7)], seat=(0.78, 0.2, 0.2), wall="glass", fcol=(0.84, 0.85, 0.87), roof=dict(style="membrane", sides=ALL, cover=0.86, z=42, top=(0.88, 0.9, 0.93), under=(0.6, 0.63, 0.7)), land=CITY, trees=90, city=200, cityh=26, az=-62),
     stadefrance={**Y[1998]},
-    wembley=dict(shape=(64, 45, 30, True), tiers=[(0, 1, 26, 0.44), (27, 13, 10, 0.6), (38, 21, 24, 0.7)], seat=(0.74, 0.18, 0.2), wall="glass", fcol=(0.82, 0.84, 0.87), roof=dict(sides=ALL, cover=0.9, z=50, top=(0.88, 0.9, 0.93), under=(0.5, 0.53, 0.6)), land=CITY, trees=80, city=220, cityh=18, az=-64),
+    wembley=dict(shape=(64, 45, 30, True), tiers=[(0, 1, 26, 0.44), (27, 13, 10, 0.6), (38, 21, 24, 0.7)], seat=(0.74, 0.18, 0.2), wall="glass", fcol=(0.82, 0.84, 0.87), roof=dict(sides=ALL, cover=0.9, z=50, top=(0.88, 0.9, 0.93), under=(0.5, 0.53, 0.6)), land=CITY, trees=80, city=220, cityh=18, mark=[("arch", 0, 78)], az=-64),
     allianz=dict(shape=(63, 44, 28, True), tiers=[(0, 1, 20, 0.42), (21, 10, 18, 0.56), (40, 21, 16, 0.7)], seat=(0.6, 0.62, 0.66), wall="grid", fcol=(0.93, 0.94, 0.95), roof=dict(style="membrane", sides=ALL, cover=0.95, z=46, top=(0.95, 0.96, 0.97), under=(0.7, 0.73, 0.79)), land=PARK, trees=170, hills=(640, (0.5, 0.54, 0.64)), snow=True, city=110, cityh=16, cityfar=True, az=-62),
+    riazor=dict(shape=(62, 43, 12, True), tiers=[(0, 1, 20, 0.46), (21, 13, 16, 0.6)], seat=(0.36, 0.5, 0.76), wall="grid", fcol=(0.86, 0.87, 0.86), roof=dict(sides=ALL, cover=0.8, z=30, top=(0.84, 0.86, 0.88), under=(0.46, 0.5, 0.56)), land=CITY, trees=60, city=190, cityh=26, water=True, az=-62),
+    selhurst=dict(shape=(59, 40, 4, False), tiers=[(0, 1, 24, 0.44)], ends=[(0, 1, 16, 0.46), (17, 10, 12, 0.62)], seat=(0.3, 0.32, 0.56), wall="plain", fcol=(0.6, 0.38, 0.32), roof=dict(sides=STANDS4, cover=0.84, z=20, top=(0.5, 0.53, 0.58), under=(0.32, 0.34, 0.4)), land=CITY, trees=130, city=250, cityh=9, az=-60),
 )
 ROW, SEAT = 0.95, 0.74
 
@@ -540,6 +542,13 @@ class Stadium:
                     p, z = cam.P([C, C + np.array([0, 0, 3.2]), C + t * 2.3])
                     e.line(c, p[0], p[1], 2.4, (0.1, 0.1, 0.14))
                     e.line(c, p[0], p[2], 2.8, (0.1, 0.1, 0.14))
+        elif k == "arch":  # one steel arch from end to end behind the far stand
+            H_, W_ = 118, 142
+            Z = [(x + W_ * math.cos(t), y + 16 * math.sin(t), H_ * math.sin(t)) for t in np.linspace(0, math.pi, 37)]
+            for i, (p, q) in enumerate(zip(Z, Z[1:])):
+                g = 2.6
+                n = np.array([-(q[2] - p[2]), 0, q[0] - p[0]]); n = n / np.linalg.norm(n) * g
+                e.fill(c, cam.poly([tuple(np.array(p) + n), tuple(np.array(q) + n), tuple(np.array(q) - n), tuple(np.array(p) - n)]), (0.97, 0.97, 0.98) if i % 2 else (0.8, 0.83, 0.87))
         elif k == "twin":  # white tower with a ribbed dome and a flagpole
             white = (0.97, 0.96, 0.92)
             s.box(c, cam, x, y, 17, 14, 0, 38, white)

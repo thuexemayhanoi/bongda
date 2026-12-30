@@ -41,7 +41,7 @@ jobs:
       - uses: actions/cache@v4
         with: { path: "~/.cache/kokoro\n~/.cache/huggingface", key: voice-models-2 }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig libcairo2
-      - run: pip install -q -r requirements.txt
+      - run: pip install -q -r requirements.txt pillow
       - run: python3 make.py setup
       - run: |
           N=$((10#${KEY%%-*})); mkdir -p look; set +e

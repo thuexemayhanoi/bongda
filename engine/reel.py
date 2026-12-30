@@ -71,7 +71,7 @@ class Reel:
         s.y, s.d, s.len = year, m.d, m.len
         s.st = load("stadiums")[str(year)]
         s.n = int(round(s.len * 30))
-        s.win = next(i for i in (0, 1) if m.teams[i]["team"] == m.f.get("through", m.f["winner"]))  # after two legs the side that goes through celebrates
+        s.win = next(i for i in (0, 1) if m.teams[i]["team"] == m.f.get("party", m.f.get("through", m.f["winner"])))  # after two legs the side that goes through celebrates
         s.kick, s.over_ = m.per[0]["start"], (m.d["events"][-1]["t"] + 3.2 if getattr(m, "pens", None) else m.per[-1]["end"])
         s.hair = {}
         s.track()

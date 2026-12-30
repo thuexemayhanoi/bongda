@@ -24,8 +24,11 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 | 18 | 6 | 1989 Title Decider: Win by Two or Go Home, Arsenal vs Liverpool | [SRT](srt/006.srt) | [JPG](thumbs/006.jpg) | [JSON](seo/006.json) | 08:00 18/01/2027 |
 | 19 | 11 | 2026 Champions League Final: Who Rules Europe? Arsenal vs PSG | [SRT](srt/011.srt) | [JPG](thumbs/011.jpg) | [JSON](seo/011.json) | 08:00 19/01/2027 |
 | 20 | 10 | 2014 Champions League Final: One City, Two Clubs, Atletico vs Real Madrid | [SRT](srt/010.srt) | [JPG](thumbs/010.jpg) | [JSON](seo/010.json) | 08:00 20/01/2027 |
-|  | 13 | Euro 2020 Final: England Wait 55 Years for One Night, England vs Italy | chưa có | chưa có | [JSON](seo/013.json) |  |
-|  | 15 | Liverpool vs Newcastle 1996: The Night Nobody Wanted to Defend, Anfield | chưa có | chưa có | [JSON](seo/015.json) |  |
-|  | 19 | Euro 2016 Final: Portugal Lose Their Captain Early, France vs Portugal | chưa có | chưa có | [JSON](seo/019.json) |  |
-|  | 21 | 1995 Premier League Final Day: Two Grounds, One Trophy, Blackburn vs Liverpool | chưa có | chưa có | [JSON](seo/021.json) |  |
-|  | 22 | 2012 Champions League Final: Bayern Play at Home, Bayern Munich vs Chelsea | chưa có | chưa có | [JSON](seo/022.json) |  |
+|  | 13 | Euro 2020 Final: England Wait 55 Years for One Night, England vs Italy | chưa có | [JPG](thumbs/013.jpg) | [JSON](seo/013.json) |  |
+|  | 15 | Liverpool vs Newcastle 1996: The Night Nobody Wanted to Defend, Anfield | chưa có | [JPG](thumbs/015.jpg) | [JSON](seo/015.json) |  |
+|  | 19 | Euro 2016 Final: Portugal Lose Their Captain Early, France vs Portugal | chưa có | [JPG](thumbs/019.jpg) | [JSON](seo/019.json) |  |
+|  | 21 | 1995 Premier League Final Day: Two Grounds, One Trophy, Blackburn vs Liverpool | chưa có | [JPG](thumbs/021.jpg) | [JSON](seo/021.json) |  |
+|  | 22 | 2012 Champions League Final: Bayern Play at Home, Bayern Munich vs Chelsea | chưa có | [JPG](thumbs/022.jpg) | [JSON](seo/022.json) |  |
+|  | 23 | 2012 Champions League Semi-Final: Can Anyone Stop Messi? Barcelona vs Chelsea | chưa có | chưa có | [JSON](seo/023.json) |  |
+|  | 26 | 2014 Title Race: Monday Night at Selhurst Park, Crystal Palace vs Liverpool | chưa có | chưa có | [JSON](seo/026.json) |  |
+|  | 29 | 2004 Champions League: Three Goals Behind at the Riazor, AC Milan vs Deportivo | chưa có | chưa có | [JSON](seo/029.json) |  |

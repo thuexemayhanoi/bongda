@@ -5,7 +5,7 @@
  "fictional": false,
  "year": 2012,
  "key": "022-bayern-chelsea-2012",
- "length_s": 1705.6,
+ "length_s": 1706.5,
  "teams": [
   "Bayern Munich",
   "Chelsea"
@@ -50,15 +50,15 @@
  "periods": [
   {
    "name": "first half",
-   "start": 157.7,
-   "end": 627.7,
+   "start": 157.01,
+   "end": 627.01,
    "clock_from": 0,
    "clock_to": 47
   },
   {
    "name": "second half",
-   "start": 648.98,
-   "end": 1148.98,
+   "start": 650.85,
+   "end": 1150.85,
    "clock_from": 45,
    "clock_to": 92,
    "warp": [
@@ -76,8 +76,8 @@
   },
   {
    "name": "extra time, first half",
-   "start": 1164.58,
-   "end": 1354.58,
+   "start": 1166.45,
+   "end": 1356.45,
    "clock_from": 90,
    "clock_to": 105,
    "warp": [
@@ -90,21 +90,21 @@
   },
   {
    "name": "extra time, second half",
-   "start": 1359.74,
-   "end": 1519.74,
+   "start": 1362.18,
+   "end": 1522.18,
    "clock_from": 105,
    "clock_to": 121
   },
   {
    "name": "shoot-out",
-   "start": 1520.24,
-   "end": 1654.57
+   "start": 1522.68,
+   "end": 1658.2
   }
  ],
  "events": [
   {
-   "t": 177.9,
-   "clock_t": 177.9,
+   "t": 177.21,
+   "clock_t": 177.21,
    "type": "card",
    "minute": "2",
    "team": "BAY",
@@ -114,8 +114,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 207.7,
-   "clock_t": 207.7,
+   "t": 207.01,
+   "clock_t": 207.01,
    "type": "block",
    "minute": "5",
    "player": "Schweinsteiger",
@@ -129,8 +129,8 @@
    ]
   },
   {
-   "t": 217.7,
-   "clock_t": 217.7,
+   "t": 217.01,
+   "clock_t": 217.01,
    "type": "chance",
    "minute": "6",
    "player": "Kroos",
@@ -144,8 +144,8 @@
    ]
   },
   {
-   "t": 247.7,
-   "clock_t": 247.7,
+   "t": 247.01,
+   "clock_t": 247.01,
    "type": "chance",
    "minute": "9",
    "player": "Robben",
@@ -158,14 +158,14 @@
    ]
   },
   {
-   "t": 267.7,
-   "clock_t": 267.7,
+   "t": 267.01,
+   "clock_t": 267.01,
    "type": "background",
    "minute": "11"
   },
   {
-   "t": 297.7,
-   "clock_t": 297.7,
+   "t": 297.01,
+   "clock_t": 297.01,
    "type": "chance",
    "minute": "14",
    "player": "Gomez",
@@ -179,14 +179,14 @@
    ]
   },
   {
-   "t": 357.7,
-   "clock_t": 357.7,
+   "t": 357.01,
+   "clock_t": 357.01,
    "type": "background",
    "minute": "20"
   },
   {
-   "t": 377.7,
-   "clock_t": 377.7,
+   "t": 377.01,
+   "clock_t": 377.01,
    "type": "woodwork",
    "minute": "22",
    "player": "Robben",
@@ -200,15 +200,15 @@
    ]
   },
   {
-   "t": 467.7,
-   "clock_t": 467.7,
+   "t": 467.01,
+   "clock_t": 467.01,
    "type": "law",
-   "law": "throw_in",
+   "law": "offside_level",
    "minute": "31"
   },
   {
-   "t": 507.7,
-   "clock_t": 507.7,
+   "t": 507.01,
+   "clock_t": 507.01,
    "type": "chance",
    "minute": "35",
    "player": "Mata",
@@ -222,8 +222,8 @@
    ]
   },
   {
-   "t": 518.17,
-   "clock_t": 517.7,
+   "t": 518.14,
+   "clock_t": 517.01,
    "type": "chance",
    "minute": "36",
    "player": "Muller",
@@ -238,8 +238,8 @@
    ]
   },
   {
-   "t": 537.7,
-   "clock_t": 537.7,
+   "t": 537.01,
+   "clock_t": 537.01,
    "type": "save",
    "minute": "38",
    "player": "Kalou",
@@ -253,14 +253,14 @@
    ]
   },
   {
-   "t": 567.7,
-   "clock_t": 567.7,
+   "t": 567.01,
+   "clock_t": 567.01,
    "type": "background",
    "minute": "41"
   },
   {
-   "t": 587.7,
-   "clock_t": 587.7,
+   "t": 587.01,
+   "clock_t": 587.01,
    "type": "chance",
    "minute": "43",
    "player": "Gomez",
@@ -273,8 +273,8 @@
    ]
   },
   {
-   "t": 688.98,
-   "clock_t": 688.98,
+   "t": 690.85,
+   "clock_t": 690.85,
    "type": "chance",
    "minute": "49",
    "player": "Kroos",
@@ -287,8 +287,8 @@
    ]
   },
   {
-   "t": 708.98,
-   "clock_t": 708.98,
+   "t": 710.85,
+   "clock_t": 710.85,
    "type": "chance",
    "minute": "51",
    "player": "Drogba",
@@ -301,14 +301,14 @@
    ]
   },
   {
-   "t": 728.98,
-   "clock_t": 728.98,
+   "t": 730.85,
+   "clock_t": 730.85,
    "type": "background",
    "minute": "53"
   },
   {
-   "t": 748.98,
-   "clock_t": 748.98,
+   "t": 750.85,
+   "clock_t": 750.85,
    "type": "disallowed",
    "minute": "55",
    "player": "Ribery",
@@ -323,8 +323,8 @@
    "signal": "flag_offside"
   },
   {
-   "t": 798.98,
-   "clock_t": 798.98,
+   "t": 800.85,
+   "clock_t": 800.85,
    "type": "block",
    "minute": "60",
    "player": "Robben",
@@ -338,14 +338,14 @@
    ]
   },
   {
-   "t": 818.98,
-   "clock_t": 818.98,
+   "t": 820.85,
+   "clock_t": 820.85,
    "type": "background",
    "minute": "62"
   },
   {
-   "t": 838.98,
-   "clock_t": 838.98,
+   "t": 840.85,
+   "clock_t": 840.85,
    "type": "chance",
    "minute": "64",
    "player": "Ribery",
@@ -359,14 +359,14 @@
    ]
   },
   {
-   "t": 898.98,
-   "clock_t": 898.98,
+   "t": 900.85,
+   "clock_t": 900.85,
    "type": "background",
    "minute": "70"
   },
   {
-   "t": 918.98,
-   "clock_t": 918.98,
+   "t": 920.85,
+   "clock_t": 920.85,
    "type": "block",
    "minute": "72",
    "player": "Kroos",
@@ -381,8 +381,8 @@
    ]
   },
   {
-   "t": 929.28,
-   "clock_t": 929.28,
+   "t": 931.15,
+   "clock_t": 931.15,
    "type": "substitution",
    "minute": "73",
    "team": "CHE",
@@ -397,20 +397,20 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 948.98,
-   "clock_t": 948.98,
+   "t": 950.85,
+   "clock_t": 950.85,
    "type": "background",
    "minute": "75"
   },
   {
-   "t": 968.98,
-   "clock_t": 968.98,
+   "t": 970.85,
+   "clock_t": 970.85,
    "type": "background",
    "minute": "77"
   },
   {
-   "t": 988.98,
-   "clock_t": 988.98,
+   "t": 990.85,
+   "clock_t": 990.85,
    "type": "chance",
    "minute": "79",
    "player": "Muller",
@@ -423,8 +423,8 @@
    ]
   },
   {
-   "t": 1009.28,
-   "clock_t": 1009.28,
+   "t": 1011.15,
+   "clock_t": 1011.15,
    "type": "card",
    "minute": "81",
    "team": "CHE",
@@ -434,8 +434,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1038.98,
-   "clock_t": 1038.98,
+   "t": 1040.85,
+   "clock_t": 1040.85,
    "type": "goal",
    "minute": "83",
    "skill": [
@@ -457,8 +457,8 @@
    }
   },
   {
-   "t": 1068.43,
-   "clock_t": 1054.28,
+   "t": 1070.57,
+   "clock_t": 1056.15,
    "type": "substitution",
    "minute": "84",
    "team": "CHE",
@@ -473,14 +473,14 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1073.2,
-   "clock_t": 1063.98,
+   "t": 1075.77,
+   "clock_t": 1065.85,
    "type": "background",
    "minute": "85"
   },
   {
-   "t": 1082.02,
-   "clock_t": 1074.28,
+   "t": 1084.45,
+   "clock_t": 1076.15,
    "type": "card",
    "minute": "86",
    "team": "CHE",
@@ -490,8 +490,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1089.43,
-   "clock_t": 1089.43,
+   "t": 1091.3,
+   "clock_t": 1091.3,
    "type": "substitution",
    "minute": "87",
    "team": "BAY",
@@ -506,8 +506,8 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1103.98,
-   "clock_t": 1103.98,
+   "t": 1105.85,
+   "clock_t": 1105.85,
    "type": "goal",
    "minute": "88",
    "skill": [
@@ -529,8 +529,8 @@
    }
   },
   {
-   "t": 1204.58,
-   "clock_t": 1204.58,
+   "t": 1206.45,
+   "clock_t": 1206.45,
    "type": "penalty",
    "minute": "93",
    "hurt": "Ribery",
@@ -540,8 +540,8 @@
    "signal": "penalty"
   },
   {
-   "t": 1224.98,
-   "clock_t": 1224.98,
+   "t": 1226.85,
+   "clock_t": 1226.85,
    "type": "card",
    "minute": "94",
    "team": "CHE",
@@ -551,8 +551,8 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1244.58,
-   "clock_t": 1244.58,
+   "t": 1246.45,
+   "clock_t": 1246.45,
    "type": "penalty missed",
    "minute": "95",
    "player": "Robben",
@@ -565,8 +565,8 @@
    ]
   },
   {
-   "t": 1274.88,
-   "clock_t": 1274.88,
+   "t": 1276.75,
+   "clock_t": 1276.75,
    "type": "substitution",
    "minute": "97",
    "team": "BAY",
@@ -581,8 +581,8 @@
    "signal": "flag_substitution"
   },
   {
-   "t": 1284.58,
-   "clock_t": 1284.58,
+   "t": 1286.45,
+   "clock_t": 1286.45,
    "type": "block",
    "minute": "98",
    "player": "Van Buyten",
@@ -596,21 +596,21 @@
    ]
   },
   {
-   "t": 1304.58,
-   "clock_t": 1304.58,
+   "t": 1306.45,
+   "clock_t": 1306.45,
    "type": "law",
-   "law": "advantage",
+   "law": "throw_in",
    "minute": "100"
   },
   {
-   "t": 1334.58,
-   "clock_t": 1334.58,
+   "t": 1336.45,
+   "clock_t": 1336.45,
    "type": "background",
    "minute": "103"
   },
   {
-   "t": 1389.74,
-   "clock_t": 1389.74,
+   "t": 1392.18,
+   "clock_t": 1392.18,
    "type": "chance",
    "minute": "108",
    "player": "Olic",
@@ -624,14 +624,14 @@
    ]
   },
   {
-   "t": 1409.74,
-   "clock_t": 1409.74,
+   "t": 1412.18,
+   "clock_t": 1412.18,
    "type": "background",
    "minute": "110"
   },
   {
-   "t": 1449.74,
-   "clock_t": 1449.74,
+   "t": 1452.18,
+   "clock_t": 1452.18,
    "type": "chance",
    "minute": "114",
    "player": "Robben",
@@ -644,14 +644,14 @@
    ]
   },
   {
-   "t": 1469.74,
-   "clock_t": 1469.74,
+   "t": 1472.18,
+   "clock_t": 1472.18,
    "type": "background",
    "minute": "116"
   },
   {
-   "t": 1499.74,
-   "clock_t": 1499.74,
+   "t": 1502.18,
+   "clock_t": 1502.18,
    "type": "chance",
    "minute": "119",
    "player": "Tymoshchuk",
@@ -665,8 +665,8 @@
    ]
   },
   {
-   "t": 1509.94,
-   "clock_t": 1509.94,
+   "t": 1512.38,
+   "clock_t": 1512.38,
    "type": "card",
    "minute": "120",
    "team": "CHE",
@@ -676,7 +676,7 @@
    "signal": "yellow_card"
   },
   {
-   "t": 1536.8,
+   "t": 1539.24,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -692,7 +692,7 @@
    }
   },
   {
-   "t": 1548.83,
+   "t": 1551.38,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -708,7 +708,7 @@
    }
   },
   {
-   "t": 1561.82,
+   "t": 1565.57,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -724,7 +724,7 @@
    }
   },
   {
-   "t": 1570.13,
+   "t": 1574.56,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -740,7 +740,7 @@
    }
   },
   {
-   "t": 1585.12,
+   "t": 1590.52,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -756,7 +756,7 @@
    }
   },
   {
-   "t": 1600.12,
+   "t": 1605.29,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -772,7 +772,7 @@
    }
   },
   {
-   "t": 1613.22,
+   "t": 1618.28,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -788,7 +788,7 @@
    }
   },
   {
-   "t": 1625.76,
+   "t": 1630.48,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -804,7 +804,7 @@
    }
   },
   {
-   "t": 1633.84,
+   "t": 1638.39,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -820,7 +820,7 @@
    }
   },
   {
-   "t": 1649.59,
+   "t": 1653.22,
    "type": "shoot-out kick",
    "skill": [
     "penalty"
@@ -1122,55 +1122,55 @@
    "id": "l031",
    "voice": "main",
    "start": 151.76,
-   "end": 156.15,
-   "text": "The ball is on the centre spot, the ground is on its feet, and it begins.",
-   "caption": "The ball is on the centre spot, the ground is on its feet, and it begins.",
+   "end": 155.46,
+   "text": "Everything is ready. The ball is on the spot. And we are off!",
+   "caption": "Everything is ready. The ball is on the spot. And we are off!",
    "basis": "sourced"
   },
   {
    "id": "l032",
    "voice": "main",
-   "start": 159.69,
-   "end": 162.65,
-   "text": "Schweinsteiger picks it up in the centre circle.",
-   "caption": "Schweinsteiger picks it up in the centre circle.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Schweinsteiger",
-   "team": "BAY"
+   "start": 159.01,
+   "end": 162.37,
+   "text": "Bayern Munich start again from the back, with Contento.",
+   "caption": "Bayern Munich start again from the back, with Contento.",
+   "basis": "simulated"
   },
   {
    "id": "l033",
    "voice": "main",
-   "start": 162.95,
-   "end": 166.03,
-   "text": "A lovely touch from Muller, and he is facing goal.",
-   "caption": "A lovely touch from Muller, and he is facing goal.",
+   "start": 162.67,
+   "end": 166.49,
+   "text": "Schweinsteiger, still Schweinsteiger, he will not let go of it.",
+   "caption": "Schweinsteiger, still Schweinsteiger, he will not let go of it.",
    "basis": "simulated"
   },
   {
    "id": "l034",
    "voice": "main",
-   "start": 166.33,
-   "end": 169.58,
-   "text": "And David Luiz says no thanks, and thumps it upfield.",
-   "caption": "And David Luiz says no thanks, and thumps it upfield.",
-   "basis": "simulated"
+   "start": 166.79,
+   "end": 169.92,
+   "text": "And David Luiz waits, waits, and takes it from him.",
+   "caption": "And David Luiz waits, waits, and takes it from him.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "David Luiz",
+   "team": "CHE"
   },
   {
    "id": "l035",
    "voice": "second",
-   "start": 169.88,
-   "end": 174.85,
-   "text": "The Allianz Arena. If you play here on a day like this, you tell your grandchildren.",
-   "caption": "The Allianz Arena. If you play here on a day like this, you tell your grandchildren.",
+   "start": 170.22,
+   "end": 173.37,
+   "text": "David Luiz has got two jobs there, and only two legs.",
+   "caption": "David Luiz has got two jobs there, and only two legs.",
    "basis": "opinion"
   },
   {
    "id": "l036",
    "voice": "main",
-   "start": 177.6,
-   "end": 181.59,
+   "start": 176.91,
+   "end": 180.9,
    "text": "Schweinsteiger is booked. That is a yellow card for Bayern Munich.",
    "caption": "Schweinsteiger is booked. That is a yellow card for Bayern Munich.",
    "basis": "sourced"
@@ -1178,8 +1178,8 @@
   {
    "id": "l037",
    "voice": "second",
-   "start": 181.94,
-   "end": 185.71,
+   "start": 181.25,
+   "end": 185.02,
    "text": "Two minutes. He has a yellow card before he has a drop of sweat.",
    "caption": "Two minutes. He has a yellow card before he has a drop of sweat.",
    "basis": "sourced"
@@ -1187,32 +1187,29 @@
   {
    "id": "l038",
    "voice": "main",
-   "start": 189.19,
-   "end": 191.93,
-   "text": "Won back by Mikel, and Chelsea can go again.",
-   "caption": "Won back by Mikel, and Chelsea can go again.",
+   "start": 188.51,
+   "end": 191.02,
+   "text": "David Luiz looks up, and he has options.",
+   "caption": "David Luiz looks up, and he has options.",
    "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Mikel",
+   "skill": "scan",
+   "player": "David Luiz",
    "team": "CHE"
   },
   {
    "id": "l039",
    "voice": "main",
-   "start": 192.23,
-   "end": 194.97,
-   "text": "That is a good, honest tackle from Contento.",
-   "caption": "That is a good, honest tackle from Contento.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Contento",
-   "team": "BAY"
+   "start": 191.32,
+   "end": 194.34,
+   "text": "Bayern Munich close the middle, and that is that.",
+   "caption": "Bayern Munich close the middle, and that is that.",
+   "basis": "simulated"
   },
   {
    "id": "l040",
    "voice": "second",
-   "start": 195.27,
-   "end": 197.95,
+   "start": 194.64,
+   "end": 197.33,
    "text": "Chelsea are still in this, all the way in it.",
    "caption": "Chelsea are still in this, all the way in it.",
    "basis": "opinion"
@@ -1220,8 +1217,8 @@
   {
    "id": "l041",
    "voice": "main",
-   "start": 204.31,
-   "end": 207.05,
+   "start": 203.63,
+   "end": 206.36,
    "text": "Schweinsteiger tries his luck, low and hard!",
    "caption": "Schweinsteiger tries his luck, low and hard!",
    "basis": "sourced"
@@ -1229,8 +1226,8 @@
   {
    "id": "l042",
    "voice": "main",
-   "start": 207.4,
-   "end": 209.79,
+   "start": 206.71,
+   "end": 209.11,
    "text": "Cahill gets his body in the way of it.",
    "caption": "Cahill gets his body in the way of it.",
    "basis": "sourced"
@@ -1238,8 +1235,8 @@
   {
    "id": "l043",
    "voice": "second",
-   "start": 210.14,
-   "end": 213.4,
+   "start": 209.46,
+   "end": 212.72,
    "text": "I have a feeling he will do that more than once tonight.",
    "caption": "I have a feeling he will do that more than once tonight.",
    "basis": "opinion"
@@ -1247,8 +1244,8 @@
   {
    "id": "l044",
    "voice": "main",
-   "start": 215.06,
-   "end": 217.11,
+   "start": 214.38,
+   "end": 216.43,
    "text": "Kroos, from the edge of the box!",
    "caption": "Kroos, from the edge of the box!",
    "basis": "sourced"
@@ -1256,8 +1253,8 @@
   {
    "id": "l045",
    "voice": "main",
-   "start": 217.46,
-   "end": 221.85,
+   "start": 216.78,
+   "end": 221.17,
    "text": "Not far wide of the post. Chelsea are all in their own half. All of them.",
    "caption": "Not far wide of the post. Chelsea are all in their own half. All of them.",
    "basis": "sourced"
@@ -1265,47 +1262,44 @@
   {
    "id": "l046",
    "voice": "main",
-   "start": 224.96,
-   "end": 228.72,
-   "text": "Lampard loses his footing, and Schweinsteiger is away with it.",
-   "caption": "Lampard loses his footing, and Schweinsteiger is away with it.",
+   "start": 224.28,
+   "end": 228.09,
+   "text": "Schweinsteiger has Lampard on his heels, and still he keeps it.",
+   "caption": "Schweinsteiger has Lampard on his heels, and still he keeps it.",
    "basis": "simulated"
   },
   {
    "id": "l047",
    "voice": "main",
-   "start": 229.02,
-   "end": 231.76,
-   "text": "Lampard saw that coming from a long way off.",
-   "caption": "Lampard saw that coming from a long way off.",
-   "basis": "simulated",
-   "skill": "interception",
-   "player": "Lampard",
-   "team": "CHE"
+   "start": 228.39,
+   "end": 231.53,
+   "text": "And that is the end of that. Bosingwa, up and away.",
+   "caption": "And that is the end of that. Bosingwa, up and away.",
+   "basis": "simulated"
   },
   {
    "id": "l048",
    "voice": "second",
-   "start": 232.06,
-   "end": 236.97,
-   "text": "Chelsea are letting Boateng have the ball. They have decided he is the one to leave.",
-   "caption": "Chelsea are letting Boateng have the ball. They have decided he is the one to leave.",
+   "start": 231.83,
+   "end": 234.86,
+   "text": "Chelsea are still in this. Very much still in this.",
+   "caption": "Chelsea are still in this. Very much still in this.",
    "basis": "opinion"
   },
   {
    "id": "l049",
    "voice": "second",
-   "start": 238.36,
-   "end": 242.54,
-   "text": "Tymoshchuk would rather be anywhere else than one against one with Mata.",
-   "caption": "Tymoshchuk would rather be anywhere else than one against one with Mata.",
+   "start": 236.21,
+   "end": 239.41,
+   "text": "There is a pass on there, and Lampard has not seen it.",
+   "caption": "There is a pass on there, and Lampard has not seen it.",
    "basis": "opinion"
   },
   {
    "id": "l050",
    "voice": "main",
-   "start": 243.63,
-   "end": 247.05,
+   "start": 242.94,
+   "end": 246.36,
    "text": "Robben cuts in onto his left foot, you know the picture!",
    "caption": "Robben cuts in onto his left foot, you know the picture!",
    "basis": "sourced"
@@ -1313,8 +1307,8 @@
   {
    "id": "l051",
    "voice": "main",
-   "start": 247.4,
-   "end": 248.94,
+   "start": 246.71,
+   "end": 248.26,
    "text": "Over the bar this time.",
    "caption": "Over the bar this time.",
    "basis": "sourced"
@@ -1322,8 +1316,8 @@
   {
    "id": "l052",
    "voice": "second",
-   "start": 249.29,
-   "end": 257.06,
+   "start": 248.61,
+   "end": 256.38,
    "text": "Every defender in Europe knows what he will do. It is like a train. You know when it comes, and you still have to get off the rails.",
    "caption": "Every defender in Europe knows what he will do. It is like a train. You know when it comes, and you still have to get off the rails.",
    "basis": "opinion"
@@ -1331,17 +1325,17 @@
   {
    "id": "l053",
    "voice": "second",
-   "start": 260.43,
-   "end": 263.45,
-   "text": "Chelsea are still in this. Very much still in this.",
-   "caption": "Chelsea are still in this. Very much still in this.",
+   "start": 259.74,
+   "end": 263.0,
+   "text": "Chelsea have not lost their heads. That is a good sign.",
+   "caption": "Chelsea have not lost their heads. That is a good sign.",
    "basis": "opinion"
   },
   {
    "id": "l054",
    "voice": "second",
-   "start": 267.4,
-   "end": 271.97,
+   "start": 266.71,
+   "end": 271.28,
    "text": "Ribery is limping. He got that kick on the ankle, and he cannot shake it off.",
    "caption": "Ribery is limping. He got that kick on the ankle, and he cannot shake it off.",
    "basis": "sourced"
@@ -1349,26 +1343,26 @@
   {
    "id": "l055",
    "voice": "second",
-   "start": 275.09,
-   "end": 278.74,
-   "text": "It is funny, everybody watches the ball. Watch Mikel instead.",
-   "caption": "It is funny, everybody watches the ball. Watch Mikel instead.",
+   "start": 274.41,
+   "end": 279.66,
+   "text": "Contento does not dive in. He stands up and makes Bertrand think. That is good defending.",
+   "caption": "Contento does not dive in. He stands up and makes Bertrand think. That is good defending.",
    "basis": "opinion"
   },
   {
    "id": "l056",
    "voice": "second",
-   "start": 281.39,
-   "end": 286.65,
-   "text": "They are going to have to go round Bayern Munich, because they are not going through them.",
-   "caption": "They are going to have to go round Bayern Munich, because they are not going through them.",
+   "start": 282.25,
+   "end": 285.46,
+   "text": "Bosingwa against Robben is a proper old-fashioned duel.",
+   "caption": "Bosingwa against Robben is a proper old-fashioned duel.",
    "basis": "opinion"
   },
   {
    "id": "l057",
    "voice": "main",
-   "start": 293.17,
-   "end": 297.05,
+   "start": 292.49,
+   "end": 296.36,
    "text": "A cross from the left by Contento, and Gomez gets a flick on it!",
    "caption": "A cross from the left by Contento, and Gomez gets a flick on it!",
    "basis": "sourced"
@@ -1376,8 +1370,8 @@
   {
    "id": "l058",
    "voice": "main",
-   "start": 297.4,
-   "end": 300.02,
+   "start": 296.71,
+   "end": 299.34,
    "text": "Over! He could not get on top of the ball.",
    "caption": "Over! He could not get on top of the ball.",
    "basis": "sourced"
@@ -1385,2058 +1379,1275 @@
   {
    "id": "l059",
    "voice": "second",
-   "start": 302.93,
+   "start": 302.25,
    "end": 306.42,
-   "text": "Watch Mata when he does not have it. He never stops moving.",
-   "caption": "Watch Mata when he does not have it. He never stops moving.",
+   "text": "Lampard plays with both feet, so you never know which way he will turn.",
+   "caption": "Lampard plays with both feet, so you never know which way he will turn.",
    "basis": "opinion"
   },
   {
    "id": "l060",
    "voice": "second",
-   "start": 309.36,
-   "end": 312.62,
-   "text": "Chelsea have not lost their heads. That is a good sign.",
-   "caption": "Chelsea have not lost their heads. That is a good sign.",
+   "start": 308.65,
+   "end": 311.9,
+   "text": "I like David Luiz. No fuss, no hair gel, just passes.",
+   "caption": "I like David Luiz. No fuss, no hair gel, just passes.",
    "basis": "opinion"
   },
   {
    "id": "l061",
    "voice": "main",
-   "start": 314.41,
-   "end": 318.17,
-   "text": "A square ball, Cahill to Mikel, and Chelsea settle down again.",
-   "caption": "A square ball, Cahill to Mikel, and Chelsea settle down again.",
+   "start": 312.2,
+   "end": 315.39,
+   "text": "Lampard asks for it, and David Luiz gives it to him.",
+   "caption": "Lampard asks for it, and David Luiz gives it to him.",
    "basis": "simulated",
-   "skill": "pass_short"
+   "skill": "point_and_call",
+   "player": "Lampard",
+   "team": "CHE"
   },
   {
    "id": "l062",
    "voice": "main",
-   "start": 318.47,
-   "end": 321.61,
-   "text": "Bertrand knocks it past Contento, and it is a race.",
-   "caption": "Bertrand knocks it past Contento, and it is a race.",
-   "basis": "simulated"
+   "start": 315.69,
+   "end": 320.3,
+   "text": "Boateng keeps showing him the outside, and in the end there is no pitch left.",
+   "caption": "Boateng keeps showing him the outside, and in the end there is no pitch left.",
+   "basis": "simulated",
+   "skill": "jockey",
+   "player": "Boateng",
+   "team": "BAY"
   },
   {
    "id": "l063",
    "voice": "main",
-   "start": 321.91,
-   "end": 324.19,
-   "text": "Contento hooks it away, off balance.",
-   "caption": "Contento hooks it away, off balance.",
+   "start": 322.09,
+   "end": 325.68,
+   "text": "Bayern Munich bring it out on the left, through Tymoshchuk.",
+   "caption": "Bayern Munich bring it out on the left, through Tymoshchuk.",
    "basis": "simulated"
   },
   {
    "id": "l064",
    "voice": "main",
-   "start": 326.02,
-   "end": 329.49,
-   "text": "Bayern Munich bring it out on the left, through Contento.",
-   "caption": "Bayern Munich bring it out on the left, through Contento.",
+   "start": 325.98,
+   "end": 329.75,
+   "text": "Bayern Munich have got Chelsea running towards their own goal.",
+   "caption": "Bayern Munich have got Chelsea running towards their own goal.",
    "basis": "simulated"
   },
   {
    "id": "l065",
    "voice": "main",
-   "start": 329.79,
-   "end": 332.25,
-   "text": "Here is Ribery, coming in off the wing.",
-   "caption": "Here is Ribery, coming in off the wing.",
-   "basis": "simulated"
+   "start": 330.05,
+   "end": 333.18,
+   "text": "Cole stays on his feet, and that is why he wins it.",
+   "caption": "Cole stays on his feet, and that is why he wins it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Cole",
+   "team": "CHE"
   },
   {
    "id": "l066",
    "voice": "main",
-   "start": 332.55,
-   "end": 334.21,
-   "text": "Ribery cannot keep it in.",
-   "caption": "Ribery cannot keep it in.",
+   "start": 335.01,
+   "end": 339.05,
+   "text": "David Luiz plays the easy one to Lampard, and moves for the return.",
+   "caption": "David Luiz plays the easy one to Lampard, and moves for the return.",
    "basis": "simulated"
   },
   {
    "id": "l067",
-   "voice": "second",
-   "start": 336.38,
-   "end": 342.04,
-   "text": "Chelsea are passing it well, but they are passing it in front of Bayern Munich, not behind them.",
-   "caption": "Chelsea are passing it well, but they are passing it in front of Bayern Munich, not behind them.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 339.35,
+   "end": 343.51,
+   "text": "Mata drags Tymoshchuk out of position, and there is a hole there now.",
+   "caption": "Mata drags Tymoshchuk out of position, and there is a hole there now.",
+   "basis": "simulated"
   },
   {
    "id": "l068",
    "voice": "main",
-   "start": 344.19,
-   "end": 346.3,
-   "text": "Lampard drops deep to collect it.",
-   "caption": "Lampard drops deep to collect it.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Lampard",
-   "team": "CHE"
+   "start": 343.81,
+   "end": 347.12,
+   "text": "Tymoshchuk gets his body in the way, and that is that.",
+   "caption": "Tymoshchuk gets his body in the way, and that is that.",
+   "basis": "simulated"
   },
   {
    "id": "l069",
-   "voice": "main",
-   "start": 346.6,
-   "end": 348.15,
-   "text": "Bertrand takes on Lahm.",
-   "caption": "Bertrand takes on Lahm.",
-   "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Bertrand",
-   "team": "CHE"
+   "voice": "second",
+   "start": 349.29,
+   "end": 353.12,
+   "text": "Watch the space behind David Luiz. That is where I would play it.",
+   "caption": "Watch the space behind David Luiz. That is where I would play it.",
+   "basis": "opinion"
   },
   {
    "id": "l070",
    "voice": "main",
-   "start": 348.45,
-   "end": 353.23,
-   "text": "Drogba is on his own in there, and three Bayern Munich shirts come away with it.",
-   "caption": "Drogba is on his own in there, and three Bayern Munich shirts come away with it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l071",
-   "voice": "main",
-   "start": 357.4,
-   "end": 366.72,
+   "start": 356.71,
+   "end": 366.04,
    "text": "In three finals here in Munich before this one, but in the old Olympic stadium, the winner was always a club that had never won it. Forest, Marseille, Dortmund.",
    "caption": "In three finals here in Munich before this one, but in the old Olympic stadium, the winner was always a club that had never won it. Forest, Marseille, Dortmund.",
    "basis": "sourced"
   },
   {
-   "id": "l072",
+   "id": "l071",
    "voice": "main",
-   "start": 372.32,
-   "end": 377.05,
+   "start": 371.64,
+   "end": 376.36,
    "text": "Robben is in on the left side of the box, he shoots, and Cech sticks out a leg!",
    "caption": "Robben is in on the left side of the box, he shoots, and Cech sticks out a leg!",
    "basis": "sourced"
   },
   {
-   "id": "l073",
+   "id": "l072",
    "voice": "main",
-   "start": 377.4,
-   "end": 381.1,
+   "start": 376.71,
+   "end": 380.42,
    "text": "Off his shin and onto the post! That was as close as it gets!",
    "caption": "Off his shin and onto the post! That was as close as it gets!",
    "basis": "sourced"
   },
   {
-   "id": "l074",
+   "id": "l073",
    "voice": "second",
-   "start": 381.45,
-   "end": 386.82,
+   "start": 380.77,
+   "end": 386.14,
    "text": "He used to play with Cech, at Chelsea. He left years ago, and the man is still in his way.",
    "caption": "He used to play with Cech, at Chelsea. He left years ago, and the man is still in his way.",
    "basis": "opinion"
   },
   {
+   "id": "l074",
+   "voice": "second",
+   "start": 389.28,
+   "end": 392.08,
+   "text": "Chelsea defend as if every ball is the last one.",
+   "caption": "Chelsea defend as if every ball is the last one.",
+   "basis": "opinion"
+  },
+  {
    "id": "l075",
    "voice": "second",
-   "start": 390.12,
-   "end": 394.29,
-   "text": "Nice and calm from Neuer. A nervous goalkeeper makes a nervous defence.",
-   "caption": "Nice and calm from Neuer. A nervous goalkeeper makes a nervous defence.",
+   "start": 393.64,
+   "end": 397.36,
+   "text": "Cahill is having the kind of night you tell your children about.",
+   "caption": "Cahill is having the kind of night you tell your children about.",
    "basis": "opinion"
   },
   {
    "id": "l076",
    "voice": "main",
-   "start": 395.74,
-   "end": 399.84,
-   "text": "Schweinsteiger surges through the middle, and Lampard is hanging on.",
-   "caption": "Schweinsteiger surges through the middle, and Lampard is hanging on.",
+   "start": 399.8,
+   "end": 402.88,
+   "text": "Tymoshchuk stretches, reaches it, and keeps it in.",
+   "caption": "Tymoshchuk stretches, reaches it, and keeps it in.",
    "basis": "simulated"
   },
   {
    "id": "l077",
    "voice": "main",
-   "start": 400.14,
-   "end": 403.22,
-   "text": "Smothered. Lampard and Bosingwa, one on each side.",
-   "caption": "Smothered. Lampard and Bosingwa, one on each side.",
+   "start": 403.18,
+   "end": 406.32,
+   "text": "Turned away by David Luiz, and Chelsea can breathe.",
+   "caption": "Turned away by David Luiz, and Chelsea can breathe.",
    "basis": "simulated"
   },
   {
    "id": "l078",
    "voice": "second",
-   "start": 403.52,
-   "end": 407.35,
-   "text": "Bosingwa is having the kind of night you tell your children about.",
-   "caption": "Bosingwa is having the kind of night you tell your children about.",
+   "start": 406.62,
+   "end": 410.96,
+   "text": "You can see David Luiz counting heads. He wants to know who is behind him.",
+   "caption": "You can see David Luiz counting heads. He wants to know who is behind him.",
    "basis": "opinion"
   },
   {
    "id": "l079",
-   "voice": "main",
-   "start": 409.49,
-   "end": 412.68,
-   "text": "Lampard opens his body, and there is Kalou in acres.",
-   "caption": "Lampard opens his body, and there is Kalou in acres.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 413.77,
+   "end": 416.51,
+   "text": "Chelsea are getting closer together. It helps.",
+   "caption": "Chelsea are getting closer together. It helps.",
+   "basis": "opinion"
   },
   {
    "id": "l080",
    "voice": "main",
-   "start": 412.98,
-   "end": 415.95,
-   "text": "It is one touch too many, and Tymoshchuk has it.",
-   "caption": "It is one touch too many, and Tymoshchuk has it.",
+   "start": 418.65,
+   "end": 422.47,
+   "text": "Schweinsteiger tries to turn, and Mikel takes it away from him.",
+   "caption": "Schweinsteiger tries to turn, and Mikel takes it away from him.",
    "basis": "simulated",
-   "skill": "pass_short"
+   "skill": "standing_tackle",
+   "player": "Mikel",
+   "team": "CHE"
   },
   {
    "id": "l081",
-   "voice": "second",
-   "start": 416.25,
-   "end": 420.77,
-   "text": "Proenca has been busy with his pocket. Everybody knows where the line is now.",
-   "caption": "Proenca has been busy with his pocket. Everybody knows where the line is now.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 422.77,
+   "end": 426.48,
+   "text": "Kalou lays it into the path of Mikel, who has come from deep.",
+   "caption": "Kalou lays it into the path of Mikel, who has come from deep.",
+   "basis": "simulated",
+   "skill": "pass_through",
+   "player": "Kalou",
+   "team": "CHE"
   },
   {
    "id": "l082",
-   "voice": "second",
-   "start": 422.94,
-   "end": 426.31,
-   "text": "Muller wants to test Bosingwa early. I would do the same.",
-   "caption": "Muller wants to test Bosingwa early. I would do the same.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l083",
    "voice": "main",
-   "start": 426.61,
-   "end": 429.58,
-   "text": "Kalou presses, Boateng waits, Kalou is too late.",
-   "caption": "Kalou presses, Boateng waits, Kalou is too late.",
+   "start": 426.78,
+   "end": 430.54,
+   "text": "Schweinsteiger has read the whole story, and he takes it away.",
+   "caption": "Schweinsteiger has read the whole story, and he takes it away.",
    "basis": "simulated",
-   "skill": "scan",
-   "player": "Boateng",
+   "skill": "standing_tackle",
+   "player": "Schweinsteiger",
    "team": "BAY"
   },
   {
+   "id": "l083",
+   "voice": "second",
+   "start": 430.84,
+   "end": 434.27,
+   "text": "Bayern Munich can sit in their chairs and let Chelsea come.",
+   "caption": "Bayern Munich can sit in their chairs and let Chelsea come.",
+   "basis": "opinion"
+  },
+  {
    "id": "l084",
-   "voice": "main",
-   "start": 429.88,
-   "end": 432.84,
-   "text": "He waits too long, and Bosingwa closes the door.",
-   "caption": "He waits too long, and Bosingwa closes the door.",
-   "basis": "simulated"
+   "voice": "second",
+   "start": 436.94,
+   "end": 441.74,
+   "text": "David Luiz has Muller in his pocket for the moment. Pockets have holes, mind you.",
+   "caption": "David Luiz has Muller in his pocket for the moment. Pockets have holes, mind you.",
+   "basis": "opinion"
   },
   {
    "id": "l085",
-   "voice": "second",
-   "start": 434.17,
-   "end": 438.23,
-   "text": "I would love to hear what Roberto Di Matteo says to them at the break.",
-   "caption": "I would love to hear what Roberto Di Matteo says to them at the break.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 444.56,
+   "end": 447.81,
+   "text": "Mikel and Kroos both go, and Kroos comes out with it.",
+   "caption": "Mikel and Kroos both go, and Kroos comes out with it.",
+   "basis": "simulated"
   },
   {
    "id": "l086",
    "voice": "main",
-   "start": 438.53,
-   "end": 441.38,
-   "text": "Cahill stretches, reaches it, and keeps it in.",
-   "caption": "Cahill stretches, reaches it, and keeps it in.",
+   "start": 448.11,
+   "end": 451.7,
+   "text": "Robben pulls out to the left, and David Luiz has to follow.",
+   "caption": "Robben pulls out to the left, and David Luiz has to follow.",
    "basis": "simulated"
   },
   {
    "id": "l087",
    "voice": "main",
-   "start": 441.68,
-   "end": 445.27,
-   "text": "Cut out by Tymoshchuk, who has had a very tidy game so far.",
-   "caption": "Cut out by Tymoshchuk, who has had a very tidy game so far.",
+   "start": 452.0,
+   "end": 454.62,
+   "text": "Mikel saw that coming from a long way off.",
+   "caption": "Mikel saw that coming from a long way off.",
    "basis": "simulated",
    "skill": "interception",
-   "player": "Tymoshchuk",
-   "team": "BAY"
+   "player": "Mikel",
+   "team": "CHE"
   },
   {
    "id": "l088",
    "voice": "second",
-   "start": 447.08,
-   "end": 451.48,
-   "text": "Neuer has been a spectator for a while. That is hard as well, you go cold.",
-   "caption": "Neuer has been a spectator for a while. That is hard as well, you go cold.",
+   "start": 454.92,
+   "end": 459.73,
+   "text": "Robben has gone looking for the ball. He was not getting it where he was standing.",
+   "caption": "Robben has gone looking for the ball. He was not getting it where he was standing.",
    "basis": "opinion"
   },
   {
    "id": "l089",
-   "voice": "main",
-   "start": 451.78,
-   "end": 454.92,
-   "text": "Collected by Tymoshchuk, just outside his own area.",
-   "caption": "Collected by Tymoshchuk, just outside his own area.",
-   "basis": "simulated",
-   "skill": "first_touch",
-   "player": "Tymoshchuk",
-   "team": "BAY"
+   "voice": "second",
+   "start": 461.04,
+   "end": 463.96,
+   "text": "Chelsea need the ball, and Bayern Munich know it.",
+   "caption": "Chelsea need the ball, and Bayern Munich know it.",
+   "basis": "opinion"
   },
   {
    "id": "l090",
    "voice": "main",
-   "start": 455.22,
-   "end": 457.79,
-   "text": "Mikel reads the pass before it is played.",
-   "caption": "Mikel reads the pass before it is played.",
-   "basis": "simulated"
+   "start": 466.71,
+   "end": 473.2,
+   "text": "If a forward is level with the second last defender, he is onside. It has been that way since nineteen ninety.",
+   "caption": "If a forward is level with the second last defender, he is onside. It has been that way since nineteen ninety.",
+   "basis": "sourced",
+   "law": "offside_level"
   },
   {
    "id": "l091",
-   "voice": "second",
-   "start": 459.67,
-   "end": 464.24,
-   "text": "Bayern Munich are happy to sit and wait. It takes patience to break that down.",
-   "caption": "Bayern Munich are happy to sit and wait. It takes patience to break that down.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 476.74,
+   "end": 480.28,
+   "text": "Bertrand takes it on his chest with Tymoshchuk behind him.",
+   "caption": "Bertrand takes it on his chest with Tymoshchuk behind him.",
+   "basis": "simulated",
+   "skill": "chest_control",
+   "player": "Bertrand",
+   "team": "CHE"
   },
   {
    "id": "l092",
-   "voice": "second",
-   "start": 467.4,
-   "end": 472.48,
-   "text": "A proper throw-in needs both hands, from behind the head, and both feet on the ground.",
-   "caption": "A proper throw-in needs both hands, from behind the head, and both feet on the ground.",
-   "basis": "sourced",
-   "law": "throw_in"
-  },
-  {
-   "id": "l093",
-   "voice": "second",
-   "start": 476.71,
-   "end": 480.93,
-   "text": "Kroos has a small job tonight. Follow Lampard. That is all. Good luck.",
-   "caption": "Kroos has a small job tonight. Follow Lampard. That is all. Good luck.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l094",
    "voice": "main",
-   "start": 481.23,
-   "end": 484.94,
-   "text": "Chelsea pass it in a triangle, David Luiz, Lampard, Bosingwa.",
-   "caption": "Chelsea pass it in a triangle, David Luiz, Lampard, Bosingwa.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l095",
-   "voice": "main",
-   "start": 485.24,
-   "end": 487.52,
-   "text": "Tymoshchuk has seen that one before.",
-   "caption": "Tymoshchuk has seen that one before.",
+   "start": 480.58,
+   "end": 484.57,
+   "text": "And it will not come down for Bertrand. Tymoshchuk heads it clear.",
+   "caption": "And it will not come down for Bertrand. Tymoshchuk heads it clear.",
    "basis": "simulated",
-   "skill": "interception",
+   "skill": "header",
    "player": "Tymoshchuk",
    "team": "BAY"
   },
   {
-   "id": "l096",
-   "voice": "main",
-   "start": 489.07,
-   "end": 490.96,
-   "text": "Ball over the top for Robben.",
-   "caption": "Ball over the top for Robben.",
-   "basis": "simulated",
-   "skill": "pass_long"
-  },
-  {
-   "id": "l097",
-   "voice": "main",
-   "start": 491.26,
-   "end": 495.24,
-   "text": "It is a little bit in front of Robben, and a little bit is enough.",
-   "caption": "It is a little bit in front of Robben, and a little bit is enough.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l098",
+   "id": "l093",
    "voice": "second",
-   "start": 495.54,
-   "end": 499.49,
-   "text": "Bayern Munich are enjoying this. Look at how they ask for the ball.",
-   "caption": "Bayern Munich are enjoying this. Look at how they ask for the ball.",
+   "start": 484.87,
+   "end": 488.64,
+   "text": "Good players make time. Lampard has made himself a whole second.",
+   "caption": "Good players make time. Lampard has made himself a whole second.",
    "basis": "opinion"
   },
   {
-   "id": "l099",
+   "id": "l094",
+   "voice": "second",
+   "start": 491.54,
+   "end": 496.91,
+   "text": "Look at the distance between Contento and Kroos. Too big. That is where the trouble starts.",
+   "caption": "Look at the distance between Contento and Kroos. Too big. That is where the trouble starts.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l095",
    "voice": "main",
-   "start": 503.28,
-   "end": 507.05,
+   "start": 502.6,
+   "end": 506.36,
    "text": "A free kick for Chelsea, twenty-five metres out. Mata hits it.",
    "caption": "A free kick for Chelsea, twenty-five metres out. Mata hits it.",
    "basis": "sourced"
   },
   {
-   "id": "l100",
+   "id": "l096",
    "voice": "main",
-   "start": 507.4,
-   "end": 513.37,
+   "start": 506.71,
+   "end": 512.69,
    "text": "High, and into the people behind the goal. But it is a shot. Let us write it down. It is their first.",
    "caption": "High, and into the people behind the goal. But it is a shot. Let us write it down. It is their first.",
    "basis": "sourced"
   },
   {
-   "id": "l101",
+   "id": "l097",
    "voice": "main",
-   "start": 514.66,
-   "end": 518.02,
+   "start": 514.62,
+   "end": 517.99,
    "text": "Contento crosses again, Muller is free at the far post!",
    "caption": "Contento crosses again, Muller is free at the far post!",
    "basis": "sourced"
   },
   {
-   "id": "l102",
+   "id": "l098",
    "voice": "main",
-   "start": 518.37,
-   "end": 523.1,
+   "start": 518.34,
+   "end": 523.07,
    "text": "Off his shin and wide! All alone, and he hits it with the wrong bit of the leg!",
    "caption": "Off his shin and wide! All alone, and he hits it with the wrong bit of the leg!",
    "basis": "sourced"
   },
   {
-   "id": "l103",
+   "id": "l099",
    "voice": "second",
-   "start": 523.45,
-   "end": 529.39,
+   "start": 523.42,
+   "end": 529.36,
    "text": "He is the only player in the world who does that on purpose half of the time. That was the other half.",
    "caption": "He is the only player in the world who does that on purpose half of the time. That was the other half.",
    "basis": "opinion"
   },
   {
-   "id": "l104",
+   "id": "l100",
    "voice": "main",
-   "start": 532.43,
-   "end": 537.05,
+   "start": 531.75,
+   "end": 536.36,
    "text": "Now Chelsea, out of nothing! Lampard finds Kalou, he shoots at the near post!",
    "caption": "Now Chelsea, out of nothing! Lampard finds Kalou, he shoots at the near post!",
    "basis": "sourced"
   },
   {
-   "id": "l105",
+   "id": "l101",
    "voice": "main",
-   "start": 537.4,
-   "end": 539.4,
+   "start": 536.71,
+   "end": 538.72,
    "text": "Neuer is down, and he holds it.",
    "caption": "Neuer is down, and he holds it.",
    "basis": "sourced"
   },
   {
-   "id": "l106",
+   "id": "l102",
    "voice": "second",
-   "start": 539.75,
-   "end": 543.74,
+   "start": 539.07,
+   "end": 543.06,
    "text": "One proper attack, one proper shot. You only need to be awake once.",
    "caption": "One proper attack, one proper shot. You only need to be awake once.",
    "basis": "opinion"
   },
   {
+   "id": "l103",
+   "voice": "second",
+   "start": 546.0,
+   "end": 548.8,
+   "text": "Muller does his best work before the ball comes.",
+   "caption": "Muller does his best work before the ball comes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l104",
+   "voice": "main",
+   "start": 549.1,
+   "end": 552.18,
+   "text": "Chelsea drop off, so Boateng can bring it forward.",
+   "caption": "Chelsea drop off, so Boateng can bring it forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l105",
+   "voice": "main",
+   "start": 552.48,
+   "end": 556.47,
+   "text": "Mikel intercepts, and now Bayern Munich have to run the other way.",
+   "caption": "Mikel intercepts, and now Bayern Munich have to run the other way.",
+   "basis": "simulated",
+   "skill": "interception",
+   "player": "Mikel",
+   "team": "CHE"
+  },
+  {
+   "id": "l106",
+   "voice": "second",
+   "start": 559.08,
+   "end": 562.17,
+   "text": "Cech has nothing to do and everything to think about.",
+   "caption": "Cech has nothing to do and everything to think about.",
+   "basis": "opinion"
+  },
+  {
    "id": "l107",
-   "voice": "main",
-   "start": 547.54,
-   "end": 550.91,
-   "text": "Quick feet from Bertrand, he skips past Schweinsteiger.",
-   "caption": "Quick feet from Bertrand, he skips past Schweinsteiger.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l108",
-   "voice": "main",
-   "start": 551.21,
-   "end": 554.0,
-   "text": "He runs into a crowd of Bayern Munich shirts.",
-   "caption": "He runs into a crowd of Bayern Munich shirts.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l109",
    "voice": "second",
-   "start": 554.3,
-   "end": 557.73,
-   "text": "Cahill has started passing it forward. That is confidence.",
-   "caption": "Cahill has started passing it forward. That is confidence.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l110",
-   "voice": "second",
-   "start": 559.37,
-   "end": 564.51,
-   "text": "Look how early Schweinsteiger turns his head. He has the picture before he has the ball.",
-   "caption": "Look how early Schweinsteiger turns his head. He has the picture before he has the ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l111",
-   "voice": "second",
-   "start": 567.4,
-   "end": 574.54,
+   "start": 566.71,
+   "end": 573.85,
    "text": "Di Matteo was the assistant until March. Then they sacked the boss, and somebody said, you do it, just until the summer.",
    "caption": "Di Matteo was the assistant until March. Then they sacked the boss, and somebody said, you do it, just until the summer.",
    "basis": "sourced"
   },
   {
-   "id": "l112",
+   "id": "l108",
    "voice": "second",
-   "start": 577.62,
-   "end": 581.22,
-   "text": "Chelsea have left one side open, and I am not sure they know.",
-   "caption": "Chelsea have left one side open, and I am not sure they know.",
+   "start": 576.75,
+   "end": 581.09,
+   "text": "Cech has been a spectator for a while. That is hard as well, you go cold.",
+   "caption": "Cech has been a spectator for a while. That is hard as well, you go cold.",
    "basis": "opinion"
   },
   {
-   "id": "l113",
+   "id": "l109",
    "voice": "main",
-   "start": 583.74,
-   "end": 587.05,
+   "start": 583.06,
+   "end": 586.36,
    "text": "Gomez turns Cahill, he is in, it is on his right foot!",
    "caption": "Gomez turns Cahill, he is in, it is on his right foot!",
    "basis": "sourced"
   },
   {
-   "id": "l114",
+   "id": "l110",
    "voice": "main",
-   "start": 587.4,
-   "end": 589.79,
+   "start": 586.71,
+   "end": 589.11,
    "text": "Over the bar! Oh, that was the moment!",
    "caption": "Over the bar! Oh, that was the moment!",
    "basis": "sourced"
   },
   {
-   "id": "l115",
+   "id": "l111",
    "voice": "second",
-   "start": 590.14,
-   "end": 594.38,
+   "start": 589.46,
+   "end": 593.69,
    "text": "A striker of his size and he leaned back like a man in a dentist's chair.",
    "caption": "A striker of his size and he leaned back like a man in a dentist's chair.",
    "basis": "opinion"
   },
   {
-   "id": "l116",
+   "id": "l112",
+   "voice": "main",
+   "start": 596.77,
+   "end": 600.54,
+   "text": "From one side to the other, Cahill, David Luiz, and now Mikel.",
+   "caption": "From one side to the other, Cahill, David Luiz, and now Mikel.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l113",
+   "voice": "main",
+   "start": 600.84,
+   "end": 604.37,
+   "text": "Head up from Mikel, and there is a runner. It is Bertrand.",
+   "caption": "Head up from Mikel, and there is a runner. It is Bertrand.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l114",
+   "voice": "main",
+   "start": 604.67,
+   "end": 607.18,
+   "text": "Bertrand is pushed wide, wider, and out.",
+   "caption": "Bertrand is pushed wide, wider, and out.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l115",
    "voice": "second",
-   "start": 598.16,
-   "end": 602.22,
-   "text": "You want Gomez running at people, not standing with his back to goal.",
-   "caption": "You want Gomez running at people, not standing with his back to goal.",
+   "start": 610.23,
+   "end": 614.06,
+   "text": "Chelsea win it, and they are gone. That is how quickly it turns.",
+   "caption": "Chelsea win it, and they are gone. That is how quickly it turns.",
    "basis": "opinion"
+  },
+  {
+   "id": "l116",
+   "voice": "main",
+   "start": 616.34,
+   "end": 619.53,
+   "text": "Kroos has a look round first. Now he wants the ball.",
+   "caption": "Kroos has a look round first. Now he wants the ball.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Kroos",
+   "team": "BAY"
   },
   {
    "id": "l117",
    "voice": "main",
-   "start": 604.5,
-   "end": 607.18,
-   "text": "A header from Lahm, and it drops for Kroos.",
-   "caption": "A header from Lahm, and it drops for Kroos.",
+   "start": 619.83,
+   "end": 622.35,
+   "text": "Gomez plays it off Cole and keeps going.",
+   "caption": "Gomez plays it off Cole and keeps going.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Gomez",
+   "team": "BAY"
+  },
+  {
+   "id": "l118",
+   "voice": "main",
+   "start": 622.65,
+   "end": 625.5,
+   "text": "Cole turns it back to his goalkeeper, no fuss.",
+   "caption": "Cole turns it back to his goalkeeper, no fuss.",
+   "basis": "simulated",
+   "skill": "pass_short",
+   "player": "Cole",
+   "team": "CHE"
+  },
+  {
+   "id": "l119",
+   "voice": "main",
+   "start": 627.01,
+   "end": 630.83,
+   "text": "Half-time. A chance to breathe. Bayern Munich nil, Chelsea nil.",
+   "caption": "Half-time. A chance to breathe. Bayern Munich nil, Chelsea nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l120",
+   "voice": "second",
+   "start": 631.18,
+   "end": 637.7,
+   "text": "I have been looking at the numbers. I have stopped looking at the numbers. In this game they are no use at all.",
+   "caption": "I have been looking at the numbers. I have stopped looking at the numbers. In this game they are no use at all.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l121",
+   "voice": "main",
+   "start": 638.05,
+   "end": 643.91,
+   "text": "Bayern have done everything except the one thing. Chelsea have done one thing. They are still here.",
+   "caption": "Bayern have done everything except the one thing. Chelsea have done one thing. They are still here.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l122",
+   "voice": "main",
+   "start": 645.46,
+   "end": 649.9,
+   "text": "They are back on the pitch, and the referee has blown for the second half.",
+   "caption": "They are back on the pitch, and the referee has blown for the second half.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l123",
+   "voice": "main",
+   "start": 652.53,
+   "end": 655.66,
+   "text": "Bertrand drops off the front, and Lampard sees him.",
+   "caption": "Bertrand drops off the front, and Lampard sees him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l124",
+   "voice": "main",
+   "start": 655.96,
+   "end": 657.28,
+   "text": "Lahm heads it away.",
+   "caption": "Lahm heads it away.",
    "basis": "simulated",
    "skill": "header",
    "player": "Lahm",
    "team": "BAY"
   },
   {
-   "id": "l118",
-   "voice": "main",
-   "start": 607.48,
-   "end": 611.47,
-   "text": "A quick exchange, Kroos and Gomez, and they are out of the corner.",
-   "caption": "A quick exchange, Kroos and Gomez, and they are out of the corner.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l119",
-   "voice": "main",
-   "start": 611.77,
-   "end": 614.57,
-   "text": "Cole does the simple thing, and does it well.",
-   "caption": "Cole does the simple thing, and does it well.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l120",
-   "voice": "second",
-   "start": 617.37,
-   "end": 622.4,
-   "text": "Watch how Drogba uses his body. Tymoshchuk can see the ball, but he cannot get to it.",
-   "caption": "Watch how Drogba uses his body. Tymoshchuk can see the ball, but he cannot get to it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l121",
-   "voice": "main",
-   "start": 627.7,
-   "end": 631.51,
-   "text": "Half-time. A chance to breathe. Bayern Munich nil, Chelsea nil.",
-   "caption": "Half-time. A chance to breathe. Bayern Munich nil, Chelsea nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l122",
-   "voice": "second",
-   "start": 631.86,
-   "end": 638.38,
-   "text": "I have been looking at the numbers. I have stopped looking at the numbers. In this game they are no use at all.",
-   "caption": "I have been looking at the numbers. I have stopped looking at the numbers. In this game they are no use at all.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l123",
-   "voice": "main",
-   "start": 638.73,
-   "end": 644.59,
-   "text": "Bayern have done everything except the one thing. Chelsea have done one thing. They are still here.",
-   "caption": "Bayern have done everything except the one thing. Chelsea have done one thing. They are still here.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l124",
-   "voice": "main",
-   "start": 646.14,
-   "end": 648.03,
-   "text": "Everybody ready? Second half.",
-   "caption": "Everybody ready? Second half.",
-   "basis": "sourced"
-  },
-  {
    "id": "l125",
-   "voice": "main",
-   "start": 650.39,
-   "end": 653.3,
-   "text": "Mikel asks for it on his left, and it is there.",
-   "caption": "Mikel asks for it on his left, and it is there.",
-   "basis": "simulated",
-   "skill": "point_and_call",
-   "player": "Mikel",
-   "team": "CHE"
+   "voice": "second",
+   "start": 657.58,
+   "end": 661.41,
+   "text": "Kalou has tried the outside. I think he will try the inside next.",
+   "caption": "Kalou has tried the outside. I think he will try the inside next.",
+   "basis": "opinion"
   },
   {
    "id": "l126",
    "voice": "main",
-   "start": 653.6,
-   "end": 657.36,
-   "text": "Bertrand wants it in behind. Lampard gives it to him in front.",
-   "caption": "Bertrand wants it in behind. Lampard gives it to him in front.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Lampard",
-   "team": "CHE"
+   "start": 663.87,
+   "end": 667.07,
+   "text": "Tymoshchuk steps out of the line with it, chest out.",
+   "caption": "Tymoshchuk steps out of the line with it, chest out.",
+   "basis": "simulated"
   },
   {
    "id": "l127",
    "voice": "main",
-   "start": 657.66,
-   "end": 660.85,
-   "text": "Lahm makes himself big, and Chelsea have to go back.",
-   "caption": "Lahm makes himself big, and Chelsea have to go back.",
+   "start": 667.37,
+   "end": 669.93,
+   "text": "Kroos looks one way and passes the other.",
+   "caption": "Kroos looks one way and passes the other.",
    "basis": "simulated"
   },
   {
    "id": "l128",
    "voice": "main",
-   "start": 663.8,
-   "end": 667.84,
-   "text": "Bayern Munich have won the second ball. It is Schweinsteiger's now.",
-   "caption": "Bayern Munich have won the second ball. It is Schweinsteiger's now.",
+   "start": 670.23,
+   "end": 674.62,
+   "text": "Robben slips just as he goes to cross it, and Chelsea are out of trouble.",
+   "caption": "Robben slips just as he goes to cross it, and Chelsea are out of trouble.",
    "basis": "simulated"
   },
   {
    "id": "l129",
-   "voice": "main",
-   "start": 668.14,
-   "end": 670.6,
-   "text": "Ribery down the line now, at full pace.",
-   "caption": "Ribery down the line now, at full pace.",
-   "basis": "simulated",
-   "skill": "change_of_pace",
-   "player": "Ribery",
-   "team": "BAY"
+   "voice": "second",
+   "start": 676.63,
+   "end": 680.52,
+   "text": "Kalou is playing on the shoulder of Lahm. Any slip, and he is in.",
+   "caption": "Kalou is playing on the shoulder of Lahm. Any slip, and he is in.",
+   "basis": "opinion"
   },
   {
    "id": "l130",
    "voice": "main",
-   "start": 670.9,
-   "end": 673.24,
-   "text": "Lampard slides across and pinches it.",
-   "caption": "Lampard slides across and pinches it.",
-   "basis": "simulated",
-   "skill": "slide_tackle",
-   "player": "Lampard",
-   "team": "CHE"
-  },
-  {
-   "id": "l131",
-   "voice": "second",
-   "start": 673.54,
-   "end": 677.25,
-   "text": "Robben and Ribery understand each other. You cannot coach that.",
-   "caption": "Robben and Ribery understand each other. You cannot coach that.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l132",
-   "voice": "second",
-   "start": 678.89,
-   "end": 681.98,
-   "text": "David Luiz and Bosingwa have hardly put a foot wrong.",
-   "caption": "David Luiz and Bosingwa have hardly put a foot wrong.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l133",
-   "voice": "main",
-   "start": 685.36,
-   "end": 688.33,
+   "start": 687.24,
+   "end": 690.2,
    "text": "Kroos, it hits a blue leg, it changes direction!",
    "caption": "Kroos, it hits a blue leg, it changes direction!",
    "basis": "sourced"
   },
   {
-   "id": "l134",
+   "id": "l131",
    "voice": "main",
-   "start": 688.68,
-   "end": 690.74,
+   "start": 690.55,
+   "end": 692.61,
    "text": "Just over! Cech could only look.",
    "caption": "Just over! Cech could only look.",
    "basis": "sourced"
   },
   {
+   "id": "l132",
+   "voice": "main",
+   "start": 696.27,
+   "end": 698.78,
+   "text": "Cole drives it along the ground to Mata.",
+   "caption": "Cole drives it along the ground to Mata.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l133",
+   "voice": "main",
+   "start": 699.08,
+   "end": 702.39,
+   "text": "Mikel swings it out to Bertrand, and follows his pass.",
+   "caption": "Mikel swings it out to Bertrand, and follows his pass.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l134",
+   "voice": "main",
+   "start": 702.69,
+   "end": 705.6,
+   "text": "Up goes Boateng, and it is his ball in the air.",
+   "caption": "Up goes Boateng, and it is his ball in the air.",
+   "basis": "simulated",
+   "skill": "header",
+   "player": "Boateng",
+   "team": "BAY"
+  },
+  {
    "id": "l135",
    "voice": "main",
-   "start": 694.42,
-   "end": 697.67,
-   "text": "It is with Lampard, wide on the right, near the line.",
-   "caption": "It is with Lampard, wide on the right, near the line.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l136",
-   "voice": "main",
-   "start": 697.97,
-   "end": 701.39,
-   "text": "Two touches from Drogba, and he is facing the right way.",
-   "caption": "Two touches from Drogba, and he is facing the right way.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l137",
-   "voice": "main",
-   "start": 701.69,
-   "end": 704.65,
-   "text": "Not this time. Schweinsteiger gets back in time.",
-   "caption": "Not this time. Schweinsteiger gets back in time.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l138",
-   "voice": "main",
-   "start": 705.48,
-   "end": 708.33,
+   "start": 707.35,
+   "end": 710.2,
    "text": "A long ball up to Drogba, he turns and shoots!",
    "caption": "A long ball up to Drogba, he turns and shoots!",
    "basis": "sourced"
   },
   {
-   "id": "l139",
+   "id": "l136",
    "voice": "main",
-   "start": 708.68,
-   "end": 711.76,
+   "start": 710.55,
+   "end": 713.63,
    "text": "Wide. He is on his own up there. He is the attack.",
    "caption": "Wide. He is on his own up there. He is the attack.",
    "basis": "sourced"
   },
   {
-   "id": "l140",
-   "voice": "second",
-   "start": 714.85,
-   "end": 718.05,
-   "text": "Schweinsteiger does not run much. He does not have to.",
-   "caption": "Schweinsteiger does not run much. He does not have to.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l141",
-   "voice": "second",
-   "start": 720.1,
-   "end": 724.21,
-   "text": "You can see Cahill counting heads. He wants to know who is behind him.",
-   "caption": "You can see Cahill counting heads. He wants to know who is behind him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l142",
+   "id": "l137",
    "voice": "main",
-   "start": 728.68,
-   "end": 734.15,
+   "start": 717.43,
+   "end": 719.89,
+   "text": "A heavy touch, but Ribery gets it back.",
+   "caption": "A heavy touch, but Ribery gets it back.",
+   "basis": "simulated",
+   "skill": "first_touch"
+  },
+  {
+   "id": "l138",
+   "voice": "main",
+   "start": 720.19,
+   "end": 723.15,
+   "text": "It comes off the knee of Ribery, and it is gone.",
+   "caption": "It comes off the knee of Ribery, and it is gone.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l139",
+   "voice": "second",
+   "start": 723.45,
+   "end": 727.57,
+   "text": "Ribery gives you nothing for an hour, and then he gives you the match.",
+   "caption": "Ribery gives you nothing for an hour, and then he gives you the match.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l140",
+   "voice": "main",
+   "start": 730.55,
+   "end": 736.02,
    "text": "Bayern lost the final two years ago, in Madrid. Some of these players are still not over it.",
    "caption": "Bayern lost the final two years ago, in Madrid. Some of these players are still not over it.",
    "basis": "sourced"
   },
   {
-   "id": "l143",
+   "id": "l141",
    "voice": "second",
-   "start": 737.46,
-   "end": 741.98,
-   "text": "Bayern Munich are waiting for the perfect chance. There is no perfect chance.",
-   "caption": "Bayern Munich are waiting for the perfect chance. There is no perfect chance.",
+   "start": 739.61,
+   "end": 744.12,
+   "text": "When Lampard has it, everybody else starts to run. That tells you something.",
+   "caption": "When Lampard has it, everybody else starts to run. That tells you something.",
    "basis": "opinion"
   },
   {
-   "id": "l144",
+   "id": "l142",
    "voice": "main",
-   "start": 744.68,
-   "end": 748.33,
+   "start": 746.56,
+   "end": 750.2,
    "text": "Robben shoots, it is blocked, and Ribery puts it in the net!",
    "caption": "Robben shoots, it is blocked, and Ribery puts it in the net!",
    "basis": "sourced"
   },
   {
-   "id": "l145",
+   "id": "l143",
    "voice": "main",
-   "start": 748.68,
-   "end": 752.5,
+   "start": 750.55,
+   "end": 754.37,
    "text": "But the flag is up! He was offside when the shot came! No goal!",
    "caption": "But the flag is up! He was offside when the shot came! No goal!",
    "basis": "sourced"
   },
   {
-   "id": "l146",
+   "id": "l144",
    "voice": "second",
-   "start": 752.85,
-   "end": 757.07,
+   "start": 754.72,
+   "end": 758.95,
    "text": "He knew. You can always see it. He celebrated with one eye on the flag.",
    "caption": "He knew. You can always see it. He celebrated with one eye on the flag.",
    "basis": "opinion"
   },
   {
+   "id": "l145",
+   "voice": "main",
+   "start": 763.23,
+   "end": 767.33,
+   "text": "A square ball, David Luiz to Lampard, and Chelsea settle down again.",
+   "caption": "A square ball, David Luiz to Lampard, and Chelsea settle down again.",
+   "basis": "simulated",
+   "skill": "pass_short"
+  },
+  {
+   "id": "l146",
+   "voice": "main",
+   "start": 767.63,
+   "end": 769.97,
+   "text": "Bertrand holds it up, waits for help.",
+   "caption": "Bertrand holds it up, waits for help.",
+   "basis": "simulated",
+   "skill": "shield",
+   "player": "Bertrand",
+   "team": "CHE"
+  },
+  {
    "id": "l147",
-   "voice": "second",
-   "start": 761.2,
-   "end": 766.0,
-   "text": "You see how Muller looks over his shoulder? He knows where Cole is, all the time.",
-   "caption": "You see how Muller looks over his shoulder? He knows where Cole is, all the time.",
-   "basis": "opinion"
+   "voice": "main",
+   "start": 770.27,
+   "end": 772.78,
+   "text": "He wanted Bertrand, he found Tymoshchuk.",
+   "caption": "He wanted Bertrand, he found Tymoshchuk.",
+   "basis": "simulated"
   },
   {
    "id": "l148",
    "voice": "main",
-   "start": 767.68,
-   "end": 770.88,
-   "text": "Kroos swings it out to Muller, and follows his pass.",
-   "caption": "Kroos swings it out to Muller, and follows his pass.",
+   "start": 774.82,
+   "end": 778.8,
+   "text": "Schweinsteiger takes the throw himself, and gets it straight back.",
+   "caption": "Schweinsteiger takes the throw himself, and gets it straight back.",
    "basis": "simulated"
   },
   {
    "id": "l149",
    "voice": "main",
-   "start": 771.18,
-   "end": 773.58,
-   "text": "Cahill gets a foot in. Good defending.",
-   "caption": "Cahill gets a foot in. Good defending.",
-   "basis": "simulated",
-   "skill": "standing_tackle",
-   "player": "Cahill",
-   "team": "CHE"
-  },
-  {
-   "id": "l150",
-   "voice": "second",
-   "start": 773.88,
-   "end": 778.9,
-   "text": "Bayern Munich have the scoreline, Chelsea have the ball. Which would you rather have?",
-   "caption": "Bayern Munich have the scoreline, Chelsea have the ball. Which would you rather have?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l151",
-   "voice": "main",
-   "start": 780.57,
-   "end": 783.77,
-   "text": "David Luiz reads the long ball and gets there first.",
-   "caption": "David Luiz reads the long ball and gets there first.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l152",
-   "voice": "main",
-   "start": 784.07,
-   "end": 786.18,
-   "text": "Chelsea keep coming. Mikel again.",
-   "caption": "Chelsea keep coming. Mikel again.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l153",
-   "voice": "main",
-   "start": 786.48,
-   "end": 789.45,
-   "text": "Chelsea want it too quickly, and it comes apart.",
-   "caption": "Chelsea want it too quickly, and it comes apart.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l154",
-   "voice": "second",
-   "start": 789.75,
-   "end": 794.43,
-   "text": "Bertrand is making that defence turn round, and no defender likes to turn round.",
-   "caption": "Bertrand is making that defence turn round, and no defender likes to turn round.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l155",
-   "voice": "main",
-   "start": 795.42,
-   "end": 798.33,
-   "text": "Robben again, in the box, he pulls the trigger!",
-   "caption": "Robben again, in the box, he pulls the trigger!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l156",
-   "voice": "main",
-   "start": 798.68,
-   "end": 802.33,
-   "text": "And Ashley Cole throws himself in front of it! What a block!",
-   "caption": "And Ashley Cole throws himself in front of it! What a block!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l157",
-   "voice": "second",
-   "start": 802.68,
-   "end": 805.76,
-   "text": "I have never seen a man so happy to be hit by a ball.",
-   "caption": "I have never seen a man so happy to be hit by a ball.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l158",
-   "voice": "main",
-   "start": 808.5,
-   "end": 810.9,
-   "text": "Kroos, and he waves everybody forward.",
-   "caption": "Kroos, and he waves everybody forward.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l159",
-   "voice": "main",
-   "start": 811.2,
-   "end": 814.85,
-   "text": "Bayern Munich have to turn round. Chelsea left them no door.",
-   "caption": "Bayern Munich have to turn round. Chelsea left them no door.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l160",
-   "voice": "second",
-   "start": 815.15,
-   "end": 817.95,
-   "text": "Chelsea defend as if every ball is the last one.",
-   "caption": "Chelsea defend as if every ball is the last one.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l161",
-   "voice": "second",
-   "start": 818.68,
-   "end": 825.76,
-   "text": "Chelsea lost this final in Moscow, four years ago. Drogba was sent off in that one. You do not forget a thing like that.",
-   "caption": "Chelsea lost this final in Moscow, four years ago. Drogba was sent off in that one. You do not forget a thing like that.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l162",
-   "voice": "second",
-   "start": 828.61,
-   "end": 833.8,
-   "text": "Boateng does not dive in. He stands up and makes Bertrand think. That is good defending.",
-   "caption": "Boateng does not dive in. He stands up and makes Bertrand think. That is good defending.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l163",
-   "voice": "main",
-   "start": 835.19,
-   "end": 838.33,
-   "text": "Ribery comes inside from the left, he shoots early!",
-   "caption": "Ribery comes inside from the left, he shoots early!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l164",
-   "voice": "main",
-   "start": 838.68,
-   "end": 841.87,
-   "text": "Wide of the far post. That is a long, long list now.",
-   "caption": "Wide of the far post. That is a long, long list now.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l165",
-   "voice": "second",
-   "start": 844.65,
-   "end": 848.64,
-   "text": "Look at the shape of Bayern Munich. Two lines, very close together.",
-   "caption": "Look at the shape of Bayern Munich. Two lines, very close together.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l166",
-   "voice": "main",
-   "start": 851.14,
-   "end": 853.99,
-   "text": "Chelsea have it, and Lampard wants it to feet.",
-   "caption": "Chelsea have it, and Lampard wants it to feet.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l167",
-   "voice": "main",
-   "start": 854.29,
-   "end": 857.88,
-   "text": "Drogba, a drop of the shoulder, and he is by the first man.",
-   "caption": "Drogba, a drop of the shoulder, and he is by the first man.",
-   "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Drogba",
-   "team": "CHE"
-  },
-  {
-   "id": "l168",
-   "voice": "main",
-   "start": 858.18,
-   "end": 862.06,
-   "text": "Good covering by Schweinsteiger. That could have been a problem.",
-   "caption": "Good covering by Schweinsteiger. That could have been a problem.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l169",
-   "voice": "second",
-   "start": 862.36,
-   "end": 865.16,
-   "text": "Muller is on his own up there. He looks lonely.",
-   "caption": "Muller is on his own up there. He looks lonely.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l170",
-   "voice": "main",
-   "start": 866.63,
-   "end": 870.62,
-   "text": "Bayern Munich keep it. Contento, Schweinsteiger, back to Contento.",
-   "caption": "Bayern Munich keep it. Contento, Schweinsteiger, back to Contento.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Schweinsteiger",
-   "team": "BAY"
-  },
-  {
-   "id": "l171",
-   "voice": "main",
-   "start": 870.92,
-   "end": 873.89,
-   "text": "Chelsea have everybody back. There is no way in.",
-   "caption": "Chelsea have everybody back. There is no way in.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l172",
-   "voice": "second",
-   "start": 874.19,
-   "end": 877.5,
-   "text": "Ribery likes it to his feet. Give it to him to his feet.",
-   "caption": "Ribery likes it to his feet. Give it to him to his feet.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l173",
-   "voice": "second",
-   "start": 879.94,
-   "end": 883.77,
-   "text": "You can hear Roberto Di Matteo from here. He wants Cahill higher.",
-   "caption": "You can hear Roberto Di Matteo from here. He wants Cahill higher.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l174",
-   "voice": "second",
-   "start": 885.28,
-   "end": 889.39,
-   "text": "When Chelsea lose it, count how many run back. That is the real test.",
-   "caption": "When Chelsea lose it, count how many run back. That is the real test.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l175",
-   "voice": "second",
-   "start": 892.32,
-   "end": 895.92,
-   "text": "Mata is asking questions. Lahm does not have all the answers.",
-   "caption": "Mata is asking questions. Lahm does not have all the answers.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l176",
-   "voice": "main",
-   "start": 898.68,
-   "end": 905.22,
-   "text": "Bertrand is doing well, you know. He stays in front of Cole, he follows his man, and he does the simple things.",
-   "caption": "Bertrand is doing well, you know. He stays in front of Cole, he follows his man, and he does the simple things.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l177",
-   "voice": "second",
-   "start": 909.53,
-   "end": 912.73,
-   "text": "I think Bertrand is one good touch away from something.",
-   "caption": "I think Bertrand is one good touch away from something.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l178",
-   "voice": "main",
-   "start": 915.87,
-   "end": 918.33,
-   "text": "Kroos has space at the edge of the box!",
-   "caption": "Kroos has space at the edge of the box!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l179",
-   "voice": "main",
-   "start": 918.68,
-   "end": 921.31,
-   "text": "And there is Cole again! He is everywhere!",
-   "caption": "And there is Cole again! He is everywhere!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l180",
-   "voice": "main",
-   "start": 928.98,
-   "end": 931.95,
-   "text": "A change for Chelsea. Malouda replaces Bertrand.",
-   "caption": "A change for Chelsea. Malouda replaces Bertrand.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l181",
-   "voice": "second",
-   "start": 935.99,
-   "end": 938.61,
-   "text": "Get it into Mata, and get people around him.",
-   "caption": "Get it into Mata, and get people around him.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l182",
-   "voice": "main",
-   "start": 938.91,
-   "end": 942.68,
-   "text": "Chelsea bring it out on the right this time, through Bosingwa.",
-   "caption": "Chelsea bring it out on the right this time, through Bosingwa.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l183",
-   "voice": "main",
-   "start": 942.98,
-   "end": 945.94,
-   "text": "Tymoshchuk blocks the road, and Chelsea go home.",
-   "caption": "Tymoshchuk blocks the road, and Chelsea go home.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l184",
-   "voice": "main",
-   "start": 948.68,
-   "end": 952.67,
-   "text": "Bayern have had more than thirty shots now. Chelsea have had four.",
-   "caption": "Bayern have had more than thirty shots now. Chelsea have had four.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l185",
-   "voice": "second",
-   "start": 957.01,
-   "end": 960.9,
-   "text": "Bayern Munich will keep it in the corner all night if you let them.",
-   "caption": "Bayern Munich will keep it in the corner all night if you let them.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l186",
-   "voice": "second",
-   "start": 963.5,
-   "end": 966.65,
-   "text": "Chelsea are putting everything they have into the box.",
-   "caption": "Chelsea are putting everything they have into the box.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l187",
-   "voice": "second",
-   "start": 968.68,
-   "end": 971.65,
-   "text": "They should give Chelsea's back four a helmet each.",
-   "caption": "They should give Chelsea's back four a helmet each.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l188",
-   "voice": "second",
-   "start": 974.77,
-   "end": 978.71,
-   "text": "Neuer has kept them out up to now. He will be counting the minutes.",
-   "caption": "Neuer has kept them out up to now. He will be counting the minutes.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l189",
-   "voice": "main",
-   "start": 985.87,
-   "end": 988.33,
-   "text": "Muller, in the box, with time to think!",
-   "caption": "Muller, in the box, with time to think!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l190",
-   "voice": "main",
-   "start": 988.68,
-   "end": 992.61,
-   "text": "He drags it wide! He had time to think, and that was the trouble!",
-   "caption": "He drags it wide! He had time to think, and that was the trouble!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l191",
-   "voice": "second",
-   "start": 992.96,
-   "end": 997.3,
-   "text": "You can hear the whole stadium breathe in, and then you can hear it swear.",
-   "caption": "You can hear the whole stadium breathe in, and then you can hear it swear.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l192",
-   "voice": "second",
-   "start": 1000.62,
-   "end": 1004.16,
-   "text": "David Luiz has kept Gomez quiet up to now. That is not easy.",
-   "caption": "David Luiz has kept Gomez quiet up to now. That is not easy.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l193",
-   "voice": "main",
-   "start": 1008.98,
-   "end": 1012.06,
-   "text": "Cole is booked. That is a yellow card for Chelsea.",
-   "caption": "Cole is booked. That is a yellow card for Chelsea.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l194",
-   "voice": "second",
-   "start": 1016.34,
-   "end": 1019.83,
-   "text": "Every pass sideways is a few more seconds for Bayern Munich.",
-   "caption": "Every pass sideways is a few more seconds for Bayern Munich.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l195",
-   "voice": "main",
-   "start": 1020.13,
-   "end": 1023.26,
-   "text": "Lahm steps in front of Drogba and takes it off him.",
-   "caption": "Lahm steps in front of Drogba and takes it off him.",
-   "basis": "simulated",
-   "skill": "interception",
-   "player": "Lahm",
-   "team": "BAY"
-  },
-  {
-   "id": "l196",
-   "voice": "main",
-   "start": 1023.56,
-   "end": 1026.81,
-   "text": "Chelsea are organised again, and the moment has gone.",
-   "caption": "Chelsea are organised again, and the moment has gone.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l197",
-   "voice": "second",
-   "start": 1028.34,
-   "end": 1032.74,
-   "text": "Tymoshchuk has his sleeves up. Nothing is going past him if he can help it.",
-   "caption": "Tymoshchuk has his sleeves up. Nothing is going past him if he can help it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l198",
-   "voice": "main",
-   "start": 1033.66,
-   "end": 1038.33,
-   "text": "Kroos swings it in from the left, it goes over everybody, and Muller is there!",
-   "caption": "Kroos swings it in from the left, it goes over everybody, and Muller is there!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l199",
-   "voice": "main",
-   "start": 1039.08,
-   "end": 1045.0,
-   "text": "It is in! It bounces down, it comes up, off the bar and in! One nil to Bayern! Eighty-three minutes!",
-   "caption": "It is in! It bounces down, it comes up, off the bar and in! One nil to Bayern! Eighty-three minutes!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l200",
-   "voice": "second",
-   "start": 1045.35,
-   "end": 1051.12,
-   "text": "At last! He headed it at the grass, and the grass did the rest! It went up past Cech like a frog!",
-   "caption": "At last! He headed it at the grass, and the grass did the rest! It went up past Cech like a frog!",
-   "basis": "opinion"
-  },
-  {
-   "id": "l201",
-   "voice": "main",
-   "start": 1051.47,
-   "end": 1056.65,
-   "text": "Muller, number twenty-five, in the eighty-third minute. Bayern Munich one, Chelsea nil.",
-   "caption": "Muller, number twenty-five, in the eighty-third minute. Bayern Munich one, Chelsea nil.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l202",
-   "voice": "second",
-   "start": 1057.0,
-   "end": 1067.45,
-   "text": "Look at the direction. He heads it down, hard, a metre in front of the keeper. It comes up again too fast for any hand. Every youth coach teaches that, and nobody ever does it.",
-   "caption": "Look at the direction. He heads it down, hard, a metre in front of the keeper. It comes up again too fast for any hand. Every youth coach teaches that, and nobody ever does it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l203",
-   "voice": "main",
-   "start": 1068.63,
-   "end": 1072.45,
-   "text": "The board goes up for Chelsea. On comes Torres. Off goes Kalou.",
-   "caption": "The board goes up for Chelsea. On comes Torres. Off goes Kalou.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l204",
-   "voice": "second",
-   "start": 1073.4,
-   "end": 1080.42,
-   "text": "The whole city is outside tonight, in front of big screens. If you want to steal a bicycle in Munich, this is the hour.",
-   "caption": "The whole city is outside tonight, in front of big screens. If you want to steal a bicycle in Munich, this is the hour.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l205",
-   "voice": "main",
-   "start": 1082.22,
-   "end": 1084.9,
-   "text": "Yellow, for David Luiz. He shakes his head.",
-   "caption": "Yellow, for David Luiz. He shakes his head.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l206",
-   "voice": "main",
-   "start": 1089.13,
-   "end": 1093.23,
-   "text": "The board goes up for Bayern Munich. Van Buyten comes on for Muller.",
-   "caption": "The board goes up for Bayern Munich. Van Buyten comes on for Muller.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l207",
-   "voice": "main",
-   "start": 1097.58,
-   "end": 1103.33,
-   "text": "A corner to Chelsea. It is their first one tonight. Bayern have had more than ten. Mata takes it.",
-   "caption": "A corner to Chelsea. It is their first one tonight. Bayern have had more than ten. Mata takes it.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l208",
-   "voice": "main",
-   "start": 1104.08,
-   "end": 1108.24,
-   "text": "Drogba! Drogba! In at the near post! One each! With two minutes left!",
-   "caption": "Drogba! Drogba! In at the near post! One each! With two minutes left!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l209",
-   "voice": "second",
-   "start": 1108.59,
-   "end": 1112.13,
-   "text": "One corner! They had one corner! That man lives for finals!",
-   "caption": "One corner! They had one corner! That man lives for finals!",
-   "basis": "opinion"
-  },
-  {
-   "id": "l210",
-   "voice": "main",
-   "start": 1112.48,
-   "end": 1116.52,
-   "text": "Drogba, number eleven, in the eighty-eighth minute. It is one each.",
-   "caption": "Drogba, number eleven, in the eighty-eighth minute. It is one each.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l211",
-   "voice": "second",
-   "start": 1116.87,
-   "end": 1125.39,
-   "text": "He starts behind his man, and he gets there first. The neck does all the work. Neuer is standing close to it, and it makes no difference at all.",
-   "caption": "He starts behind his man, and he gets there first. The neck does all the work. Neuer is standing close to it, and it makes no difference at all.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l212",
-   "voice": "main",
-   "start": 1128.28,
-   "end": 1131.76,
-   "text": "Chelsea from the throw-in. Lampard has come over to help.",
-   "caption": "Chelsea from the throw-in. Lampard has come over to help.",
-   "basis": "simulated",
-   "skill": "throw_in"
-  },
-  {
-   "id": "l213",
-   "voice": "main",
-   "start": 1132.06,
-   "end": 1134.11,
-   "text": "Mata spins away from Tymoshchuk.",
-   "caption": "Mata spins away from Tymoshchuk.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l214",
-   "voice": "main",
-   "start": 1134.41,
-   "end": 1137.67,
-   "text": "And that is the end of that. Tymoshchuk, up and away.",
-   "caption": "And that is the end of that. Tymoshchuk, up and away.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l215",
-   "voice": "second",
-   "start": 1137.97,
-   "end": 1141.11,
-   "text": "The clock is the best defender Bayern Munich have got.",
-   "caption": "The clock is the best defender Bayern Munich have got.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l216",
-   "voice": "main",
-   "start": 1148.98,
-   "end": 1153.31,
-   "text": "The whistle goes. Ninety minutes are up. Bayern Munich one, Chelsea one.",
-   "caption": "The whistle goes. Ninety minutes are up. Bayern Munich one, Chelsea one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l217",
-   "voice": "main",
-   "start": 1153.66,
-   "end": 1157.65,
-   "text": "One goal each, after eighty-eight minutes of siege and one corner.",
-   "caption": "One goal each, after eighty-eight minutes of siege and one corner.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l218",
-   "voice": "second",
-   "start": 1158.0,
-   "end": 1162.63,
-   "text": "The people behind that goal have come to a home match, and now it is a lottery.",
-   "caption": "The people behind that goal have come to a home match, and now it is a lottery.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l219",
-   "voice": "main",
-   "start": 1167.42,
-   "end": 1171.3,
-   "text": "Bayern Munich on the ball. Kroos is the one who makes them tick.",
-   "caption": "Bayern Munich on the ball. Kroos is the one who makes them tick.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l220",
-   "voice": "main",
-   "start": 1171.6,
-   "end": 1175.64,
-   "text": "Gomez and Robben go for the same ball, and neither of them gets it.",
-   "caption": "Gomez and Robben go for the same ball, and neither of them gets it.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l221",
-   "voice": "second",
-   "start": 1175.94,
-   "end": 1178.97,
-   "text": "Boateng against Mata is a proper old-fashioned duel.",
-   "caption": "Boateng against Mata is a proper old-fashioned duel.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l222",
-   "voice": "main",
-   "start": 1180.63,
-   "end": 1183.66,
-   "text": "Torres turns Boateng one way, and goes the other.",
-   "caption": "Torres turns Boateng one way, and goes the other.",
-   "basis": "simulated",
-   "skill": "body_feint",
-   "player": "Torres",
-   "team": "CHE"
-  },
-  {
-   "id": "l223",
-   "voice": "main",
-   "start": 1183.96,
-   "end": 1185.96,
-   "text": "One pass too many from Chelsea.",
-   "caption": "One pass too many from Chelsea.",
-   "basis": "simulated"
-  },
-  {
-   "id": "l224",
-   "voice": "second",
-   "start": 1186.26,
-   "end": 1189.11,
-   "text": "David Luiz is playing as a forward now. Why not?",
-   "caption": "David Luiz is playing as a forward now. Why not?",
-   "basis": "opinion"
-  },
-  {
-   "id": "l225",
-   "voice": "second",
-   "start": 1191.31,
-   "end": 1194.73,
-   "text": "Bayern Munich are playing around the block. Go through it.",
-   "caption": "Bayern Munich are playing around the block. Go through it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l226",
-   "voice": "main",
-   "start": 1198.18,
-   "end": 1203.93,
-   "text": "Ribery goes into the box, and Drogba is chasing him! Drogba is a striker, what is he doing there?",
-   "caption": "Ribery goes into the box, and Drogba is chasing him! Drogba is a striker, what is he doing there?",
-   "basis": "sourced"
-  },
-  {
-   "id": "l227",
-   "voice": "main",
-   "start": 1204.68,
-   "end": 1208.44,
-   "text": "He has clipped him! Penalty to Bayern! Drogba brings him down!",
-   "caption": "He has clipped him! Penalty to Bayern! Drogba brings him down!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l228",
-   "voice": "second",
-   "start": 1208.79,
-   "end": 1212.67,
-   "text": "First he saves them, then he sinks them! In the same ten minutes!",
-   "caption": "First he saves them, then he sinks them! In the same ten minutes!",
-   "basis": "opinion"
-  },
-  {
-   "id": "l229",
-   "voice": "main",
-   "start": 1224.68,
-   "end": 1227.25,
-   "text": "Drogba goes into the book. A yellow card.",
-   "caption": "Drogba goes into the book. A yellow card.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l230",
-   "voice": "main",
-   "start": 1239.43,
-   "end": 1243.93,
-   "text": "Robben against Cech. They were team mates once. Robben, with his left foot!",
-   "caption": "Robben against Cech. They were team mates once. Robben, with his left foot!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l231",
-   "voice": "main",
-   "start": 1244.68,
-   "end": 1248.15,
-   "text": "Saved! Cech goes the right way! He has it under his body!",
-   "caption": "Saved! Cech goes the right way! He has it under his body!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l232",
-   "voice": "second",
-   "start": 1248.5,
-   "end": 1252.44,
-   "text": "Low, not far enough into the corner, and Cech never lets go of it!",
-   "caption": "Low, not far enough into the corner, and Cech never lets go of it!",
-   "basis": "opinion"
-  },
-  {
-   "id": "l233",
-   "voice": "main",
-   "start": 1255.55,
-   "end": 1258.8,
-   "text": "Ribery puts his body between David Luiz and the ball.",
-   "caption": "Ribery puts his body between David Luiz and the ball.",
-   "basis": "simulated",
-   "skill": "shield",
-   "player": "Ribery",
-   "team": "BAY"
-  },
-  {
-   "id": "l234",
-   "voice": "main",
-   "start": 1259.1,
-   "end": 1261.67,
+   "start": 779.1,
+   "end": 781.67,
    "text": "Chelsea win it, and now it is their turn.",
    "caption": "Chelsea win it, and now it is their turn.",
    "basis": "simulated",
    "skill": "standing_tackle"
   },
   {
-   "id": "l235",
+   "id": "l150",
    "voice": "second",
-   "start": 1261.97,
-   "end": 1265.97,
-   "text": "Ribery is not getting much service. He may have to come and find it.",
-   "caption": "Ribery is not getting much service. He may have to come and find it.",
+   "start": 781.97,
+   "end": 785.69,
+   "text": "Bosingwa is giving Robben two metres. I would not give him one.",
+   "caption": "Bosingwa is giving Robben two metres. I would not give him one.",
    "basis": "opinion"
   },
   {
-   "id": "l236",
+   "id": "l151",
    "voice": "second",
-   "start": 1268.13,
-   "end": 1272.01,
-   "text": "Chelsea are sending everybody forward. It leaves Cech very lonely.",
-   "caption": "Chelsea are sending everybody forward. It leaves Cech very lonely.",
+   "start": 788.24,
+   "end": 792.87,
+   "text": "Look how early Mikel turns his head. He has the picture before he has the ball.",
+   "caption": "Look how early Mikel turns his head. He has the picture before he has the ball.",
    "basis": "opinion"
   },
   {
-   "id": "l237",
+   "id": "l152",
    "voice": "main",
-   "start": 1274.58,
-   "end": 1278.28,
-   "text": "Fresh legs for Bayern Munich. On comes Olic. Off goes Ribery.",
-   "caption": "Fresh legs for Bayern Munich. On comes Olic. Off goes Ribery.",
+   "start": 797.29,
+   "end": 800.2,
+   "text": "Robben again, in the box, he pulls the trigger!",
+   "caption": "Robben again, in the box, he pulls the trigger!",
    "basis": "sourced"
   },
   {
-   "id": "l238",
+   "id": "l153",
    "voice": "main",
-   "start": 1280.28,
-   "end": 1283.93,
-   "text": "Van Buyten has come all the way up from the back, he shoots!",
-   "caption": "Van Buyten has come all the way up from the back, he shoots!",
+   "start": 800.55,
+   "end": 804.2,
+   "text": "And Ashley Cole throws himself in front of it! What a block!",
+   "caption": "And Ashley Cole throws himself in front of it! What a block!",
    "basis": "sourced"
   },
   {
-   "id": "l239",
-   "voice": "main",
-   "start": 1284.28,
-   "end": 1288.55,
-   "text": "And it is blocked again. Red shirts shooting, blue shirts falling over.",
-   "caption": "And it is blocked again. Red shirts shooting, blue shirts falling over.",
+   "id": "l154",
+   "voice": "second",
+   "start": 804.55,
+   "end": 807.64,
+   "text": "I have never seen a man so happy to be hit by a ball.",
+   "caption": "I have never seen a man so happy to be hit by a ball.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l155",
+   "voice": "second",
+   "start": 811.62,
+   "end": 816.65,
+   "text": "Bayern Munich are defending in one half of the pitch, and they look comfortable there.",
+   "caption": "Bayern Munich are defending in one half of the pitch, and they look comfortable there.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l156",
+   "voice": "second",
+   "start": 820.55,
+   "end": 827.64,
+   "text": "Chelsea lost this final in Moscow, four years ago. Drogba was sent off in that one. You do not forget a thing like that.",
+   "caption": "Chelsea lost this final in Moscow, four years ago. Drogba was sent off in that one. You do not forget a thing like that.",
    "basis": "sourced"
   },
   {
-   "id": "l240",
+   "id": "l157",
+   "voice": "second",
+   "start": 830.4,
+   "end": 834.51,
+   "text": "When Chelsea lose it, count how many run back. That is the real test.",
+   "caption": "When Chelsea lose it, count how many run back. That is the real test.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l158",
    "voice": "main",
-   "start": 1291.56,
-   "end": 1294.25,
-   "text": "Back to Mikel, and he tries the other side.",
-   "caption": "Back to Mikel, and he tries the other side.",
+   "start": 837.07,
+   "end": 840.2,
+   "text": "Ribery comes inside from the left, he shoots early!",
+   "caption": "Ribery comes inside from the left, he shoots early!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l159",
+   "voice": "main",
+   "start": 840.55,
+   "end": 843.75,
+   "text": "Wide of the far post. That is a long, long list now.",
+   "caption": "Wide of the far post. That is a long, long list now.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l160",
+   "voice": "main",
+   "start": 846.18,
+   "end": 849.26,
+   "text": "Mata and Drogba, side by side, both asking for it.",
+   "caption": "Mata and Drogba, side by side, both asking for it.",
    "basis": "simulated",
-   "skill": "pass_short"
+   "skill": "point_and_call",
+   "player": "Drogba",
+   "team": "CHE"
   },
   {
-   "id": "l241",
+   "id": "l161",
    "voice": "main",
-   "start": 1294.55,
-   "end": 1297.85,
-   "text": "Tymoshchuk gets his body in the way, and that is that.",
-   "caption": "Tymoshchuk gets his body in the way, and that is that.",
+   "start": 849.56,
+   "end": 853.16,
+   "text": "Boateng matches him step for step, and wins it on the line.",
+   "caption": "Boateng matches him step for step, and wins it on the line.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Boateng",
+   "team": "BAY"
+  },
+  {
+   "id": "l162",
+   "voice": "second",
+   "start": 853.46,
+   "end": 857.0,
+   "text": "Chelsea are too honest. Somebody should try something silly.",
+   "caption": "Chelsea are too honest. Somebody should try something silly.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l163",
+   "voice": "main",
+   "start": 859.97,
+   "end": 863.62,
+   "text": "Lahm carries it over the halfway line, and nobody stops him.",
+   "caption": "Lahm carries it over the halfway line, and nobody stops him.",
    "basis": "simulated"
   },
   {
-   "id": "l242",
-   "voice": "second",
-   "start": 1298.15,
-   "end": 1302.04,
-   "text": "Cech is a long way off his line. I hope he knows what he is doing.",
-   "caption": "Cech is a long way off his line. I hope he knows what he is doing.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l243",
-   "voice": "second",
-   "start": 1304.28,
-   "end": 1310.85,
-   "text": "A good referee knows when to let it go. If a stop only helps the side that did wrong, he can play the advantage.",
-   "caption": "A good referee knows when to let it go. If a stop only helps the side that did wrong, he can play the advantage.",
-   "basis": "sourced",
-   "law": "advantage"
-  },
-  {
-   "id": "l244",
-   "voice": "second",
-   "start": 1314.87,
-   "end": 1319.44,
-   "text": "Cahill is shouting at everybody. He is allowed to, he has not made a mistake.",
-   "caption": "Cahill is shouting at everybody. He is allowed to, he has not made a mistake.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l245",
+   "id": "l164",
    "voice": "main",
-   "start": 1319.74,
-   "end": 1322.59,
-   "text": "Neuer with a short one, and Contento has time.",
-   "caption": "Neuer with a short one, and Contento has time.",
+   "start": 863.92,
+   "end": 867.23,
+   "text": "Robben runs at Cahill, and the noise goes up a little.",
+   "caption": "Robben runs at Cahill, and the noise goes up a little.",
    "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Neuer",
+   "skill": "change_of_pace",
+   "player": "Robben",
    "team": "BAY"
   },
   {
-   "id": "l246",
+   "id": "l165",
    "voice": "main",
-   "start": 1322.89,
-   "end": 1324.55,
-   "text": "Robben runs out of grass.",
-   "caption": "Robben runs out of grass.",
+   "start": 867.53,
+   "end": 869.36,
+   "text": "Ribery against two. Two win.",
+   "caption": "Ribery against two. Two win.",
    "basis": "simulated"
   },
   {
-   "id": "l247",
+   "id": "l166",
    "voice": "second",
-   "start": 1326.03,
-   "end": 1330.14,
-   "text": "Torres is pulling them all over the place, and somebody should use it.",
-   "caption": "Torres is pulling them all over the place, and somebody should use it.",
+   "start": 869.66,
+   "end": 873.83,
+   "text": "Mikel covers for everybody. When one man steps out, he fills the hole.",
+   "caption": "Mikel covers for everybody. When one man steps out, he fills the hole.",
    "basis": "opinion"
   },
   {
-   "id": "l248",
+   "id": "l167",
    "voice": "main",
-   "start": 1334.28,
-   "end": 1339.29,
-   "text": "It is the first time tonight that Bayern look tired. They have done all the running.",
-   "caption": "It is the first time tonight that Bayern look tired. They have done all the running.",
-   "basis": "sourced"
+   "start": 875.15,
+   "end": 879.37,
+   "text": "Bosingwa has all the time he wants, and all the pitch in front of him.",
+   "caption": "Bosingwa has all the time he wants, and all the pitch in front of him.",
+   "basis": "simulated"
   },
   {
-   "id": "l249",
+   "id": "l168",
    "voice": "main",
-   "start": 1342.76,
-   "end": 1345.21,
-   "text": "A heavy touch, but Drogba gets it back.",
-   "caption": "A heavy touch, but Drogba gets it back.",
-   "basis": "simulated",
-   "skill": "first_touch"
-  },
-  {
-   "id": "l250",
-   "voice": "main",
-   "start": 1345.51,
-   "end": 1348.31,
-   "text": "And Lahm waits, waits, and takes it from him.",
-   "caption": "And Lahm waits, waits, and takes it from him.",
-   "basis": "simulated",
-   "skill": "scan",
-   "player": "Lahm",
-   "team": "BAY"
-  },
-  {
-   "id": "l251",
-   "voice": "second",
-   "start": 1348.61,
-   "end": 1351.69,
-   "text": "There is a pass on there, and Mikel has not seen it.",
-   "caption": "There is a pass on there, and Mikel has not seen it.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l252",
-   "voice": "main",
-   "start": 1354.58,
-   "end": 1358.79,
-   "text": "Fifteen minutes gone, fifteen to come. Bayern Munich one, Chelsea one.",
-   "caption": "Fifteen minutes gone, fifteen to come. Bayern Munich one, Chelsea one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l253",
-   "voice": "second",
-   "start": 1362.64,
-   "end": 1365.27,
-   "text": "Cole plays with his head. It saves his legs.",
-   "caption": "Cole plays with his head. It saves his legs.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l254",
-   "voice": "main",
-   "start": 1367.91,
-   "end": 1370.82,
-   "text": "Kroos finds a pocket of grass and stands in it.",
-   "caption": "Kroos finds a pocket of grass and stands in it.",
+   "start": 879.67,
+   "end": 881.84,
+   "text": "Contento nudges it back to safety.",
+   "caption": "Contento nudges it back to safety.",
    "basis": "simulated",
    "skill": "pass_short",
-   "player": "Kroos",
+   "player": "Contento",
    "team": "BAY"
   },
   {
-   "id": "l255",
-   "voice": "main",
-   "start": 1371.12,
-   "end": 1374.2,
-   "text": "Gomez has David Luiz backing off, and backing off.",
-   "caption": "Gomez has David Luiz backing off, and backing off.",
-   "basis": "simulated",
-   "skill": "jockey",
-   "player": "David Luiz",
-   "team": "CHE"
-  },
-  {
-   "id": "l256",
-   "voice": "main",
-   "start": 1374.5,
-   "end": 1377.64,
-   "text": "Straight to Lampard. He could not believe his luck.",
-   "caption": "Straight to Lampard. He could not believe his luck.",
-   "basis": "simulated",
-   "skill": "pass_short"
-  },
-  {
-   "id": "l257",
+   "id": "l169",
    "voice": "second",
-   "start": 1379.21,
-   "end": 1381.15,
-   "text": "Lampard has hardly wasted a ball.",
-   "caption": "Lampard has hardly wasted a ball.",
+   "start": 882.14,
+   "end": 885.79,
+   "text": "Drogba keeps drifting inside. That leaves the whole wing open.",
+   "caption": "Drogba keeps drifting inside. That leaves the whole wing open.",
    "basis": "opinion"
   },
   {
-   "id": "l258",
+   "id": "l170",
+   "voice": "second",
+   "start": 888.4,
+   "end": 892.51,
+   "text": "Bayern Munich go left, right, left, like a man looking for his keys.",
+   "caption": "Bayern Munich go left, right, left, like a man looking for his keys.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l171",
+   "voice": "second",
+   "start": 895.31,
+   "end": 899.37,
+   "text": "Robben and Ribery are too close together. One man can mark them both.",
+   "caption": "Robben and Ribery are too close together. One man can mark them both.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l172",
    "voice": "main",
-   "start": 1384.88,
-   "end": 1389.09,
-   "text": "Lahm finds Olic, he is through on the left, he can shoot, he can pass!",
-   "caption": "Lahm finds Olic, he is through on the left, he can shoot, he can pass!",
+   "start": 900.55,
+   "end": 907.1,
+   "text": "Bertrand is doing well, you know. He stays in front of Cole, he follows his man, and he does the simple things.",
+   "caption": "Bertrand is doing well, you know. He stays in front of Cole, he follows his man, and he does the simple things.",
    "basis": "sourced"
   },
   {
-   "id": "l259",
+   "id": "l173",
+   "voice": "second",
+   "start": 910.09,
+   "end": 914.32,
+   "text": "Schweinsteiger takes the ball in places where other people throw it away.",
+   "caption": "Schweinsteiger takes the ball in places where other people throw it away.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l174",
    "voice": "main",
-   "start": 1389.44,
-   "end": 1394.51,
-   "text": "He plays it across the goal, and Van Buyten is half a second late! Nobody touches it!",
-   "caption": "He plays it across the goal, and Van Buyten is half a second late! Nobody touches it!",
+   "start": 917.75,
+   "end": 920.2,
+   "text": "Kroos has space at the edge of the box!",
+   "caption": "Kroos has space at the edge of the box!",
    "basis": "sourced"
   },
   {
-   "id": "l260",
-   "voice": "second",
-   "start": 1394.86,
-   "end": 1400.57,
-   "text": "Neither one nor the other. He asked himself a question, and the ball did not wait for the answer.",
-   "caption": "Neither one nor the other. He asked himself a question, and the ball did not wait for the answer.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l261",
-   "voice": "second",
-   "start": 1404.44,
-   "end": 1407.64,
-   "text": "Lampard has been the quickest thinker out there so far.",
-   "caption": "Lampard has been the quickest thinker out there so far.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l262",
+   "id": "l175",
    "voice": "main",
-   "start": 1409.44,
-   "end": 1415.48,
-   "text": "Jupp Heynckes has won this cup as a coach before. That was with Real Madrid, in nineteen ninety-eight.",
-   "caption": "Jupp Heynckes has won this cup as a coach before. That was with Real Madrid, in nineteen ninety-eight.",
+   "start": 920.55,
+   "end": 923.18,
+   "text": "And there is Cole again! He is everywhere!",
+   "caption": "And there is Cole again! He is everywhere!",
    "basis": "sourced"
   },
   {
-   "id": "l263",
-   "voice": "second",
-   "start": 1418.71,
-   "end": 1423.74,
-   "text": "Look at Lampard before he gets it. Two looks over his shoulder. That is half the job.",
-   "caption": "Look at Lampard before he gets it. Two looks over his shoulder. That is half the job.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l264",
-   "voice": "second",
-   "start": 1425.09,
-   "end": 1429.49,
-   "text": "Kroos wins it, gives it, and goes to win it again. That is his whole job.",
-   "caption": "Kroos wins it, gives it, and goes to win it again. That is his whole job.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l265",
-   "voice": "second",
-   "start": 1430.92,
-   "end": 1436.4,
-   "text": "You learn a lot about a player when he does not have the ball. Look at Schweinsteiger working.",
-   "caption": "You learn a lot about a player when he does not have the ball. Look at Schweinsteiger working.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l266",
+   "id": "l176",
    "voice": "main",
-   "start": 1436.7,
-   "end": 1439.56,
-   "text": "Cech goes long this time, looking for Malouda.",
-   "caption": "Cech goes long this time, looking for Malouda.",
-   "basis": "simulated",
-   "skill": "gk_punt",
-   "player": "Cech",
-   "team": "CHE"
-  },
-  {
-   "id": "l267",
-   "voice": "main",
-   "start": 1439.86,
-   "end": 1444.18,
-   "text": "Malouda goes looking for contact and finds only Tymoshchuk and the turf.",
-   "caption": "Malouda goes looking for contact and finds only Tymoshchuk and the turf.",
-   "basis": "simulated",
-   "skill": "pass_short",
-   "player": "Malouda",
-   "team": "CHE"
-  },
-  {
-   "id": "l268",
-   "voice": "main",
-   "start": 1446.75,
-   "end": 1449.09,
-   "text": "Robben, one more time, with the left!",
-   "caption": "Robben, one more time, with the left!",
+   "start": 930.85,
+   "end": 933.82,
+   "text": "A change for Chelsea. Malouda replaces Bertrand.",
+   "caption": "A change for Chelsea. Malouda replaces Bertrand.",
    "basis": "sourced"
   },
   {
-   "id": "l269",
+   "id": "l177",
+   "voice": "second",
+   "start": 936.74,
+   "end": 940.57,
+   "text": "Chelsea have to throw bodies forward. What have they got to lose?",
+   "caption": "Chelsea have to throw bodies forward. What have they got to lose?",
+   "basis": "opinion"
+  },
+  {
+   "id": "l178",
+   "voice": "second",
+   "start": 943.5,
+   "end": 947.44,
+   "text": "Neuer has kept them out up to now. He will be counting the minutes.",
+   "caption": "Neuer has kept them out up to now. He will be counting the minutes.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l179",
    "voice": "main",
-   "start": 1449.44,
-   "end": 1452.24,
-   "text": "Wide. You can see that his legs are finished.",
-   "caption": "Wide. You can see that his legs are finished.",
+   "start": 950.55,
+   "end": 954.54,
+   "text": "Bayern have had more than thirty shots now. Chelsea have had four.",
+   "caption": "Bayern have had more than thirty shots now. Chelsea have had four.",
    "basis": "sourced"
   },
   {
-   "id": "l270",
+   "id": "l180",
    "voice": "second",
-   "start": 1455.89,
-   "end": 1460.69,
-   "text": "David Luiz has Robben in his pocket for the moment. Pockets have holes, mind you.",
-   "caption": "David Luiz has Robben in his pocket for the moment. Pockets have holes, mind you.",
+   "start": 958.85,
+   "end": 962.73,
+   "text": "Bayern Munich will keep it in the corner all night if you let them.",
+   "caption": "Bayern Munich will keep it in the corner all night if you let them.",
    "basis": "opinion"
   },
   {
-   "id": "l271",
-   "voice": "main",
-   "start": 1460.99,
-   "end": 1464.12,
-   "text": "Neuer comes to the edge of his area and gathers it.",
-   "caption": "Neuer comes to the edge of his area and gathers it.",
-   "basis": "simulated",
-   "skill": "gk_catch_low",
-   "player": "Neuer",
-   "team": "BAY"
-  },
-  {
-   "id": "l272",
-   "voice": "main",
-   "start": 1464.42,
-   "end": 1468.18,
-   "text": "David Luiz clears it into the stand. Nobody in his team minds.",
-   "caption": "David Luiz clears it into the stand. Nobody in his team minds.",
-   "basis": "simulated",
-   "skill": "clearance",
-   "player": "David Luiz",
-   "team": "CHE"
-  },
-  {
-   "id": "l273",
+   "id": "l181",
    "voice": "second",
-   "start": 1469.44,
-   "end": 1474.64,
-   "text": "Nobody wants it to be decided like this, they always say. And then everybody goes there.",
-   "caption": "Nobody wants it to be decided like this, they always say. And then everybody goes there.",
+   "start": 964.45,
+   "end": 968.45,
+   "text": "Bayern Munich are dropping deeper and deeper. That is always a risk.",
+   "caption": "Bayern Munich are dropping deeper and deeper. That is always a risk.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l182",
+   "voice": "second",
+   "start": 970.55,
+   "end": 973.53,
+   "text": "They should give Chelsea's back four a helmet each.",
+   "caption": "They should give Chelsea's back four a helmet each.",
    "basis": "sourced"
   },
   {
-   "id": "l274",
-   "voice": "second",
-   "start": 1478.94,
-   "end": 1483.11,
-   "text": "Kroos covers for everybody. When one man steps out, he fills the hole.",
-   "caption": "Kroos covers for everybody. When one man steps out, he fills the hole.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l275",
-   "voice": "second",
-   "start": 1484.49,
-   "end": 1488.08,
-   "text": "Proenca has the best view in the ground, and the hardest job.",
-   "caption": "Proenca has the best view in the ground, and the hardest job.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l276",
+   "id": "l183",
    "voice": "main",
-   "start": 1488.38,
-   "end": 1492.26,
-   "text": "Mikel takes it on the half turn, and he is facing the right way.",
-   "caption": "Mikel takes it on the half turn, and he is facing the right way.",
+   "start": 976.62,
+   "end": 981.06,
+   "text": "Schweinsteiger and Mikel, shoulder to shoulder, and Schweinsteiger has it.",
+   "caption": "Schweinsteiger and Mikel, shoulder to shoulder, and Schweinsteiger has it.",
    "basis": "simulated",
-   "skill": "half_turn",
+   "skill": "shield",
    "player": "Mikel",
    "team": "CHE"
   },
   {
-   "id": "l277",
+   "id": "l184",
    "voice": "main",
-   "start": 1492.56,
-   "end": 1495.36,
+   "start": 981.36,
+   "end": 983.64,
+   "text": "Cahill slides in and takes it clean.",
+   "caption": "Cahill slides in and takes it clean.",
+   "basis": "simulated",
+   "skill": "slide_tackle",
+   "player": "Cahill",
+   "team": "CHE"
+  },
+  {
+   "id": "l185",
+   "voice": "second",
+   "start": 983.94,
+   "end": 987.14,
+   "text": "Neuer has a good voice. You can hear him from up here.",
+   "caption": "Neuer has a good voice. You can hear him from up here.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l186",
+   "voice": "main",
+   "start": 987.75,
+   "end": 990.2,
+   "text": "Muller, in the box, with time to think!",
+   "caption": "Muller, in the box, with time to think!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l187",
+   "voice": "main",
+   "start": 990.55,
+   "end": 994.49,
+   "text": "He drags it wide! He had time to think, and that was the trouble!",
+   "caption": "He drags it wide! He had time to think, and that was the trouble!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l188",
+   "voice": "second",
+   "start": 994.84,
+   "end": 999.18,
+   "text": "You can hear the whole stadium breathe in, and then you can hear it swear.",
+   "caption": "You can hear the whole stadium breathe in, and then you can hear it swear.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l189",
+   "voice": "second",
+   "start": 1003.41,
+   "end": 1006.09,
+   "text": "Get it into Kalou, and get people around him.",
+   "caption": "Get it into Kalou, and get people around him.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l190",
+   "voice": "main",
+   "start": 1010.85,
+   "end": 1013.93,
+   "text": "Cole is booked. That is a yellow card for Chelsea.",
+   "caption": "Cole is booked. That is a yellow card for Chelsea.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l191",
+   "voice": "main",
+   "start": 1017.39,
+   "end": 1020.13,
+   "text": "Cole, number three, on the ball for Chelsea.",
+   "caption": "Cole, number three, on the ball for Chelsea.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l192",
+   "voice": "main",
+   "start": 1020.43,
+   "end": 1023.23,
    "text": "Kroos throws a leg at it, and that is enough.",
    "caption": "Kroos throws a leg at it, and that is enough.",
    "basis": "simulated",
@@ -3445,163 +2656,941 @@
    "team": "BAY"
   },
   {
-   "id": "l278",
+   "id": "l193",
+   "voice": "second",
+   "start": 1023.53,
+   "end": 1027.7,
+   "text": "The Bayern Munich fans are looking at their watches more than the pitch.",
+   "caption": "The Bayern Munich fans are looking at their watches more than the pitch.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l194",
+   "voice": "second",
+   "start": 1029.46,
+   "end": 1032.94,
+   "text": "Every pass sideways is a few more seconds for Bayern Munich.",
+   "caption": "Every pass sideways is a few more seconds for Bayern Munich.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l195",
    "voice": "main",
-   "start": 1496.81,
-   "end": 1499.09,
+   "start": 1035.53,
+   "end": 1040.2,
+   "text": "Kroos swings it in from the left, it goes over everybody, and Muller is there!",
+   "caption": "Kroos swings it in from the left, it goes over everybody, and Muller is there!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l196",
+   "voice": "main",
+   "start": 1040.95,
+   "end": 1046.87,
+   "text": "It is in! It bounces down, it comes up, off the bar and in! One nil to Bayern! Eighty-three minutes!",
+   "caption": "It is in! It bounces down, it comes up, off the bar and in! One nil to Bayern! Eighty-three minutes!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l197",
+   "voice": "second",
+   "start": 1047.22,
+   "end": 1052.99,
+   "text": "At last! He headed it at the grass, and the grass did the rest! It went up past Cech like a frog!",
+   "caption": "At last! He headed it at the grass, and the grass did the rest! It went up past Cech like a frog!",
+   "basis": "opinion"
+  },
+  {
+   "id": "l198",
+   "voice": "main",
+   "start": 1053.34,
+   "end": 1058.52,
+   "text": "Muller, number twenty-five, in the eighty-third minute. Bayern Munich one, Chelsea nil.",
+   "caption": "Muller, number twenty-five, in the eighty-third minute. Bayern Munich one, Chelsea nil.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l199",
+   "voice": "second",
+   "start": 1058.87,
+   "end": 1069.33,
+   "text": "Look at the direction. He heads it down, hard, a metre in front of the keeper. It comes up again too fast for any hand. Every youth coach teaches that, and nobody ever does it.",
+   "caption": "Look at the direction. He heads it down, hard, a metre in front of the keeper. It comes up again too fast for any hand. Every youth coach teaches that, and nobody ever does it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l200",
+   "voice": "main",
+   "start": 1070.77,
+   "end": 1074.59,
+   "text": "The board goes up for Chelsea. On comes Torres. Off goes Kalou.",
+   "caption": "The board goes up for Chelsea. On comes Torres. Off goes Kalou.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l201",
+   "voice": "second",
+   "start": 1075.97,
+   "end": 1083.0,
+   "text": "The whole city is outside tonight, in front of big screens. If you want to steal a bicycle in Munich, this is the hour.",
+   "caption": "The whole city is outside tonight, in front of big screens. If you want to steal a bicycle in Munich, this is the hour.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l202",
+   "voice": "main",
+   "start": 1084.65,
+   "end": 1087.33,
+   "text": "Yellow, for David Luiz. He shakes his head.",
+   "caption": "Yellow, for David Luiz. He shakes his head.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l203",
+   "voice": "main",
+   "start": 1091.0,
+   "end": 1095.11,
+   "text": "The board goes up for Bayern Munich. Van Buyten comes on for Muller.",
+   "caption": "The board goes up for Bayern Munich. Van Buyten comes on for Muller.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l204",
+   "voice": "main",
+   "start": 1099.45,
+   "end": 1105.2,
+   "text": "A corner to Chelsea. It is their first one tonight. Bayern have had more than ten. Mata takes it.",
+   "caption": "A corner to Chelsea. It is their first one tonight. Bayern have had more than ten. Mata takes it.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l205",
+   "voice": "main",
+   "start": 1105.95,
+   "end": 1110.11,
+   "text": "Drogba! Drogba! In at the near post! One each! With two minutes left!",
+   "caption": "Drogba! Drogba! In at the near post! One each! With two minutes left!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l206",
+   "voice": "second",
+   "start": 1110.46,
+   "end": 1114.0,
+   "text": "One corner! They had one corner! That man lives for finals!",
+   "caption": "One corner! They had one corner! That man lives for finals!",
+   "basis": "opinion"
+  },
+  {
+   "id": "l207",
+   "voice": "main",
+   "start": 1114.35,
+   "end": 1118.4,
+   "text": "Drogba, number eleven, in the eighty-eighth minute. It is one each.",
+   "caption": "Drogba, number eleven, in the eighty-eighth minute. It is one each.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l208",
+   "voice": "second",
+   "start": 1118.75,
+   "end": 1127.26,
+   "text": "He starts behind his man, and he gets there first. The neck does all the work. Neuer is standing close to it, and it makes no difference at all.",
+   "caption": "He starts behind his man, and he gets there first. The neck does all the work. Neuer is standing close to it, and it makes no difference at all.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l209",
+   "voice": "second",
+   "start": 1131.26,
+   "end": 1135.77,
+   "text": "Proenca has been busy with his pocket. Everybody knows where the line is now.",
+   "caption": "Proenca has been busy with his pocket. Everybody knows where the line is now.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l210",
+   "voice": "second",
+   "start": 1137.88,
+   "end": 1140.85,
+   "text": "David Luiz plays with his head. It saves his legs.",
+   "caption": "David Luiz plays with his head. It saves his legs.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l211",
+   "voice": "main",
+   "start": 1141.15,
+   "end": 1143.61,
+   "text": "Kroos picks it up in the centre circle.",
+   "caption": "Kroos picks it up in the centre circle.",
+   "basis": "simulated",
+   "skill": "first_touch",
+   "player": "Kroos",
+   "team": "BAY"
+  },
+  {
+   "id": "l212",
+   "voice": "main",
+   "start": 1143.91,
+   "end": 1145.97,
+   "text": "And Mikel tracks back to win it.",
+   "caption": "And Mikel tracks back to win it.",
+   "basis": "simulated",
+   "skill": "standing_tackle",
+   "player": "Mikel",
+   "team": "CHE"
+  },
+  {
+   "id": "l213",
+   "voice": "main",
+   "start": 1150.85,
+   "end": 1155.18,
+   "text": "The whistle goes. Ninety minutes are up. Bayern Munich one, Chelsea one.",
+   "caption": "The whistle goes. Ninety minutes are up. Bayern Munich one, Chelsea one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l214",
+   "voice": "main",
+   "start": 1155.53,
+   "end": 1159.52,
+   "text": "One goal each, after eighty-eight minutes of siege and one corner.",
+   "caption": "One goal each, after eighty-eight minutes of siege and one corner.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l215",
+   "voice": "second",
+   "start": 1159.87,
+   "end": 1164.5,
+   "text": "The people behind that goal have come to a home match, and now it is a lottery.",
+   "caption": "The people behind that goal have come to a home match, and now it is a lottery.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l216",
+   "voice": "second",
+   "start": 1168.18,
+   "end": 1172.07,
+   "text": "Chelsea are sending everybody forward. It leaves Cech very lonely.",
+   "caption": "Chelsea are sending everybody forward. It leaves Cech very lonely.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l217",
+   "voice": "main",
+   "start": 1174.1,
+   "end": 1177.46,
+   "text": "Kroos dwells on it a second too long. Lampard does not.",
+   "caption": "Kroos dwells on it a second too long. Lampard does not.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l218",
+   "voice": "main",
+   "start": 1177.76,
+   "end": 1181.64,
+   "text": "It is swept up by Tymoshchuk, and Bayern Munich can start again.",
+   "caption": "It is swept up by Tymoshchuk, and Bayern Munich can start again.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l219",
+   "voice": "second",
+   "start": 1181.94,
+   "end": 1184.45,
+   "text": "Cole is playing as a forward now. Why not?",
+   "caption": "Cole is playing as a forward now. Why not?",
+   "basis": "opinion"
+  },
+  {
+   "id": "l220",
+   "voice": "second",
+   "start": 1186.82,
+   "end": 1189.68,
+   "text": "Chelsea have stopped passing and started praying.",
+   "caption": "Chelsea have stopped passing and started praying.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l221",
+   "voice": "second",
+   "start": 1192.47,
+   "end": 1197.39,
+   "text": "Every time Ribery gets it, Bosingwa takes one step back. That is one step too many.",
+   "caption": "Every time Ribery gets it, Bosingwa takes one step back. That is one step too many.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l222",
+   "voice": "main",
+   "start": 1200.05,
+   "end": 1205.8,
+   "text": "Ribery goes into the box, and Drogba is chasing him! Drogba is a striker, what is he doing there?",
+   "caption": "Ribery goes into the box, and Drogba is chasing him! Drogba is a striker, what is he doing there?",
+   "basis": "sourced"
+  },
+  {
+   "id": "l223",
+   "voice": "main",
+   "start": 1206.55,
+   "end": 1210.31,
+   "text": "He has clipped him! Penalty to Bayern! Drogba brings him down!",
+   "caption": "He has clipped him! Penalty to Bayern! Drogba brings him down!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l224",
+   "voice": "second",
+   "start": 1210.66,
+   "end": 1214.55,
+   "text": "First he saves them, then he sinks them! In the same ten minutes!",
+   "caption": "First he saves them, then he sinks them! In the same ten minutes!",
+   "basis": "opinion"
+  },
+  {
+   "id": "l225",
+   "voice": "main",
+   "start": 1226.55,
+   "end": 1229.12,
+   "text": "Drogba goes into the book. A yellow card.",
+   "caption": "Drogba goes into the book. A yellow card.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l226",
+   "voice": "main",
+   "start": 1241.3,
+   "end": 1245.8,
+   "text": "Robben against Cech. They were team mates once. Robben, with his left foot!",
+   "caption": "Robben against Cech. They were team mates once. Robben, with his left foot!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l227",
+   "voice": "main",
+   "start": 1246.55,
+   "end": 1250.03,
+   "text": "Saved! Cech goes the right way! He has it under his body!",
+   "caption": "Saved! Cech goes the right way! He has it under his body!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l228",
+   "voice": "second",
+   "start": 1250.38,
+   "end": 1254.32,
+   "text": "Low, not far enough into the corner, and Cech never lets go of it!",
+   "caption": "Low, not far enough into the corner, and Cech never lets go of it!",
+   "basis": "opinion"
+  },
+  {
+   "id": "l229",
+   "voice": "main",
+   "start": 1257.06,
+   "end": 1261.51,
+   "text": "Van Buyten is moving across the line, left to right, waiting for the pass.",
+   "caption": "Van Buyten is moving across the line, left to right, waiting for the pass.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l230",
+   "voice": "main",
+   "start": 1261.81,
+   "end": 1265.0,
+   "text": "Lampard sticks out a boot, and the move is finished.",
+   "caption": "Lampard sticks out a boot, and the move is finished.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l231",
+   "voice": "second",
+   "start": 1265.3,
+   "end": 1269.64,
+   "text": "You want Van Buyten running at people, not standing with his back to goal.",
+   "caption": "You want Van Buyten running at people, not standing with his back to goal.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l232",
+   "voice": "main",
+   "start": 1276.45,
+   "end": 1280.16,
+   "text": "Fresh legs for Bayern Munich. On comes Olic. Off goes Ribery.",
+   "caption": "Fresh legs for Bayern Munich. On comes Olic. Off goes Ribery.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l233",
+   "voice": "main",
+   "start": 1282.15,
+   "end": 1285.8,
+   "text": "Van Buyten has come all the way up from the back, he shoots!",
+   "caption": "Van Buyten has come all the way up from the back, he shoots!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l234",
+   "voice": "main",
+   "start": 1286.15,
+   "end": 1290.42,
+   "text": "And it is blocked again. Red shirts shooting, blue shirts falling over.",
+   "caption": "And it is blocked again. Red shirts shooting, blue shirts falling over.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l235",
+   "voice": "second",
+   "start": 1293.93,
+   "end": 1297.58,
+   "text": "They are not leaving Drogba alone again. Two men, every time.",
+   "caption": "They are not leaving Drogba alone again. Two men, every time.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l236",
+   "voice": "second",
+   "start": 1299.87,
+   "end": 1304.27,
+   "text": "Tymoshchuk has his sleeves up. Nothing is going past him if he can help it.",
+   "caption": "Tymoshchuk has his sleeves up. Nothing is going past him if he can help it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l237",
+   "voice": "second",
+   "start": 1306.15,
+   "end": 1311.24,
+   "text": "A proper throw-in needs both hands, from behind the head, and both feet on the ground.",
+   "caption": "A proper throw-in needs both hands, from behind the head, and both feet on the ground.",
+   "basis": "sourced",
+   "law": "throw_in"
+  },
+  {
+   "id": "l238",
+   "voice": "main",
+   "start": 1314.75,
+   "end": 1317.72,
+   "text": "Lampard takes it from Bosingwa, and off they go.",
+   "caption": "Lampard takes it from Bosingwa, and off they go.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l239",
+   "voice": "main",
+   "start": 1318.02,
+   "end": 1320.76,
+   "text": "Smothered. Kroos and Lahm, one on each side.",
+   "caption": "Smothered. Kroos and Lahm, one on each side.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l240",
+   "voice": "second",
+   "start": 1321.06,
+   "end": 1324.94,
+   "text": "Chelsea are chasing it, and when you chase, you leave doors open.",
+   "caption": "Chelsea are chasing it, and when you chase, you leave doors open.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l241",
+   "voice": "second",
+   "start": 1327.51,
+   "end": 1332.03,
+   "text": "Bayern Munich are waiting for the perfect chance. There is no perfect chance.",
+   "caption": "Bayern Munich are waiting for the perfect chance. There is no perfect chance.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l242",
+   "voice": "main",
+   "start": 1336.15,
+   "end": 1341.16,
+   "text": "It is the first time tonight that Bayern look tired. They have done all the running.",
+   "caption": "It is the first time tonight that Bayern look tired. They have done all the running.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l243",
+   "voice": "second",
+   "start": 1344.81,
+   "end": 1348.01,
+   "text": "Olic likes it to his feet. Give it to him to his feet.",
+   "caption": "Olic likes it to his feet. Give it to him to his feet.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l244",
+   "voice": "second",
+   "start": 1349.58,
+   "end": 1353.52,
+   "text": "Gomez is not getting much service. He may have to come and find it.",
+   "caption": "Gomez is not getting much service. He may have to come and find it.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l245",
+   "voice": "main",
+   "start": 1356.45,
+   "end": 1361.23,
+   "text": "They change ends. A drink, a word, and on we go. Bayern Munich one, Chelsea one.",
+   "caption": "They change ends. A drink, a word, and on we go. Bayern Munich one, Chelsea one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l246",
+   "voice": "second",
+   "start": 1364.2,
+   "end": 1368.37,
+   "text": "I like how Kroos always knows where he is going before the ball arrives.",
+   "caption": "I like how Kroos always knows where he is going before the ball arrives.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l247",
+   "voice": "second",
+   "start": 1370.99,
+   "end": 1374.99,
+   "text": "You do not envy Proenca. Every decision, half the ground disagrees.",
+   "caption": "You do not envy Proenca. Every decision, half the ground disagrees.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l248",
+   "voice": "second",
+   "start": 1376.84,
+   "end": 1381.82,
+   "text": "You learn a lot about a player when he does not have the ball. Look at Mikel working.",
+   "caption": "You learn a lot about a player when he does not have the ball. Look at Mikel working.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l249",
+   "voice": "main",
+   "start": 1387.32,
+   "end": 1391.53,
+   "text": "Lahm finds Olic, he is through on the left, he can shoot, he can pass!",
+   "caption": "Lahm finds Olic, he is through on the left, he can shoot, he can pass!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l250",
+   "voice": "main",
+   "start": 1391.88,
+   "end": 1396.95,
+   "text": "He plays it across the goal, and Van Buyten is half a second late! Nobody touches it!",
+   "caption": "He plays it across the goal, and Van Buyten is half a second late! Nobody touches it!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l251",
+   "voice": "second",
+   "start": 1397.3,
+   "end": 1403.02,
+   "text": "Neither one nor the other. He asked himself a question, and the ball did not wait for the answer.",
+   "caption": "Neither one nor the other. He asked himself a question, and the ball did not wait for the answer.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l252",
+   "voice": "second",
+   "start": 1406.08,
+   "end": 1410.59,
+   "text": "They talk about forwards all week. It is the Chelsea midfield doing the work.",
+   "caption": "They talk about forwards all week. It is the Chelsea midfield doing the work.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l253",
+   "voice": "main",
+   "start": 1411.88,
+   "end": 1417.92,
+   "text": "Jupp Heynckes has won this cup as a coach before. That was with Real Madrid, in nineteen ninety-eight.",
+   "caption": "Jupp Heynckes has won this cup as a coach before. That was with Real Madrid, in nineteen ninety-eight.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l254",
+   "voice": "second",
+   "start": 1421.3,
+   "end": 1424.21,
+   "text": "If you let Kroos turn, you are running backwards.",
+   "caption": "If you let Kroos turn, you are running backwards.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l255",
+   "voice": "main",
+   "start": 1424.51,
+   "end": 1428.16,
+   "text": "It is with Schweinsteiger, wide on the right, near the line.",
+   "caption": "It is with Schweinsteiger, wide on the right, near the line.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l256",
+   "voice": "main",
+   "start": 1428.46,
+   "end": 1432.33,
+   "text": "Bosingwa waits for Olic to show him the ball, and then takes it.",
+   "caption": "Bosingwa waits for Olic to show him the ball, and then takes it.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Bosingwa",
+   "team": "CHE"
+  },
+  {
+   "id": "l257",
+   "voice": "main",
+   "start": 1434.11,
+   "end": 1437.02,
+   "text": "David Luiz takes a touch and has a look around.",
+   "caption": "David Luiz takes a touch and has a look around.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l258",
+   "voice": "main",
+   "start": 1437.32,
+   "end": 1440.4,
+   "text": "A lovely touch from Drogba, and he is facing goal.",
+   "caption": "A lovely touch from Drogba, and he is facing goal.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l259",
+   "voice": "main",
+   "start": 1440.7,
+   "end": 1443.73,
+   "text": "Mata looks up, and there is nobody in the middle.",
+   "caption": "Mata looks up, and there is nobody in the middle.",
+   "basis": "simulated",
+   "skill": "scan",
+   "player": "Mata",
+   "team": "CHE"
+  },
+  {
+   "id": "l260",
+   "voice": "main",
+   "start": 1449.19,
+   "end": 1451.53,
+   "text": "Robben, one more time, with the left!",
+   "caption": "Robben, one more time, with the left!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l261",
+   "voice": "main",
+   "start": 1451.88,
+   "end": 1454.68,
+   "text": "Wide. You can see that his legs are finished.",
+   "caption": "Wide. You can see that his legs are finished.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l262",
+   "voice": "second",
+   "start": 1456.87,
+   "end": 1461.04,
+   "text": "There, see that? Mikel lets him have the ball and takes away the pass.",
+   "caption": "There, see that? Mikel lets him have the ball and takes away the pass.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l263",
+   "voice": "main",
+   "start": 1461.34,
+   "end": 1463.74,
+   "text": "Kroos, and he waves everybody forward.",
+   "caption": "Kroos, and he waves everybody forward.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l264",
+   "voice": "main",
+   "start": 1464.04,
+   "end": 1466.89,
+   "text": "He waits too long, and Cahill closes the door.",
+   "caption": "He waits too long, and Cahill closes the door.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l265",
+   "voice": "second",
+   "start": 1471.88,
+   "end": 1477.08,
+   "text": "Nobody wants it to be decided like this, they always say. And then everybody goes there.",
+   "caption": "Nobody wants it to be decided like this, they always say. And then everybody goes there.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l266",
+   "voice": "second",
+   "start": 1479.62,
+   "end": 1483.39,
+   "text": "Malouda needs an early ball. When he waits, they all come back.",
+   "caption": "Malouda needs an early ball. When he waits, they all come back.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l267",
+   "voice": "main",
+   "start": 1483.69,
+   "end": 1487.62,
+   "text": "Lampard puts his foot on the ball. Everybody else takes a breath.",
+   "caption": "Lampard puts his foot on the ball. Everybody else takes a breath.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l268",
+   "voice": "main",
+   "start": 1487.92,
+   "end": 1491.0,
+   "text": "Kroos holds his ground, and Lampard runs into him.",
+   "caption": "Kroos holds his ground, and Lampard runs into him.",
+   "basis": "simulated"
+  },
+  {
+   "id": "l269",
+   "voice": "second",
+   "start": 1493.06,
+   "end": 1497.52,
+   "text": "Mikel is walking a thin line there. One bad step and Schweinsteiger is gone.",
+   "caption": "Mikel is walking a thin line there. One bad step and Schweinsteiger is gone.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l270",
+   "voice": "main",
+   "start": 1499.25,
+   "end": 1501.53,
    "text": "Tymoshchuk now, from a long way out!",
    "caption": "Tymoshchuk now, from a long way out!",
    "basis": "sourced"
   },
   {
-   "id": "l279",
+   "id": "l271",
    "voice": "main",
-   "start": 1499.44,
-   "end": 1503.89,
+   "start": 1501.88,
+   "end": 1506.33,
    "text": "Over. When your centre-back shoots from there, it has been a long evening.",
    "caption": "Over. When your centre-back shoots from there, it has been a long evening.",
    "basis": "sourced"
   },
   {
-   "id": "l280",
+   "id": "l272",
    "voice": "main",
-   "start": 1509.64,
-   "end": 1511.87,
+   "start": 1512.08,
+   "end": 1514.31,
    "text": "Yellow card for Torres, of Chelsea.",
    "caption": "Yellow card for Torres, of Chelsea.",
    "basis": "sourced"
   },
   {
-   "id": "l281",
+   "id": "l273",
    "voice": "main",
-   "start": 1520.24,
-   "end": 1526.73,
+   "start": 1522.68,
+   "end": 1529.17,
    "text": "One hundred and twenty minutes, and nothing to separate them. Bayern Munich one, Chelsea one. It is penalties.",
    "caption": "One hundred and twenty minutes, and nothing to separate them. Bayern Munich one, Chelsea one. It is penalties.",
    "basis": "sourced"
   },
   {
-   "id": "l282",
+   "id": "l274",
    "voice": "second",
-   "start": 1527.08,
-   "end": 1531.31,
-   "text": "Everybody says it is a lottery. Then why do the calm ones always win it?",
-   "caption": "Everybody says it is a lottery. Then why do the calm ones always win it?",
+   "start": 1529.52,
+   "end": 1533.75,
+   "text": "You train for this all your life, and nothing you train feels like this.",
+   "caption": "You train for this all your life, and nothing you train feels like this.",
    "basis": "opinion"
   },
   {
-   "id": "l283",
+   "id": "l275",
    "voice": "main",
-   "start": 1532.46,
-   "end": 1535.2,
+   "start": 1534.9,
+   "end": 1537.64,
    "text": "Bayern Munich first. Lahm has the first one.",
    "caption": "Bayern Munich first. Lahm has the first one.",
    "basis": "sourced"
   },
   {
-   "id": "l284",
+   "id": "l276",
    "voice": "main",
-   "start": 1536.8,
-   "end": 1538.29,
-   "text": "He makes it look easy!",
-   "caption": "He makes it look easy!",
+   "start": 1539.24,
+   "end": 1540.11,
+   "text": "In it goes!",
+   "caption": "In it goes!",
    "basis": "sourced"
   },
   {
-   "id": "l285",
+   "id": "l277",
    "voice": "second",
-   "start": 1538.64,
-   "end": 1542.35,
+   "start": 1540.46,
+   "end": 1544.17,
    "text": "Hard, and Cech had his fingers on it. Just not enough of them.",
    "caption": "Hard, and Cech had his fingers on it. Just not enough of them.",
    "basis": "opinion"
   },
   {
-   "id": "l286",
+   "id": "l278",
    "voice": "main",
-   "start": 1542.7,
-   "end": 1544.7,
+   "start": 1544.52,
+   "end": 1546.52,
    "text": "Bayern Munich one, Chelsea nil.",
    "caption": "Bayern Munich one, Chelsea nil.",
    "basis": "sourced"
   },
   {
-   "id": "l287",
+   "id": "l279",
    "voice": "main",
-   "start": 1545.85,
-   "end": 1547.23,
-   "text": "Chelsea. It is Mata.",
-   "caption": "Chelsea. It is Mata.",
+   "start": 1547.67,
+   "end": 1549.78,
+   "text": "Chelsea. Mata puts the ball down.",
+   "caption": "Chelsea. Mata puts the ball down.",
    "basis": "sourced"
   },
   {
-   "id": "l288",
+   "id": "l280",
    "voice": "main",
-   "start": 1548.83,
-   "end": 1550.32,
+   "start": 1551.38,
+   "end": 1552.87,
    "text": "Saved! Neuer saves it!",
    "caption": "Saved! Neuer saves it!",
    "basis": "sourced"
   },
   {
-   "id": "l289",
+   "id": "l281",
    "voice": "second",
-   "start": 1550.67,
-   "end": 1554.83,
+   "start": 1553.22,
+   "end": 1557.39,
    "text": "Neuer! He goes to his left and he pushes it away! Bayern are in front!",
    "caption": "Neuer! He goes to his left and he pushes it away! Bayern are in front!",
    "basis": "opinion"
   },
   {
-   "id": "l290",
+   "id": "l282",
    "voice": "main",
-   "start": 1555.18,
-   "end": 1557.19,
+   "start": 1557.74,
+   "end": 1559.74,
    "text": "Bayern Munich one, Chelsea nil.",
    "caption": "Bayern Munich one, Chelsea nil.",
    "basis": "sourced"
   },
   {
-   "id": "l291",
+   "id": "l283",
    "voice": "main",
-   "start": 1558.34,
-   "end": 1560.22,
-   "text": "Bayern Munich. Gomez is next.",
-   "caption": "Bayern Munich. Gomez is next.",
+   "start": 1560.89,
+   "end": 1563.97,
+   "text": "Bayern Munich. Here is Gomez, number thirty-three.",
+   "caption": "Bayern Munich. Here is Gomez, number thirty-three.",
    "basis": "sourced"
   },
   {
-   "id": "l292",
+   "id": "l284",
    "voice": "main",
-   "start": 1561.82,
-   "end": 1562.46,
+   "start": 1565.57,
+   "end": 1566.21,
    "text": "Scores!",
    "caption": "Scores!",
    "basis": "sourced"
   },
   {
-   "id": "l293",
+   "id": "l285",
    "voice": "main",
-   "start": 1562.81,
-   "end": 1564.81,
+   "start": 1566.56,
+   "end": 1568.56,
    "text": "Bayern Munich two, Chelsea nil.",
    "caption": "Bayern Munich two, Chelsea nil.",
    "basis": "sourced"
   },
   {
+   "id": "l286",
+   "voice": "main",
+   "start": 1569.71,
+   "end": 1572.96,
+   "text": "Chelsea. David Luiz is on his way. It is a long walk.",
+   "caption": "Chelsea. David Luiz is on his way. It is a long walk.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l287",
+   "voice": "main",
+   "start": 1574.56,
+   "end": 1576.39,
+   "text": "That is a very good penalty!",
+   "caption": "That is a very good penalty!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l288",
+   "voice": "second",
+   "start": 1576.74,
+   "end": 1582.23,
+   "text": "He takes a run-up from the next village, and he puts it in the top corner. Of course he does.",
+   "caption": "He takes a run-up from the next village, and he puts it in the top corner. Of course he does.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l289",
+   "voice": "main",
+   "start": 1582.58,
+   "end": 1584.58,
+   "text": "Bayern Munich two, Chelsea one.",
+   "caption": "Bayern Munich two, Chelsea one.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l290",
+   "voice": "main",
+   "start": 1585.73,
+   "end": 1588.92,
+   "text": "Bayern Munich. Now Neuer. You could hear a pin drop.",
+   "caption": "Bayern Munich. Now Neuer. You could hear a pin drop.",
+   "basis": "sourced"
+  },
+  {
+   "id": "l291",
+   "voice": "main",
+   "start": 1590.52,
+   "end": 1591.67,
+   "text": "He puts it away!",
+   "caption": "He puts it away!",
+   "basis": "sourced"
+  },
+  {
+   "id": "l292",
+   "voice": "second",
+   "start": 1592.02,
+   "end": 1598.53,
+   "text": "The goalkeeper! The goalkeeper takes one himself! And he hits it better than most of the strikers I have known.",
+   "caption": "The goalkeeper! The goalkeeper takes one himself! And he hits it better than most of the strikers I have known.",
+   "basis": "opinion"
+  },
+  {
+   "id": "l293",
+   "voice": "main",
+   "start": 1598.88,
+   "end": 1601.0,
+   "text": "Bayern Munich three, Chelsea one.",
+   "caption": "Bayern Munich three, Chelsea one.",
+   "basis": "sourced"
+  },
+  {
    "id": "l294",
    "voice": "main",
-   "start": 1565.96,
-   "end": 1568.53,
-   "text": "Chelsea. Here is David Luiz, number four.",
-   "caption": "Chelsea. Here is David Luiz, number four.",
+   "start": 1602.15,
+   "end": 1603.69,
+   "text": "Chelsea. It is Lampard.",
+   "caption": "Chelsea. It is Lampard.",
    "basis": "sourced"
   },
   {
    "id": "l295",
    "voice": "main",
-   "start": 1570.13,
-   "end": 1570.88,
+   "start": 1605.29,
+   "end": 1606.04,
    "text": "It is in!",
    "caption": "It is in!",
    "basis": "sourced"
@@ -3609,307 +3598,235 @@
   {
    "id": "l296",
    "voice": "second",
-   "start": 1571.23,
-   "end": 1576.72,
-   "text": "He takes a run-up from the next village, and he puts it in the top corner. Of course he does.",
-   "caption": "He takes a run-up from the next village, and he puts it in the top corner. Of course he does.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l297",
-   "voice": "main",
-   "start": 1577.07,
-   "end": 1579.07,
-   "text": "Bayern Munich two, Chelsea one.",
-   "caption": "Bayern Munich two, Chelsea one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l298",
-   "voice": "main",
-   "start": 1580.22,
-   "end": 1583.52,
-   "text": "Bayern Munich. Neuer is on his way. It is a long walk.",
-   "caption": "Bayern Munich. Neuer is on his way. It is a long walk.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l299",
-   "voice": "main",
-   "start": 1585.12,
-   "end": 1586.33,
-   "text": "Goal! No mistake!",
-   "caption": "Goal! No mistake!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l300",
-   "voice": "second",
-   "start": 1586.68,
-   "end": 1593.19,
-   "text": "The goalkeeper! The goalkeeper takes one himself! And he hits it better than most of the strikers I have known.",
-   "caption": "The goalkeeper! The goalkeeper takes one himself! And he hits it better than most of the strikers I have known.",
-   "basis": "opinion"
-  },
-  {
-   "id": "l301",
-   "voice": "main",
-   "start": 1593.54,
-   "end": 1595.66,
-   "text": "Bayern Munich three, Chelsea one.",
-   "caption": "Bayern Munich three, Chelsea one.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l302",
-   "voice": "main",
-   "start": 1596.81,
-   "end": 1598.52,
-   "text": "Chelsea. Up steps Lampard.",
-   "caption": "Chelsea. Up steps Lampard.",
-   "basis": "sourced"
-  },
-  {
-   "id": "l303",
-   "voice": "main",
-   "start": 1600.12,
-   "end": 1600.99,
-   "text": "In it goes!",
-   "caption": "In it goes!",
-   "basis": "sourced"
-  },
-  {
-   "id": "l304",
-   "voice": "second",
-   "start": 1601.34,
-   "end": 1603.74,
+   "start": 1606.39,
+   "end": 1608.79,
    "text": "He had to. You could see it in his face.",
    "caption": "He had to. You could see it in his face.",
    "basis": "opinion"
   },
   {
-   "id": "l305",
+   "id": "l297",
    "voice": "main",
-   "start": 1604.09,
-   "end": 1606.2,
+   "start": 1609.14,
+   "end": 1611.26,
    "text": "Bayern Munich three, Chelsea two.",
    "caption": "Bayern Munich three, Chelsea two.",
    "basis": "sourced"
   },
   {
-   "id": "l306",
+   "id": "l298",
    "voice": "main",
-   "start": 1607.35,
-   "end": 1611.62,
+   "start": 1612.41,
+   "end": 1616.68,
    "text": "Bayern Munich. Olic looks at the goalkeeper once, and then at the ball.",
    "caption": "Bayern Munich. Olic looks at the goalkeeper once, and then at the ball.",
    "basis": "sourced"
   },
   {
-   "id": "l307",
+   "id": "l299",
    "voice": "main",
-   "start": 1613.22,
-   "end": 1614.66,
+   "start": 1618.28,
+   "end": 1619.71,
    "text": "Saved! Cech saves it!",
    "caption": "Saved! Cech saves it!",
    "basis": "sourced"
   },
   {
-   "id": "l308",
+   "id": "l300",
    "voice": "second",
-   "start": 1615.01,
-   "end": 1618.72,
+   "start": 1620.06,
+   "end": 1623.77,
    "text": "Cech again! He has gone the right way every time! It is level!",
    "caption": "Cech again! He has gone the right way every time! It is level!",
    "basis": "opinion"
   },
   {
-   "id": "l309",
+   "id": "l301",
    "voice": "main",
-   "start": 1619.07,
-   "end": 1621.18,
+   "start": 1624.12,
+   "end": 1626.24,
    "text": "Bayern Munich three, Chelsea two.",
    "caption": "Bayern Munich three, Chelsea two.",
    "basis": "sourced"
   },
   {
-   "id": "l310",
+   "id": "l302",
    "voice": "main",
-   "start": 1622.33,
-   "end": 1624.16,
-   "text": "Chelsea. Number three, Cole.",
-   "caption": "Chelsea. Number three, Cole.",
+   "start": 1627.39,
+   "end": 1628.88,
+   "text": "Chelsea. Cole is next.",
+   "caption": "Chelsea. Cole is next.",
    "basis": "sourced"
   },
   {
-   "id": "l311",
+   "id": "l303",
    "voice": "main",
-   "start": 1625.76,
-   "end": 1626.86,
-   "text": "Yes! He scores!",
-   "caption": "Yes! He scores!",
+   "start": 1630.48,
+   "end": 1631.97,
+   "text": "He makes it look easy!",
+   "caption": "He makes it look easy!",
    "basis": "sourced"
   },
   {
-   "id": "l312",
+   "id": "l304",
    "voice": "main",
-   "start": 1627.21,
-   "end": 1628.07,
+   "start": 1632.32,
+   "end": 1633.18,
    "text": "Three each.",
    "caption": "Three each.",
    "basis": "sourced"
   },
   {
-   "id": "l313",
+   "id": "l305",
    "voice": "main",
-   "start": 1629.22,
-   "end": 1632.24,
-   "text": "Bayern Munich. Schweinsteiger puts the ball down.",
-   "caption": "Bayern Munich. Schweinsteiger puts the ball down.",
+   "start": 1634.33,
+   "end": 1636.79,
+   "text": "Bayern Munich. Up steps Schweinsteiger.",
+   "caption": "Bayern Munich. Up steps Schweinsteiger.",
    "basis": "sourced"
   },
   {
-   "id": "l314",
+   "id": "l306",
    "voice": "main",
-   "start": 1633.84,
-   "end": 1635.28,
+   "start": 1638.39,
+   "end": 1639.82,
    "text": "Saved! Cech saves it!",
    "caption": "Saved! Cech saves it!",
    "basis": "sourced"
   },
   {
-   "id": "l315",
+   "id": "l307",
    "voice": "second",
-   "start": 1635.63,
-   "end": 1642.71,
+   "start": 1640.17,
+   "end": 1647.26,
    "text": "He stopped in the middle of his run, and Cech touches it onto the post! That is the sixth time he has gone the right way!",
    "caption": "He stopped in the middle of his run, and Cech touches it onto the post! That is the sixth time he has gone the right way!",
    "basis": "opinion"
   },
   {
-   "id": "l316",
+   "id": "l308",
    "voice": "main",
-   "start": 1643.06,
-   "end": 1643.93,
+   "start": 1647.61,
+   "end": 1648.47,
    "text": "Three each.",
    "caption": "Three each.",
    "basis": "sourced"
   },
   {
-   "id": "l317",
+   "id": "l309",
    "voice": "main",
-   "start": 1645.08,
-   "end": 1647.99,
-   "text": "Chelsea. Now Drogba. You could hear a pin drop.",
-   "caption": "Chelsea. Now Drogba. You could hear a pin drop.",
+   "start": 1649.62,
+   "end": 1651.62,
+   "text": "Chelsea. Number eleven, Drogba.",
+   "caption": "Chelsea. Number eleven, Drogba.",
    "basis": "sourced"
   },
   {
-   "id": "l318",
+   "id": "l310",
    "voice": "main",
-   "start": 1649.59,
-   "end": 1651.59,
+   "start": 1653.22,
+   "end": 1655.22,
    "text": "He scores! Chelsea have won it!",
    "caption": "He scores! Chelsea have won it!",
    "basis": "sourced"
   },
   {
-   "id": "l319",
+   "id": "l311",
    "voice": "second",
-   "start": 1651.94,
-   "end": 1654.22,
+   "start": 1655.57,
+   "end": 1657.85,
    "text": "Two steps. Two steps, and it is done.",
    "caption": "Two steps. Two steps, and it is done.",
    "basis": "opinion"
   },
   {
-   "id": "l320",
+   "id": "l312",
    "voice": "main",
-   "start": 1654.57,
-   "end": 1658.73,
+   "start": 1658.2,
+   "end": 1662.36,
    "text": "Chelsea are champions of Europe! In Munich! In somebody else's house!",
    "caption": "Chelsea are champions of Europe! In Munich! In somebody else's house!",
    "basis": "sourced"
   },
   {
-   "id": "l321",
+   "id": "l313",
    "voice": "second",
-   "start": 1659.08,
-   "end": 1663.82,
+   "start": 1662.71,
+   "end": 1667.45,
    "text": "He takes two steps, and he runs to his goalkeeper! That is what I will remember!",
    "caption": "He takes two steps, and he runs to his goalkeeper! That is what I will remember!",
    "basis": "opinion"
   },
   {
-   "id": "l322",
+   "id": "l314",
    "voice": "main",
-   "start": 1664.17,
-   "end": 1667.14,
+   "start": 1667.8,
+   "end": 1670.77,
    "text": "For the first time, this cup is going to London.",
    "caption": "For the first time, this cup is going to London.",
    "basis": "sourced"
   },
   {
-   "id": "l323",
+   "id": "l315",
    "voice": "second",
-   "start": 1667.49,
-   "end": 1674.17,
+   "start": 1671.12,
+   "end": 1677.8,
    "text": "Forty shots against them, twenty corners, and one penalty. If you wrote that in a film, they would send it back.",
    "caption": "Forty shots against them, twenty corners, and one penalty. If you wrote that in a film, they would send it back.",
    "basis": "opinion"
   },
   {
-   "id": "l324",
+   "id": "l316",
    "voice": "main",
-   "start": 1675.32,
-   "end": 1678.34,
+   "start": 1678.95,
+   "end": 1681.98,
    "text": "The goal for Bayern Munich. Muller, eighty-three.",
    "caption": "The goal for Bayern Munich. Muller, eighty-three.",
    "basis": "sourced"
   },
   {
-   "id": "l325",
+   "id": "l317",
    "voice": "main",
-   "start": 1678.69,
-   "end": 1681.37,
+   "start": 1682.33,
+   "end": 1685.01,
    "text": "The goal for Chelsea. Drogba, eighty-eight.",
    "caption": "The goal for Chelsea. Drogba, eighty-eight.",
    "basis": "sourced"
   },
   {
-   "id": "l326",
+   "id": "l318",
    "voice": "main",
-   "start": 1681.72,
-   "end": 1684.97,
-   "text": "In the referee's notebook tonight, five yellow cards.",
-   "caption": "In the referee's notebook tonight, five yellow cards.",
+   "start": 1685.36,
+   "end": 1687.87,
+   "text": "The count of cards is five yellow cards.",
+   "caption": "The count of cards is five yellow cards.",
    "basis": "sourced"
   },
   {
-   "id": "l327",
+   "id": "l319",
    "voice": "second",
-   "start": 1685.32,
-   "end": 1690.12,
+   "start": 1688.22,
+   "end": 1693.02,
    "text": "So if somebody tells you it is hopeless, ask them how many corners you still have.",
    "caption": "So if somebody tells you it is hopeless, ask them how many corners you still have.",
    "basis": "sourced"
   },
   {
-   "id": "l328",
+   "id": "l320",
    "voice": "second",
-   "start": 1690.47,
-   "end": 1697.16,
-   "text": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
-   "caption": "A word on how we do this. The big moments follow the match record. The ordinary passes between them are simulated.",
+   "start": 1693.37,
+   "end": 1697.99,
+   "text": "If a stick man passed it sideways, that was us. If he shot, that was history.",
+   "caption": "If a stick man passed it sideways, that was us. If he shot, that was history.",
    "basis": "sourced"
   },
   {
-   "id": "l329",
+   "id": "l321",
    "voice": "main",
-   "start": 1697.51,
-   "end": 1702.24,
-   "text": "Thank you for watching. Choose the next match, and we will bring the stick men.",
-   "caption": "Thank you for watching. Choose the next match, and we will bring the stick men.",
+   "start": 1698.34,
+   "end": 1703.19,
+   "text": "If you have a match that you cannot forget, write its name below. We may draw it.",
+   "caption": "If you have a match that you cannot forget, write its name below. We may draw it.",
    "basis": "opinion"
   }
  ]

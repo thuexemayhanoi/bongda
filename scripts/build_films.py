@@ -13,6 +13,7 @@ from engine.films import Film
 GROUNDS = json.load(open(f"{ROOT}/data/grounds.json", encoding="utf8"))
 for k in ("START", "MID", "END", "REM"):  # new wordings first, the old ones stay in the pot
     setattr(P, k, getattr(Q, k) + getattr(P, k))
+P.FIX["back"] = P.FIX["back"] + Q.P_BACK
 for k, v in Q.CTX.items():
     P.CTX[k] = v + P.CTX.get(k, [])
 
@@ -318,6 +319,9 @@ def record(d):
              home=None if d.get("home", "-") == "-" else d["home"], ground=d["ground"], light=d["light"], ball=d.get("ball", "modern"), shirt_numbers=d.get("numbers", "yes") == "yes", cup=d.get("cup", "yes") == "yes", kits=kits, kit_status=d.get("kits", "traditional"))
     if d.get("agg"): m["agg"] = [int(q) for q in d["agg"].split("-")]
     if d.get("through"): m["through"] = d["through"]
+    for q in ("party", "note"):  # who celebrates when it is not the winner of the match; one line under the final score
+        if d.get(q): m[q] = d[q]
+    if d.get("banner"): m["banner"] = d["banner"]  # what stands on the wall at the end, instead of CHAMPIONS
     return y, m, T
 
 
@@ -328,7 +332,11 @@ def main(only):
         d = read(p); y, m, T = record(d); X.CARDS[y] = d["cards"]; B.FIN[y] = {**m, "goals": []}; B.LINEUPS[y] = T; B.R.BASIC[y] = (d["time"], 0, d["ref"], "", "", "", "", "", ""); B.MOOD[y] = d.get("mood", "").split(); X.TECH[y] = []
         for t in T: B.ADJ[t["team"]] = t["team"]
         if d.get("mark"): X.MARK[y] = dict(q.strip().split(" by ")[::-1] for q in d["mark"].split(";"))
-        mt = Match(y, d); s = mt.build()
+        had = B.USED.copy(); mt = Match(y, d); s = mt.build()
+        old_ = f"{ROOT}/matches/{y.key}/script.json"
+        if d.get("done") and os.path.exists(old_):  # a finished film: count the sentences it really has, not those that would be chosen today
+            for q in [q for q in B.USED if "{" not in q]: B.USED[q] = had[q]
+            for l in json.load(open(old_, encoding="utf8"))["lines"]: B.USED[l["text"]] += 1
         for old, new in d["change"]:  # one sentence of this film said another way, and nothing else moves
             L = [l for l in s["lines"] if l["text"] == old]
             if len(L) != 1 or len(new) > len(old): print("CHANGE", y.key, len(L), old); bad += 1

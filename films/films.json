@@ -3309,7 +3309,7 @@
    "venue": "Wembley Stadium",
    "city": "London",
    "country": "England",
-   "home": null,
+   "home": "England",
    "ground": "wembley",
    "light": "dusk",
    "ball": "modern",
@@ -3861,6 +3861,7 @@
     }
    },
    "kit_status": "traditional",
+   "banner": "WHAT A NIGHT",
    "goals": [
     {
      "minute": 2,
@@ -5410,6 +5411,8 @@
     }
    },
    "kit_status": "traditional",
+   "party": "Blackburn",
+   "note": "Blackburn are the champions",
    "goals": [
     {
      "minute": 20,
@@ -5821,6 +5824,274 @@
    "word": "Allianz"
   }
  },
+ "023-barcelona-chelsea-2012": {
+  "match": {
+   "year": 2012,
+   "key": "023-barcelona-chelsea-2012",
+   "comp": "CHAMPIONS LEAGUE SEMI-FINAL 2012",
+   "date": "2012-04-24",
+   "winner": "Chelsea",
+   "runner_up": "Barcelona",
+   "codes": [
+    "CHE",
+    "BAR"
+   ],
+   "extra_time": false,
+   "venue": "Camp Nou",
+   "city": "Barcelona",
+   "country": "Spain",
+   "home": "Barcelona",
+   "ground": "campnou",
+   "light": "night",
+   "ball": "modern",
+   "shirt_numbers": true,
+   "cup": false,
+   "kits": {
+    "runner_up": {
+     "shirt": "#1f3fa0",
+     "shorts": "#1f3fa0",
+     "socks": "#1f3fa0",
+     "pattern": "stripes",
+     "shirt2": "#a3123f",
+     "trim": "#ffcf2e",
+     "number": "#ffcf2e"
+    },
+    "winner": {
+     "shirt": "#ffffff",
+     "shorts": "#ffffff",
+     "socks": "#ffffff",
+     "trim": "#2348c0",
+     "number": "#2348c0"
+    }
+   },
+   "kit_status": "traditional",
+   "agg": [
+    0,
+    1
+   ],
+   "through": "Chelsea",
+   "goals": [
+    {
+     "minute": 35,
+     "added": 0,
+     "team": "Barcelona",
+     "player": "Busquets",
+     "assist": "Cuenca",
+     "own_goal": false,
+     "penalty": false
+    },
+    {
+     "minute": 43,
+     "added": 0,
+     "team": "Barcelona",
+     "player": "Iniesta",
+     "assist": "Messi",
+     "own_goal": false,
+     "penalty": false
+    },
+    {
+     "minute": 45,
+     "added": 1,
+     "team": "Chelsea",
+     "player": "Ramires",
+     "assist": "Lampard",
+     "own_goal": false,
+     "penalty": false
+    },
+    {
+     "minute": 90,
+     "added": 1,
+     "team": "Chelsea",
+     "player": "Torres",
+     "assist": null,
+     "own_goal": false,
+     "penalty": false
+    }
+   ],
+   "score": [
+    2,
+    2
+   ]
+  },
+  "lineups": [
+   {
+    "team": "Barcelona",
+    "code": "BAR",
+    "formation": "3-4-3",
+    "coach": "Pep Guardiola",
+    "kit": {
+     "shirt": "#1f3fa0",
+     "shorts": "#1f3fa0",
+     "socks": "#1f3fa0",
+     "pattern": "stripes",
+     "shirt2": "#a3123f",
+     "trim": "#ffcf2e",
+     "number": "#ffcf2e"
+    },
+    "starters": [
+     {
+      "name": "Valdes",
+      "number": 1
+     },
+     {
+      "name": "Mascherano",
+      "number": 14
+     },
+     {
+      "name": "Pique",
+      "number": 3
+     },
+     {
+      "name": "Puyol",
+      "number": 5,
+      "captain": true
+     },
+     {
+      "name": "Cuenca",
+      "number": 39
+     },
+     {
+      "name": "Xavi",
+      "number": 6
+     },
+     {
+      "name": "Busquets",
+      "number": 16
+     },
+     {
+      "name": "Iniesta",
+      "number": 8
+     },
+     {
+      "name": "Sanchez",
+      "number": 9
+     },
+     {
+      "name": "Messi",
+      "number": 10
+     },
+     {
+      "name": "Fabregas",
+      "number": 4
+     }
+    ],
+    "subs": [
+     {
+      "name": "Alves",
+      "number": 2,
+      "on": "26",
+      "for": "Pique"
+     },
+     {
+      "name": "Tello",
+      "number": 37,
+      "on": "67",
+      "for": "Cuenca"
+     },
+     {
+      "name": "Keita",
+      "number": 15,
+      "on": "74",
+      "for": "Fabregas"
+     }
+    ]
+   },
+   {
+    "team": "Chelsea",
+    "code": "CHE",
+    "formation": "4-1-4-1",
+    "coach": "Roberto Di Matteo",
+    "kit": {
+     "shirt": "#ffffff",
+     "shorts": "#ffffff",
+     "socks": "#ffffff",
+     "trim": "#2348c0",
+     "number": "#2348c0"
+    },
+    "starters": [
+     {
+      "name": "Cech",
+      "number": 1
+     },
+     {
+      "name": "Ivanovic",
+      "number": 2
+     },
+     {
+      "name": "Cahill",
+      "number": 24
+     },
+     {
+      "name": "Terry",
+      "number": 26,
+      "captain": true
+     },
+     {
+      "name": "Cole",
+      "number": 3
+     },
+     {
+      "name": "Mikel",
+      "number": 12
+     },
+     {
+      "name": "Mata",
+      "number": 10
+     },
+     {
+      "name": "Meireles",
+      "number": 16
+     },
+     {
+      "name": "Lampard",
+      "number": 8
+     },
+     {
+      "name": "Ramires",
+      "number": 7
+     },
+     {
+      "name": "Drogba",
+      "number": 11
+     }
+    ],
+    "subs": [
+     {
+      "name": "Bosingwa",
+      "number": 17,
+      "on": "12",
+      "for": "Cahill"
+     },
+     {
+      "name": "Kalou",
+      "number": 21,
+      "on": "58",
+      "for": "Mata"
+     },
+     {
+      "name": "Torres",
+      "number": 9,
+      "on": "80",
+      "for": "Drogba"
+     }
+    ]
+   }
+  ],
+  "stadiums": {
+   "name": "Camp Nou",
+   "city": "Barcelona",
+   "country": "Spain",
+   "opened": 1957,
+   "capacity": null,
+   "running_track": false,
+   "roof": "open, only the main stand is covered",
+   "source": "https://en.wikipedia.org/wiki/Camp_Nou",
+   "say": [
+    "It is the biggest ground in Europe, ninety-six thousand people. From the top row, the players look like rice."
+   ],
+   "word": "Camp Nou"
+  }
+ },
  "024-juventus-manunited-1999": {
   "match": {
    "year": 1999,
@@ -6084,6 +6355,282 @@
     "It was built for the World Cup of nineteen ninety. There is a running track all the way round, and from the back row you need a telescope."
    ],
    "word": "Stadio delle Alpi"
+  }
+ },
+ "026-crystalpalace-liverpool-2014": {
+  "match": {
+   "year": 2014,
+   "key": "026-crystalpalace-liverpool-2014",
+   "comp": "PREMIER LEAGUE TITLE RACE 2014",
+   "date": "2014-05-05",
+   "winner": "Crystal Palace",
+   "runner_up": "Liverpool",
+   "codes": [
+    "CRY",
+    "LIV"
+   ],
+   "extra_time": false,
+   "venue": "Selhurst Park",
+   "city": "London",
+   "country": "England",
+   "home": "Crystal Palace",
+   "ground": "selhurst",
+   "light": "night",
+   "ball": "modern",
+   "shirt_numbers": true,
+   "cup": false,
+   "kits": {
+    "winner": {
+     "shirt": "#1f4fb0",
+     "shorts": "#1f4fb0",
+     "socks": "#1f4fb0",
+     "pattern": "stripes",
+     "shirt2": "#c8102e",
+     "trim": "#c8102e",
+     "number": "#ffffff"
+    },
+    "runner_up": {
+     "shirt": "#d0121f",
+     "shorts": "#d0121f",
+     "socks": "#d0121f",
+     "trim": "#ffffff",
+     "number": "#ffffff"
+    }
+   },
+   "kit_status": "traditional",
+   "banner": "WHAT A NIGHT",
+   "goals": [
+    {
+     "minute": 18,
+     "added": 0,
+     "team": "Liverpool",
+     "player": "Allen",
+     "assist": "Gerrard",
+     "own_goal": false,
+     "penalty": false
+    },
+    {
+     "minute": 53,
+     "added": 0,
+     "team": "Liverpool",
+     "player": "Sturridge",
+     "assist": "Gerrard",
+     "own_goal": false,
+     "penalty": false
+    },
+    {
+     "minute": 55,
+     "added": 0,
+     "team": "Liverpool",
+     "player": "Suarez",
+     "assist": "Sterling",
+     "own_goal": false,
+     "penalty": false
+    },
+    {
+     "minute": 79,
+     "added": 0,
+     "team": "Crystal Palace",
+     "player": "Delaney",
+     "assist": "Jedinak",
+     "own_goal": false,
+     "penalty": false
+    },
+    {
+     "minute": 81,
+     "added": 0,
+     "team": "Crystal Palace",
+     "player": "Gayle",
+     "assist": "Bolasie",
+     "own_goal": false,
+     "penalty": false
+    },
+    {
+     "minute": 88,
+     "added": 0,
+     "team": "Crystal Palace",
+     "player": "Gayle",
+     "assist": "Murray",
+     "own_goal": false,
+     "penalty": false
+    }
+   ],
+   "score": [
+    3,
+    3
+   ]
+  },
+  "lineups": [
+   {
+    "team": "Crystal Palace",
+    "code": "CRY",
+    "formation": "4-4-1-1",
+    "coach": "Tony Pulis",
+    "kit": {
+     "shirt": "#1f4fb0",
+     "shorts": "#1f4fb0",
+     "socks": "#1f4fb0",
+     "pattern": "stripes",
+     "shirt2": "#c8102e",
+     "trim": "#c8102e",
+     "number": "#ffffff"
+    },
+    "starters": [
+     {
+      "name": "Speroni",
+      "number": 1
+     },
+     {
+      "name": "Mariappa",
+      "number": 3
+     },
+     {
+      "name": "Dann",
+      "number": 6
+     },
+     {
+      "name": "Delaney",
+      "number": 27
+     },
+     {
+      "name": "Ward",
+      "number": 2
+     },
+     {
+      "name": "Puncheon",
+      "number": 13
+     },
+     {
+      "name": "Dikgacoi",
+      "number": 8
+     },
+     {
+      "name": "Jedinak",
+      "number": 15,
+      "captain": true
+     },
+     {
+      "name": "Bolasie",
+      "number": 7
+     },
+     {
+      "name": "Ledley",
+      "number": 28
+     },
+     {
+      "name": "Chamakh",
+      "number": 29
+     }
+    ],
+    "subs": [
+     {
+      "name": "Gayle",
+      "number": 16,
+      "on": "65",
+      "for": "Puncheon"
+     },
+     {
+      "name": "Murray",
+      "number": 17,
+      "on": "71",
+      "for": "Chamakh"
+     },
+     {
+      "name": "Ince",
+      "number": 11,
+      "on": "85",
+      "for": "Dikgacoi"
+     }
+    ]
+   },
+   {
+    "team": "Liverpool",
+    "code": "LIV",
+    "formation": "4-1-2-1-2",
+    "coach": "Brendan Rodgers",
+    "kit": {
+     "shirt": "#d0121f",
+     "shorts": "#d0121f",
+     "socks": "#d0121f",
+     "trim": "#ffffff",
+     "number": "#ffffff"
+    },
+    "starters": [
+     {
+      "name": "Mignolet",
+      "number": 22
+     },
+     {
+      "name": "Johnson",
+      "number": 2
+     },
+     {
+      "name": "Skrtel",
+      "number": 37
+     },
+     {
+      "name": "Sakho",
+      "number": 17
+     },
+     {
+      "name": "Flanagan",
+      "number": 38
+     },
+     {
+      "name": "Gerrard",
+      "number": 8,
+      "captain": true
+     },
+     {
+      "name": "Lucas",
+      "number": 21
+     },
+     {
+      "name": "Allen",
+      "number": 24
+     },
+     {
+      "name": "Sterling",
+      "number": 31
+     },
+     {
+      "name": "Suarez",
+      "number": 7
+     },
+     {
+      "name": "Sturridge",
+      "number": 15
+     }
+    ],
+    "subs": [
+     {
+      "name": "Coutinho",
+      "number": 10,
+      "on": "78",
+      "for": "Sterling"
+     },
+     {
+      "name": "Moses",
+      "number": 12,
+      "on": "86",
+      "for": "Sturridge"
+     }
+    ]
+   }
+  ],
+  "stadiums": {
+   "name": "Selhurst Park",
+   "city": "London",
+   "country": "England",
+   "opened": 1924,
+   "capacity": null,
+   "running_track": false,
+   "roof": "four covered stands",
+   "source": "https://en.wikipedia.org/wiki/Selhurst_Park",
+   "say": [
+    "There is a supermarket built into one of the stands. You can buy a cabbage and be back for the corner."
+   ],
+   "word": "Selhurst Park"
   }
  },
  "028-astonvilla-mancity-2022": {
@@ -6352,6 +6899,274 @@
     "Ten years ago, on the last day of the season, something happened in this stadium that people still have on their phones."
    ],
    "word": "Etihad"
+  }
+ },
+ "029-acmilan-deportivo-2004": {
+  "match": {
+   "year": 2004,
+   "key": "029-acmilan-deportivo-2004",
+   "comp": "CHAMPIONS LEAGUE QUARTER-FINAL 2004",
+   "date": "2004-04-07",
+   "winner": "Deportivo",
+   "runner_up": "AC Milan",
+   "codes": [
+    "DEP",
+    "MIL"
+   ],
+   "extra_time": false,
+   "venue": "Estadio Riazor",
+   "city": "A Coruna",
+   "country": "Spain",
+   "home": "Deportivo",
+   "ground": "riazor",
+   "light": "night",
+   "ball": "modern",
+   "shirt_numbers": true,
+   "cup": false,
+   "kits": {
+    "runner_up": {
+     "shirt": "#ffffff",
+     "shorts": "#ffffff",
+     "socks": "#ffffff",
+     "trim": "#d8202a",
+     "number": "#d8202a"
+    },
+    "winner": {
+     "shirt": "#2f6fc4",
+     "shorts": "#2f6fc4",
+     "socks": "#2f6fc4",
+     "pattern": "stripes",
+     "shirt2": "#ffffff",
+     "trim": "#ffffff",
+     "number": "#14224f"
+    }
+   },
+   "kit_status": "traditional",
+   "agg": [
+    4,
+    1
+   ],
+   "through": "Deportivo",
+   "goals": [
+    {
+     "minute": 5,
+     "added": 0,
+     "team": "Deportivo",
+     "player": "Pandiani",
+     "assist": "Romero",
+     "own_goal": false,
+     "penalty": false
+    },
+    {
+     "minute": 35,
+     "added": 0,
+     "team": "Deportivo",
+     "player": "Valeron",
+     "assist": "Luque",
+     "own_goal": false,
+     "penalty": false
+    },
+    {
+     "minute": 44,
+     "added": 0,
+     "team": "Deportivo",
+     "player": "Luque",
+     "assist": null,
+     "own_goal": false,
+     "penalty": false
+    },
+    {
+     "minute": 76,
+     "added": 0,
+     "team": "Deportivo",
+     "player": "Fran",
+     "assist": "Victor",
+     "own_goal": false,
+     "penalty": false
+    }
+   ],
+   "score": [
+    4,
+    0
+   ]
+  },
+  "lineups": [
+   {
+    "team": "AC Milan",
+    "code": "MIL",
+    "formation": "4-3-1-2",
+    "coach": "Carlo Ancelotti",
+    "kit": {
+     "shirt": "#ffffff",
+     "shorts": "#ffffff",
+     "socks": "#ffffff",
+     "trim": "#d8202a",
+     "number": "#d8202a"
+    },
+    "starters": [
+     {
+      "name": "Dida",
+      "number": 1
+     },
+     {
+      "name": "Cafu",
+      "number": 2
+     },
+     {
+      "name": "Nesta",
+      "number": 13
+     },
+     {
+      "name": "Maldini",
+      "number": 3,
+      "captain": true
+     },
+     {
+      "name": "Pancaro",
+      "number": 26
+     },
+     {
+      "name": "Gattuso",
+      "number": 8
+     },
+     {
+      "name": "Pirlo",
+      "number": 21
+     },
+     {
+      "name": "Seedorf",
+      "number": 20
+     },
+     {
+      "name": "Kaka",
+      "number": 22
+     },
+     {
+      "name": "Shevchenko",
+      "number": 7
+     },
+     {
+      "name": "Tomasson",
+      "number": 15
+     }
+    ],
+    "subs": [
+     {
+      "name": "Serginho",
+      "number": 27,
+      "on": "60",
+      "for": "Pirlo"
+     },
+     {
+      "name": "Inzaghi",
+      "number": 9,
+      "on": "67",
+      "for": "Tomasson"
+     },
+     {
+      "name": "Rui Costa",
+      "number": 10,
+      "on": "77",
+      "for": "Pancaro"
+     }
+    ]
+   },
+   {
+    "team": "Deportivo",
+    "code": "DEP",
+    "formation": "4-2-3-1",
+    "coach": "Javier Irureta",
+    "kit": {
+     "shirt": "#2f6fc4",
+     "shorts": "#2f6fc4",
+     "socks": "#2f6fc4",
+     "pattern": "stripes",
+     "shirt2": "#ffffff",
+     "trim": "#ffffff",
+     "number": "#14224f"
+    },
+    "starters": [
+     {
+      "name": "Molina",
+      "number": 1
+     },
+     {
+      "name": "Manuel Pablo",
+      "number": 2
+     },
+     {
+      "name": "Naybet",
+      "number": 4
+     },
+     {
+      "name": "Andrade",
+      "number": 14
+     },
+     {
+      "name": "Romero",
+      "number": 3
+     },
+     {
+      "name": "Mauro Silva",
+      "number": 6,
+      "captain": true
+     },
+     {
+      "name": "Sergio",
+      "number": 8
+     },
+     {
+      "name": "Victor",
+      "number": 18
+     },
+     {
+      "name": "Valeron",
+      "number": 21
+     },
+     {
+      "name": "Luque",
+      "number": 19
+     },
+     {
+      "name": "Pandiani",
+      "number": 7
+     }
+    ],
+    "subs": [
+     {
+      "name": "Fran",
+      "number": 10,
+      "on": "66",
+      "for": "Luque"
+     },
+     {
+      "name": "Duscher",
+      "number": 16,
+      "on": "87",
+      "for": "Sergio"
+     },
+     {
+      "name": "Djalminha",
+      "number": 20,
+      "on": "90",
+      "for": "Valeron"
+     }
+    ]
+   }
+  ],
+  "stadiums": {
+   "name": "Estadio Riazor",
+   "city": "A Coruna",
+   "country": "Spain",
+   "opened": 1944,
+   "capacity": null,
+   "running_track": false,
+   "roof": "four covered stands by the sea",
+   "source": "https://en.wikipedia.org/wiki/Estadio_Riazor",
+   "say": [
+    "The beach is on the other side of the road. When the wind comes from the sea, the corner flags have an opinion."
+   ],
+   "word": "Estadio Riazor"
   }
  },
  "043-celtic-inter-1967": {

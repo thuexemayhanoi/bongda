@@ -440,6 +440,8 @@ class Match:
             out = "over" if re.search(r"\bover\b|\bhigh\b", low) else "save" if re.search(r"\bsave|stops|gets there|catches|smothers", low) else "wide"
         if kind == "penalty missed" and not s.film:
             out = "wide"
+        elif kind == "penalty missed" and re.search(r"\b(the|onto the|hits the) (bar|post)\b", low):
+            out = "post"
         return side, C, dead, out, low, rt
 
     # ---------- timing a chain backwards from the moment the ball reaches the goal
