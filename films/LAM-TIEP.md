@@ -28,7 +28,7 @@ Phim đã khóa thì không sửa `engine/director.py` theo cách làm đổi ch
 - Tiếng hỏng ở phim vẽ trong lượt cũ: `batch.yml` với `pieces=<run đã vẽ>`, không đặt `keep`.
 
 ## Cập nhật 31/12/2026, 14:00 VN
-- 61/100 phim đã hẹn giờ (001 đến 048 trừ 043 xem youtube.json, 050 đến 062). Còn 049, 063 đến 100.
+- 61/100 phim đã hẹn giờ (001 đến 048, 050 đến 062). Còn 049, 063 đến 100.
 - Chạy: 52852808341 (049, chỉ còn bản nhỏ), 52856949154 (064 đến 100), 52914803105 (063, tiếng đã sửa tên Alaba).
 - Phụ đề phim 60 (2zHebZS4mdA) phải kiểm lại: mở "Chỉnh sửa phụ đề", thấy chữ máy tự chép thì nạp lại bằng __subs().
 - Phim 032 có một bản nháp hỏng trên kênh (tải dở, không bao giờ công khai), chờ chủ kênh cho phép xoá.
