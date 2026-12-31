@@ -7,7 +7,7 @@ window.__b = t => [...document.querySelectorAll('ytcp-button, button, tp-yt-pape
 // 1. the film: __film(url, bytes of the video without the box)
 window.__film = (url, size) => { window.__st = { got: 0, size, done: false, err: null }; (async () => { try { const P = 40e6, parts = [];
   for (let a = 0; a < size; a += P) { const b = Math.min(size, a + P) - 1; let ok = null; for (let k = 0; k < 6 && !ok; k++) { try { const r = await fetch(url, { headers: { Range: `bytes=${a}-${b}` } }); if (r.status === 206) ok = await r.blob(); } catch (e) { await __w(4000); } } if (!ok) throw new Error('part ' + a); parts.push(ok); __st.got = b + 1; }
-  const f = new File(parts, M.name, { type: 'video/mp4' }), i = __q('input[name=Filedata]'), d = new DataTransfer(); d.items.add(f); i.files = d.files; i.dispatchEvent(new Event('change', { bubbles: true })); __st.done = true; } catch (e) { __st.err = String(e); } })(); return 'started'; };
+  const f = new File(parts, M.name, { type: 'video/mp4', lastModified: 1798000000000 }), i = __q('input[name=Filedata]'), d = new DataTransfer(); d.items.add(f); i.files = d.files; i.dispatchEvent(new Event('change', { bubbles: true })); __st.done = true; } catch (e) { __st.err = String(e); } })(); return 'started'; };
 window.__txt = async (sel, t) => { const e = __q(sel); e.focus(); document.execCommand('selectAll', false, null); document.execCommand('insertText', false, t); e.dispatchEvent(new Event('input', { bubbles: true })); await __w(500); };
 // 2. texts, picture, list, tags
 window.__fill = () => __run(async () => {

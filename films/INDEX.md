@@ -28,26 +28,26 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 15 | Liverpool vs Newcastle 1996: The Night Nobody Wanted to Defend, Anfield | [SRT](srt/015.srt) | [JPG](thumbs/015.jpg) | [JSON](seo/015.json) | 08:00 22/01/2027 |
 |  | 19 | Euro 2016 Final: Portugal Lose Their Captain Early, France vs Portugal | [SRT](srt/019.srt) | [JPG](thumbs/019.jpg) | [JSON](seo/019.json) | 08:00 23/01/2027 |
 |  | 21 | 1995 Premier League Final Day: Two Grounds, One Trophy, Blackburn vs Liverpool | [SRT](srt/021.srt) | [JPG](thumbs/021.jpg) | [JSON](seo/021.json) | 08:00 24/01/2027 |
-|  | 22 | 2012 Champions League Final: Bayern Play at Home, Bayern Munich vs Chelsea | chưa có | [JPG](thumbs/022.jpg) | [JSON](seo/022.json) |  |
-|  | 23 | 2012 Champions League Semi-Final: Can Anyone Stop Messi? Barcelona vs Chelsea | chưa có | [JPG](thumbs/023.jpg) | [JSON](seo/023.json) | 08:00 26/01/2027 |
-|  | 25 | Euro 96 Semi-Final: Wembley Holds Its Breath, England vs Germany | chưa có | [JPG](thumbs/025.jpg) | [JSON](seo/025.json) |  |
+|  | 22 | 2012 Champions League Final: Bayern Play at Home, Bayern Munich vs Chelsea | [SRT](srt/022.srt) | [JPG](thumbs/022.jpg) | [JSON](seo/022.json) | 08:00 25/01/2027 |
+|  | 23 | 2012 Champions League Semi-Final: Can Anyone Stop Messi? Barcelona vs Chelsea | [SRT](srt/023.srt) | [JPG](thumbs/023.jpg) | [JSON](seo/023.json) | 08:00 26/01/2027 |
+|  | 25 | Euro 96 Semi-Final: Wembley Holds Its Breath, England vs Germany | [SRT](srt/025.srt) | [JPG](thumbs/025.jpg) | [JSON](seo/025.json) | 08:00 27/01/2027 |
 |  | 26 | 2014 Title Race: Monday Night at Selhurst Park, Crystal Palace vs Liverpool | chưa có | [JPG](thumbs/026.jpg) | [JSON](seo/026.json) | 08:00 28/01/2027 |
-|  | 27 | 2014 Title Race: Mourinho Comes to Anfield, Chelsea vs Liverpool | chưa có | [JPG](thumbs/027.jpg) | [JSON](seo/027.json) |  |
+|  | 27 | 2014 Title Race: Mourinho Comes to Anfield, Chelsea vs Liverpool | [SRT](srt/027.srt) | [JPG](thumbs/027.jpg) | [JSON](seo/027.json) | 08:00 29/01/2027 |
 |  | 29 | 2004 Champions League: Three Goals Behind at the Riazor, AC Milan vs Deportivo | [SRT](srt/029.srt) | [JPG](thumbs/029.jpg) | [JSON](seo/029.json) | 08:00 30/01/2027 |
 |  | 30 | Euro 2004 Final: The Outsiders and the Hosts, Greece vs Portugal | [SRT](srt/030.srt) | [JPG](thumbs/030.jpg) | [JSON](seo/030.json) | 08:00 31/01/2027 |
 |  | 31 | 1960 European Cup Final: 127,000 at Hampden Park, Frankfurt vs Real Madrid | [SRT](srt/031.srt) | [JPG](thumbs/031.jpg) | [JSON](seo/031.json) | 08:00 01/02/2027 |
-|  | 32 | 2011 Manchester Derby: The Noisy Neighbours, Man City vs Man United | chưa có | [JPG](thumbs/032.jpg) | [JSON](seo/032.json) |  |
+|  | 32 | 2011 Manchester Derby: The Noisy Neighbours, Man City vs Man United | [SRT](srt/032.srt) | [JPG](thumbs/032.jpg) | [JSON](seo/032.json) | 08:00 02/02/2027 |
 |  | 33 | 1999 Premier League Final Day: Arsenal Are Watching, Man United vs Tottenham | [SRT](srt/033.srt) | [JPG](thumbs/033.jpg) | [JSON](seo/033.json) | 08:00 03/02/2027 |
 |  | 34 | 2009 Premier League: Arshavin at Anfield, Arsenal vs Liverpool | [SRT](srt/034.srt) | [JPG](thumbs/034.jpg) | [JSON](seo/034.json) | 08:00 04/02/2027 |
-|  | 35 | 1968 European Cup Final: Ten Years After Munich, Benfica vs Man United | chưa có | [JPG](thumbs/035.jpg) | [JSON](seo/035.json) |  |
-|  | 36 | Euro 1976 Final: A New Kind of Penalty, Czechoslovakia vs West Germany | chưa có | [JPG](thumbs/036.jpg) | [JSON](seo/036.json) |  |
-|  | 37 | 2011 Premier League: A Saturday at St James' Park, Arsenal vs Newcastle | chưa có | [JPG](thumbs/037.jpg) | [JSON](seo/037.json) |  |
-|  | 38 | 1962 European Cup Final: Old Kings, Young Eusebio, Benfica vs Real Madrid | chưa có | [JPG](thumbs/038.jpg) | [JSON](seo/038.json) |  |
-|  | 39 | Euro 2020 Last 16: World Champions in Bucharest, France vs Switzerland | chưa có | [JPG](thumbs/039.jpg) | [JSON](seo/039.json) |  |
+|  | 35 | 1968 European Cup Final: Ten Years After Munich, Benfica vs Man United | [SRT](srt/035.srt) | [JPG](thumbs/035.jpg) | [JSON](seo/035.json) | 08:00 05/02/2027 |
+|  | 36 | Euro 1976 Final: A New Kind of Penalty, Czechoslovakia vs West Germany | [SRT](srt/036.srt) | [JPG](thumbs/036.jpg) | [JSON](seo/036.json) | 08:00 06/02/2027 |
+|  | 37 | 2011 Premier League: A Saturday at St James' Park, Arsenal vs Newcastle | [SRT](srt/037.srt) | [JPG](thumbs/037.jpg) | [JSON](seo/037.json) | 08:00 07/02/2027 |
+|  | 38 | 1962 European Cup Final: Old Kings, Young Eusebio, Benfica vs Real Madrid | [SRT](srt/038.srt) | [JPG](thumbs/038.jpg) | [JSON](seo/038.json) | 08:00 08/02/2027 |
+|  | 39 | Euro 2020 Last 16: World Champions in Bucharest, France vs Switzerland | [SRT](srt/039.srt) | [JPG](thumbs/039.jpg) | [JSON](seo/039.json) | 08:00 09/02/2027 |
 |  | 40 | 2012 Premier League: The Title Derby, Man City vs Man United | [SRT](srt/040.srt) | [JPG](thumbs/040.jpg) | [JSON](seo/040.json) | 08:00 10/02/2027 |
 |  | 41 | 2014 Title Race: The Biggest Sunday, Liverpool vs Man City | [SRT](srt/041.srt) | [JPG](thumbs/041.jpg) | [JSON](seo/041.json) | 08:00 11/02/2027 |
-|  | 42 | Euro 88 Final: Gullit and Van Basten in Munich, Netherlands vs Soviet Union | chưa có | [JPG](thumbs/042.jpg) | [JSON](seo/042.json) |  |
-|  | 44 | Euro 92 Final: The Team That Was on Holiday, Denmark vs Germany | chưa có | [JPG](thumbs/044.jpg) | [JSON](seo/044.json) |  |
+|  | 42 | Euro 88 Final: Gullit and Van Basten in Munich, Netherlands vs Soviet Union | [SRT](srt/042.srt) | [JPG](thumbs/042.jpg) | [JSON](seo/042.json) | 08:00 12/02/2027 |
+|  | 44 | Euro 92 Final: The Team That Was on Holiday, Denmark vs Germany | [SRT](srt/044.srt) | [JPG](thumbs/044.jpg) | [JSON](seo/044.json) | 08:00 13/02/2027 |
 |  | 45 | 2011 Premier League: A Young Arsenal at Old Trafford, Arsenal vs Man United | [SRT](srt/045.srt) | [JPG](thumbs/045.jpg) | [JSON](seo/045.json) | 08:00 14/02/2027 |
 |  | 46 | 1993 Premier League: 26 Years of Waiting, Man United vs Sheffield Wednesday | chưa có | [JPG](thumbs/046.jpg) | [JSON](seo/046.json) |  |
 |  | 47 | Euro 2000 Final: The World Champions in Rotterdam, France vs Italy | chưa có | [JPG](thumbs/047.jpg) | [JSON](seo/047.json) |  |
