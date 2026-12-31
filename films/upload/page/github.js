@@ -1,0 +1,20 @@
+// github.js: reads a film straight from a GitHub Actions artifact, no store in between. Run in the YouTube Studio page.
+// await __load(link, json, more): link from ghlink.py (good for 10 minutes); json = address of the film's texts (raw.githubusercontent.com/...), "" when the
+// artifact holds a pack.mp4 made by pack.py; more = {n, day, hour, made_for_kids, ai, video, thumbnail, subtitles, studio}, wins over the json.
+// The artifact must be made with compression-level: 0. Sets M, G = {url, size, at} and sessionStorage.lib.
+window.__load = async (link, json, more = {}) => {
+  const get = async (a, b) => { const r = await fetch(link, { headers: { Range: `bytes=${a}-${b}` } }); if (r.status !== 206) throw new Error('link ' + r.status); return r; };
+  const text = async u => { const r = await fetch(u, { cache: 'no-store' }); if (!r.ok) throw new Error(u + ' ' + r.status); return r.text(); }, dec = new TextDecoder();
+  const total = +(new URL(link).searchParams.get('x-size') || 0) || await (async () => { let lo = 0, hi = 1; const has = async n => (await fetch(link, { headers: { Range: `bytes=${n}-${n}` } })).status === 206; while (await has(hi)) { lo = hi; hi *= 4; } while (hi - lo > 1) { const m = Math.floor((lo + hi) / 2); (await has(m)) ? lo = m : hi = m; } return hi; })();
+  const from = Math.max(0, total - 66000), t = new DataView(await (await get(from, total - 1)).arrayBuffer()); let e = t.byteLength - 22; while (e >= 0 && t.getUint32(e, true) !== 0x06054b50) e--; if (e < 0) throw new Error('not a zip');
+  const files = {}; let p = t.getUint32(e + 16, true) - from; for (let k = 0; k < t.getUint16(e + 10, true); k++) {
+    const nl = t.getUint16(p + 28, true), name = dec.decode(new Uint8Array(t.buffer, p + 46, nl)), lo = t.getUint32(p + 42, true), h = new DataView(await (await get(lo, lo + 29)).arrayBuffer());
+    files[name.split('/').pop()] = { method: t.getUint16(p + 10, true), size: t.getUint32(p + 20, true), at: lo + 30 + h.getUint16(26, true) + h.getUint16(28, true) }; p += 46 + nl + t.getUint16(p + 30, true) + t.getUint16(p + 32, true); }
+  const inside = async n => dec.decode(await (await get(files[n].at, files[n].at + files[n].size - 1)).arrayBuffer());
+  if (!json) { const f = files['pack.mp4'], end = f.at + f.size; window.M = { ...JSON.parse(await (await get(end - 900000, end - 1)).text()), ...more }; window.G = { url: link, size: f.size - 900008, at: f.at }; }
+  else { const d = { ...JSON.parse(await text(json)), ...more }, abs = x => new URL(x, json).href, v = d.video || Object.keys(files).find(x => /\.mp4$/.test(x)), srt = Object.keys(files).find(x => /\.srt$/.test(x)); if (!files[v]) throw new Error('no ' + v + ' in ' + Object.keys(files)); if (files[v].method) throw new Error('the archive is compressed: use compression-level: 0');
+    for (const k of ['n', 'title', 'day', 'hour', 'made_for_kids', 'ai']) if (d[k] === undefined) throw new Error('missing ' + k); if (d.title.length > 100 || (d.description || '').length > 5000 || (d.tags || []).join(',').length > 500) throw new Error('title, description or tags too long');
+    let thumb = ''; if (d.thumbnail) { const r = await fetch(abs(d.thumbnail)); if (!r.ok) throw new Error('thumbnail ' + r.status); const b = await r.blob(); thumb = await new Promise(q => { const f = new FileReader(); f.onload = () => q(f.result.split(',')[1]); f.readAsDataURL(b); }); }
+    window.M = { n: d.n, name: d.name || (d.key || 'film-' + d.n) + '.mp4', title: d.title, desc: d.description || '', tags: d.tags || [], list: d.playlist || '', day: d.day, hour: d.hour, kids: !!d.made_for_kids, ai: !!d.ai, thumb, srt: d.subtitles ? await text(abs(d.subtitles)) : srt ? await inside(srt) : '', lib: await text(d.studio || abs('studio.js')) }; window.G = { url: link, size: files[v].size, at: files[v].at }; }
+  sessionStorage.setItem('lib', M.lib); sessionStorage.setItem('srt', M.srt);
+  return [M.n, M.title, M.day, M.hour, M.list, 'tags ' + M.tags.length, 'desc ' + M.desc.length, 'picture ' + M.thumb.length, 'srt ' + M.srt.length, 'MB ' + Math.round(G.size / 1e6), 'kids ' + M.kids, 'ai ' + M.ai].join(' | '); };
