@@ -72,8 +72,8 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 66 | 1997 Premier League: Anfield, One Year Later, Liverpool vs Newcastle | [SRT](srt/066.srt) | [JPG](thumbs/066.jpg) | [JSON](seo/066.json) | 08:00 07/03/2027 |
 |  | 67 | 2016 Premier League: Leicester Are Watching, Chelsea vs Tottenham | [SRT](srt/067.srt) | [JPG](thumbs/067.jpg) | [JSON](seo/067.json) | 08:00 08/03/2027 |
 |  | 68 | 2019 Premier League Final Day: One Point Apart, Brighton vs Man City | [SRT](srt/068.srt) | [JPG](thumbs/068.jpg) | [JSON](seo/068.json) | 08:00 09/03/2027 |
-|  | 69 | 2020 Premier League: Champions in an Empty Ground, Aston Villa vs Liverpool | chưa có | [JPG](thumbs/069.jpg) | [JSON](seo/069.json) |  |
-|  | 70 | 2012 Premier League: The Leaders Against Fellaini, Everton vs Man United | chưa có | [JPG](thumbs/070.jpg) | [JSON](seo/070.json) |  |
+|  | 69 | 2020 Premier League: Champions in an Empty Ground, Aston Villa vs Liverpool | [SRT](srt/069.srt) | [JPG](thumbs/069.jpg) | [JSON](seo/069.json) | 08:00 10/03/2027 |
+|  | 70 | 2012 Premier League: The Leaders Against Fellaini, Everton vs Man United | [SRT](srt/070.srt) | [JPG](thumbs/070.jpg) | [JSON](seo/070.json) | 08:00 11/03/2027 |
 |  | 71 | 2009 Premier League: The Champions in Trouble, Man United vs Tottenham | chưa có | [JPG](thumbs/071.jpg) | [JSON](seo/071.json) |  |
 |  | 72 | 2008 North London Derby: Redknapp's First Trip, Arsenal vs Tottenham | chưa có | [JPG](thumbs/072.jpg) | [JSON](seo/072.json) |  |
 |  | 73 | 1996 Premier League: Shearer Meets the Champions, Man United vs Newcastle | chưa có | [JPG](thumbs/073.jpg) | [JSON](seo/073.json) |  |
@@ -88,7 +88,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 82 | 2001 Champions League Final: Kahn Meets Canizares, Bayern Munich vs Valencia | chưa có | [JPG](thumbs/082.jpg) | [JSON](seo/082.json) |  |
 |  | 83 | 1997 Champions League Final: The Holders in Munich, Dortmund vs Juventus | chưa có | [JPG](thumbs/083.jpg) | [JSON](seo/083.json) |  |
 |  | 84 | 1994 Champions League Final: Cruyff's Dream Team, AC Milan vs Barcelona | chưa có | [JPG](thumbs/084.jpg) | [JSON](seo/084.json) |  |
-|  | 85 | 1992 European Cup Final: Cruyff at Wembley, Barcelona vs Sampdoria | chưa có | [JPG](thumbs/085.jpg) | [JSON](seo/085.json) |  |
+|  | 85 | 1992 European Cup Final: Cruyff at Wembley, Barcelona vs Sampdoria | [SRT](srt/085.srt) | [JPG](thumbs/085.jpg) | [JSON](seo/085.json) | 08:00 26/03/2027 |
 |  | 86 | 1987 European Cup Final: Vienna Decides, Bayern Munich vs Porto | chưa có | [JPG](thumbs/086.jpg) | [JSON](seo/086.json) |  |
 |  | 87 | 1993 Champions League Final: Italy Against France, AC Milan vs Marseille | chưa có | [JPG](thumbs/087.jpg) | [JSON](seo/087.json) |  |
 |  | 88 | 1974 European Cup Final: Beckenbauer in Brussels, Atletico vs Bayern Munich | chưa có | [JPG](thumbs/088.jpg) | [JSON](seo/088.json) |  |
