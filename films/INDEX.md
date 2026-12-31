@@ -74,7 +74,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 68 | 2019 Premier League Final Day: One Point Apart, Brighton vs Man City | [SRT](srt/068.srt) | [JPG](thumbs/068.jpg) | [JSON](seo/068.json) | 08:00 09/03/2027 |
 |  | 69 | 2020 Premier League: Champions in an Empty Ground, Aston Villa vs Liverpool | [SRT](srt/069.srt) | [JPG](thumbs/069.jpg) | [JSON](seo/069.json) | 08:00 10/03/2027 |
 |  | 70 | 2012 Premier League: The Leaders Against Fellaini, Everton vs Man United | [SRT](srt/070.srt) | [JPG](thumbs/070.jpg) | [JSON](seo/070.json) | 08:00 11/03/2027 |
-|  | 71 | 2009 Premier League: The Champions in Trouble, Man United vs Tottenham | chưa có | [JPG](thumbs/071.jpg) | [JSON](seo/071.json) |  |
+|  | 71 | 2009 Premier League: The Champions in Trouble, Man United vs Tottenham | [SRT](srt/071.srt) | [JPG](thumbs/071.jpg) | [JSON](seo/071.json) | 08:00 12/03/2027 |
 |  | 72 | 2008 North London Derby: Redknapp's First Trip, Arsenal vs Tottenham | chưa có | [JPG](thumbs/072.jpg) | [JSON](seo/072.json) |  |
 |  | 73 | 1996 Premier League: Shearer Meets the Champions, Man United vs Newcastle | chưa có | [JPG](thumbs/073.jpg) | [JSON](seo/073.json) |  |
 |  | 74 | 2012 North London Derby: Ten Points Between Them, Arsenal vs Tottenham | chưa có | [JPG](thumbs/074.jpg) | [JSON](seo/074.json) |  |

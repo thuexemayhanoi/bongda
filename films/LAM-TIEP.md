@@ -27,11 +27,12 @@ Phim đã khóa thì không sửa `engine/director.py` theo cách làm đổi ch
 - Phim đã ghép mà thiếu bản nhỏ: workflow "Small copy" (`light.yml`), `films="<run>:<mã phim> ..."`.
 - Tiếng hỏng ở phim vẽ trong lượt cũ: `batch.yml` với `pieces=<run đã vẽ>`, không đặt `keep`.
 
-## Cập nhật 31/12/2026, 16:25 VN
-- 68/100 phim đã hẹn giờ (001 đến 068), phụ đề đều là bản của mình. Còn 069 đến 100. Phim lên gần nhất: 068, 9/3/2027.
-- Đang dựng: 52856949154 (069 trở đi, lần lượt), 52935817075 (085 đến 100, từng phim). Hai lượt TRÙNG 085 đến 100: khi lượt đầu dựng tới 085 thì hủy lượt đầu, chỉ lấy các phim đó từ 52935817075.
-- Đã xoá theo lời chủ kênh (31/12): bản trùng CyOwEuF_h_Y và bản nháp hỏng xtMo_r20rMQ. Không còn gì được phép xoá.
-- Chat đã gửi 01 đến 24. Số trong chat = order trừ 20.
-- Máy chủ kênh 4 GB: mỗi lần một phim, một thẻ. Đưa tệp xong chờ `done` rồi mới điền SEO. Trợ giúp ở localStorage sg_H, sg_Q (n: [link, số byte]). `__subs()` báo "closed false" thường vẫn đúng: mở "Chỉnh sửa phụ đề" xem vài dòng đầu.
-- Ảnh bìa: các phim thumbnail false trong youtube.json, thử lại sau 05:00 ngày 1/1.
-- Kỹ năng tải lên dùng cho kênh khác: `films/upload/skill/youtube-chrome-uploader.skill`.
+## Cập nhật 31/12/2026, 19:05 VN
+- 72/100 phim đã hẹn giờ (001 đến 071 và 085), đủ SEO, phụ đề, ảnh bìa. Còn 072 đến 084, 086 đến 100. SEO đủ 100 phim ở films/seo.
+- **Tải lên không cần vidIQ nữa.** Trang YouTube lấy phim thẳng từ artifact GitHub: `python3 films/upload/page/ghlink.py thuexemayhanoi/bongda <run> light-<mã phim>` (link sống 10 phút), rồi các lệnh trong SKILL.md của `films/upload/skill/youtube-chrome-uploader.skill`, đường A. RAW = https://raw.githubusercontent.com/thuexemayhanoi/bongda/main/films/ ; json = RAW+'seo/NNN.json' ; thêm {n, day, hour:'08:00', made_for_kids:false, ai:true, thumbnail:'../thumbs/NNN.jpg', studio:RAW+'upload/page/studio.js'}. github.js còn trong localStorage sg_gh.
+- Xong thì `films/upload/page/book.sh <run> N <mã video>`: phụ đề, youtube.json, tệp chat, trạng thái Excel. Rồi push.
+- Đang dựng: 52856949154 (072 trở đi), 52935817075 (086 đến 100). Hai lượt TRÙNG 085 đến 100: lượt đầu tới 085 thì hủy lượt đầu. 18:05 đến 19:05 cả hai chỉ xếp hàng, không máy nào nhận việc: có thể kênh khác cùng tài khoản đang dùng hết máy GitHub.
+- Trận không khán giả: engine/mix.py có tiếng nền nhẹ thay cho im lặng (phim 069).
+- Chat đã gửi 01 đến 28. Số trong chat = số phim trừ 20.
+- Máy chủ kênh 4 GB: mỗi lần một phim, một thẻ, mỗi browser_batch dưới 3 phút, không gửi nhiều lượt chồng nhau khi trang nặng.
+- Không còn gì được phép xoá.
