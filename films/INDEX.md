@@ -31,7 +31,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 22 | 2012 Champions League Final: Bayern Play at Home, Bayern Munich vs Chelsea | [SRT](srt/022.srt) | [JPG](thumbs/022.jpg) | [JSON](seo/022.json) | 08:00 25/01/2027 |
 |  | 23 | 2012 Champions League Semi-Final: Can Anyone Stop Messi? Barcelona vs Chelsea | [SRT](srt/023.srt) | [JPG](thumbs/023.jpg) | [JSON](seo/023.json) | 08:00 26/01/2027 |
 |  | 25 | Euro 96 Semi-Final: Wembley Holds Its Breath, England vs Germany | [SRT](srt/025.srt) | [JPG](thumbs/025.jpg) | [JSON](seo/025.json) | 08:00 27/01/2027 |
-|  | 26 | 2014 Title Race: Monday Night at Selhurst Park, Crystal Palace vs Liverpool | chưa có | [JPG](thumbs/026.jpg) | [JSON](seo/026.json) | 08:00 28/01/2027 |
+|  | 26 | 2014 Title Race: Monday Night at Selhurst Park, Crystal Palace vs Liverpool | [SRT](srt/026.srt) | [JPG](thumbs/026.jpg) | [JSON](seo/026.json) | 08:00 28/01/2027 |
 |  | 27 | 2014 Title Race: Mourinho Comes to Anfield, Chelsea vs Liverpool | [SRT](srt/027.srt) | [JPG](thumbs/027.jpg) | [JSON](seo/027.json) | 08:00 29/01/2027 |
 |  | 29 | 2004 Champions League: Three Goals Behind at the Riazor, AC Milan vs Deportivo | [SRT](srt/029.srt) | [JPG](thumbs/029.jpg) | [JSON](seo/029.json) | 08:00 30/01/2027 |
 |  | 30 | Euro 2004 Final: The Outsiders and the Hosts, Greece vs Portugal | [SRT](srt/030.srt) | [JPG](thumbs/030.jpg) | [JSON](seo/030.json) | 08:00 31/01/2027 |
@@ -49,18 +49,18 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 42 | Euro 88 Final: Gullit and Van Basten in Munich, Netherlands vs Soviet Union | [SRT](srt/042.srt) | [JPG](thumbs/042.jpg) | [JSON](seo/042.json) | 08:00 12/02/2027 |
 |  | 44 | Euro 92 Final: The Team That Was on Holiday, Denmark vs Germany | [SRT](srt/044.srt) | [JPG](thumbs/044.jpg) | [JSON](seo/044.json) | 08:00 13/02/2027 |
 |  | 45 | 2011 Premier League: A Young Arsenal at Old Trafford, Arsenal vs Man United | [SRT](srt/045.srt) | [JPG](thumbs/045.jpg) | [JSON](seo/045.json) | 08:00 14/02/2027 |
-|  | 46 | 1993 Premier League: 26 Years of Waiting, Man United vs Sheffield Wednesday | chưa có | [JPG](thumbs/046.jpg) | [JSON](seo/046.json) |  |
-|  | 47 | Euro 2000 Final: The World Champions in Rotterdam, France vs Italy | chưa có | [JPG](thumbs/047.jpg) | [JSON](seo/047.json) |  |
+|  | 46 | 1993 Premier League: 26 Years of Waiting, Man United vs Sheffield Wednesday | [SRT](srt/046.srt) | [JPG](thumbs/046.jpg) | [JSON](seo/046.json) | 08:00 15/02/2027 |
+|  | 47 | Euro 2000 Final: The World Champions in Rotterdam, France vs Italy | [SRT](srt/047.srt) | [JPG](thumbs/047.jpg) | [JSON](seo/047.json) | 08:00 16/02/2027 |
 |  | 48 | 2019 Title Race: No Room for Error, Leicester vs Man City | [SRT](srt/048.srt) | [JPG](thumbs/048.jpg) | [JSON](seo/048.json) | 08:00 17/02/2027 |
 |  | 49 | Euro 84 Semi-Final: Platini's Summer, France vs Portugal | chưa có | [JPG](thumbs/049.jpg) | [JSON](seo/049.json) |  |
 |  | 50 | 2004 Premier League: The Title at Stake in North London, Arsenal vs Tottenham | [SRT](srt/050.srt) | [JPG](thumbs/050.jpg) | [JSON](seo/050.json) | 08:00 19/02/2027 |
 |  | 51 | 2022 Champions League Semi-Final: The First Leg, Man City vs Real Madrid | [SRT](srt/051.srt) | [JPG](thumbs/051.jpg) | [JSON](seo/051.json) | 08:00 20/02/2027 |
-|  | 52 | 2018 Champions League Final: Klopp Against the Holders, Liverpool vs Real Madrid | chưa có | [JPG](thumbs/052.jpg) | [JSON](seo/052.json) |  |
-|  | 53 | 2002 Champions League Final: Zidane in Glasgow, Leverkusen vs Real Madrid | chưa có | [JPG](thumbs/053.jpg) | [JSON](seo/053.json) |  |
-|  | 54 | 2006 Champions League Final: Henry Meets Ronaldinho, Arsenal vs Barcelona | chưa có | [JPG](thumbs/054.jpg) | [JSON](seo/054.json) |  |
-|  | 55 | 2011 Champions League Final: Messi at Wembley, Barcelona vs Man United | chưa có | [JPG](thumbs/055.jpg) | [JSON](seo/055.json) |  |
-|  | 56 | Euro 2004 Quarter-Final: Young Rooney in Lisbon, England vs Portugal | chưa có | [JPG](thumbs/056.jpg) | [JSON](seo/056.json) |  |
-|  | 57 | Euro 2016 Last 16: The Smallest Nation, England vs Iceland | chưa có | [JPG](thumbs/057.jpg) | [JSON](seo/057.json) |  |
+|  | 52 | 2018 Champions League Final: Klopp Against the Holders, Liverpool vs Real Madrid | [SRT](srt/052.srt) | [JPG](thumbs/052.jpg) | [JSON](seo/052.json) | 08:00 21/02/2027 |
+|  | 53 | 2002 Champions League Final: Zidane in Glasgow, Leverkusen vs Real Madrid | [SRT](srt/053.srt) | [JPG](thumbs/053.jpg) | [JSON](seo/053.json) | 08:00 22/02/2027 |
+|  | 54 | 2006 Champions League Final: Henry Meets Ronaldinho, Arsenal vs Barcelona | [SRT](srt/054.srt) | [JPG](thumbs/054.jpg) | [JSON](seo/054.json) | 08:00 23/02/2027 |
+|  | 55 | 2011 Champions League Final: Messi at Wembley, Barcelona vs Man United | [SRT](srt/055.srt) | [JPG](thumbs/055.jpg) | [JSON](seo/055.json) | 08:00 24/02/2027 |
+|  | 56 | Euro 2004 Quarter-Final: Young Rooney in Lisbon, England vs Portugal | [SRT](srt/056.srt) | [JPG](thumbs/056.jpg) | [JSON](seo/056.json) | 08:00 25/02/2027 |
+|  | 57 | Euro 2016 Last 16: The Smallest Nation, England vs Iceland | [SRT](srt/057.srt) | [JPG](thumbs/057.jpg) | [JSON](seo/057.json) | 08:00 26/02/2027 |
 |  | 58 | 2016 Champions League Final: Madrid Against Madrid, Atletico vs Real Madrid | [SRT](srt/058.srt) | [JPG](thumbs/058.jpg) | [JSON](seo/058.json) | 08:00 27/02/2027 |
 |  | 59 | 2009 Champions League Semi-Final: Tension in London, Barcelona vs Chelsea | [SRT](srt/059.srt) | [JPG](thumbs/059.jpg) | [JSON](seo/059.json) | 08:00 28/02/2027 |
 |  | 60 | 2005 Champions League: Mourinho Meets Ronaldinho, Barcelona vs Chelsea | chưa có | [JPG](thumbs/060.jpg) | [JSON](seo/060.json) |  |
