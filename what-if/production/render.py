@@ -110,6 +110,10 @@ def synth(source,work,P,beats):
         # Whisper often writes spoken single-digit numbers as digits; canonicalize
         # exact numeral equivalents without weakening the omission threshold.
         aliases.update({str(i):w for i,w in enumerate(('zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'))})
+        # Expand exact two-digit numbers into the same spoken token sequence.
+        tens = {20:'twenty',30:'thirty',40:'forty',50:'fifty',60:'sixty',70:'seventy',80:'eighty',90:'ninety'}
+        for i in range(21,100):
+            aliases[str(i)] = tens[(i//10)*10] + (' ' + aliases[str(i%10)] if i%10 else '')
         import unicodedata
         def norm(w):
             k=V.bare(unicodedata.normalize('NFKD',w).encode('ascii','ignore').decode())
@@ -117,7 +121,7 @@ def synth(source,work,P,beats):
         # Orthography only: a written hyphenated compound and the same
         # spoken words separated by spaces are equivalent, not omissions.
         def terms(s):
-            return [norm(w) for w in re.split(r'[\s\-‐‑–]+',s) if norm(w)]
+            return [token for w in re.split(r'[\s\-‐‑–]+',s) for token in norm(w).split()]
         return difflib.SequenceMatcher(None,terms(text),terms(' '.join(w[0] for w in heard)),autojunk=False).ratio()
     # Record one scene as a natural continuous read. Keep each visual cut
     # at its original approximate position, then move its boundary to speech.
