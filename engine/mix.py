@@ -17,6 +17,20 @@ STANDS = 0.8  # how loud the people in the stands are, against commentary, ball 
 CROWD = ("crowd_", "applause", "stand_drums", "samba", "trumpet_call", "air_horn", "rattle")
 
 
+def air(d=23):
+    "the open air of a ground without people: low wind that comes and goes, quiet, never quite silent; a loop"
+    q, n, o = np.random.default_rng(2020), int(d * SR), []
+    for _ in (0, 1):
+        z = q.normal(size=n + 2 * SR)
+        y = 1.0 * band(z, 70, 320) + 0.35 * band(z, 320, 1400)
+        g = np.interp(np.arange(len(y)) / SR, np.arange(0, d + 5, 1.7), 0.75 + 0.5 * q.uniform(size=len(np.arange(0, d + 5, 1.7))))
+        y, w = y * g, np.linspace(0, 1, 2 * SR)
+        y[: 2 * SR] = y[: 2 * SR] * np.sqrt(w) + y[n:] * np.sqrt(1 - w)  # the end runs into the start
+        o.append(y[:n])
+    o = np.stack(o, 1)
+    return (o * 0.01 / np.sqrt((o**2).mean())).astype(np.float32)
+
+
 def lib():
     A = {}
     for f in glob.glob(f"{ROOT}/assets/audio/*"):
@@ -26,6 +40,7 @@ def lib():
     st = lambda x: np.stack([x, x], 1).astype(np.float32)
     A["whistle_short"], A["whistle_long"] = st(whistle(0.28)), st(whistle(1.15))
     A["whoosh_low"] = st(whoosh(1.2, 150, 900))
+    A["air"] = air()
     return A
 
 
@@ -173,7 +188,7 @@ def plan(r):
         beds.append(("rain", 0.3, T, np.ones(len(T))))
     if (d.get("info") or {}).get("attendance") == 0:  # played behind closed doors: only the ball, the players and the referee
         E = [q for q in E if not q[1].startswith(CROWD)]
-        beds = [q for q in beds if not q[0].startswith(CROWD)]
+        beds = [q for q in beds if not q[0].startswith(CROWD)] + [("air", 0.34, T, np.ones(len(T)))]
     return sorted(E), beds
 
 
