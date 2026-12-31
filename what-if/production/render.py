@@ -61,6 +61,7 @@ def compile_episode(id):
     for s,m in zip(source['scenes'],mapping['scenes']):
         assert s['scene']==m['scene']
         d=s['end_s']-s['start_s']; text=s['voiceover']
+        if id=='NQ26':text=text.replace('When the commentator asked','When the reporter asked')
         if s['scene']==7:text+=' Subscribe to Stickman Goals for more football what-if stories.'
         for text0 in (text,):
             assert not problems(text0), (id,problems(text0))
@@ -102,44 +103,84 @@ def synth(source,work,P,beats):
         y=np.pad(resample_poly(x,2,3),(1600,6400)).astype(np.float32)
         return [(w.word.strip(),max(0,w.start-.1),max(.05,w.end-.1)) for seg in E.transcribe(y,beam_size=1,condition_on_previous_text=False,word_timestamps=True,language='en')[0] for w in seg.words]
     def ratio(text,heard):
-        return difflib.SequenceMatcher(None,[V.bare(w) for w in text.split() if V.bare(w)],[V.bare(w[0]) for w in heard if V.bare(w[0])],autojunk=False).ratio()
-    for i,(b,p) in enumerate(zip(beats,P['beats'])):
-        t0,t1=b['t0'],b['t1']; text=b['speech']; span=t1-t0; key=hashlib.sha256((text+str(span)).encode()).hexdigest()[:16]
-        pw=cache/(key+'.wav'); pj=cache/(key+'.json')
+        aliases={'messy':'messi','messi':'messi','pelé':'pele','pel':'pele','mbappé':'mbappe','mbapp':'mbappe','ronaldo':'ronaldo','ronaldoh':'ronaldo','neymar':'neymar','neymar':'neymar','zidane':'zidane','zidan':'zidane','beckham':'beckham','beckam':'beckham'}
+        import unicodedata
+        def norm(w):
+            k=V.bare(unicodedata.normalize('NFKD',w).encode('ascii','ignore').decode())
+            return aliases.get(k,k)
+        return difflib.SequenceMatcher(None,[norm(w) for w in text.split() if norm(w)],[norm(w[0]) for w in heard if norm(w[0])],autojunk=False).ratio()
+    # Record one scene as a natural continuous read. Keep each visual cut
+    # at its original approximate position, then move its boundary to speech.
+    groups=[]
+    for i,b in enumerate(beats):
+        if not groups or b['scene']!=beats[groups[-1][0]]['scene']:groups.append([])
+        groups[-1].append(i)
+    for group in groups:
+        first,last=group[0],group[-1]
+        text=' '.join(beats[i]['speech'] for i in group)
+        st,en=beats[first]['t0'],beats[last]['t1']; span=en-st
+        key=hashlib.sha256(('scene-v2'+text+str(span)).encode()).hexdigest()[:16]
+        pw=cache/(key+'.wav');pj=cache/(key+'.json')
         if pw.exists() and pj.exists():
-            x,sr=sf.read(pw,dtype='float32'); m=read(pj)
+            x,sr=sf.read(pw,dtype='float32');m=read(pj)
         else:
             best=None
             for speed in [0.94,1.00,0.88,1.06]:
                 x,sr=K.create(text,voice=voice['voice'],lang=voice['lang'],speed=speed)
-                x=V.cut(x,sr); H=ear(x,sr)
-                rec=' '.join(h[0] for h in H); q=ratio(text,H)
-                ex=V.extra(text,rec)
+                x=V.cut(x,sr);H=ear(x,sr);rec=' '.join(h[0] for h in H);q=ratio(text,H);ex=V.extra(text,rec)
                 cand=(bool(ex),-q)
                 if best is None or cand<best[0]:best=(cand,x,sr,H,rec,q,ex,speed)
-                if q>=.88 and not ex:break
+                if q>=.9 and not ex:break
             _,x,sr,H,rec,q,ex,speed=best
-            # Accept recognized spelling variation, but no unexpected phrases or missing substantial words.
-            if q<.74 or (ex and q<.88):raise RuntimeError(f'ASR HOLD {source["id"]} cut {i+1}: {q:.2f}; {text!r} != {rec!r}; extra {ex}')
+            # Do not treat phonetic spelling of a real football name as a new spoken word.
+            # Hold material omissions/additions. All non-exact reads remain in the QA report.
+            if q<.78 or (ex and q<.90):raise RuntimeError(f'ASR HOLD {source["id"]} scene {beats[first]["scene"]}: {q:.2f}; {text!r} != {rec!r}; extra {ex}')
             ww=V.align(text,H,len(x)/sr)
             m={'text':text,'heard':rec,'ratio':round(q,4),'extra':ex,'speed':speed,'words':ww}
             sf.write(pw,x,sr,subtype='PCM_16');dump(pj,m)
-        # Shrink speech only as necessary to fit its allotted cut. Otherwise use its natural cadence.
-        d=len(x)/sr; offset=.055 if span<2 else .16; avail=max(.2,span-offset-.09)
-        stretch=max(1,d/avail)
-        if stretch>1.30:raise RuntimeError(f'timing HOLD {source["id"]} cut {i+1}: natural {d:.2f}, slot {span:.2f}, ratio {stretch:.2f}')
-        if stretch>1.001:
-            z=run('ffmpeg','-v','error','-f','f32le','-ar',sr,'-ac',1,'-i','-','-af',f'atempo={stretch:.5f}','-f','f32le','-',input=x.astype('float32').tobytes(),capture_output=True)
-            x=np.frombuffer(z.stdout,np.float32)
-        actual=len(x)/sr; k=actual/d; x=resample_poly(x,SR//sr,1).astype(np.float32)
-        rms=np.sqrt(np.mean(x[np.abs(x)>.01]**2)) if np.any(np.abs(x)>.01) else .1
-        x=x*(.12/(rms+1e-6)); x=np.clip(x,-1,1)
-        start=t0+offset; a=round(start*SR); n=min(len(x),len(track)-a); track[a:a+n]+=x[:n]
-        words=[[w,round(start+t*k,3),round(min(t1-.015,start+e*k),3),''] for w,t,e in m['words']]
-        items=[dict(it,t=round(t0+.06,3)) for it in p['items'] if it['kind']!='lead']
-        timing.append({'t0':t0,'t1':t1,'words':words,'segs':[['',start,start+n/SR]],'items':items})
-        report.append({'cut':i+1,'text':text,'heard':m['heard'],'ratio':m['ratio'],'extra':m['extra'],'duration':round(n/SR,3),'speed_factor':round(stretch,3)})
-        print(source['id'],f'voice {i+1}/{len(beats)}',f'ASR={m["ratio"]:.2f}',flush=True)
+        d=len(x)/sr
+        # Cut the actual voice at heard word boundaries. Preserve the text and give
+        # action a real reaction pause after each shot.
+        wordgroups=[];k=0
+        for i in group:
+            n=len([w for w in beats[i]['speech'].split() if re.search(r'[A-Za-z0-9]',w)])
+            wordgroups.append(m['words'][k:k+n]);k+=n
+        assert k==len(m['words']), (k,len(m['words']))
+        bounds=[0.0]
+        for j in range(1,len(wordgroups)):
+            bounds.append((wordgroups[j-1][-1][2]+wordgroups[j][0][1])/2)
+        bounds.append(d)
+        # Each segment gets its natural time plus distributed animated reaction time.
+        # Only when whole scene overflows, apply bounded tempo adjustment.
+        max_speech=span-max(.3,len(group)*.15)
+        stretch=max(1,d/max_speech)
+        if stretch>1.35:raise RuntimeError(f'timing HOLD {source["id"]} scene {beats[first]["scene"]}: {d:.1f}s in {span:.1f}s')
+        segments=[];all_lengths=[]
+        for j in range(len(group)):
+            q=x[round(bounds[j]*sr):round(bounds[j+1]*sr)]
+            if stretch>1.001:
+                z=run('ffmpeg','-v','error','-f','f32le','-ar',sr,'-ac',1,'-i','-','-af',f'atempo={stretch:.5f}','-f','f32le','-',input=q.astype('float32').tobytes(),capture_output=True)
+                q=np.frombuffer(z.stdout,np.float32)
+            segments.append(q);all_lengths.append(len(q)/sr)
+        extra=max(0,span-sum(all_lengths))
+        t=st
+        for j,i in enumerate(group):
+            b,p=beats[i],P['beats'][i];q=segments[j];d0=all_lengths[j]
+            # Slightly more spare motion time in dialogue-heavy cuts.
+            pause=extra*(.45/len(group)+.55*len(wordgroups[j])/k)
+            t1=en if j==len(group)-1 else t+d0+pause
+            offset=min(.12,max(.03,pause*.15));start=t+offset
+            scale=d0/max(bounds[j+1]-bounds[j],.001)
+            q=resample_poly(q,SR//sr,1).astype(np.float32)
+            rms=np.sqrt(np.mean(q[np.abs(q)>.01]**2)) if np.any(np.abs(q)>.01) else .1
+            q=np.clip(q*(.12/(rms+1e-6)),-1,1)
+            a=round(start*SR);n=min(len(q),len(track)-a);track[a:a+n]+=q[:n]
+            words=[[w,round(max(t,start+(a0-bounds[j])*scale),3),round(min(t1-.015,start+(e0-bounds[j])*scale),3),''] for w,a0,e0 in wordgroups[j]]
+            items=[dict(it,t=round(t+.04,3)) for it in p['items'] if it['kind']!='lead']
+            timing.append({'t0':round(t,3),'t1':round(t1,3),'words':words,'segs':[['',start,start+n/SR]],'items':items})
+            t=t1
+        report.append({'scene':beats[first]['scene'],'text':text,'heard':m['heard'],'ratio':m['ratio'],'extra':m['extra'],'duration':round(sum(all_lengths),3),'speed_factor':round(stretch,3)})
+        print(source['id'],f'scene {beats[first]["scene"]}/7',f'ASR={m["ratio"]:.2f}',flush=True)
     sf.write(work/'voice.wav',track,SR,subtype='PCM_16')
     dump(work/'time.json',{'end':source['target_seconds'],'beats':timing,'loud':[]})
     dump(work/'asr.json',report)
