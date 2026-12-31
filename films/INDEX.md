@@ -52,7 +52,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 46 | 1993 Premier League: 26 Years of Waiting, Man United vs Sheffield Wednesday | [SRT](srt/046.srt) | [JPG](thumbs/046.jpg) | [JSON](seo/046.json) | 08:00 15/02/2027 |
 |  | 47 | Euro 2000 Final: The World Champions in Rotterdam, France vs Italy | [SRT](srt/047.srt) | [JPG](thumbs/047.jpg) | [JSON](seo/047.json) | 08:00 16/02/2027 |
 |  | 48 | 2019 Title Race: No Room for Error, Leicester vs Man City | [SRT](srt/048.srt) | [JPG](thumbs/048.jpg) | [JSON](seo/048.json) | 08:00 17/02/2027 |
-|  | 49 | Euro 84 Semi-Final: Platini's Summer, France vs Portugal | chưa có | [JPG](thumbs/049.jpg) | [JSON](seo/049.json) |  |
+|  | 49 | Euro 84 Semi-Final: Platini's Summer, France vs Portugal | [SRT](srt/049.srt) | [JPG](thumbs/049.jpg) | [JSON](seo/049.json) | 08:00 18/02/2027 |
 |  | 50 | 2004 Premier League: The Title at Stake in North London, Arsenal vs Tottenham | [SRT](srt/050.srt) | [JPG](thumbs/050.jpg) | [JSON](seo/050.json) | 08:00 19/02/2027 |
 |  | 51 | 2022 Champions League Semi-Final: The First Leg, Man City vs Real Madrid | [SRT](srt/051.srt) | [JPG](thumbs/051.jpg) | [JSON](seo/051.json) | 08:00 20/02/2027 |
 |  | 52 | 2018 Champions League Final: Klopp Against the Holders, Liverpool vs Real Madrid | [SRT](srt/052.srt) | [JPG](thumbs/052.jpg) | [JSON](seo/052.json) | 08:00 21/02/2027 |
@@ -66,12 +66,12 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 60 | 2005 Champions League: Mourinho Meets Ronaldinho, Barcelona vs Chelsea | [SRT](srt/060.srt) | [JPG](thumbs/060.jpg) | [JSON](seo/060.json) | 08:00 01/03/2027 |
 |  | 61 | 2024 Champions League Semi-Final: Old Rivals, Bayern Munich vs Real Madrid | [SRT](srt/061.srt) | [JPG](thumbs/061.jpg) | [JSON](seo/061.json) | 08:00 02/03/2027 |
 |  | 62 | 2025 Champions League Final: Experience Against Youth, Inter vs PSG | [SRT](srt/062.srt) | [JPG](thumbs/062.jpg) | [JSON](seo/062.json) | 08:00 03/03/2027 |
-|  | 63 | 2013 Champions League Final: Germany Takes Wembley, Bayern Munich vs Dortmund | chưa có | [JPG](thumbs/063.jpg) | [JSON](seo/063.json) |  |
-|  | 64 | Euro 2020 Last 16: Modric Against a Young Spain, Croatia vs Spain | chưa có | [JPG](thumbs/064.jpg) | [JSON](seo/064.json) |  |
-|  | 65 | Euro 2024 Quarter-Final: The Hosts Meet the Favourites, Germany vs Spain | chưa có | [JPG](thumbs/065.jpg) | [JSON](seo/065.json) |  |
-|  | 66 | 1997 Premier League: Anfield, One Year Later, Liverpool vs Newcastle | chưa có | [JPG](thumbs/066.jpg) | [JSON](seo/066.json) |  |
-|  | 67 | 2016 Premier League: Leicester Are Watching, Chelsea vs Tottenham | chưa có | [JPG](thumbs/067.jpg) | [JSON](seo/067.json) |  |
-|  | 68 | 2019 Premier League Final Day: One Point Apart, Brighton vs Man City | chưa có | [JPG](thumbs/068.jpg) | [JSON](seo/068.json) |  |
+|  | 63 | 2013 Champions League Final: Germany Takes Wembley, Bayern Munich vs Dortmund | [SRT](srt/063.srt) | [JPG](thumbs/063.jpg) | [JSON](seo/063.json) | 08:00 04/03/2027 |
+|  | 64 | Euro 2020 Last 16: Modric Against a Young Spain, Croatia vs Spain | [SRT](srt/064.srt) | [JPG](thumbs/064.jpg) | [JSON](seo/064.json) | 08:00 05/03/2027 |
+|  | 65 | Euro 2024 Quarter-Final: The Hosts Meet the Favourites, Germany vs Spain | [SRT](srt/065.srt) | [JPG](thumbs/065.jpg) | [JSON](seo/065.json) | 08:00 06/03/2027 |
+|  | 66 | 1997 Premier League: Anfield, One Year Later, Liverpool vs Newcastle | [SRT](srt/066.srt) | [JPG](thumbs/066.jpg) | [JSON](seo/066.json) | 08:00 07/03/2027 |
+|  | 67 | 2016 Premier League: Leicester Are Watching, Chelsea vs Tottenham | [SRT](srt/067.srt) | [JPG](thumbs/067.jpg) | [JSON](seo/067.json) | 08:00 08/03/2027 |
+|  | 68 | 2019 Premier League Final Day: One Point Apart, Brighton vs Man City | [SRT](srt/068.srt) | [JPG](thumbs/068.jpg) | [JSON](seo/068.json) | 08:00 09/03/2027 |
 |  | 69 | 2020 Premier League: Champions in an Empty Ground, Aston Villa vs Liverpool | chưa có | [JPG](thumbs/069.jpg) | [JSON](seo/069.json) |  |
 |  | 70 | 2012 Premier League: The Leaders Against Fellaini, Everton vs Man United | chưa có | [JPG](thumbs/070.jpg) | [JSON](seo/070.json) |  |
 |  | 71 | 2009 Premier League: The Champions in Trouble, Man United vs Tottenham | chưa có | [JPG](thumbs/071.jpg) | [JSON](seo/071.json) |  |
