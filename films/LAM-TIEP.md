@@ -18,11 +18,11 @@ Mỗi ngày một phim, 08:00 giờ Việt Nam (20:00 New York). Thứ tự `ord
 
 Phim đã khóa thì không sửa `engine/director.py` theo cách làm đổi chúng.
 
-## 31/12/2026: chữ phụ đề tràn mép hình
+## Trạng thái 31/12/2026, 08:00
 
-Câu dài hơn khoảng 190 ký tự bị cắt hai mép. `engine/reel.py` (`pages`) giờ chia câu dài thành từng trang. Phim vẽ trước 03:00 ngày 31/12 thì sửa như sau, không vẽ lại cả phim:
-
-- Trên GitHub: `batch.yml` với `pieces=<run đã vẽ>` và `keep=true` (giữ tiếng cũ, chỉ vẽ lại các đoạn 10 giây có chữ tràn). Đang chạy: 031, 033, 040, 041, 045, 048, 050, 051, 058, 059, 061, 062.
-- Trên máy này: `python3 make.py fix N --jobs 1` rồi `films/tools/splice.sh <run có film-> N ORDER` (ra `pack.mp4` để tải lên). 029 và 033 làm cách này. 039 do run 52767036009 vẽ nên cũng phải làm cách này.
-
-Tất cả phim còn lại đã nằm trong hàng dựng: run 52829155942 (034 đến 049), 52829225856 (052 đến 100). Không còn phim nào chờ kiểm. Danh sách phát "Premier League Classics" đã tạo.
+- Đang chờ gì, phim nào xong mà chưa lên kênh: `films/tools/state.sh` (một dòng mỗi lượt, `ready:` là đã có bản nhỏ để tải lên). Đã lên kênh: `films/youtube.json`.
+- Tải lên: `get.sh <run> N ORDER`, gửi `pack.mp4` qua vidIQ (`send.sh`), rồi các bước trong `films/upload/README.md`. Làm từng phim một trong một thẻ, vì Chrome cho thẻ nền ngủ.
+- **Ảnh bìa**: YouTube giới hạn số ảnh bìa mỗi ngày. Phim nào `thumbnail: false` trong `youtube.json` là chưa có. `films/upload/thumbs.py` gói các ảnh thiếu vào một file nhỏ để gắn sau.
+- Câu phụ đề dài được chia trang (`pages` trong `engine/reel.py`). Phim vẽ trước 03:00 ngày 31/12: `batch.yml` với `pieces=<run đã vẽ>`, `keep=true`, hoặc `films/tools/local.sh` trên máy này.
+- Phim đã ghép mà thiếu bản nhỏ: workflow "Small copy" (`light.yml`), `films="<run>:<mã phim> ..."`.
+- Tiếng hỏng ở phim vẽ trong lượt cũ: `batch.yml` với `pieces=<run đã vẽ>`, không đặt `keep`.

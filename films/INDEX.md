@@ -44,8 +44,8 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 37 | 2011 Premier League: A Saturday at St James' Park, Arsenal vs Newcastle | chưa có | [JPG](thumbs/037.jpg) | [JSON](seo/037.json) |  |
 |  | 38 | 1962 European Cup Final: Old Kings, Young Eusebio, Benfica vs Real Madrid | chưa có | [JPG](thumbs/038.jpg) | [JSON](seo/038.json) |  |
 |  | 39 | Euro 2020 Last 16: World Champions in Bucharest, France vs Switzerland | chưa có | [JPG](thumbs/039.jpg) | [JSON](seo/039.json) |  |
-|  | 40 | 2012 Premier League: The Title Derby, Man City vs Man United | chưa có | [JPG](thumbs/040.jpg) | [JSON](seo/040.json) |  |
-|  | 41 | 2014 Title Race: The Biggest Sunday, Liverpool vs Man City | chưa có | [JPG](thumbs/041.jpg) | [JSON](seo/041.json) |  |
+|  | 40 | 2012 Premier League: The Title Derby, Man City vs Man United | [SRT](srt/040.srt) | [JPG](thumbs/040.jpg) | [JSON](seo/040.json) | 08:00 10/02/2027 |
+|  | 41 | 2014 Title Race: The Biggest Sunday, Liverpool vs Man City | [SRT](srt/041.srt) | [JPG](thumbs/041.jpg) | [JSON](seo/041.json) | 08:00 11/02/2027 |
 |  | 42 | Euro 88 Final: Gullit and Van Basten in Munich, Netherlands vs Soviet Union | chưa có | [JPG](thumbs/042.jpg) | [JSON](seo/042.json) |  |
 |  | 44 | Euro 92 Final: The Team That Was on Holiday, Denmark vs Germany | chưa có | [JPG](thumbs/044.jpg) | [JSON](seo/044.json) |  |
 |  | 45 | 2011 Premier League: A Young Arsenal at Old Trafford, Arsenal vs Man United | [SRT](srt/045.srt) | [JPG](thumbs/045.jpg) | [JSON](seo/045.json) | 08:00 14/02/2027 |
@@ -64,8 +64,8 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 58 | 2016 Champions League Final: Madrid Against Madrid, Atletico vs Real Madrid | [SRT](srt/058.srt) | [JPG](thumbs/058.jpg) | [JSON](seo/058.json) | 08:00 27/02/2027 |
 |  | 59 | 2009 Champions League Semi-Final: Tension in London, Barcelona vs Chelsea | [SRT](srt/059.srt) | [JPG](thumbs/059.jpg) | [JSON](seo/059.json) | 08:00 28/02/2027 |
 |  | 60 | 2005 Champions League: Mourinho Meets Ronaldinho, Barcelona vs Chelsea | chưa có | [JPG](thumbs/060.jpg) | [JSON](seo/060.json) |  |
-|  | 61 | 2024 Champions League Semi-Final: Old Rivals, Bayern Munich vs Real Madrid | chưa có | [JPG](thumbs/061.jpg) | [JSON](seo/061.json) |  |
-|  | 62 | 2025 Champions League Final: Experience Against Youth, Inter vs PSG | chưa có | [JPG](thumbs/062.jpg) | [JSON](seo/062.json) |  |
+|  | 61 | 2024 Champions League Semi-Final: Old Rivals, Bayern Munich vs Real Madrid | [SRT](srt/061.srt) | [JPG](thumbs/061.jpg) | [JSON](seo/061.json) | 08:00 02/03/2027 |
+|  | 62 | 2025 Champions League Final: Experience Against Youth, Inter vs PSG | [SRT](srt/062.srt) | [JPG](thumbs/062.jpg) | [JSON](seo/062.json) | 08:00 03/03/2027 |
 |  | 63 | 2013 Champions League Final: Germany Takes Wembley, Bayern Munich vs Dortmund | chưa có | [JPG](thumbs/063.jpg) | [JSON](seo/063.json) |  |
 |  | 64 | Euro 2020 Last 16: Modric Against a Young Spain, Croatia vs Spain | chưa có | [JPG](thumbs/064.jpg) | [JSON](seo/064.json) |  |
 |  | 65 | Euro 2024 Quarter-Final: The Hosts Meet the Favourites, Germany vs Spain | chưa có | [JPG](thumbs/065.jpg) | [JSON](seo/065.json) |  |
