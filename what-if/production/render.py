@@ -114,7 +114,11 @@ def synth(source,work,P,beats):
         def norm(w):
             k=V.bare(unicodedata.normalize('NFKD',w).encode('ascii','ignore').decode())
             return aliases.get(k,k)
-        return difflib.SequenceMatcher(None,[norm(w) for w in text.split() if norm(w)],[norm(w[0]) for w in heard if norm(w[0])],autojunk=False).ratio()
+        # Orthography only: a written hyphenated compound and the same
+        # spoken words separated by spaces are equivalent, not omissions.
+        def terms(s):
+            return [norm(w) for w in re.split(r'[\s\-‐‑–]+',s) if norm(w)]
+        return difflib.SequenceMatcher(None,terms(text),terms(' '.join(w[0] for w in heard)),autojunk=False).ratio()
     # Record one scene as a natural continuous read. Keep each visual cut
     # at its original approximate position, then move its boundary to speech.
     groups=[]
