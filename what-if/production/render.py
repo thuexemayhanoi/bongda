@@ -96,7 +96,10 @@ def synth(source,work,P,beats):
     from faster_whisper import WhisperModel
     K=Kokoro(str(MODELS/'kokoro-v1.0.onnx'),str(MODELS/'voices-v1.0.bin'))
     voice=read(ROOT/'data'/'voices.json')['voices']['main']
-    E=WhisperModel('small.en',device='cpu',compute_type='int8',cpu_threads=2)
+    # Reuse the fully downloaded local ASR model; only fetch on first bootstrap.
+    snapshots=MODELS/'hf'/'hub'/'models--Systran--faster-whisper-small.en'/'snapshots'
+    local=next((p for p in sorted(snapshots.glob('*')) if (p/'model.bin').is_file() and (p/'tokenizer.json').is_file() and (p/'config.json').is_file()),None)
+    E=WhisperModel(str(local) if local else 'small.en',device='cpu',compute_type='int8',cpu_threads=2,local_files_only=bool(local))
     track=np.zeros(round(source['target_seconds']*SR),np.float32); timing=[]; report=[]
     cache=work/'say'; cache.mkdir(exist_ok=True)
     def ear(x,sr):
