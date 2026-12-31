@@ -38,7 +38,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 31 | 1960 European Cup Final: 127,000 at Hampden Park, Frankfurt vs Real Madrid | [SRT](srt/031.srt) | [JPG](thumbs/031.jpg) | [JSON](seo/031.json) | 08:00 01/02/2027 |
 |  | 32 | 2011 Manchester Derby: The Noisy Neighbours, Man City vs Man United | chưa có | [JPG](thumbs/032.jpg) | [JSON](seo/032.json) |  |
 |  | 33 | 1999 Premier League Final Day: Arsenal Are Watching, Man United vs Tottenham | [SRT](srt/033.srt) | [JPG](thumbs/033.jpg) | [JSON](seo/033.json) | 08:00 03/02/2027 |
-|  | 34 | 2009 Premier League: Arshavin at Anfield, Arsenal vs Liverpool | chưa có | [JPG](thumbs/034.jpg) | [JSON](seo/034.json) |  |
+|  | 34 | 2009 Premier League: Arshavin at Anfield, Arsenal vs Liverpool | [SRT](srt/034.srt) | [JPG](thumbs/034.jpg) | [JSON](seo/034.json) | 08:00 04/02/2027 |
 |  | 35 | 1968 European Cup Final: Ten Years After Munich, Benfica vs Man United | chưa có | [JPG](thumbs/035.jpg) | [JSON](seo/035.json) |  |
 |  | 36 | Euro 1976 Final: A New Kind of Penalty, Czechoslovakia vs West Germany | chưa có | [JPG](thumbs/036.jpg) | [JSON](seo/036.json) |  |
 |  | 37 | 2011 Premier League: A Saturday at St James' Park, Arsenal vs Newcastle | chưa có | [JPG](thumbs/037.jpg) | [JSON](seo/037.json) |  |
@@ -54,7 +54,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 48 | 2019 Title Race: No Room for Error, Leicester vs Man City | [SRT](srt/048.srt) | [JPG](thumbs/048.jpg) | [JSON](seo/048.json) | 08:00 17/02/2027 |
 |  | 49 | Euro 84 Semi-Final: Platini's Summer, France vs Portugal | chưa có | [JPG](thumbs/049.jpg) | [JSON](seo/049.json) |  |
 |  | 50 | 2004 Premier League: The Title at Stake in North London, Arsenal vs Tottenham | [SRT](srt/050.srt) | [JPG](thumbs/050.jpg) | [JSON](seo/050.json) | 08:00 19/02/2027 |
-|  | 51 | 2022 Champions League Semi-Final: The First Leg, Man City vs Real Madrid | chưa có | [JPG](thumbs/051.jpg) | [JSON](seo/051.json) |  |
+|  | 51 | 2022 Champions League Semi-Final: The First Leg, Man City vs Real Madrid | [SRT](srt/051.srt) | [JPG](thumbs/051.jpg) | [JSON](seo/051.json) | 08:00 20/02/2027 |
 |  | 52 | 2018 Champions League Final: Klopp Against the Holders, Liverpool vs Real Madrid | chưa có | [JPG](thumbs/052.jpg) | [JSON](seo/052.json) |  |
 |  | 53 | 2002 Champions League Final: Zidane in Glasgow, Leverkusen vs Real Madrid | chưa có | [JPG](thumbs/053.jpg) | [JSON](seo/053.json) |  |
 |  | 54 | 2006 Champions League Final: Henry Meets Ronaldinho, Arsenal vs Barcelona | chưa có | [JPG](thumbs/054.jpg) | [JSON](seo/054.json) |  |
