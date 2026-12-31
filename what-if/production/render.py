@@ -207,7 +207,7 @@ def generate_srt(work,output):
 def mix(work):
     # Use the checked-in original Offside beds/SFX. Replace only the slow numerical
     # convolution implementation in-memory with FFT; exact mix rules unchanged.
-    MIX.np.convolve=lambda a,b,mode='full':fftconvolve(a,b,mode=mode)
+    MIX.np.convolve=lambda a,b,mode='full':np.maximum(fftconvolve(a,b,mode=mode),0)
     argv=sys.argv;sys.argv=['mix',str(work)]
     try:MIX.main()
     finally:sys.argv=argv
