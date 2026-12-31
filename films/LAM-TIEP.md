@@ -37,3 +37,4 @@ Phim đã khóa thì không sửa `engine/director.py` theo cách làm đổi ch
 - Máy chủ kênh 4 GB: mỗi lần một phim, một thẻ, mỗi browser_batch dưới 3 phút, không gửi nhiều lượt chồng nhau khi trang nặng.
 - Không còn gì được phép xoá.
 - Chủ kênh 31/12 19:49: làm nốt 28 phim ngay, không duyệt từng phim. Phiên nhận việc đang theo dõi lượt 52856949154 và tải lên dần: 072 đến 084 = 13/3 đến 25/3/2027, 086 đến 100 = 27/3 đến 10/4/2027, 08:00 VN. **Phiên khác đừng làm song song**, xem `films/youtube.json` trước. Đã xem lại: 076, 097 đến 100 có đủ nguồn trong `films/NNN.txt`.
+- 1/1/2027 00:50: đã hẹn giờ 072 đến 075 và 100 (100 vẽ ở máy của phiên). 076: khâu thu giọng lỗi vì máy nghe "Rowland to" thành "Roll into", đã thêm cách đọc vào `films/say.json`, thu lại ở lượt 53007819173 với hình của lượt 52856949154. 099 đang vẽ ở máy của phiên. Các phim khác vẫn ở lượt 52856949154; phim nào đã có trong `films/youtube.json` thì đừng tải lại.
