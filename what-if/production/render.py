@@ -104,6 +104,9 @@ def synth(source,work,P,beats):
         return [(w.word.strip(),max(0,w.start-.1),max(.05,w.end-.1)) for seg in E.transcribe(y,beam_size=1,condition_on_previous_text=False,word_timestamps=True,language='en')[0] for w in seg.words]
     def ratio(text,heard):
         aliases={'messy':'messi','messi':'messi','pelé':'pele','pel':'pele','mbappé':'mbappe','mbapp':'mbappe','ronaldo':'ronaldo','ronaldoh':'ronaldo','neymar':'neymar','neymar':'neymar','zidane':'zidane','zidan':'zidane','beckham':'beckham','beckam':'beckham'}
+        # Whisper often writes spoken single-digit numbers as digits; canonicalize
+        # exact numeral equivalents without weakening the omission threshold.
+        aliases.update({str(i):w for i,w in enumerate(('zero','one','two','three','four','five','six','seven','eight','nine','ten','eleven','twelve','thirteen','fourteen','fifteen','sixteen','seventeen','eighteen','nineteen','twenty'))})
         import unicodedata
         def norm(w):
             k=V.bare(unicodedata.normalize('NFKD',w).encode('ascii','ignore').decode())
