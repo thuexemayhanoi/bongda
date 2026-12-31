@@ -36,3 +36,4 @@ Phim đã khóa thì không sửa `engine/director.py` theo cách làm đổi ch
 - Chat đã gửi 01 đến 32. Số trong chat = số phim trừ 20.
 - Máy chủ kênh 4 GB: mỗi lần một phim, một thẻ, mỗi browser_batch dưới 3 phút, không gửi nhiều lượt chồng nhau khi trang nặng.
 - Không còn gì được phép xoá.
+- Chủ kênh 31/12 19:49: làm nốt 28 phim ngay, không duyệt từng phim. Phiên nhận việc đang theo dõi lượt 52856949154 và tải lên dần: 072 đến 084 = 13/3 đến 25/3/2027, 086 đến 100 = 27/3 đến 10/4/2027, 08:00 VN. **Phiên khác đừng làm song song**, xem `films/youtube.json` trước. Đã xem lại: 076, 097 đến 100 có đủ nguồn trong `films/NNN.txt`.
