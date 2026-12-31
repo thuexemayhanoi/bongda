@@ -31,8 +31,8 @@ Phim đã khóa thì không sửa `engine/director.py` theo cách làm đổi ch
 - 72/100 phim đã hẹn giờ (001 đến 071 và 085), đủ SEO, phụ đề, ảnh bìa. Còn 072 đến 084, 086 đến 100. SEO đủ 100 phim ở films/seo.
 - **Tải lên không cần vidIQ nữa.** Trang YouTube lấy phim thẳng từ artifact GitHub: `python3 films/upload/page/ghlink.py thuexemayhanoi/bongda <run> light-<mã phim>` (link sống 10 phút), rồi các lệnh trong SKILL.md của `films/upload/skill/youtube-chrome-uploader.skill`, đường A. RAW = https://raw.githubusercontent.com/thuexemayhanoi/bongda/main/films/ ; json = RAW+'seo/NNN.json' ; thêm {n, day, hour:'08:00', made_for_kids:false, ai:true, thumbnail:'../thumbs/NNN.jpg', studio:RAW+'upload/page/studio.js'}. github.js còn trong localStorage sg_gh.
 - Xong thì `films/upload/page/book.sh <run> N <mã video>`: phụ đề, youtube.json, tệp chat, trạng thái Excel. Rồi push.
-- Đang dựng: 52856949154 (072 trở đi), 52935817075 (086 đến 100). Hai lượt TRÙNG 085 đến 100: lượt đầu tới 085 thì hủy lượt đầu. 18:05 đến 19:05 cả hai chỉ xếp hàng, không máy nào nhận việc: có thể kênh khác cùng tài khoản đang dùng hết máy GitHub.
+- Chủ kênh 31/12 19:19: hết quota, tuần sau làm tiếp (hẹn 4/1/2027, 09:00). GitHub tự dựng 072 đến 100 trong lượt 52856949154; lượt trùng 52935817075 đã hủy. Bản light giữ 30 ngày, tới cuối tháng 1.
 - Trận không khán giả: engine/mix.py có tiếng nền nhẹ thay cho im lặng (phim 069).
-- Chat đã gửi 01 đến 28. Số trong chat = số phim trừ 20.
+- Chat đã gửi 01 đến 32. Số trong chat = số phim trừ 20.
 - Máy chủ kênh 4 GB: mỗi lần một phim, một thẻ, mỗi browser_batch dưới 3 phút, không gửi nhiều lượt chồng nhau khi trang nặng.
 - Không còn gì được phép xoá.
