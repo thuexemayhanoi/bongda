@@ -51,7 +51,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 45 | 2011 Premier League: A Young Arsenal at Old Trafford, Arsenal vs Man United | [SRT](srt/045.srt) | [JPG](thumbs/045.jpg) | [JSON](seo/045.json) | 08:00 14/02/2027 |
 |  | 46 | 1993 Premier League: 26 Years of Waiting, Man United vs Sheffield Wednesday | chưa có | [JPG](thumbs/046.jpg) | [JSON](seo/046.json) |  |
 |  | 47 | Euro 2000 Final: The World Champions in Rotterdam, France vs Italy | chưa có | [JPG](thumbs/047.jpg) | [JSON](seo/047.json) |  |
-|  | 48 | 2019 Title Race: No Room for Error, Leicester vs Man City | chưa có | [JPG](thumbs/048.jpg) | [JSON](seo/048.json) |  |
+|  | 48 | 2019 Title Race: No Room for Error, Leicester vs Man City | [SRT](srt/048.srt) | [JPG](thumbs/048.jpg) | [JSON](seo/048.json) | 08:00 17/02/2027 |
 |  | 49 | Euro 84 Semi-Final: Platini's Summer, France vs Portugal | chưa có | [JPG](thumbs/049.jpg) | [JSON](seo/049.json) |  |
 |  | 50 | 2004 Premier League: The Title at Stake in North London, Arsenal vs Tottenham | [SRT](srt/050.srt) | [JPG](thumbs/050.jpg) | [JSON](seo/050.json) | 08:00 19/02/2027 |
 |  | 51 | 2022 Champions League Semi-Final: The First Leg, Man City vs Real Madrid | chưa có | [JPG](thumbs/051.jpg) | [JSON](seo/051.json) |  |
@@ -61,8 +61,8 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 55 | 2011 Champions League Final: Messi at Wembley, Barcelona vs Man United | chưa có | [JPG](thumbs/055.jpg) | [JSON](seo/055.json) |  |
 |  | 56 | Euro 2004 Quarter-Final: Young Rooney in Lisbon, England vs Portugal | chưa có | [JPG](thumbs/056.jpg) | [JSON](seo/056.json) |  |
 |  | 57 | Euro 2016 Last 16: The Smallest Nation, England vs Iceland | chưa có | [JPG](thumbs/057.jpg) | [JSON](seo/057.json) |  |
-|  | 58 | 2016 Champions League Final: Madrid Against Madrid, Atletico vs Real Madrid | chưa có | [JPG](thumbs/058.jpg) | [JSON](seo/058.json) |  |
-|  | 59 | 2009 Champions League Semi-Final: Tension in London, Barcelona vs Chelsea | chưa có | [JPG](thumbs/059.jpg) | [JSON](seo/059.json) |  |
+|  | 58 | 2016 Champions League Final: Madrid Against Madrid, Atletico vs Real Madrid | [SRT](srt/058.srt) | [JPG](thumbs/058.jpg) | [JSON](seo/058.json) | 08:00 27/02/2027 |
+|  | 59 | 2009 Champions League Semi-Final: Tension in London, Barcelona vs Chelsea | [SRT](srt/059.srt) | [JPG](thumbs/059.jpg) | [JSON](seo/059.json) | 08:00 28/02/2027 |
 |  | 60 | 2005 Champions League: Mourinho Meets Ronaldinho, Barcelona vs Chelsea | chưa có | [JPG](thumbs/060.jpg) | [JSON](seo/060.json) |  |
 |  | 61 | 2024 Champions League Semi-Final: Old Rivals, Bayern Munich vs Real Madrid | chưa có | [JPG](thumbs/061.jpg) | [JSON](seo/061.json) |  |
 |  | 62 | 2025 Champions League Final: Experience Against Youth, Inter vs PSG | chưa có | [JPG](thumbs/062.jpg) | [JSON](seo/062.json) |  |
