@@ -26,3 +26,11 @@ Phim đã khóa thì không sửa `engine/director.py` theo cách làm đổi ch
 - Câu phụ đề dài được chia trang (`pages` trong `engine/reel.py`). Phim vẽ trước 03:00 ngày 31/12: `batch.yml` với `pieces=<run đã vẽ>`, `keep=true`, hoặc `films/tools/local.sh` trên máy này.
 - Phim đã ghép mà thiếu bản nhỏ: workflow "Small copy" (`light.yml`), `films="<run>:<mã phim> ..."`.
 - Tiếng hỏng ở phim vẽ trong lượt cũ: `batch.yml` với `pieces=<run đã vẽ>`, không đặt `keep`.
+
+## Cập nhật 31/12/2026, 14:00 VN
+- 61/100 phim đã hẹn giờ (001 đến 048 trừ 043 xem youtube.json, 050 đến 062). Còn 049, 063 đến 100.
+- Chạy: 52852808341 (049, chỉ còn bản nhỏ), 52856949154 (064 đến 100), 52914803105 (063, tiếng đã sửa tên Alaba).
+- Phụ đề phim 60 (2zHebZS4mdA) phải kiểm lại: mở "Chỉnh sửa phụ đề", thấy chữ máy tự chép thì nạp lại bằng __subs().
+- Phim 032 có một bản nháp hỏng trên kênh (tải dở, không bao giờ công khai), chờ chủ kênh cho phép xoá.
+- Máy chủ kênh 4 GB: mỗi lượt một phim, mỗi lần một thẻ mới. Đưa tệp vào xong thì ĐỂ YÊN 2 đến 3 phút cho tải, rồi mới điền SEO. Trợ giúp nằm ở localStorage sg_H, sg_Q (n: [link, số byte]).
+- Ảnh bìa: các phim thumbnail false trong youtube.json, thử lại sau 05:00 ngày 1/1.

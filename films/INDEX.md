@@ -63,7 +63,7 @@ Tự tạo bằng `python3 scripts/films_seo.py`. Giờ đăng lấy từ `films
 |  | 57 | Euro 2016 Last 16: The Smallest Nation, England vs Iceland | [SRT](srt/057.srt) | [JPG](thumbs/057.jpg) | [JSON](seo/057.json) | 08:00 26/02/2027 |
 |  | 58 | 2016 Champions League Final: Madrid Against Madrid, Atletico vs Real Madrid | [SRT](srt/058.srt) | [JPG](thumbs/058.jpg) | [JSON](seo/058.json) | 08:00 27/02/2027 |
 |  | 59 | 2009 Champions League Semi-Final: Tension in London, Barcelona vs Chelsea | [SRT](srt/059.srt) | [JPG](thumbs/059.jpg) | [JSON](seo/059.json) | 08:00 28/02/2027 |
-|  | 60 | 2005 Champions League: Mourinho Meets Ronaldinho, Barcelona vs Chelsea | chưa có | [JPG](thumbs/060.jpg) | [JSON](seo/060.json) |  |
+|  | 60 | 2005 Champions League: Mourinho Meets Ronaldinho, Barcelona vs Chelsea | [SRT](srt/060.srt) | [JPG](thumbs/060.jpg) | [JSON](seo/060.json) | 08:00 01/03/2027 |
 |  | 61 | 2024 Champions League Semi-Final: Old Rivals, Bayern Munich vs Real Madrid | [SRT](srt/061.srt) | [JPG](thumbs/061.jpg) | [JSON](seo/061.json) | 08:00 02/03/2027 |
 |  | 62 | 2025 Champions League Final: Experience Against Youth, Inter vs PSG | [SRT](srt/062.srt) | [JPG](thumbs/062.jpg) | [JSON](seo/062.json) | 08:00 03/03/2027 |
 |  | 63 | 2013 Champions League Final: Germany Takes Wembley, Bayern Munich vs Dortmund | chưa có | [JPG](thumbs/063.jpg) | [JSON](seo/063.json) |  |
