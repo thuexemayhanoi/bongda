@@ -33,7 +33,7 @@ Only the time and the words. Who reads a line, and whether the play in it is sim
 `02:04` In midfield, five, Sauzee. Eleven, the captain, Deschamps. Ten, Abedi Pele.  
 `02:09` Up front, eight, Boksic. Nine, Voller.  
 `02:11` So that is a five three two for Marseille.  
-`02:14` AC Milan play in white.  
+`02:14` Milan in red and black.  
 `02:16` Marseille play in white.  
 `02:18` The referee is Kurt Rothlisberger, from Switzerland.  
 `02:22` The whistle. There it goes. Hold on to your hats.  
