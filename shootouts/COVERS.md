@@ -1,6 +1,6 @@
 # Ảnh bìa 30 phim luân lưu dọc
 
-Phim đã lên kênh Stickman Goals và hẹn giờ. Theo sổ ngày 30/12/2026 mới gắn ảnh bìa cho 01 đến 04, còn 26 phim. Trước khi gắn thì xem lại trong Studio, phim nào có rồi thì bỏ qua.
+Phim đã lên kênh Stickman Goals và hẹn giờ. Theo sổ ngày 01/01/2027 đã gắn ảnh bìa 01 đến 04, còn 26 phim. Chiều 01/01 YouTube báo hết lượt ảnh bìa trong ngày (đợi tới 24 giờ). Trước khi gắn thì xem lại trong Studio, phim nào có rồi thì bỏ qua.
 
 Gắn theo thứ tự dưới đây (theo ngày đăng). YouTube giới hạn số ảnh bìa mỗi ngày, hết lượt thì hôm sau làm tiếp. **Gấp: 05 trước 08:00 ngày 02/01/2027.** Chỉ thay ảnh bìa: không đổi lịch, tiêu đề, không xóa gì.
 

@@ -20,23 +20,23 @@ def add(**k):
 def vis(dt): return "Public" if dt <= NOW else "Scheduled"
 for y in J("films/youtube.json"):
     s, t = J(f"films/seo/{y['number']:03}.json"), D.datetime.fromisoformat(y["public"]).astimezone(VN)
-    add(id=y["youtube"], code=f"{y['number']:03}", fmt="Long", title=y["title"], kw=s["tags"][0], list=y["playlist"], when=t, hour=t.strftime("%H:%M"), desc="Đủ, đã kiểm lúc đăng", tags=f"{len(s['tags'])}/{len(s['tags'])}, đã kiểm lúc đăng", hsh=" ".join(s["hashtags"]),
+    add(id=y["youtube"], code=f"{y['number']:03}", fmt="Long", title=y["title"], kw=s["tags"][0], list=y["playlist"], when=t, hour=t.strftime("%H:%M"), desc="Đủ, đã kiểm lúc đăng" if y["number"] >= 72 and y["number"] != 85 else "Đủ, theo sổ", tags=f"{len(s['tags'])}, " + ("đã kiểm lúc đăng" if y["number"] >= 72 and y["number"] != 85 else "theo sổ"), hsh=" ".join(s["hashtags"]),
         thumb="Có" if y["thumbnail"] else "THIẾU: hết lượt ảnh bìa trong ngày", srt="en-US, đã đăng", chap=f"{len(s['chapters'])} mốc", end="Có, đã kiểm" if y["youtube"] in end else "THIẾU", cards="Chưa gắn", group="Trận đấu")
 for w in J("seo/worldcup.json"):
     t = D.datetime.fromisoformat(w["date"] + "T08:00+07:00"); e = audit.get(w["youtube"], {})
-    add(id=w["youtube"], code=f"WC{w['year']}", fmt="Long", title=w["title"], kw=f"{w['year']} world cup final" if w["year"] != 1950 else "1950 world cup", list="Every World Cup Final | Stickman Football History", when=t, hour="theo Studio", desc=e.get("desc", "Có, theo sổ"), tags=e.get("tags", "theo sổ"), hsh=e.get("hsh", ""),
+    add(id=w["youtube"], code=f"WC{w['year']}", fmt="Long", title=w["title"], kw=f"{w['year']} world cup final" if w["year"] != 1950 else "1950 world cup", list="Every World Cup Final | Stickman Football History", when=t, hour="theo Studio", desc=e.get("desc", "Có, theo sổ"), tags=e.get("tags", "theo sổ"), hsh=f"{e['hsh_n']} hashtag, đã đọc" if "hsh_n" in e else "",
         thumb="Có, đã xem", srt=e.get("srt", "theo sổ"), chap=e.get("chap", "theo sổ"), end=e.get("end", "Có (đã mở xem 1930)" if w["year"] == 1930 else "Theo sổ"), cards="Chưa gắn", group="World Cup")
 for o in J("offside/films/youtube.json"):
     s, t = J(f"offside/films/{o['id']}/{o['id']}.json"), D.datetime.fromisoformat(o["public"]); e = audit.get(o["youtube"], {})
     add(id=o["youtube"], code=o["id"], fmt="Long", title=s["title"], kw=s["main_keyword"], list="Offside: The Town Where Football Is the Law", when=t, hour=t.strftime("%H:%M"), desc=e.get("desc", "Có, theo sổ"), tags=e.get("tags", f"{len(s['tags'])}, theo sổ"), hsh=" ".join(s["hashtags"]),
-        thumb="Có, đã xem", srt="en-US, theo sổ", chap=f"{len(s['chapters'])} mốc", end=e.get("end", "Có, theo sổ"), cards="Chưa gắn", group="Offside", pin=s.get("pinned_comment"))
+        thumb="Có, đã xem", srt="en-US, theo sổ", chap=e.get("chap", f"{len(s['chapters'])} mốc"), end=e.get("end", "Có, theo sổ"), cards="Chưa gắn", group="Offside", pin=s.get("pinned_comment"))
 sk = {}; cur = None
 for line in open("skillshorts/skills.txt", encoding="utf8"):
     if line.startswith("@ "): cur = line[2:].strip()
     elif line.startswith("K:") and cur: sk[cur] = line[2:].split(",")[0].strip()
 covers = {m[1]: (m[0], "x" in m[2]) for m in re.findall(r"\[(\d\d-[^\]]+\.jpg)\][^|]*\| (\S{11}) \|[^|]*\|([^|]*)\|", open("shootouts/COVERS.md", encoding="utf8").read())}
 for s in J("seo/shorts.json"):
-    i, g = s["youtube"], s["series"]; t = D.datetime.fromisoformat(s["date"] + "T08:00+07:00"); k = dict(id=i, code=s.get("id") or "", fmt="Short", title=s["title"], when=t, hour="theo Studio", srt="theo sổ", chap="Không dùng cho Shorts", end="Không dùng cho Shorts", cards="Không dùng cho Shorts", desc="theo sổ", tags="theo sổ", hsh="")
+    i, g = s["youtube"], s["series"]; t = D.datetime.fromisoformat(s["date"] + "T" + s.get("hour", "08:00") + "+07:00"); k = dict(id=i, code=s.get("id") or "", fmt="Short", title=s["title"], when=t, hour=s.get("hour", "theo Studio"), srt="theo sổ", chap="Không dùng cho Shorts", end="Không dùng cho Shorts", cards="Không dùng cho Shorts", desc="theo sổ", tags="theo sổ", hsh="")
     if g == "offside": x = J(f"offside/shorts/{s['id']}/{s['id']}.json"); k.update(kw=x["main_keyword"], list="Offside: The Town Where Football Is the Law", group="Offside", hsh=" ".join(x["hashtags"]), pin=x.get("pinned_comment"), thumb="Khung hình Shorts", tags=f"{len(x['tags'])}, theo sổ")
     elif g == "skills": k.update(kw=sk.get(s.get("id"), "football skills"), list="Football Shooting Skills | Stickman Goals Shorts", group="Kỹ thuật", thumb="Khung hình Shorts")
     elif g == "shootout": wc = "World Cup" in (plan["better"].get(i, {}).get("why", "")); k.update(kw="penalty shootout", list="Famous Penalty Shootouts | Stickman Goals Shorts", group="Luân lưu", thumb="Có" if covers.get(i, ("", False))[1] else "THIẾU: có sẵn ảnh " + covers.get(i, ("?",))[0])

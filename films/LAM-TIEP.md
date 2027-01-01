@@ -1,5 +1,7 @@
 # Hoàn thành 100 phim: làm tới đâu, làm tiếp thế nào
 
+**XONG 100/100 ngày 01/01/2027**: cả 100 phim đã lên kênh, có phụ đề, playlist, màn hình kết thúc, hẹn giờ 08:00 mỗi ngày tới 10/04/2027. Chỉ còn ảnh bìa cho 20 phim (079 đến 084, 086 đến 099, `thumbnail: false` trong `films/youtube.json`), vì YouTube hết lượt ảnh bìa trong ngày. Việc SEO còn lại: `seo/CHECKPOINT.md`. Phần dưới là cách làm, giữ để dùng cho lô sau.
+
 Chủ kênh đã duyệt sẵn (30/12/2026): làm hết ma trận, không hỏi duyệt, vừa làm vừa tải lên kênh và hẹn giờ, SEO đủ. Không đăng sớm hơn giờ hẹn, không sửa lô 1.
 
 **Kịch bản: đủ 100/100** (31/12/2026). Còn lại là kiểm trên GitHub, dựng, tải lên.

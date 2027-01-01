@@ -113,6 +113,7 @@ Máy dựng hoạt động thế nào:
 | `data/next_matches.xlsx` | Matrix 100 phim dài sắp làm: Cúp C1, Euro, giải Anh. Tiêu đề, thứ tự đăng, dữ kiện, từng bàn thắng, mức kiểm chứng, sân cần vẽ. Sửa trực tiếp file này, điền cột Trạng thái khi làm. Trận ghi CHƯA ĐỦ NGUỒN thì tra thêm trước khi dựng |
 | `films/` | Phim trận câu lạc bộ và Euro (100 trận trong `next_matches.xlsx`): mỗi trận một file chữ, cách viết ở `films/README.md`. Dựng kịch bản bằng `scripts/build_films.py`, kiểm bằng `qa/films_check.py`. Mọi lệnh `make.py` nhận số phim hoặc mã phim thay cho năm |
 | `matches/<năm>/` | Kịch bản từng trận: `script.md` để xem có giờ, `read.txt` chỉ có lời đọc, `script.json` để máy thu giọng và dựng hình |
+| `seo/` | SEO của kênh: Master Matrix (`YOUTUBE_SEO_MASTER_MATRIX.xlsx`, dựng bằng `scripts/seo_matrix.py`), việc còn lại ở `CHECKPOINT.md`, sổ thay đổi `CHANGELOG.json` |
 | `matches/FILMS.md` | Link tải 23 phim đã xong |
 | `data/voices.json` | Giọng đang dùng, 11 giọng Anh để chọn, giọng khán giả |
 | `demo/` | Trận mẫu 20 giây, hai đội hư cấu. `skills_film.py`: clip mẫu 20 giây dùng `skills.Actor`, nối 6 kỹ năng, có quay chậm |
