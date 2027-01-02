@@ -532,6 +532,8 @@ class Tac(Scene):
                     sg = 1 if t.k == "A" else -1
                     for n, x, y in FORM[g[1]]:
                         X = -50 + x * float(g[3] or 1) * 1.0 + (float(g[2] or 0) if n != 1 else 0)
+                        if n != 1:  # a side that is pushed back stays on the grass, its lines close together
+                            X = max(X, -45.5 + (x - 13) * 0.36)
                         s.home[f"{t.k}{n}"] = np.array([sg * X, sg * y * 1.0])
                         s.form.add(f"{t.k}{n}")
             elif t.k is None and (g := re.fullmatch(r"([ABR]\d*)@(-?[\d.]+),(-?[\d.]+)", v)) and t.m is None:
