@@ -26,7 +26,7 @@ KOR d3202e 1d3b8c d3202e ffffff|CHI d3202e 1d4fa8 ffffff ffffff|POL ffffff d3202
 CMR 1b7a45 d3202e ffd91f ffd91f|RSA ffd91f 1b7a45 ffd91f 1b7a45|QAT 7a1f3a ffffff 7a1f3a ffffff|CAN d3202e d3202e d3202e ffffff|SCO 1b2350 ffffff d3202e ffffff|WAL d3202e ffffff d3202e ffffff|IRL 1f8a4a ffffff 1f8a4a ffffff|NIR 1f8a4a ffffff 1f8a4a ffffff|NGA 1f8a4a ffffff 1f8a4a ffffff|AUS ffd91f 1b7a45 ffd91f 1b7a45|CRC d3202e 1d4fa8 ffffff ffffff|PAR d3202e 1d4fa8 1d4fa8 ffffff stripes ffffff
 CEL ffffff ffffff ffffff 1f8a4a hoops 1f8a4a|INT 1f58c0 17171d 17171d ffffff stripes 17171d|LIV c8102e c8102e c8102e ffffff|BAR a5183e 1d3b8c 1d3b8c ffd91f stripes 1d3b8c|RMA ffffff ffffff ffffff 2b2b6b|MUN d3202e ffffff 17171d ffffff|MUW ffffff ffffff ffffff d3202e|BVB ffe11f 17171d ffe11f 17171d|BAY d3202e d3202e d3202e ffffff|ATM d3202e 1d3b8c d3202e 1d3b8c stripes ffffff|MIL c8202e ffffff 17171d ffffff stripes 17171d|JUV ffffff 17171d 17171d 17171d stripes 17171d
 CHE 1d4fc0 1d4fc0 ffffff ffffff|ARS d3202e ffffff d3202e ffffff|MCI 8fc4ea ffffff 8fc4ea 1b2350|TOT ffffff 1b2350 ffffff 1b2350|GLA ffffff 17171d ffffff 1f8a4a|AJA ffffff ffffff ffffff 17171d band d3202e|PSG 1b2350 1b2350 1b2350 ffffff|POT 1d4fc0 ffffff 1d4fc0 ffffff stripes ffffff|MON ffffff ffffff ffffff d3202e|VAL ffffff 17171d ffffff 17171d|LEV d3202e 17171d d3202e ffffff|DEP 1d6fd6 1d6fd6 ffffff ffffff stripes ffffff
-RED e5383b ffffff e5383b ffffff|BLU 2b6fd6 ffffff 2b6fd6 ffffff|WHT ffffff 1b2350 ffffff 1b2350|BLK 23242f 23242f 23242f ffffff|YEL ffd91f 1b2350 ffd91f 1b2350|ORA f26a1b ffffff f26a1b ffffff|GRN 2fa84f ffffff 2fa84f ffffff|GRY a9adb9 23242f 23242f 17171d|PUR 7a3fb0 ffffff 7a3fb0 ffffff|OLD f4ecd8 3a2f28 3a2f28 3a2f28|OLR a33a35 f4ecd8 3a2f28 f4ecd8|OLB 3b5278 f4ecd8 3a2f28 f4ecd8
+ARB 1d3b8c 17171d ffffff ffffff|ARN 16224f 17171d 16224f ffffff|GHR d3202e d3202e d3202e ffffff|RED e5383b ffffff e5383b ffffff|BLU 2b6fd6 ffffff 2b6fd6 ffffff|WHT ffffff 1b2350 ffffff 1b2350|BLK 23242f 23242f 23242f ffffff|YEL ffd91f 1b2350 ffd91f 1b2350|ORA f26a1b ffffff f26a1b ffffff|GRN 2fa84f ffffff 2fa84f ffffff|GRY a9adb9 23242f 23242f 17171d|PUR 7a3fb0 ffffff 7a3fb0 ffffff|OLD f4ecd8 3a2f28 3a2f28 3a2f28|OLR a33a35 f4ecd8 3a2f28 f4ecd8|OLB 3b5278 f4ecd8 3a2f28 f4ecd8
 GKG 3fae5a 1f1f28 3fae5a 17171d|GKY f2d21b 1f1f28 f2d21b 17171d|GKB 22222a 22222a 22222a ffffff|GKN 9aa0ad 1f1f28 1f1f28 17171d|GKP ff7ab0 1f1f28 ff7ab0 17171d|SUIT 2b2f45 2b2f45 17171d ffffff|SUB 6b4a35 4a3325 17171d ffffff|SUG 7d8494 5c6272 17171d 17171d|COAT 23242f 3a3c4b 17171d ffffff|SUR 7c2430 2b2f45 17171d ffffff|REF 22222a 22222a 22222a ffffff|RFY f2d21b 22222a 22222a 17171d"""
 KITS = {}
 for q in _K.replace("\n", "|").split("|"):
@@ -41,7 +41,7 @@ for n in KITS:
         KITS[n].update(suit=1, pat="suit", sh2=[1, 1, 1], show_no=False)
     if n[:2] == "RF" or n == "REF":
         KITS[n].update(ref=1, show_no=False)
-NAMES = dict(URU="Uruguay", ARG="Argentina", ITA="Italy", TCH="Czechoslovakia", HUN="Hungary", BRA="Brazil", FRG="West Germany", GER="Germany", SWE="Sweden", ENG="England", ENR="England", NED="Netherlands", FRA="France", ESP="Spain", CRO="Croatia", GHA="Ghana", POR="Portugal", AUT="Austria", BEL="Belgium", USA="United States", NOR="Norway", JPN="Japan",
+NAMES = dict(URU="Uruguay", ARG="Argentina", ITA="Italy", TCH="Czechoslovakia", HUN="Hungary", BRA="Brazil", FRG="West Germany", GER="Germany", SWE="Sweden", ENG="England", ENR="England", NED="Netherlands", FRA="France", ESP="Spain", CRO="Croatia", GHA="Ghana", GHR="Ghana", ARB="Argentina", ARN="Argentina", POR="Portugal", AUT="Austria", BEL="Belgium", USA="United States", NOR="Norway", JPN="Japan",
              CHN="China", MEX="Mexico", SUI="Switzerland", KOR="South Korea", CHI="Chile", CEL="Celtic", INT="Inter", LIV="Liverpool", BAR="Barcelona", RMA="Real Madrid", MUN="Man United", MUW="Man United", BVB="Dortmund", BAY="Bayern", ATM="Atletico", MIL="AC Milan", JUV="Juventus", CHE="Chelsea", ARS="Arsenal", GLA="Gladbach", AJA="Ajax", USSR="Soviet Union", YUG="Yugoslavia",
              RSA="South Africa", QAT="Qatar", CAN="Canada", MCI="Man City", TOT="Tottenham", PSG="Paris", POT="Porto", MON="Monaco", VAL="Valencia", LEV="Leverkusen", ROU="Romania", POL="Poland", TUR="Turkey", DEN="Denmark", CHL="Chile")
 # lon, lat of the places on the maps
@@ -57,7 +57,8 @@ FORM = {"4-3-3": [(1, 0, 0), (2, 16, -24), (5, 14, -8), (4, 14, 8), (3, 16, 24),
 STAY = dict(arms_folded=1.1, hands_on_hips=1.2, hands_on_head=1.05, sink_to_knees=2.0, hold_board=1.0, hug=1.3, lift_cup=None, point_and_call=0.6, head_to_chest=None)  # held at this second of the move
 SIG = {"yellow": "yellow_card", "red": "red_card", "whistle": "full_time", "book": "book", "var": "var_screen", "flag": "flag_offside", "point": "penalty", "playon": "play_on", "free": "direct_free_kick", "goalsig": "goal"}
 
-TOK = re.compile(r'(?:(\d+):)?(?:([A-Za-z][\w.#:@,\-]*)=)?(?:"([^"]*)"|(\S+))')
+SIGNS = set(re.findall(r"^  (\w+)\(p, x, y, z", open(f"{ROOT}/web/explain.js", encoding="utf8").read(), re.M))
+TOK = re.compile(r'(?:(\d+):)?(?:([A-Za-z][\w.#:@,*\-]*)=)?(?:"([^"]*)"|(\S+))')
 
 
 class T:  # one word of a picture line: mark, key, text or value
@@ -146,7 +147,11 @@ def who(t):
     size = 1.0
     if "*" in at:
         at, size = at.split("*")
-    return dict(kit=k, n=int(n or 0), move=(p[1] if len(p) > 1 else "") or None, emo=(p[2] if len(p) > 2 else "") or "calm", prop=p[3] if len(p) > 3 else None, at=[float(q) for q in at.split(",")] if at else None, size=float(size))
+    size = float(size)
+    at = [float(q) for q in at.split(",")] if at else None
+    if at and size > 1.1 and 900 < (at[1] if len(at) > 1 else 0) < 1100:  # big men keep their head in the picture
+        at[1] = 110 + 870 * size
+    return dict(kit=k, n=int(n or 0), move=(p[1] if len(p) > 1 else "") or None, emo=(p[2] if len(p) > 2 else "") or "calm", prop=p[3] if len(p) > 3 else None, at=at, size=size)
 
 
 # ---------- pictures
@@ -317,6 +322,7 @@ class Board(Scene):
         elif k == "poll":
             o.update(q=v[0], O=v[1:], at=s.spread(X[1:], 0.7))
         elif k == "sign":
+            assert s.tok[0].v in SIGNS, s.tok[0].v
             o.update(g=s.tok[0].v, t=v[0] if v else None, at=[round(s.w(X[0], 0.45), 3)] if X else [])
             for a in ("red", "both", "fast", "old", "silver"):
                 if a in op:
@@ -328,6 +334,7 @@ class Board(Scene):
                 o["t"] = o["t"]
         elif k == "cmp":
             S = [t.v.split("|") for t in X]
+            assert all(len(p) < 3 or not p[2] or p[2] in SIGNS for p in S), S
             o.update(S=[[p[0], p[1], p[2] if len(p) > 2 and p[2] else None, dict(q.split("=") if "=" in q else (q, 1) for q in p[3].split(",")) if len(p) > 3 else {}] for p in S], at=s.spread(X, 0.1))
         elif k == "end":
             o.update(t=v[0])
@@ -544,7 +551,8 @@ class Tac(Scene):
 
     def spec(s):
         if not s.two:
-            return s.stamps()
+            o = s.stamps()
+            return {**o, "by": 830} if s.note and "B" in o and "S" not in o else {**o, "by": 190} if "B" in o else o
         t = next((t.v for t in s.tok if t.q is not None and t.k is None), s.opt.get("title"))
         return dict(k="tac", bg="tac", title=t, **s.stamps())
 
@@ -869,12 +877,19 @@ class Tac(Scene):
             f = np.mean([s.focus(t + d) for d in np.linspace(-0.9, 0.9, 13)], 0)
         x, y = float(np.clip(f[0], -46, 46)), float(f[1])
         z = float(s.opt.get("zoom", 1))
+        fit = lambda d, lo, hi, w=8: float(np.clip(0.78 * 1920 * d / (wd + w), lo, hi))
+        if c in ("side", "wide", "high", "line"):  # the picture is as close as the ball and the men with a name allow
+            if "at" not in s.opt:
+                Q = np.mean([s.box(u + d) for d in np.linspace(-1.1, 1.1, 12)], 0)
+                x, y, wd = float(np.clip((Q[0] + Q[1]) / 2, -45, 45)), float((Q[2] + Q[3]) / 2), float(Q[1] - Q[0])
+            else:
+                wd = 18
         if c == "side":
-            return (x * 0.8, -50, 13), (x * 0.97, y * 0.5 + 1, 0.3), 1950 * z, 0
+            return (x * 0.84, -50, 13), (x * 0.98, y * 0.75 + 0.6, 0.8), fit(50 + y, 2150, 3500) * z, 0
         if c == "wide":
-            return (x * 0.5, -62, 19), (x * 0.9, y * 0.4 + 1.5, 0), 2050 * z, 0
+            return (x * 0.5, -62, 19), (x * 0.94, y * 0.5 + 1.5, 0), fit(62 + y, 2000, 2700, 16) * z, 0
         if c == "high":
-            return (x * 0.8 + 3 - 6 * k, y - 27, 23), (x * 0.95, y + 1.5, 0), 1480 * z, 0
+            return (x * 0.9 + 3 - 6 * k, y - 27, 21), (x * 0.98, y + 1.0, 0), fit(34, 1500, 2300) * z, 0
         if c == "top":
             return (x, y - 20, 46), (x, y + 1, 0), 1500 * z, 0
         if c == "close":
@@ -883,7 +898,8 @@ class Tac(Scene):
             return (x + 1.8 - 3 * k, max(-37.0, y - 8.6), 1.7), (x + 0.3, y + 0.8, 1.25), 1350 * z, 1.6
         if c == "line":
             lx = s.linex(s.line[0][0] if s.line else "B", t)
-            return (lx - 0.4, -46, 6.0), (lx, 2, 0.6), 1500 * z, 0
+            yy = np.mean([s.pos(n, t)[1] for n in {q[0] for q in s.note if q[0] in s.P} or {"A9"} & set(s.P)] or [2])
+            return (lx - 0.25, yy - 24 + 2.5 * k, 4.6), (lx, yy, 1.1), 1500 * z, 0
         if c == "behind":
             return (x - 17 + 2 * k, y * 0.75 - 3, 6.2), (x + 12, y * 0.4, 0.6), 1250 * z, 0
         if c == "goal":
@@ -891,8 +907,14 @@ class Tac(Scene):
             return (59.5 * sg, -5 + 3 * k, 5.6), (40 * sg, y * 0.3, 0.4), 1250 * z, 0
         if c == "box":
             sg = 1 if x > 0 else -1
-            return (33 * sg, -22 + 3 * k, 6.5), (47 * sg, 0.5, 0.8), 1450 * z, 0
+            return (33 * sg, -22 + 3 * k, 6.5), (46 * sg, 0.8, 0.9), 1800 * z, 0
         raise ValueError(c)
+
+    def box(s, u):  # x0, x1, y0, y1 of what matters now
+        t = s.tp(min(max(u, 0.0), s.len))
+        P = [s.focus(t)] + [s.pos(q[0], t) for q in s.note + s.rings + [(n, a, 0) for L, a, _ in s.chain for n in L] + [(v, a, 0) for v, a, _ in s.line] if q[0] in s.P and q[0][1:] != "1" and u >= (q[2] if len(q) > 3 else q[1]) - 0.3]
+        P = np.array(P, float)
+        return [P[:, 0].min(), P[:, 0].max(), P[:, 1].min(), P[:, 1].max()]
 
     def focus(s, t):
         t = min(max(t, 0), s.tp(s.len))
@@ -1095,6 +1117,9 @@ class Sim(Scene):
     def setup(s):
         s.cams = s.opt.get("cam", "wide,high,side").split(",")
         s.rest = [t.v for t in s.tok if t.k is None and t.q is None]
+        s.two = s.opt.get("view") == "2d"
+        if s.two:
+            s.bg, s.key, s.loud = "tac", s.f.ground, 0.0
         ks = s.opt.get("kits", "RED/BLU").split("/")
         s.kits = [s.f.kit(ks[0]), s.f.kit(ks[1]), s.f.kit("GKG"), s.f.kit("GKY")]
 
@@ -1103,6 +1128,15 @@ class Sim(Scene):
         s.d = d
         s.tr = [Track(s.kits[(0 if i < 11 else 1) + (2 if i % 11 == 0 else 0)], i % 11 + 1, d["t"], d["x"][:, i], d["y"][:, i]) for i in range(22)]
         s.t00 = float(s.opt.get("from", 0))
+
+    def spec(s):
+        o = s.stamps()
+        return dict(k="tac", bg="tac", title=s.opt.get("title"), **o) if s.two else {**o, "by": 190} if "B" in o else o
+
+    def box(s, u):
+        b = s.focus(s.t00 + min(max(u, 0), s.len) * float(s.opt.get("rate", 1)))
+        w = float(s.opt.get("width", 11))
+        return [b[0] - w, b[0] + w, b[1] * 0.7, b[1] * 0.7]
 
     linex = lambda s, v, t: float(np.interp(t, s.d["t"], s.d["line"]))
 
@@ -1116,19 +1150,30 @@ class Sim(Scene):
             h = near(q["h"], math.atan2(b[1] - q["y"], b[0] - q["x"]), ease(1 - v / 1.2))
             M.append(dict(team=a.team, n=a.n, hair=a.n % 4, cap=False, name="", x=q["x"], y=q["y"], h=h, look=h, pose=q["pose"], emo="focus", prop=None))
         s.B, s.line = [], [("B",)]
-        cam = Tac.camera(s, u, t)
         G = []
+        if s.two:
+            o = dict(x=[s.no, round(u, 3)], g=G, n=[], d=[[m["team"], m["n"], round(m["x"], 2), round(m["y"], 2), 1] for m in M], b=[round(float(v), 2) for v in b])
+            return blank(u, o)
+        net = hit = None
+        for g, q in s.d["goals"]:
+            if 0 < t - g < 3:
+                w = t - g
+                net = math.exp(-2.6 * w) * (0.35 + 0.65 * math.cos(11 * w))
+                sg = 1 if q == 0 else -1
+                hit = np.array([(GX + 1.6) * sg, 0.4, 0.9])
+                b = np.array([(GX + 1.5) * sg, 0.4, 0.2])
+        cam = Tac.camera(s, u, t)
         if "line" in s.opt and s.d.get("line") is not None:
             x = round(s.linex("B", t), 2)
             G.append(dict(k="l", p=[[x, -34], [x, 34]], c=s.opt["line"], w=8))
-        return dict(cam=cam, men=M, ball=b, trail=None, net=0.0, hit=None, energy=0.4, tm=u, o=dict(x=[s.no, round(u, 3)], g=G), stage=False, bench=False)
+        return dict(cam=cam, men=M, ball=b, trail=None, net=net or 0.0, hit=hit, energy=1.0 if net else 0.4, tm=u, o=dict(x=[s.no, round(u, 3)], g=G), stage=False, bench=False)
 
     def focus(s, t):
         return np.array([np.interp(t, s.d["t"], s.d["b"][:, i]) for i in range(2)])
 
     def sounds(s):
         r = float(s.opt.get("rate", 1))
-        return [(0.0, "whoosh", 0.16)] + [((t - s.t00) / r, "kick", 0.35) for t in s.d["kicks"] if 0 < (t - s.t00) / r < s.len]
+        return [(0.0, "whoosh", 0.16)] + [((t - s.t00) / r, "kick", 0.35) for t in s.d["kicks"] if 0 < (t - s.t00) / r < s.len and not s.two] + [q for g, _ in s.d["goals"] if 0 < (g - s.t00) / r < s.len and not s.two for q in (((g - s.t00) / r, "net", 0.5), ((g - s.t00) / r + 0.03, "crowd_roar", 0.7))]
 
 
 KINDS = {**{k: Board for k in Board.DEF if k != "tac"}, "clip": Clip, "tac": Tac, "play": Tac, "stand": Stand, "pen": Pen, "sim": Sim}
