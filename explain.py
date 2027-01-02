@@ -199,7 +199,7 @@ def thumb(n, path):
     t = dict(L=h["thumb"].split("/"))
     for q in h.get("thumbopt", "").split():
         a, _, b = q.partition("=")
-        t[a] = b.replace("_", " ") if a == "tag" else float(b) if b else 1
+        t[a] = b.replace("_", " ") if a == "tag" else b if a == "sign" else float(b) if b else 1
     c.sp = c.spec()
     c.sp["thumb"] = t
     o = f"{d(n)}/t_{c.key}"
