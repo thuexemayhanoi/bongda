@@ -1,0 +1,105 @@
+title: What If Zidane Had Stayed On in the 2006 Final?
+alt: The 2006 Final, Replayed Without the Red Card
+thumb: MINUTE 110
+poster: stand @2006 FRW#10:walk:focus@-0.9,0,180 ITA#23:scan:calm@1.4,0.2,180 cam=front @@1.0
+thumbopt: top y=170 w=1100 tag=WHAT_IF
+desc: What if Zidane had walked away in the 2006 World Cup final? We simulated the last ten minutes again and again. Simulated parts are marked.
+tags: what if zidane, 2006 world cup final, zidane headbutt, france vs italy 2006, football what if, zidane red card, materazzi, football simulation, penalty shootout 2006
+playlist: Football What If? Simulations
+sources: this channel's data for the final of 2006 (goals, substitutions, red card, shoot-out); github.com/jfjelstul/worldcup; our own football model (longplan/model.py, 1,000 runs of every test)
+hash: #zidane #worldcup2006 #whatif
+pin: With Zidane until the end: France or Italy?
+sim: 1
+ground: 2006
+date: 2027-04-20
+music: tension
+---
+== The walk
+[clip 2006 red1 pre=5 | y="BERLIN, 9 JULY 2006"]
+Minute one hundred and ten, in the final of the World Cup. The captain of France hears something, he turns round, and he puts his head into another man's chest.
+[men FRW#10:walk:sad@760 SUB:hold_board:calm:cup@1200 bg=navy | 1:s="TEN METRES APART"]
+It is the last thing that Zinédine Zidane ever did on a football pitch. He walks down the stairs, {1} past the cup, and he does not look at it. Half an hour later, his team has lost.
+[poll "Zidane stays. Who wins?" "France" "Italy"]
+But what if he had walked away? What if he had only shaken his head, and gone on playing? {1} Would France be champions of the world? {2} Or would it not have changed anything? We have played these ten minutes again. A thousand times.
+== What really happened
+! drive
+[stand @2006 FRW#10:scan:calm@0,0="Zidane" ball=0.5,-0.6,0.12 cam=low,front | 1:s="HIS LAST MATCH. EVERYBODY KNOWS IT."]
+First, the truth. Zidane is thirty-four years old. He has already said that he will stop after this World Cup. {1} So everybody knows that this is the last match of his life. You cannot write it any better than that.
+[clip 2006 goal1 | y="2006" 1:b="1-0"]
+After seven minutes, France get a penalty. And Zidane chips it, as if this was the garden behind his house. It touches the bar, it comes down behind the line, {1} and it is in. In a World Cup final. Who does that?
+[clip 2006 goal2 | y="2006" 1:b="1-1"]
+Twelve minutes later, a corner from Andrea Pirlo. And the man who jumps highest is Marco Materazzi. {1} Please remember his name. One one. So both of them have scored.
+[play @2006 A=FRW B=ITA A10@45,1 A19@38,-20 B5@43,2 B23@44,-1.5 B1@51,0 ball=A19 1:A19^A10*17 1:A10!header 2:A10!saveCh cam=box,goal | y="MINUTE 104" 2:b="BUFFON!"]
+It goes into extra time. And in minute one hundred and four, it almost happens. {1} A cross from the right, Zidane is in the air, a perfect header. {2} And Gianluigi Buffon gets one hand to it. If that goes in, there are statues of him everywhere.
+[men FRW#12:walk:sad@560 FRW#22:walk:sad@900 FRW#4:walk:pain@1240 bg=grass | 1:s="HENRY, RIBERY, VIEIRA: ALREADY OFF"]
+And look at who is not on the pitch any more. Vieira is hurt. Ribéry has run himself empty. And Thierry Henry was taken off three minutes ago. {1} So for the last minutes, and for penalties, France have one big name left. The captain.
+[stand @2006 ITA#23:shirt_pull:smile@-0.5,0 FRW#10:walk:calm@1.2,0.2 cam=front,left | y="MINUTE 110" 1:s="A SHIRT, AND A SENTENCE"]
+And then Materazzi holds him by his shirt, and lets him go again. They exchange a few words. {1} Zidane walks away. Three steps, four steps. And this is exactly the place where our story leaves the real world.
+[men REF:scan:calm@620 REF:point_and_call:focus@1000 ITA#23:fall_hurt:pain@1380 bg=grass | 1:s="THE FOURTH MAN SAW IT"]
+The referee was looking the other way. In the real world, it was the fourth official, at the side of the pitch, who saw it, {1} and who told him. Without these two eyes, France might have kept their captain. We do not even need a miracle for our story.
+== Our world begins here
+! curious
+[play @2006 A=FRW/4-2-3-1@4 B=ITA/4-4-2@4 ball=A6 1:A10>6,2 1:A6-A10 2:A10-A7 cam=side,wide | s.b="SIMULATION" 1:s.b="HE SHAKES HIS HEAD, AND GOES ON"]
+In our version, he hears it, and he breathes out. {1} He shakes his head, and he asks for the ball. {2} Eleven against eleven. One one. Ten minutes and a few seconds to go.
+[list "What we told the computer" "Both teams are equally good" "Everybody is very tired" "1-1, minute 110" "Nobody is sent off" bg=navy]
+This is what our football computer knows. {1} Two equal teams. {2} Heavy legs. {3} The score, and the time. {4} And the full number of people. It does not know who Zidane is. And we have to talk about that later.
+[bars "Is our computer any good?" "Goals a match, World Cup 2022|2.69|yellow" "Goals a match, our computer|2.63|sky" bg=navy left=760 dec=2]
+And can you trust it? We have tested it. {1} At the World Cup in Qatar, there were two point seven goals in every match. {2} If we let our computer play normal matches, it is two point six. It does not know everything. But it knows how football feels.
+[sim last from=6 cam=side,wide | s.b="SIMULATION: ELEVEN v ELEVEN"]
+And then we let them play. This is one of the thousand. They walk more than they run. The passes are short. Everybody is afraid of the one big mistake.
+[sim last view=2d from=20 rate=1.3 title="MINUTE_110_TO_120" | s.b="SIMULATION"]
+From above, you can see it even better. Nobody wants to leave his place. The two teams are like two old boxers, who are holding on to each other, and are waiting for the bell.
+[sim last from=36 cam=side,box | s.b="SIMULATION" 1:b="GOAL!"]
+But sometimes, it happens. A tired leg, a pass that is too short, and somebody is through. {1} There it is. In this one, the match has a winner. But how often does that happen?
+== The result
+! drive
+[grid "SIMULATION: the first 100" sim=zidane]
+Here are the first hundred. Every dot is a World Cup final. Blue means that France have scored. Green means Italy. And white? White means that nobody has scored, and that it goes to penalties. And there is a lot of white.
+[bars "ELEVEN v ELEVEN, 1,000 TIMES" "France score|123|blue" "Italy score|127|teal" "Penalties|750|white" bg=navy left=560]
+And this is the whole thousand. {1} France win it in a hundred and twenty-three. {2} Italy win it in a hundred and twenty-seven. {3} And in seven hundred and fifty, we are back at the same spot, with the same ball, eleven metres in front of Buffon.
+[men FRW#9:arms_folded:calm@760 ITA#9:arms_folded:calm@1160 bg=blue | 1:s="123 OR 127? THAT IS THE SAME"]
+And please do not celebrate yet, if you are Italian. Four more, out of a thousand, that is nothing. {1} If we press the button again, it may be the other way round. They are equally good, and that is what it says.
+[big "3 of 4" "would still have gone to penalties" bg=blue z=300]
+Three out of four. So even if Zidane stays, the most likely thing is exactly what we all saw. A penalty shoot-out in Berlin.
+== And what did the red card cost?
+! tension
+[play @2006 A=FRW/4-4-2@-6 B=ITA/4-4-2@10 off=A10 ball=B8 1:B8-B6 1:B6-B7 2:B7^B9 cam=wide,side | s.b="SIMULATION: TEN v ELEVEN"]
+Now the other test. The real one. France have only ten men, {1} for the last ten minutes, {2} and Italy have one more. What do you think? How much worse is it for them?
+[bars "TEN v ELEVEN, 1,000 TIMES" "France score|62|blue" "Italy score|144|teal" "Penalties|794|white" bg=navy left=560]
+{1} France score in only sixty-two. That is half as often as before. {2} Italy score in a hundred and forty-four. {3} And there are even more penalties, because the ten men only stand there, and protect what they have.
+[tac A=FRW/4-4-2@-8 B=ITA/4-4-2@14 off=A10 1:ring.red=A9 2:link.teal=B6,B7,B8,B11]
+Why so few? Because somebody has to be missing somewhere. {1} They take away a man from the attack, and now the one who is left is completely alone up there. {2} And in the middle, the Italians can pass it around, without hurrying.
+[bars "Who becomes champion?" "France, with Zidane|49.8|blue|50 %" "France, without him|45.9|blue|46 %" bg=navy left=640 max=80]
+And now we put it all together. A shoot-out at the World Cup is almost a coin, so we split them in the middle. {1} With eleven men, France become champions in fifty out of a hundred. {2} With ten, in forty-six.
+[big "4 in 100" "that is what the red card cost" bg=red z=300]
+Four in a hundred. That is all! Everybody says that he threw away the World Cup. Our computer says: he threw away four percent of it. We had to look at that number twice.
+[table "Red cards in World Cup finals" "Year|Team|How did it end?" "1990|Argentina (two!)|Lost" "1998|France|Won" "2006|France|Lost" "2010|Netherlands|Lost" ws=1,2,2]
+And it does not always end badly. {1} Argentina finished the final of 1990 with nine men, and lost. {2} But France, in 1998, played the last twenty minutes with ten, and they won three nil. {3} {4} So a red card is not the end. It is only a very bad idea.
+== But he is Zidane
+! noir
+[men FRW#10:juggling:calm@960 bg=violet | 1:s="OUR COMPUTER DOES NOT KNOW HIM"]
+But now, please be fair to him, and to us. Our computer does not know Zidane. {1} For the computer, he is number ten, and he is as tired as everybody else. It does not know what he did in the final of 1998.
+[clip 1998 goal2 | y="1998"]
+Two headers, in a World Cup final. And in this tournament, in 2006, he had thrown out Brazil almost alone, and Spain, and Portugal. If there is one free kick in those ten minutes, who knows?
+[play @2006 A=FRW B=ITA A10@27,-5 B5@36,-4 B4@36,-2.5 B6@36,-1 B1@50.5,1 ball=A10 1:A10!free_kick 2:A10!goalRh cam=behind,side | y="MINUTE 117" 1:s.b="IMAGINED" 2:b="2-1?"]
+Close your eyes for a moment. Minute one hundred and seventeen, twenty-five metres, a free kick for France. {1} He puts the ball down, he takes three steps. {2} You can see it, can you not? That is what great players do to us.
+[+1 clip 2006 pen1 | y="2006"]
+[+2 clip 2006 pen4 | y="2006" 2:b.r="THE BAR!"]
+And then, the penalties. {1} Italy shot five, and they scored with all five. For France, Wiltord, Abidal and Sagnol scored. {2} And David Trezeguet hit the bar. Two hours before, Zidane had hit the bar as well. But his ball had gone in.
+[table "France, with Zidane?" "Kick|Real life|Our idea" "1|Wiltord: goal|Zidane?" "2|Trezeguet: bar|Wiltord?" "3|Abidal: goal|Abidal?" "4|Sagnol: goal|Sagnol?" ws=1,2,2]
+With Zidane, he would surely have been one of the five. He had taken penalties in the semi-final, and in the final, and he had scored both. {1} {2} {3} {4} Perhaps Trezeguet would never have had to shoot. Perhaps.
+[bars "Zidane's penalties at the World Cup 2006" "Semi-final, v Portugal|1|green|goal" "Final, v Italy|1|green|goal, off the bar" bg=navy left=640 max=2.4]
+And he was good at it. {1} In the semi-final, he had put the winning penalty past the goalkeeper of Portugal, hard and low. {2} And in the final, you have seen it. Buffon was lying in the wrong corner, and he could only watch.
+[pen @2006 FRW ITA goal aim=C flags=chip no=10 kick=1 cam=behind,net | y="WHAT IF?" 1:s.b="IMAGINED"]
+But even then, Italy did not miss at all that evening. So if everybody scores, it is five all, and it goes on. {1} And imagine that he chips it again. We think that the television would have exploded.
+== What we cannot simulate
+! warm
+[men FRW#10:arms_folded:calm@700 ITA#23:arms_folded:calm@1220 bg=paper | 1:s="BEST PLAYER OF THE TOURNAMENT"]
+There are things that no computer can tell you. After this match, the journalists voted for the best player of the World Cup. {1} They chose Zidane. Most of them had voted before the end.
+[stand @2006 FRW#10:walk:sad@0,0 cam=front,low]
+And perhaps this is the strangest thing of all. If he had shaken his head, and if France had lost on penalties anyway, we would say: a great player, a sad evening. And nobody would make a film about it.
+[clip 2006 cup | y="2006"]
+Italy were champions of the world, and nobody can take that away from them. They had the better nerves. And in our thousand matches, they were not one bit worse than France.
+[end "With Zidane: who wins?"]
+So, what do you think? Zidane stays on, until the last second. France, or Italy? Write it below. And then watch the real one, all of it. The last match of Zinédine Zidane.
+~9

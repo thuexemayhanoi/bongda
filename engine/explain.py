@@ -26,7 +26,7 @@ KOR d3202e 1d3b8c d3202e ffffff|CHI d3202e 1d4fa8 ffffff ffffff|POL ffffff d3202
 CMR 1b7a45 d3202e ffd91f ffd91f|RSA ffd91f 1b7a45 ffd91f 1b7a45|QAT 7a1f3a ffffff 7a1f3a ffffff|CAN d3202e d3202e d3202e ffffff|SCO 1b2350 ffffff d3202e ffffff|WAL d3202e ffffff d3202e ffffff|IRL 1f8a4a ffffff 1f8a4a ffffff|NIR 1f8a4a ffffff 1f8a4a ffffff|NGA 1f8a4a ffffff 1f8a4a ffffff|AUS ffd91f 1b7a45 ffd91f 1b7a45|CRC d3202e 1d4fa8 ffffff ffffff|PAR d3202e 1d4fa8 1d4fa8 ffffff stripes ffffff
 CEL ffffff ffffff ffffff 1f8a4a hoops 1f8a4a|INT 1f58c0 17171d 17171d ffffff stripes 17171d|LIV c8102e c8102e c8102e ffffff|BAR a5183e 1d3b8c 1d3b8c ffd91f stripes 1d3b8c|RMA ffffff ffffff ffffff 2b2b6b|MUN d3202e ffffff 17171d ffffff|MUW ffffff ffffff ffffff d3202e|BVB ffe11f 17171d ffe11f 17171d|BAY d3202e d3202e d3202e ffffff|ATM d3202e 1d3b8c d3202e 1d3b8c stripes ffffff|MIL c8202e ffffff 17171d ffffff stripes 17171d|JUV ffffff 17171d 17171d 17171d stripes 17171d
 CHE 1d4fc0 1d4fc0 ffffff ffffff|ARS d3202e ffffff d3202e ffffff|MCI 8fc4ea ffffff 8fc4ea 1b2350|TOT ffffff 1b2350 ffffff 1b2350|GLA ffffff 17171d ffffff 1f8a4a|AJA ffffff ffffff ffffff 17171d band d3202e|PSG 1b2350 1b2350 1b2350 ffffff|POT 1d4fc0 ffffff 1d4fc0 ffffff stripes ffffff|MON ffffff ffffff ffffff d3202e|VAL ffffff 17171d ffffff 17171d|LEV d3202e 17171d d3202e ffffff|DEP 1d6fd6 1d6fd6 ffffff ffffff stripes ffffff
-ARB 1d3b8c 17171d ffffff ffffff|ARN 16224f 17171d 16224f ffffff|GHR d3202e d3202e d3202e ffffff|RED e5383b ffffff e5383b ffffff|BLU 2b6fd6 ffffff 2b6fd6 ffffff|WHT ffffff 1b2350 ffffff 1b2350|BLK 23242f 23242f 23242f ffffff|YEL ffd91f 1b2350 ffd91f 1b2350|ORA f26a1b ffffff f26a1b ffffff|GRN 2fa84f ffffff 2fa84f ffffff|GRY a9adb9 23242f 23242f 17171d|PUR 7a3fb0 ffffff 7a3fb0 ffffff|OLD f4ecd8 3a2f28 3a2f28 3a2f28|OLR a33a35 f4ecd8 3a2f28 f4ecd8|OLB 3b5278 f4ecd8 3a2f28 f4ecd8
+ARB 1d3b8c 17171d ffffff ffffff|ARN 16224f 17171d 16224f ffffff|GHR d3202e d3202e d3202e ffffff|FRW f6f7f9 f6f7f9 f6f7f9 1f3f94|RED e5383b ffffff e5383b ffffff|BLU 2b6fd6 ffffff 2b6fd6 ffffff|WHT ffffff 1b2350 ffffff 1b2350|BLK 23242f 23242f 23242f ffffff|YEL ffd91f 1b2350 ffd91f 1b2350|ORA f26a1b ffffff f26a1b ffffff|GRN 2fa84f ffffff 2fa84f ffffff|GRY a9adb9 23242f 23242f 17171d|PUR 7a3fb0 ffffff 7a3fb0 ffffff|OLD f4ecd8 3a2f28 3a2f28 3a2f28|OLR a33a35 f4ecd8 3a2f28 f4ecd8|OLB 3b5278 f4ecd8 3a2f28 f4ecd8
 GKG 3fae5a 1f1f28 3fae5a 17171d|GKY f2d21b 1f1f28 f2d21b 17171d|GKB 22222a 22222a 22222a ffffff|GKN 9aa0ad 1f1f28 1f1f28 17171d|GKP ff7ab0 1f1f28 ff7ab0 17171d|SUIT 2b2f45 2b2f45 17171d ffffff|SUB 6b4a35 4a3325 17171d ffffff|SUG 7d8494 5c6272 17171d 17171d|COAT 23242f 3a3c4b 17171d ffffff|SUR 7c2430 2b2f45 17171d ffffff|REF 22222a 22222a 22222a ffffff|RFY f2d21b 22222a 22222a 17171d"""
 KITS = {}
 for q in _K.replace("\n", "|").split("|"):
@@ -41,7 +41,7 @@ for n in KITS:
         KITS[n].update(suit=1, pat="suit", sh2=[1, 1, 1], show_no=False)
     if n[:2] == "RF" or n == "REF":
         KITS[n].update(ref=1, show_no=False)
-NAMES = dict(URU="Uruguay", ARG="Argentina", ITA="Italy", TCH="Czechoslovakia", HUN="Hungary", BRA="Brazil", FRG="West Germany", GER="Germany", SWE="Sweden", ENG="England", ENR="England", NED="Netherlands", FRA="France", ESP="Spain", CRO="Croatia", GHA="Ghana", GHR="Ghana", ARB="Argentina", ARN="Argentina", POR="Portugal", AUT="Austria", BEL="Belgium", USA="United States", NOR="Norway", JPN="Japan",
+NAMES = dict(URU="Uruguay", ARG="Argentina", ITA="Italy", TCH="Czechoslovakia", HUN="Hungary", BRA="Brazil", FRG="West Germany", GER="Germany", SWE="Sweden", ENG="England", ENR="England", NED="Netherlands", FRA="France", ESP="Spain", CRO="Croatia", GHA="Ghana", GHR="Ghana", FRW="France", ARB="Argentina", ARN="Argentina", POR="Portugal", AUT="Austria", BEL="Belgium", USA="United States", NOR="Norway", JPN="Japan",
              CHN="China", MEX="Mexico", SUI="Switzerland", KOR="South Korea", CHI="Chile", CEL="Celtic", INT="Inter", LIV="Liverpool", BAR="Barcelona", RMA="Real Madrid", MUN="Man United", MUW="Man United", BVB="Dortmund", BAY="Bayern", ATM="Atletico", MIL="AC Milan", JUV="Juventus", CHE="Chelsea", ARS="Arsenal", GLA="Gladbach", AJA="Ajax", USSR="Soviet Union", YUG="Yugoslavia",
              RSA="South Africa", QAT="Qatar", CAN="Canada", MCI="Man City", TOT="Tottenham", PSG="Paris", POT="Porto", MON="Monaco", VAL="Valencia", LEV="Leverkusen", ROU="Romania", POL="Poland", TUR="Turkey", DEN="Denmark", CHL="Chile")
 # lon, lat of the places on the maps
@@ -544,6 +544,11 @@ class Tac(Scene):
             else:
                 s.ev.append(t)
         s.team.setdefault("A", s.f.kit("RED")), s.team.setdefault("B", s.f.kit("BLU"))
+        for t in [t for t in s.ev if t.k == "off"]:  # off=A10/B3: these men are not there (sent off)
+            s.ev.remove(t)
+            for n in t.v.split("/"):
+                s.home.pop(n, None)
+                s.form.discard(n)
         s.gk = [s.f.kit(s.opt.get("ka", "GKG")), s.f.kit(s.opt.get("kb", "GKY"))]
         s.rk = s.f.kit("REF")
         for n in s.home:
