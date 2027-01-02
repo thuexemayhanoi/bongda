@@ -281,19 +281,31 @@ export class Stage {
       }
     };
     const head = () => {
-      const nk = u('nk'), hd = u('hd'); this.line(nk, hd, M * 0.1, INK); const R = M * 0.235; c.beginPath(); c.arc(hd[0], hd[1], R, 0, 2 * PI); c.fillStyle = CREAM; c.fill(); c.lineWidth = M * 0.06; c.strokeStyle = INK; c.stroke();
+      const nk = u('nk'), hd = u('hd'); if (m.hair > 3) this.tail(m, nk, hd, M * 0.235, T, 0); this.line(nk, hd, M * 0.1, INK); const R = M * 0.235; c.beginPath(); c.arc(hd[0], hd[1], R, 0, 2 * PI); c.fillStyle = CREAM; c.fill(); c.lineWidth = M * 0.06; c.strokeStyle = INK; c.stroke();
       let up = [hd[0] - nk[0], hd[1] - nk[1]]; const L = Math.hypot(...up) || 1; up = [up[0] / L, up[1] / L]; let rt = [-up[1], up[0]]; const f = [Math.cos(m.look), Math.sin(m.look)], fr = f[0] * this.r[0] + f[1] * this.r[1], toward = -(f[0] * this.d[0] + f[1] * this.d[1]); if (rt[0] < 0) rt = [-rt[0], -rt[1]];
-      const back = toward < -0.62, st = m.hair % 4; c.save(); c.transform(rt[0], rt[1], -up[0], -up[1], hd[0], hd[1]); c.fillStyle = c.strokeStyle = INK;
+      const back = toward < -0.62, st = m.hair > 3 ? [3, 2, 3, 2][m.hair % 4] : m.hair % 4; c.save(); c.transform(rt[0], rt[1], -up[0], -up[1], hd[0], hd[1]); c.fillStyle = c.strokeStyle = INK;
       if (back) { c.beginPath(); c.arc(0, 0, R * 0.98, PI - 0.62, 2 * PI + 0.62); c.closePath(); c.fill(); }
       else if (st === 1) { c.beginPath(); for (let i = 0; i < 5; i++) { const a = -PI / 2 + (i - 2) * 0.24; c.moveTo(R * Math.cos(a - 0.13), R * Math.sin(a - 0.13)); c.lineTo(R * 1.55 * Math.cos(a - fr * 0.1), R * 1.55 * Math.sin(a - fr * 0.1)); c.lineTo(R * Math.cos(a + 0.13), R * Math.sin(a + 0.13)); } c.fill(); }
       else if (st === 2) { c.beginPath(); c.arc(0, 0, R * 1.02, PI * 1.13, PI * 1.87); c.closePath(); c.fill(); }
       else if (st === 3) { c.beginPath(); c.arc(0, 0, R * 1.02, PI * 1.05, PI * 1.95); c.bezierCurveTo(R * 0.5, -R * 0.55, -R * 0.3, -R * 0.2, -R, -R * 0.16); c.fill(); }
       if (M > 30 && !back) this.face(m.emo, fr * R * 0.45, R, T);
-      c.restore();
+      c.restore(); if (m.hair > 3) this.tail(m, nk, hd, R, T, 1);
     };
     const dl = s[J.shL][2] > s[J.shR][2], [a, b] = dl ? ['L', 'R'] : ['R', 'L'];
     if (m.prop === 'cup' || m.prop === 'board') { arm(a); leg(a); leg(b); torso(); head(); arm(b); this.prop(m, M, T); return; }
     arm(a); leg(a); leg(b); torso(); head(); arm(b); if (m.prop) this.prop(m, M, T);
+  }
+
+  // long hair (film option "hair: long"): hair 4, 7 a ponytail, 5 a bun, 6 down to the chin; part 0 is behind the head, part 1 in front (seen from behind)
+  tail(m, nk, hd, R, T, part) {
+    const c = this.c; let up = [hd[0] - nk[0], hd[1] - nk[1]]; const L = Math.hypot(...up) || 1; up = [up[0] / L, up[1] / L]; let rt = [-up[1], up[0]]; if (rt[0] < 0) rt = [-rt[0], -rt[1]];
+    const f = [Math.cos(m.look), Math.sin(m.look)], fr = f[0] * this.r[0] + f[1] * this.r[1], back = f[0] * this.d[0] + f[1] * this.d[1] > 0.62; if (!!part !== back) return;
+    const k = m.hair % 4, sw = Math.sin(T * 3.1 + m.n) * 0.1, sd = back ? 0 : Math.abs(fr) < 0.3 ? (m.n % 2 ? 1 : -1) : -Math.sign(fr), x = back ? 0 : Math.abs(fr) < 0.3 ? sd * 0.62 : -fr * 0.92;
+    c.save(); c.transform(rt[0], rt[1], -up[0], -up[1], hd[0], hd[1]); c.fillStyle = INK; c.beginPath();
+    if (k === 1) { c.arc(R * x * 0.75, -R * (back ? 0.25 : 1.0), R * 0.42, 0, 2 * Math.PI); c.fill(); }
+    else if (k === 2) { const w = back ? 1.04 : 1.16, d = back ? 0 : -fr * 0.22; c.moveTo(R * (d - w), -R * 0.25); c.quadraticCurveTo(R * (d - w * 1.12), R * 0.9, R * (d - w * 0.72), R * 1.12); c.lineTo(R * (d + w * 0.72), R * 1.12); c.quadraticCurveTo(R * (d + w * 1.12), R * 0.9, R * (d + w), -R * 0.25); c.quadraticCurveTo(R * d, -R * 1.5, R * (d - w), -R * 0.25); c.fill(); }
+    else { const o = sd * 0.95 + sw; c.moveTo(R * (x - 0.26), -R * 0.62); c.bezierCurveTo(R * (x + o * 0.9 - 0.2), -R * 0.95, R * (x + o - 0.42), R * 0.5, R * (x + o * 0.75), R * 1.72); c.bezierCurveTo(R * (x + o + 0.42), R * 0.7, R * (x + o * 0.9 + 0.36), -R * 0.7, R * (x + 0.26), -R * 0.35); c.closePath(); c.fill(); }
+    c.restore();
   }
 
   face(e, cx, R, T) {

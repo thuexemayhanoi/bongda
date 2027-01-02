@@ -256,7 +256,7 @@ class Board(Scene):
             n = len(s.men)
             if s.kind == "men":
                 for q, _ in s.men:
-                    q["size"] *= 1.25 if n < 6 else 1.08
+                    q["size"] *= 1.02 if any(z.get("move") == "lift_cup" for z, _ in s.men) else 1.25 if n < 6 else 1.08  # the cup must fit under the top edge
             g = min(300, 1560 / n)
             for i, (q, _) in enumerate(s.men):
                 if not q["at"]:
@@ -1188,12 +1188,17 @@ class Sim(Scene):
 KINDS = {**{k: Board for k in Board.DEF if k != "tac"}, "clip": Clip, "tac": Tac, "play": Tac, "stand": Stand, "pen": Pen, "sim": Sim}
 
 
+LONG = None  # the shirts of the film in which everybody has long hair
+
+
 class Film:
     def __init__(s, no, voice=None, draft=False):
         s.no = int(no)
         s.h, s.lines = read(no)
         s.ground = s.h.get("ground", "1966")
         s.kits, s.scenes, s._reel, s._shoot, s._sim = [], [], {}, {}, {}
+        global LONG
+        LONG = s.kits if s.h.get("hair") == "long" else None
         for l in s.lines:
             l.update((voice or {}).get(l["id"]) or dict(dur=len(l["text"].split()) / 2.62 + 0.1, words=None))
         s.time()
@@ -1393,6 +1398,10 @@ def pack(fr):
     from . import export as x
 
     fl = [m.pop("_floor", None) for m in fr["men"]]
+    if LONG:  # "hair: long" in the head of a script
+        for m in fr["men"]:
+            if 0 <= m["team"] - 7 < len(LONG) and LONG[m["team"] - 7] not in ("SUIT", "SUB", "SUG", "COAT"):
+                m["hair"] = m["hair"] % 4 + 4
     d = x.pack(fr)
     return d
 
