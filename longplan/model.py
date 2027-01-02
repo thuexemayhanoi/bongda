@@ -524,9 +524,21 @@ def rio(n=1000, fin=(1.22, 0.86), tac=(1.15, 0.92)):
     return dict(hundred=f(L[:100]), thousand=f(L), scores=L[:100])
 
 
+def rio_steps(n=1000, fin=(1.22, 0.86), tac=(1.15, 0.92)):
+    "film 25: the same match from four moments of the real one, and with two other guesses of the strength. [Brazil win, draw, Uruguay win]"
+    def run(seed, mins=90, score=(0, 0), fin=fin, tac=tac):
+        W = [0, 0, 0]
+        for i in range(n):
+            g, _, _ = match(seed + i, fin=fin, tac=tac, mins=mins, score=score)
+            a, b = (score[j] + sum(1 for q in g if q[1] == j) for j in (0, 1))
+            W[0 if a > b else 1 if a == b else 2] += 1
+        return W
+    return dict(equal=run(2950000, fin=(1, 1), tac=(1, 1)), giants=run(3950000, fin=(1.45, 0.72), tac=(1.3, 0.84)), m47=run(4950000, 43, (1, 0)), m66=run(5950000, 24, (1, 1)), m79=run(6950000, 11, (1, 2)))
+
+
 def tapes():
     "passages for the pictures, found by looking for something that shows the point"
-    K = dict(today=dict(), asleep=dict(law=0, hang=(14, 14)), marked=dict(law=0, hang=(8, 8), mark=(2, 2)), old=dict(old=1, waste=(0, 999), mins=30, score=(1, 0)), new=dict(waste=(0, 999), mins=30, score=(1, 0)), last=dict(mins=11, score=(1, 1), tired=0.3, t0=110.0), rio=dict(fin=(1.22, 0.86), tac=(1.15, 0.92)))
+    K = dict(today=dict(), asleep=dict(law=0, hang=(14, 14)), marked=dict(law=0, hang=(8, 8), mark=(2, 2)), old=dict(old=1, waste=(0, 999), mins=30, score=(1, 0)), new=dict(waste=(0, 999), mins=30, score=(1, 0)), last=dict(mins=11, score=(1, 1), tired=0.3, t0=110.0), rioplay=dict(fin=(1.22, 0.86), tac=(1.15, 0.92)))
     R = {}
     for nm, k in K.items():
         for seed in range(100, 400):

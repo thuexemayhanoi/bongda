@@ -1,0 +1,100 @@
+title: Brazil vs Uruguay 1950: We Played It 100 Times
+alt: 1950, Simulated 100 Times: Was It a Miracle?
+thumb: 100 TIMES
+poster: stand @1950 WHT#8:hands_on_head:cry@-1.3,0 URU#7:arms_wide:joy@1.3,0.2 cam=front,low @@1.2
+thumbopt: top y=170 w=1000 tag=MARACANA_1950
+desc: Brazil vs Uruguay 1950 played one hundred times in a stickman simulation: how big was the surprise at the Maracana?
+tags: brazil vs uruguay 1950, maracanazo, 1950 world cup, ghiggia goal, football simulation, football what if, world cup history, maracana 1950, biggest upset in football
+playlist: Football What If? Simulations
+sources: this channel's data for the decider of 1950; github.com/martj42/international_results (all scores of 1950); en.wikipedia.org/wiki/Uruguay_v_Brazil_(1950_FIFA_World_Cup); our own football model (longplan/model.py), the strength of the two teams is our assumption
+hash: #maracana #brazil1950 #simulation
+pin: How many of a hundred would you have given Uruguay?
+sim: 1
+ground: 1950
+date: 2027-04-27
+music: samba
+---
+== Everybody knows the result
+[clip 1950 crowd | y="RIO, 16 JULY 1950" 1:s="ALMOST 200,000 PEOPLE"]
+Rio de Janeiro, in July 1950. It is three hours before kick-off, {1} almost two hundred thousand people are in the stadium, and every one of them knows who is going to win.
+[sign book "These are the champions of the world" bg=paper yr=1950]
+The newspaper knows it, too. On the front page, there is a picture of the Brazilian team, and under it, it says: these are the champions of the world. The match has not even begun.
+[clip 1950 goal3 | y="1950" 1:b="URUGUAY!"]
+And then Uruguay won. {1} Two one. It became so quiet that you could hear the birds. And for more than seventy-five years, people have been asking the same question. Was it a miracle? Or could you have known it?
+[big "100 TIMES" "we played it again" bg=teal z=330]
+So we did something that they could not do in 1950. We played this match again. And again. A hundred times. And now you have to guess. How many of a hundred did Uruguay win?
+== What was really at stake
+! retro
+[table "The final group, before the last day" "Team|Points|Goals" "Brazil|4|13-2" "Uruguay|3|5-4" "Spain|1|3-8" "Sweden|0|3-10" ws=2,1,1 bg=paper]
+First, you need to know that this was not a final. There was a group of four, and it was the last match. {1} Brazil had four points. {2} Uruguay had three. {3} {4} So Brazil did not have to win. A draw was enough.
+[bars "Brazil in the week before" "v Sweden|7|yellow|7-1" "v Spain|6|yellow|6-1" bg=teal left=560 max=9]
+And look at what they had done in the week before. {1} Seven one against Sweden. {2} Six one against Spain. The whole stadium had been waving white handkerchiefs, and singing. This was not a football team. This was an orchestra.
+[bars "Uruguay in the week before" "v Spain|2|sky|2-2" "v Sweden|3|sky|3-2" bg=teal left=560 max=9]
+And Uruguay? {1} A two two against Spain, with a lot of luck. {2} And a three two against Sweden, with a goal five minutes before the end. If you were a reasonable person, where would you have put your money?
+[men SUIT:arms_wide:smile@620 SUB:clap:joy@960 COAT:clap:joy@1300 bg=sky | 1:s="GOLD MEDALS, WITH THEIR NAMES ON THEM"]
+They had already written a song for the winners. The mayor of Rio had called them champions of the world over the loudspeakers. {1} And there were gold medals, with their names on them. Only eleven people in the stadium had not heard about it.
+[men URU#5:point_and_call:shout@760 URU#9:scan:focus@1100 URU#7:scan:focus@1380 bg=room | 1:s="THE PEOPLE OUTSIDE DO NOT PLAY"]
+But one man was not impressed. The captain of Uruguay, Obdulio Varela. They say that he bought some of these newspapers, and put them on the floor of the bathroom. And in the tunnel, he told his men not to look up. {1} The people outside are made of wood, he said.
+== How we do it
+! curious
+[sim rioplay view=2d from=6 rate=1.3 kits=WHT/URU title="BRAZIL_IN_WHITE,_URUGUAY_IN_BLUE" | s.b="SIMULATION"]
+So here is our machine. Twenty-two players, and one ball. They run, they pass, they shoot, they get tired. And we have to tell this machine how good the two teams are. And this is the difficult part.
+[list "What we told the computer" "Brazil shoot much better" "Brazil are stronger in the tackle" "Uruguay shoot a bit worse than normal" "The rest is the same for both" bg=navy]
+Nobody measured anything in 1950. So these numbers are our own guess. {1} We made Brazil much better in front of goal. {2} We made them stronger in the tackle. {3} And we made Uruguay a little worse. {4} Everything else is the same.
+[men WHT#8:fist_pump:joy@700 URU#5:arms_folded:calm@1220 bg=grass | 1:s="WE WERE NOT KIND TO URUGUAY"]
+We have to be honest. This is not history, this is a game. {1} But we were not kind to Uruguay. We gave Brazil everything that the newspapers had given them. And then we pressed the button.
+== One hundred times
+! drive
+[sim rioplay from=20 kits=WHT/URU cam=side,box | s.b="SIMULATION" 1:b="1-0"]
+Match number one. Two nil for Brazil. {1} Well, of course. Match number two. Six nil. And you think: all right, we could have known that. Good night, everybody.
+[table "The first matches" "No.|Score" "1|2-0" "2|6-0" "3|1-1" "4|4-0" "5|3-1" "6|3-1" ws=1,2 bg=teal]
+{1} {2} Number three is a draw. {3} That is enough for Brazil. {4} Four nil. {5} {6} Three one, and three one again. Six matches, and Brazil are champions six times. Somebody is already opening a bottle.
+[play @1950 A=URU B=WHT A7@42,-12 A9@43,2 B6@40,-9 B5@45,0 B1@50.3,-1.5 ball=A7 1:A7>46,-9*9 2:A7!goalR cam=side,box | 1:s.b="MATCH NUMBER 11" 2:b="2-1!"]
+And then comes number eleven. It is one one, and it does not feel dangerous at all. {1} And then somebody runs down the right side, {2} and it is in. Two one for Uruguay. Exactly like in real life. Our computer was very quiet for a moment, too.
+[grid "SIMULATION: BRAZIL v URUGUAY" sim=rio]
+And here are all hundred. Every dot is one afternoon in the Maracanã. Yellow is a win for Brazil. White is a draw, and then Brazil are champions as well. And light blue, that is Uruguay. Count them, if you can.
+== The answer
+! tension
+[bars "100 matches" "Brazil win|62|yellow" "Draw|28|white" "Uruguay win|10|sky" bg=teal left=560]
+{1} Brazil win sixty-two of them. {2} Twenty-eight are draws. {3} And Uruguay win ten. Ten! Did you guess it? Most people say one, or two, or none at all.
+[big "1 in 10" "That is not a miracle" bg=blue z=330]
+One in ten. That is not a miracle. That is a bus that comes late. You are surprised, and you are angry, but it happens, and you should have taken your umbrella with you.
+[bars "90 in 100 for Brazil" "Champions: Brazil|90|yellow|90 %" "Champions: Uruguay|10|sky|10 %" bg=teal left=640 max=115]
+And now turn it around. {1} Ninety percent for Brazil. If a doctor tells you that something will work in ninety of a hundred cases, would you already print your name on the medal? {2} Ten is not zero. That was the mistake of this whole city.
+[bars "And exactly 2-1 for Uruguay?" "In 100 matches|5|sky|5 times" "In 1,000 matches|44|sky|44 times" bg=teal left=560 max=60]
+And the exact score, two one? {1} Five times in a hundred. {2} And because a hundred is not very much, we played it a thousand times, overnight. Forty-four. So about one in twenty-three.
+[table "Strange afternoons in our machine" "What|Score" "The biggest win for Brazil|6-0" "The biggest win for Uruguay|1-3" "The craziest one|4-3" "No goal at all|0-0, 7 times" ws=2,1]
+And some of these afternoons were really strange. {1} Six nil. {2} Once, Uruguay won three one. {3} Once, it was four three. {4} And seven times, two hundred thousand people would have gone home without seeing a single goal. But with a cup.
+[bars "And if our guess is wrong? Wins for Uruguay in 1,000" "Both teams equal|382|sky|382" "Our guess|132|yellow|132" "Brazil are giants|35|red|35" bg=teal left=640]
+And what if our guess about the two teams is wrong? We tried that as well. {1} If both are equally good, Uruguay win more than a third. {2} This is our guess. {3} And if we turn Brazil into giants, they still lose thirty-five of a thousand. You cannot get it down to zero.
+[men WHT#9:arms_folded:angry@700 URU#9:arms_wide:smile@1220 bg=paper | 1:s="THAT IS WHY WE WATCH"]
+And that is the nicest thing that our machine has taught us. In basketball, the better team almost always wins. In football, there are only two or three goals, and every single one weighs a ton. {1} So the small ones always have a chance.
+== What happened in the real one
+! noir
+[clip 1950 goal1 | y="1950" 1:b="1-0"]
+And now let us look at the only one that counts. Nil nil at half time. And two minutes after the break, Friaça scores for Brazil. {1} And now, even a defeat seems impossible. In our machine, nobody would bet on Uruguay any more.
+[bars "Uruguay's chance" "Kick-off|13.2|sky|13 %" "0-1, minute 47|2.6|red|3 %" bg=teal left=560 max=100]
+We can even tell you how small their chance was at this moment. We started our machine again, a thousand times, but this time with one nil for Brazil, and forty-three minutes to go. {1} Before the match, it was thirteen percent. {2} Now it is three.
+[stand @1950 URU#5:arms_folded:calm@0,0="Obdulio Varela" cam=front,low | 1:s="HE TAKES HIS TIME"]
+And then the captain of Uruguay picks up the ball, puts it under his arm, and walks. Very slowly. He talks to the referee. He talks to the linesman. {1} He does not want anything. He only wants it to become quiet.
+[clip 1950 goal2 | y="1950" 1:b="1-1"]
+And it works. In minute sixty-six, Ghiggia runs down the right, he crosses, and Schiaffino hits it into the net. {1} One one. And that is still enough for Brazil! But two hundred thousand people suddenly remember that football is a dangerous thing.
+[bars "Uruguay's chance" "Kick-off|13.2|sky|13 %" "0-1, minute 47|2.6|red|3 %" "1-1, minute 66|11.5|sky|12 %" bg=teal left=560 max=100]
+And our machine? {1} {2} {3} One one, twenty-four minutes to go. Back up to twelve percent. And in more than half of our matches, nothing happens any more, and Brazil are champions with a draw. They only have to stand still.
+[clip 1950 goal3 | y="1950" 1:b="1-2"]
+And eleven minutes before the end, Ghiggia runs down the right again. The goalkeeper, Barbosa, is thinking of the cross, and he takes one step forward. {1} And Ghiggia shoots, into the gap, between him and the post.
+[bars "Uruguay's chance" "Kick-off|13.2|sky|13 %" "0-1, minute 47|2.6|red|3 %" "1-1, minute 66|11.5|sky|12 %" "2-1, minute 79|79.1|green|79 %" bg=teal left=560 max=100]
+{1} {2} {3} And look at what one shot can do. {4} From twelve percent to seventy-nine, in one second. That was the heaviest goal in the history of the World Cup. At least, we do not know a heavier one.
+[clip 1950 losers | y="1950"]
+Brazil still had eleven minutes. In our machine, they save themselves in one of five matches. In Rio, they had corner after corner, and the whole stadium was praying. And then the whistle came, and nobody understood it.
+== What no computer can tell you
+! warm
+[stand @1950 WHT#1:hands_on_head:cry@0,0 cam=front,low | 1:s="ONE STEP"]
+And this is where our machine stops. It can count to a hundred. It cannot tell you how it feels to take one step, and to be blamed for it for fifty years. {1} That is what happened to Barbosa. He was one of the best goalkeepers in the world.
+[cmp "A COMPUTER|Plays it 100 times.|screen" "BRAZIL|Only got one.|dice"]
+And that is the difference. {1} We can press the button again. {2} They had one single throw of the dice, and it was the ten.
+[men BRA#10:juggling:joy@960 bg=teal | 1:s="NEVER IN WHITE AGAIN"]
+They were so sad that they threw away their white shirts. There was a competition in a newspaper, and somebody drew a new one. Yellow, with green. {1} And since then, this shirt has won five World Cups. Perhaps it was worth it. But do not say that in Rio.
+[end "Your guess: how many of 100?"]
+So, how many did you guess? Be honest, and write the number below. And then watch the real one. Brazil against Uruguay, one hundred and seventy-three thousand people, and a silence that they can still hear today.
+~9
