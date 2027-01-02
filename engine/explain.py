@@ -1305,7 +1305,7 @@ class Film:
                     continue
                 E.append((c.t0 + a, n, g, 0.0, None))
             T_ += [c.t0, c.t0 + 0.35, max(c.t0 + 0.36, c.t1 - 0.05)]
-            G += [G[-1] if G else 0.62 * c.loud, 0.62 * c.loud, 0.62 * c.loud]
+            G += [G[-1] if G else 0.53 * c.loud, 0.53 * c.loud, 0.53 * c.loud]
         # music: one bed for a stretch of the film, named by lines "! name gain"
         mus = [(0.0, s.h.get("music", "curious").split())] + [(l["start"] - 0.5 if i else 0.0, l["mus"]) for i, l in enumerate(s.lines) if l["mus"]]
         mus = [m for i, m in enumerate(mus) if i + 1 == len(mus) or mus[i + 1][0] > m[0] + 0.01]

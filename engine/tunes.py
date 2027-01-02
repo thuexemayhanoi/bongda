@@ -112,7 +112,7 @@ class Band:
 
     def done(s, wet=0.18):
         x = room(s.o, wet)
-        return (x / np.sqrt((x**2).mean()) * 0.085).clip(-0.9, 0.9).astype(np.float32)
+        return (x / np.sqrt((x**2).mean()) * 0.075).clip(-0.9, 0.9).astype(np.float32)
 
 
 def curious():
