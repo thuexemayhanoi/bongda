@@ -132,7 +132,7 @@ def draw(n, part=0, of=1):
             mine.append(i)
         t += w
     for g, L in render(X.export(f, d(n), mine), d(n)):
-        subprocess.run(["node", "web/render.mjs", "chunk", g, *map(str, L)], check=True, env={"PRESET": "veryfast", "CRF": "24", "RATE": "6", **os.environ})
+        subprocess.run(["node", "web/render.mjs", "chunk", g, *map(str, L)], check=True, env={"PRESET": "veryfast", "CRF": "25", "RATE": "4.6", **os.environ})
     print(n, "drawn", len(mine), "of", len(P), flush=True)
 
 
