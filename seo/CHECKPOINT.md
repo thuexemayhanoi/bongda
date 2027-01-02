@@ -20,5 +20,5 @@ Lúc 16:45 ngày 01/01/2027. Bảng đầy đủ: `YOUTUBE_SEO_MASTER_MATRIX.xls
 - Shorts "What If?" (17 đã hẹn giờ, 33 bản nháp): phiên khác đang làm.
 
 ## Cách làm
-- Mã dán vào trang `/video/ID/edit`: `films/upload/page/seo.js` (`__rel`, `__end`, `__run`).
+- Mã dán vào trang `/video/ID/edit`: `films/upload/page/seo.js` (`__rel`, `__end`, `__run`, `__covers`); danh sách ảnh bìa còn thiếu: `python3 films/upload/covers.py`, gắn xong ghi bằng `covers.py done MÃ ...`.
 - Ghi thay đổi vào `CHANGELOG.json`, sửa `plan.json`, rồi `python3 scripts/seo_matrix.py` và tính lại công thức bằng LibreOffice.
