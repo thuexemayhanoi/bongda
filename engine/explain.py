@@ -329,7 +329,7 @@ class Board(Scene):
                     o[a] = float(op[a]) if a == "fast" else 1
             for a in ("off", "on", "n", "t2", "yr"):
                 if a in op:
-                    o[dict(t2="t", yr="y").get(a, a)] = op[a].replace("_", " ") if a != "on" else int(op[a])
+                    o[dict(t2="t", yr="yy").get(a, a)] = op[a].replace("_", " ") if a != "on" else int(op[a])
             if "text" in op:
                 o["t"] = o["t"]
         elif k == "cmp":
@@ -1131,7 +1131,7 @@ class Sim(Scene):
 
     def spec(s):
         o = s.stamps()
-        return dict(k="tac", bg="tac", title=s.opt.get("title"), **o) if s.two else {**o, "by": 190} if "B" in o else o
+        return dict(k="tac", bg="tac", title=(s.opt.get("title") or "").replace("_", " ") or None, **o) if s.two else {**o, "by": 190} if "B" in o else o
 
     def box(s, u):
         b = s.focus(s.t00 + min(max(u, 0), s.len) * float(s.opt.get("rate", 1)))

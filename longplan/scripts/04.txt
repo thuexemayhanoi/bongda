@@ -1,0 +1,127 @@
+title: What If Football Had No Offside? We Simulated It
+alt: We Deleted the Offside Rule. Here's What Happened
+thumb: NO/OFFSIDE
+poster: play A=RED B=BLU A9@44,4 A10@43,-5 B4@10,-4 B5@9,7 B1@50,0 cam=box emo.A9=joy A9!arms_wide @@2.0
+thumbopt: w=900 tag=55_GOALS?
+desc: What if football had no offside rule? A stickman simulation of the same match with and without it. Simulated, not real results.
+tags: what if football had no offside, no offside rule, football what if, offside rule, football simulation, stickman football, offside explained, football rules, goal hanging
+playlist: Football What If? Simulations
+sources: our own model of 22 players, open in the repository (longplan/model.py); 6,700 simulated matches, results in longplan/sim/offside.json and honest.json; en.wikipedia.org/wiki/Sheffield_Rules
+hash: #football #whatif #offside
+pin: Where would you stand if there was no offside? Be honest.
+ground: 2014
+date: 2027-01-20
+sim: 1
+music: quirky
+---
+== We deleted a law
+[sim asleep from=26 cam=side,box | s.b="SIMULATION" 2:b="GOAL!"]
+We deleted the offside rule. Then we let two teams of stickmen play the same match again, and again, and again. {1} And then we watched where the strikers went. {2}
+[big "6,700" "simulated matches" bg=violet count]
+Six thousand seven hundred matches later, we know what happens. And it is not what we expected. Not at the beginning, and not at the end.
+== How we did it
+! curious
+[play @2014 A=RED/4-4-2@20 B=BLU/4-4-2@-6 ball=A10 1:A10-A8 1:A8-A7 cam=wide,side | s.b="OUR MODEL"]
+First, the honest part. This is a model. Twenty-two stickmen, {1} one ball. They run, they pass, they tackle, they shoot, they get tired.
+[list "What we decided ourselves" "Both teams are exactly equal" "Every pass can go wrong" "Close to goal is better than far away" "They do what we tell them, nothing else" bg=navy]
+We decided four things. {1} Both teams are exactly the same. {2} Every pass can go wrong, and a long one goes wrong more often. {3} A shot from close is better than a shot from far. {4} And they are not clever. They do what we tell them.
+[table "With offside: an average match" "What|In our model" "Goals|2.6" "Shots|22" "Passes|956" "Ball in play|51 minutes" ws=3,2]
+Then we turned the knobs until a normal match looked like a normal match. {1} Two point six goals. {2} Twenty-two shots. {3} Nine hundred and fifty passes. Very average, a bit boring, perfect.
+[tac A=RED/4-4-2@4 B=BLU/4-4-2@-4 1:ring=A1,B1 2:ring.blue=A9,B9]
+We did not make one team better. {1} Same goalkeeper, {2} same striker, same legs, same lungs. So when something changes, there is only one thing that can be the reason. The law.
+[sim today view=2d from=8 rate=1.3 title="WITH_OFFSIDE" | s.b="SIMULATION"]
+And look at it from above. {1} Everybody is together. From the last defender to the first striker, it is only thirty-three metres. Remember this picture. Thirty-three metres.
+== Test 1: nobody tells the players
+[law "Law 11" "2027" "Offside" "DELETED" bg=chalk]
+Now we delete Law Eleven. It is gone. And in the first test, we do not tell anybody.
+[sim today from=20 cam=side,wide | s.b="TEST 1: NOBODY KNOWS"]
+A thousand matches later, the surprise. Almost nothing happens. The strikers still wait on the line of the defenders, because that is where strikers have always stood.
+[play @2014 A=RED B=BLU/4-4-2@4 A9@11,5 A10@4,-7 A8@-8,0 ball=A8 1:line=B 2:n.A9="WHY NOT GO FURTHER?" cam=side,close]
+Look at this man. {1} The line is not there any more. {2} He could walk thirty metres closer to the goal, and have a coffee there, and nobody could stop him. But nobody told him, so he waits.
+[bars "Goals in a match" "With offside|2.63|white|2.6" "No offside, test 1|2.99|yellow|3.0" max=12 bg=navy left=720]
+Two point six goals {1} become three. {2} That is all. A rule does not change football. People who understand the rule change football.
+[play @2014 A=RED B=BLU A9@36,4 A10@18,-6 B4@33,-3 B5@31,8 B1@50,0 ball=A10 1:A10-A9 2:A9!goalR cam=side | s.b="TEST 1" 2:b.g="GOAL!"]
+Where does the small difference come from? From moments like this one. {1} A pass that was a metre too late is not too late any more, {2} and the goal counts. About once in every three matches.
+== Test 2: stand where you want
+! drive
+[men RED#9:scan:focus@760 RED#10:hands_on_hips:smile@1160 bg=grass | 1:s="WHERE WOULD YOU STAND?"]
+So in the second test, we tell the two strikers of each team: stand where you want. {1} You do not have to come back. Ever.
+[men BLU#9:hands_on_head:joy@620 RED#10:clap:joy@960 BLU#10:jump_punch:joy@1300 bg=sky]
+For a striker, this is the best news since football boots. No more running back, no more looking sideways, no more flag in his face after the best goal of his life.
+[tac A=RED/4-4-2@0 B=BLU/4-4-2@0 A9@46.5,6 A10@46.5,-6 1:A9>41.5,6 1:A10>41.5,-6 2:A9>22.5,6 2:A10>22.5,-6 1:ring=A9,A10]
+But where is the best place? We did not guess. We tried eight of them. {1} Four metres from the goal, six, eight, eleven, fourteen, {2} and all the way out to thirty. Two hundred matches for each.
+[bars "Goals, strikers waiting, defenders asleep" "4 m from goal|21.8|white" "8 m|38.8|white" "14 m|54|yellow" "22 m|54.9|yellow" "30 m|41|white" left=640 dec=1]
+Four metres is too close, {1} the goalkeeper gets there first. {2} Eight is better. {3} Fourteen is heaven, {4} and twenty-two is just as good. Fifty-five goals. In one match. {5} Go further out, and it gets less again.
+[sim asleep from=33 cam=side,box,wide | s.b="TEST 2: 55 GOALS A MATCH" 1:b="AGAIN!"]
+And this is how it looks. Somebody wins the ball, somebody kicks it as far as he can, and a man who has not moved for ten minutes {1} scores. Then the other team does the same thing.
+[stand @2014 GKG:hands_on_head:cry@-1.3,0 GKY:sink_to_knees:sad@1.3,0.3 cam=front,low | s.b="BOTH GOALKEEPERS"]
+The record in this test was sixty-seven goals. The goalkeepers would like to speak to a lawyer.
+[table "One real match from test 2" "Minute|What happens|Score" "1|long ball, goal|1-0" "2|long ball, goal|1-1" "3|long ball, goal|2-1" "4|long ball, goal|2-2" "90|the last of 53 goals|28-25" ws=1,3,1 bg=paper]
+This is one of them, minute by minute. Long ball, goal. {1} Long ball, goal. {2} {3} {4} After four minutes it is two two. {5} After ninety, twenty-eight against twenty-five. You would need a very big scoreboard.
+[sim asleep view=2d from=8 rate=1.4 title="NOBODY_COMES_BACK"]
+Of course this is silly. And it is our fault, because we told the strikers about the new rule, and we forgot to tell the defenders. They are still standing in the middle, waiting for a flag that never comes.
+== Test 3: the defenders wake up
+! tension
+[men BLU#4:arms_folded:angry@760 BLU#5:arms_folded:angry@1160 bg=navy | 1:s="NEVER LEAVE HIM ALONE"]
+So we wake them up. In the third test, two defenders of each team get one job: {1} stay with the two strikers, and never leave them alone again.
+[play @2014 A=RED B=BLU A9@43,5 A10@42,-6 B4@44.2,4 B5@43.2,-5 B1@50,0 A5@-22,-6 B9@-24,2 ball=A5 1:A5^A9 1:B4!header cam=box,side | s.b="TEST 3"]
+Now every long ball is a duel. {1} Sometimes the striker wins it. More often it is the big man behind him.
+[bars "Goals, strikers waiting, defenders awake" "4 m from goal|5.1|white" "8 m|6.9|yellow" "14 m|6.2|white" "22 m|2.7|white" "30 m|0.7|white" left=640 dec=1]
+Again we tried all eight places, and the map of heaven has changed. {1} {2} Eight metres is the best place now. {3} And the twenty-two metres {4} that gave us fifty-five goals? Less than three. {5} A defender who knows where you are is a terrible thing.
+[bars "Goals in a match" "With offside|2.63|white|2.6" "Defenders asleep|54.9|red" "Defenders awake|6.9|yellow" left=640]
+And the goals fall. {1} {2} From fifty-five {3} to just under seven. The best place for a striker is now eight metres from goal. It is still two and a half times as many goals as today.
+[big "7" "goals in every match, every week" bg=teal]
+Seven goals in every match! So that is good, isn't it? Should we write to somebody? Wait. First look at the price.
+== Test 4: what if only one team does it?
+! drive
+[tac A=RED/4-4-2@0 B=BLU/4-4-2@0 A9@44.5,6 A10@44.5,-6 1:ring=A9,A10 2:link=B9,B10]
+But maybe a good team does not have to do this. Maybe one team can just refuse. So we tried that as well. {1} The red team leaves two men in front of the goal. {2} The blue team plays honest football.
+[bars "500 matches, red waits, blue plays" "Red wins|479|red" "Draw|14|white" "Blue wins|7|blue" bg=navy]
+Five hundred matches. {1} Red wins four hundred and seventy-nine of them. {2} {3} Blue wins seven. Seven out of five hundred, for playing beautifully.
+[men BLU#8:hands_on_hips:sad@620 BLU#10:arms_folded:sad@960 BLU#6:hands_on_head:cry@1300 bg=sky | 1:s="EVERYBODY HAS TO DO IT"]
+So there is no choice. If one team does it, {1} every team has to do it. That is how you lose a whole sport. Not because somebody wants to, but because nobody can afford to say no.
+== The price
+! curious
+[sim marked view=2d from=10 rate=1.3 title="NO_OFFSIDE,_EVERYBODY_AWAKE" | s.b="SIMULATION"]
+Look from above again. Two against two at one end. Two against two at the other end. And between them, six against six, in a space as big as a small airport.
+[cmp "WITH OFFSIDE|33 metres from first man to last|flag" "WITHOUT|93 metres from first man to last|tape"]
+Thirty-three metres from the first man to the last, {1} became {2} ninety-three. The whole team, all at once, has been pulled apart like chewing gum.
+[table "What happens to the game" "In one match|With offside|Without" "Passes|956|696" "Long balls|80|197" "Shots|22|50" ws=2,1,1]
+A quarter of the passes are gone. {1} {2} The long balls are more than double. {3} Every second attack is the same attack: kick it up there, and hope.
+[tac A=RED/4-4-2@0 B=BLU/4-4-2@0 A9@44.5,5 A10@44.5,-5 B5@46,-4.5 B4@46,5.5 B9@-44.5,5 B10@-44.5,-5 A5@-46,-4.5 A4@-46,5.5 1:zone=-28,-34,28,34 2:link.red=A4,A9]
+Why is that? Because the short pass has lost its job. {1} In this big empty zone nobody is close enough to play a triangle with. {2} And why would you carry the ball through it for sixty metres, when you can kick over it in three seconds?
+[play @2014 A=RED B=BLU A8@-4,-3 A6@-8,7 B8@6,2 B6@10,-6 ball=A8 cam=high,wide 1:A8!scan 2:n.A8="WHERE IS EVERYBODY?"]
+Think about a player like Xavi, or Luka Modrić. {1} He gets the ball in midfield, he lifts his head, and there is nobody there. {2} The nearest friend is thirty metres away, and standing next to a goalkeeper.
+[men RED#9:arms_folded:calm@560 BLU#4:arms_folded:calm@900 GKY:arms_folded:calm@1240 bg=grass | 1:s="NINETY MINUTES LIKE THIS"]
+And the striker? He has a strange life. {1} He stands next to the same defender for ninety minutes. They would know everything about each other. Names of the children. Favourite soup.
+[sim marked from=32 cam=side,box | s.b="TEST 3"]
+To be fair, there are good moments too. When one of those long balls comes down in the right place, it is a wonderful duel, two against two, and the whole stadium stands up. You just have to wait for it. And then wait again.
+[stand @2014 GKG:arms_folded:calm@-1.2,0 RED#9:arms_folded:calm@1.2,0.2 cam=front,left | s="HE WILL BE HERE ALL DAY"]
+The goalkeeper gets a new neighbour too. In our last test he is never alone in his own penalty area, not for one minute. He cannot come out, because then there are two men waiting for the empty goal.
+== Has anybody tried it?
+! retro
+[play @1966 A=OLR B=OLB A9@47,3 A8@47,-4 A10@-10,-3 B4@45,2 B5@-6,5 B1@50,0 ball=A10 1:A10^A9 2:A9!goalL cam=wide,goal | y="SHEFFIELD, 1860s"]
+This is not only a game for a computer. In the eighteen sixties the clubs of Sheffield played with almost no offside. {1} They left men close to the other goal, and kicked the ball up to them. {2} Exactly like our stickmen.
+[map uk "They tried it" 1:pin="Sheffield" 2:pin="London|LONDON RULES" 2:link=London/Sheffield]
+It was fun. But when {1} Sheffield played against {2} London, they needed one set of laws for everybody. In the end, the offside won, and Sheffield gave up its own rules in the eighteen seventies.
+[sign book "One law for everybody" bg=paper t2=ONE_LAW yr=1877]
+It is a nice detail of history. The people who had really lived with almost no offside, for about fifteen years, looked at both games, and they chose the one with the flag.
+[men BLU#7:chest_control:joy@620 RED#8:jockey:focus@1000 BLU#3:clap:smile@1360 bg=street | 1:s="NO OFFSIDE HERE"]
+And you have tried it too. {1} In the park, in the street, in the school yard, nobody has ever had a flag. In futsal there is no offside either. But those pitches are small, so nobody can hide far away.
+== What offside really does
+! drive
+[play @2014 A=RED/4-4-2@24 B=BLU/4-4-2@2 ball=A8 1:A8-A10 1:A10-A7 1:A7-A9 2:line=B cam=side,wide]
+So here is what we learned. We thought offside was a rule that takes goals away. {1} And it is. {2} But that is not its real job.
+[sim today view=2d from=30 rate=1.3 title="33_METRES"]
+Its real job is to push twenty men into thirty-three metres. And when twenty men are that close together, you need passing. You need movement. You need a good first touch. You need football.
+[sim marked view=2d from=30 rate=1.3 title="93_METRES"]
+Take it away, and everybody is free. And when everybody is free, nobody needs anybody.
+[list "Our four tests" "Nobody knows: 3 goals" "Defenders asleep: 55 goals" "Everybody awake: 7 goals, 93 metres" "One team honest: 7 wins in 500" bg=navy]
+Four tests. {1} A rule that nobody uses changes nothing. {2} A rule that only one side understands is a disaster. {3} And when everybody understands it, you get more goals, and less football. {4} And nobody can stay out of it.
+== Your turn
+! quirky
+[poll "What would you do?" "Keep offside" "Delete it: 7 goals!"]
+Remember, this is our model, with our numbers. Real players are much cleverer than a stickman. So, what would you do? {1} Keep the rule? {2} Or delete it, and enjoy seven goals a week?
+[end "Keep it, or delete it?"]
+Tell me below. And if you want to see how many times people really changed this rule, and why, that story is the next one. It starts with a pub in London, and it ends with a toe.
+~9

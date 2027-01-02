@@ -455,10 +455,20 @@ def clean(r):
 
 
 def offside():
-    R = dict(today=many(1000), asleep={str(h): clean(many(100, law=0, hang=(h, h))) for h in (4, 6, 8, 11, 14, 18, 22, 30)})
+    R = dict(today=many(1000), asleep={str(h): clean(many(200, law=0, hang=(h, h))) for h in (4, 6, 8, 11, 14, 18, 22, 30)})
     R["today"] = clean(R["today"])
     R["nolaw"] = clean(many(1000, law=0))
     R["marked"] = {str(h): clean(many(200, law=0, hang=(h, h), mark=(2, 2))) for h in (4, 6, 8, 11, 14, 18, 22, 30)}
+    return R
+
+
+def honest():
+    "one side leaves two strikers in front of the other goal, the other side plays as today (and marks them)"
+    R = {}
+    for h in (8, 14, 22):
+        r = many(500, law=0, hang=(h, -1), mark=(0, 2))
+        G = r["G"]
+        R[str(h)] = {**clean(r), "won": int((G[:, 0] > G[:, 1]).sum()), "drawn": int((G[:, 0] == G[:, 1]).sum()), "lost": int((G[:, 0] < G[:, 1]).sum())}
     return R
 
 
