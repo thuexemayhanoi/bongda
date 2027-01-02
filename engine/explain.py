@@ -1200,7 +1200,7 @@ class Film:
         global LONG
         LONG = s.kits if s.h.get("hair") == "long" else None
         for l in s.lines:
-            l.update((voice or {}).get(l["id"]) or dict(dur=len(l["text"].split()) / 2.62 + 0.1, words=None))
+            l.update((voice or {}).get(l["id"]) or dict(dur=len(l["text"].split()) / 2.95 + 0.1, words=None))
         s.time()
 
     def kit(s, n):

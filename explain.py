@@ -18,7 +18,7 @@ sys.path[:0] = [ROOT, f"{ROOT}/scripts"]
 from engine import explain as X, tallsound as Z
 
 DONE = "out/long/done"
-LOW, HIGH = 8.5 * 60, 13.9 * 60
+LOW, HIGH = 8.05 * 60, 13.9 * 60
 d = lambda n: f"out/long/{int(n):02d}"
 SPEED = 0.88  # about 165 words a minute with the pauses
 
