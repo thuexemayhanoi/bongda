@@ -3,6 +3,7 @@
 // a 2D canvas above it, stroke for stroke the look of engine/stickball.py.
 import * as THREE from 'three';
 import { tall } from './tall.js';
+import * as ex from './explain.js';
 
 THREE.ColorManagement.enabled = false;
 const INK = '#12121c', CREAM = '#fff2db', WHITE = '#ffffff', YELLOW = '#ffdb33', PI = Math.PI;
@@ -245,7 +246,7 @@ export class Stage {
 
   player(m, T) {
     if (!m.ok) return;
-    const c = this.c, k = this.kits[m.team], s = m.s, u = n => s[J[n]], era = this.w.year, gk = m.team === 2 || m.team === 3, ref = m.team === 4, suit = m.team > 4;
+    const c = this.c, k = this.kits[m.team], s = m.s, u = n => s[J[n]], era = this.w.year, gk = m.team === 2 || m.team === 3 || k.gk, ref = m.team === 4 || k.ref, suit = m.team === 5 || m.team === 6 || k.suit; // teams from 7 on: kits of the explainer films
     const M = this.f / Math.max(s[0][2], 0.3), o = M * 0.035;
     if (s[0][0] < -M * 3 || s[0][0] > W + M * 3) return;
     const mid = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
@@ -362,6 +363,7 @@ export class Stage {
   // ---------- words and boards
   words(o, T) {
     if (o.v) return tall(this, o.v, T, { W, H, INK, WHITE, YELLOW, inkOn, ease });
+    if (o.x || o.n) ex.over(this, o.x && this.w.specs[o.x[0]], o.x ? o.x[1] : 0, T, o);
     const c = this.c, K = this.kits, N = this.w.names;
     if (o.tags) for (const [x, y, name, n, t] of o.tags) { const p = this.P(x / 1000, y / 1000, 0); if (p[2] < 1) continue; const s = 34; c.font = `700 ${s}px "Barlow Condensed"`; const nn = n ? n + '  ' : '', w = c.measureText(nn + name).width + 28, X = p[0] - w / 2, Y = p[1] + 22; c.fillStyle = 'rgba(13,13,23,.88)'; c.fillRect(X, Y, w, 46); c.fillStyle = K[t].sh_; c.fillRect(X, Y + 46, w, 6); c.textAlign = 'left'; c.fillStyle = YELLOW; c.fillText(nn, X + 14, Y + 34); const a = c.measureText(nn).width; c.fillStyle = WHITE; c.fillText(name, X + 14 + a, Y + 34); }
     if (o.confetti) this.confetti(...o.confetti);
@@ -424,8 +426,13 @@ export class Stage {
     this.cur = q; const c = this.c, o = q.o, T = q.t, F = this.scale; c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1;
     const card = o.png && this.cards[o.png];
     if (card) { const z = o.zoom || 1, w = this.out.width * z, h = this.out.height * z; c.imageSmoothingQuality = 'high'; c.drawImage(card, (this.out.width - w) / 2, (this.out.height - h) / 2, w, h); c.setTransform(F, 0, 0, F, 0, 0); if (o.cap && o.png !== 'teams') this.caption(o.cap, o.png === 'ground' ? 190 : 0); return this.out; }
+    if (o.x && this.w.specs[o.x[0]].bg) { // a board of an explainer film: no ground, people of ink in front of a drawing
+      const x = this.w.specs[o.x[0]]; c.setTransform(F, 0, 0, F, 0, 0); c.lineCap = c.lineJoin = 'round'; ex.back(this, x, o.x[1], T);
+      if (q.m.length) { this.look(q.c); const M = this.men(q); for (const m of M) { const p = m.s[J.pel], k = this.f / p[2], y = this.P(m.j[0][0], m.j[0][1], Math.min(...m.j.map(v => v[2])) - 0.05); c.fillStyle = 'rgba(10,10,25,.28)'; c.beginPath(); c.ellipse(y[0], y[1] + k * 0.05, k * 0.5, k * 0.1, 0, 0, 2 * PI); c.fill(); } M.sort((a, b) => b.d - a.d).forEach(m => this.player(m, T)); if (q.b) this.ball(q.b.map(v => v / 1000), null, T); }
+      ex.front(this, x, o.x[1], T, o); return this.out;
+    }
     this.look(q.c); this.world(q); c.drawImage(this.gl.domElement, 0, 0, this.out.width, this.out.height); c.setTransform(F, 0, 0, F, 0, 0); c.lineCap = c.lineJoin = 'round';
-    this.lines(); const M = this.men(q), b = q.b && q.b.map(v => v / 1000), hit = q.h && q.h.map(v => v / 1000);
+    this.lines(); if (o.g) ex.grass(this, o.g); const M = this.men(q), b = q.b && q.b.map(v => v / 1000), hit = q.h && q.h.map(v => v / 1000);
     if (!q.g) { this.goal(1, false, hit, q.n || 0); this.goal(-1, false, hit, q.n || 0); }
     this.shadows(M);
     if (b) { const l = this.lb || b; this.spin = (this.spin || 0) + Math.min(0.9, Math.hypot(b[0] - l[0], b[1] - l[1]) * 2.2) * Math.sign(b[0] - l[0] || 1); this.lb = b; }

@@ -1,0 +1,40 @@
+# Makes the explainer films (longplan/scripts/NN.txt): one machine reads, several draw, one puts the film together.
+# Actions > Explainer films > Run workflow:  ids = 1 2 3
+name: Explainer films
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: Numbers of the films with spaces between them
+        required: true
+      parts:
+        description: Machines that draw one film
+        default: "4"
+permissions:
+  contents: read
+run-name: Explainer films ${{ inputs.ids }}
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      ids: ${{ steps.k.outputs.ids }}
+      parts: ${{ steps.k.outputs.parts }}
+    env:
+      IDS: ${{ inputs.ids }}
+      PARTS: ${{ inputs.parts }}
+    steps:
+      - id: k
+        run: |
+          [[ "$IDS" =~ ^[0-9\ ]+$ && "$PARTS" =~ ^[1-8]$ ]] || { echo "numbers not valid"; exit 1; }
+          echo "ids=$(jq -cn --arg k "$IDS" '$k | split(" ") | map(select(. != ""))')" >> "$GITHUB_OUTPUT"
+          echo "parts=$(jq -cn --argjson n "$PARTS" '[range($n)]')" >> "$GITHUB_OUTPUT"
+  film:
+    needs: list
+    strategy:
+      fail-fast: false
+      matrix:
+        id: ${{ fromJSON(needs.list.outputs.ids) }}
+    uses: ./.github/workflows/explain-one.yml
+    with:
+      id: ${{ matrix.id }}
+      parts: ${{ needs.list.outputs.parts }}
