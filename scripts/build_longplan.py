@@ -11,6 +11,11 @@ from openpyxl.worksheet.datavalidation import DataValidation
 from openpyxl.formatting.rule import FormulaRule
 from openpyxl.worksheet.properties import PageSetupProperties
 OUT = "data/long_videos_30.xlsx"; J = lambda p: json.load(open(p, encoding="utf8")); T = lambda p: list(csv.DictReader(open(p, encoding="utf8"), delimiter="\t")); vn = D.timezone(D.timedelta(hours=7))
+# films that are finished (longplan/seo/NN-*.json): the real title, length and tags
+import glob
+DONE = {int(j["number"]): j for j in map(J, glob.glob("longplan/seo/*.json"))}
+for v in V:
+    if v["n"] in DONE: j = DONE[v["n"]]; v.update(title=j["title"], alt=j["title_b"], mins=round(j["seconds"] / 60, 1), thumb=j["thumbnail_text"]); v.update(tags=", ".join(j["tags"])) if isinstance(v.get("tags"), str) else None
 KW = {r["keyword"]: r for r in T("seo/keywords.tsv")}; CO = {r["videoId"]: r for r in T("seo/competitors_2027-01-01.tsv")}
 CO["BLMhylkO2eo"] = dict(videoId="BLMhylkO2eo", channel="Tifo Football (kênh lớn)", subscribers="", views="266126", length="", published="2017-03-28", title="Tactics Explained: Zonal & Man Marking", breakout="")
 FILM = {}; same = collections.Counter()
@@ -56,10 +61,10 @@ for r, v in enumerate(order, n0):
     put(m, r, 1, v["n"], bold=True, h="center"); put(m, r, 2, f"{v['s']}. {S[v['s']]}", fill=f); put(m, r, 3, v["title"], bold=True, wrap=True); put(m, r, 4, f"=LEN(C{r})", fmt="0", h="center"); put(m, r, 5, v["kw"], wrap=True)
     if v["n"] == 2: put(m, r, 6, 74000, fmt="#,##0"); put(m, r, 7, "Thấp", h="center")
     else: put(m, r, 6, num(a["monthly"]) if a else "chưa có số liệu", fmt="#,##0", color="000000" if a else "94A3B8", wrap=True); put(m, r, 7, num(a["competition"]) if a else None, fmt="0", h="center")
-    put(m, r, 8, v["kw2"], wrap=True); put(m, r, 9, num(b["monthly"]), fmt="#,##0"); put(m, r, 10, num(b["competition"]), fmt="0", h="center"); put(m, r, 11, v["mins"], fmt="0", h="center")
+    put(m, r, 8, v["kw2"], wrap=True); put(m, r, 9, num(b["monthly"]), fmt="#,##0"); put(m, r, 10, num(b["competition"]), fmt="0", h="center"); put(m, r, 11, v["mins"], fmt="0.0", h="center")
     put(m, r, 12, f"{c['title']}\n{c['channel'].replace(' (short)', '')}" + (", " + f"{num(c['subscribers']):,}".replace(",", ".") + " người đăng ký" if c["subscribers"] else "") + f", dài {c['length'] or 'chưa rõ'}, đăng {c['published'][5:7]}/{c['published'][:4]}", wrap=True); put(m, r, 13, num(c["views"]), fmt="#,##0"); link(m, r, 14, "https://youtu.be/" + c["videoId"])
     put(m, r, 15, v["hard"], fill={"Dễ": "DCFCE7", "Vừa": "FEF9C3", "Khó": "FEE2E2"}[v["hard"]]); put(m, r, 16, v["prio"], bold=v["prio"].startswith("Thử")); put(m, r, 17, D.datetime(d.year, d.month, d.day), fmt="dd/mm/yyyy", h="center"); put(m, r, 18, WD[d.weekday()]); put(m, r, 19, "21:00"); put(m, r, 20, same[d], fmt="0", h="center")
-    put(m, r, 21, keep.get(("30 VIDEO", f"U{r}"), "Chưa làm")).fill = INP; m.row_dimensions[r].height = 42
+    u = keep.get(("30 VIDEO", f"U{r}"), "Chưa làm"); u = "Đã dựng" if v["n"] in DONE and u in ("Chưa làm", "Viết kịch bản", "Đang dựng") else "Đang dựng" if u == "Chưa làm" else u; put(m, r, 21, u).fill = INP; m.row_dimensions[r].height = 42
 dv = DataValidation(type="list", formula1='"Chưa làm,Viết kịch bản,Đang dựng,Đã dựng,Đã hẹn giờ,Đã công khai,Dừng"', allow_blank=False); m.add_data_validation(dv); dv.add(f"U{n0}:U{n1}"); m.freeze_panes = "D4"; m.auto_filter.ref = f"A3:U{n1}"
 # 3 hook
 h = sheet("Hook và dàn ý", "Câu mở đầu, dàn ý và dữ kiện phải tra", "Số từ lời đọc = số phút nhân ô vàng. 145 từ mỗi phút là giả định, đổi được."); put(h, 2, 9, "Từ mỗi phút", bold=True); put(h, 2, 10, 145, color="0000FF").fill = INP
@@ -68,13 +73,14 @@ for r, v in enumerate(order, n0):
     put(h, r, 1, v["n"], bold=True, h="center"); put(h, r, 2, f"='30 VIDEO'!C{r}", bold=True, wrap=True); put(h, r, 3, v["thumb"], bold=True, wrap=True); put(h, r, 4, v["hook"], wrap=True); put(h, r, 5, "\n".join(f"{i}. {x}" for i, x in enumerate(v["plan"], 1)), wrap=True); put(h, r, 6, v["reuse"], wrap=True); put(h, r, 7, v["check"], wrap=True, color="B91C1C" if "PHẢI" in v["check"] else "000000"); put(h, r, 8, f"{v['s']}. {S[v['s']]}", fill=COL[v["s"]], wrap=True); put(h, r, 9, f"='30 VIDEO'!K{r}", fmt="0"); put(h, r, 10, f"=I{r}*$J$2", fmt="#,##0"); h.row_dimensions[r].height = 92
 h.freeze_panes = "C4"
 # 4 SEO
-q = sheet("SEO", "Bộ SEO chép thẳng vào YouTube Studio", "Dùng Tiêu đề A để đăng, Tiêu đề B để thử trong Studio. Thêm mốc chương sau khi có giọng đọc thật.")
+q = sheet("SEO", "Bộ SEO chép thẳng vào YouTube Studio", "Dùng Tiêu đề A để đăng, Tiêu đề B để thử trong Studio. Video đã dựng có sẵn mốc chương thật.")
 head(q, 3, ["#", "Tiêu đề A", "Tiêu đề B", "Mô tả", "Thẻ", "Số ký tự thẻ", "Hashtag", "Playlist", "Phim dẫn sang", "Link phim", "Phim công khai từ"], [5, 46, 46, 84, 60, 9, 40, 40, 46, 30, 13])
 BASE = {"A": ["football rules", "soccer rules explained"], "B": ["world cup history", "every world cup final"], "C": ["football rivalry", "football history documentary"], "D": ["football tactics animation", "soccer tactics explained"], "E": ["football simulation", "what if football"], "F": ["european cup final", "football history documentary"]}; HT = dict(A="#football #footballrules #stickman", B="#football #worldcup #stickman", C="#football #footballhistory #stickman", D="#football #tactics #stickman", E="#football #whatif #stickman", F="#football #championsleague #stickman")
 for r, v in enumerate(order, n0):
     t, d = FILM[v["film"]]; tags = list(dict.fromkeys([v["kw"], v["kw2"], *BASE[v["s"]], "football explained", "soccer history", "stickman football", "football animation"])); ht = "#football #womensworldcup #stickman" if v["n"] == 30 else HT[v["s"]]
     txt = v["desc"] + f"\n\nWatch next: {t}\nhttps://youtu.be/{v['film']}\n\nAn animated explainer, not match footage. " + ("The simulated parts are fiction and are marked on screen. " if v["s"] == "E" else "") + "The voice is AI-generated.\nUnofficial fan animation, not connected with any club, league or federation.\n\n" + ht
-    put(q, r, 1, v["n"], bold=True, h="center"); put(q, r, 2, f"='30 VIDEO'!C{r}", bold=True, wrap=True); put(q, r, 3, v["alt"], wrap=True); put(q, r, 4, txt, wrap=True); put(q, r, 5, ", ".join(tags), wrap=True); put(q, r, 6, f"=LEN(E{r})", fmt="0"); put(q, r, 7, ht, wrap=True); put(q, r, 8, PL[v["s"]] + " | Stickman Football", wrap=True); put(q, r, 9, t, wrap=True); link(q, r, 10, "https://youtu.be/" + v["film"]); put(q, r, 11, D.datetime(d.year, d.month, d.day), fmt="dd/mm/yyyy"); q.row_dimensions[r].height = 150
+    if v["n"] in DONE: j = DONE[v["n"]]; txt, tags, ht = j["description"], j["tags"], " ".join(j["hashtags"])
+    put(q, r, 1, v["n"], bold=True, h="center"); put(q, r, 2, f"='30 VIDEO'!C{r}", bold=True, wrap=True); put(q, r, 3, v["alt"], wrap=True); put(q, r, 4, txt, wrap=True); put(q, r, 5, ", ".join(tags), wrap=True); put(q, r, 6, f"=LEN(E{r})", fmt="0"); put(q, r, 7, ht, wrap=True); put(q, r, 8, PL[v["s"]] + " | Stickman Football", wrap=True); put(q, r, 9, t, wrap=True); link(q, r, 10, "https://youtu.be/" + v["film"]); put(q, r, 11, D.datetime(d.year, d.month, d.day), fmt="dd/mm/yyyy"); q.row_dimensions[r].height = min(400, max(150, 13 * (txt.count("\n") + len(txt) // 95 + 2)))
 q.freeze_panes = "C4"
 # 5 tracking
 k = sheet("Theo dõi", "Chấm điểm sau khi đăng", "Điền ô vàng bằng số trong YouTube Studio. Ngưỡng là do mình tự đặt để quyết định làm tiếp, không phải chuẩn của YouTube. Dòng 4 là ví dụ, không tính vào tổng.", "CA8A04")
