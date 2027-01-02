@@ -491,6 +491,7 @@ def backpass(n=1000):
         G = r["G"]
         R[nm] = {**clean(r), "held": int((G[:, 1] == 0).sum()), "level": int((G[:, 1] > 0).sum()), "nothing": int((G.sum(1) == 0).sum())}
         S = np.array([match(5 * 100000 + i, mins=30, score=(1, 0), **k)[1] for i in range(200)])
+        R[nm]["first100"] = [int(v) for v in (G[:100, 1] > 0)]  # 1 = the lead was lost
         R[nm]["backs"] = round(float(S[:, 7].mean()), 1)
         R[nm]["their_passes"] = round(float(S[:, 23].mean()), 1)
         R[nm]["their_shots"] = round(float(S[:, 20].mean()), 1)

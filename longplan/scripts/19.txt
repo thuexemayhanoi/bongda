@@ -1,0 +1,104 @@
+title: What If Goalkeepers Could Still Pick Up Back-Passes?
+alt: We Brought Back the Most Boring Rule in Football
+thumb: ZZZ
+poster: men GKY#1:gk_catch_low:smile@620 RED#4:arms_folded:smile@960 BLU#9:hands_on_head:angry@1320 bg=violet @@1.6
+thumbopt: top y=180 w=700 tag=OLD_RULE
+desc: What if the back-pass rule never changed? We simulated a match with the old law to see how long a team could waste time.
+tags: what if football, back pass rule, football what if animation, stickman football, goalkeeper rules, time wasting, football simulation, 1992 rule change, football experiments
+playlist: Football What If? Simulations
+sources: our own football model (longplan/model.py, 1,000 runs of every test); en.wikipedia.org/wiki/Back-pass_rule; theifab.com (eight seconds, 2025)
+hash: #whatif #backpass #footballsimulation
+pin: You are one nil up, with half an hour to go and the old law. Do you do it?
+sim: 1
+ground: 2022
+date: 2027-04-06
+music: quirky
+---
+== An experiment
+[play @2022 A=RED B=BLU A1@-49,0 A4@-36,-5 B9@-29,-3 ball=A4 1:A4-A1 1:A1!gk_catch_low 1:B9>-40,-1 2:A1!gk_roll 2:A1-A4 2:B9>-37,-3 cam=side,close | s="THIS IS FORBIDDEN"]
+Since 1992, this has been forbidden. A defender kicks it back, {1} and the goalkeeper picks it up. {2} For thirty-five years, we have not seen it in a real match.
+[men SUIT:point_and_call:smile@960 bg=violet | 1:s="LET'S BRING IT BACK"]
+So let us do something terrible. Let us bring it back. {1} Only for ten minutes, and only on our computer. We take two modern teams, we give them the old law, and we look at our watch.
+[poll "The red team is 1-0 up. 30 minutes to go." "They keep on playing" "They go to sleep"]
+The red team is one nil up, and there are thirty minutes to go. What will they do? {1} Will they go on playing? {2} Or will they find out how comfortable this is?
+== The rules of the game
+! curious
+[list "Our match" "Two teams, equally good" "Red are 1-0 up" "30 minutes to go" "The goalkeeper may pick up everything" bg=navy]
+Here is our experiment. {1} Both teams are equally good. {2} Red have scored one goal. {3} Half an hour is left. {4} And the red goalkeeper may pick up every ball, no matter who gives it to him.
+[sim new view=2d from=6 rate=1.3 title="TWENTY-TWO_DOTS,_ONE_BALL" | s.b="SIMULATION"]
+This is how our football computer sees it. Twenty-two people, and a ball. They run, they pass, they get tired, they make mistakes. They do not know any stars. They only know what is clever.
+[men RED#4:scan:smile@700 RED#5:scan:smile@1000 GKY#1:clap:smile@1300 bg=grass | 1:s="ONE ORDER: WIN THIS 1-0"]
+And we have given the red team only one order. {1} Win this. It does not matter how. You do not have to be beautiful, and nobody has to love you.
+[stand @2022 RED#9:arms_folded:calm@-1.6,0 BLU#10:scan:angry@1.6,0 REF:scan:calm@0,0.3 cam=front,wide crowd=1 | 1:s="FULL HOUSE. NOBODY KNOWS YET."]
+The stadium is full. The music is playing, people are singing, and everybody believes that the best half hour is still to come. {1} Poor people. They have no idea what we are going to do to them.
+== Zzz
+! noir
+[sim old from=3 cam=side,wide | s.b="SIMULATION: THE OLD LAW"]
+Ready? Then look at this. This is a real piece from our match. The defender has the ball, a blue one runs at him, and back it goes. The goalkeeper picks it up.
+[sim old from=8 cam=close,side | s.b="SIMULATION: THE OLD LAW"]
+And now he is holding it. He looks to the left. He looks to the right. He waits until everybody has walked away. This is the moment when you could get yourself something to drink.
+[sim old from=20 cam=side,behind | s.b="SIMULATION: THE OLD LAW" 1:b="AGAIN!"]
+And then he rolls it out. To the defender. A blue one runs at him. {1} And back it goes. This is not a mistake in our computer. This is the cleverest thing that they can do.
+[sim old view=2d from=30 rate=2.0 title="THE_SAME_THING,_TWICE_AS_FAST" | s.b="SIMULATION"]
+Let us make it a little faster, or you will leave. Roll, back, hold. Roll, back, hold. In one and a half minutes, seven times. And nobody has touched the ball, except these two.
+[sign clock "Every 14 seconds" bg=navy fast=1]
+It is like a clock. About every fourteen seconds, it begins again. And the law of that time had nothing against it. He may not walk around with it too long, that was all.
+[bars "30 minutes, the old law" "The goalkeeper holds the ball|9.4|red|9.4 min" "Back-passes|6.4|yellow|64" bg=navy left=760 max=12]
+We let them play that half hour a thousand times. And here is the average. {1} In thirty minutes, the goalkeeper has the ball in his hands for nine minutes and twenty seconds. {2} And he gets sixty-four back-passes. In half an hour!
+[bars "Half an hour of football?" "Ball in his hands|9.4|red|9.4 min" "Throw-ins, free kicks, and so on|8|white|8 min" "Ball is rolling|12.6|green|12.6 min" bg=navy left=800 max=16]
+Let us cut this half hour into pieces. {1} For more than nine minutes, he is hugging it. {2} For eight minutes, somebody is fetching the ball, or taking a throw-in. {3} And real football, with a ball that is rolling? Less than thirteen minutes. And you have paid for thirty.
+== What does the other team do?
+! tension
+[men BLU#9:run:focus@560 BLU#10:run:angry@860 BLU#7:hands_on_hips:sad@1160 BLU#11:sink_to_knees:pain@1460 bg=red | 1:s="RUN, AND RUN, AND RUN"]
+And what about the blue ones? At first, they run like mad. And then they understand that they are running after a ball that they can never get. {1} And then they put their hands on their hips, and look at the referee.
+[bars "Passes of the team that is behind, in 30 minutes" "With the old law|72|red" "With today's law|148|green" bg=navy left=620]
+Look at how little is left for them. {1} With the old law, they make seventy-two passes in that half hour. {2} With today's law, they make a hundred and forty-eight. We have taken away half of the match from them.
+[bars "Shots of the team that is behind" "With the old law|2.9|red" "With today's law|5.8|green" bg=navy left=620 dec=1]
+And the same with the shots. {1} Not even three. {2} And with today's law, it is almost six. Exactly twice as many.
+[bars "Matches without another goal" "Old law, asleep|58|red|58 %" "Today's law, asleep|50|yellow|50 %" "Today's law, awake|42|green|42 %" bg=navy left=640 max=80]
+And what about goals? {1} With the old law, in fifty-eight of a hundred matches, nothing happens any more. You can go home after one hour. {2} With today's law, it is fifty. {3} And if both teams want to play, it is only forty-two.
+[sim old from=55 cam=wide,side | s.b="SIMULATION: THE OLD LAW"]
+And please do not forget the people in the stadium. They have paid, they have been standing in the rain. And what do they see? A man in a yellow shirt, who is hugging a ball.
+[men SUB:cry:sad@560 SUG:hands_on_head:angry@860 COAT:arms_folded:calm@1160 SUIT:hands_on_hips:sad@1460 bg=street | 1:s="REFEREE! DO SOMETHING!"]
+In the sixties and seventies, they whistled. They threw things. They sang rude songs about the goalkeeper. {1} And the goalkeeper did not mind at all, because he had won.
+[men GKY#1:gk_catch_high:joy@560 GKG#1:gk_catch_high:joy@960 GKB#1:gk_catch_high:joy@1360 bg=sky | 1:s="THE MOST EXPENSIVE PLAYERS IN THE WORLD"]
+And imagine the players of this strange world. {1} The most expensive man in the world would be a goalkeeper, with very big hands, and with no hurry at all. And strikers would not need to shoot. They would have to run a marathon.
+== Now the same with today's law
+! drive
+[sim new from=5 cam=side,wide | s.b="SIMULATION: TODAY'S LAW"]
+So now we take the same two teams, the same half hour, the same one nil. But we give them back the law of today. And red get the same order as before. Waste time.
+[sim new from=36 cam=side,close | s.b="SIMULATION: TODAY'S LAW" 1:b="KICK IT!"]
+And look at how it changes. The ball comes back to the goalkeeper, and he may not touch it with his hands. Somebody is running at him. {1} So he has to kick it away. And then the blue ones have it.
+[bars "Do they still win? 1,000 matches each" "Old law, asleep|651|red" "Today's law, asleep|502|yellow" bg=navy left=640 max=1000]
+And here is the result that we were looking for. {1} With the old law, they still have their lead at the end in six hundred and fifty-one matches out of a thousand. {2} With today's law, only in five hundred and two. That is a coin.
+[grid "TODAY'S LAW, ASLEEP" sim=backnew]
+This is what it looks like, match by match. Every dot is one of them. Green means that red have kept their one nil. White means that it was gone. And now you see how thin the ice is.
+[big "150 wins" "that is what two hands are worth" bg=teal z=280]
+Think about that for a moment. The same teams, the same plan. Only these two hands. And they are worth a hundred and fifty wins in a thousand matches.
+[play @2022 A=BLU B=RED A9@42,2 A10@36,-10 A7@40,-20 B4@43,0 B5@41,7 B1@49.5,0 ball=B4 1:B4-B1 1:A9>47,0.5 2:B1!clearance 2:B1-A10 2:A10!goalR cam=box,side | 1:s="HE MAY NOT PICK IT UP" 2:b="1-1!"]
+Most of these lost leads look like this. Back to the goalkeeper, {1} and somebody is already there. He kicks it in a hurry, {2} it does not go far enough, and it comes straight back at him. This moment did not exist before 1992.
+== The surprise
+! curious
+[men SUIT:scan:focus@960 bg=violet | 1:s="ONE MORE TEST"]
+And then we had one more idea. {1} What happens if the red team does not go to sleep at all? With today's law, one nil up, and they simply go on playing football, as if nothing had happened?
+[bars "Do they still win? 1,000 matches each" "Old law, asleep|651|red" "Today's law, asleep|502|yellow" "Today's law, awake|656|green" bg=navy left=640 max=1000]
+Look at this. {1} Old law, and asleep, six hundred and fifty-one. {2} Today's law, and asleep, five hundred and two. {3} And today's law, and awake? Six hundred and fifty-six.
+[sim today view=2d from=18 rate=1.3 title="THE_BEST_DEFENCE" | s.b="SIMULATION"]
+It is just as good! If you keep on attacking, the other team has to run back, and the ball is far away from your goal. So the best way to protect your one nil is to look for the second one.
+[cmp "1980|Hug the ball, and you win.|glove" "TODAY|Play football, and you win.|ball"]
+And that is the real reason why this little law was so clever. {1} Before it, the boring way was the best way. {2} After it, the nice way was just as good. So why should you be boring?
+[men RED#9:run:joy@760 BLU#4:run:fear@1160 bg=grass | 1:s="WHO IS RUNNING BEHIND WHOM?"]
+And there is something nice about that. If you attack, it is the other one who has to run behind you. {1} He gets tired, and not you. All the time, we thought that attacking is brave. Perhaps it is only practical.
+== What our computer does not know
+! warm
+[list "Please be careful with us" "Our players never get nervous" "They never argue with the referee" "Real coaches are cleverer than ours" bg=paper]
+Now we have to be honest. {1} This is only a model. Our players never get nervous. {2} They do not lie on the ground, and hold their knee. {3} And real coaches would find tricks that our computer has never thought of.
+[stand @2026 GKY#1:gk_catch_high:calm@-1,0 REF:point_and_call:focus@1.4,0.4,180 cam=front | 1:s="8 SECONDS, AND THEN A CORNER"]
+And they did. After 1992, some goalkeepers simply held the ball a little longer, when they got it from somewhere else. So since 2025, {1} they have eight seconds, and then there is a corner. It never stops, this game between the law and the clever ones.
+[sim old view=2d from=60 rate=2.5 title="THE_WORLD_WITHOUT_1992" | s.b="SIMULATION"]
+But if nobody had done anything in 1992, perhaps you would be watching this tonight. In the final of the World Cup. With a hundred million other people, and all of them would be looking at their phones.
+[stand @2022 GKY#1:clap:smile@0,0 cam=front,low]
+So the next time a defender plays it back, and the goalkeeper gets into trouble, and your heart stops, please say thank you. Somebody wrote one sentence into a book, so that you can be afraid.
+[end "1-0 up. Do you do it?"]
+And now be honest. You are one nil up, it is the last half hour, and the old law is back. Do you do it? Write it below. And then watch the last team that really did it, in a final. Denmark, 1992.
+~9

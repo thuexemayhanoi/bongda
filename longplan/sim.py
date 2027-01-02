@@ -22,4 +22,7 @@ def grid(name):
     if name == "golden":
         S = [0 if v <= 15 else 1 if v <= 30 else 2 if v <= 60 else 3 for v in load("golden")["first100"]]
         return dict(S=S, C=[["0-15 min", "green"], ["15-30", "yellow"], ["30-60", "orange"], ["60+", "red"]])
+    if name in ("backold", "backnew", "backplay"):
+        S = load("backpass")[name[4:]]["first100"]
+        return dict(S=S, C=[["Lead kept", "green"], ["Lead lost", "white"]])
     raise KeyError(name)
