@@ -388,17 +388,17 @@ class Clip(Scene):
 
     def setup(s):
         s.key = s.tok[0].v
-        s.what = s.tok[1].v if len(s.tok) > 1 and not s.tok[1].k else "goal1"
+        s.what = s.tok[1].v if len(s.tok) > 1 and not s.tok[1].k else "t" if "t" in s.opt else "goal1"
         s.slow = float(s.opt.get("slow", 1))
 
     def clock(s):
         r = s.r = s.f.reel(s.key)
-        m = re.fullmatch(r"(goal|pen|card)(\d+)", s.what)
+        m = re.fullmatch(r"(goal|pen|card|red|yellow)(\d+)", s.what)
         s.q = None
         cam = s.opt.get("cam")
         if m or "t" in s.opt:
             if m:
-                L = [k for k in r.m.mark if k["kind"] == m[1]]
+                L = [k for k in r.m.mark if k["kind"] == m[1] or k.get("card") == m[1] + "_card"]
                 k = L[int(m[2]) - 1]
                 s.goal = k["t"]
                 pre = float(s.opt.get("pre", 3.2 if m[1] == "goal" else 2.4))
@@ -1152,7 +1152,7 @@ class Film:
 
     def reel(s, key):
         if key not in s._reel:
-            s._reel[key] = reel.Reel(ground(key))
+            s._reel[key] = kept(key)
         return s._reel[key]
 
     def shoot(s, i):
@@ -1269,6 +1269,24 @@ class Film:
         i = np.argsort(T_, kind="stable")
         T_, G = np.array(T_)[i], np.array(G)[i]
         return sorted(E), (np.maximum.accumulate(T_ + np.arange(len(T_)) * 1e-4), G)
+
+
+def kept(key):  # a played match, kept in out/reels when cloudpickle is there (8 seconds each otherwise)
+    try:
+        import cloudpickle as cp
+    except ImportError:
+        return reel.Reel(ground(key))
+    import hashlib
+
+    h = hashlib.md5(b"".join(open(q, "rb").read() for q in sorted(glob.glob(f"{ROOT}/engine/*.py")) if os.path.basename(q) not in ("explain.py", "tunes.py", "tallsound.py"))).hexdigest()[:8]
+    p = f"{ROOT}/out/reels/{key}_{h}.pkl"
+    if not os.path.exists(p):
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        r = reel.Reel(ground(key))
+        open(p + ".new", "wb").write(cp.dumps(r))
+        os.replace(p + ".new", p)
+        return r
+    return cp.loads(open(p, "rb").read())
 
 
 def ground(key):
