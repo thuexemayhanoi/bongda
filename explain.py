@@ -2,6 +2,7 @@
 
 check <no ...>        language, names, length, marks; no recording needed
 look  <no> [s ...]    one picture for every picture line (or for these seconds)      -> out/long/NN/look/*.jpg and sheet_*.jpg
+walk  <no ...>        works out a picture every 0.4 s without drawing: finds mistakes in movements and marks
 voice <no>            read and listen back, times of every word                       -> out/long/NN/voice.json
 draw  <no> [part of]  the pictures, in pieces                                         -> out/long/NN/w_*/v_*.mp4
 sound <no>            voice, music, crowd, effects                                    -> out/long/NN/sound.wav
@@ -100,6 +101,25 @@ def voice(n):
     print(n, "voice", round(sum(H[l["id"]]["dur"] for l in f.lines), 1), "s; film", round(f.len / 60, 2), "min; bad", len(bad), flush=True)
     if bad:
         sys.exit(f"{n}: not good: {bad}")
+
+
+def walk(n, step=0.4):
+    "works out a picture every 0.4 seconds without drawing it: finds mistakes that a single still does not show"
+    import json
+    import numpy as np
+
+    f, bad = film(n), 0
+    for v in np.arange(0, f.n / X.FPS, step):
+        try:
+            json.dumps(X.pack(f.frame(float(v))))
+        except Exception as e:
+            bad += 1
+            c = next((c for c in f.scenes if c.t0 <= v < c.t1), None)
+            print(n, f"{v:.1f} s", type(e).__name__, e, "|", getattr(c, "src", getattr(c, "kind", "?")), flush=True)
+            if bad > 12:
+                break
+    print(n, "walked", "OK" if not bad else f"{bad} mistakes", flush=True)
+    return not bad
 
 
 def draw(n, part=0, of=1):
@@ -243,6 +263,8 @@ def main(a):
     c, n = a[0], a[1:]
     if c == "check":
         sys.exit(sum(check(q) for q in n))
+    if c == "walk":
+        sys.exit(not all([walk(q) for q in n]))
     if c == "look":
         look(n[0], [float(q) for q in n[1:]])
     elif c == "draw":
