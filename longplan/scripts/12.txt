@@ -1,0 +1,110 @@
+title: What If Penalty Shootouts Never Existed?
+alt: No More Shootouts: We Replayed Famous Draws
+thumb: TOSS/A COIN
+poster: stand @1966 REF:coin_toss:calm@0,0.2 ITA#4:scan:focus@-1.5,0 USSR#6:scan:focus@1.5,0 cam=front @@1.4
+thumbopt: top y=170 w=1100
+desc: What if penalty shootouts never existed? Coin tosses, replays and a stickman simulation of famous draws. Simulated parts are marked.
+tags: what if penalty shootouts never existed, football what if, penalty shootout, coin toss 1968, euro 1968 semi final, golden goal, football simulation, extra time, football history explained
+playlist: Football What If? Simulations
+sources: rsssf.org and soccerway.com (Naples 1968); olympics.com and blog.nli.org.il (drawing of lots in 1968, the letter to FIFA); en.wikipedia.org/wiki/1964-65_European_Cup (Rotterdam); github.com/martj42/international_results (shoot-outs, replays); our own football model (longplan/model.py) for everything marked SIMULATION
+hash: #whatif #penaltyshootout #football
+pin: Level after 120 minutes. You make the law. What happens next?
+sim: 1
+ground: 1966
+date: 2027-03-12
+music: curious
+---
+== Heads or tails
+[stand @1966 REF:coin_toss:calm@0,0.2 ITA#4:scan:focus@-1.5,0 USSR#6:scan:focus@1.5,0 cam=front,close | y="5 JUNE 1968"]
+This is the semi-final of the European Championship, and it is being decided. Not with a goal. Not with a penalty. With a coin.
+[+2 sign coin "Italy are in the final" bg=navy]
+Italy and the Soviet Union had played for two hours, and nobody had scored. So the captains went {1} inside with the referee, and he threw a coin into the air. {2} Italy won. At throwing a coin.
+[clip 2006 pen1 | s="THE THING WE ALL HATE"]
+Two years later, somebody invented the penalty shoot-out. And since then everybody has been complaining about it. It is cruel. It is a lottery. It is not football.
+[poll "What would you do instead?" "Play until somebody scores" "Something else"]
+All right. Let us take it away. No more shoot-outs, in the whole history of football. {1} {2} What would we have instead? We looked at how it was before, and then we asked a computer.
+== The world before
+! retro
+[list "How a draw ended before 1970" "Play again, two or three days later" "Draw lots" "Throw a coin" bg=paper]
+Before 1970, there were three ways. {1} You could play the whole match again. {2} You could pull a piece of paper out of a hat. {3} Or you could throw a coin.
+[map west "Florence, 31 May 1934" hi=Italy | 1:s="ITALY 1-1 SPAIN. SEE YOU TOMORROW."]
+Playing again sounds fair. Italy and Spain did it at the World Cup in 1934. They drew one one after extra time, {1} and they had to play again on the next day. On the next day! Italy won one nil, with what was left of their legs.
+[table "Replays at the World Cup" "Year|Match|First|Second" "1934|Italy v Spain|1-1|1-0" "1938|Switzerland v Germany|1-1|4-2" "1938|Cuba v Romania|3-3|2-1" "1938|Brazil v Czechoslovakia|1-1|2-1" ws=1,3,1,1 bg=paper]
+In 1938 it happened three times. {1} {2} {3} {4} It works, if you have time, and if nobody has bought a ticket for the train home.
+[sign cup "In 1968, a quarter-final ended in a hat" bg=paper yr=1968]
+And lots? At the Olympic Games in 1968, Israel drew one one with Bulgaria, in the quarter-final. Then somebody pulled a name out of a hat, and Israel were out. They had not lost.
+[stand @1966 REF:coin_toss:fear@0,0.2 LIV#5:hands_on_head:fear@-1.5,0 WHT#9:hands_on_head:fear@1.5,0 cam=front,low | y="ROTTERDAM, 1965" 1:s="IT STANDS IN THE MUD" 2:b="AGAIN!"]
+And do not think that a coin is always simple. In 1965, Liverpool and Cologne had played three matches against each other, and they were still level. So the referee threw a coloured disc. {1} It landed in the mud, and it stayed there, standing on its edge. {2} He had to throw it again. Liverpool won.
+[men SUIT:point_and_call:angry@760 SUB:scan:focus@1160 bg=room | 1:s="THERE MUST BE A BETTER WAY"]
+Two men in Israel were so angry about it that they wrote a letter to the world of football. {1} Let them shoot penalties, they said. At about the same time, a referee in Bavaria had the same idea. In 1970, it became a law.
+[bars "World Cup shoot-outs, 1982 to 2026" "Decided on penalties|39|yellow" "of them finals|3|red" bg=navy left=640]
+Since then, at the World Cup alone, {1} thirty-nine matches have been decided like this. {2} Three of them were finals. So if we take it away, we need something for thirty-nine nights.
+== Idea one: just keep playing
+! drive
+[sim last from=8 cam=side,wide | s.b="SIMULATION"]
+The most beautiful idea is the simplest one. You keep playing until somebody scores. All night, if you have to. But how long would it take?
+[sim last view=2d from=10 rate=1.4 title="TWO_TIRED_TEAMS"]
+We asked our football computer. Twenty-two players, one ball. Both teams are equally good, and both of them are very tired. It is one one after two hours. And now: next goal wins.
+[grid "SIMULATION: the first 100 matches" sim=golden]
+We let it play a thousand times. Every dot here is one match. Green means that it was over in a quarter of an hour. And red means that they were still running after one more hour.
+[bars "SIMULATION: when did the goal fall?" "0 to 15 minutes|361|green" "15 to 30|223|yellow" "30 to 60|262|orange" "60 to 90|107|red" "more than 90|47|red" bg=navy]
+Look at this. {1} In about a third of the matches, it was over quickly. {2} More than half were over in half an hour. {3} That is not so bad. {4} {5} But look down here.
+[big "235 minutes" "the longest one. After the first 120." bg=red z=250 | s.b="SIMULATION"]
+Every seventh match needed more than another hour. And the longest one went on for two hundred and thirty-five minutes. Together with the first two hours, that is almost six hours of football.
+[big "20 seconds" "the shortest one" bg=teal z=270 | s.b="SIMULATION"]
+And the shortest? Twenty seconds. Somebody kicked off, somebody fell over, goal. You cannot plan anything. Not the train, not the television, not the babysitter.
+== Three famous nights
+! noir
+[clip 1994 pen9 | y="1994"]
+So let us play a game. We take three finals of the World Cup that ended with penalties. The first one is Brazil against Italy, in the heat of California. Nil nil.
+[sim last from=15 cam=side,box title="USA_1994" | s.b="SIMULATION" 1:b="67 MINUTES"]
+The computer does not know who Romário is. It only knows two tired teams. We take the first match out of our machine. {1} And it needs sixty-seven minutes more. In the heat of Pasadena. I am not sure that everybody would have survived that.
+[clip 2006 pen3 | y="2006"]
+The second one is Italy against France, in Berlin, in 2006. One one. Zidane has already been sent off. In real life, a crossbar decided it.
+[sim last view=2d from=22 rate=1.3 title="BERLIN_2006" | s.b="SIMULATION" 1:b="9 MINUTES"]
+Out of our machine comes the second match. {1} And it is over after only nine minutes. Somebody is champion of the world, and nobody has to walk to the spot. That would have been nice.
+[clip 2022 pen2 | y="2022"]
+And the third one is Argentina against France, in 2022. Three three, perhaps the greatest final of them all. Messi and Mbappé, two hours, everybody is half dead.
+[sim last from=28 cam=side,wide,box title="LUSAIL_2022" | s.b="SIMULATION" 1:b="32 MINUTES"]
+Third match. {1} Thirty-two minutes. Would you have watched it? Of course you would. But would it have been good football? Look at how they run.
+== The problem with legs
+! tension
+[men ARG#10:hands_on_hips:pain@560 FRA#10:sink_to_knees:pain@860 ARG#7:fall_hurt:pain@1160 FRA#7:trip_fall:pain@1460 bg=navy | 1:s="NO MORE SUBSTITUTES"]
+Because this is the real problem. After two hours, the muscles are empty. People get cramps, people get hurt, {1} and there is nobody left on the bench.
+[bars "Goals scored by tired teams" "Skill|3|green|not much" "Mistakes|10|red|a lot" bg=navy max=12 left=520]
+And the goal that decides everything would mostly not be a beautiful one. {1} It would not come from a great idea. {2} It would come from somebody who cannot lift his leg any more, and who loses the ball in front of his own goal.
+[play @2018 A=RED B=BLU A9@22,0 B5@30,3 B4@34,-4 B1@49,0 B6@24,6 ball=B5 1:B5-B4 1:B4!trip_fall 2:A9>42,-3 2:A9!goalL cam=side,box | 1:s="AFTER 187 MINUTES" 2:b="GOAL?"]
+Imagine that you are this man. {1} You have run for three hours, you have been the best player on the pitch. {2} And you will be remembered for one step. Is that less cruel than a penalty? I do not think so.
+[sign clock "The next match is in four days" bg=navy fast=1]
+And then there is the next round. In four days, the winner has to play again. Against a team that won in ninety minutes, and then went swimming. So the prize for the winner is that he loses the next match.
+[bars "The same two weeks" "Team A: 90 minutes|90|green" "Team B: 120 + 187 minutes|307|red" bg=navy left=640 max=350]
+Just put it next to each other. {1} One team has played for an hour and a half. {2} The other one has played for five hours, and their goalkeeper has to be carried to the bus. And then they meet.
+== Idea two: come back tomorrow
+! curious
+[map asia "Sunday, 18 December 2022" 1:pin="Lusail|COME BACK ON WEDNESDAY" hi=Qatar]
+What about a second match, like in the old days? Imagine it. The greatest final ever, three three, and then a voice says: thank you very much, {1} please come back on Wednesday.
+[men ARG:sink_to_knees:cry@560 FRA:hands_on_head:cry@860 SUB:arms_wide:angry@1160 COAT:arms_folded:sad@1460 bg=street | 1:s="THE HOTEL IS FULL"]
+Ninety thousand people need a new ticket, {1} and a new hotel, and a new flight. Their boss says no. And in Europe, people really did it like that. Even the final of the European Championship in 1968 was played twice.
+[bars "Chances" "A coin|50|yellow|50 %" "A shoot-out, first team|43.6|white|17 of 39" "A shoot-out, second team|56.4|sky|22 of 39" bg=navy left=640 max=70]
+And the coin? It is quick, it is cheap, {1} and it is perfectly fair. And here is a secret. {2} {3} A shoot-out at the World Cup is almost a coin as well. The team that shoots first won seventeen, and the team that shoots second won twenty-two.
+== Strange ideas
+! quirky
+[list "People have really suggested this" "Take one player off every five minutes" "Count the corners" "Shoot the penalties before extra time" "The silver goal" bg=violet]
+Clever people have thought about this for fifty years. {1} Take away one player of each team every five minutes, until there is enough space for a goal. {2} Count the corners. {3} Shoot the penalties first, and then play extra time. {4} Or the silver goal, but that is a film of its own.
+[play @2018 A=RED B=BLU A9@10,4 A10@0,-10 A1@-48,0 B5@22,0 B1@48,0 ball=A10 1:A10-A9*16 1:A9>34,6*9 2:B5!slide_tackle 2:A9!goalR cam=side,wide | 1:s="THREE AGAINST THREE"]
+I like the first one. Just imagine it, after two and a half hours. {1} Three against three, on a full-size pitch, everybody is purple in the face. {2} There would be a goal. And there would also be an ambulance.
+[tac A=RED B=BLU A9@20,0 A10@10,10 A1@-48,0 B5@28,2 B6@22,-12 B1@48,0 ball=A10 1:link=B1,B5 2:ring=A9]
+And the penalties before extra time? That one is really clever. One team would know that it is losing, {1} and it would have to attack. The other one would {2} put eleven men in front of the goal. So we would watch thirty minutes of that.
+== So?
+! warm
+[stand @2018 RED#10:hands_on_head:cry@0,0 BLU#1:hug:sad@1.1,0.2 cam=front,low]
+So we have looked at all of them. And you know what is strange? Everything else is either longer, or more unfair, or more dangerous, or it needs a hat.
+[table "Our little report" "Idea|Quick|Fair|Healthy" "Play on|no|yes|no" "Second match|no|yes|yes" "A coin|yes|yes|yes" "Three against three|yes|yes|no" "Penalties|yes|almost|yes" ws=2,1,1,1]
+Here is our little report. {1} Play on, that is fair, but it is not quick. {2} A second match, nobody has time for it. {3} A coin has the best marks of all, {4} {5} and it is still the worst idea. Strange, is it not?
+[cmp "A COIN|You can do nothing.|coin" "A PENALTY|You can do something.|ball"]
+The shoot-out is not fair. But it has one thing that the coin does not have. {1} In front of a coin, you can only wait. {2} In front of a ball, you can be brave.
+[pen @2022 RED BLU goal aim=Lh cam=behind,face,net | 1:s="ELEVEN METRES. ONE PERSON."]
+And it gives us this. One man, {1} eleven metres, and a whole country that cannot breathe. Would you really want to live in a world where nobody has ever seen that?
+[end "Level after 120. Your law?"]
+Now you make the law. It is level after two hours. What happens next? Write it below, and the strangest idea wins. And then watch the wildest shoot-out night of all, Istanbul, in 2005.
+~9

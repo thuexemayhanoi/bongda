@@ -340,7 +340,7 @@ class Board(Scene):
             o.update(t=v[0])
         elif k == "grid":
             r = s.f.sim(op["sim"])
-            o.update(title=v[0], S=r["S"], C=r["C"], at=[round(s.w(X[0], 0.5), 3)], dur=float(op.get("dur", max(3, s.len * 0.75))))
+            o.update(title=v[0], gs=r["S"], gc=r["C"], at=[round(s.w(X[0], 0.5), 3)], dur=float(op.get("dur", max(3, s.len * 0.75))))
         elif k == "tac":
             o.update(title=v[0] if v else None)
         tg = []
