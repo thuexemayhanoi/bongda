@@ -11,7 +11,8 @@ CH = "UC5x3IlILcBvV7seQwmFNJ8w"; J = lambda p: json.load(open(p, encoding="utf8"
 NOW = D.datetime.now(D.timezone(D.timedelta(hours=7))); today = NOW.strftime("%d/%m/%Y %H:%M"); VN = D.timezone(D.timedelta(hours=7))
 plan, log, audit = J("seo/plan.json"), J("seo/CHANGELOG.json"), J("seo/audit.json") if os.path.exists("seo/audit.json") else {}
 KW = {r["keyword"].lower(): r for r in T("seo/keywords.tsv")}; CS = {r["videoId"]: r for r in T("seo/channel_2027-01-01.tsv")}
-rel = {c["id"]: c for c in log["changes"] if c["field"] == "Related Video"}; end = {c["id"]: c for c in log["changes"] if c["field"] == "End Screen"}
+rel = {c["id"]: c for c in log["changes"] if c["field"] == "Related Video"}; end = {c["id"]: c for c in log["changes"] if c["field"] == "End Screen"}; cov = {c["id"] for c in log["changes"] if c["field"] == "Thumbnail"}; last = {c["id"]: c["at"] for c in log["changes"]}
+swapped = lambda i: i in rel and i in plan["better"] and rel[i]["new_id"] == plan["better"][i]["to_id"]
 HUB = {"Every World Cup Final | Stickman Football History": "World Cup History", "European Cup & Champions League Finals": "Champions League", "Champions League Knockout Nights": "Champions League", "Euro Finals & Classics": "Euro",
        "Premier League Title Deciders": "Premier League", "Premier League Classics": "Premier League", "Offside: The Town Where Football Is the Law": "Funny Football Stories", "Football Shooting Skills | Stickman Goals Shorts": "Shooting Skills"}
 V = []
@@ -23,8 +24,8 @@ for y in J("films/youtube.json"):
     add(id=y["youtube"], code=f"{y['number']:03}", fmt="Long", title=y["title"], kw=s["tags"][0], list=y["playlist"], when=t, hour=t.strftime("%H:%M"), desc="Đủ, đã kiểm lúc đăng" if y["number"] >= 72 and y["number"] != 85 else "Đủ, theo sổ", tags=f"{len(s['tags'])}, " + ("đã kiểm lúc đăng" if y["number"] >= 72 and y["number"] != 85 else "theo sổ"), hsh=" ".join(s["hashtags"]),
         thumb="Có" if y["thumbnail"] else "THIẾU: hết lượt ảnh bìa trong ngày", srt="en-US, đã đăng", chap=f"{len(s['chapters'])} mốc", end="Có, đã kiểm" if y["youtube"] in end else "THIẾU", cards="Chưa gắn", group="Trận đấu")
 for w in J("seo/worldcup.json"):
-    t = D.datetime.fromisoformat(w["date"] + "T08:00+07:00"); e = audit.get(w["youtube"], {})
-    add(id=w["youtube"], code=f"WC{w['year']}", fmt="Long", title=w["title"], kw=f"{w['year']} world cup final" if w["year"] != 1950 else "1950 world cup", list="Every World Cup Final | Stickman Football History", when=t, hour="theo Studio", desc=e.get("desc", "Có, theo sổ"), tags=e.get("tags", "theo sổ"), hsh=f"{e['hsh_n']} hashtag, đã đọc" if "hsh_n" in e else "",
+    t = D.datetime.fromisoformat(w["date"] + "T" + w.get("hour", "08:00") + "+07:00"); e = audit.get(w["youtube"], {})
+    add(id=w["youtube"], code=f"WC{w['year']}", fmt="Long", title=w["title"], kw=f"{w['year']} world cup final" if w["year"] != 1950 else "1950 world cup", list="Every World Cup Final | Stickman Football History", when=t, hour=w.get("hour", "theo Studio"), desc=e.get("desc", "Có, theo sổ"), tags=e.get("tags", "theo sổ"), hsh=f"{e['hsh_n']} hashtag, đã đọc" if "hsh_n" in e else "",
         thumb="Có, đã xem", srt=e.get("srt", "theo sổ"), chap=e.get("chap", "theo sổ"), end=e.get("end", "Có (đã mở xem 1930)" if w["year"] == 1930 else "Theo sổ"), cards="Chưa gắn", group="World Cup")
 for o in J("offside/films/youtube.json"):
     s, t = J(f"offside/films/{o['id']}/{o['id']}.json"), D.datetime.fromisoformat(o["public"]); e = audit.get(o["youtube"], {})
@@ -50,7 +51,7 @@ def nxt(v):
     if v.get("hold"): return "Để phiên What If xử lý"
     if v["thumb"].startswith("THIẾU"): o.append("Gắn ảnh bìa")
     if v["end"] == "THIẾU": o.append("Thêm màn hình kết thúc")
-    if v["id"] in plan["better"]: o.append("Đổi Video liên quan sang " + plan["better"][v["id"]]["to"] + " từ " + plan["better"][v["id"]]["from"])
+    if v["id"] in plan["better"] and not swapped(v["id"]): o.append("Đổi Video liên quan sang " + plan["better"][v["id"]]["to"] + " từ " + plan["better"][v["id"]]["from"])
     if v["fmt"] == "Short" and v["id"] not in rel: o.append("Gắn Video liên quan khi phim đích công khai")
     o.append("Ghim bình luận" if v["when"] <= NOW else "Ghim bình luận sau khi công khai"); return "; ".join(o)
 def qa(v):
@@ -60,6 +61,7 @@ def before(v):
     b = []
     if v["id"] in rel: b.append("video liên quan")
     if v["id"] in end: b.append("màn hình kết thúc")
+    if v["id"] in cov: b.append("ảnh bìa")
     return "Thiếu: " + ", ".join(b) if b else "—"
 # ---------- workbook
 F = "Arial"; wb = Workbook(); wb.remove(wb.active); HF, HP = Font(name=F, bold=True, color="FFFFFF", size=10), PatternFill("solid", fgColor="14532D"); line = Side(style="thin", color="E2E8E4")
@@ -84,13 +86,13 @@ WD = [14, 27, 30, 8, 9, 58, 22, 30, 21, 40, 11, 13, 11, 24, 24, 34, 30, 16, 16, 
 def row(v):
     r = rel.get(v["id"]); d = v["when"].replace(tzinfo=None)
     return [v["id"], CH, ("https://www.youtube.com/shorts/" if v["fmt"] == "Short" else "https://youtu.be/") + v["id"], v["fmt"], v["code"], v["title"], "Giữ nguyên: đã có từ khóa" if v["new"] == v["title"] else v["new"], v["kw"], hub(v), v["list"], vis(v["when"]), D.datetime(d.year, d.month, d.day), v["hour"], v["desc"], v["tags"], v["hsh"] or "theo sổ", v["thumb"], v["srt"], v["chap"], v["cards"], v["end"], r["new_id"] if r else ("—" if v["fmt"] == "Long" else "WAITING_TARGET_PUBLIC"),
-            "Chưa ghim" if v["when"] <= NOW else "CHỜ công khai", before(v), qa(v), today if (v["id"] in rel or v["id"] in end) else "01/01/2027", nxt(v)]
+            "Chưa ghim" if v["when"] <= NOW else "CHỜ công khai", before(v), qa(v), last.get(v["id"], "01/01/2027"), nxt(v)]
 longs, shorts = [v for v in V if v["fmt"] == "Long"], [v for v in V if v["fmt"] == "Short"]; sch = [v for v in V if v["when"] > NOW]
 audit_rows = [("Tên kênh", "Stickman Goals", "Studio 01/01/2027"), ("Channel ID", CH, "Studio"), ("Handle", "@StickmanGoals", "Ảnh chụp của chủ kênh"), ("Ngôn ngữ, thị trường", "Tiếng Anh, toàn cầu (Anh, Mỹ, Ấn Độ tìm nhiều)", "Quyết định của chủ kênh, vidIQ"), ("Chủ đề", "Bóng đá người que: World Cup, Cúp C1, Euro, giải Anh, kỹ thuật dứt điểm, hài Offside", "Repo bongda"),
-              ("Tổng video trong sổ", "=D_TOTAL", "Đếm từ sheet 06 và 07"), ("Video dài", "=D_LONG", "Đếm"), ("Shorts (đã đăng và hẹn giờ)", "=D_SHORT", "Đếm"), ("Shorts bản nháp của phiên What If", 33, "Studio 01/01/2027, không đụng tới"), ("Đang hẹn giờ", "=D_SCH", "Đếm"), ("Đã công khai", "=D_PUB", "Đếm"), ("Phim dài thiếu ảnh bìa", "=D_NOCOV", "Đếm"), ("Shorts luân lưu thiếu ảnh bìa", "=D_NOCOVS", "Đếm"), ("Phim dài thiếu màn hình kết thúc", "=D_NOEND", "Đếm"), ("Shorts có Video liên quan", "=D_REL", "Đếm"), ("Tỷ lệ QA_PASS", "=D_QA", "Đếm")] + [tuple(x) for x in plan["channel"]]
+              ("Tổng video trong sổ", "=D_TOTAL", "Đếm từ sheet 06 và 07"), ("Video dài", "=D_LONG", "Đếm"), ("Shorts (đã đăng và hẹn giờ)", "=D_SHORT", "Đếm"), ("Shorts What If (phiên khác làm)", "=D_WI", "Đếm, đã hẹn giờ cả 50"), ("Đang hẹn giờ", "=D_SCH", "Đếm"), ("Đã công khai", "=D_PUB", "Đếm"), ("Phim dài thiếu ảnh bìa", "=D_NOCOV", "Đếm"), ("Shorts luân lưu thiếu ảnh bìa", "=D_NOCOVS", "Đếm"), ("Phim dài thiếu màn hình kết thúc", "=D_NOEND", "Đếm"), ("Shorts có Video liên quan", "=D_REL", "Đếm"), ("Tỷ lệ QA_PASS", "=D_QA", "Đếm")] + [tuple(x) for x in plan["channel"]]
 s1 = sheet("01_CHANNEL_AUDIT", ["Hạng mục", "Giá trị", "Nguồn / ghi chú"], audit_rows, [38, 90, 48], wrap=(2, 3))
 n6, n7 = len(longs) + 1, len(shorts) + 1; A, B = "'06_LONG_VIDEOS'!", "'07_SHORTS'!"
-fx = {"=D_TOTAL": f"=B8+B9", "=D_LONG": f"=COUNTA({A}A2:A{n6})", "=D_SHORT": f"=COUNTA({B}A2:A{n7})", "=D_SCH": f'=COUNTIF({A}K2:K{n6},"Scheduled")+COUNTIF({B}K2:K{n7},"Scheduled")', "=D_PUB": f'=COUNTIF({A}K2:K{n6},"Public")+COUNTIF({B}K2:K{n7},"Public")', "=D_NOCOV": f'=COUNTIF({A}Q2:Q{n6},"THIẾU*")', "=D_NOCOVS": f'=COUNTIF({B}Q2:Q{n7},"THIẾU*")', "=D_NOEND": f'=COUNTIF({A}U2:U{n6},"THIẾU*")', "=D_REL": f'=SUMPRODUCT(--({B}V2:V{n7}<>"WAITING_TARGET_PUBLIC"))', "=D_QA": f'=(COUNTIF({A}Y2:Y{n6},"QA_PASS")+COUNTIF({B}Y2:Y{n7},"QA_PASS"))/B7'}
+fx = {"=D_TOTAL": f"=B8+B9", "=D_LONG": f"=COUNTA({A}A2:A{n6})", "=D_SHORT": f"=COUNTA({B}A2:A{n7})", "=D_SCH": f'=COUNTIF({A}K2:K{n6},"Scheduled")+COUNTIF({B}K2:K{n7},"Scheduled")', "=D_PUB": f'=COUNTIF({A}K2:K{n6},"Public")+COUNTIF({B}K2:K{n7},"Public")', "=D_NOCOV": f'=COUNTIF({A}Q2:Q{n6},"THIẾU*")', "=D_NOCOVS": f'=COUNTIF({B}Q2:Q{n7},"THIẾU*")', "=D_NOEND": f'=COUNTIF({A}U2:U{n6},"THIẾU*")', "=D_WI": f'=COUNTIF({B}H2:H{n7},"what if football")', "=D_REL": f'=SUMPRODUCT(--({B}V2:V{n7}<>"WAITING_TARGET_PUBLIC"))', "=D_QA": f'=(COUNTIF({A}Y2:Y{n6},"QA_PASS")+COUNTIF({B}Y2:Y{n7},"QA_PASS"))/B7'}
 for r in range(2, s1.max_row + 1):
     v = s1.cell(r, 2).value
     if v in fx: s1.cell(r, 2).value = fx[v]; s1.cell(r, 2).number_format = "0%" if v == "=D_QA" else "0"
@@ -110,7 +112,7 @@ sheet("06_LONG_VIDEOS", H, [row(v) for v in longs], WD, links=(3,)); sheet("07_S
 sheet("08_SCHEDULED", ["Video ID", "Format", "Mã", "Title", "Scheduled Date", "Time (VN)", "Ưu tiên", "QA", "Lịch", "Next Action"], [[v["id"], v["fmt"], v["code"], v["title"], (lambda d: D.datetime(d.year, d.month, d.day))(v["when"]), v["hour"], "P0" if v["when"] - NOW < D.timedelta(hours=48) else "P1" if v["when"] - NOW < D.timedelta(days=7) else "P2" if v["when"] - NOW < D.timedelta(days=30) else "P3", qa(v), "Giữ nguyên", nxt(v)] for v in sch], [14, 9, 9, 76, 14, 12, 9, 30, 13, 56])
 sheet("09_SUBTITLES", ["Video ID", "Format", "Mã", "Title", "Ngôn ngữ", "Trạng thái", "Tệp SRT"], [[v["id"], v["fmt"], v["code"], v["title"], "en-US" if "en-US" in v["srt"] else "en", v["srt"], f"films/srt/{v['code']}.srt" if v["group"] == "Trận đấu" else ""] for v in V], [14, 9, 9, 76, 11, 22, 24])
 sheet("10_THUMBNAILS", ["Video ID", "Format", "Mã", "Title", "Trạng thái", "Ảnh có sẵn", "Hạn gắn"], [[v["id"], v["fmt"], v["code"], v["title"], v["thumb"], f"films/thumbs/{v['code']}.jpg" if v["group"] == "Trận đấu" else ("shootouts/covers/" + covers[v["id"]][0] if v["id"] in covers else ""), v["when"].strftime("%d/%m/%Y") if v["thumb"].startswith("THIẾU") else ""] for v in sorted(V, key=lambda v: (not v["thumb"].startswith("THIẾU"), v["when"]))], [14, 9, 9, 76, 44, 52, 13])
-sheet("11_INTERNAL_LINKS", ["Từ Video ID", "Title", "Loại liên kết", "Tới Video ID", "Tới", "Trạng thái đích", "Kết quả", "Lúc", "Đích tốt hơn", "Đổi từ ngày"], [[c["id"], by[c["id"]]["title"] if c["id"] in by else "", c["field"], c.get("new_id", ""), c["new"], "Public" if c["field"] == "Related Video" else "Tự chọn video phù hợp + playlist", "Đã lưu, đọc lại đúng", c["at"], plan["better"].get(c["id"], {}).get("to", ""), plan["better"].get(c["id"], {}).get("from", "")] for c in log["changes"] if c["field"] in ("Related Video", "End Screen")], [14, 70, 16, 15, 66, 30, 22, 17, 50, 13])
+sheet("11_INTERNAL_LINKS", ["Từ Video ID", "Title", "Loại liên kết", "Tới Video ID", "Tới", "Trạng thái đích", "Kết quả", "Lúc", "Đích tốt hơn", "Đổi từ ngày"], [[c["id"], by[c["id"]]["title"] if c["id"] in by else "", c["field"], c.get("new_id", ""), c["new"], "Public" if c["field"] == "Related Video" else "Tự chọn video phù hợp + playlist", "Đã lưu, đọc lại đúng", c["at"], "" if swapped(c["id"]) else plan["better"].get(c["id"], {}).get("to", ""), "" if swapped(c["id"]) else plan["better"].get(c["id"], {}).get("from", "")] for c in log["changes"] if c["field"] in ("Related Video", "End Screen")], [14, 70, 16, 15, 66, 30, 22, 17, 50, 13])
 pend = [[p["p"], p["task"], p["n"], p["state"], p["when"], p["why"]] for p in plan["pending"]]
 sheet("12_PENDING_TASKS", ["Ưu tiên", "Việc", "Số lượng", "Trạng thái", "Khi nào", "Lý do / ghi chú"], pend, [9, 76, 11, 26, 24, 70], wrap=(2, 6))
 sheet("13_ANALYTICS", ["Video ID", "Format", "Title", "Views", "Likes", "Lượt/giờ", "Đăng lúc (UTC)", "Nguồn"], [[r["videoId"], r["format"], r["title"], num(r["views"]), num(r["likes"]), num(r["vph"]), r["published"], "vidIQ, 01/01/2027"] for r in CS.values()], [14, 9, 76, 10, 9, 10, 20, 20])
