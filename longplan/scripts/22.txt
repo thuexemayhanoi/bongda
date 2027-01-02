@@ -18,6 +18,8 @@ music: drive
 This is a normal team. They have the ball, they attack. {1} And then they lose it. What do they do? {2} They turn round, and run home, as fast as they can, to protect their goal.
 [play @2018 A=RED/4-3-3@16 B=BLU/4-4-2@-6 ball=A10 1:B6!interception 1:A10-B6 2:A10>18,2 2:A9>20,-1 2:A8>17,-3 2:A6>14,0 2:B6>19,0 cam=close,side at=18,0 | 2:s="AND THESE? THEY RUN FORWARD!"]
 And this is the other kind. The same attack. {1} They lose it as well. And now look at them. {2} They do not run home. They run forward. Three, four men, at the same time, at the one who has just won the ball.
+[men SUG:point_and_call:shout@680 SUB:hands_on_head:fear@1180 bg=street | 1:s="GO BACK! GO BACK!"]
+If you see it for the first time, you think that they have forgotten where their own goal is. In every stadium, there is an old man who shouts: {1} go back! Go back! And they go forward, and two seconds later they have the ball again. And then he says that he has always known it.
 [big "5 seconds" "to get it back" bg=red z=300]
 They have given themselves five seconds. In Germany, they have a word for it, and now the whole world uses it. Gegenpressing. And it says: the best moment to win the ball is the moment when you have lost it.
 [cmp "PRESSING|They have it. We attack them.|ball" "GEGENPRESSING|We have just lost it. We attack them at once.|clock"]
@@ -74,6 +76,8 @@ And then he went to Liverpool. And there, the whole stadium pressed with them. {
 ! noir
 [men RED#8:hands_on_hips:pain@560 RED#10:sink_to_knees:pain@860 RED#9:fall_hurt:pain@1160 RED#6:hands_on_hips:pain@1460 bg=navy | 1:s="AND NOW DO IT AGAIN ON WEDNESDAY"]
 But nothing is for free. You have to sprint, and stop, and sprint again, the whole evening long. {1} And it only works if everybody does it. If one man thinks that he would rather have a rest today, the whole machine breaks.
+[men RED#9:arms_folded:smile@620 RED#8:run:pain@1000 RED#6:run:pain@1340 bg=grass | 1:s="EVERYBODY SEES YOU"]
+So a coach who plays like this does not look for the best players first. He looks for the ones who run because somebody else has made a mistake. That is a question of character, more than of legs. And you cannot hide. {1} If ten are running, everybody sees the one who is not.
 [play @2018 A=RED/4-3-3@28 B=BLU/4-4-2@-4 ball=B6 1:A10>18,-3 1:A8>16,-5 1:A6>14,0 2:B6-B8 2:B8^B9 2:B9>-30,-4*10 cam=wide,side | 1:s="ONE TOO LATE" 2:s.r="HELP!"]
 Because look at what happens then. Three men are running at the ball, {1} the fourth one is two metres too late. {2} And there is the pass. And behind them, there is nothing. Half a pitch, a goalkeeper, and a very lonely feeling.
 [play @2018 A=RED/4-3-3@24 B=BLU/4-4-2@-4 ball=B6 1:B6-B8 2:A10>0,6 2:A8>-4,-6 2:A9>10,0 2:A7>-2,-18 2:A11>-2,18 2:A6>-12,0 cam=wide,high | 1:s="... 4 ... 5 ..." 2:s="HOME! NOW!"]

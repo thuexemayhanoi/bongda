@@ -51,6 +51,8 @@ England, 1990. Number four is Stuart Pearce, the hardest man in the team. He sho
 And number five is Chris Waddle, and this ball has still not come down. Two men, two misses, and a whole country learned to be afraid of this thing.
 [bars "52 misses, kick by kick" "Stopped by the goalkeeper|36|sky" "Wide, high, or on the post|16|red" bg=navy left=700]
 And where do all the bad ones go? We have drawn seventeen of these shoot-outs, kick by kick, with fifty-two misses. {1} Thirty-six of them were stopped by the goalkeeper. {2} Only sixteen were wide, or too high, or on the post. So it is not true that they cannot hit the goal.
+[bars "How long does it take?" "Ball to the goal|0.4|red|about 0.4 s" "Goalkeeper to the corner|0.7|sky|about 0.7 s" bg=navy max=1 left=640 dec=1]
+And that is a small miracle. {1} A hard shot needs less than half a second to the goal. {2} And the goalkeeper needs longer than that to get into the corner. So he cannot wait. He has to jump before he knows where it is going. And still, he gets so many of them.
 == Fear
 ! noir
 [bars "All 320 kicks, sorted by fear" "Score, and we win|82|green|82 %" "A normal kick|71|white|71 %" "Miss, and we are out|54|red|54 %" bg=navy left=640]
@@ -64,6 +66,8 @@ So, you see, they do not miss because they cannot shoot. {1} A man who is runnin
 People who study this have found something else. Many of those who miss do not wait. The referee blows his whistle, and they run at once. They want it to be over. {1} So if you ever have to do it: breathe out first. The ball will not run away.
 [play @2018 A=RED B=BLU A9@10,0 A10@0,-3 A8@0,-1 A6@0,1 A5@0,3 B4@0,8 B5@0,10 B6@0,12 B1@49,0 ball=42,0 1:A9>38,0*3.2 cam=wide,side | 1:s="45 METRES, ALL ALONE"]
 And it begins long before the kick. He has to walk there, all alone, from the halfway line. {1} It is less than one minute, but everybody who has done it says that it was the longest walk of his life.
+[stand @2022 GKG#1:arms_wide:joy@0,0 cam=front,low crowd=1 | 1:s="THE ONLY HAPPY MAN"]
+And the goalkeeper? {1} For him, this is the best evening of the year. If the ball goes in, that is normal, and nobody is angry with him. But if he stops one, he is a hero for the rest of his life. That is why he is dancing on the line, and the other one is looking at his shoes.
 == Who is good at it?
 ! drive
 [table "World Cup shoot-outs" "Country|Won|Lost" "Argentina|6|1" "Croatia|4|0" "Germany|4|1" "Brazil|3|2" ws=2,1,1]
